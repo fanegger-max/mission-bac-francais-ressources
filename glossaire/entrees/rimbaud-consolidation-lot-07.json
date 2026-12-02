@@ -4,7 +4,7 @@
     "mot": "révolte",
     "nature": "nom féminin",
     "sens": "refus d'une situation",
-    "definition_simple": "Refus marqué d'une situation ou d'une autorité jugée inacceptable.",
+    "definition_simple": "Refus énergique d'une situation, d'une règle ou d'une autorité jugée inacceptable.",
     "exemple_courant": "La décision provoque une révolte.",
     "exemple_litteraire": "Le recueil exprime une révolte contre les conventions.",
     "constructions": [
@@ -25,7 +25,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "implicite-01",
@@ -52,7 +52,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "antonymes": [
       "explicite"
     ],
@@ -73,7 +73,8 @@
     ],
     "famille": [],
     "categories": [
-      "general-abstrait"
+      "general-abstrait",
+      "methodologie"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -84,7 +85,11 @@
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/",
       "https://missionbacfrancais.fr/methode-dissertation-bac-francais/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "Dans une dissertation, dégager l'enjeu consiste à comprendre ce que le sujet invite réellement à examiner, au-delà de ses mots-clés.",
+    "entrees_associees": [
+      "problematique-01"
+    ]
   },
   {
     "id": "programme-poetique-01",
@@ -92,14 +97,14 @@
     "nature": "locution nominale",
     "sens": "projet de création",
     "definition_simple": "Ensemble des principes et des objectifs qui guident la création d'un poète.",
-    "exemple_courant": "Un atelier invite chacun à définir son programme poétique.",
+    "exemple_courant": "Un jeune poète définit les objectifs de son écriture.",
     "exemple_litteraire": "Le poème expose un programme poétique fondé sur la liberté.",
     "constructions": [
       "définir un programme poétique"
     ],
     "famille": [],
     "categories": [
-      "general-abstrait"
+      "notions-litteraires"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -109,7 +114,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "premices-01",
@@ -134,7 +139,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "confusions": [
       "Ne pas confondre prémices (premiers signes) et prémisses (points de départ d'un raisonnement)."
     ]
@@ -144,7 +149,7 @@
     "mot": "insaisissable",
     "nature": "adjectif",
     "sens": "difficulté à cerner",
-    "definition_simple": "Que l'on ne peut pas saisir, retenir ou cerner.",
+    "definition_simple": "Que l'on ne parvient pas à attraper, à atteindre ou, au sens figuré, à comprendre précisément.",
     "exemple_courant": "Son bonheur lui paraît insaisissable.",
     "exemple_litteraire": "Le poète poursuit un idéal insaisissable.",
     "constructions": [
@@ -164,14 +169,14 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "epris-de-01",
     "mot": "épris de",
     "nature": "locution adjectivale",
     "sens": "attachement passionné",
-    "definition_simple": "Très attaché à quelque chose ou à quelqu'un.",
+    "definition_simple": "Qui éprouve un amour ou un attachement passionné pour quelqu'un ou quelque chose.",
     "exemple_courant": "Elle est éprise de liberté.",
     "exemple_litteraire": "Le personnage est épris d'indépendance.",
     "constructions": [
@@ -179,7 +184,7 @@
     ],
     "famille": [],
     "categories": [
-      "general-abstrait"
+      "emotions-sentiments"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -189,7 +194,10 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "variantes": [
+      "éprise de"
+    ]
   },
   {
     "id": "rapport-au-monde-01",
@@ -214,7 +222,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "biographique-01",
@@ -242,16 +250,16 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "sens-propre-01",
     "mot": "sens propre",
     "nature": "locution nominale",
     "sens": "sens non imagé",
-    "definition_simple": "Sens non figuré d'un mot dans un contexte donné.",
+    "definition_simple": "Sens habituel et non imagé d'un mot, par opposition à son emploi figuré.",
     "exemple_courant": "Dans « ouvrir une porte », ouvrir est employé au sens propre.",
-    "exemple_litteraire": "Le mot lumière désigne au sens propre un phénomène lumineux.",
+    "exemple_litteraire": "Dans « le soleil éclaire la pièce », le verbe éclairer est employé au sens propre.",
     "constructions": [
       "au sens propre"
     ],
@@ -267,14 +275,17 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "sens-figure-01"
+    ]
   },
   {
     "id": "sens-figure-01",
     "mot": "sens figuré",
     "nature": "locution nominale",
     "sens": "sens imagé",
-    "definition_simple": "Sens imagé d'un mot ou d'une expression.",
+    "definition_simple": "Sens imagé d'un mot ou d'une expression, obtenu par un rapprochement avec une autre réalité.",
     "exemple_courant": "Dans « ouvrir son cœur », ouvrir est employé au sens figuré.",
     "exemple_litteraire": "La lumière peut désigner au sens figuré la connaissance.",
     "constructions": [
@@ -292,7 +303,11 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "sens-propre-01",
+      "metaphore-01"
+    ]
   },
   {
     "id": "dimension-01",
@@ -303,7 +318,9 @@
     "exemple_courant": "Le projet possède une dimension collective.",
     "exemple_litteraire": "Le poème possède une dimension politique.",
     "constructions": [
-      "dimension de|dimension politique"
+      "dimension de",
+      "dimension politique",
+      "dimension sociale"
     ],
     "famille": [],
     "categories": [
@@ -317,7 +334,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "reperer-01",
@@ -344,7 +361,8 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "indice": "Cherche l'élément demandé dans le texte et relève-le précisément."
   },
   {
     "id": "reformuler-01",
@@ -371,14 +389,15 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "indice": "Conserve toutes les idées importantes, mais change les mots ou la construction de la phrase."
   },
   {
     "id": "mobiliser-01",
     "mot": "mobiliser",
     "nature": "verbe",
     "sens": "utilisation de ressources",
-    "definition_simple": "Utiliser des connaissances utiles pour accomplir un travail.",
+    "definition_simple": "Utiliser les connaissances, exemples ou méthodes dont on dispose pour réaliser un travail.",
     "exemple_courant": "Elle mobilise ses connaissances pour résoudre le problème.",
     "exemple_litteraire": "Mobilisez les exemples étudiés pour justifier votre réponse.",
     "constructions": [
@@ -398,14 +417,15 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "indice": "Sélectionne les connaissances utiles à la question, puis utilise-les dans ta réponse."
   },
   {
     "id": "convoquer-01",
     "mot": "convoquer",
     "nature": "verbe",
     "sens": "appel à une référence",
-    "definition_simple": "Faire appel à une connaissance ou à un exemple.",
+    "definition_simple": "Dans un travail d'analyse, faire appel à une référence, un exemple ou une connaissance.",
     "exemple_courant": "Il convoque un souvenir pour expliquer son choix.",
     "exemple_litteraire": "La dissertation convoque plusieurs exemples précis.",
     "constructions": [
@@ -413,7 +433,8 @@
     ],
     "famille": [],
     "categories": [
-      "verbes-consigne"
+      "verbes-consigne",
+      "verbes-analyse"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -423,7 +444,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "qualifier-01",
@@ -451,7 +472,8 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "indice": "Choisis un mot précis qui caractérise l'élément étudié."
   },
   {
     "id": "problematique-01",
@@ -479,14 +501,20 @@
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/",
       "https://missionbacfrancais.fr/methode-dissertation-bac-francais/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "enjeu-01"
+    ],
+    "confusions": [
+      "L'enjeu désigne le problème à examiner ; la problématique le formule sous forme de question directrice."
+    ]
   },
   {
     "id": "axe-01",
     "mot": "axe",
     "nature": "nom masculin",
     "sens": "grande orientation de réflexion",
-    "definition_simple": "Grande idée autour de laquelle on organise une analyse.",
+    "definition_simple": "Grande idée qui organise une partie de l'analyse et contribue à répondre à la problématique.",
     "exemple_courant": "Le projet s'organise autour de deux axes.",
     "exemple_litteraire": "Un axe du commentaire étudie la satire sociale.",
     "constructions": [
@@ -504,7 +532,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "plan-analytique-01",
@@ -513,7 +541,7 @@
     "sens": "organisation explicative",
     "definition_simple": "Plan organisé autour de thèmes ou d'aspects qui permettent de répondre à une interrogation partielle.",
     "exemple_courant": "Le rapport explique les causes puis les conséquences du problème.",
-    "exemple_litteraire": "Un plan analytique peut examiner les manifestations puis les enjeux d'un phénomène.",
+    "exemple_litteraire": "Pour « Comment le poète exprime-t-il son désir de liberté ? », un plan peut étudier la liberté physique, puis la liberté de création.",
     "constructions": [
       "construire un plan analytique"
     ],
@@ -530,9 +558,12 @@
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/",
       "https://missionbacfrancais.fr/methode-dissertation-bac-francais/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "confusions": [
       "Dans la méthode du site, le plan analytique est organisé autour de thèmes ; le plan thématique n'est donc pas présenté comme un troisième type de plan distinct."
+    ],
+    "entrees_associees": [
+      "plan-thematique-01"
     ]
   },
   {
@@ -559,7 +590,10 @@
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/",
       "https://missionbacfrancais.fr/methode-dissertation-bac-francais/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "plan-analytique-01"
+    ]
   },
   {
     "id": "argument-01",
@@ -588,14 +622,17 @@
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/",
       "https://missionbacfrancais.fr/methode-dissertation-bac-francais/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "L'argument est une idée qui justifie la réponse ; l'exemple concret sert à l'illustrer ou à l'étayer."
+    ]
   },
   {
     "id": "exploiter-une-citation-01",
     "mot": "exploiter une citation",
     "nature": "locution verbale",
     "sens": "utilisation raisonnée d'une citation",
-    "definition_simple": "Utiliser et analyser une citation pour soutenir une idée.",
+    "definition_simple": "Citer précisément un passage, puis expliquer en quoi ses mots ou ses procédés permettent de soutenir l'argument.",
     "exemple_courant": "Elle explique une phrase citée pour appuyer son propos.",
     "exemple_litteraire": "Exploiter une citation suppose de montrer en quoi elle soutient l'argument.",
     "constructions": [
@@ -614,14 +651,15 @@
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/",
       "https://missionbacfrancais.fr/methode-dissertation-bac-francais/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "indice": "Ne te contente pas de citer : analyse les mots utiles et établis le lien avec ton argument."
   },
   {
     "id": "synthese-01",
     "mot": "synthèse",
     "nature": "nom féminin",
     "sens": "mise en relation des idées essentielles",
-    "definition_simple": "Présentation organisée des idées essentielles et de leurs liens.",
+    "definition_simple": "Présentation concise et organisée des idées essentielles, qui met en évidence leurs liens.",
     "exemple_courant": "Il présente une synthèse de la réunion.",
     "exemple_litteraire": "La synthèse rapproche les idées essentielles du cours.",
     "constructions": [
@@ -641,7 +679,10 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Une synthèse ne consiste pas à recopier des passages du cours ni à juxtaposer des informations."
+    ]
   },
   {
     "id": "hors-sujet-01",
@@ -666,7 +707,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "variantes": [
       "hors sujet"
     ]
@@ -676,7 +717,7 @@
     "mot": "pertinent",
     "nature": "adjectif",
     "sens": "adéquation à la question",
-    "definition_simple": "Adapté à la question ou au problème étudié.",
+    "definition_simple": "Qui convient précisément à la question posée ou au problème étudié.",
     "exemple_courant": "Elle pose une question pertinente.",
     "exemple_litteraire": "L'exemple est pertinent parce qu'il soutient l'argument.",
     "constructions": [
@@ -696,7 +737,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "anticiper-01",
@@ -723,14 +764,14 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "formaliser-01",
     "mot": "formaliser",
     "nature": "verbe",
     "sens": "mise en forme explicite",
-    "definition_simple": "Exprimer clairement et organiser une idée ou un projet.",
+    "definition_simple": "Donner une forme claire et structurée à une idée, un projet ou une démarche.",
     "exemple_courant": "Elle formalise son projet dans un document.",
     "exemple_litteraire": "Le poète formalise ses ambitions dans un texte théorique.",
     "constructions": [
@@ -750,7 +791,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "appeler-de-ses-voeux-01",
@@ -775,7 +816,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "mettre-en-oeuvre-01",
@@ -800,6 +841,13 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "programme-poetique-01",
+      "appeler-de-ses-voeux-01"
+    ],
+    "confusions": [
+      "Appeler de ses vœux exprime un souhait ; mettre en œuvre désigne sa réalisation concrète."
+    ]
   }
 ]
