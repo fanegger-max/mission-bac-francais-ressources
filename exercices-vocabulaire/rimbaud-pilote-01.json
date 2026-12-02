@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "exercices": [
+    {
+      "id": "lex-verbes-analyse-01",
+      "type": "precision-redaction",
+      "objectif": "Employer un verbe précis",
+      "entrees": [
+        "denoncer-01",
+        "suggerer-01",
+        "accentuer-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le verbe exprimant une condamnation.",
+          "phrase": "Rimbaud … les injustices sociales.",
+          "choix": [
+            "suggère",
+            "dénonce",
+            "accentue"
+          ],
+          "reponses": [
+            "dénonce"
+          ],
+          "aides": [
+            "denoncer-01",
+            "suggerer-01",
+            "accentuer-01"
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Remplacez « critique ouvertement » par un verbe précis.",
+          "phrase": "Rimbaud critique ouvertement les injustices sociales.",
+          "reponses": [
+            "dénonce",
+            "condamne"
+          ],
+          "indice": "Le verbe recherché dans le glossaire commence par D."
+        },
+        "autonome": {
+          "consigne": "Reformulez pour exprimer une intention critique.",
+          "phrase": "Rimbaud parle des injustices sociales.",
+          "correction": "Rimbaud dénonce les injustices sociales.",
+          "criteres": [
+            "Le verbe exprime une condamnation.",
+            "La phrase est correcte."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-aspirations-01",
+      "type": "phrase-a-completer",
+      "objectif": "Distinguer idéal, absolu, quête et aspiration",
+      "entrees": [
+        "ideal-01",
+        "absolu-01",
+        "quete-01",
+        "aspiration-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Complétez avec chaque mot une fois.",
+          "aides": [
+            "ideal-01",
+            "absolu-01",
+            "quete-01",
+            "aspiration-01"
+          ],
+          "choix": [
+            "idéal",
+            "absolu",
+            "quête",
+            "aspiration"
+          ],
+          "items": [
+            {
+              "phrase": "Il entreprend une … de vérité.",
+              "reponse": "quête"
+            },
+            {
+              "phrase": "La justice représente un … à atteindre.",
+              "reponse": "idéal"
+            },
+            {
+              "phrase": "Son … à l'indépendance grandit.",
+              "reponse": "aspiration"
+            },
+            {
+              "phrase": "Il recherche l'… dans son art.",
+              "reponse": "absolu"
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez les mots sans liste.",
+          "items": [
+            {
+              "phrase": "Son … à l'indépendance grandit.",
+              "reponses": [
+                "aspiration"
+              ],
+              "indice": "Désir profond ; commence par A."
+            },
+            {
+              "phrase": "Il part en … de vérité.",
+              "reponses": [
+                "quête"
+              ],
+              "indice": "Recherche ; commence par Q."
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez deux phrases distinguant quête et idéal.",
+          "correction": "Le voyage constitue une quête de liberté. La liberté représente un idéal à atteindre.",
+          "criteres": [
+            "La quête désigne une recherche.",
+            "L'idéal désigne un objectif ou modèle."
+          ]
+        }
+      }
+    }
+  ]
+}
