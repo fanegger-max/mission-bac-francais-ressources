@@ -1,7 +1,7 @@
 {
   "version": 1,
   "lot": "10B",
-  "statut": "a-verifier",
+  "statut": "valide",
   "exercices": [
     {
       "id": "lex-memo-liberte-01",
@@ -17,63 +17,63 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "consigne": "Essayez de retrouver le sens du mot sans aide. Si nécessaire, révélez l'indice, puis comparez votre réponse à la définition. Indiquez si vous avez réussi seul, avec aide ou si le mot reste à revoir.",
           "items": [
             {
               "mot": "émancipation",
               "entree": "emancipation-01",
-              "indice": "é…",
+              "indice": "Indépendance",
               "correction_ref": {
                 "entree": "emancipation-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "s'affranchir",
               "entree": "s-affranchir-01",
-              "indice": "s…",
+              "indice": "Se libérer de…",
               "correction_ref": {
                 "entree": "s-affranchir-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "soumission",
               "entree": "soumission-01",
-              "indice": "s…",
+              "indice": "Obéissance à une autorité",
               "correction_ref": {
                 "entree": "soumission-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "carcan",
               "entree": "carcan-01",
-              "indice": "c…",
+              "indice": "Règles qui enferment",
               "correction_ref": {
                 "entree": "carcan-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             }
           ]
         },
         "intermediaire": {
-          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "consigne": "Retrouvez le mot du groupe étudié correspondant à la définition. Si nécessaire, consultez les premières lettres après une tentative. Un synonyme pertinent montre que le sens est compris, mais essayez ensuite de retrouver le mot précis du glossaire.",
           "items": [
             {
               "definition_ref": {
@@ -164,7 +164,7 @@
               "phrase": "Donnez un verbe de la famille d'émancipation.",
               "correction": "émanciper",
               "criteres": [
-                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+                "Le mot appartient à la même famille et respecte la nature grammaticale demandée."
               ]
             }
           ]
@@ -185,63 +185,63 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "consigne": "Essayez de retrouver le sens du mot sans aide. Si nécessaire, révélez l'indice, puis comparez votre réponse à la définition. Indiquez si vous avez réussi seul, avec aide ou si le mot reste à revoir.",
           "items": [
             {
               "mot": "mélancolie",
               "entree": "melancolie-01",
-              "indice": "m…",
+              "indice": "Tristesse rêveuse",
               "correction_ref": {
                 "entree": "melancolie-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "épanchement",
               "entree": "epanchement-01",
-              "indice": "é…",
+              "indice": "Expression des sentiments",
               "correction_ref": {
                 "entree": "epanchement-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "pudeur",
               "entree": "pudeur-01",
-              "indice": "p…",
+              "indice": "Retenue",
               "correction_ref": {
                 "entree": "pudeur-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "détresse",
               "entree": "detresse-01",
-              "indice": "d…",
+              "indice": "Grande difficulté",
               "correction_ref": {
                 "entree": "detresse-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             }
           ]
         },
         "intermediaire": {
-          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "consigne": "Retrouvez le mot du groupe étudié correspondant à la définition. Si nécessaire, consultez les premières lettres après une tentative. Un synonyme pertinent montre que le sens est compris, mais essayez ensuite de retrouver le mot précis du glossaire.",
           "items": [
             {
               "definition_ref": {
@@ -332,7 +332,7 @@
               "phrase": "Donnez l'adjectif de la famille de mélancolie.",
               "correction": "mélancolique",
               "criteres": [
-                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+                "Le mot appartient à la même famille et respecte la nature grammaticale demandée."
               ]
             }
           ]
@@ -353,63 +353,63 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "consigne": "Essayez de retrouver le sens du mot sans aide. Si nécessaire, révélez l'indice, puis comparez votre réponse à la définition. Indiquez si vous avez réussi seul, avec aide ou si le mot reste à revoir.",
           "items": [
             {
               "mot": "fatuité",
               "entree": "fatuite-01",
-              "indice": "f…",
+              "indice": "Estime excessive de soi",
               "correction_ref": {
                 "entree": "fatuite-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "mesquin",
               "entree": "mesquin-01",
-              "indice": "m…",
+              "indice": "Manque de générosité",
               "correction_ref": {
                 "entree": "mesquin-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "hypocrisie",
               "entree": "hypocrisie-01",
-              "indice": "h…",
+              "indice": "Apparence et sincérité",
               "correction_ref": {
                 "entree": "hypocrisie-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "dédain",
               "entree": "dedain-01",
-              "indice": "d…",
+              "indice": "Mépris",
               "correction_ref": {
                 "entree": "dedain-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             }
           ]
         },
         "intermediaire": {
-          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "consigne": "Retrouvez le mot du groupe étudié correspondant à la définition. Si nécessaire, consultez les premières lettres après une tentative. Un synonyme pertinent montre que le sens est compris, mais essayez ensuite de retrouver le mot précis du glossaire.",
           "items": [
             {
               "definition_ref": {
@@ -500,7 +500,7 @@
               "phrase": "Donnez un synonyme de dédain.",
               "correction": "mépris",
               "criteres": [
-                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+                "Un synonyme adapté au sens étudié est accepté."
               ]
             }
           ]
@@ -521,63 +521,63 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "consigne": "Essayez de retrouver le sens du mot sans aide. Si nécessaire, révélez l'indice, puis comparez votre réponse à la définition. Indiquez si vous avez réussi seul, avec aide ou si le mot reste à revoir.",
           "items": [
             {
               "mot": "innover",
               "entree": "innover-01",
-              "indice": "i…",
+              "indice": "Introduire du nouveau",
               "correction_ref": {
                 "entree": "innover-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "réinventer",
               "entree": "reinventer-01",
-              "indice": "r…",
+              "indice": "Transformer profondément",
               "correction_ref": {
                 "entree": "reinventer-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "renouveler",
               "entree": "renouveler-01",
-              "indice": "r…",
+              "indice": "Apporter du nouveau à l'existant",
               "correction_ref": {
                 "entree": "renouveler-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "détournement",
               "entree": "detournement-01",
-              "indice": "d…",
+              "indice": "Changer l'usage ou le sens",
               "correction_ref": {
                 "entree": "detournement-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             }
           ]
         },
         "intermediaire": {
-          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "consigne": "Retrouvez le mot du groupe étudié correspondant à la définition. Si nécessaire, consultez les premières lettres après une tentative. Un synonyme pertinent montre que le sens est compris, mais essayez ensuite de retrouver le mot précis du glossaire.",
           "items": [
             {
               "definition_ref": {
@@ -668,7 +668,7 @@
               "phrase": "Donnez le nom de la famille d'innover qui désigne l'introduction d'une nouveauté.",
               "correction": "innovation",
               "criteres": [
-                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+                "Le mot appartient à la même famille et respecte la nature grammaticale demandée."
               ]
             }
           ]
@@ -689,63 +689,63 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "consigne": "Essayez de retrouver le sens du mot sans aide. Si nécessaire, révélez l'indice, puis comparez votre réponse à la définition. Indiquez si vous avez réussi seul, avec aide ou si le mot reste à revoir.",
           "items": [
             {
               "mot": "récurrent",
               "entree": "recurrent-01",
-              "indice": "r…",
+              "indice": "Retour à plusieurs reprises",
               "correction_ref": {
                 "entree": "recurrent-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "transitoire",
               "entree": "transitoire-01",
-              "indice": "t…",
+              "indice": "Étape entre deux situations",
               "correction_ref": {
                 "entree": "transitoire-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "passager",
               "entree": "passager-01",
-              "indice": "p…",
+              "indice": "Courte durée",
               "correction_ref": {
                 "entree": "passager-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "intemporel",
               "entree": "intemporel-01",
-              "indice": "i…",
+              "indice": "Au-delà des époques",
               "correction_ref": {
                 "entree": "intemporel-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             }
           ]
         },
         "intermediaire": {
-          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "consigne": "Retrouvez le mot du groupe étudié correspondant à la définition. Si nécessaire, consultez les premières lettres après une tentative. Un synonyme pertinent montre que le sens est compris, mais essayez ensuite de retrouver le mot précis du glossaire.",
           "items": [
             {
               "definition_ref": {
@@ -836,7 +836,7 @@
               "phrase": "Donnez un adjectif synonyme de passager.",
               "correction": "éphémère",
               "criteres": [
-                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+                "Un synonyme adapté au sens étudié est accepté."
               ]
             }
           ]
@@ -857,63 +857,63 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "consigne": "Essayez de retrouver le sens du mot sans aide. Si nécessaire, révélez l'indice, puis comparez votre réponse à la définition. Indiquez si vous avez réussi seul, avec aide ou si le mot reste à revoir.",
           "items": [
             {
               "mot": "suggérer",
               "entree": "suggerer-01",
-              "indice": "s…",
+              "indice": "Sans dire directement",
               "correction_ref": {
                 "entree": "suggerer-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "accentuer",
               "entree": "accentuer-01",
-              "indice": "a…",
+              "indice": "Renforcer un effet",
               "correction_ref": {
                 "entree": "accentuer-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "souligner",
               "entree": "souligner-01",
-              "indice": "s…",
+              "indice": "Attirer l'attention",
               "correction_ref": {
                 "entree": "souligner-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "expliciter",
               "entree": "expliciter-01",
-              "indice": "e…",
+              "indice": "Rendre clair",
               "correction_ref": {
                 "entree": "expliciter-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             }
           ]
         },
         "intermediaire": {
-          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "consigne": "Retrouvez le mot du groupe étudié correspondant à la définition. Si nécessaire, consultez les premières lettres après une tentative. Un synonyme pertinent montre que le sens est compris, mais essayez ensuite de retrouver le mot précis du glossaire.",
           "items": [
             {
               "definition_ref": {
@@ -1004,7 +1004,7 @@
               "phrase": "Donnez un synonyme d'accentuer.",
               "correction": "renforcer",
               "criteres": [
-                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+                "Un synonyme adapté au sens étudié est accepté."
               ]
             }
           ]
@@ -1025,63 +1025,63 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "consigne": "Essayez de retrouver le sens du mot sans aide. Si nécessaire, révélez l'indice, puis comparez votre réponse à la définition. Indiquez si vous avez réussi seul, avec aide ou si le mot reste à revoir.",
           "items": [
             {
               "mot": "conformisme",
               "entree": "conformisme-01",
-              "indice": "c…",
+              "indice": "Respect des opinions dominantes",
               "correction_ref": {
                 "entree": "conformisme-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "anticonformiste",
               "entree": "anticonformiste-01",
-              "indice": "a…",
+              "indice": "Refus des conventions",
               "correction_ref": {
                 "entree": "anticonformiste-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "marginalisation",
               "entree": "marginalisation-01",
-              "indice": "m…",
+              "indice": "Mise à l'écart",
               "correction_ref": {
                 "entree": "marginalisation-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "ordre établi",
               "entree": "ordre-etabli-01",
-              "indice": "o…",
+              "indice": "Organisation sociale existante",
               "correction_ref": {
                 "entree": "ordre-etabli-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             }
           ]
         },
         "intermediaire": {
-          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "consigne": "Retrouvez le mot du groupe étudié correspondant à la définition. Si nécessaire, consultez les premières lettres après une tentative. Un synonyme pertinent montre que le sens est compris, mais essayez ensuite de retrouver le mot précis du glossaire.",
           "items": [
             {
               "definition_ref": {
@@ -1172,7 +1172,7 @@
               "phrase": "Donnez le nom désignant le processus de mise à l'écart, de la famille de marginaliser.",
               "correction": "marginalisation",
               "criteres": [
-                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+                "Le mot appartient à la même famille et respecte la nature grammaticale demandée."
               ]
             }
           ]
@@ -1193,63 +1193,63 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "consigne": "Essayez de retrouver le sens du mot sans aide. Si nécessaire, révélez l'indice, puis comparez votre réponse à la définition. Indiquez si vous avez réussi seul, avec aide ou si le mot reste à revoir.",
           "items": [
             {
               "mot": "idéal",
               "entree": "ideal-01",
-              "indice": "i…",
+              "indice": "Modèle à atteindre",
               "correction_ref": {
                 "entree": "ideal-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "chimère",
               "entree": "chimere-01",
-              "indice": "c…",
+              "indice": "Rêve irréalisable",
               "correction_ref": {
                 "entree": "chimere-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "utopie",
               "entree": "utopie-01",
-              "indice": "u…",
+              "indice": "Société idéale",
               "correction_ref": {
                 "entree": "utopie-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "aspiration",
               "entree": "aspiration-01",
-              "indice": "a…",
+              "indice": "Désir profond",
               "correction_ref": {
                 "entree": "aspiration-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             }
           ]
         },
         "intermediaire": {
-          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "consigne": "Retrouvez le mot du groupe étudié correspondant à la définition. Si nécessaire, consultez les premières lettres après une tentative. Un synonyme pertinent montre que le sens est compris, mais essayez ensuite de retrouver le mot précis du glossaire.",
           "items": [
             {
               "definition_ref": {
@@ -1340,7 +1340,7 @@
               "phrase": "Donnez l'adjectif de la famille de chimère.",
               "correction": "chimérique",
               "criteres": [
-                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+                "Le mot appartient à la même famille et respecte la nature grammaticale demandée."
               ]
             }
           ]
@@ -1361,63 +1361,63 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "consigne": "Essayez de retrouver le sens du mot sans aide. Si nécessaire, révélez l'indice, puis comparez votre réponse à la définition. Indiquez si vous avez réussi seul, avec aide ou si le mot reste à revoir.",
           "items": [
             {
               "mot": "trivial",
               "entree": "trivial-01",
-              "indice": "t…",
+              "indice": "Banalité ou vulgarité",
               "correction_ref": {
                 "entree": "trivial-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "prosaïque",
               "entree": "prosaique-01",
-              "indice": "p…",
+              "indice": "Réalités ordinaires",
               "correction_ref": {
                 "entree": "prosaique-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "grandiloquence",
               "entree": "grandiloquence-01",
-              "indice": "g…",
+              "indice": "Style excessivement pompeux",
               "correction_ref": {
                 "entree": "grandiloquence-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "solennité",
               "entree": "solennite-01",
-              "indice": "s…",
+              "indice": "Gravité cérémonieuse",
               "correction_ref": {
                 "entree": "solennite-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             }
           ]
         },
         "intermediaire": {
-          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "consigne": "Retrouvez le mot du groupe étudié correspondant à la définition. Si nécessaire, consultez les premières lettres après une tentative. Un synonyme pertinent montre que le sens est compris, mais essayez ensuite de retrouver le mot précis du glossaire.",
           "items": [
             {
               "definition_ref": {
@@ -1508,7 +1508,7 @@
               "phrase": "Donnez l'adjectif de la famille de grandiloquence.",
               "correction": "grandiloquent",
               "criteres": [
-                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+                "Le mot appartient à la même famille et respecte la nature grammaticale demandée."
               ]
             }
           ]
@@ -1529,63 +1529,63 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "consigne": "Essayez de retrouver le sens du mot sans aide. Si nécessaire, révélez l'indice, puis comparez votre réponse à la définition. Indiquez si vous avez réussi seul, avec aide ou si le mot reste à revoir.",
           "items": [
             {
               "mot": "subjectif",
               "entree": "subjectif-01",
-              "indice": "s…",
+              "indice": "Point de vue personnel",
               "correction_ref": {
                 "entree": "subjectif-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "objectivité",
               "entree": "objectivite-01",
-              "indice": "o…",
+              "indice": "Faits plutôt que préférences",
               "correction_ref": {
                 "entree": "objectivite-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "implicite",
               "entree": "implicite-01",
-              "indice": "i…",
+              "indice": "Sous-entendu",
               "correction_ref": {
                 "entree": "implicite-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             },
             {
               "mot": "paradoxal",
               "entree": "paradoxal-01",
-              "indice": "p…",
+              "indice": "Contradiction apparente",
               "correction_ref": {
                 "entree": "paradoxal-01",
                 "champ": "definition_simple"
               },
               "criteres": [
-                "Le sens essentiel est retrouvé."
+                "Le sens essentiel est retrouvé, même avec une formulation différente."
               ]
             }
           ]
         },
         "intermediaire": {
-          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "consigne": "Retrouvez le mot du groupe étudié correspondant à la définition. Si nécessaire, consultez les premières lettres après une tentative. Un synonyme pertinent montre que le sens est compris, mais essayez ensuite de retrouver le mot précis du glossaire.",
           "items": [
             {
               "definition_ref": {
@@ -1676,7 +1676,7 @@
               "phrase": "Donnez l'antonyme d'implicite.",
               "correction": "explicite",
               "criteres": [
-                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+                "L'antonyme attendu est explicite."
               ]
             }
           ]
