@@ -1,0 +1,595 @@
+[
+  {
+    "id": "lyrisme-impersonnel-01",
+    "mot": "lyrisme impersonnel",
+    "nature": "nom masculin",
+    "sens": "Expression indirecte ou décentrée de l'émotion",
+    "definition_simple": "Expression ou transmission d'une émotion sans la centrer sur les sentiments personnels du poète.",
+    "exemple_litteraire": "Un paysage désert, une lumière qui s'éteint, un silence pesant.",
+    "definition_approfondie": "Le paysage peut susciter la tristesse sans que le poète déclare ses propres sentiments.",
+    "indice": "Cherche comment l'émotion est transmise, et non seulement si le pronom je est présent.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "confusions": [
+      "Le lyrisme impersonnel n'est pas une absence d'émotion ; la présence du je ne suffit pas à l'exclure."
+    ]
+  },
+  {
+    "id": "hypallage-01",
+    "mot": "hypallage",
+    "nature": "nom féminin",
+    "sens": "Déplacement d'une caractéristique",
+    "definition_simple": "Figure qui attribue à un mot une caractéristique qui se rapporte logiquement à un autre élément de la phrase.",
+    "exemple_litteraire": "Le voyageur avance dans la nuit inquiète.",
+    "definition_approfondie": "L'inquiétude appartient logiquement au voyageur, mais l'adjectif qualifie la nuit.",
+    "indice": "À qui ou à quoi la caractéristique devrait-elle logiquement être attribuée ?",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "synesthesie-01",
+    "mot": "synesthésie",
+    "nature": "nom féminin",
+    "sens": "Association de perceptions sensorielles",
+    "definition_simple": "Association de sensations relevant de sens différents, par exemple la vue et l'ouïe.",
+    "exemple_litteraire": "Une voix veloutée.",
+    "definition_approfondie": "L'ouïe (voix) est associée au toucher (veloutée).",
+    "indice": "Repère deux domaines sensoriels associés.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "neologisme-01",
+    "mot": "néologisme",
+    "nature": "nom masculin",
+    "sens": "Création lexicale",
+    "definition_simple": "Mot nouveau ou sens nouveau donné à un mot existant.",
+    "exemple_litteraire": "Le personnage invente le mot « rêvitude » pour nommer son état de rêverie.",
+    "definition_approfondie": "Le mot est créé à partir d'éléments existants.",
+    "indice": "Repère un mot inventé ou un emploi dans un sens nouveau.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "parodie-01",
+    "mot": "parodie",
+    "nature": "nom féminin",
+    "sens": "Imitation transformée",
+    "definition_simple": "Imitation reconnaissable d'une œuvre, d'un genre ou d'un style, transformée notamment pour faire rire ou critiquer.",
+    "exemple_litteraire": "Un récit imite le style solennel d'une épopée pour raconter la préparation d'un sandwich.",
+    "definition_approfondie": "Le modèle épique est reconnaissable mais détourné.",
+    "indice": "Identifie le modèle imité et sa transformation.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "blason-01",
+    "mot": "blason",
+    "nature": "nom masculin",
+    "sens": "Genre poétique descriptif",
+    "definition_simple": "Genre poétique qui décrit une partie du corps, souvent pour en célébrer la beauté.",
+    "exemple_litteraire": "Un poème entier célèbre la beauté des yeux d'une personne.",
+    "definition_approfondie": "Le texte se concentre sur une partie du corps.",
+    "indice": "Observe si le poème décrit une partie du corps, pour la louer ou parfois la déprécier.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "satire-01",
+    "mot": "satire",
+    "nature": "nom féminin",
+    "sens": "Critique par le ridicule",
+    "definition_simple": "Critique des défauts d'une personne, d'un groupe ou d'une société, souvent par le ridicule.",
+    "exemple_litteraire": "Un récit présente des dirigeants plus soucieux de leurs vêtements que de leurs responsabilités.",
+    "definition_approfondie": "Le ridicule sert à critiquer leur comportement.",
+    "indice": "Identifie la cible et le défaut dénoncé.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "caricature-01",
+    "mot": "caricature",
+    "nature": "nom féminin",
+    "sens": "Exagération de traits",
+    "definition_simple": "Représentation qui exagère certains traits pour les rendre frappants ou ridicules.",
+    "exemple_litteraire": "Un personnage vaniteux est décrit comme passant ses journées devant un miroir gigantesque.",
+    "definition_approfondie": "L'exagération rend sa vanité ridicule.",
+    "indice": "Repère les traits volontairement amplifiés.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "hypocoristique-01",
+    "mot": "hypocoristique",
+    "nature": "nom masculin ou adjectif",
+    "sens": "Expression affectueuse",
+    "definition_simple": "Mot ou forme de mot exprimant la tendresse ou une familiarité affectueuse, parfois employé ironiquement.",
+    "exemple_litteraire": "Mon petit loup !",
+    "definition_approfondie": "Le surnom manifeste ici la tendresse.",
+    "indice": "Repère les diminutifs, surnoms ou mots affectueux ; vérifie si l'emploi est ironique.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "melioratif-01",
+    "mot": "mélioratif",
+    "nature": "adjectif",
+    "sens": "Jugement favorable",
+    "definition_simple": "Qui présente une personne ou une chose de manière favorable.",
+    "exemple_litteraire": "Un geste admirable.",
+    "definition_approfondie": "L'adjectif valorise le geste.",
+    "indice": "Le mot exprime-t-il une appréciation positive ?",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "antonymes": [
+      "péjoratif"
+    ]
+  },
+  {
+    "id": "pejoratif-01",
+    "mot": "péjoratif",
+    "nature": "adjectif",
+    "sens": "Jugement défavorable",
+    "definition_simple": "Qui présente une personne ou une chose de manière défavorable.",
+    "exemple_litteraire": "Un comportement méprisable.",
+    "definition_approfondie": "L'adjectif dévalorise le comportement.",
+    "indice": "Le mot exprime-t-il une appréciation négative ?",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "antonymes": [
+      "mélioratif"
+    ]
+  },
+  {
+    "id": "alliteration-01",
+    "mot": "allitération",
+    "nature": "nom féminin",
+    "sens": "Répétition consonantique",
+    "definition_simple": "Répétition d'un même son consonantique dans des mots proches.",
+    "exemple_litteraire": "Le serpent silencieux se glisse sous les feuilles.",
+    "definition_approfondie": "Le son consonantique [s] revient plusieurs fois.",
+    "indice": "Écoute les sons, pas seulement les lettres.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "anaphore-01",
+    "mot": "anaphore",
+    "nature": "nom féminin",
+    "sens": "Répétition initiale",
+    "definition_simple": "Répétition d'un mot ou d'un groupe de mots au début de plusieurs unités successives ou rapprochées.",
+    "exemple_litteraire": "Je veux partir. Je veux découvrir. Je veux comprendre.",
+    "definition_approfondie": "Le groupe « Je veux » ouvre chaque phrase.",
+    "indice": "Compare le début des unités successives.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "enjambement-01",
+    "mot": "enjambement",
+    "nature": "nom masculin",
+    "sens": "Continuité syntaxique entre vers",
+    "definition_simple": "Poursuite d'un groupe syntaxique d'un vers sur le vers suivant, sans pause syntaxique forte à la fin du premier.",
+    "exemple_litteraire": "Je contemple les arbres qui se penchent\nSur le chemin désert au milieu de la plaine.",
+    "definition_approfondie": "Le groupe verbal se poursuit au vers suivant sans rupture syntaxique forte.",
+    "indice": "Lis la phrase sans t'arrêter automatiquement à la fin du vers.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "rejet-01"
+    ]
+  },
+  {
+    "id": "rejet-01",
+    "mot": "rejet",
+    "nature": "nom masculin",
+    "sens": "Bref élément reporté au vers suivant",
+    "definition_simple": "Bref élément d'un groupe syntaxique placé au début du vers suivant, où il est mis en relief.",
+    "exemple_litteraire": "Le vent emporte au loin les feuilles du jardin\nFanées.",
+    "definition_approfondie": "L'adjectif bref placé au début du second vers est mis en relief.",
+    "indice": "Repère un élément bref lié syntaxiquement au vers précédent.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "enjambement-01"
+    ]
+  },
+  {
+    "id": "cesure-01",
+    "mot": "césure",
+    "nature": "nom féminin",
+    "sens": "Division métrique",
+    "definition_simple": "Séparation métrique qui partage certains vers en deux parties.",
+    "exemple_litteraire": "Je marche dans les bois // et j'écoute le vent.",
+    "definition_approfondie": "Cet alexandrin se partage en deux groupes de six syllabes métriques.",
+    "indice": "Compte les syllabes et repère la division métrique, qui ne se confond pas avec toute pause.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "confusions": [
+      "Une pause de lecture ne constitue pas nécessairement une césure."
+    ]
+  },
+  {
+    "id": "alexandrin-01",
+    "mot": "alexandrin",
+    "nature": "nom masculin",
+    "sens": "Vers de douze syllabes",
+    "definition_simple": "Vers de douze syllabes métriques.",
+    "exemple_litteraire": "Je marche dans les bois et j'écoute le vent.",
+    "definition_approfondie": "Le vers compte douze syllabes métriques.",
+    "indice": "Compte les syllabes en appliquant les règles du e caduc.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "octosyllabe-01",
+    "mot": "octosyllabe",
+    "nature": "nom masculin",
+    "sens": "Vers de huit syllabes",
+    "definition_simple": "Vers de huit syllabes métriques.",
+    "exemple_litteraire": "Le vent du soir traverse les champs.",
+    "definition_approfondie": "Le vers compte huit syllabes métriques.",
+    "indice": "Compte les syllabes métriques.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "tetrasyllabe-01",
+    "mot": "tétrasyllabe",
+    "nature": "nom masculin",
+    "sens": "Vers de quatre syllabes",
+    "definition_simple": "Vers de quatre syllabes métriques.",
+    "exemple_litteraire": "Le vent se tait.",
+    "definition_approfondie": "Le vers compte quatre syllabes métriques.",
+    "indice": "Compte les syllabes métriques.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "heterometrique-01",
+    "mot": "hétérométrique",
+    "nature": "adjectif",
+    "sens": "Diversité des mètres",
+    "definition_simple": "Se dit d'un poème qui associe des vers de longueurs métriques différentes.",
+    "exemple_litteraire": "Le vent du soir traverse les champs.\nLe vent se tait.",
+    "definition_approfondie": "Les deux vers comptent respectivement huit et quatre syllabes.",
+    "indice": "Compare le nombre de syllabes des vers.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "volta-01",
+    "mot": "volta",
+    "nature": "nom féminin",
+    "sens": "Tournant du sonnet",
+    "definition_simple": "Tournant dans le développement d'un sonnet, souvent situé entre les quatrains et les tercets.",
+    "exemple_litteraire": "Après huit vers décrivant un paysage paisible, les six derniers révèlent une menace.",
+    "definition_approfondie": "Le changement de perspective constitue un tournant.",
+    "indice": "Repère une inflexion du sens, souvent au passage des quatrains aux tercets.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "rimes-embrassees-01",
+    "mot": "rimes embrassées",
+    "nature": "locution nominale",
+    "sens": "Schéma ABBA",
+    "definition_simple": "Disposition des rimes selon le schéma ABBA.",
+    "exemple_litteraire": "soir / lumière / rivière / noir",
+    "definition_approfondie": "Les rimes A entourent les rimes B.",
+    "indice": "Attribue une lettre à chaque son final récurrent.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "rimes-croisees-01",
+    "mot": "rimes croisées",
+    "nature": "locution nominale",
+    "sens": "Schéma ABAB",
+    "definition_simple": "Disposition des rimes selon le schéma ABAB.",
+    "exemple_litteraire": "soir / lumière / noir / rivière",
+    "definition_approfondie": "Les rimes A et B alternent.",
+    "indice": "Attribue une lettre à chaque son final récurrent.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "quatrain-01",
+    "mot": "quatrain",
+    "nature": "nom masculin",
+    "sens": "Strophe de quatre vers",
+    "definition_simple": "Strophe de quatre vers.",
+    "exemple_litteraire": "Le ciel devient plus clair.\nLe vent traverse la plaine.\nUn oiseau fend les airs.\nLa nuit s'éloigne à peine.",
+    "definition_approfondie": "Cette strophe comporte quatre vers.",
+    "indice": "Compte les vers de la strophe.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "tercet-01",
+    "mot": "tercet",
+    "nature": "nom masculin",
+    "sens": "Strophe de trois vers",
+    "definition_simple": "Strophe de trois vers.",
+    "exemple_litteraire": "Le jour se lève.\nLes oiseaux chantent.\nLa ville s'éveille.",
+    "definition_approfondie": "Cette strophe comporte trois vers.",
+    "indice": "Compte les vers de la strophe.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "sonnet-01",
+    "mot": "sonnet",
+    "nature": "nom masculin",
+    "sens": "Forme poétique de quatorze vers",
+    "definition_simple": "Poème de quatorze vers, traditionnellement organisé en deux quatrains et deux tercets dans la poésie française.",
+    "exemple_litteraire": "Un poème organisé en strophes de 4, 4, 3 et 3 vers.",
+    "definition_approfondie": "Cette organisation correspond à la forme traditionnelle du sonnet français.",
+    "indice": "Compte les vers puis observe les strophes.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "quatrain-01",
+      "tercet-01",
+      "volta-01"
+    ]
+  },
+  {
+    "id": "oralite-01",
+    "mot": "oralité",
+    "nature": "nom féminin",
+    "sens": "Marques de la parole",
+    "definition_simple": "Présence dans un texte de caractéristiques propres à la parole.",
+    "exemple_litteraire": "Eh bien, tu viens ou quoi ?",
+    "definition_approfondie": "L'interjection et la tournure familière évoquent une parole spontanée.",
+    "indice": "Repère les marques de dialogue, interjections et tournures propres à la parole.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "interjection-01",
+    "mot": "interjection",
+    "nature": "nom féminin",
+    "sens": "Mot autonome exprimant une réaction",
+    "definition_simple": "Mot ou expression autonome qui manifeste notamment une émotion ou une réaction.",
+    "exemple_litteraire": "Ah ! Je comprends enfin.",
+    "definition_approfondie": "Ah manifeste une réaction.",
+    "indice": "Repère un mot autonome exprimant une réaction ou un appel.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "champ-lexical-01",
+    "mot": "champ lexical",
+    "nature": "locution nominale",
+    "sens": "Réseau de mots liés à un thème",
+    "definition_simple": "Ensemble de mots qui se rapportent à un même thème ou à une même idée dans un texte.",
+    "exemple_litteraire": "Vagues, écume, rivage, marée.",
+    "definition_approfondie": "Ces mots appartiennent au champ lexical de la mer.",
+    "indice": "Regroupe les mots selon leur thème commun.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "comparaison-01",
+    "mot": "comparaison",
+    "nature": "nom féminin",
+    "sens": "Rapprochement explicite",
+    "definition_simple": "Rapprochement de deux éléments à l'aide d'un outil de comparaison explicite.",
+    "exemple_litteraire": "Le lac brille comme un miroir.",
+    "definition_approfondie": "Le lac est rapproché du miroir par l'outil comme.",
+    "indice": "Identifie le comparé, le comparant et l'outil de comparaison.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
