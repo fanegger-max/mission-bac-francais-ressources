@@ -6,7 +6,7 @@
     "sens": "retenue sexuelle",
     "definition_simple": "Qui s'abstient de relations sexuelles ou, par extension, qui évoque la pudeur et la retenue dans ce domaine.",
     "exemple_courant": "Il choisit de mener une vie chaste.",
-    "exemple_litteraire": "La robe chaste suggère une apparence de modestie.",
+    "exemple_litteraire": "Dans « Le Châtiment de Tartufe », la robe noire est qualifiée de « chaste » : elle suggère une apparence de retenue.",
     "constructions": [
       "vie chaste"
     ],
@@ -22,7 +22,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "etroitesse-d-esprit-01",
@@ -35,9 +35,7 @@
     "constructions": [
       "faire preuve d'étroitesse d'esprit"
     ],
-    "synonymes": [
-      "intolérance"
-    ],
+    "synonymes": [],
     "famille": [],
     "categories": [
       "jugement-valeurs"
@@ -47,7 +45,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "L'intolérance implique le refus d'accepter certaines différences ; l'étroitesse d'esprit désigne surtout le manque d'ouverture."
+    ]
   },
   {
     "id": "obsession-01",
@@ -76,7 +77,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "prendre-parti-01",
@@ -102,7 +103,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Ne pas confondre prendre parti (choisir un camp) et prendre à partie (attaquer verbalement quelqu'un)."
+    ]
   },
   {
     "id": "jalonner-01",
@@ -129,7 +133,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "passager-01",
@@ -157,10 +161,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "transitoire-01",
       "sans-lendemain-01"
+    ],
+    "confusions": [
+      "Passager insiste sur la courte durée ; transitoire sur le passage vers une autre situation."
     ]
   },
   {
@@ -168,7 +175,7 @@
     "mot": "sans lendemain",
     "nature": "locution adjectivale",
     "sens": "absence de suite",
-    "definition_simple": "Qui ne se poursuit pas dans le temps.",
+    "definition_simple": "Qui n'a pas de suite, même si l'événement a été important.",
     "exemple_courant": "Ils vivent une aventure sans lendemain.",
     "exemple_litteraire": "Le récit évoque une rencontre amoureuse sans lendemain.",
     "constructions": [
@@ -184,15 +191,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "boheme-01",
     "mot": "bohème",
     "nature": "nom féminin",
     "sens": "mode de vie libre et précaire",
-    "definition_simple": "Mode de vie libre et souvent précaire, en marge des habitudes sociales dominantes.",
-    "exemple_courant": "Elle choisit une vie de bohème, sans logement stable.",
+    "definition_simple": "Mode de vie libre, souvent associé aux artistes, qui s'écarte des habitudes sociales et peut manquer de ressources matérielles.",
+    "exemple_courant": "Ces jeunes artistes mènent une vie de bohème, vivant de petits travaux et de voyages.",
     "exemple_litteraire": "Rimbaud associe la bohème à la liberté du poète.",
     "constructions": [
       "vie de bohème"
@@ -207,14 +214,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "puiser-01",
     "mot": "puiser",
     "nature": "verbe",
     "sens": "source d'inspiration",
-    "definition_simple": "Trouver dans quelque chose une ressource ou une source d'inspiration.",
+    "definition_simple": "Au sens figuré, tirer des idées, de la force ou de l'inspiration de quelque chose.",
     "exemple_courant": "Elle puise ses idées dans ses voyages.",
     "exemple_litteraire": "Le poète puise son inspiration dans la nature.",
     "constructions": [
@@ -224,7 +231,9 @@
     "synonymes": [
       "tirer de"
     ],
-    "famille": [],
+    "famille": [
+      "puits"
+    ],
     "categories": [
       "verbes-analyse"
     ],
@@ -233,7 +242,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "concept-01",
@@ -260,7 +269,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "systeme-de-valeurs-01",
@@ -283,14 +292,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "en-proie-a-01",
     "mot": "en proie à",
     "nature": "locution prépositive",
     "sens": "sentiment difficile à maîtriser",
-    "definition_simple": "Soumis à un sentiment pénible ou à une force difficile à maîtriser.",
+    "definition_simple": "Sous l'effet d'un sentiment pénible ou d'une force que l'on maîtrise difficilement.",
     "exemple_courant": "Il est en proie au doute avant son examen.",
     "exemple_litteraire": "Le personnage est en proie à la mélancolie.",
     "constructions": [
@@ -306,7 +315,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "melancolie-01",
       "detresse-01"
@@ -317,7 +326,7 @@
     "mot": "refuge",
     "nature": "nom masculin",
     "sens": "protection ou réconfort",
-    "definition_simple": "Lieu ou activité dans lesquels on trouve une protection ou un réconfort.",
+    "definition_simple": "Lieu où l'on se met à l'abri ; au sens figuré, ce qui apporte protection ou réconfort.",
     "exemple_courant": "La lecture devient pour elle un refuge.",
     "exemple_litteraire": "La nature offre un refuge au poète.",
     "constructions": [
@@ -331,21 +340,22 @@
       "se réfugier"
     ],
     "categories": [
-      "general-abstrait"
+      "general-abstrait",
+      "vocabulaire-concret"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "esthetique-01",
     "mot": "esthétique",
     "nature": "adjectif",
     "sens": "beauté et formes artistiques",
-    "definition_simple": "Qui concerne la beauté, les formes ou la manière dont une chose est perçue sur le plan artistique.",
+    "definition_simple": "Qui concerne la beauté ou les choix de formes et de style dans une création.",
     "exemple_courant": "Le choix des couleurs répond à une recherche esthétique.",
     "exemple_litteraire": "Le poète remet en question les conventions esthétiques.",
     "constructions": [
@@ -362,7 +372,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "vitalite-01",
@@ -391,22 +401,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "deploiement-01",
     "mot": "déploiement",
     "nature": "nom masculin",
     "sens": "manifestation dans toute son ampleur",
-    "definition_simple": "Action de se développer ou de se manifester dans toute son ampleur.",
+    "definition_simple": "Action de développer ou de manifester pleinement quelque chose.",
     "exemple_courant": "Le déploiement de ses talents impressionne le public.",
     "exemple_litteraire": "Le poème donne à voir le déploiement des forces naturelles.",
     "constructions": [
       "déploiement de"
     ],
-    "synonymes": [
-      "développement"
-    ],
+    "synonymes": [],
     "famille": [
       "déployer"
     ],
@@ -418,7 +426,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "meurtrir-01",
@@ -445,22 +453,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "bienveillant-01",
     "mot": "bienveillant",
     "nature": "adjectif",
     "sens": "attitude favorable et attentive",
-    "definition_simple": "Qui manifeste de la compréhension et une disposition favorable envers autrui.",
+    "definition_simple": "Qui cherche le bien des autres et les considère avec compréhension.",
     "exemple_courant": "Son professeur porte sur elle un regard bienveillant.",
     "exemple_litteraire": "Le narrateur adopte un regard bienveillant sur le personnage.",
     "constructions": [
       "être bienveillant envers"
     ],
-    "synonymes": [
-      "attentionné"
-    ],
+    "synonymes": [],
     "famille": [
       "bienveillance"
     ],
@@ -472,21 +478,21 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "recurrent-01",
     "mot": "récurrent",
     "nature": "adjectif",
     "sens": "retour régulier",
-    "definition_simple": "Qui revient régulièrement.",
+    "definition_simple": "Qui revient à plusieurs reprises.",
     "exemple_courant": "Ce problème est récurrent.",
     "exemple_litteraire": "La liberté est un thème récurrent du recueil.",
     "constructions": [
       "thème récurrent"
     ],
     "synonymes": [
-      "qui revient régulièrement"
+      "répété"
     ],
     "famille": [
       "récurrence"
@@ -499,7 +505,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Récurrent ne signifie pas omniprésent : un élément peut revenir plusieurs fois sans être présent partout."
+    ]
   },
   {
     "id": "soumission-01",
@@ -513,7 +522,7 @@
       "soumission à"
     ],
     "synonymes": [
-      "assujettissement"
+      "obéissance (selon le contexte)"
     ],
     "famille": [
       "soumettre",
@@ -527,13 +536,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
-    "antonymes": [
-      "émancipation"
-    ],
+    "statut": "valide",
+    "antonymes": [],
     "entrees_associees": [
       "emancipation-01",
       "contrainte-01"
+    ],
+    "confusions": [
+      "L'émancipation est le processus qui permet de sortir d'une situation de soumission."
     ]
   },
   {
@@ -541,8 +551,8 @@
     "mot": "sensualité",
     "nature": "nom féminin",
     "sens": "plaisirs et sensations corporelles",
-    "definition_simple": "Importance accordée aux plaisirs et aux sensations du corps.",
-    "exemple_courant": "Elle apprécie la sensualité d'un parfum.",
+    "definition_simple": "Sensibilité aux plaisirs procurés par les sens et le corps.",
+    "exemple_courant": "La douceur du tissu et le parfum des fleurs donnent à cette scène une certaine sensualité.",
     "exemple_litteraire": "Le poème exprime la sensualité du contact avec la nature.",
     "constructions": [
       "sensualité de"
@@ -560,7 +570,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "charnel-01",
       "perception-01"
@@ -578,7 +588,7 @@
       "désir charnel"
     ],
     "synonymes": [
-      "corporel (selon le contexte)"
+      "corporel"
     ],
     "famille": [
       "chair"
@@ -591,7 +601,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Charnel évoque souvent le désir physique, tandis que corporel peut simplement concerner le corps."
+    ]
   },
   {
     "id": "primer-sur-01",
@@ -616,7 +629,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "universel-01",
@@ -644,7 +657,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "codifie-01",
@@ -657,9 +670,7 @@
     "constructions": [
       "forme codifiée"
     ],
-    "synonymes": [
-      "réglé"
-    ],
+    "synonymes": [],
     "famille": [
       "codifier",
       "codification",
@@ -673,7 +684,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "decalage-01",
@@ -700,14 +711,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "erudit-01",
     "mot": "érudit",
     "nature": "adjectif",
     "sens": "connaissances approfondies",
-    "definition_simple": "Qui possède des connaissances nombreuses et approfondies.",
+    "definition_simple": "Qui possède des connaissances nombreuses et approfondies, notamment acquises par l'étude.",
     "exemple_courant": "Cette guide érudite connaît l'histoire de la ville.",
     "exemple_litteraire": "Le poète érudit multiplie les références littéraires.",
     "constructions": [
@@ -727,7 +738,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "mettre-a-distance-01",
@@ -752,7 +763,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "conformisme-01",
       "convention-01"
@@ -781,7 +792,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "intemporel-01",
@@ -804,6 +815,12 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Intemporel concerne les époques ; universel concerne l'ensemble des êtres humains."
+    ],
+    "entrees_associees": [
+      "universel-01"
+    ]
   }
 ]
