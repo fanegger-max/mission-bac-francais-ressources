@@ -11,21 +11,22 @@
       "attitude anticonformiste"
     ],
     "synonymes": [
-      "non conformiste"
+      "non-conformiste"
     ],
     "famille": [
       "conformisme",
       "conformiste"
     ],
     "categories": [
-      "general-abstrait"
+      "relations-humaines",
+      "jugement-valeurs"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "conformisme-01",
       "convention-01"
@@ -56,14 +57,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "trivial-01",
     "mot": "trivial",
     "nature": "adjectif",
     "sens": "Caractère ordinaire ou grossier",
-    "definition_simple": "Qui relève de réalités ordinaires, peu nobles, ou d'un langage parfois grossier.",
+    "definition_simple": "Qui est très ordinaire, sans noblesse, ou qui manque de délicatesse jusqu'à être grossier.",
     "exemple_courant": "Il évite les plaisanteries triviales en réunion.",
     "exemple_litteraire": "Le poète introduit des réalités triviales dans le sonnet.",
     "constructions": [
@@ -81,7 +82,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "passer-au-crible-01",
@@ -89,7 +90,7 @@
     "nature": "locution verbale",
     "sens": "Examen minutieux",
     "definition_simple": "Examiner quelque chose très attentivement et en détail.",
-    "exemple_courant": "Le mécanicien passe le véhicule au crible.",
+    "exemple_courant": "Le journaliste passe les comptes de l'association au crible.",
     "exemple_litteraire": "Le satiriste passe les habitudes sociales au crible.",
     "constructions": [
       "passer quelque chose au crible"
@@ -106,14 +107,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "melancolie-01",
     "mot": "mélancolie",
     "nature": "nom féminin",
     "sens": "Tristesse durable",
-    "definition_simple": "Tristesse profonde et souvent durable, parfois sans cause précise.",
+    "definition_simple": "Tristesse rêveuse, parfois durable et sans cause précise.",
     "exemple_courant": "La fin des vacances lui laisse une certaine mélancolie.",
     "exemple_litteraire": "Le paysage traduit la mélancolie du personnage.",
     "constructions": [
@@ -133,7 +134,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "idealiser-01",
@@ -161,7 +162,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "solennite-01",
@@ -174,9 +175,7 @@
     "constructions": [
       "avec solennité"
     ],
-    "synonymes": [
-      "gravité"
-    ],
+    "synonymes": [],
     "famille": [
       "solennel",
       "solennellement"
@@ -189,22 +188,23 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "La gravité désigne le sérieux ; la solennité y ajoute souvent un caractère cérémonieux."
+    ]
   },
   {
     "id": "grandiloquence-01",
     "mot": "grandiloquence",
     "nature": "nom féminin",
     "sens": "Expression excessivement emphatique",
-    "definition_simple": "Manière de s'exprimer avec des mots et des effets exagérément impressionnants.",
-    "exemple_courant": "Il annonce une nouvelle banale avec grandiloquence.",
+    "definition_simple": "Manière de parler ou d'écrire avec un style exagérément pompeux, pour impressionner.",
+    "exemple_courant": "Il annonce son goûter comme un événement historique : cette grandiloquence fait rire ses amis.",
     "exemple_litteraire": "La parodie ridiculise la grandiloquence du discours.",
     "constructions": [
       "avec grandiloquence"
     ],
-    "synonymes": [
-      "emphase excessive"
-    ],
+    "synonymes": [],
     "famille": [
       "grandiloquent"
     ],
@@ -216,7 +216,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "epanchement-01",
@@ -241,14 +241,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "prosaique-01",
     "mot": "prosaïque",
     "nature": "adjectif",
     "sens": "Réalités ordinaires et matérielles",
-    "definition_simple": "Qui concerne les aspects ordinaires et matériels de la vie, sans idéalisation.",
+    "definition_simple": "Qui relève des réalités ordinaires de la vie, sans poésie ni idéal.",
     "exemple_courant": "Après ses rêves de voyage, il revient aux soucis prosaïques du quotidien.",
     "exemple_litteraire": "Le sonnet évoque une réalité prosaïque : un repas.",
     "constructions": [
@@ -257,7 +257,9 @@
     "synonymes": [
       "terre à terre"
     ],
-    "famille": [],
+    "famille": [
+      "prose"
+    ],
     "categories": [
       "jugement-valeurs"
     ],
@@ -266,14 +268,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Prosaïque ne signifie pas simplement écrit en prose."
+    ]
   },
   {
     "id": "fugue-01",
     "mot": "fugue",
     "nature": "nom féminin",
     "sens": "Départ du domicile sans autorisation",
-    "definition_simple": "Départ d'une personne qui quitte son domicile sans autorisation.",
+    "definition_simple": "Départ volontaire et non autorisé du domicile ou du lieu où l'on est placé, généralement pour échapper à une situation.",
     "exemple_courant": "La famille s'inquiète après la fugue de l'adolescent.",
     "exemple_litteraire": "Les fugues éclairent le désir de liberté du jeune poète.",
     "constructions": [
@@ -292,7 +297,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "rhetorique-01",
@@ -306,7 +311,9 @@
       "art de la rhétorique"
     ],
     "synonymes": [],
-    "famille": [],
+    "famille": [
+      "rhétoricien"
+    ],
     "categories": [
       "notions-litteraires"
     ],
@@ -315,7 +322,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "expliciter-01",
@@ -344,7 +351,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "railler-01",
@@ -372,7 +379,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "ordre-etabli-01",
@@ -395,14 +402,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "nationalisme-01",
     "mot": "nationalisme",
     "nature": "nom masculin",
     "sens": "Idéologie centrée sur la nation",
-    "definition_simple": "Idéologie qui place les intérêts et l'identité de la nation au premier plan.",
+    "definition_simple": "Doctrine politique qui affirme la primauté de la nation et de ses intérêts.",
     "exemple_courant": "Le débat porte sur la montée du nationalisme.",
     "exemple_litteraire": "Le texte critique les discours nationalistes.",
     "constructions": [
@@ -421,7 +428,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Le patriotisme désigne l'attachement à son pays ; il n'implique pas nécessairement le nationalisme."
+    ]
   },
   {
     "id": "subjectif-01",
@@ -449,7 +459,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "antonymes": [
       "objectif"
     ],
@@ -468,9 +478,7 @@
     "constructions": [
       "faire preuve d'objectivité"
     ],
-    "synonymes": [
-      "impartialité"
-    ],
+    "synonymes": [],
     "famille": [
       "objectif",
       "objectivement"
@@ -483,12 +491,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "antonymes": [
       "subjectivité"
     ],
     "entrees_associees": [
       "subjectif-01"
+    ],
+    "confusions": [
+      "L'impartialité consiste à ne favoriser aucun camp ; l'objectivité consiste à s'appuyer sur les faits plutôt que sur ses préférences."
     ]
   },
   {
@@ -517,14 +528,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "restituer-01",
     "mot": "restituer",
     "nature": "verbe",
     "sens": "Représentation d'une expérience",
-    "definition_simple": "Faire retrouver ou rendre perceptible quelque chose par sa représentation.",
+    "definition_simple": "Rendre perceptible une réalité, une sensation ou une expérience en la représentant aussi fidèlement que possible.",
     "exemple_courant": "La photographie restitue les couleurs du paysage.",
     "exemple_litteraire": "Le poème restitue les sensations du promeneur.",
     "constructions": [
@@ -544,7 +555,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "une-fin-en-soi-01",
@@ -567,7 +578,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "amorcer-01",
@@ -595,7 +606,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "armistice-01",
@@ -618,7 +629,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Un armistice arrête les combats ; un traité de paix met officiellement fin à la guerre."
+    ]
   },
   {
     "id": "assieger-01",
@@ -632,7 +646,7 @@
       "assiéger une ville"
     ],
     "synonymes": [
-      "mettre le siège devant"
+      "faire le siège de"
     ],
     "famille": [
       "siège"
@@ -645,7 +659,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "patriotique-01",
@@ -672,7 +686,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "autoritaire-01",
@@ -698,7 +712,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "rapport-de-force-01",
@@ -721,22 +735,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "detresse-01",
     "mot": "détresse",
     "nature": "nom féminin",
     "sens": "Grande souffrance",
-    "definition_simple": "État de grande souffrance ou de profond désarroi.",
+    "definition_simple": "État de grande souffrance physique ou morale, ou de grande difficulté.",
     "exemple_courant": "Son ami remarque sa détresse et lui propose de l'aide.",
     "exemple_litteraire": "Le poème évoque la détresse des mères.",
     "constructions": [
       "être en détresse"
     ],
-    "synonymes": [
-      "désarroi"
-    ],
+    "synonymes": [],
     "famille": [],
     "categories": [
       "emotions-sentiments"
@@ -746,7 +758,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "indifference-01",
@@ -774,14 +786,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "agissement-01",
     "mot": "agissement",
     "nature": "nom masculin",
     "sens": "Comportement jugé négativement",
-    "definition_simple": "Action ou comportement, souvent considéré comme condamnable.",
+    "definition_simple": "Acte ou comportement que l'on juge généralement mauvais ou condamnable.",
     "exemple_courant": "Ses agissements inquiètent ses proches.",
     "exemple_litteraire": "Le récit dévoile les agissements du personnage hypocrite.",
     "constructions": [
@@ -802,6 +814,6 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   }
 ]
