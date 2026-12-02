@@ -37,7 +37,12 @@
               "reponses": [
                 "Elle acquiert davantage d'indépendance."
               ],
-              "correction": "Elle acquiert davantage d'indépendance."
+              "correction": "Elle acquiert davantage d'indépendance.",
+              "feedback_choix": {
+                "Elle acquiert davantage d'indépendance.": "L'émancipation concerne la liberté et l'autonomie.",
+                "Elle obtient davantage de reconnaissance.": "La reconnaissance concerne l'estime accordée par autrui, pas l'autonomie.",
+                "Elle assume davantage de responsabilités.": "Les responsabilités peuvent augmenter avec l'autonomie, mais elles ne définissent pas l'émancipation."
+              }
             },
             {
               "mot": "contrainte",
@@ -50,7 +55,12 @@
               "reponses": [
                 "Ils limitent sa liberté d'organisation."
               ],
-              "correction": "Ils limitent sa liberté d'organisation."
+              "correction": "Ils limitent sa liberté d'organisation.",
+              "feedback_choix": {
+                "Ils fixent un objectif à atteindre.": "Un objectif est un résultat à atteindre ; une contrainte limite les possibilités.",
+                "Ils constituent une habitude personnelle.": "Une habitude personnelle n'est pas nécessairement imposée.",
+                "Ils limitent sa liberté d'organisation.": "Les horaires imposés restreignent la liberté de choisir son organisation."
+              }
             },
             {
               "mot": "conformisme",
@@ -63,7 +73,12 @@
               "reponses": [
                 "Il se conforme aux opinions dominantes sans les remettre en question."
               ],
-              "correction": "Il se conforme aux opinions dominantes sans les remettre en question."
+              "correction": "Il se conforme aux opinions dominantes sans les remettre en question.",
+              "feedback_choix": {
+                "Il cherche à convaincre le groupe de son opinion.": "Convaincre le groupe suppose de défendre son propre avis.",
+                "Il se conforme aux opinions dominantes sans les remettre en question.": "Le conformisme consiste à adopter les opinions dominantes sans les remettre en question.",
+                "Il partage une opinion après l'avoir examinée.": "Un avis examiné personnellement ne relève pas nécessairement du conformisme."
+              }
             }
           ]
         },
@@ -170,7 +185,12 @@
               "reponses": [
                 "Une tristesse rêveuse."
               ],
-              "correction": "Une tristesse rêveuse."
+              "correction": "Une tristesse rêveuse.",
+              "feedback_choix": {
+                "Une tristesse rêveuse.": "La mélancolie est une tristesse souvent rêveuse, ici liée aux souvenirs.",
+                "Un regret accompagné de culpabilité.": "La culpabilité suppose de se reprocher une faute ; ce n'est pas le sens de mélancolie.",
+                "Une inquiétude face à l'avenir.": "L'inquiétude concerne une menace ou une incertitude, non cette tristesse liée aux souvenirs."
+              }
             },
             {
               "mot": "détresse",
@@ -183,7 +203,12 @@
               "reponses": [
                 "Il traverse une situation de grande difficulté."
               ],
-              "correction": "Il traverse une situation de grande difficulté."
+              "correction": "Il traverse une situation de grande difficulté.",
+              "feedback_choix": {
+                "Il éprouve une déception passagère.": "Une déception passagère est moins forte que la détresse.",
+                "Il rencontre un obstacle facile à surmonter.": "La détresse implique une difficulté grave, non un obstacle facile.",
+                "Il traverse une situation de grande difficulté.": "La perte du logement place ici la personne dans une situation particulièrement difficile."
+              }
             },
             {
               "mot": "insouciance",
@@ -196,7 +221,12 @@
               "reponses": [
                 "Elle profite du moment sans se préoccuper des soucis."
               ],
-              "correction": "Elle profite du moment sans se préoccuper des soucis."
+              "correction": "Elle profite du moment sans se préoccuper des soucis.",
+              "feedback_choix": {
+                "Elle éprouve un soulagement après une épreuve.": "Le soulagement suppose la disparition d'une inquiétude préalable.",
+                "Elle profite du moment sans se préoccuper des soucis.": "L'insouciance consiste à profiter du moment sans se préoccuper des soucis.",
+                "Elle organise ses journées avec prudence.": "La prudence implique d'anticiper les risques, contrairement à l'insouciance."
+              }
             }
           ]
         },
@@ -303,7 +333,12 @@
               "reponses": [
                 "Il affiche une attitude bienveillante qu'il ne respecte pas réellement."
               ],
-              "correction": "Il affiche une attitude bienveillante qu'il ne respecte pas réellement."
+              "correction": "Il affiche une attitude bienveillante qu'il ne respecte pas réellement.",
+              "feedback_choix": {
+                "Il affiche une attitude bienveillante qu'il ne respecte pas réellement.": "L'hypocrisie réside dans l'écart entre la bienveillance affichée et le comportement réel.",
+                "Il change sincèrement d'opinion.": "Un changement sincère d'opinion ne constitue pas une hypocrisie.",
+                "Il exprime maladroitement un désaccord.": "La maladresse n'implique pas de dissimuler ses véritables intentions."
+              }
             },
             {
               "mot": "fatuité",
@@ -316,7 +351,12 @@
               "reponses": [
                 "Il a une opinion excessivement élevée de lui-même."
               ],
-              "correction": "Il a une opinion excessivement élevée de lui-même."
+              "correction": "Il a une opinion excessivement élevée de lui-même.",
+              "feedback_choix": {
+                "Il exprime une satisfaction justifiée par ses efforts.": "Une satisfaction justifiée n'est pas nécessairement excessive.",
+                "Il cherche à rassurer les autres sur ses capacités.": "Rassurer autrui n'est pas se vanter.",
+                "Il a une opinion excessivement élevée de lui-même.": "La fatuité désigne une satisfaction excessive de soi."
+              }
             },
             {
               "mot": "dédain",
@@ -329,7 +369,12 @@
               "reponses": [
                 "Elle la considère avec mépris."
               ],
-              "correction": "Elle la considère avec mépris."
+              "correction": "Elle la considère avec mépris.",
+              "feedback_choix": {
+                "Elle manifeste de l'indifférence sans jugement de valeur.": "Le dédain comporte un jugement méprisant, contrairement à la simple indifférence.",
+                "Elle la considère avec mépris.": "Le dédain exprime le mépris envers ce que l'on juge inférieur.",
+                "Elle exprime des réserves argumentées.": "Des réserves argumentées peuvent être exprimées sans mépris."
+              }
             }
           ]
         },
@@ -436,7 +481,12 @@
               "reponses": [
                 "Il s'agit d'une étape provisoire avant une autre situation."
               ],
-              "correction": "Il s'agit d'une étape provisoire avant une autre situation."
+              "correction": "Il s'agit d'une étape provisoire avant une autre situation.",
+              "feedback_choix": {
+                "Il s'agit d'une étape provisoire avant une autre situation.": "Transitoire désigne une étape provisoire entre deux situations.",
+                "Il s'agit d'une situation qui revient régulièrement.": "Ce qui revient régulièrement est récurrent.",
+                "Il s'agit d'une solution durable.": "Une solution durable n'est pas transitoire."
+              }
             },
             {
               "mot": "récurrent",
@@ -449,7 +499,12 @@
               "reponses": [
                 "Il revient à plusieurs reprises."
               ],
-              "correction": "Il revient à plusieurs reprises."
+              "correction": "Il revient à plusieurs reprises.",
+              "feedback_choix": {
+                "Il se prolonge sans interruption.": "Ce qui dure sans interruption est continu, pas nécessairement récurrent.",
+                "Il survient de manière exceptionnelle.": "Un événement exceptionnel ne revient pas régulièrement.",
+                "Il revient à plusieurs reprises.": "Récurrent signifie qui revient à plusieurs reprises."
+              }
             },
             {
               "mot": "intemporel",
@@ -462,7 +517,12 @@
               "reponses": [
                 "Il semble dépasser les limites d'une époque."
               ],
-              "correction": "Il semble dépasser les limites d'une époque."
+              "correction": "Il semble dépasser les limites d'une époque.",
+              "feedback_choix": {
+                "Il a été transmis sans aucune modification.": "La transmission sans modification ne définit pas le caractère intemporel.",
+                "Il semble dépasser les limites d'une époque.": "Intemporel signifie qui semble dépasser les limites d'une époque.",
+                "Il raconte précisément les événements d'une époque.": "Un récit précisément situé dans une époque n'est pas pour cette seule raison intemporel."
+              }
             }
           ]
         },
@@ -569,7 +629,12 @@
               "reponses": [
                 "Ils sont progressivement mis à l'écart."
               ],
-              "correction": "Ils sont progressivement mis à l'écart."
+              "correction": "Ils sont progressivement mis à l'écart.",
+              "feedback_choix": {
+                "Ils sont progressivement mis à l'écart.": "La marginalisation désigne la mise à l'écart d'un groupe.",
+                "Ils choisissent librement une activité individuelle.": "Choisir librement une activité individuelle ne signifie pas être exclu.",
+                "Ils changent de groupe sans être exclus.": "Changer de groupe sans exclusion ne constitue pas une marginalisation."
+              }
             },
             {
               "mot": "autoritaire",
@@ -582,7 +647,12 @@
               "reponses": [
                 "Il impose ses décisions sans accepter la discussion."
               ],
-              "correction": "Il impose ses décisions sans accepter la discussion."
+              "correction": "Il impose ses décisions sans accepter la discussion.",
+              "feedback_choix": {
+                "Il exerce ses responsabilités en consultant son équipe.": "Consulter son équipe ne correspond pas au refus de discussion décrit ici.",
+                "Il applique des règles établies collectivement.": "Appliquer des règles collectives ne suffit pas à caractériser une attitude autoritaire.",
+                "Il impose ses décisions sans accepter la discussion.": "Autoritaire signifie ici imposer ses décisions sans accepter la discussion."
+              }
             },
             {
               "mot": "rapport de force",
@@ -595,7 +665,12 @@
               "reponses": [
                 "L'équilibre des pouvoirs entre les groupes évolue."
               ],
-              "correction": "L'équilibre des pouvoirs entre les groupes évolue."
+              "correction": "L'équilibre des pouvoirs entre les groupes évolue.",
+              "feedback_choix": {
+                "Le nombre de personnes présentes augmente.": "Le nombre de personnes peut influencer le rapport de force mais ne le définit pas.",
+                "L'équilibre des pouvoirs entre les groupes évolue.": "Le rapport de force désigne l'équilibre des pouvoirs entre les groupes.",
+                "Les groupes parviennent nécessairement à un accord.": "Un changement du rapport de force ne garantit pas un accord."
+              }
             }
           ]
         },
@@ -702,7 +777,12 @@
               "reponses": [
                 "Il dépend de son point de vue personnel."
               ],
-              "correction": "Il dépend de son point de vue personnel."
+              "correction": "Il dépend de son point de vue personnel.",
+              "feedback_choix": {
+                "Il dépend de son point de vue personnel.": "Subjectif signifie lié au point de vue personnel.",
+                "Il repose sur des faits vérifiables indépendamment de son avis.": "Des faits vérifiables indépendamment du point de vue relèvent de l'objectivité.",
+                "Il exprime nécessairement une opinion fausse.": "Un jugement subjectif n'est pas nécessairement faux."
+              }
             },
             {
               "mot": "intuition",
@@ -715,7 +795,12 @@
               "reponses": [
                 "Elle comprend sans raisonnement détaillé."
               ],
-              "correction": "Elle comprend sans raisonnement détaillé."
+              "correction": "Elle comprend sans raisonnement détaillé.",
+              "feedback_choix": {
+                "Elle applique une méthode de calcul connue.": "Appliquer une méthode connue relève d'un raisonnement méthodique.",
+                "Elle retrouve une réponse mémorisée.": "Retrouver une réponse mémorisée relève du rappel.",
+                "Elle comprend sans raisonnement détaillé.": "L'intuition permet de saisir quelque chose sans raisonnement détaillé."
+              }
             },
             {
               "mot": "idéaliser",
@@ -728,7 +813,12 @@
               "reponses": [
                 "Il présente son enfance comme meilleure qu'elle ne l'était."
               ],
-              "correction": "Il présente son enfance comme meilleure qu'elle ne l'était."
+              "correction": "Il présente son enfance comme meilleure qu'elle ne l'était.",
+              "feedback_choix": {
+                "Il cherche à comprendre les difficultés de son enfance.": "Comprendre les difficultés n'implique pas d'embellir le passé.",
+                "Il présente son enfance comme meilleure qu'elle ne l'était.": "Idéaliser consiste à présenter quelque chose sous un jour excessivement favorable.",
+                "Il se souvient de son enfance avec précision.": "La précision des souvenirs ne définit pas l'idéalisation."
+              }
             }
           ]
         },
@@ -835,7 +925,12 @@
               "reponses": [
                 "Elle marque le début de la réforme."
               ],
-              "correction": "Elle marque le début de la réforme."
+              "correction": "Elle marque le début de la réforme.",
+              "feedback_choix": {
+                "Elle marque le début de la réforme.": "Amorcer signifie commencer ou engager un processus.",
+                "Elle prépare une réforme sans la commencer.": "Préparer sans commencer ne correspond pas exactement à amorcer.",
+                "Elle accélère une réforme déjà bien engagée.": "Accélérer un processus déjà engagé n'est pas l'amorcer."
+              }
             },
             {
               "mot": "prémices",
@@ -848,7 +943,12 @@
               "reponses": [
                 "Elles en constituent les premiers signes."
               ],
-              "correction": "Elles en constituent les premiers signes."
+              "correction": "Elles en constituent les premiers signes.",
+              "feedback_choix": {
+                "Elles en constituent les objectifs.": "Les objectifs sont les résultats visés, non les premiers signes.",
+                "Elles en constituent les résultats définitifs.": "Les résultats définitifs se situent à la fin, non au début.",
+                "Elles en constituent les premiers signes.": "Les prémices sont les premiers signes d'un développement."
+              }
             },
             {
               "mot": "sclérosé",
@@ -861,7 +961,12 @@
               "reponses": [
                 "Il est devenu rigide et difficile à faire évoluer."
               ],
-              "correction": "Il est devenu rigide et difficile à faire évoluer."
+              "correction": "Il est devenu rigide et difficile à faire évoluer.",
+              "feedback_choix": {
+                "Il manque de stabilité et change constamment.": "Un fonctionnement sclérosé est rigide, non constamment changeant.",
+                "Il est devenu rigide et difficile à faire évoluer.": "Sclérosé signifie devenu rigide et difficile à faire évoluer.",
+                "Il est organisé selon des règles claires mais adaptables.": "Des règles adaptables ne correspondent pas à cette rigidité."
+              }
             }
           ]
         },
@@ -968,7 +1073,12 @@
               "reponses": [
                 "La rivalité est devenue très intense."
               ],
-              "correction": "La rivalité est devenue très intense."
+              "correction": "La rivalité est devenue très intense.",
+              "feedback_choix": {
+                "La rivalité est devenue très intense.": "Exacerbé signifie porté à une forte intensité.",
+                "La rivalité reste modérée.": "Une rivalité modérée n'est pas exacerbée.",
+                "La rivalité est devenue moins visible sans changer d'intensité.": "La visibilité d'une rivalité ne définit pas son intensité."
+              }
             },
             {
               "mot": "estompé",
@@ -981,7 +1091,12 @@
               "reponses": [
                 "Il est devenu moins net."
               ],
-              "correction": "Il est devenu moins net."
+              "correction": "Il est devenu moins net.",
+              "feedback_choix": {
+                "Il est devenu plus précis.": "Un souvenir plus précis devient plus net, contrairement à un souvenir estompé.",
+                "Il a été remplacé par un autre souvenir.": "Un souvenir estompé peut subsister : il n'est pas nécessairement remplacé.",
+                "Il est devenu moins net.": "Estompé signifie devenu moins net."
+              }
             },
             {
               "mot": "foisonnant",
@@ -994,7 +1109,12 @@
               "reponses": [
                 "Son imagination est riche en idées et en images."
               ],
-              "correction": "Son imagination est riche en idées et en images."
+              "correction": "Son imagination est riche en idées et en images.",
+              "feedback_choix": {
+                "Son imagination reproduit fidèlement la réalité.": "La fidélité à la réalité ne définit pas l'abondance de l'imagination.",
+                "Son imagination est riche en idées et en images.": "Foisonnant signifie abondant, riche en éléments.",
+                "Son imagination se concentre sur une seule idée.": "Se limiter à une idée ne correspond pas au foisonnement."
+              }
             }
           ]
         },
@@ -1101,7 +1221,12 @@
               "reponses": [
                 "Il défend la paix et s'oppose à la guerre."
               ],
-              "correction": "Il défend la paix et s'oppose à la guerre."
+              "correction": "Il défend la paix et s'oppose à la guerre.",
+              "feedback_choix": {
+                "Il défend la paix et s'oppose à la guerre.": "Pacifiste désigne une personne ou un mouvement favorable à la paix et opposé à la guerre.",
+                "Il souhaite uniquement suspendre les combats pour se réorganiser.": "Une pause tactique ne signifie pas que l'on s'oppose à la guerre.",
+                "Il cherche à obtenir une victoire militaire rapide.": "Rechercher une victoire militaire ne définit pas le pacifisme."
+              }
             },
             {
               "mot": "revendication",
@@ -1114,7 +1239,12 @@
               "reponses": [
                 "Ils demandent fermement cet accès comme un droit ou un changement souhaité."
               ],
-              "correction": "Ils demandent fermement cet accès comme un droit ou un changement souhaité."
+              "correction": "Ils demandent fermement cet accès comme un droit ou un changement souhaité.",
+              "feedback_choix": {
+                "Ils expriment une préférence sans demander de changement.": "Une revendication est plus qu'une préférence : elle implique une demande.",
+                "Ils annoncent une décision déjà prise.": "Une décision déjà prise n'est pas une demande de changement.",
+                "Ils demandent fermement cet accès comme un droit ou un changement souhaité.": "Une revendication est une demande formulée avec fermeté."
+              }
             },
             {
               "mot": "propagande",
@@ -1127,7 +1257,12 @@
               "reponses": [
                 "Il cherche à orienter les opinions en faveur de ses idées."
               ],
-              "correction": "Il cherche à orienter les opinions en faveur de ses idées."
+              "correction": "Il cherche à orienter les opinions en faveur de ses idées.",
+              "feedback_choix": {
+                "Il transmet uniquement des consignes pratiques.": "Des consignes pratiques ne constituent pas nécessairement de la propagande.",
+                "Il cherche à orienter les opinions en faveur de ses idées.": "La propagande vise à influencer les opinions en faveur d'idées déterminées.",
+                "Il expose différents points de vue sans en privilégier un.": "Présenter plusieurs opinions sans en privilégier une ne correspond pas à cette volonté d'influence."
+              }
             }
           ]
         },
@@ -1230,28 +1365,44 @@
               "reponses": [
                 "sens propre"
               ],
-              "correction": "Il ouvre matériellement la fenêtre."
+              "correction": "Il ouvre matériellement la fenêtre.",
+              "feedback_choix": {
+                "sens propre": "Il ouvre matériellement la fenêtre.",
+                "sens figuré": "L'action est ici matérielle et littérale : il ne s'agit pas d'une image."
+              }
             },
             {
               "phrase": "Elle ouvre son cœur à son amie.",
               "reponses": [
                 "sens figuré"
               ],
-              "correction": "Elle confie ses sentiments à son amie."
+              "correction": "Elle confie ses sentiments à son amie.",
+              "feedback_choix": {
+                "sens propre": "L'expression ne désigne pas une ouverture matérielle : elle est employée au sens figuré.",
+                "sens figuré": "Elle confie ses sentiments à son amie."
+              }
             },
             {
               "phrase": "Le gardien ouvre le portail.",
               "reponses": [
                 "sens propre"
               ],
-              "correction": "Il déplace matériellement le portail."
+              "correction": "Il déplace matériellement le portail.",
+              "feedback_choix": {
+                "sens propre": "Il déplace matériellement le portail.",
+                "sens figuré": "L'action est ici matérielle et littérale : il ne s'agit pas d'une image."
+              }
             },
             {
               "phrase": "Cette rencontre lui ouvre de nouvelles perspectives.",
               "reponses": [
                 "sens figuré"
               ],
-              "correction": "Elle lui fait découvrir de nouvelles possibilités."
+              "correction": "Elle lui fait découvrir de nouvelles possibilités.",
+              "feedback_choix": {
+                "sens propre": "L'expression ne désigne pas une ouverture matérielle : elle est employée au sens figuré.",
+                "sens figuré": "Elle lui fait découvrir de nouvelles possibilités."
+              }
             }
           ]
         },
