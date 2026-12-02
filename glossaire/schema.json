@@ -139,6 +139,22 @@
         "valide",
         "a-revoir"
       ]
+    },
+    "priorite_illustration": {
+      "enum": [
+        "indispensable",
+        "utile",
+        "facultative",
+        "non-pertinente"
+      ]
+    },
+    "illustrations": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+$"
+      }
     }
   }
 }
