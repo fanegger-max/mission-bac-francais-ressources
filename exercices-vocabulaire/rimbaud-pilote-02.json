@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "exercices": [
+    {
+      "id": "lex-consignes-01",
+      "type": "association",
+      "objectif": "Distinguer repérer, reformuler, mobiliser et qualifier",
+      "entrees": [
+        "reperer-01",
+        "reformuler-01",
+        "mobiliser-01",
+        "qualifier-01"
+      ],
+      "rattachements": [
+        "methodologie",
+        "dissertation",
+        "rimbaud"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Associez chaque tâche au verbe correspondant.",
+          "aides": [
+            "reperer-01",
+            "reformuler-01",
+            "mobiliser-01",
+            "qualifier-01"
+          ],
+          "items": [
+            {
+              "phrase": "Identifier les mots du sujet.",
+              "reponse": "repérer"
+            },
+            {
+              "phrase": "Redire le sujet avec ses propres mots.",
+              "reponse": "reformuler"
+            },
+            {
+              "phrase": "Utiliser les connaissances du cours.",
+              "reponse": "mobiliser"
+            },
+            {
+              "phrase": "Attribuer une caractéristique au ton du texte.",
+              "reponse": "qualifier"
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le verbe correspondant à chaque tâche.",
+          "items": [
+            {
+              "phrase": "Exprimer la même idée autrement.",
+              "reponses": [
+                "reformuler"
+              ]
+            },
+            {
+              "phrase": "Utiliser les connaissances déjà acquises.",
+              "reponses": [
+                "mobiliser"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez la différence entre repérer et reformuler les mots d'un sujet.",
+          "correction": "Repérer consiste à identifier les mots importants ; reformuler consiste à exprimer leur sens autrement.",
+          "criteres": [
+            "Les deux opérations sont distinguées.",
+            "Le sens du sujet est conservé."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-propre-figure-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Distinguer sens propre et figuré",
+      "entrees": [
+        "sens-propre-01",
+        "sens-figure-01"
+      ],
+      "rattachements": [
+        "notions",
+        "rimbaud"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Indiquez le sens du verbe ouvrir.",
+          "aides": [
+            "sens-propre-01",
+            "sens-figure-01"
+          ],
+          "choix": [
+            "sens propre",
+            "sens figuré"
+          ],
+          "items": [
+            {
+              "phrase": "Il ouvre la fenêtre.",
+              "reponse": "sens propre"
+            },
+            {
+              "phrase": "Elle ouvre son cœur à son amie.",
+              "reponse": "sens figuré"
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Identifiez le sens de ouvrir et expliquez-le.",
+          "phrase": "Ce voyage lui ouvre les yeux sur le monde.",
+          "correction": "Sens figuré : le voyage lui fait découvrir ou comprendre des réalités nouvelles."
+        },
+        "autonome": {
+          "consigne": "Inventez deux phrases employant le même verbe au sens propre puis figuré.",
+          "correction": "Il ouvre la porte. Cette lecture lui ouvre de nouveaux horizons.",
+          "criteres": [
+            "Même verbe dans les deux phrases.",
+            "Sens non imagé puis imagé."
+          ]
+        }
+      }
+    }
+  ]
+}
