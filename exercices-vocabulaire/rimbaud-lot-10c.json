@@ -1,0 +1,2182 @@
+{
+  "version": 1,
+  "lot": "10C",
+  "statut": "a-verifier",
+  "exercices": [
+    {
+      "id": "lex-redaction-critique-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : critique",
+      "entrees": [
+        "denoncer-01",
+        "denigrer-01",
+        "tourner-en-derision-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "denoncer-01",
+            "denigrer-01",
+            "tourner-en-derision-01"
+          ],
+          "items": [
+            {
+              "entree": "denoncer-01",
+              "phrase": "Le journaliste parle des injustices pour les condamner.",
+              "correction": "Le journaliste dénonce les injustices.",
+              "choix": [
+                "dénigrer",
+                "tourner en dérision",
+                "dénoncer"
+              ],
+              "reponses": [
+                "dénoncer"
+              ]
+            },
+            {
+              "entree": "denigrer-01",
+              "phrase": "Le texte parle d'un rival pour rabaisser ses mérites.",
+              "correction": "Le texte dénigre un rival.",
+              "choix": [
+                "dénoncer",
+                "dénigrer",
+                "tourner en dérision"
+              ],
+              "reponses": [
+                "dénigrer"
+              ]
+            },
+            {
+              "entree": "tourner-en-derision-01",
+              "phrase": "Le portrait fait rire aux dépens du personnage.",
+              "correction": "Le portrait tourne en dérision le personnage.",
+              "choix": [
+                "tourner en dérision",
+                "dénoncer",
+                "dénigrer"
+              ],
+              "reponses": [
+                "tourner en dérision"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "denoncer-01",
+              "phrase": "Le journaliste parle des injustices pour les condamner.",
+              "correction": "Le journaliste dénonce les injustices.",
+              "aides": [
+                "denoncer-01",
+                "denigrer-01",
+                "tourner-en-derision-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "denigrer-01",
+              "phrase": "Le texte parle d'un rival pour rabaisser ses mérites.",
+              "correction": "Le texte dénigre un rival.",
+              "aides": [
+                "denoncer-01",
+                "denigrer-01",
+                "tourner-en-derision-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "tourner-en-derision-01",
+              "phrase": "Le portrait fait rire aux dépens du personnage.",
+              "correction": "Le portrait tourne en dérision le personnage.",
+              "aides": [
+                "denoncer-01",
+                "denigrer-01",
+                "tourner-en-derision-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "dénoncer",
+              "correction": "Le journaliste dénonce les injustices.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "dénigrer",
+              "correction": "Le texte dénigre un rival.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "tourner en dérision",
+              "correction": "Le portrait tourne en dérision le personnage.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-analyse-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : analyse",
+      "entrees": [
+        "suggerer-01",
+        "accentuer-01",
+        "souligner-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "suggerer-01",
+            "accentuer-01",
+            "souligner-01"
+          ],
+          "items": [
+            {
+              "entree": "suggerer-01",
+              "phrase": "Le silence fait comprendre indirectement son malaise.",
+              "correction": "Le silence suggère son malaise.",
+              "choix": [
+                "accentuer",
+                "souligner",
+                "suggérer"
+              ],
+              "reponses": [
+                "suggérer"
+              ]
+            },
+            {
+              "entree": "accentuer-01",
+              "phrase": "La répétition rend la tension plus forte.",
+              "correction": "La répétition accentue la tension.",
+              "choix": [
+                "suggérer",
+                "accentuer",
+                "souligner"
+              ],
+              "reponses": [
+                "accentuer"
+              ]
+            },
+            {
+              "entree": "souligner-01",
+              "phrase": "Le contraste attire l'attention sur cette différence.",
+              "correction": "Le contraste souligne cette différence.",
+              "choix": [
+                "souligner",
+                "suggérer",
+                "accentuer"
+              ],
+              "reponses": [
+                "souligner"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "suggerer-01",
+              "phrase": "Le silence fait comprendre indirectement son malaise.",
+              "correction": "Le silence suggère son malaise.",
+              "aides": [
+                "suggerer-01",
+                "accentuer-01",
+                "souligner-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "accentuer-01",
+              "phrase": "La répétition rend la tension plus forte.",
+              "correction": "La répétition accentue la tension.",
+              "aides": [
+                "suggerer-01",
+                "accentuer-01",
+                "souligner-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "souligner-01",
+              "phrase": "Le contraste attire l'attention sur cette différence.",
+              "correction": "Le contraste souligne cette différence.",
+              "aides": [
+                "suggerer-01",
+                "accentuer-01",
+                "souligner-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "suggérer",
+              "correction": "Le silence suggère son malaise.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "accentuer",
+              "correction": "La répétition accentue la tension.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "souligner",
+              "correction": "Le contraste souligne cette différence.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-creation-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : creation",
+      "entrees": [
+        "innover-01",
+        "reinventer-01",
+        "renouveler-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "innover-01",
+            "reinventer-01",
+            "renouveler-01"
+          ],
+          "items": [
+            {
+              "entree": "innover-01",
+              "phrase": "L'artiste introduit une technique inédite.",
+              "correction": "L'artiste innove en introduisant une technique inédite.",
+              "choix": [
+                "réinventer",
+                "renouveler",
+                "innover"
+              ],
+              "reponses": [
+                "innover"
+              ]
+            },
+            {
+              "entree": "reinventer-01",
+              "phrase": "L'artiste transforme profondément une forme ancienne.",
+              "correction": "L'artiste réinvente une forme ancienne.",
+              "choix": [
+                "innover",
+                "réinventer",
+                "renouveler"
+              ],
+              "reponses": [
+                "réinventer"
+              ]
+            },
+            {
+              "entree": "renouveler-01",
+              "phrase": "L'artiste apporte des éléments nouveaux à un genre existant.",
+              "correction": "L'artiste renouvelle ce genre.",
+              "choix": [
+                "renouveler",
+                "innover",
+                "réinventer"
+              ],
+              "reponses": [
+                "renouveler"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "innover-01",
+              "phrase": "L'artiste introduit une technique inédite.",
+              "correction": "L'artiste innove en introduisant une technique inédite.",
+              "aides": [
+                "innover-01",
+                "reinventer-01",
+                "renouveler-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "reinventer-01",
+              "phrase": "L'artiste transforme profondément une forme ancienne.",
+              "correction": "L'artiste réinvente une forme ancienne.",
+              "aides": [
+                "innover-01",
+                "reinventer-01",
+                "renouveler-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "renouveler-01",
+              "phrase": "L'artiste apporte des éléments nouveaux à un genre existant.",
+              "correction": "L'artiste renouvelle ce genre.",
+              "aides": [
+                "innover-01",
+                "reinventer-01",
+                "renouveler-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "innover",
+              "correction": "L'artiste innove en introduisant une technique inédite.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "réinventer",
+              "correction": "L'artiste réinvente une forme ancienne.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "renouveler",
+              "correction": "L'artiste renouvelle ce genre.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-liberte-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : liberte",
+      "entrees": [
+        "s-affranchir-01",
+        "emancipation-01",
+        "carcan-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "s-affranchir-01",
+            "emancipation-01",
+            "carcan-01"
+          ],
+          "items": [
+            {
+              "entree": "s-affranchir-01",
+              "phrase": "Le personnage se libère des règles imposées.",
+              "correction": "Le personnage s'affranchit des règles imposées.",
+              "choix": [
+                "émancipation",
+                "carcan",
+                "s'affranchir"
+              ],
+              "reponses": [
+                "s'affranchir"
+              ]
+            },
+            {
+              "entree": "emancipation-01",
+              "phrase": "Le personnage acquiert progressivement son indépendance.",
+              "correction": "Le personnage poursuit son émancipation.",
+              "choix": [
+                "s'affranchir",
+                "émancipation",
+                "carcan"
+              ],
+              "reponses": [
+                "émancipation"
+              ]
+            },
+            {
+              "entree": "carcan-01",
+              "phrase": "Les règles rigides emprisonnent symboliquement le personnage.",
+              "correction": "Le personnage subit le carcan des règles.",
+              "choix": [
+                "carcan",
+                "s'affranchir",
+                "émancipation"
+              ],
+              "reponses": [
+                "carcan"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "s-affranchir-01",
+              "phrase": "Le personnage se libère des règles imposées.",
+              "correction": "Le personnage s'affranchit des règles imposées.",
+              "aides": [
+                "s-affranchir-01",
+                "emancipation-01",
+                "carcan-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "emancipation-01",
+              "phrase": "Le personnage acquiert progressivement son indépendance.",
+              "correction": "Le personnage poursuit son émancipation.",
+              "aides": [
+                "s-affranchir-01",
+                "emancipation-01",
+                "carcan-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "carcan-01",
+              "phrase": "Les règles rigides emprisonnent symboliquement le personnage.",
+              "correction": "Le personnage subit le carcan des règles.",
+              "aides": [
+                "s-affranchir-01",
+                "emancipation-01",
+                "carcan-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "s'affranchir",
+              "correction": "Le personnage s'affranchit des règles imposées.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "émancipation",
+              "correction": "Le personnage poursuit son émancipation.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "carcan",
+              "correction": "Le personnage subit le carcan des règles.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-ideal-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : ideal",
+      "entrees": [
+        "aspiration-01",
+        "quete-01",
+        "ideal-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "aspiration-01",
+            "quete-01",
+            "ideal-01"
+          ],
+          "items": [
+            {
+              "entree": "aspiration-01",
+              "phrase": "Le personnage désire profondément la justice.",
+              "correction": "Le personnage nourrit une aspiration à la justice.",
+              "choix": [
+                "quête",
+                "idéal",
+                "aspiration"
+              ],
+              "reponses": [
+                "aspiration"
+              ]
+            },
+            {
+              "entree": "quete-01",
+              "phrase": "Il entreprend une recherche de vérité.",
+              "correction": "Il entreprend une quête de vérité.",
+              "choix": [
+                "aspiration",
+                "quête",
+                "idéal"
+              ],
+              "reponses": [
+                "quête"
+              ]
+            },
+            {
+              "entree": "ideal-01",
+              "phrase": "La justice est pour lui une valeur à atteindre.",
+              "correction": "La justice représente pour lui un idéal.",
+              "choix": [
+                "idéal",
+                "aspiration",
+                "quête"
+              ],
+              "reponses": [
+                "idéal"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "aspiration-01",
+              "phrase": "Le personnage désire profondément la justice.",
+              "correction": "Le personnage nourrit une aspiration à la justice.",
+              "aides": [
+                "aspiration-01",
+                "quete-01",
+                "ideal-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "quete-01",
+              "phrase": "Il entreprend une recherche de vérité.",
+              "correction": "Il entreprend une quête de vérité.",
+              "aides": [
+                "aspiration-01",
+                "quete-01",
+                "ideal-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "ideal-01",
+              "phrase": "La justice est pour lui une valeur à atteindre.",
+              "correction": "La justice représente pour lui un idéal.",
+              "aides": [
+                "aspiration-01",
+                "quete-01",
+                "ideal-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "aspiration",
+              "correction": "Le personnage nourrit une aspiration à la justice.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "quête",
+              "correction": "Il entreprend une quête de vérité.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "idéal",
+              "correction": "La justice représente pour lui un idéal.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-temps-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : temps",
+      "entrees": [
+        "recurrent-01",
+        "transitoire-01",
+        "passager-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "recurrent-01",
+            "transitoire-01",
+            "passager-01"
+          ],
+          "items": [
+            {
+              "entree": "recurrent-01",
+              "phrase": "Ce motif revient plusieurs fois.",
+              "correction": "Ce motif est récurrent.",
+              "choix": [
+                "transitoire",
+                "passager",
+                "récurrent"
+              ],
+              "reponses": [
+                "récurrent"
+              ]
+            },
+            {
+              "entree": "transitoire-01",
+              "phrase": "Cette situation provisoire précède une nouvelle étape.",
+              "correction": "Cette situation est transitoire.",
+              "choix": [
+                "récurrent",
+                "transitoire",
+                "passager"
+              ],
+              "reponses": [
+                "transitoire"
+              ]
+            },
+            {
+              "entree": "passager-01",
+              "phrase": "Cette joie ne dure pas longtemps.",
+              "correction": "Cette joie est passagère.",
+              "choix": [
+                "passager",
+                "récurrent",
+                "transitoire"
+              ],
+              "reponses": [
+                "passager"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "recurrent-01",
+              "phrase": "Ce motif revient plusieurs fois.",
+              "correction": "Ce motif est récurrent.",
+              "aides": [
+                "recurrent-01",
+                "transitoire-01",
+                "passager-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "transitoire-01",
+              "phrase": "Cette situation provisoire précède une nouvelle étape.",
+              "correction": "Cette situation est transitoire.",
+              "aides": [
+                "recurrent-01",
+                "transitoire-01",
+                "passager-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "passager-01",
+              "phrase": "Cette joie ne dure pas longtemps.",
+              "correction": "Cette joie est passagère.",
+              "aides": [
+                "recurrent-01",
+                "transitoire-01",
+                "passager-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "récurrent",
+              "correction": "Ce motif est récurrent.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "transitoire",
+              "correction": "Cette situation est transitoire.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "passager",
+              "correction": "Cette joie est passagère.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-jugement-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : jugement",
+      "entrees": [
+        "melioratif-01",
+        "pejoratif-01",
+        "devalorisant-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "melioratif-01",
+            "pejoratif-01",
+            "devalorisant-01"
+          ],
+          "items": [
+            {
+              "entree": "melioratif-01",
+              "phrase": "Le vocabulaire présente le personnage favorablement.",
+              "correction": "Le vocabulaire est mélioratif.",
+              "choix": [
+                "péjoratif",
+                "dévalorisant",
+                "mélioratif"
+              ],
+              "reponses": [
+                "mélioratif"
+              ]
+            },
+            {
+              "entree": "pejoratif-01",
+              "phrase": "Cet adjectif exprime un jugement défavorable.",
+              "correction": "Cet adjectif est péjoratif.",
+              "choix": [
+                "mélioratif",
+                "péjoratif",
+                "dévalorisant"
+              ],
+              "reponses": [
+                "péjoratif"
+              ]
+            },
+            {
+              "entree": "devalorisant-01",
+              "phrase": "Le portrait donne une image défavorable du personnage.",
+              "correction": "Le portrait est dévalorisant.",
+              "choix": [
+                "dévalorisant",
+                "mélioratif",
+                "péjoratif"
+              ],
+              "reponses": [
+                "dévalorisant"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "melioratif-01",
+              "phrase": "Le vocabulaire présente le personnage favorablement.",
+              "correction": "Le vocabulaire est mélioratif.",
+              "aides": [
+                "melioratif-01",
+                "pejoratif-01",
+                "devalorisant-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "pejoratif-01",
+              "phrase": "Cet adjectif exprime un jugement défavorable.",
+              "correction": "Cet adjectif est péjoratif.",
+              "aides": [
+                "melioratif-01",
+                "pejoratif-01",
+                "devalorisant-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "devalorisant-01",
+              "phrase": "Le portrait donne une image défavorable du personnage.",
+              "correction": "Le portrait est dévalorisant.",
+              "aides": [
+                "melioratif-01",
+                "pejoratif-01",
+                "devalorisant-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "mélioratif",
+              "correction": "Le vocabulaire est mélioratif.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "péjoratif",
+              "correction": "Cet adjectif est péjoratif.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "dévalorisant",
+              "correction": "Le portrait est dévalorisant.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-sentiments-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : sentiments",
+      "entrees": [
+        "melancolie-01",
+        "pudeur-01",
+        "epanchement-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "melancolie-01",
+            "pudeur-01",
+            "epanchement-01"
+          ],
+          "items": [
+            {
+              "entree": "melancolie-01",
+              "phrase": "Le souvenir suscite une tristesse rêveuse.",
+              "correction": "Le souvenir suscite de la mélancolie.",
+              "choix": [
+                "pudeur",
+                "épanchement",
+                "mélancolie"
+              ],
+              "reponses": [
+                "mélancolie"
+              ]
+            },
+            {
+              "entree": "pudeur-01",
+              "phrase": "Le personnage évoque sa peine avec retenue.",
+              "correction": "Le personnage évoque sa peine avec pudeur.",
+              "choix": [
+                "mélancolie",
+                "pudeur",
+                "épanchement"
+              ],
+              "reponses": [
+                "pudeur"
+              ]
+            },
+            {
+              "entree": "epanchement-01",
+              "phrase": "Le personnage exprime librement et abondamment ses sentiments.",
+              "correction": "Le personnage se livre à un épanchement.",
+              "choix": [
+                "épanchement",
+                "mélancolie",
+                "pudeur"
+              ],
+              "reponses": [
+                "épanchement"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "melancolie-01",
+              "phrase": "Le souvenir suscite une tristesse rêveuse.",
+              "correction": "Le souvenir suscite de la mélancolie.",
+              "aides": [
+                "melancolie-01",
+                "pudeur-01",
+                "epanchement-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "pudeur-01",
+              "phrase": "Le personnage évoque sa peine avec retenue.",
+              "correction": "Le personnage évoque sa peine avec pudeur.",
+              "aides": [
+                "melancolie-01",
+                "pudeur-01",
+                "epanchement-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "epanchement-01",
+              "phrase": "Le personnage exprime librement et abondamment ses sentiments.",
+              "correction": "Le personnage se livre à un épanchement.",
+              "aides": [
+                "melancolie-01",
+                "pudeur-01",
+                "epanchement-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "mélancolie",
+              "correction": "Le souvenir suscite de la mélancolie.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "pudeur",
+              "correction": "Le personnage évoque sa peine avec pudeur.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "épanchement",
+              "correction": "Le personnage se livre à un épanchement.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-style-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : style",
+      "entrees": [
+        "grandiloquence-01",
+        "solennite-01",
+        "prosaique-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "grandiloquence-01",
+            "solennite-01",
+            "prosaique-01"
+          ],
+          "items": [
+            {
+              "entree": "grandiloquence-01",
+              "phrase": "Le discours emploie un style exagérément pompeux.",
+              "correction": "Le discours se caractérise par sa grandiloquence.",
+              "choix": [
+                "solennité",
+                "prosaïque",
+                "grandiloquence"
+              ],
+              "reponses": [
+                "grandiloquence"
+              ]
+            },
+            {
+              "entree": "solennite-01",
+              "phrase": "La cérémonie présente un caractère grave et cérémonieux.",
+              "correction": "La cérémonie se déroule avec solennité.",
+              "choix": [
+                "grandiloquence",
+                "solennité",
+                "prosaïque"
+              ],
+              "reponses": [
+                "solennité"
+              ]
+            },
+            {
+              "entree": "prosaique-01",
+              "phrase": "Le récit revient aux réalités ordinaires du quotidien.",
+              "correction": "Le récit revient à des préoccupations prosaïques.",
+              "choix": [
+                "prosaïque",
+                "grandiloquence",
+                "solennité"
+              ],
+              "reponses": [
+                "prosaïque"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "grandiloquence-01",
+              "phrase": "Le discours emploie un style exagérément pompeux.",
+              "correction": "Le discours se caractérise par sa grandiloquence.",
+              "aides": [
+                "grandiloquence-01",
+                "solennite-01",
+                "prosaique-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "solennite-01",
+              "phrase": "La cérémonie présente un caractère grave et cérémonieux.",
+              "correction": "La cérémonie se déroule avec solennité.",
+              "aides": [
+                "grandiloquence-01",
+                "solennite-01",
+                "prosaique-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "prosaique-01",
+              "phrase": "Le récit revient aux réalités ordinaires du quotidien.",
+              "correction": "Le récit revient à des préoccupations prosaïques.",
+              "aides": [
+                "grandiloquence-01",
+                "solennite-01",
+                "prosaique-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "grandiloquence",
+              "correction": "Le discours se caractérise par sa grandiloquence.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "solennité",
+              "correction": "La cérémonie se déroule avec solennité.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "prosaïque",
+              "correction": "Le récit revient à des préoccupations prosaïques.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-opposition-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : opposition",
+      "entrees": [
+        "contraste-01",
+        "rupture-01",
+        "decalage-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "contraste-01",
+            "rupture-01",
+            "decalage-01"
+          ],
+          "items": [
+            {
+              "entree": "contraste-01",
+              "phrase": "Les deux descriptions présentent une opposition marquée.",
+              "correction": "Les deux descriptions forment un contraste.",
+              "choix": [
+                "rupture",
+                "décalage",
+                "contraste"
+              ],
+              "reponses": [
+                "contraste"
+              ]
+            },
+            {
+              "entree": "rupture-01",
+              "phrase": "Le changement de ton interrompt la continuité du récit.",
+              "correction": "Le changement de ton marque une rupture.",
+              "choix": [
+                "contraste",
+                "rupture",
+                "décalage"
+              ],
+              "reponses": [
+                "rupture"
+              ]
+            },
+            {
+              "entree": "decalage-01",
+              "phrase": "Un écart apparaît entre les attentes et la réalité.",
+              "correction": "Un décalage apparaît entre les attentes et la réalité.",
+              "choix": [
+                "décalage",
+                "contraste",
+                "rupture"
+              ],
+              "reponses": [
+                "décalage"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "contraste-01",
+              "phrase": "Les deux descriptions présentent une opposition marquée.",
+              "correction": "Les deux descriptions forment un contraste.",
+              "aides": [
+                "contraste-01",
+                "rupture-01",
+                "decalage-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "rupture-01",
+              "phrase": "Le changement de ton interrompt la continuité du récit.",
+              "correction": "Le changement de ton marque une rupture.",
+              "aides": [
+                "contraste-01",
+                "rupture-01",
+                "decalage-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "decalage-01",
+              "phrase": "Un écart apparaît entre les attentes et la réalité.",
+              "correction": "Un décalage apparaît entre les attentes et la réalité.",
+              "aides": [
+                "contraste-01",
+                "rupture-01",
+                "decalage-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "contraste",
+              "correction": "Les deux descriptions forment un contraste.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "rupture",
+              "correction": "Le changement de ton marque une rupture.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "décalage",
+              "correction": "Un décalage apparaît entre les attentes et la réalité.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-intensite-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : intensite",
+      "entrees": [
+        "exacerbe-01",
+        "estompe-01",
+        "foisonnant-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "exacerbe-01",
+            "estompe-01",
+            "foisonnant-01"
+          ],
+          "items": [
+            {
+              "entree": "exacerbe-01",
+              "phrase": "La jalousie devient extrêmement intense.",
+              "correction": "La jalousie est exacerbée.",
+              "choix": [
+                "estompé",
+                "foisonnant",
+                "exacerbé"
+              ],
+              "reponses": [
+                "exacerbé"
+              ]
+            },
+            {
+              "entree": "estompe-01",
+              "phrase": "Le souvenir devient moins net.",
+              "correction": "Le souvenir est estompé.",
+              "choix": [
+                "exacerbé",
+                "estompé",
+                "foisonnant"
+              ],
+              "reponses": [
+                "estompé"
+              ]
+            },
+            {
+              "entree": "foisonnant-01",
+              "phrase": "L'imagination du personnage est très riche en images.",
+              "correction": "L'imagination du personnage est foisonnante.",
+              "choix": [
+                "foisonnant",
+                "exacerbé",
+                "estompé"
+              ],
+              "reponses": [
+                "foisonnant"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "exacerbe-01",
+              "phrase": "La jalousie devient extrêmement intense.",
+              "correction": "La jalousie est exacerbée.",
+              "aides": [
+                "exacerbe-01",
+                "estompe-01",
+                "foisonnant-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "estompe-01",
+              "phrase": "Le souvenir devient moins net.",
+              "correction": "Le souvenir est estompé.",
+              "aides": [
+                "exacerbe-01",
+                "estompe-01",
+                "foisonnant-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "foisonnant-01",
+              "phrase": "L'imagination du personnage est très riche en images.",
+              "correction": "L'imagination du personnage est foisonnante.",
+              "aides": [
+                "exacerbe-01",
+                "estompe-01",
+                "foisonnant-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "exacerbé",
+              "correction": "La jalousie est exacerbée.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "estompé",
+              "correction": "Le souvenir est estompé.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "foisonnant",
+              "correction": "L'imagination du personnage est foisonnante.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-societe-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : societe",
+      "entrees": [
+        "conformisme-01",
+        "marginalisation-01",
+        "soumission-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "conformisme-01",
+            "marginalisation-01",
+            "soumission-01"
+          ],
+          "items": [
+            {
+              "entree": "conformisme-01",
+              "phrase": "Il suit les opinions dominantes sans les discuter.",
+              "correction": "Il agit par conformisme.",
+              "choix": [
+                "marginalisation",
+                "soumission",
+                "conformisme"
+              ],
+              "reponses": [
+                "conformisme"
+              ]
+            },
+            {
+              "entree": "marginalisation-01",
+              "phrase": "Le groupe est progressivement mis à l'écart.",
+              "correction": "Le groupe subit une marginalisation.",
+              "choix": [
+                "conformisme",
+                "marginalisation",
+                "soumission"
+              ],
+              "reponses": [
+                "marginalisation"
+              ]
+            },
+            {
+              "entree": "soumission-01",
+              "phrase": "Il accepte l'autorité imposée.",
+              "correction": "Il accepte la soumission à cette autorité.",
+              "choix": [
+                "soumission",
+                "conformisme",
+                "marginalisation"
+              ],
+              "reponses": [
+                "soumission"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "conformisme-01",
+              "phrase": "Il suit les opinions dominantes sans les discuter.",
+              "correction": "Il agit par conformisme.",
+              "aides": [
+                "conformisme-01",
+                "marginalisation-01",
+                "soumission-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "marginalisation-01",
+              "phrase": "Le groupe est progressivement mis à l'écart.",
+              "correction": "Le groupe subit une marginalisation.",
+              "aides": [
+                "conformisme-01",
+                "marginalisation-01",
+                "soumission-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "soumission-01",
+              "phrase": "Il accepte l'autorité imposée.",
+              "correction": "Il accepte la soumission à cette autorité.",
+              "aides": [
+                "conformisme-01",
+                "marginalisation-01",
+                "soumission-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "conformisme",
+              "correction": "Il agit par conformisme.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "marginalisation",
+              "correction": "Le groupe subit une marginalisation.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "soumission",
+              "correction": "Il accepte la soumission à cette autorité.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-interpretation-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : interpretation",
+      "entrees": [
+        "expliciter-01",
+        "restituer-01",
+        "relativiser-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "expliciter-01",
+            "restituer-01",
+            "relativiser-01"
+          ],
+          "items": [
+            {
+              "entree": "expliciter-01",
+              "phrase": "Le commentaire rend claire une idée sous-entendue.",
+              "correction": "Le commentaire explicite une idée sous-entendue.",
+              "choix": [
+                "restituer",
+                "relativiser",
+                "expliciter"
+              ],
+              "reponses": [
+                "expliciter"
+              ]
+            },
+            {
+              "entree": "restituer-01",
+              "phrase": "La description représente fidèlement une sensation.",
+              "correction": "La description restitue une sensation.",
+              "choix": [
+                "expliciter",
+                "restituer",
+                "relativiser"
+              ],
+              "reponses": [
+                "restituer"
+              ]
+            },
+            {
+              "entree": "relativiser-01",
+              "phrase": "Le contexte conduit à nuancer ce jugement.",
+              "correction": "Le contexte conduit à relativiser ce jugement.",
+              "choix": [
+                "relativiser",
+                "expliciter",
+                "restituer"
+              ],
+              "reponses": [
+                "relativiser"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "expliciter-01",
+              "phrase": "Le commentaire rend claire une idée sous-entendue.",
+              "correction": "Le commentaire explicite une idée sous-entendue.",
+              "aides": [
+                "expliciter-01",
+                "restituer-01",
+                "relativiser-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "restituer-01",
+              "phrase": "La description représente fidèlement une sensation.",
+              "correction": "La description restitue une sensation.",
+              "aides": [
+                "expliciter-01",
+                "restituer-01",
+                "relativiser-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "relativiser-01",
+              "phrase": "Le contexte conduit à nuancer ce jugement.",
+              "correction": "Le contexte conduit à relativiser ce jugement.",
+              "aides": [
+                "expliciter-01",
+                "restituer-01",
+                "relativiser-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "expliciter",
+              "correction": "Le commentaire explicite une idée sous-entendue.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "restituer",
+              "correction": "La description restitue une sensation.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "relativiser",
+              "correction": "Le contexte conduit à relativiser ce jugement.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-engagement-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : engagement",
+      "entrees": [
+        "proner-01",
+        "revendication-01",
+        "requisitoire-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "proner-01",
+            "revendication-01",
+            "requisitoire-01"
+          ],
+          "items": [
+            {
+              "entree": "proner-01",
+              "phrase": "Le discours défend et recommande la tolérance.",
+              "correction": "Le discours prône la tolérance.",
+              "choix": [
+                "revendication",
+                "réquisitoire",
+                "prôner"
+              ],
+              "reponses": [
+                "prôner"
+              ]
+            },
+            {
+              "entree": "revendication-01",
+              "phrase": "Le groupe demande fermement un droit.",
+              "correction": "Le groupe formule une revendication.",
+              "choix": [
+                "prôner",
+                "revendication",
+                "réquisitoire"
+              ],
+              "reponses": [
+                "revendication"
+              ]
+            },
+            {
+              "entree": "requisitoire-01",
+              "phrase": "Le discours accuse fortement une institution.",
+              "correction": "Le discours constitue un réquisitoire contre cette institution.",
+              "choix": [
+                "réquisitoire",
+                "prôner",
+                "revendication"
+              ],
+              "reponses": [
+                "réquisitoire"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "proner-01",
+              "phrase": "Le discours défend et recommande la tolérance.",
+              "correction": "Le discours prône la tolérance.",
+              "aides": [
+                "proner-01",
+                "revendication-01",
+                "requisitoire-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "revendication-01",
+              "phrase": "Le groupe demande fermement un droit.",
+              "correction": "Le groupe formule une revendication.",
+              "aides": [
+                "proner-01",
+                "revendication-01",
+                "requisitoire-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "requisitoire-01",
+              "phrase": "Le discours accuse fortement une institution.",
+              "correction": "Le discours constitue un réquisitoire contre cette institution.",
+              "aides": [
+                "proner-01",
+                "revendication-01",
+                "requisitoire-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "prôner",
+              "correction": "Le discours prône la tolérance.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "revendication",
+              "correction": "Le groupe formule une revendication.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "réquisitoire",
+              "correction": "Le discours constitue un réquisitoire contre cette institution.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-redaction-liens-01",
+      "type": "precision-redaction",
+      "objectif": "Reformuler avec précision : liens",
+      "entrees": [
+        "imbrique-01",
+        "aller-de-pair-01",
+        "primer-sur-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez le terme le plus précis parmi les mots proposés, puis reformulez la phrase. Adaptez sa forme grammaticale.",
+          "aides": [
+            "imbrique-01",
+            "aller-de-pair-01",
+            "primer-sur-01"
+          ],
+          "items": [
+            {
+              "entree": "imbrique-01",
+              "phrase": "Les deux thèmes sont étroitement liés et difficiles à séparer.",
+              "correction": "Les deux thèmes sont imbriqués.",
+              "choix": [
+                "aller de pair",
+                "primer sur",
+                "imbriqué"
+              ],
+              "reponses": [
+                "imbriqué"
+              ]
+            },
+            {
+              "entree": "aller-de-pair-01",
+              "phrase": "La liberté et la responsabilité sont étroitement associées.",
+              "correction": "La liberté et la responsabilité vont de pair.",
+              "choix": [
+                "imbriqué",
+                "aller de pair",
+                "primer sur"
+              ],
+              "reponses": [
+                "aller de pair"
+              ]
+            },
+            {
+              "entree": "primer-sur-01",
+              "phrase": "Le désir de liberté a plus d'importance que le confort.",
+              "correction": "Le désir de liberté prime sur le confort.",
+              "choix": [
+                "primer sur",
+                "imbriqué",
+                "aller de pair"
+              ],
+              "reponses": [
+                "primer sur"
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Reformulez chaque phrase en utilisant un terme précis. Consultez le glossaire si nécessaire.",
+          "items": [
+            {
+              "entree": "imbrique-01",
+              "phrase": "Les deux thèmes sont étroitement liés et difficiles à séparer.",
+              "correction": "Les deux thèmes sont imbriqués.",
+              "aides": [
+                "imbrique-01",
+                "aller-de-pair-01",
+                "primer-sur-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "aller-de-pair-01",
+              "phrase": "La liberté et la responsabilité sont étroitement associées.",
+              "correction": "La liberté et la responsabilité vont de pair.",
+              "aides": [
+                "imbrique-01",
+                "aller-de-pair-01",
+                "primer-sur-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            },
+            {
+              "entree": "primer-sur-01",
+              "phrase": "Le désir de liberté a plus d'importance que le confort.",
+              "correction": "Le désir de liberté prime sur le confort.",
+              "aides": [
+                "imbrique-01",
+                "aller-de-pair-01",
+                "primer-sur-01"
+              ],
+              "criteres": [
+                "Le sens initial est conservé.",
+                "Le terme est correctement construit et accordé."
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Rédigez une phrase d'analyse nouvelle avec chacun des termes, en vous appuyant sur un texte étudié.",
+          "items": [
+            {
+              "mot": "imbriqué",
+              "correction": "Les deux thèmes sont imbriqués.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "aller de pair",
+              "correction": "La liberté et la responsabilité vont de pair.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            },
+            {
+              "mot": "primer sur",
+              "correction": "Le désir de liberté prime sur le confort.",
+              "criteres": [
+                "Le mot est employé avec précision.",
+                "La phrase est grammaticalement correcte.",
+                "L'analyse s'appuie sur un élément identifiable du texte choisi."
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
