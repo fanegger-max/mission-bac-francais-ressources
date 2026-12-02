@@ -1,4 +1,3319 @@
 {
-  "version": 1,
-  "entrees": []
+  "version": 2,
+  "entrees": [
+    {
+      "id": "absolu-01",
+      "mot": "absolu",
+      "cles": [
+        "absolu"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "accentuer-01",
+      "mot": "accentuer",
+      "cles": [
+        "accentuer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "agissement-01",
+      "mot": "agissement",
+      "cles": [
+        "agissement"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "alexandrin-01",
+      "mot": "alexandrin",
+      "cles": [
+        "alexandrin"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "aller-de-pair-01",
+      "mot": "aller de pair",
+      "cles": [
+        "aller de pair"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "alliteration-01",
+      "mot": "allitération",
+      "cles": [
+        "alliteration"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "amorcer-01",
+      "mot": "amorcer",
+      "cles": [
+        "amorcer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "anadyomene-01",
+      "mot": "anadyomène",
+      "cles": [
+        "anadyomene"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "anaphore-01",
+      "mot": "anaphore",
+      "cles": [
+        "anaphore"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "anticiper-01",
+      "mot": "anticiper",
+      "cles": [
+        "anticiper"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "anticonformiste-01",
+      "mot": "anticonformiste",
+      "cles": [
+        "anticonformiste"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "apostrophe-01",
+      "mot": "apostrophe",
+      "cles": [
+        "apostrophe"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "appeler-de-ses-voeux-01",
+      "mot": "appeler de ses vœux",
+      "cles": [
+        "appeler de ses voeux"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "argument-01",
+      "mot": "argument",
+      "cles": [
+        "argument"
+      ],
+      "categories": [
+        "methodologie"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "armistice-01",
+      "mot": "armistice",
+      "cles": [
+        "armistice"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "aspiration-01",
+      "mot": "aspiration",
+      "cles": [
+        "aspiration"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "assieger-01",
+      "mot": "assiéger",
+      "cles": [
+        "assieger"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "atrocite-01",
+      "mot": "atrocité",
+      "cles": [
+        "atrocite"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "auberge-01",
+      "mot": "auberge",
+      "cles": [
+        "auberge"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "austere-01",
+      "mot": "austère",
+      "cles": [
+        "austere"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "autel-01",
+      "mot": "autel",
+      "cles": [
+        "autel"
+      ],
+      "categories": [
+        "histoire-culture",
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "autoritaire-01",
+      "mot": "autoritaire",
+      "cles": [
+        "autoritaire"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "axe-01",
+      "mot": "axe",
+      "cles": [
+        "axe"
+      ],
+      "categories": [
+        "methodologie"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "bataillon-01",
+      "mot": "bataillon",
+      "cles": [
+        "bataillon"
+      ],
+      "categories": [
+        "histoire-culture",
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "bedaine-01",
+      "mot": "bedaine",
+      "cles": [
+        "bedaine"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "bienveillant-01",
+      "mot": "bienveillant",
+      "cles": [
+        "bienveillant"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "biographique-01",
+      "mot": "biographique",
+      "cles": [
+        "biographique"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "blason-01",
+      "mot": "blason",
+      "cles": [
+        "blason"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "boheme-01",
+      "mot": "bohème",
+      "cles": [
+        "boheme"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "bonnet-rouge-01",
+      "mot": "bonnet rouge",
+      "cles": [
+        "bonnet rouge"
+      ],
+      "categories": [
+        "histoire-culture",
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "breloque-01",
+      "mot": "breloque",
+      "cles": [
+        "breloque"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "calice-01",
+      "mot": "calice",
+      "cles": [
+        "calice"
+      ],
+      "categories": [
+        "histoire-culture",
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "carcan-01",
+      "mot": "carcan",
+      "cles": [
+        "carcan"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "caricature-01",
+      "mot": "caricature",
+      "cles": [
+        "caricature"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "cesure-01",
+      "mot": "césure",
+      "cles": [
+        "cesure"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "champ-lexical-01",
+      "mot": "champ lexical",
+      "cles": [
+        "champ lexical"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "charnel-01",
+      "mot": "charnel",
+      "cles": [
+        "charnel"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "chaste-01",
+      "mot": "chaste",
+      "cles": [
+        "chaste"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "chimere-01",
+      "mot": "chimère",
+      "cles": [
+        "chimere"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "clerical-01",
+      "mot": "clérical",
+      "cles": [
+        "clerical"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "codifie-01",
+      "mot": "codifié",
+      "cles": [
+        "codifie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "communion-01",
+      "mot": "communion",
+      "cles": [
+        "communion"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "comparaison-01",
+      "mot": "comparaison",
+      "cles": [
+        "comparaison"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "concept-01",
+      "mot": "concept",
+      "cles": [
+        "concept"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "conception-01",
+      "mot": "conception",
+      "cles": [
+        "conception"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "conformisme-01",
+      "mot": "conformisme",
+      "cles": [
+        "conformisme"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "contrainte-01",
+      "mot": "contrainte",
+      "cles": [
+        "contrainte"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "contraste-01",
+      "mot": "contraste",
+      "cles": [
+        "contraste"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "convention-01",
+      "mot": "convention",
+      "cles": [
+        "convention"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "convoquer-01",
+      "mot": "convoquer",
+      "cles": [
+        "convoquer"
+      ],
+      "categories": [
+        "verbes-consigne"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "cresson-01",
+      "mot": "cresson",
+      "cles": [
+        "cresson"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "creve-01",
+      "mot": "crevé",
+      "cles": [
+        "creve"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "dada-01",
+      "mot": "dada",
+      "cles": [
+        "dada"
+      ],
+      "categories": [
+        "vocabulaire-ancien"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "damasse-01",
+      "mot": "damassé",
+      "cles": [
+        "damasse"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "decalage-01",
+      "mot": "décalage",
+      "cles": [
+        "decalage"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "dedain-01",
+      "mot": "dédain",
+      "cles": [
+        "dedain"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "denigrer-01",
+      "mot": "dénigrer",
+      "cles": [
+        "denigrer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "denoncer-01",
+      "mot": "dénoncer",
+      "cles": [
+        "denoncer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "deploiement-01",
+      "mot": "déploiement",
+      "cles": [
+        "deploiement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "deshumanisation-01",
+      "mot": "déshumanisation",
+      "cles": [
+        "deshumanisation"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "detournement-01",
+      "mot": "détournement",
+      "cles": [
+        "detournement"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "detresse-01",
+      "mot": "détresse",
+      "cles": [
+        "detresse"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "devalorisant-01",
+      "mot": "dévalorisant",
+      "cles": [
+        "devalorisant"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "devot-01",
+      "mot": "dévot",
+      "cles": [
+        "devot"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "dimension-01",
+      "mot": "dimension",
+      "cles": [
+        "dimension"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "ecarlate-01",
+      "mot": "écarlate",
+      "cles": [
+        "ecarlate"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "echo-litteraire-01",
+      "mot": "écho littéraire",
+      "cles": [
+        "echo litteraire"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "eclosion-01",
+      "mot": "éclosion",
+      "cles": [
+        "eclosion"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "effare-01",
+      "mot": "effaré",
+      "cles": [
+        "effare"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "eglantier-01",
+      "mot": "églantier",
+      "cles": [
+        "eglantier"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "egrener-01",
+      "mot": "égrener",
+      "cles": [
+        "egrener"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "emancipation-01",
+      "mot": "émancipation",
+      "cles": [
+        "emancipation"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "en-proie-a-01",
+      "mot": "en proie à",
+      "cles": [
+        "en proie a"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "encens-01",
+      "mot": "encens",
+      "cles": [
+        "encens"
+      ],
+      "categories": [
+        "histoire-culture",
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "enjambement-01",
+      "mot": "enjambement",
+      "cles": [
+        "enjambement"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "enjeu-01",
+      "mot": "enjeu",
+      "cles": [
+        "enjeu"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "epanchement-01",
+      "mot": "épanchement",
+      "cles": [
+        "epanchement"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "epris-de-01",
+      "mot": "épris de",
+      "cles": [
+        "epris de"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "errance-01",
+      "mot": "errance",
+      "cles": [
+        "errance"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "erudit-01",
+      "mot": "érudit",
+      "cles": [
+        "erudit"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "esthetique-01",
+      "mot": "esthétique",
+      "cles": [
+        "esthetique"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "estompe-01",
+      "mot": "estompé",
+      "cles": [
+        "estompe"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "etroitesse-d-esprit-01",
+      "mot": "étroitesse d'esprit",
+      "cles": [
+        "etroitesse d esprit"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "exacerbe-01",
+      "mot": "exacerbé",
+      "cles": [
+        "exacerbe"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "exalter-01",
+      "mot": "exalter",
+      "cles": [
+        "exalter"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "expliciter-01",
+      "mot": "expliciter",
+      "cles": [
+        "expliciter"
+      ],
+      "categories": [
+        "verbes-consigne"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "exploiter-une-citation-01",
+      "mot": "exploiter une citation",
+      "cles": [
+        "exploiter une citation"
+      ],
+      "categories": [
+        "methodologie"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "fatuite-01",
+      "mot": "fatuité",
+      "cles": [
+        "fatuite"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "feal-01",
+      "mot": "féal",
+      "cles": [
+        "feal"
+      ],
+      "categories": [
+        "vocabulaire-ancien"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "flamand-01",
+      "mot": "flamand",
+      "cles": [
+        "flamand"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "foisonnant-01",
+      "mot": "foisonnant",
+      "cles": [
+        "foisonnant"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "formaliser-01",
+      "mot": "formaliser",
+      "cles": [
+        "formaliser"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "frou-frou-01",
+      "mot": "frou-frou",
+      "cles": [
+        "frou frou"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "fugue-01",
+      "mot": "fugue",
+      "cles": [
+        "fugue"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "glaieul-01",
+      "mot": "glaïeul",
+      "cles": [
+        "glaieul"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "grandiloquence-01",
+      "mot": "grandiloquence",
+      "cles": [
+        "grandiloquence"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "grivois-01",
+      "mot": "grivois",
+      "cles": [
+        "grivois"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "haillon-01",
+      "mot": "haillon",
+      "cles": [
+        "haillon"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "heterometrique-01",
+      "mot": "hétérométrique",
+      "cles": [
+        "heterometrique"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "hors-sujet-01",
+      "mot": "hors-sujet",
+      "cles": [
+        "hors sujet"
+      ],
+      "categories": [
+        "methodologie"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "hosanna-01",
+      "mot": "hosanna",
+      "cles": [
+        "hosanna",
+        "hosannah"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "hostile-01",
+      "mot": "hostile",
+      "cles": [
+        "hostile"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "hypallage-01",
+      "mot": "hypallage",
+      "cles": [
+        "hypallage"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "hypocoristique-01",
+      "mot": "hypocoristique",
+      "cles": [
+        "hypocoristique"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "hypocrisie-01",
+      "mot": "hypocrisie",
+      "cles": [
+        "hypocrisie"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "ideal-01",
+      "mot": "idéal",
+      "cles": [
+        "ideal"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "idealiser-01",
+      "mot": "idéaliser",
+      "cles": [
+        "idealiser"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "idyllique-01",
+      "mot": "idyllique",
+      "cles": [
+        "idyllique"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "imbrique-01",
+      "mot": "imbriqué",
+      "cles": [
+        "imbrique"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "implicite-01",
+      "mot": "implicite",
+      "cles": [
+        "implicite"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "indifference-01",
+      "mot": "indifférence",
+      "cles": [
+        "indifference"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "innover-01",
+      "mot": "innover",
+      "cles": [
+        "innover"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "insaisissable-01",
+      "mot": "insaisissable",
+      "cles": [
+        "insaisissable"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "insouciance-01",
+      "mot": "insouciance",
+      "cles": [
+        "insouciance"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "insurge-01",
+      "mot": "insurgé",
+      "cles": [
+        "insurge"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "intemporel-01",
+      "mot": "intemporel",
+      "cles": [
+        "intemporel"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "interjection-01",
+      "mot": "interjection",
+      "cles": [
+        "interjection"
+      ],
+      "categories": [
+        "notions-grammaticales"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "intuition-01",
+      "mot": "intuition",
+      "cles": [
+        "intuition"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "ironie-01",
+      "mot": "ironie",
+      "cles": [
+        "ironie"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "irreverence-01",
+      "mot": "irrévérence",
+      "cles": [
+        "irreverence"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "jalonner-01",
+      "mot": "jalonner",
+      "cles": [
+        "jalonner"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "jusques-01",
+      "mot": "jusques",
+      "cles": [
+        "jusques"
+      ],
+      "categories": [
+        "vocabulaire-ancien"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "langage-soutenu-01",
+      "mot": "langage soutenu",
+      "cles": [
+        "langage soutenu"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "libertaire-01",
+      "mot": "libertaire",
+      "cles": [
+        "libertaire"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "luzerne-01",
+      "mot": "luzerne",
+      "cles": [
+        "luzerne"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "lyre-01",
+      "mot": "lyre",
+      "cles": [
+        "lyre"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "lyrisme-impersonnel-01",
+      "mot": "lyrisme impersonnel",
+      "cles": [
+        "lyrisme impersonnel"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "marginalisation-01",
+      "mot": "marginalisation",
+      "cles": [
+        "marginalisation"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "melancolie-01",
+      "mot": "mélancolie",
+      "cles": [
+        "melancolie"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "melioratif-01",
+      "mot": "mélioratif",
+      "cles": [
+        "melioratif"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "mesquin-01",
+      "mot": "mesquin",
+      "cles": [
+        "mesquin"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "metaphore-01",
+      "mot": "métaphore",
+      "cles": [
+        "metaphore"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "mettre-a-distance-01",
+      "mot": "mettre à distance",
+      "cles": [
+        "mettre a distance"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "mettre-en-oeuvre-01",
+      "mot": "mettre en œuvre",
+      "cles": [
+        "mettre en oeuvre"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "meurtrir-01",
+      "mot": "meurtrir",
+      "cles": [
+        "meurtrir"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "mitraille-01",
+      "mot": "mitraille",
+      "cles": [
+        "mitraille"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "mobiliser-01",
+      "mot": "mobiliser",
+      "cles": [
+        "mobiliser"
+      ],
+      "categories": [
+        "verbes-consigne"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "muse-01",
+      "mot": "Muse",
+      "cles": [
+        "muse"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "narine-01",
+      "mot": "narine",
+      "cles": [
+        "narine"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "nationalisme-01",
+      "mot": "nationalisme",
+      "cles": [
+        "nationalisme"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "neologisme-01",
+      "mot": "néologisme",
+      "cles": [
+        "neologisme"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "nubile-01",
+      "mot": "nubile",
+      "cles": [
+        "nubile"
+      ],
+      "categories": [
+        "vocabulaire-ancien"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "objectivite-01",
+      "mot": "objectivité",
+      "cles": [
+        "objectivite"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "obsession-01",
+      "mot": "obsession",
+      "cles": [
+        "obsession"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "octosyllabe-01",
+      "mot": "octosyllabe",
+      "cles": [
+        "octosyllabe"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "omnipresent-01",
+      "mot": "omniprésent",
+      "cles": [
+        "omnipresent"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "oralite-01",
+      "mot": "oralité",
+      "cles": [
+        "oralite"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "ordre-etabli-01",
+      "mot": "ordre établi",
+      "cles": [
+        "ordre etabli"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "pacifiste-01",
+      "mot": "pacifiste",
+      "cles": [
+        "pacifiste"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "paletot-01",
+      "mot": "paletot",
+      "cles": [
+        "paletot"
+      ],
+      "categories": [
+        "vocabulaire-ancien",
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "panache-01",
+      "mot": "panache",
+      "cles": [
+        "panache"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "paradoxal-01",
+      "mot": "paradoxal",
+      "cles": [
+        "paradoxal"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "parodie-01",
+      "mot": "parodie",
+      "cles": [
+        "parodie"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "passager-01",
+      "mot": "passager",
+      "cles": [
+        "passager"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "passer-au-crible-01",
+      "mot": "passer au crible",
+      "cles": [
+        "passer au crible"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "patriotique-01",
+      "mot": "patriotique",
+      "cles": [
+        "patriotique"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "pejoratif-01",
+      "mot": "péjoratif",
+      "cles": [
+        "pejoratif"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "perception-01",
+      "mot": "perception",
+      "cles": [
+        "perception"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "personnification-01",
+      "mot": "personnification",
+      "cles": [
+        "personnification"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "pertinent-01",
+      "mot": "pertinent",
+      "cles": [
+        "pertinent"
+      ],
+      "categories": [
+        "methodologie"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "pervertir-01",
+      "mot": "pervertir",
+      "cles": [
+        "pervertir"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "petit-poucet-01",
+      "mot": "Petit Poucet",
+      "cles": [
+        "petit poucet"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "plan-analytique-01",
+      "mot": "plan analytique",
+      "cles": [
+        "plan analytique"
+      ],
+      "categories": [
+        "methodologie"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "plan-thematique-01",
+      "mot": "plan thématique",
+      "cles": [
+        "plan thematique"
+      ],
+      "categories": [
+        "methodologie"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "precoce-01",
+      "mot": "précoce",
+      "cles": [
+        "precoce"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "premices-01",
+      "mot": "prémices",
+      "cles": [
+        "premices"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "prendre-le-contrepied-01",
+      "mot": "prendre le contrepied",
+      "cles": [
+        "prendre le contrepied"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "prendre-parti-01",
+      "mot": "prendre parti",
+      "cles": [
+        "prendre parti"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "primer-sur-01",
+      "mot": "primer sur",
+      "cles": [
+        "primer sur"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "problematique-01",
+      "mot": "problématique",
+      "cles": [
+        "problematique"
+      ],
+      "categories": [
+        "methodologie"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "programme-poetique-01",
+      "mot": "programme poétique",
+      "cles": [
+        "programme poetique"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "proner-01",
+      "mot": "prôner",
+      "cles": [
+        "proner"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "propagande-01",
+      "mot": "propagande",
+      "cles": [
+        "propagande"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "prosaique-01",
+      "mot": "prosaïque",
+      "cles": [
+        "prosaique"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "pudeur-01",
+      "mot": "pudeur",
+      "cles": [
+        "pudeur"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "puiser-01",
+      "mot": "puiser",
+      "cles": [
+        "puiser"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "qualifier-01",
+      "mot": "qualifier",
+      "cles": [
+        "qualifier"
+      ],
+      "categories": [
+        "verbes-consigne"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "quatrain-01",
+      "mot": "quatrain",
+      "cles": [
+        "quatrain"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "quete-01",
+      "mot": "quête",
+      "cles": [
+        "quete"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "railler-01",
+      "mot": "railler",
+      "cles": [
+        "railler"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "rapport-au-monde-01",
+      "mot": "rapport au monde",
+      "cles": [
+        "rapport au monde"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "rapport-de-force-01",
+      "mot": "rapport de force",
+      "cles": [
+        "rapport de force"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "recurrent-01",
+      "mot": "récurrent",
+      "cles": [
+        "recurrent"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "reformuler-01",
+      "mot": "reformuler",
+      "cles": [
+        "reformuler"
+      ],
+      "categories": [
+        "verbes-consigne"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "refuge-01",
+      "mot": "refuge",
+      "cles": [
+        "refuge"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "reinventer-01",
+      "mot": "réinventer",
+      "cles": [
+        "reinventer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "rejet-01",
+      "mot": "rejet",
+      "cles": [
+        "rejet"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "relativiser-01",
+      "mot": "relativiser",
+      "cles": [
+        "relativiser"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "renouveler-01",
+      "mot": "renouveler",
+      "cles": [
+        "renouveler"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "reperer-01",
+      "mot": "repérer",
+      "cles": [
+        "reperer"
+      ],
+      "categories": [
+        "verbes-consigne"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "requisitoire-01",
+      "mot": "réquisitoire",
+      "cles": [
+        "requisitoire"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "restituer-01",
+      "mot": "restituer",
+      "cles": [
+        "restituer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "retrospectivement-01",
+      "mot": "rétrospectivement",
+      "cles": [
+        "retrospectivement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "revendication-01",
+      "mot": "revendication",
+      "cles": [
+        "revendication"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "revolte-01",
+      "mot": "révolte",
+      "cles": [
+        "revolte"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "rhetorique-01",
+      "mot": "rhétorique",
+      "cles": [
+        "rhetorique"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "rimes-croisees-01",
+      "mot": "rimes croisées",
+      "cles": [
+        "rimes croisees"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "rimes-embrassees-01",
+      "mot": "rimes embrassées",
+      "cles": [
+        "rimes embrassees"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "rupture-01",
+      "mot": "rupture",
+      "cles": [
+        "rupture"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "s-affranchir-01",
+      "mot": "s'affranchir",
+      "cles": [
+        "s affranchir"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "sans-lendemain-01",
+      "mot": "sans lendemain",
+      "cles": [
+        "sans lendemain"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "satire-01",
+      "mot": "satire",
+      "cles": [
+        "satire"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "sclerose-01",
+      "mot": "sclérosé",
+      "cles": [
+        "sclerose"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "sens-figure-01",
+      "mot": "sens figuré",
+      "cles": [
+        "sens figure"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "sens-propre-01",
+      "mot": "sens propre",
+      "cles": [
+        "sens propre"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "sensualite-01",
+      "mot": "sensualité",
+      "cles": [
+        "sensualite"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "seve-01",
+      "mot": "sève",
+      "cles": [
+        "seve"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "solennite-01",
+      "mot": "solennité",
+      "cles": [
+        "solennite"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "sonnet-01",
+      "mot": "sonnet",
+      "cles": [
+        "sonnet"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "sou-01",
+      "mot": "sou",
+      "cles": [
+        "sou"
+      ],
+      "categories": [
+        "histoire-culture",
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "souligner-01",
+      "mot": "souligner",
+      "cles": [
+        "souligner"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "soumission-01",
+      "mot": "soumission",
+      "cles": [
+        "soumission"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "soupirail-01",
+      "mot": "soupirail",
+      "cles": [
+        "soupirail",
+        "soupiraux"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "subjectif-01",
+      "mot": "subjectif",
+      "cles": [
+        "subjectif"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "suggerer-01",
+      "mot": "suggérer",
+      "cles": [
+        "suggerer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "synesthesie-01",
+      "mot": "synesthésie",
+      "cles": [
+        "synesthesie"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "synthese-01",
+      "mot": "synthèse",
+      "cles": [
+        "synthese"
+      ],
+      "categories": [
+        "methodologie"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "systeme-de-valeurs-01",
+      "mot": "système de valeurs",
+      "cles": [
+        "systeme de valeurs"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "tartufe-01",
+      "mot": "Tartufe",
+      "cles": [
+        "tartufe",
+        "tartuffe"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "tercet-01",
+      "mot": "tercet",
+      "cles": [
+        "tercet"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "tetrasyllabe-01",
+      "mot": "tétrasyllabe",
+      "cles": [
+        "tetrasyllabe"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "tisonner-01",
+      "mot": "tisonner",
+      "cles": [
+        "tisonner"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "tonalite-epique-01",
+      "mot": "tonalité épique",
+      "cles": [
+        "tonalite epique"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "tonalite-lyrique-01",
+      "mot": "tonalité lyrique",
+      "cles": [
+        "tonalite lyrique"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "tonalite-pathetique-01",
+      "mot": "tonalité pathétique",
+      "cles": [
+        "tonalite pathetique"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "tourner-en-derision-01",
+      "mot": "tourner en dérision",
+      "cles": [
+        "tourner en derision"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "transitoire-01",
+      "mot": "transitoire",
+      "cles": [
+        "transitoire"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "trivial-01",
+      "mot": "trivial",
+      "cles": [
+        "trivial"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "tumultueux-01",
+      "mot": "tumultueux",
+      "cles": [
+        "tumultueux"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "une-fin-en-soi-01",
+      "mot": "une fin en soi",
+      "cles": [
+        "une fin en soi"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "universel-01",
+      "mot": "universel",
+      "cles": [
+        "universel"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "utopie-01",
+      "mot": "utopie",
+      "cles": [
+        "utopie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "venus-01",
+      "mot": "Vénus",
+      "cles": [
+        "venus"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "vitalite-01",
+      "mot": "vitalité",
+      "cles": [
+        "vitalite"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "volta-01",
+      "mot": "volta",
+      "cles": [
+        "volta"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "zeus-01",
+      "mot": "Zeus",
+      "cles": [
+        "zeus"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "a-verifier",
+      "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    }
+  ]
 }
