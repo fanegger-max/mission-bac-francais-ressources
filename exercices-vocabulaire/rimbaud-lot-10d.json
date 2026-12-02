@@ -1,7 +1,7 @@
 {
   "version": 1,
   "lot": "10D",
-  "statut": "a-verifier",
+  "statut": "valide",
   "exercices": [
     {
       "id": "lex-sujets-consignes-01",
@@ -18,10 +18,10 @@
         "dissertation",
         "methodologie"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "consigne": "Choisissez la proposition qui correspond le mieux au travail demandé.",
           "phrase": "Repérez les termes importants, puis reformulez le sujet et mobilisez vos connaissances.",
           "aides": [
             "reperer-01",
@@ -31,8 +31,8 @@
           ],
           "choix": [
             "Identifier les mots importants, exprimer le sujet autrement, puis utiliser les connaissances utiles.",
-            "Recopier le sujet et réciter tout le cours.",
-            "Donner immédiatement son avis."
+            "Identifier les idées importantes et donner son avis personnel sur le sujet.",
+            "Reformuler les connaissances du cours sans sélectionner celles qui répondent au sujet."
           ],
           "reponses": [
             "Identifier les mots importants, exprimer le sujet autrement, puis utiliser les connaissances utiles."
@@ -40,7 +40,14 @@
           "correction": "Identifier les mots importants, exprimer le sujet autrement, puis utiliser les connaissances utiles.",
           "criteres": [
             "Le choix est justifié à partir des mots du sujet ou de la consigne."
-          ]
+          ],
+          "suite": {
+            "consigne": "Justifiez votre choix en vous appuyant sur les termes du sujet ou de la consigne.",
+            "correction": "Identifier les mots importants, exprimer le sujet autrement, puis utiliser les connaissances utiles.",
+            "criteres": [
+              "Le choix est justifié à partir des mots du sujet ou de la consigne."
+            ]
+          }
         },
         "intermediaire": {
           "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
@@ -81,19 +88,19 @@
         "dissertation",
         "methodologie"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "consigne": "Choisissez la proposition qui correspond le mieux au travail demandé.",
           "phrase": "En quoi la poésie permet-elle de porter un regard nouveau sur le quotidien ?",
           "aides": [
             "enjeu-01",
             "problematique-01"
           ],
           "choix": [
-            "Présenter la biographie du poète.",
-            "Examiner comment l'écriture poétique transforme notre perception du quotidien.",
-            "Énumérer les formes poétiques."
+            "Étudier comment la poésie représente fidèlement les réalités ordinaires.",
+            "Examiner pourquoi les poètes choisissent des sujets quotidiens.",
+            "Examiner comment l'écriture poétique transforme notre perception du quotidien."
           ],
           "reponses": [
             "Examiner comment l'écriture poétique transforme notre perception du quotidien."
@@ -101,7 +108,14 @@
           "correction": "Examiner comment l'écriture poétique transforme notre perception du quotidien.",
           "criteres": [
             "Le choix est justifié à partir des mots du sujet ou de la consigne."
-          ]
+          ],
+          "suite": {
+            "consigne": "Justifiez votre choix en vous appuyant sur les termes du sujet ou de la consigne.",
+            "correction": "Examiner comment l'écriture poétique transforme notre perception du quotidien.",
+            "criteres": [
+              "Le choix est justifié à partir des mots du sujet ou de la consigne."
+            ]
+          }
         },
         "intermediaire": {
           "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
@@ -141,10 +155,10 @@
         "dissertation",
         "methodologie"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "consigne": "Choisissez la proposition qui correspond le mieux au travail demandé.",
           "phrase": "La création poétique est-elle nécessairement une forme d'émancipation ?",
           "aides": [
             "emancipation-01",
@@ -152,9 +166,9 @@
             "s-affranchir-01"
           ],
           "choix": [
-            "Montrer seulement que le poète voyage.",
-            "Décrire uniquement les règles de versification.",
-            "Examiner si créer implique toujours de se libérer de contraintes."
+            "Montrer comment la poésie exprime le désir de liberté.",
+            "Examiner si créer implique toujours de se libérer de contraintes.",
+            "Étudier les différentes contraintes auxquelles les poètes sont soumis."
           ],
           "reponses": [
             "Examiner si créer implique toujours de se libérer de contraintes."
@@ -162,7 +176,14 @@
           "correction": "Examiner si créer implique toujours de se libérer de contraintes.",
           "criteres": [
             "Le choix est justifié à partir des mots du sujet ou de la consigne."
-          ]
+          ],
+          "suite": {
+            "consigne": "Justifiez votre choix en vous appuyant sur les termes du sujet ou de la consigne.",
+            "correction": "Examiner si créer implique toujours de se libérer de contraintes.",
+            "criteres": [
+              "Le choix est justifié à partir des mots du sujet ou de la consigne."
+            ]
+          }
         },
         "intermediaire": {
           "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
@@ -204,10 +225,10 @@
         "dissertation",
         "methodologie"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "consigne": "Choisissez la proposition qui correspond le mieux au travail demandé.",
           "phrase": "Comment la poésie exprime-t-elle une aspiration à l'idéal ?",
           "aides": [
             "ideal-01",
@@ -217,8 +238,8 @@
           ],
           "choix": [
             "Étudier comment l'écriture exprime le désir d'atteindre une valeur ou un modèle.",
-            "Montrer que tous les poètes atteignent la perfection.",
-            "Raconter uniquement les voyages du poète."
+            "Étudier comment les poètes parviennent à réaliser leur idéal.",
+            "Décrire les valeurs idéales présentes dans les poèmes sans étudier leur expression."
           ],
           "reponses": [
             "Étudier comment l'écriture exprime le désir d'atteindre une valeur ou un modèle."
@@ -226,7 +247,14 @@
           "correction": "Étudier comment l'écriture exprime le désir d'atteindre une valeur ou un modèle.",
           "criteres": [
             "Le choix est justifié à partir des mots du sujet ou de la consigne."
-          ]
+          ],
+          "suite": {
+            "consigne": "Justifiez votre choix en vous appuyant sur les termes du sujet ou de la consigne.",
+            "correction": "Étudier comment l'écriture exprime le désir d'atteindre une valeur ou un modèle.",
+            "criteres": [
+              "Le choix est justifié à partir des mots du sujet ou de la consigne."
+            ]
+          }
         },
         "intermediaire": {
           "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
@@ -269,10 +297,10 @@
         "dissertation",
         "methodologie"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "consigne": "Choisissez la proposition qui correspond le mieux au travail demandé.",
           "phrase": "Dans quelle mesure un poète peut-il renouveler les formes dont il hérite ?",
           "aides": [
             "programme-poetique-01",
@@ -281,9 +309,9 @@
             "reinventer-01"
           ],
           "choix": [
-            "Prouver qu'il abandonne nécessairement toutes les traditions.",
-            "Examiner comment et jusqu'à quel point il transforme des formes existantes.",
-            "Décrire uniquement les formes anciennes."
+            "Étudier les formes traditionnelles conservées par les poètes.",
+            "Examiner comment le poète invente des formes entièrement nouvelles.",
+            "Examiner comment et jusqu'à quel point il transforme des formes existantes."
           ],
           "reponses": [
             "Examiner comment et jusqu'à quel point il transforme des formes existantes."
@@ -291,7 +319,14 @@
           "correction": "Examiner comment et jusqu'à quel point il transforme des formes existantes.",
           "criteres": [
             "Le choix est justifié à partir des mots du sujet ou de la consigne."
-          ]
+          ],
+          "suite": {
+            "consigne": "Justifiez votre choix en vous appuyant sur les termes du sujet ou de la consigne.",
+            "correction": "Examiner comment et jusqu'à quel point il transforme des formes existantes.",
+            "criteres": [
+              "Le choix est justifié à partir des mots du sujet ou de la consigne."
+            ]
+          }
         },
         "intermediaire": {
           "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
@@ -333,10 +368,10 @@
         "dissertation",
         "methodologie"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "consigne": "Choisissez la proposition qui correspond le mieux au travail demandé.",
           "phrase": "La poésie de révolte se limite-t-elle à la dénonciation des injustices ?",
           "aides": [
             "revolte-01",
@@ -344,9 +379,9 @@
             "satire-01"
           ],
           "choix": [
-            "Énumérer les injustices sans discuter la restriction.",
-            "Prouver que toute poésie est satirique.",
-            "Examiner si la condamnation des injustices constitue son unique dimension."
+            "Montrer que la révolte constitue un thème important de la poésie.",
+            "Examiner si la condamnation des injustices constitue son unique dimension.",
+            "Étudier les procédés employés pour dénoncer les injustices."
           ],
           "reponses": [
             "Examiner si la condamnation des injustices constitue son unique dimension."
@@ -354,7 +389,14 @@
           "correction": "Examiner si la condamnation des injustices constitue son unique dimension.",
           "criteres": [
             "Le choix est justifié à partir des mots du sujet ou de la consigne."
-          ]
+          ],
+          "suite": {
+            "consigne": "Justifiez votre choix en vous appuyant sur les termes du sujet ou de la consigne.",
+            "correction": "Examiner si la condamnation des injustices constitue son unique dimension.",
+            "criteres": [
+              "Le choix est justifié à partir des mots du sujet ou de la consigne."
+            ]
+          }
         },
         "intermediaire": {
           "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
@@ -395,10 +437,10 @@
         "dissertation",
         "methodologie"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "consigne": "Choisissez la proposition qui correspond le mieux au travail demandé.",
           "phrase": "Justifiez votre argument à l'aide d'une citation pertinente.",
           "aides": [
             "argument-01",
@@ -407,8 +449,8 @@
           ],
           "choix": [
             "Choisir une citation adaptée et expliquer son lien avec l'argument.",
-            "Recopier une citation sans l'expliquer.",
-            "Choisir la citation la plus longue."
+            "Choisir une citation portant sur le même thème sans expliquer son rapport avec l'argument.",
+            "Expliquer le sens général d'une citation sans la relier à l'argument."
           ],
           "reponses": [
             "Choisir une citation adaptée et expliquer son lien avec l'argument."
@@ -416,7 +458,14 @@
           "correction": "Choisir une citation adaptée et expliquer son lien avec l'argument.",
           "criteres": [
             "Le choix est justifié à partir des mots du sujet ou de la consigne."
-          ]
+          ],
+          "suite": {
+            "consigne": "Justifiez votre choix en vous appuyant sur les termes du sujet ou de la consigne.",
+            "correction": "Choisir une citation adaptée et expliquer son lien avec l'argument.",
+            "criteres": [
+              "Le choix est justifié à partir des mots du sujet ou de la consigne."
+            ]
+          }
         },
         "intermediaire": {
           "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
@@ -457,10 +506,10 @@
         "dissertation",
         "methodologie"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "consigne": "Choisissez la proposition qui correspond le mieux au travail demandé.",
           "phrase": "Comment le poète exprime-t-il son désir de liberté ?",
           "aides": [
             "axe-01",
@@ -468,9 +517,9 @@
             "plan-thematique-01"
           ],
           "choix": [
-            "Organiser obligatoirement une partie oui et une partie non.",
-            "Organiser la réponse autour de différentes formes ou manifestations de ce désir.",
-            "Suivre uniquement l'ordre des poèmes."
+            "Organiser le devoir autour des causes du désir de liberté.",
+            "Organiser le devoir autour des limites de la liberté du poète.",
+            "Organiser la réponse autour de différentes formes ou manifestations de ce désir."
           ],
           "reponses": [
             "Organiser la réponse autour de différentes formes ou manifestations de ce désir."
@@ -478,7 +527,14 @@
           "correction": "Organiser la réponse autour de différentes formes ou manifestations de ce désir.",
           "criteres": [
             "Le choix est justifié à partir des mots du sujet ou de la consigne."
-          ]
+          ],
+          "suite": {
+            "consigne": "Justifiez votre choix en vous appuyant sur les termes du sujet ou de la consigne.",
+            "correction": "Organiser la réponse autour de différentes formes ou manifestations de ce désir.",
+            "criteres": [
+              "Le choix est justifié à partir des mots du sujet ou de la consigne."
+            ]
+          }
         },
         "intermediaire": {
           "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
@@ -519,10 +575,10 @@
         "dissertation",
         "methodologie"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "consigne": "Choisissez la proposition qui correspond le mieux au travail demandé.",
           "phrase": "Faites une synthèse des différentes manifestations de la liberté dans le recueil.",
           "aides": [
             "synthese-01",
@@ -530,9 +586,9 @@
             "pertinent-01"
           ],
           "choix": [
-            "Recopier intégralement le cours.",
-            "Raconter toute la vie du poète.",
-            "Organiser les idées essentielles et montrer leurs liens."
+            "Développer une seule manifestation de la liberté.",
+            "Organiser les idées essentielles et montrer leurs liens.",
+            "Présenter successivement chaque poème sans rapprocher les idées."
           ],
           "reponses": [
             "Organiser les idées essentielles et montrer leurs liens."
@@ -540,7 +596,14 @@
           "correction": "Organiser les idées essentielles et montrer leurs liens.",
           "criteres": [
             "Le choix est justifié à partir des mots du sujet ou de la consigne."
-          ]
+          ],
+          "suite": {
+            "consigne": "Justifiez votre choix en vous appuyant sur les termes du sujet ou de la consigne.",
+            "correction": "Organiser les idées essentielles et montrer leurs liens.",
+            "criteres": [
+              "Le choix est justifié à partir des mots du sujet ou de la consigne."
+            ]
+          }
         },
         "intermediaire": {
           "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
@@ -581,10 +644,10 @@
         "dissertation",
         "methodologie"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "consigne": "Choisissez la proposition qui correspond le mieux au travail demandé.",
           "phrase": "Explicitez le sens de cette phrase : « Il a brisé ses chaînes. » dans un contexte où un personnage quitte un milieu oppressif.",
           "aides": [
             "implicite-01",
@@ -593,8 +656,8 @@
           ],
           "choix": [
             "Expliquer que le personnage se libère de contraintes, sans nécessairement briser des chaînes matérielles.",
-            "Affirmer qu'il a détruit un objet métallique.",
-            "Relever uniquement le verbe briser."
+            "Expliquer que le personnage a changé de lieu sans préciser le sens de chaînes.",
+            "Expliquer le sens matériel de chaînes indépendamment du contexte."
           ],
           "reponses": [
             "Expliquer que le personnage se libère de contraintes, sans nécessairement briser des chaînes matérielles."
@@ -602,10 +665,17 @@
           "correction": "Expliquer que le personnage se libère de contraintes, sans nécessairement briser des chaînes matérielles.",
           "criteres": [
             "Le choix est justifié à partir des mots du sujet ou de la consigne."
-          ]
+          ],
+          "suite": {
+            "consigne": "Justifiez votre choix en vous appuyant sur les termes du sujet ou de la consigne.",
+            "correction": "Expliquer que le personnage se libère de contraintes, sans nécessairement briser des chaînes matérielles.",
+            "criteres": [
+              "Le choix est justifié à partir des mots du sujet ou de la consigne."
+            ]
+          }
         },
         "intermediaire": {
-          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "consigne": "Expliquez le sens figuré de la phrase en vous appuyant sur le contexte.",
           "phrase": "Explicitez le sens de cette phrase : « Il a brisé ses chaînes. » dans un contexte où un personnage quitte un milieu oppressif.",
           "aides": [
             "implicite-01",
