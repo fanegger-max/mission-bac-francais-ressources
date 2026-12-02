@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "source": "corpus/oeuvres/rimbaud-cahiers-de-douai-lot-04.json",
+  "candidats": [
+    {
+      "mot": "haillon",
+      "categorie": "objets",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "soupirail",
+      "categorie": "objets",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "breloque",
+      "categorie": "objets",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "paletot",
+      "categorie": "objets",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "auberge",
+      "categorie": "objets",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "lyre",
+      "categorie": "objets",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "glaïeul",
+      "categorie": "flore",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "cresson",
+      "categorie": "flore",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "écarlate",
+      "categorie": "objets",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "bataillon",
+      "categorie": "histoire",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "damassé",
+      "categorie": "objets",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "autel",
+      "categorie": "objets",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "encens",
+      "categorie": "objets",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "calice",
+      "categorie": "objets",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "sou",
+      "categorie": "histoire",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "tisonner",
+      "categorie": "objets",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "églantier",
+      "categorie": "flore",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "luzerne",
+      "categorie": "flore",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "sève",
+      "categorie": "flore",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "Zeus",
+      "categorie": "mythologie",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "Muse",
+      "categorie": "mythologie",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "Vénus",
+      "categorie": "mythologie",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "anadyomène",
+      "categorie": "mythologie",
+      "priorite": "utile",
+      "statut": "a-rechercher",
+      "mutualiser_avec": "Vénus"
+    },
+    {
+      "mot": "Tartufe",
+      "categorie": "histoire",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "bonnet rouge",
+      "categorie": "histoire",
+      "priorite": "indispensable",
+      "statut": "a-rechercher"
+    },
+    {
+      "mot": "Petit Poucet",
+      "categorie": "histoire",
+      "priorite": "utile",
+      "statut": "a-rechercher"
+    }
+  ]
+}
