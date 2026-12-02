@@ -1,0 +1,312 @@
+{
+  "statut": "a-verifier",
+  "sources": [
+    "https://missionbacfrancais.fr/atelier-dissertation-rimbaud/",
+    "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-revolte-et-ideal/",
+    "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
+    "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
+  ],
+  "scope": "Relevé des ateliers et de la page de présentation des automatismes ; formes normalisées, définitions proposées, déduplication interlots à effectuer",
+  "candidats": [
+    {
+      "mot": "idéal",
+      "definition_simple": "Ce que l'on considère comme parfait et que l'on cherche à atteindre.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "absolu",
+      "definition_simple": "Ce qui est recherché sans limite ni compromis.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "quête",
+      "definition_simple": "Recherche qui demande des efforts.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "aspiration",
+      "definition_simple": "Désir profond d'atteindre quelque chose.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "révolte",
+      "definition_simple": "Refus marqué d'une situation ou d'une autorité jugée inacceptable.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "implicite",
+      "definition_simple": "Qui n'est pas dit directement mais peut être compris.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "enjeu",
+      "definition_simple": "Ce qu'il est important de comprendre ou de montrer dans une question.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "programme poétique",
+      "definition_simple": "Ensemble des principes et des objectifs qui guident la création d'un poète.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "prémices",
+      "definition_simple": "Premiers signes ou débuts de quelque chose.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "insaisissable",
+      "definition_simple": "Que l'on ne peut pas saisir, retenir ou cerner.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "épris de",
+      "definition_simple": "Très attaché à quelque chose ou à quelqu'un.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "rapport au monde",
+      "definition_simple": "Manière dont une personne perçoit le monde et entre en relation avec lui.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "biographique",
+      "definition_simple": "Qui concerne la vie d'une personne.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "sens propre",
+      "definition_simple": "Sens non figuré d'un mot dans un contexte donné.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "sens figuré",
+      "definition_simple": "Sens imagé d'un mot ou d'une expression.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "dimension",
+      "definition_simple": "Aspect particulier d'une question ou d'une situation.",
+      "theme": "comprendre-le-sujet"
+    },
+    {
+      "mot": "repérer",
+      "definition_simple": "Trouver et identifier un élément précis.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "reformuler",
+      "definition_simple": "Exprimer la même idée avec d'autres mots.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "mobiliser",
+      "definition_simple": "Utiliser des connaissances utiles pour accomplir un travail.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "convoquer",
+      "definition_simple": "Faire appel à une connaissance ou à un exemple.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "qualifier",
+      "definition_simple": "Attribuer une caractéristique à quelqu'un ou à quelque chose.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "problématique",
+      "definition_simple": "Question centrale qui guide toute la réflexion.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "axe",
+      "definition_simple": "Grande idée autour de laquelle on organise une analyse.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "plan analytique",
+      "definition_simple": "Organisation qui explique différents aspects d'une question.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "plan thématique",
+      "definition_simple": "Organisation de la réflexion selon plusieurs thèmes ou aspects.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "argument",
+      "definition_simple": "Idée avancée pour justifier une réponse ou un point de vue.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "exploiter une citation",
+      "definition_simple": "Utiliser et analyser une citation pour soutenir une idée.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "synthèse",
+      "definition_simple": "Présentation organisée des idées essentielles et de leurs liens.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "hors-sujet",
+      "definition_simple": "Développement qui ne répond pas à la question posée.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "pertinent",
+      "definition_simple": "Adapté à la question ou au problème étudié.",
+      "theme": "consignes-et-methode"
+    },
+    {
+      "mot": "anticiper",
+      "definition_simple": "Faire apparaître à l'avance quelque chose qui se développera plus tard.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "formaliser",
+      "definition_simple": "Exprimer clairement et organiser une idée ou un projet.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "appeler de ses vœux",
+      "definition_simple": "Souhaiter vivement que quelque chose se réalise.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "mettre en œuvre",
+      "definition_simple": "Passer d'une idée ou d'un projet à sa réalisation.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "innover",
+      "definition_simple": "Introduire quelque chose de nouveau.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "réinventer",
+      "definition_simple": "Transformer profondément quelque chose qui existe déjà.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "prôner",
+      "definition_simple": "Défendre une idée en recommandant de la suivre.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "carcan",
+      "definition_simple": "Au figuré, ensemble de contraintes qui limitent la liberté.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "sclérosé",
+      "definition_simple": "Au figuré, devenu rigide et incapable d'évoluer.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "imbriqué",
+      "definition_simple": "Étroitement lié à un autre élément.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "pervertir",
+      "definition_simple": "Déformer ou altérer ce qui est considéré comme bon ou authentique.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "idyllique",
+      "definition_simple": "Qui paraît parfaitement heureux, paisible ou agréable.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "communion",
+      "definition_simple": "Accord profond ou sentiment d'union avec quelqu'un ou quelque chose.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "chimère",
+      "definition_simple": "Rêve ou espoir difficile ou impossible à réaliser.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "utopie",
+      "definition_simple": "Projet de société idéale ou idéal difficile à réaliser.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "libertaire",
+      "definition_simple": "Qui défend une grande liberté individuelle et refuse les autorités imposées.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "marginalisation",
+      "definition_simple": "Mise à l'écart d'une personne ou d'un groupe.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "aller de pair",
+      "definition_simple": "Être étroitement associé à autre chose.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "fatuité",
+      "definition_simple": "Satisfaction excessive de soi-même.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "dénigrer",
+      "definition_simple": "Chercher à diminuer la valeur ou le mérite de quelqu'un.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "panache",
+      "definition_simple": "Éclat ou allure remarquable dans la manière d'agir.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "exacerbé",
+      "definition_simple": "Rendu particulièrement intense.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "grivois",
+      "definition_simple": "Qui évoque la sexualité de manière plaisante et peu délicate.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "prendre le contrepied",
+      "definition_simple": "Adopter une position opposée à celle qui est attendue ou défendue.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "relativiser",
+      "definition_simple": "Montrer qu'une idée ou un jugement doit être nuancé.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "estompé",
+      "definition_simple": "Rendu moins visible ou moins marqué.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "foisonnant",
+      "definition_simple": "Très abondant et riche en éléments.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "dédain",
+      "definition_simple": "Attitude qui montre que l'on juge quelqu'un ou quelque chose indigne d'intérêt.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "tourner en dérision",
+      "definition_simple": "Se moquer de quelqu'un ou de quelque chose pour le rendre ridicule.",
+      "theme": "redaction-et-analyse"
+    },
+    {
+      "mot": "paradoxal",
+      "definition_simple": "Qui semble contredire une idée attendue ou présenter une contradiction.",
+      "theme": "redaction-et-analyse"
+    }
+  ]
+}
