@@ -4,9 +4,9 @@
     "mot": "métaphore",
     "nature": "nom féminin",
     "sens": "Analogie implicite",
-    "definition_simple": "Figure qui rapproche deux réalités par analogie sans outil de comparaison explicite.",
+    "definition_simple": "Figure qui rapproche deux réalités en raison d'une ressemblance, sans outil de comparaison.",
     "exemple_litteraire": "Cette ville est une fourmilière.",
-    "definition_approfondie": "La ville est assimilée à une fourmilière en raison de son agitation.",
+    "definition_approfondie": "La ville (comparé) est assimilée à une fourmilière (comparant) en raison de son agitation.",
     "indice": "Repère le rapprochement sans outil comparatif.",
     "categories": [
       "notions-litteraires"
@@ -17,7 +17,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/les-figures-de-style/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "comparaison-01"
     ]
@@ -40,7 +40,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-tonalite-pathetique/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "tonalite-lyrique-01",
@@ -49,7 +49,7 @@
     "sens": "Expression des émotions",
     "definition_simple": "Tonalité qui exprime des sentiments heureux ou douloureux, souvent personnels, en accordant une place importante à la musicalité.",
     "exemple_litteraire": "Ô joie de retrouver enfin les chemins de mon enfance !",
-    "definition_approfondie": "L'exclamation traduit une émotion intense.",
+    "definition_approfondie": "L'apostrophe « Ô », l'exclamation et le vocabulaire de la joie expriment une émotion personnelle.",
     "indice": "Repère les marques de l'émotion et leur expression.",
     "categories": [
       "notions-litteraires"
@@ -60,7 +60,10 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-tonalite-lyrique/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "lyrisme-impersonnel-01"
+    ]
   },
   {
     "id": "tonalite-epique-01",
@@ -69,7 +72,7 @@
     "sens": "Grandeur exceptionnelle",
     "definition_simple": "Tonalité qui amplifie les actions et les exploits pour susciter l'admiration ou l'effroi.",
     "exemple_litteraire": "Seul face à la tempête, il défiait les montagnes d'eau.",
-    "definition_approfondie": "L'amplification donne au personnage une dimension héroïque.",
+    "definition_approfondie": "La métaphore hyperbolique « montagnes d'eau » amplifie la menace et donne au personnage une dimension héroïque.",
     "indice": "Repère les hyperboles et les images grandioses.",
     "categories": [
       "notions-litteraires"
@@ -80,7 +83,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-tonalite-epique/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "contraste-01",
@@ -99,7 +102,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "rupture-01",
@@ -118,7 +121,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "langage-soutenu-01",
@@ -137,7 +140,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "personnification-01",
@@ -157,7 +160,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/les-figures-de-style/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "metaphore-01"
     ]
@@ -167,7 +170,7 @@
     "mot": "apostrophe",
     "nature": "nom féminin",
     "sens": "Adresse directe",
-    "definition_simple": "Procédé qui consiste à s'adresser directement à une personne ou à un être réel ou imaginaire.",
+    "definition_simple": "Procédé qui consiste à s'adresser directement à une personne, un être, un objet ou une idée, réels ou imaginaires.",
     "exemple_litteraire": "Ô mer, emporte mes soucis !",
     "definition_approfondie": "Le locuteur s'adresse directement à la mer.",
     "indice": "Repère l'être ou la chose à qui le locuteur s'adresse.",
@@ -179,14 +182,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "ironie-01",
     "mot": "ironie",
     "nature": "nom féminin",
     "sens": "Décalage critique",
-    "definition_simple": "Procédé qui fait comprendre une distance critique entre ce qui est dit et ce que l'on veut faire entendre.",
+    "definition_simple": "Procédé qui fait comprendre, souvent grâce au contexte, que le locuteur prend ses distances avec ce qu'il dit, notamment pour critiquer ou se moquer.",
     "exemple_litteraire": "Quelle ponctualité ! dit-elle à son ami arrivé une heure en retard.",
     "definition_approfondie": "Le compliment apparent constitue un reproche.",
     "indice": "Compare les paroles au contexte.",
@@ -198,9 +201,12 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "satire-01"
+    ],
+    "confusions": [
+      "L'antiphrase est une forme d'ironie qui consiste à dire le contraire de ce que l'on veut faire entendre. Toute ironie n'est pas une antiphrase."
     ]
   },
   {
@@ -220,7 +226,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "constructions": [
+      "dénoncer une injustice",
+      "dénoncer un comportement"
+    ],
+    "famille": [
+      "dénonciation"
+    ]
   },
   {
     "id": "suggerer-01",
@@ -239,7 +252,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "constructions": [
+      "suggérer une idée",
+      "suggérer que"
+    ],
+    "famille": [
+      "suggestion"
+    ]
   },
   {
     "id": "accentuer-01",
@@ -258,7 +278,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "constructions": [
+      "accentuer un contraste",
+      "accentuer un effet"
+    ],
+    "synonymes": [
+      "renforcer"
+    ],
+    "confusions": [
+      "Accentuer rend un effet plus intense ; souligner attire l'attention sur un élément."
+    ],
+    "entrees_associees": [
+      "souligner-01"
+    ]
   },
   {
     "id": "souligner-01",
@@ -277,7 +310,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "constructions": [
+      "souligner un aspect",
+      "souligner que"
+    ],
+    "synonymes": [
+      "mettre en évidence"
+    ],
+    "entrees_associees": [
+      "accentuer-01"
+    ]
   },
   {
     "id": "renouveler-01",
@@ -296,7 +339,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "famille": [
+      "renouvellement",
+      "nouveau"
+    ],
+    "constructions": [
+      "renouveler une forme",
+      "renouveler un genre"
+    ]
   },
   {
     "id": "devalorisant-01",
@@ -315,7 +366,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "famille": [
+      "dévaloriser",
+      "dévalorisation",
+      "valeur"
+    ],
+    "entrees_associees": [
+      "pejoratif-01"
+    ]
   },
   {
     "id": "echo-litteraire-01",
@@ -323,8 +382,8 @@
     "nature": "locution nominale",
     "sens": "Rapprochement entre textes",
     "definition_simple": "Rapprochement perceptible entre des textes par leurs mots, leurs images, leurs thèmes ou leurs formes.",
-    "exemple_litteraire": "Un poème reprend une image célèbre d'un texte antérieur.",
-    "definition_approfondie": "Cette reprise peut rappeler le texte antérieur au lecteur.",
+    "exemple_litteraire": "Dans « Ma Bohème », Rimbaud évoque le Petit-Poucet : cette référence rappelle le conte de Perrault.",
+    "definition_approfondie": "La référence explicite à un personnage de conte établit un lien entre les deux textes.",
     "indice": "Repère les ressemblances précises sans supposer automatiquement une intention.",
     "categories": [
       "notions-litteraires"
@@ -334,7 +393,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "feal-01",
@@ -342,7 +401,7 @@
     "nature": "nom masculin",
     "sens": "fidélité à un seigneur",
     "definition_simple": "Au Moyen Âge, personne fidèle à son seigneur ; par extension, personne dévouée à quelqu'un.",
-    "exemple_courant": "Au Moyen Âge, un féal devait fidélité à son seigneur.",
+    "exemple_courant": "Dans un récit médiéval, le chevalier se présente comme le féal de son seigneur.",
     "exemple_litteraire": "Dans « Ma Bohème », le poète se dit le « féal » de la Muse.",
     "categories": [
       "vocabulaire-ancien"
@@ -352,7 +411,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "haillon-01",
@@ -361,7 +420,7 @@
     "sens": "tissu déchiré",
     "definition_simple": "Morceau de tissu déchiré ou vêtement en très mauvais état.",
     "exemple_courant": "Son vieux manteau est réduit à des haillons.",
-    "exemple_litteraire": "Dans Le Dormeur du val, l'image des haillons d'argent évoque la lumière qui accroche les herbes.",
+    "exemple_litteraire": "Dans « Le Dormeur du val », Rimbaud évoque des « haillons / D'argent ».",
     "categories": [
       "vocabulaire-concret"
     ],
@@ -370,7 +429,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "Le mot est employé métaphoriquement pour évoquer les reflets lumineux dans l'herbe."
   },
   {
     "id": "soupirail-01",
@@ -388,7 +448,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "variantes": [
       "soupiraux"
     ]
@@ -399,8 +459,8 @@
     "nature": "adjectif",
     "sens": "âge du mariage dans un usage ancien",
     "definition_simple": "Qui a atteint l'âge de pouvoir se marier, selon les usages anciens.",
-    "exemple_courant": "Dans un récit ancien, une jeune femme peut être dite nubile.",
-    "exemple_litteraire": "Dans Soleil et Chair, la terre est personnifiée et associée à la fécondité.",
+    "exemple_courant": "Dans les textes anciens, une jeune femme en âge de se marier est dite nubile.",
+    "exemple_litteraire": "Dans « Soleil et Chair », Rimbaud écrit : « Que la terre est nubile et déborde de sang ».",
     "categories": [
       "vocabulaire-ancien"
     ],
@@ -409,7 +469,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "L'adjectif appliqué à la terre contribue à sa personnification et évoque sa fécondité."
   },
   {
     "id": "breloque-01",
@@ -427,7 +488,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "effare-01",
@@ -438,14 +499,18 @@
     "exemple_courant": "Il reste effaré devant le spectacle.",
     "exemple_litteraire": "Le titre Les Effarés invite à observer l'attitude des enfants.",
     "categories": [
-      "general-abstrait"
+      "emotions-sentiments"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "famille": [
+      "effarer",
+      "effarement"
+    ]
   },
   {
     "id": "paletot-01",
@@ -464,7 +529,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "creve-01",
@@ -482,7 +547,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Dans un autre contexte, crevé peut signifier très fatigué (registre familier)."
+    ]
   },
   {
     "id": "egrener-01",
@@ -500,7 +568,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "constructions": [
+      "égrener des souvenirs",
+      "égrener des rimes"
+    ],
+    "famille": [
+      "grain"
+    ]
   },
   {
     "id": "frou-frou-01",
@@ -509,7 +584,7 @@
     "sens": "bruit léger de frottement",
     "definition_simple": "Léger bruit produit notamment par le frottement d'un tissu.",
     "exemple_courant": "On entend le frou-frou de sa robe.",
-    "exemple_litteraire": "Dans Ma Bohème, le frou-frou est associé aux étoiles.",
+    "exemple_litteraire": "Dans « Ma Bohème », les étoiles ont « un doux frou-frou ».",
     "categories": [
       "vocabulaire-concret"
     ],
@@ -518,7 +593,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "Le bruit habituellement associé à un tissu est attribué aux étoiles."
   },
   {
     "id": "auberge-01",
@@ -536,7 +612,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "lyre-01",
@@ -547,14 +623,18 @@
     "exemple_courant": "Le musicien pince les cordes de sa lyre.",
     "exemple_litteraire": "Dans Ma Bohème, le poète compare les élastiques de ses souliers à des lyres.",
     "categories": [
-      "vocabulaire-concret"
+      "vocabulaire-concret",
+      "histoire-culture"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "muse-01"
+    ]
   },
   {
     "id": "glaieul-01",
@@ -563,7 +643,7 @@
     "sens": "plante à fleurs",
     "definition_simple": "Plante dont les fleurs sont disposées le long d'une tige dressée.",
     "exemple_courant": "Des glaïeuls poussent dans le jardin.",
-    "exemple_litteraire": "Dans Le Dormeur du val, les glaïeuls appartiennent au paysage qui entoure le soldat.",
+    "exemple_litteraire": "Dans « Le Dormeur du val », le soldat a « les pieds dans les glaïeuls ».",
     "categories": [
       "vocabulaire-concret"
     ],
@@ -572,6 +652,6 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   }
 ]
