@@ -1,7 +1,7 @@
 {
   "version": 1,
   "lot": "10A",
-  "statut": "a-verifier",
+  "statut": "valide",
   "exercices": [
     {
       "id": "lex-comprehension-liberte-01",
@@ -16,10 +16,10 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la reformulation qui conserve le sens du terme indiqué.",
+          "consigne": "Choisissez la proposition qui explique le plus précisément le sens du mot dans la phrase. Vous pouvez consulter le glossaire si nécessaire.",
           "aides": [
             "emancipation-01",
             "contrainte-01",
@@ -30,37 +30,40 @@
               "mot": "émancipation",
               "phrase": "L'accès à un revenu personnel favorise son émancipation.",
               "choix": [
-                "Elle devient dépendante.",
-                "Elle gagne en indépendance."
+                "Elle acquiert davantage d'indépendance.",
+                "Elle obtient davantage de reconnaissance.",
+                "Elle assume davantage de responsabilités."
               ],
               "reponses": [
-                "Elle gagne en indépendance."
+                "Elle acquiert davantage d'indépendance."
               ],
-              "correction": "Elle gagne en indépendance."
+              "correction": "Elle acquiert davantage d'indépendance."
             },
             {
               "mot": "contrainte",
               "phrase": "Les horaires imposés constituent une contrainte.",
               "choix": [
-                "Ils limitent ses possibilités.",
-                "Ils élargissent ses choix."
+                "Ils fixent un objectif à atteindre.",
+                "Ils constituent une habitude personnelle.",
+                "Ils limitent sa liberté d'organisation."
               ],
               "reponses": [
-                "Ils limitent ses possibilités."
+                "Ils limitent sa liberté d'organisation."
               ],
-              "correction": "Ils limitent ses possibilités."
+              "correction": "Ils limitent sa liberté d'organisation."
             },
             {
               "mot": "conformisme",
               "phrase": "Il adopte l'opinion du groupe par conformisme.",
               "choix": [
-                "Il conteste les habitudes.",
-                "Il suit les opinions dominantes."
+                "Il cherche à convaincre le groupe de son opinion.",
+                "Il se conforme aux opinions dominantes sans les remettre en question.",
+                "Il partage une opinion après l'avoir examinée."
               ],
               "reponses": [
-                "Il suit les opinions dominantes."
+                "Il se conforme aux opinions dominantes sans les remettre en question."
               ],
-              "correction": "Il suit les opinions dominantes."
+              "correction": "Il se conforme aux opinions dominantes sans les remettre en question."
             }
           ]
         },
@@ -73,9 +76,9 @@
               "aides": [
                 "emancipation-01"
               ],
-              "correction": "Elle gagne en indépendance.",
+              "correction": "Elle acquiert davantage d'indépendance.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -84,9 +87,9 @@
               "aides": [
                 "contrainte-01"
               ],
-              "correction": "Ils limitent ses possibilités.",
+              "correction": "Ils limitent sa liberté d'organisation.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -95,9 +98,9 @@
               "aides": [
                 "conformisme-01"
               ],
-              "correction": "Il suit les opinions dominantes.",
+              "correction": "Il se conforme aux opinions dominantes sans les remettre en question.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             }
           ]
@@ -107,26 +110,26 @@
           "items": [
             {
               "mot": "émancipation",
-              "correction": "L'accès à un revenu personnel favorise son émancipation. — Elle gagne en indépendance.",
+              "correction": "L'éducation contribue à l'émancipation des individus. — Elle acquiert davantage d'indépendance.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "contrainte",
-              "correction": "Les horaires imposés constituent une contrainte. — Ils limitent ses possibilités.",
+              "correction": "Le manque de temps constitue une contrainte. — Ils limitent sa liberté d'organisation.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "conformisme",
-              "correction": "Il adopte l'opinion du groupe par conformisme. — Il suit les opinions dominantes.",
+              "correction": "Par conformisme, il adopte les goûts de ses camarades. — Il se conforme aux opinions dominantes sans les remettre en question.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             }
           ]
@@ -146,10 +149,10 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la reformulation qui conserve le sens du terme indiqué.",
+          "consigne": "Choisissez la proposition qui explique le plus précisément le sens du mot dans la phrase. Vous pouvez consulter le glossaire si nécessaire.",
           "aides": [
             "melancolie-01",
             "detresse-01",
@@ -160,8 +163,9 @@
               "mot": "mélancolie",
               "phrase": "Les anciennes photos lui inspirent de la mélancolie.",
               "choix": [
-                "Une colère soudaine.",
-                "Une tristesse rêveuse."
+                "Une tristesse rêveuse.",
+                "Un regret accompagné de culpabilité.",
+                "Une inquiétude face à l'avenir."
               ],
               "reponses": [
                 "Une tristesse rêveuse."
@@ -172,25 +176,27 @@
               "mot": "détresse",
               "phrase": "Après avoir perdu son logement, il est en détresse.",
               "choix": [
-                "Une grande difficulté.",
-                "Une légère gêne."
+                "Il éprouve une déception passagère.",
+                "Il rencontre un obstacle facile à surmonter.",
+                "Il traverse une situation de grande difficulté."
               ],
               "reponses": [
-                "Une grande difficulté."
+                "Il traverse une situation de grande difficulté."
               ],
-              "correction": "Une grande difficulté."
+              "correction": "Il traverse une situation de grande difficulté."
             },
             {
               "mot": "insouciance",
               "phrase": "Elle profite des vacances avec insouciance.",
               "choix": [
-                "Elle prépare chaque détail du lendemain.",
-                "Elle ne se préoccupe pas de l'avenir."
+                "Elle éprouve un soulagement après une épreuve.",
+                "Elle profite du moment sans se préoccuper des soucis.",
+                "Elle organise ses journées avec prudence."
               ],
               "reponses": [
-                "Elle ne se préoccupe pas de l'avenir."
+                "Elle profite du moment sans se préoccuper des soucis."
               ],
-              "correction": "Elle ne se préoccupe pas de l'avenir."
+              "correction": "Elle profite du moment sans se préoccuper des soucis."
             }
           ]
         },
@@ -205,7 +211,7 @@
               ],
               "correction": "Une tristesse rêveuse.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -214,9 +220,9 @@
               "aides": [
                 "detresse-01"
               ],
-              "correction": "Une grande difficulté.",
+              "correction": "Il traverse une situation de grande difficulté.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -225,9 +231,9 @@
               "aides": [
                 "insouciance-01"
               ],
-              "correction": "Elle ne se préoccupe pas de l'avenir.",
+              "correction": "Elle profite du moment sans se préoccuper des soucis.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             }
           ]
@@ -237,26 +243,26 @@
           "items": [
             {
               "mot": "mélancolie",
-              "correction": "Les anciennes photos lui inspirent de la mélancolie. — Une tristesse rêveuse.",
+              "correction": "La fin de l'été lui inspire de la mélancolie. — Une tristesse rêveuse.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "détresse",
-              "correction": "Après avoir perdu son logement, il est en détresse. — Une grande difficulté.",
+              "correction": "Les secours viennent en aide aux personnes en détresse. — Il traverse une situation de grande difficulté.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "insouciance",
-              "correction": "Elle profite des vacances avec insouciance. — Elle ne se préoccupe pas de l'avenir.",
+              "correction": "Les enfants jouent avec insouciance. — Elle profite du moment sans se préoccuper des soucis.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             }
           ]
@@ -276,10 +282,10 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la reformulation qui conserve le sens du terme indiqué.",
+          "consigne": "Choisissez la proposition qui explique le plus précisément le sens du mot dans la phrase. Vous pouvez consulter le glossaire si nécessaire.",
           "aides": [
             "hypocrisie-01",
             "fatuite-01",
@@ -290,37 +296,40 @@
               "mot": "hypocrisie",
               "phrase": "Il prétend défendre ses collègues mais les critique en secret : quelle hypocrisie !",
               "choix": [
-                "Il exprime ouvertement son désaccord.",
-                "Il affiche des convictions qu'il ne respecte pas."
+                "Il affiche une attitude bienveillante qu'il ne respecte pas réellement.",
+                "Il change sincèrement d'opinion.",
+                "Il exprime maladroitement un désaccord."
               ],
               "reponses": [
-                "Il affiche des convictions qu'il ne respecte pas."
+                "Il affiche une attitude bienveillante qu'il ne respecte pas réellement."
               ],
-              "correction": "Il affiche des convictions qu'il ne respecte pas."
+              "correction": "Il affiche une attitude bienveillante qu'il ne respecte pas réellement."
             },
             {
               "mot": "fatuité",
               "phrase": "Il vante ses qualités avec fatuité.",
               "choix": [
-                "Il a une opinion excessive de lui-même.",
-                "Il doute de ses capacités."
+                "Il exprime une satisfaction justifiée par ses efforts.",
+                "Il cherche à rassurer les autres sur ses capacités.",
+                "Il a une opinion excessivement élevée de lui-même."
               ],
               "reponses": [
-                "Il a une opinion excessive de lui-même."
+                "Il a une opinion excessivement élevée de lui-même."
               ],
-              "correction": "Il a une opinion excessive de lui-même."
+              "correction": "Il a une opinion excessivement élevée de lui-même."
             },
             {
               "mot": "dédain",
               "phrase": "Elle accueille la proposition avec dédain.",
               "choix": [
-                "Elle l'examine avec attention.",
-                "Elle la juge indigne d'intérêt."
+                "Elle manifeste de l'indifférence sans jugement de valeur.",
+                "Elle la considère avec mépris.",
+                "Elle exprime des réserves argumentées."
               ],
               "reponses": [
-                "Elle la juge indigne d'intérêt."
+                "Elle la considère avec mépris."
               ],
-              "correction": "Elle la juge indigne d'intérêt."
+              "correction": "Elle la considère avec mépris."
             }
           ]
         },
@@ -333,9 +342,9 @@
               "aides": [
                 "hypocrisie-01"
               ],
-              "correction": "Il affiche des convictions qu'il ne respecte pas.",
+              "correction": "Il affiche une attitude bienveillante qu'il ne respecte pas réellement.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -344,9 +353,9 @@
               "aides": [
                 "fatuite-01"
               ],
-              "correction": "Il a une opinion excessive de lui-même.",
+              "correction": "Il a une opinion excessivement élevée de lui-même.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -355,9 +364,9 @@
               "aides": [
                 "dedain-01"
               ],
-              "correction": "Elle la juge indigne d'intérêt.",
+              "correction": "Elle la considère avec mépris.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             }
           ]
@@ -367,26 +376,26 @@
           "items": [
             {
               "mot": "hypocrisie",
-              "correction": "Il prétend défendre ses collègues mais les critique en secret : quelle hypocrisie ! — Il affiche des convictions qu'il ne respecte pas.",
+              "correction": "Prétendre respecter une règle que l'on enfreint relève de l'hypocrisie. — Il affiche une attitude bienveillante qu'il ne respecte pas réellement.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "fatuité",
-              "correction": "Il vante ses qualités avec fatuité. — Il a une opinion excessive de lui-même.",
+              "correction": "Sa fatuité l'empêche d'admettre ses erreurs. — Il a une opinion excessivement élevée de lui-même.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "dédain",
-              "correction": "Elle accueille la proposition avec dédain. — Elle la juge indigne d'intérêt.",
+              "correction": "Il traite avec dédain les propositions de ses collègues. — Elle la considère avec mépris.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             }
           ]
@@ -406,10 +415,10 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la reformulation qui conserve le sens du terme indiqué.",
+          "consigne": "Choisissez la proposition qui explique le plus précisément le sens du mot dans la phrase. Vous pouvez consulter le glossaire si nécessaire.",
           "aides": [
             "transitoire-01",
             "recurrent-01",
@@ -420,20 +429,22 @@
               "mot": "transitoire",
               "phrase": "Cet hébergement transitoire précède son installation définitive.",
               "choix": [
-                "Une installation définitive.",
-                "Une étape provisoire."
+                "Il s'agit d'une étape provisoire avant une autre situation.",
+                "Il s'agit d'une situation qui revient régulièrement.",
+                "Il s'agit d'une solution durable."
               ],
               "reponses": [
-                "Une étape provisoire."
+                "Il s'agit d'une étape provisoire avant une autre situation."
               ],
-              "correction": "Une étape provisoire."
+              "correction": "Il s'agit d'une étape provisoire avant une autre situation."
             },
             {
               "mot": "récurrent",
               "phrase": "Un problème récurrent perturbe les réunions.",
               "choix": [
-                "Il revient à plusieurs reprises.",
-                "Il apparaît pour la première fois."
+                "Il se prolonge sans interruption.",
+                "Il survient de manière exceptionnelle.",
+                "Il revient à plusieurs reprises."
               ],
               "reponses": [
                 "Il revient à plusieurs reprises."
@@ -444,8 +455,9 @@
               "mot": "intemporel",
               "phrase": "Ce conte paraît intemporel.",
               "choix": [
-                "Il ne concerne que son époque.",
-                "Il semble dépasser les limites d'une époque."
+                "Il a été transmis sans aucune modification.",
+                "Il semble dépasser les limites d'une époque.",
+                "Il raconte précisément les événements d'une époque."
               ],
               "reponses": [
                 "Il semble dépasser les limites d'une époque."
@@ -463,9 +475,9 @@
               "aides": [
                 "transitoire-01"
               ],
-              "correction": "Une étape provisoire.",
+              "correction": "Il s'agit d'une étape provisoire avant une autre situation.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -476,7 +488,7 @@
               ],
               "correction": "Il revient à plusieurs reprises.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -487,7 +499,7 @@
               ],
               "correction": "Il semble dépasser les limites d'une époque.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             }
           ]
@@ -497,26 +509,26 @@
           "items": [
             {
               "mot": "transitoire",
-              "correction": "Cet hébergement transitoire précède son installation définitive. — Une étape provisoire.",
+              "correction": "Un local transitoire accueille la bibliothèque pendant les travaux. — Il s'agit d'une étape provisoire avant une autre situation.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "récurrent",
-              "correction": "Un problème récurrent perturbe les réunions. — Il revient à plusieurs reprises.",
+              "correction": "Les retards récurrents perturbent le service. — Il revient à plusieurs reprises.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "intemporel",
-              "correction": "Ce conte paraît intemporel. — Il semble dépasser les limites d'une époque.",
+              "correction": "Cette histoire d'amitié possède une dimension intemporelle. — Il semble dépasser les limites d'une époque.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             }
           ]
@@ -536,10 +548,10 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la reformulation qui conserve le sens du terme indiqué.",
+          "consigne": "Choisissez la proposition qui explique le plus précisément le sens du mot dans la phrase. Vous pouvez consulter le glossaire si nécessaire.",
           "aides": [
             "marginalisation-01",
             "autoritaire-01",
@@ -550,37 +562,40 @@
               "mot": "marginalisation",
               "phrase": "La marginalisation de certains élèves les prive d'activités collectives.",
               "choix": [
-                "Ils dirigent les activités.",
-                "Ils sont mis à l'écart."
+                "Ils sont progressivement mis à l'écart.",
+                "Ils choisissent librement une activité individuelle.",
+                "Ils changent de groupe sans être exclus."
               ],
               "reponses": [
-                "Ils sont mis à l'écart."
+                "Ils sont progressivement mis à l'écart."
               ],
-              "correction": "Ils sont mis à l'écart."
+              "correction": "Ils sont progressivement mis à l'écart."
             },
             {
               "mot": "autoritaire",
               "phrase": "Ce responsable autoritaire refuse toute discussion.",
               "choix": [
-                "Il impose son pouvoir.",
-                "Il partage les décisions."
+                "Il exerce ses responsabilités en consultant son équipe.",
+                "Il applique des règles établies collectivement.",
+                "Il impose ses décisions sans accepter la discussion."
               ],
               "reponses": [
-                "Il impose son pouvoir."
+                "Il impose ses décisions sans accepter la discussion."
               ],
-              "correction": "Il impose son pouvoir."
+              "correction": "Il impose ses décisions sans accepter la discussion."
             },
             {
               "mot": "rapport de force",
               "phrase": "Le rapport de force change lorsque les salariés s'organisent.",
               "choix": [
-                "Les personnes deviennent physiquement plus fortes.",
-                "L'équilibre des pouvoirs évolue."
+                "Le nombre de personnes présentes augmente.",
+                "L'équilibre des pouvoirs entre les groupes évolue.",
+                "Les groupes parviennent nécessairement à un accord."
               ],
               "reponses": [
-                "L'équilibre des pouvoirs évolue."
+                "L'équilibre des pouvoirs entre les groupes évolue."
               ],
-              "correction": "L'équilibre des pouvoirs évolue."
+              "correction": "L'équilibre des pouvoirs entre les groupes évolue."
             }
           ]
         },
@@ -593,9 +608,9 @@
               "aides": [
                 "marginalisation-01"
               ],
-              "correction": "Ils sont mis à l'écart.",
+              "correction": "Ils sont progressivement mis à l'écart.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -604,9 +619,9 @@
               "aides": [
                 "autoritaire-01"
               ],
-              "correction": "Il impose son pouvoir.",
+              "correction": "Il impose ses décisions sans accepter la discussion.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -615,9 +630,9 @@
               "aides": [
                 "rapport-de-force-01"
               ],
-              "correction": "L'équilibre des pouvoirs évolue.",
+              "correction": "L'équilibre des pouvoirs entre les groupes évolue.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             }
           ]
@@ -627,26 +642,26 @@
           "items": [
             {
               "mot": "marginalisation",
-              "correction": "La marginalisation de certains élèves les prive d'activités collectives. — Ils sont mis à l'écart.",
+              "correction": "La marginalisation de certains habitants limite leur participation à la vie collective. — Ils sont progressivement mis à l'écart.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "autoritaire",
-              "correction": "Ce responsable autoritaire refuse toute discussion. — Il impose son pouvoir.",
+              "correction": "Un chef autoritaire exige une obéissance absolue. — Il impose ses décisions sans accepter la discussion.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "rapport de force",
-              "correction": "Le rapport de force change lorsque les salariés s'organisent. — L'équilibre des pouvoirs évolue.",
+              "correction": "La négociation modifie le rapport de force entre les parties. — L'équilibre des pouvoirs entre les groupes évolue.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             }
           ]
@@ -666,10 +681,10 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la reformulation qui conserve le sens du terme indiqué.",
+          "consigne": "Choisissez la proposition qui explique le plus précisément le sens du mot dans la phrase. Vous pouvez consulter le glossaire si nécessaire.",
           "aides": [
             "subjectif-01",
             "intuition-01",
@@ -680,20 +695,22 @@
               "mot": "subjectif",
               "phrase": "Son avis est subjectif.",
               "choix": [
-                "Il repose uniquement sur des mesures.",
-                "Il dépend de son point de vue."
+                "Il dépend de son point de vue personnel.",
+                "Il repose sur des faits vérifiables indépendamment de son avis.",
+                "Il exprime nécessairement une opinion fausse."
               ],
               "reponses": [
-                "Il dépend de son point de vue."
+                "Il dépend de son point de vue personnel."
               ],
-              "correction": "Il dépend de son point de vue."
+              "correction": "Il dépend de son point de vue personnel."
             },
             {
               "mot": "intuition",
               "phrase": "Elle trouve la solution par intuition.",
               "choix": [
-                "Elle comprend sans raisonnement détaillé.",
-                "Elle applique une démonstration détaillée."
+                "Elle applique une méthode de calcul connue.",
+                "Elle retrouve une réponse mémorisée.",
+                "Elle comprend sans raisonnement détaillé."
               ],
               "reponses": [
                 "Elle comprend sans raisonnement détaillé."
@@ -704,13 +721,14 @@
               "mot": "idéaliser",
               "phrase": "Il tend à idéaliser son enfance.",
               "choix": [
-                "Il en vérifie les dates.",
-                "Il la présente comme meilleure qu'elle ne l'était."
+                "Il cherche à comprendre les difficultés de son enfance.",
+                "Il présente son enfance comme meilleure qu'elle ne l'était.",
+                "Il se souvient de son enfance avec précision."
               ],
               "reponses": [
-                "Il la présente comme meilleure qu'elle ne l'était."
+                "Il présente son enfance comme meilleure qu'elle ne l'était."
               ],
-              "correction": "Il la présente comme meilleure qu'elle ne l'était."
+              "correction": "Il présente son enfance comme meilleure qu'elle ne l'était."
             }
           ]
         },
@@ -723,9 +741,9 @@
               "aides": [
                 "subjectif-01"
               ],
-              "correction": "Il dépend de son point de vue.",
+              "correction": "Il dépend de son point de vue personnel.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -736,7 +754,7 @@
               ],
               "correction": "Elle comprend sans raisonnement détaillé.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -745,9 +763,9 @@
               "aides": [
                 "idealiser-01"
               ],
-              "correction": "Il la présente comme meilleure qu'elle ne l'était.",
+              "correction": "Il présente son enfance comme meilleure qu'elle ne l'était.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             }
           ]
@@ -757,26 +775,26 @@
           "items": [
             {
               "mot": "subjectif",
-              "correction": "Son avis est subjectif. — Il dépend de son point de vue.",
+              "correction": "Mon appréciation de ce film est subjective. — Il dépend de son point de vue personnel.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "intuition",
-              "correction": "Elle trouve la solution par intuition. — Elle comprend sans raisonnement détaillé.",
+              "correction": "Par intuition, elle comprend le malaise de son amie. — Elle comprend sans raisonnement détaillé.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "idéaliser",
-              "correction": "Il tend à idéaliser son enfance. — Il la présente comme meilleure qu'elle ne l'était.",
+              "correction": "Il idéalise la vie à la campagne en oubliant ses difficultés. — Il présente son enfance comme meilleure qu'elle ne l'était.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             }
           ]
@@ -796,10 +814,10 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la reformulation qui conserve le sens du terme indiqué.",
+          "consigne": "Choisissez la proposition qui explique le plus précisément le sens du mot dans la phrase. Vous pouvez consulter le glossaire si nécessaire.",
           "aides": [
             "amorcer-01",
             "premices-01",
@@ -810,37 +828,40 @@
               "mot": "amorcer",
               "phrase": "Cette décision amorce une réforme.",
               "choix": [
-                "Elle met fin à la réforme.",
-                "Elle marque le début d'un changement."
+                "Elle marque le début de la réforme.",
+                "Elle prépare une réforme sans la commencer.",
+                "Elle accélère une réforme déjà bien engagée."
               ],
               "reponses": [
-                "Elle marque le début d'un changement."
+                "Elle marque le début de la réforme."
               ],
-              "correction": "Elle marque le début d'un changement."
+              "correction": "Elle marque le début de la réforme."
             },
             {
               "mot": "prémices",
               "phrase": "Ces découvertes constituent les prémices d'une nouvelle recherche.",
               "choix": [
-                "Elles en sont les premiers signes.",
-                "Elles en sont les résultats définitifs."
+                "Elles en constituent les objectifs.",
+                "Elles en constituent les résultats définitifs.",
+                "Elles en constituent les premiers signes."
               ],
               "reponses": [
-                "Elles en sont les premiers signes."
+                "Elles en constituent les premiers signes."
               ],
-              "correction": "Elles en sont les premiers signes."
+              "correction": "Elles en constituent les premiers signes."
             },
             {
               "mot": "sclérosé",
               "phrase": "Le fonctionnement sclérosé de l'association empêche toute nouveauté.",
               "choix": [
-                "Il accueille facilement les nouveautés.",
-                "Il est devenu rigide."
+                "Il manque de stabilité et change constamment.",
+                "Il est devenu rigide et difficile à faire évoluer.",
+                "Il est organisé selon des règles claires mais adaptables."
               ],
               "reponses": [
-                "Il est devenu rigide."
+                "Il est devenu rigide et difficile à faire évoluer."
               ],
-              "correction": "Il est devenu rigide."
+              "correction": "Il est devenu rigide et difficile à faire évoluer."
             }
           ]
         },
@@ -853,9 +874,9 @@
               "aides": [
                 "amorcer-01"
               ],
-              "correction": "Elle marque le début d'un changement.",
+              "correction": "Elle marque le début de la réforme.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -864,9 +885,9 @@
               "aides": [
                 "premices-01"
               ],
-              "correction": "Elles en sont les premiers signes.",
+              "correction": "Elles en constituent les premiers signes.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -875,9 +896,9 @@
               "aides": [
                 "sclerose-01"
               ],
-              "correction": "Il est devenu rigide.",
+              "correction": "Il est devenu rigide et difficile à faire évoluer.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             }
           ]
@@ -887,26 +908,26 @@
           "items": [
             {
               "mot": "amorcer",
-              "correction": "Cette décision amorce une réforme. — Elle marque le début d'un changement.",
+              "correction": "Cette rencontre amorce un changement dans leurs relations. — Elle marque le début de la réforme.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "prémices",
-              "correction": "Ces découvertes constituent les prémices d'une nouvelle recherche. — Elles en sont les premiers signes.",
+              "correction": "Ces expériences constituent les prémices d'une nouvelle méthode. — Elles en constituent les premiers signes.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "sclérosé",
-              "correction": "Le fonctionnement sclérosé de l'association empêche toute nouveauté. — Il est devenu rigide.",
+              "correction": "Un système sclérosé résiste aux innovations. — Il est devenu rigide et difficile à faire évoluer.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             }
           ]
@@ -926,10 +947,10 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la reformulation qui conserve le sens du terme indiqué.",
+          "consigne": "Choisissez la proposition qui explique le plus précisément le sens du mot dans la phrase. Vous pouvez consulter le glossaire si nécessaire.",
           "aides": [
             "exacerbe-01",
             "estompe-01",
@@ -940,20 +961,22 @@
               "mot": "exacerbé",
               "phrase": "Une rivalité exacerbée oppose les équipes.",
               "choix": [
-                "La rivalité a disparu.",
-                "La rivalité est très intense."
+                "La rivalité est devenue très intense.",
+                "La rivalité reste modérée.",
+                "La rivalité est devenue moins visible sans changer d'intensité."
               ],
               "reponses": [
-                "La rivalité est très intense."
+                "La rivalité est devenue très intense."
               ],
-              "correction": "La rivalité est très intense."
+              "correction": "La rivalité est devenue très intense."
             },
             {
               "mot": "estompé",
               "phrase": "Avec le temps, son souvenir est estompé.",
               "choix": [
-                "Il est devenu moins net.",
-                "Il est devenu plus précis."
+                "Il est devenu plus précis.",
+                "Il a été remplacé par un autre souvenir.",
+                "Il est devenu moins net."
               ],
               "reponses": [
                 "Il est devenu moins net."
@@ -964,13 +987,14 @@
               "mot": "foisonnant",
               "phrase": "Son carnet témoigne d'un imaginaire foisonnant.",
               "choix": [
-                "Il contient très peu d'idées.",
-                "Il est riche en idées et images."
+                "Son imagination reproduit fidèlement la réalité.",
+                "Son imagination est riche en idées et en images.",
+                "Son imagination se concentre sur une seule idée."
               ],
               "reponses": [
-                "Il est riche en idées et images."
+                "Son imagination est riche en idées et en images."
               ],
-              "correction": "Il est riche en idées et images."
+              "correction": "Son imagination est riche en idées et en images."
             }
           ]
         },
@@ -983,9 +1007,9 @@
               "aides": [
                 "exacerbe-01"
               ],
-              "correction": "La rivalité est très intense.",
+              "correction": "La rivalité est devenue très intense.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -996,7 +1020,7 @@
               ],
               "correction": "Il est devenu moins net.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -1005,9 +1029,9 @@
               "aides": [
                 "foisonnant-01"
               ],
-              "correction": "Il est riche en idées et images.",
+              "correction": "Son imagination est riche en idées et en images.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             }
           ]
@@ -1017,26 +1041,26 @@
           "items": [
             {
               "mot": "exacerbé",
-              "correction": "Une rivalité exacerbée oppose les équipes. — La rivalité est très intense.",
+              "correction": "La défaite suscite une colère exacerbée. — La rivalité est devenue très intense.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "estompé",
-              "correction": "Avec le temps, son souvenir est estompé. — Il est devenu moins net.",
+              "correction": "Les contours des montagnes sont estompés par la brume. — Il est devenu moins net.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "foisonnant",
-              "correction": "Son carnet témoigne d'un imaginaire foisonnant. — Il est riche en idées et images.",
+              "correction": "Ce roman présente un univers foisonnant. — Son imagination est riche en idées et en images.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             }
           ]
@@ -1056,10 +1080,10 @@
         "rimbaud",
         "vocabulaire-general"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
-          "consigne": "Choisissez la reformulation qui conserve le sens du terme indiqué.",
+          "consigne": "Choisissez la proposition qui explique le plus précisément le sens du mot dans la phrase. Vous pouvez consulter le glossaire si nécessaire.",
           "aides": [
             "pacifiste-01",
             "revendication-01",
@@ -1070,37 +1094,40 @@
               "mot": "pacifiste",
               "phrase": "Le mouvement pacifiste réclame la fin des combats.",
               "choix": [
-                "Il souhaite étendre les combats.",
-                "Il défend la paix."
+                "Il défend la paix et s'oppose à la guerre.",
+                "Il souhaite uniquement suspendre les combats pour se réorganiser.",
+                "Il cherche à obtenir une victoire militaire rapide."
               ],
               "reponses": [
-                "Il défend la paix."
+                "Il défend la paix et s'oppose à la guerre."
               ],
-              "correction": "Il défend la paix."
+              "correction": "Il défend la paix et s'oppose à la guerre."
             },
             {
               "mot": "revendication",
               "phrase": "L'accès à la bibliothèque figure parmi leurs revendications.",
               "choix": [
-                "Ils demandent fermement cet accès.",
-                "Ils décrivent simplement la bibliothèque."
+                "Ils expriment une préférence sans demander de changement.",
+                "Ils annoncent une décision déjà prise.",
+                "Ils demandent fermement cet accès comme un droit ou un changement souhaité."
               ],
               "reponses": [
-                "Ils demandent fermement cet accès."
+                "Ils demandent fermement cet accès comme un droit ou un changement souhaité."
               ],
-              "correction": "Ils demandent fermement cet accès."
+              "correction": "Ils demandent fermement cet accès comme un droit ou un changement souhaité."
             },
             {
               "mot": "propagande",
               "phrase": "Le régime diffuse des affiches de propagande.",
               "choix": [
-                "Il présente uniquement des informations neutres.",
-                "Il cherche à influencer les opinions."
+                "Il transmet uniquement des consignes pratiques.",
+                "Il cherche à orienter les opinions en faveur de ses idées.",
+                "Il expose différents points de vue sans en privilégier un."
               ],
               "reponses": [
-                "Il cherche à influencer les opinions."
+                "Il cherche à orienter les opinions en faveur de ses idées."
               ],
-              "correction": "Il cherche à influencer les opinions."
+              "correction": "Il cherche à orienter les opinions en faveur de ses idées."
             }
           ]
         },
@@ -1113,9 +1140,9 @@
               "aides": [
                 "pacifiste-01"
               ],
-              "correction": "Il défend la paix.",
+              "correction": "Il défend la paix et s'oppose à la guerre.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -1124,9 +1151,9 @@
               "aides": [
                 "revendication-01"
               ],
-              "correction": "Ils demandent fermement cet accès.",
+              "correction": "Ils demandent fermement cet accès comme un droit ou un changement souhaité.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             },
             {
@@ -1135,9 +1162,9 @@
               "aides": [
                 "propagande-01"
               ],
-              "correction": "Il cherche à influencer les opinions.",
+              "correction": "Il cherche à orienter les opinions en faveur de ses idées.",
               "criteres": [
-                "Le sens dans le contexte est conservé."
+                "Le sens essentiel du mot dans cette phrase est expliqué avec des mots personnels ; une formulation équivalente est acceptée."
               ]
             }
           ]
@@ -1147,26 +1174,26 @@
           "items": [
             {
               "mot": "pacifiste",
-              "correction": "Le mouvement pacifiste réclame la fin des combats. — Il défend la paix.",
+              "correction": "Une association pacifiste organise une manifestation contre la guerre. — Il défend la paix et s'oppose à la guerre.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "revendication",
-              "correction": "L'accès à la bibliothèque figure parmi leurs revendications. — Ils demandent fermement cet accès.",
+              "correction": "La réduction des inégalités figure parmi leurs revendications. — Ils demandent fermement cet accès comme un droit ou un changement souhaité.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             },
             {
               "mot": "propagande",
-              "correction": "Le régime diffuse des affiches de propagande. — Il cherche à influencer les opinions.",
+              "correction": "Des affiches de propagande cherchent à rallier la population à une idéologie. — Il cherche à orienter les opinions en faveur de ses idées.",
               "criteres": [
-                "Phrase nouvelle et correcte.",
-                "Sens étudié respecté."
+                "Le mot est employé dans une phrase nouvelle et grammaticalement correcte.",
+                "La phrase et l'explication montrent que le sens est compris."
               ]
             }
           ]
@@ -1185,7 +1212,7 @@
         "notions",
         "rimbaud"
       ],
-      "statut": "a-verifier",
+      "statut": "valide",
       "variantes": {
         "guide": {
           "consigne": "Indiquez le sens du verbe ouvrir.",
@@ -1202,13 +1229,29 @@
               "phrase": "Il ouvre la fenêtre.",
               "reponses": [
                 "sens propre"
-              ]
+              ],
+              "correction": "Il ouvre matériellement la fenêtre."
             },
             {
               "phrase": "Elle ouvre son cœur à son amie.",
               "reponses": [
                 "sens figuré"
-              ]
+              ],
+              "correction": "Elle confie ses sentiments à son amie."
+            },
+            {
+              "phrase": "Le gardien ouvre le portail.",
+              "reponses": [
+                "sens propre"
+              ],
+              "correction": "Il déplace matériellement le portail."
+            },
+            {
+              "phrase": "Cette rencontre lui ouvre de nouvelles perspectives.",
+              "reponses": [
+                "sens figuré"
+              ],
+              "correction": "Elle lui fait découvrir de nouvelles possibilités."
             }
           ]
         },
