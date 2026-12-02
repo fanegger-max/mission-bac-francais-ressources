@@ -5,7 +5,7 @@
     "nature": "verbe",
     "sens": "introduction de nouveauté",
     "definition_simple": "Introduire quelque chose de nouveau.",
-    "exemple_courant": "Cette entreprise innove en réduisant ses déchets.",
+    "exemple_courant": "Cette entreprise innove en inventant un emballage réutilisable.",
     "exemple_litteraire": "Le poète innove dans le traitement du sonnet.",
     "constructions": [
       "innover dans"
@@ -25,10 +25,13 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "renouveler-01",
       "reinventer-01"
+    ],
+    "confusions": [
+      "Innover introduit une nouveauté ; réinventer transforme profondément une forme ou une pratique existante."
     ]
   },
   {
@@ -57,18 +60,23 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "innover-01",
+      "renouveler-01"
+    ]
   },
   {
     "id": "proner-01",
     "mot": "prôner",
     "nature": "verbe",
     "sens": "défense d'un principe",
-    "definition_simple": "Défendre une idée en recommandant de la suivre.",
+    "definition_simple": "Défendre publiquement une idée, une valeur ou une pratique en la recommandant.",
     "exemple_courant": "Elle prône le dialogue.",
     "exemple_litteraire": "Le texte prône la liberté de création.",
     "constructions": [
-      "prôner une valeur"
+      "prôner une valeur",
+      "prôner le dialogue"
     ],
     "famille": [],
     "categories": [
@@ -82,7 +90,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "carcan-01",
@@ -107,14 +115,19 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "Au sens propre, ancien collier de fer servant à immobiliser une personne. Au figuré, le mot évoque des contraintes ressenties comme oppressantes.",
+    "entrees_associees": [
+      "contrainte-01",
+      "s-affranchir-01"
+    ]
   },
   {
     "id": "sclerose-01",
     "mot": "sclérosé",
     "nature": "adjectif",
     "sens": "rigidité empêchant l'évolution",
-    "definition_simple": "Au figuré, devenu rigide et incapable d'évoluer.",
+    "definition_simple": "Au figuré, qui est devenu rigide et ne parvient plus à évoluer.",
     "exemple_courant": "Une organisation sclérosée résiste au changement.",
     "exemple_litteraire": "Le poète conteste une tradition qu'il juge sclérosée.",
     "constructions": [
@@ -125,7 +138,8 @@
       "scléroser"
     ],
     "categories": [
-      "general-abstrait"
+      "general-abstrait",
+      "jugement-valeurs"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -135,18 +149,19 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "imbrique-01",
     "mot": "imbriqué",
     "nature": "adjectif",
     "sens": "liaison étroite",
-    "definition_simple": "Étroitement lié à un autre élément.",
+    "definition_simple": "Étroitement lié à un autre élément, au point qu'il est difficile de les séparer.",
     "exemple_courant": "Les deux problèmes sont imbriqués.",
     "exemple_litteraire": "La révolte sociale et la recherche poétique sont imbriquées.",
     "constructions": [
-      "être imbriqué dans"
+      "être imbriqué dans",
+      "être imbriqués l'un dans l'autre"
     ],
     "famille": [
       "imbriquer",
@@ -163,14 +178,14 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "pervertir-01",
     "mot": "pervertir",
     "nature": "verbe",
     "sens": "altération jugée négative",
-    "definition_simple": "Déformer ou altérer ce qui est considéré comme bon ou authentique.",
+    "definition_simple": "Détourner quelque chose de son sens ou de son but initial en lui donnant un caractère jugé mauvais.",
     "exemple_courant": "La corruption pervertit le fonctionnement de l'institution.",
     "exemple_litteraire": "Le personnage pervertit un idéal en le mettant au service de ses intérêts.",
     "constructions": [
@@ -190,7 +205,10 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Détourner n'implique pas nécessairement un jugement négatif, contrairement à pervertir."
+    ]
   },
   {
     "id": "idyllique-01",
@@ -217,7 +235,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "communion-01",
@@ -234,7 +252,8 @@
       "communier"
     ],
     "categories": [
-      "general-abstrait"
+      "general-abstrait",
+      "relations-humaines"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -244,14 +263,17 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Dans un contexte religieux chrétien, la communion désigne aussi la participation à l'eucharistie ; ce n'est pas le sens retenu ici."
+    ]
   },
   {
     "id": "chimere-01",
     "mot": "chimère",
     "nature": "nom féminin",
     "sens": "rêve irréalisable",
-    "definition_simple": "Rêve ou espoir sans fondement solide, souvent impossible à réaliser.",
+    "definition_simple": "Rêve ou espoir que l'on considère comme illusoire ou irréalisable.",
     "exemple_courant": "Il finit par considérer ce projet comme une chimère.",
     "exemple_litteraire": "Le bonheur absolu peut apparaître comme une chimère.",
     "constructions": [
@@ -271,10 +293,13 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "utopie-01",
       "ideal-01"
+    ],
+    "confusions": [
+      "Une chimère est un rêve jugé illusoire ; une utopie peut désigner une société idéale imaginée sans jugement sur sa faisabilité."
     ]
   },
   {
@@ -282,7 +307,7 @@
     "mot": "utopie",
     "nature": "nom féminin",
     "sens": "idéal de société ou projet jugé irréalisable",
-    "definition_simple": "Projet de société idéale ou idéal difficile à réaliser.",
+    "definition_simple": "Représentation d'une société idéale ; par extension, projet que l'on juge irréalisable.",
     "exemple_courant": "Une ville sans aucune injustice relève pour certains de l'utopie.",
     "exemple_litteraire": "Le texte imagine une utopie sociale.",
     "constructions": [
@@ -303,9 +328,13 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "confusions": [
       "Une utopie peut désigner une société idéale imaginée, sans nécessairement être un rêve impossible."
+    ],
+    "entrees_associees": [
+      "chimere-01",
+      "ideal-01"
     ]
   },
   {
@@ -319,9 +348,12 @@
     "constructions": [
       "idéal libertaire"
     ],
-    "famille": [],
+    "famille": [
+      "liberté"
+    ],
     "categories": [
-      "general-abstrait"
+      "general-abstrait",
+      "histoire-culture"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -331,14 +363,17 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Une aspiration à la liberté ne suffit pas à établir l'adhésion à une doctrine anarchiste."
+    ]
   },
   {
     "id": "marginalisation-01",
     "mot": "marginalisation",
     "nature": "nom féminin",
     "sens": "mise à l'écart",
-    "definition_simple": "Mise à l'écart d'une personne ou d'un groupe.",
+    "definition_simple": "Processus par lequel une personne ou un groupe est mis à l'écart de la société ou d'un milieu.",
     "exemple_courant": "La marginalisation de certains habitants les isole.",
     "exemple_litteraire": "Le récit met en scène la marginalisation du personnage.",
     "constructions": [
@@ -349,7 +384,7 @@
       "marginaliser"
     ],
     "categories": [
-      "general-abstrait"
+      "relations-humaines"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -359,7 +394,10 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "La marginalisation subie se distingue d'une mise à l'écart volontaire."
+    ]
   },
   {
     "id": "aller-de-pair-01",
@@ -384,14 +422,14 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "fatuite-01",
     "mot": "fatuité",
     "nature": "nom féminin",
     "sens": "vanité excessive",
-    "definition_simple": "Satisfaction excessive de soi-même.",
+    "definition_simple": "Satisfaction excessive de soi-même, accompagnée d'une haute opinion de ses propres qualités.",
     "exemple_courant": "Sa fatuité l'empêche d'écouter les autres.",
     "exemple_litteraire": "La caricature souligne la fatuité du personnage.",
     "constructions": [
@@ -411,18 +449,23 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "synonymes": [
+      "vanité",
+      "suffisance"
+    ]
   },
   {
     "id": "denigrer-01",
     "mot": "dénigrer",
     "nature": "verbe",
     "sens": "dépréciation d'autrui",
-    "definition_simple": "Chercher à diminuer la valeur ou le mérite de quelqu'un.",
+    "definition_simple": "Chercher à diminuer la valeur ou le mérite d'une personne, d'une idée ou d'une réalisation en en parlant défavorablement.",
     "exemple_courant": "Il dénigre constamment le travail de ses collègues.",
     "exemple_litteraire": "Le narrateur dénigre les prétentions du personnage.",
     "constructions": [
-      "dénigrer quelqu'un"
+      "dénigrer quelqu'un",
+      "dénigrer une œuvre"
     ],
     "famille": [
       "dénigrement"
@@ -438,7 +481,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "denoncer-01",
       "tourner-en-derision-01"
@@ -449,7 +492,7 @@
     "mot": "panache",
     "nature": "nom masculin",
     "sens": "éclat dans l'action",
-    "definition_simple": "Éclat ou allure remarquable dans la manière d'agir.",
+    "definition_simple": "Manière d'agir avec éclat, assurance et élégance, souvent dans une situation difficile.",
     "exemple_courant": "Elle relève le défi avec panache.",
     "exemple_litteraire": "Le héros affronte le danger avec panache.",
     "constructions": [
@@ -467,14 +510,14 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "exacerbe-01",
     "mot": "exacerbé",
     "nature": "adjectif",
     "sens": "intensité très forte",
-    "definition_simple": "Rendu particulièrement intense.",
+    "definition_simple": "Rendu très intense, souvent jusqu'à l'excès.",
     "exemple_courant": "La rivalité exacerbée crée des tensions.",
     "exemple_litteraire": "Le texte exprime une révolte exacerbée.",
     "constructions": [
@@ -495,7 +538,10 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "synonymes": [
+      "intensifié"
+    ]
   },
   {
     "id": "grivois-01",
@@ -512,7 +558,8 @@
       "grivoiserie"
     ],
     "categories": [
-      "general-abstrait"
+      "general-abstrait",
+      "notions-litteraires"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -522,7 +569,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "prendre-le-contrepied-01",
@@ -547,14 +594,14 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "relativiser-01",
     "mot": "relativiser",
     "nature": "verbe",
     "sens": "mise en perspective d'un jugement",
-    "definition_simple": "Montrer qu'une idée ou un jugement doit être nuancé.",
+    "definition_simple": "Replacer une idée, un jugement ou un événement dans son contexte pour en nuancer l'importance ou la portée.",
     "exemple_courant": "Elle relativise l'importance de cet échec.",
     "exemple_litteraire": "Le dernier vers invite à relativiser la première impression.",
     "constructions": [
@@ -575,7 +622,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "estompe-01",
@@ -583,7 +630,7 @@
     "nature": "adjectif",
     "sens": "atténuation",
     "definition_simple": "Rendu moins visible ou moins marqué.",
-    "exemple_courant": "Les couleurs estompées deviennent moins visibles.",
+    "exemple_courant": "Dans le brouillard, les contours des maisons sont estompés.",
     "exemple_litteraire": "Le contraste est estompé par la transition.",
     "constructions": [
       "contraste estompé"
@@ -602,7 +649,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "foisonnant-01",
@@ -630,7 +677,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "dedain-01",
@@ -648,7 +695,8 @@
       "dédaigneux"
     ],
     "categories": [
-      "jugement-valeurs"
+      "jugement-valeurs",
+      "relations-humaines"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -658,14 +706,17 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "synonymes": [
+      "mépris"
+    ]
   },
   {
     "id": "tourner-en-derision-01",
     "mot": "tourner en dérision",
     "nature": "locution verbale",
     "sens": "ridiculisation",
-    "definition_simple": "Se moquer de quelqu'un ou de quelque chose pour le rendre ridicule.",
+    "definition_simple": "Se moquer de quelqu'un ou de quelque chose pour le présenter comme ridicule.",
     "exemple_courant": "Elle tourne en dérision les prétentions de son rival.",
     "exemple_litteraire": "Le poète tourne en dérision les puissants.",
     "constructions": [
@@ -686,14 +737,19 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "denigrer-01",
+      "satire-01",
+      "denoncer-01"
+    ]
   },
   {
     "id": "paradoxal-01",
     "mot": "paradoxal",
     "nature": "adjectif",
     "sens": "contradiction apparente",
-    "definition_simple": "Qui semble contraire à la logique ou à une opinion admise, sans être nécessairement réellement contradictoire.",
+    "definition_simple": "Qui paraît contraire à la logique, aux attentes ou à une opinion courante, mais peut se révéler juste ou cohérent.",
     "exemple_courant": "Il paraît paradoxal de se sentir seul au milieu d'une foule.",
     "exemple_litteraire": "Il est paradoxal que la pauvreté matérielle puisse devenir une source de liberté.",
     "constructions": [
@@ -714,6 +770,6 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   }
 ]
