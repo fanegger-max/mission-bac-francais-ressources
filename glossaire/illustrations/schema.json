@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "titre",
+    "fichier",
+    "texte_alternatif",
+    "credit",
+    "source",
+    "licence",
+    "statut"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "titre": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fichier": {
+      "type": "string",
+      "pattern": "^illustrations/(objets|faune|flore|mythologie|histoire|sentiments|notions)/[a-z0-9-]+\\.webp$"
+    },
+    "texte_alternatif": {
+      "type": "string",
+      "minLength": 1
+    },
+    "credit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "licence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url_licence": {
+      "type": "string"
+    },
+    "modifications": {
+      "type": "string"
+    },
+    "statut": {
+      "enum": [
+        "a-verifier",
+        "valide",
+        "a-revoir"
+      ]
+    }
+  }
+}
