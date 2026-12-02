@@ -1,0 +1,3 @@
+# Banque d’illustrations
+
+Les fiches lexicales référencent les identifiants de l’index. Une image validée est stockée en WebP, 400–600 px, cible 30–60 Ko, maximum habituel 100 Ko. Vérifier la pertinence, la provenance, la licence et les crédits avant publication. Privilégier domaine public, CC0 et CC BY ; respecter les obligations de chaque licence. Pour une création originale par IA, indiquer la provenance et ne pas inventer de licence. Chargement à la demande ; définition toujours disponible sans image. Les fichiers sont répartis en objets, faune, flore, mythologie, histoire, sentiments et notions. Aucun lien externe non vérifié ne constitue une illustration validée.
