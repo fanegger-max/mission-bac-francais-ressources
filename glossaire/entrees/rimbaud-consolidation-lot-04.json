@@ -16,7 +16,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "confusions": [
       "Le lyrisme impersonnel n'est pas une absence d'émotion ; la présence du je ne suffit pas à l'exclure."
     ]
@@ -27,8 +27,8 @@
     "nature": "nom féminin",
     "sens": "Déplacement d'une caractéristique",
     "definition_simple": "Figure qui attribue à un mot une caractéristique qui se rapporte logiquement à un autre élément de la phrase.",
-    "exemple_litteraire": "Le voyageur avance dans la nuit inquiète.",
-    "definition_approfondie": "L'inquiétude appartient logiquement au voyageur, mais l'adjectif qualifie la nuit.",
+    "exemple_litteraire": "Le voyageur fatigué s'assied sur un banc épuisé.",
+    "definition_approfondie": "L'adjectif « épuisé » qualifie grammaticalement le banc alors que l'épuisement concerne logiquement le voyageur.",
     "indice": "À qui ou à quoi la caractéristique devrait-elle logiquement être attribuée ?",
     "categories": [
       "notions-litteraires"
@@ -38,7 +38,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "synesthesie-01",
@@ -57,7 +57,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "neologisme-01",
@@ -76,7 +76,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "parodie-01",
@@ -84,8 +84,8 @@
     "nature": "nom féminin",
     "sens": "Imitation transformée",
     "definition_simple": "Imitation reconnaissable d'une œuvre, d'un genre ou d'un style, transformée notamment pour faire rire ou critiquer.",
-    "exemple_litteraire": "Un récit imite le style solennel d'une épopée pour raconter la préparation d'un sandwich.",
-    "definition_approfondie": "Le modèle épique est reconnaissable mais détourné.",
+    "exemple_litteraire": "« Être ou ne pas être à l'heure, telle est la question. » (exemple inventé)",
+    "definition_approfondie": "La formule célèbre du monologue de Hamlet est imitée et transformée pour évoquer un problème quotidien.",
     "indice": "Identifie le modèle imité et sa transformation.",
     "categories": [
       "notions-litteraires"
@@ -95,7 +95,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "blason-01",
@@ -114,7 +114,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Le contre-blason décrit une partie du corps pour en souligner la laideur ou les défauts."
+    ]
   },
   {
     "id": "satire-01",
@@ -134,7 +137,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-tonalite-satirique/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "caricature-01",
@@ -153,7 +156,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "hypocoristique-01",
@@ -172,7 +175,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "melioratif-01",
@@ -191,7 +194,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "antonymes": [
       "péjoratif"
     ]
@@ -213,7 +216,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "antonymes": [
       "mélioratif"
     ]
@@ -236,14 +239,14 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "anaphore-01",
     "mot": "anaphore",
     "nature": "nom féminin",
     "sens": "Répétition initiale",
-    "definition_simple": "Répétition d'un mot ou d'un groupe de mots au début de plusieurs unités successives ou rapprochées.",
+    "definition_simple": "Répétition d'un même mot ou groupe de mots au début de phrases, de propositions ou de vers successifs ou rapprochés.",
     "exemple_litteraire": "Je veux partir. Je veux découvrir. Je veux comprendre.",
     "definition_approfondie": "Le groupe « Je veux » ouvre chaque phrase.",
     "indice": "Compare le début des unités successives.",
@@ -256,7 +259,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/les-figures-de-style/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "enjambement-01",
@@ -264,8 +267,8 @@
     "nature": "nom masculin",
     "sens": "Continuité syntaxique entre vers",
     "definition_simple": "Poursuite d'une construction syntaxique sur une partie importante du vers suivant.",
-    "exemple_litteraire": "Je contemple les arbres qui se penchent\nSur le chemin désert au milieu de la plaine.",
-    "definition_approfondie": "Le groupe verbal se poursuit au vers suivant sans rupture syntaxique forte.",
+    "exemple_litteraire": "Je regarde les fleurs que le vent du matin\nFait danser dans les champs au bord de la rivière.",
+    "definition_approfondie": "La proposition relative commencée au premier vers se poursuit sur l'ensemble du second.",
     "indice": "Lis la phrase sans t'arrêter automatiquement à la fin du vers.",
     "categories": [
       "notions-litteraires"
@@ -276,7 +279,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "rejet-01"
     ]
@@ -287,8 +290,8 @@
     "nature": "nom masculin",
     "sens": "Bref élément reporté au vers suivant",
     "definition_simple": "Bref élément d'un groupe syntaxique placé au début du vers suivant, où il est mis en relief.",
-    "exemple_litteraire": "Le vent emporte au loin les feuilles du jardin\nFanées, et le soleil disparaît à l'horizon.",
-    "definition_approfondie": "L'adjectif « Fanées », lié au nom « feuilles », est reporté au début du vers suivant.",
+    "exemple_litteraire": "Le vent emporte au loin les feuilles du jardin\nFanées. Le jour s'éteint derrière les collines.",
+    "definition_approfondie": "L'adjectif « Fanées », qui qualifie « feuilles », est isolé au début du second vers avant une nouvelle phrase.",
     "indice": "Repère un élément bref lié syntaxiquement au vers précédent.",
     "categories": [
       "notions-litteraires"
@@ -299,7 +302,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "enjambement-01"
     ]
@@ -322,7 +325,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "confusions": [
       "Une pause de lecture ne constitue pas nécessairement une césure."
     ]
@@ -334,7 +337,7 @@
     "sens": "Vers de douze syllabes",
     "definition_simple": "Vers de douze syllabes métriques.",
     "exemple_litteraire": "Je marche dans les bois et j'écoute le vent.",
-    "definition_approfondie": "Le vers compte douze syllabes métriques.",
+    "definition_approfondie": "Je / mar / che / dans / les / bois // et / j'é / cou / te / le / vent : douze syllabes.",
     "indice": "Compte les syllabes en appliquant les règles du e caduc.",
     "categories": [
       "notions-litteraires"
@@ -345,7 +348,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "octosyllabe-01",
@@ -365,7 +368,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "tetrasyllabe-01",
@@ -374,7 +377,7 @@
     "sens": "Vers de quatre syllabes",
     "definition_simple": "Vers de quatre syllabes métriques.",
     "exemple_litteraire": "Le vent se tait.",
-    "definition_approfondie": "Le vers compte quatre syllabes métriques.",
+    "definition_approfondie": "Le / vent / se / tait : quatre syllabes.",
     "indice": "Compte les syllabes métriques.",
     "categories": [
       "notions-litteraires"
@@ -385,7 +388,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "heterometrique-01",
@@ -405,7 +408,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "volta-01",
@@ -425,7 +428,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "rimes-embrassees-01",
@@ -445,7 +448,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "rimes-croisees-01",
@@ -465,7 +468,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "quatrain-01",
@@ -485,7 +488,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "tercet-01",
@@ -505,7 +508,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "sonnet-01",
@@ -513,8 +516,8 @@
     "nature": "nom masculin",
     "sens": "Forme poétique de quatorze vers",
     "definition_simple": "Poème de quatorze vers, traditionnellement organisé en deux quatrains et deux tercets dans la poésie française.",
-    "exemple_litteraire": "Un poème organisé en strophes de 4, 4, 3 et 3 vers.",
-    "definition_approfondie": "Cette organisation correspond à la forme traditionnelle du sonnet français.",
+    "exemple_litteraire": "« Le Dormeur du val » d'Arthur Rimbaud.",
+    "definition_approfondie": "Ce poème comporte quatorze vers répartis en deux quatrains et deux tercets.",
     "indice": "Compte les vers puis observe les strophes.",
     "categories": [
       "notions-litteraires"
@@ -525,7 +528,7 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "quatrain-01",
       "tercet-01",
@@ -549,14 +552,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "interjection-01",
     "mot": "interjection",
     "nature": "nom féminin",
     "sens": "Mot autonome exprimant une réaction",
-    "definition_simple": "Mot ou expression autonome qui manifeste notamment une émotion ou une réaction.",
+    "definition_simple": "Mot invariable ou expression employée de manière autonome pour exprimer une émotion, une réaction ou un appel.",
     "exemple_litteraire": "Ah ! Je comprends enfin.",
     "definition_approfondie": "Ah manifeste une réaction.",
     "indice": "Repère un mot autonome exprimant une réaction ou un appel.",
@@ -568,7 +571,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "champ-lexical-01",
@@ -587,7 +590,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "comparaison-01",
@@ -596,7 +599,7 @@
     "sens": "Rapprochement explicite",
     "definition_simple": "Rapprochement entre deux éléments, le comparé et le comparant, à l'aide d'un outil de comparaison.",
     "exemple_litteraire": "Le lac brille comme un miroir.",
-    "definition_approfondie": "Le lac est rapproché du miroir par l'outil comme.",
+    "definition_approfondie": "Comparé : le lac ; comparant : un miroir ; outil de comparaison : comme ; point commun : l'éclat.",
     "indice": "Identifie le comparé, le comparant et l'outil de comparaison.",
     "categories": [
       "notions-litteraires"
@@ -607,6 +610,6 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/les-figures-de-style/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   }
 ]
