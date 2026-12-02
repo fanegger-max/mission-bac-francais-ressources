@@ -1,0 +1,38 @@
+{
+  "fiches_indexees": 236,
+  "fiches_validees": 0,
+  "categories": 13,
+  "vocabulaire_concret": 25,
+  "tests": [
+    {
+      "nom": "emancipation",
+      "ok": true
+    },
+    {
+      "nom": "soupiraux",
+      "ok": true
+    },
+    {
+      "nom": "apostrophe",
+      "ok": true
+    },
+    {
+      "nom": "public",
+      "ok": true
+    },
+    {
+      "nom": "id",
+      "ok": true
+    },
+    {
+      "nom": "category",
+      "ok": true
+    }
+  ],
+  "limites": [
+    "Index des fichiers groupés, sans duplication des définitions.",
+    "Validation pédagogique finale encore nécessaire.",
+    "Pas de lemmatisation automatique ni intégration WordPress."
+  ],
+  "publication": false
+}
