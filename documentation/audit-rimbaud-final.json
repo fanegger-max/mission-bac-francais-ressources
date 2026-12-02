@@ -1,0 +1,14 @@
+{
+  "fiches": 236,
+  "identifiants_uniques": 236,
+  "index": 236,
+  "statut_valide": 236,
+  "anomalies_detectees": 0,
+  "controle": "Contrôles ciblés des champs requis, types principaux, valeurs, références lexicales et concordance des métadonnées de l'index. Pas de validation JSON Schema exhaustive ni de test navigateur.",
+  "lot_10a": {
+    "exercices": 10,
+    "variantes": 30,
+    "pilote_repris": "lex-propre-figure-01",
+    "statut": "a-verifier"
+  }
+}
