@@ -1,0 +1,27 @@
+{
+  "lot": "9A",
+  "statut": "controle-technique-effectue-relecture-pedagogique-partielle",
+  "fiches": 236,
+  "identifiants_uniques": 236,
+  "anomalies_structurelles_detectees": 0,
+  "exercices_controles": 6,
+  "controle": "Contrôles ciblés des champs, types déclarés, valeurs, identifiants et références lexicales; pas de validateur JSON Schema complet.",
+  "corrections": [
+    "en-proie-a-01",
+    "bienveillant-01",
+    "octosyllabe-01",
+    "heterometrique-01",
+    "rejet-01",
+    "lyre-01",
+    "paradoxal-01"
+  ],
+  "a_poursuivre": [
+    "Vérifier les définitions et exemples contre les cours et poèmes exacts.",
+    "Distinguer les exemples génériques des éclairages contextualisés susceptibles de révéler une réponse.",
+    "Revoir les catégories trop générales, les familles et synonymes, les sens multiples.",
+    "Harmoniser plan analytique et thématique.",
+    "Normaliser les variantes des exercices et vérifier les réponses ambiguës.",
+    "Créer un validateur automatisé et un index après validation."
+  ],
+  "publication": false
+}
