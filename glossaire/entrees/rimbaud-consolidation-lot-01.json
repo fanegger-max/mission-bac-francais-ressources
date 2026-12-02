@@ -1,0 +1,821 @@
+[
+  {
+    "id": "emancipation-01",
+    "mot": "émancipation",
+    "nature": "nom féminin",
+    "sens": "libération d'une autorité ou de contraintes",
+    "definition_simple": "Action de se libérer d'une autorité ou de contraintes.",
+    "exemple_courant": "L'émancipation des jeunes passe aussi par leur autonomie.",
+    "exemple_litteraire": "La poésie devient un moyen d'émancipation.",
+    "constructions": [
+      "émancipation à l'égard de"
+    ],
+    "synonymes": [
+      "libération"
+    ],
+    "famille": [
+      "émanciper"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "s-affranchir-01",
+    "mot": "s'affranchir",
+    "nature": "verbe pronominal",
+    "sens": "se libérer de contraintes",
+    "definition_simple": "Se libérer de ce qui limite notre liberté.",
+    "exemple_courant": "Elle cherche à s'affranchir de la pression du groupe.",
+    "exemple_litteraire": "Rimbaud cherche à s'affranchir des conventions poétiques.",
+    "constructions": [
+      "s'affranchir de"
+    ],
+    "synonymes": [
+      "se libérer de"
+    ],
+    "famille": [
+      "affranchir",
+      "affranchissement"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "antonymes": [
+      "se soumettre à"
+    ],
+    "entrees_associees": [
+      "emancipation-01",
+      "contrainte-01",
+      "convention-01"
+    ]
+  },
+  {
+    "id": "contrainte-01",
+    "mot": "contrainte",
+    "nature": "nom féminin",
+    "sens": "contraintes familiales",
+    "definition_simple": "Obligation ou limite qui réduit la liberté d'agir.",
+    "exemple_courant": "Les horaires imposent des contraintes.",
+    "exemple_litteraire": "Le sonnet impose des contraintes formelles.",
+    "constructions": [
+      "contrainte de temps",
+      "sous la contrainte"
+    ],
+    "synonymes": [
+      "obligation",
+      "restriction"
+    ],
+    "famille": [
+      "contraindre",
+      "contraignant"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "detournement-01",
+    "mot": "détournement",
+    "nature": "nom masculin",
+    "sens": "leur détournement",
+    "definition_simple": "Utilisation d'un élément d'une manière différente de celle qui était prévue.",
+    "exemple_courant": "Le détournement d'un objet lui donne un nouvel usage.",
+    "exemple_litteraire": "La parodie repose sur le détournement d'un modèle.",
+    "constructions": [
+      "détournement de"
+    ],
+    "synonymes": [],
+    "famille": [
+      "détourner"
+    ],
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "revendication-01",
+    "mot": "revendication",
+    "nature": "nom féminin",
+    "sens": "revendication de liberté",
+    "definition_simple": "Demande ou affirmation d'un droit que l'on estime légitime.",
+    "exemple_courant": "Les salariés présentent leurs revendications.",
+    "exemple_litteraire": "Le recueil exprime une revendication de liberté.",
+    "constructions": [
+      "revendication de"
+    ],
+    "synonymes": [
+      "demande"
+    ],
+    "famille": [
+      "revendiquer"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "precoce-01",
+    "mot": "précoce",
+    "nature": "adjectif",
+    "sens": "poète précoce",
+    "definition_simple": "Qui se manifeste plus tôt que d'habitude.",
+    "exemple_courant": "Cet enfant manifeste un talent précoce.",
+    "exemple_litteraire": "Rimbaud fait preuve d'un talent poétique précoce.",
+    "constructions": [
+      "talent précoce"
+    ],
+    "synonymes": [],
+    "famille": [
+      "précocité"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "tumultueux-01",
+    "mot": "tumultueux",
+    "nature": "adjectif",
+    "sens": "relation tumultueuse",
+    "definition_simple": "Marqué par de nombreux conflits ou de fortes agitations.",
+    "exemple_courant": "Leur relation est tumultueuse.",
+    "exemple_litteraire": "Le récit présente une jeunesse tumultueuse.",
+    "constructions": [
+      "relation tumultueuse"
+    ],
+    "synonymes": [
+      "agité",
+      "mouvementé"
+    ],
+    "famille": [
+      "tumulte"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "conception-01",
+    "mot": "conception",
+    "nature": "nom féminin",
+    "sens": "conception nouvelle de la poésie",
+    "definition_simple": "Manière de comprendre ou d'envisager quelque chose.",
+    "exemple_courant": "Nous avons des conceptions différentes du bonheur.",
+    "exemple_litteraire": "Le poète propose une nouvelle conception de la poésie.",
+    "constructions": [
+      "conception de"
+    ],
+    "synonymes": [
+      "vision",
+      "manière de voir"
+    ],
+    "famille": [
+      "concevoir"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "conformisme-01",
+    "mot": "conformisme",
+    "nature": "nom masculin",
+    "sens": "conformisme de son professeur",
+    "definition_simple": "Attitude qui consiste à suivre les règles et les opinions dominantes sans les remettre en question.",
+    "exemple_courant": "Par conformisme, il suit l'avis du groupe.",
+    "exemple_litteraire": "La satire critique le conformisme bourgeois.",
+    "constructions": [
+      "conformisme social"
+    ],
+    "synonymes": [],
+    "famille": [
+      "conformiste",
+      "anticonformiste"
+    ],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "insurge-01",
+    "mot": "insurgé",
+    "nature": "nom masculin",
+    "sens": "poète à l’insurgé",
+    "definition_simple": "Personne qui se révolte contre un pouvoir établi.",
+    "exemple_courant": "Les insurgés refusent l'autorité du gouvernement.",
+    "exemple_litteraire": "Le poème donne la parole à un insurgé.",
+    "constructions": [
+      "un insurgé contre le pouvoir"
+    ],
+    "synonymes": [
+      "révolté"
+    ],
+    "famille": [
+      "insurrection",
+      "s'insurger"
+    ],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "irreverence-01",
+    "mot": "irrévérence",
+    "nature": "nom féminin",
+    "sens": "La provocation et l’irrévérence",
+    "definition_simple": "Attitude qui manifeste un manque de respect envers ce qui est habituellement respecté.",
+    "exemple_courant": "Sa plaisanterie manifeste une certaine irrévérence.",
+    "exemple_litteraire": "La parodie témoigne de l'irrévérence du poète.",
+    "constructions": [
+      "irrévérence envers"
+    ],
+    "synonymes": [
+      "irrespect"
+    ],
+    "famille": [
+      "irrévérencieux"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "perception-01",
+    "mot": "perception",
+    "nature": "nom féminin",
+    "sens": "habitudes de perception",
+    "definition_simple": "Manière dont on reçoit et comprend ce que l'on voit, entend ou ressent.",
+    "exemple_courant": "Notre perception d'un bruit varie selon la distance.",
+    "exemple_litteraire": "Le poème transforme notre perception du paysage.",
+    "constructions": [
+      "perception de"
+    ],
+    "synonymes": [],
+    "famille": [
+      "percevoir"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "intuition-01",
+    "mot": "intuition",
+    "nature": "nom féminin",
+    "sens": "les sensations et l’intuition",
+    "definition_simple": "Compréhension immédiate d'une chose sans raisonnement conscient.",
+    "exemple_courant": "Elle a l'intuition que son ami est inquiet.",
+    "exemple_litteraire": "Le personnage agit par intuition.",
+    "constructions": [
+      "avoir l'intuition que",
+      "par intuition"
+    ],
+    "synonymes": [
+      "pressentiment"
+    ],
+    "famille": [
+      "intuitif"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "convention-01",
+    "mot": "convention",
+    "nature": "nom féminin",
+    "sens": "conventions bourgeoises",
+    "definition_simple": "Règle ou habitude admise par un groupe ou une société.",
+    "exemple_courant": "Se saluer est une convention sociale.",
+    "exemple_litteraire": "Le poète remet en question les conventions littéraires.",
+    "constructions": [
+      "convention sociale",
+      "convention littéraire"
+    ],
+    "synonymes": [
+      "usage",
+      "règle admise"
+    ],
+    "famille": [
+      "conventionnel"
+    ],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "retrospectivement-01",
+    "mot": "rétrospectivement",
+    "nature": "adverbe",
+    "sens": "éclairent rétrospectivement le recueil",
+    "definition_simple": "En portant un regard sur ce qui s'est passé auparavant.",
+    "exemple_courant": "Rétrospectivement, je comprends mieux cette décision.",
+    "exemple_litteraire": "Une lettre ultérieure éclaire rétrospectivement le recueil.",
+    "constructions": [
+      "comprendre rétrospectivement"
+    ],
+    "synonymes": [
+      "avec le recul"
+    ],
+    "famille": [
+      "rétrospectif",
+      "rétrospective"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "pacifiste-01",
+    "mot": "pacifiste",
+    "nature": "adjectif",
+    "sens": "profondément pacifiste",
+    "definition_simple": "Qui s'oppose à la guerre et défend la paix.",
+    "exemple_courant": "Cette association pacifiste défend la paix.",
+    "exemple_litteraire": "Le poème peut être lu comme une protestation pacifiste.",
+    "constructions": [
+      "conviction pacifiste"
+    ],
+    "synonymes": [
+      "opposé à la guerre"
+    ],
+    "famille": [
+      "pacifisme"
+    ],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "atrocite-01",
+    "mot": "atrocité",
+    "nature": "nom féminin",
+    "sens": "atrocités de la guerre",
+    "definition_simple": "Acte d'une très grande cruauté.",
+    "exemple_courant": "Les témoins dénoncent les atrocités commises.",
+    "exemple_litteraire": "Le poème dénonce les atrocités de la guerre.",
+    "constructions": [
+      "commettre une atrocité"
+    ],
+    "synonymes": [
+      "acte cruel"
+    ],
+    "famille": [
+      "atroce"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "deshumanisation-01",
+    "mot": "déshumanisation",
+    "nature": "nom féminin",
+    "sens": "déshumanisation des soldats",
+    "definition_simple": "Fait de traiter des êtres humains comme s'ils n'étaient pas des personnes.",
+    "exemple_courant": "Réduire une personne à un numéro peut participer à sa déshumanisation.",
+    "exemple_litteraire": "Le texte dénonce la déshumanisation des soldats.",
+    "constructions": [
+      "déshumanisation de"
+    ],
+    "synonymes": [],
+    "famille": [
+      "déshumaniser",
+      "humanité"
+    ],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "propagande-01",
+    "mot": "propagande",
+    "nature": "nom féminin",
+    "sens": "propagande impériale",
+    "definition_simple": "Ensemble de moyens utilisés pour influencer les opinions en faveur d'une idée ou d'un pouvoir.",
+    "exemple_courant": "Une affiche de propagande cherche à influencer la population.",
+    "exemple_litteraire": "La satire remet en cause la propagande impériale.",
+    "constructions": [
+      "propagande politique"
+    ],
+    "synonymes": [],
+    "famille": [],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "exalter-01",
+    "mot": "exalter",
+    "nature": "verbe",
+    "sens": "exaltent le sentiment patriotique",
+    "definition_simple": "Célébrer avec enthousiasme ou mettre fortement en valeur.",
+    "exemple_courant": "Le discours exalte le courage des bénévoles.",
+    "exemple_litteraire": "Le poème exalte la liberté.",
+    "constructions": [
+      "exalter une valeur"
+    ],
+    "synonymes": [
+      "célébrer",
+      "glorifier"
+    ],
+    "famille": [
+      "exaltation"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "requisitoire-01",
+    "mot": "réquisitoire",
+    "nature": "nom masculin",
+    "sens": "réquisitoire contre la monarchie",
+    "definition_simple": "Discours qui accuse ou critique fortement une personne, une institution ou une idée.",
+    "exemple_courant": "Son discours constitue un réquisitoire contre l'injustice.",
+    "exemple_litteraire": "Le poème prend la forme d'un réquisitoire contre la guerre.",
+    "constructions": [
+      "réquisitoire contre"
+    ],
+    "synonymes": [
+      "accusation vigoureuse"
+    ],
+    "famille": [],
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "pudeur-01",
+    "mot": "pudeur",
+    "nature": "nom féminin",
+    "sens": "pudeur du poète",
+    "definition_simple": "Retenue qui empêche d'exposer trop directement ses sentiments ou son intimité.",
+    "exemple_courant": "Il évoque sa peine avec pudeur.",
+    "exemple_litteraire": "Le narrateur exprime son chagrin avec pudeur.",
+    "constructions": [
+      "avec pudeur"
+    ],
+    "synonymes": [
+      "retenue"
+    ],
+    "famille": [
+      "pudique"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "hypocrisie-01",
+    "mot": "hypocrisie",
+    "nature": "nom féminin",
+    "sens": "hypocrisie de la bourgeoisie",
+    "definition_simple": "Attitude qui consiste à faire croire que l'on possède des qualités ou des convictions que l'on n'a pas réellement.",
+    "exemple_courant": "Il prétend respecter une règle qu'il enfreint lui-même : c'est de l'hypocrisie.",
+    "exemple_litteraire": "La satire dénonce l'hypocrisie religieuse.",
+    "constructions": [
+      "faire preuve d'hypocrisie"
+    ],
+    "synonymes": [
+      "fausseté"
+    ],
+    "famille": [
+      "hypocrite"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "clerical-01",
+    "mot": "clérical",
+    "nature": "adjectif",
+    "sens": "hypocrisie cléricale",
+    "definition_simple": "Qui concerne le clergé, c'est-à-dire les membres d'une institution religieuse chargés du culte.",
+    "exemple_courant": "Le journal évoque l'influence cléricale.",
+    "exemple_litteraire": "Le texte critique certains comportements du milieu clérical.",
+    "constructions": [
+      "milieu clérical"
+    ],
+    "synonymes": [
+      "relatif au clergé"
+    ],
+    "famille": [
+      "clergé",
+      "anticlérical"
+    ],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "austere-01",
+    "mot": "austère",
+    "nature": "adjectif",
+    "sens": "très austère",
+    "definition_simple": "Strict et sans recherche de plaisir ou de confort.",
+    "exemple_courant": "Il mène une vie austère, sans distractions.",
+    "exemple_litteraire": "Le personnage reçoit une éducation austère.",
+    "constructions": [
+      "vie austère",
+      "éducation austère"
+    ],
+    "synonymes": [
+      "strict",
+      "sévère"
+    ],
+    "famille": [
+      "austérité"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "hostile-01",
+    "mot": "hostile",
+    "nature": "adjectif",
+    "sens": "hostile à la religion",
+    "definition_simple": "Qui manifeste une opposition ou une forte aversion envers quelqu'un ou quelque chose.",
+    "exemple_courant": "Elle est hostile à cette décision.",
+    "exemple_litteraire": "Le personnage se montre hostile au pouvoir.",
+    "constructions": [
+      "hostile à"
+    ],
+    "synonymes": [
+      "opposé à"
+    ],
+    "famille": [
+      "hostilité"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "devot-01",
+    "mot": "dévot",
+    "nature": "nom masculin",
+    "sens": "faux dévot",
+    "definition_simple": "Personne très attachée aux pratiques religieuses.",
+    "exemple_courant": "Ce dévot participe régulièrement aux cérémonies religieuses.",
+    "exemple_litteraire": "Tartufe se présente comme un dévot.",
+    "constructions": [
+      "un faux dévot"
+    ],
+    "synonymes": [],
+    "famille": [
+      "dévotion"
+    ],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "mesquin-01",
+    "mot": "mesquin",
+    "nature": "adjectif",
+    "sens": "mesquines",
+    "definition_simple": "Qui manque de générosité ou de grandeur d'esprit.",
+    "exemple_courant": "Il refuse de partager par un calcul mesquin.",
+    "exemple_litteraire": "Le narrateur dénonce les préoccupations mesquines du personnage.",
+    "constructions": [
+      "attitude mesquine"
+    ],
+    "synonymes": [
+      "petit d'esprit"
+    ],
+    "famille": [
+      "mesquinerie"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "errance-01",
+    "mot": "errance",
+    "nature": "nom féminin",
+    "sens": "lieux de l’errance",
+    "definition_simple": "Déplacement sans destination fixe ou sans itinéraire précis.",
+    "exemple_courant": "Après plusieurs jours d'errance, il trouve un refuge.",
+    "exemple_litteraire": "L'errance nourrit la création poétique.",
+    "constructions": [
+      "errance du poète"
+    ],
+    "synonymes": [
+      "vagabondage"
+    ],
+    "famille": [
+      "errer",
+      "errant"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "transitoire-01",
+    "mot": "transitoire",
+    "nature": "adjectif",
+    "sens": "lieux sont transitoires",
+    "definition_simple": "Qui ne dure qu'un certain temps avant une autre situation.",
+    "exemple_courant": "Ce logement est transitoire.",
+    "exemple_litteraire": "L'auberge constitue une étape transitoire dans le voyage.",
+    "constructions": [
+      "étape transitoire"
+    ],
+    "synonymes": [
+      "temporaire",
+      "provisoire"
+    ],
+    "famille": [
+      "transition"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
