@@ -1,0 +1,1687 @@
+{
+  "version": 1,
+  "lot": "10B",
+  "statut": "a-verifier",
+  "exercices": [
+    {
+      "id": "lex-memo-liberte-01",
+      "type": "rappel",
+      "objectif": "Mémoriser les mots : liberte",
+      "entrees": [
+        "emancipation-01",
+        "s-affranchir-01",
+        "soumission-01",
+        "carcan-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "vocabulaire-general"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "items": [
+            {
+              "mot": "émancipation",
+              "entree": "emancipation-01",
+              "indice": "é…",
+              "correction_ref": {
+                "entree": "emancipation-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "s'affranchir",
+              "entree": "s-affranchir-01",
+              "indice": "s…",
+              "correction_ref": {
+                "entree": "s-affranchir-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "soumission",
+              "entree": "soumission-01",
+              "indice": "s…",
+              "correction_ref": {
+                "entree": "soumission-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "carcan",
+              "entree": "carcan-01",
+              "indice": "c…",
+              "correction_ref": {
+                "entree": "carcan-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "items": [
+            {
+              "definition_ref": {
+                "entree": "emancipation-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ém…",
+              "reponses": [
+                "émancipation"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "s-affranchir-01",
+                "champ": "definition_simple"
+              },
+              "indice": "s'…",
+              "reponses": [
+                "s'affranchir"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "soumission-01",
+                "champ": "definition_simple"
+              },
+              "indice": "so…",
+              "reponses": [
+                "soumission"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "carcan-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ca…",
+              "reponses": [
+                "carcan"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez chaque mot sans consulter le glossaire, puis réalisez la question complémentaire.",
+          "items": [
+            {
+              "mot": "émancipation",
+              "correction_ref": {
+                "entree": "emancipation-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "s'affranchir",
+              "correction_ref": {
+                "entree": "s-affranchir-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "soumission",
+              "correction_ref": {
+                "entree": "soumission-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "carcan",
+              "correction_ref": {
+                "entree": "carcan-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "phrase": "Donnez un verbe de la famille d'émancipation.",
+              "correction": "émanciper",
+              "criteres": [
+                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-memo-sentiments-01",
+      "type": "rappel",
+      "objectif": "Mémoriser les mots : sentiments",
+      "entrees": [
+        "melancolie-01",
+        "epanchement-01",
+        "pudeur-01",
+        "detresse-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "vocabulaire-general"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "items": [
+            {
+              "mot": "mélancolie",
+              "entree": "melancolie-01",
+              "indice": "m…",
+              "correction_ref": {
+                "entree": "melancolie-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "épanchement",
+              "entree": "epanchement-01",
+              "indice": "é…",
+              "correction_ref": {
+                "entree": "epanchement-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "pudeur",
+              "entree": "pudeur-01",
+              "indice": "p…",
+              "correction_ref": {
+                "entree": "pudeur-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "détresse",
+              "entree": "detresse-01",
+              "indice": "d…",
+              "correction_ref": {
+                "entree": "detresse-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "items": [
+            {
+              "definition_ref": {
+                "entree": "melancolie-01",
+                "champ": "definition_simple"
+              },
+              "indice": "mé…",
+              "reponses": [
+                "mélancolie"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "epanchement-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ép…",
+              "reponses": [
+                "épanchement"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "pudeur-01",
+                "champ": "definition_simple"
+              },
+              "indice": "pu…",
+              "reponses": [
+                "pudeur"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "detresse-01",
+                "champ": "definition_simple"
+              },
+              "indice": "dé…",
+              "reponses": [
+                "détresse"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez chaque mot sans consulter le glossaire, puis réalisez la question complémentaire.",
+          "items": [
+            {
+              "mot": "mélancolie",
+              "correction_ref": {
+                "entree": "melancolie-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "épanchement",
+              "correction_ref": {
+                "entree": "epanchement-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "pudeur",
+              "correction_ref": {
+                "entree": "pudeur-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "détresse",
+              "correction_ref": {
+                "entree": "detresse-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "phrase": "Donnez l'adjectif de la famille de mélancolie.",
+              "correction": "mélancolique",
+              "criteres": [
+                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-memo-jugement-01",
+      "type": "rappel",
+      "objectif": "Mémoriser les mots : jugement",
+      "entrees": [
+        "fatuite-01",
+        "mesquin-01",
+        "hypocrisie-01",
+        "dedain-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "vocabulaire-general"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "items": [
+            {
+              "mot": "fatuité",
+              "entree": "fatuite-01",
+              "indice": "f…",
+              "correction_ref": {
+                "entree": "fatuite-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "mesquin",
+              "entree": "mesquin-01",
+              "indice": "m…",
+              "correction_ref": {
+                "entree": "mesquin-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "hypocrisie",
+              "entree": "hypocrisie-01",
+              "indice": "h…",
+              "correction_ref": {
+                "entree": "hypocrisie-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "dédain",
+              "entree": "dedain-01",
+              "indice": "d…",
+              "correction_ref": {
+                "entree": "dedain-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "items": [
+            {
+              "definition_ref": {
+                "entree": "fatuite-01",
+                "champ": "definition_simple"
+              },
+              "indice": "fa…",
+              "reponses": [
+                "fatuité"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "mesquin-01",
+                "champ": "definition_simple"
+              },
+              "indice": "me…",
+              "reponses": [
+                "mesquin"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "hypocrisie-01",
+                "champ": "definition_simple"
+              },
+              "indice": "hy…",
+              "reponses": [
+                "hypocrisie"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "dedain-01",
+                "champ": "definition_simple"
+              },
+              "indice": "dé…",
+              "reponses": [
+                "dédain"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez chaque mot sans consulter le glossaire, puis réalisez la question complémentaire.",
+          "items": [
+            {
+              "mot": "fatuité",
+              "correction_ref": {
+                "entree": "fatuite-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "mesquin",
+              "correction_ref": {
+                "entree": "mesquin-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "hypocrisie",
+              "correction_ref": {
+                "entree": "hypocrisie-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "dédain",
+              "correction_ref": {
+                "entree": "dedain-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "phrase": "Donnez un synonyme de dédain.",
+              "correction": "mépris",
+              "criteres": [
+                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-memo-creation-01",
+      "type": "rappel",
+      "objectif": "Mémoriser les mots : creation",
+      "entrees": [
+        "innover-01",
+        "reinventer-01",
+        "renouveler-01",
+        "detournement-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "vocabulaire-general"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "items": [
+            {
+              "mot": "innover",
+              "entree": "innover-01",
+              "indice": "i…",
+              "correction_ref": {
+                "entree": "innover-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "réinventer",
+              "entree": "reinventer-01",
+              "indice": "r…",
+              "correction_ref": {
+                "entree": "reinventer-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "renouveler",
+              "entree": "renouveler-01",
+              "indice": "r…",
+              "correction_ref": {
+                "entree": "renouveler-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "détournement",
+              "entree": "detournement-01",
+              "indice": "d…",
+              "correction_ref": {
+                "entree": "detournement-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "items": [
+            {
+              "definition_ref": {
+                "entree": "innover-01",
+                "champ": "definition_simple"
+              },
+              "indice": "in…",
+              "reponses": [
+                "innover"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "reinventer-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ré…",
+              "reponses": [
+                "réinventer"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "renouveler-01",
+                "champ": "definition_simple"
+              },
+              "indice": "re…",
+              "reponses": [
+                "renouveler"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "detournement-01",
+                "champ": "definition_simple"
+              },
+              "indice": "dé…",
+              "reponses": [
+                "détournement"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez chaque mot sans consulter le glossaire, puis réalisez la question complémentaire.",
+          "items": [
+            {
+              "mot": "innover",
+              "correction_ref": {
+                "entree": "innover-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "réinventer",
+              "correction_ref": {
+                "entree": "reinventer-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "renouveler",
+              "correction_ref": {
+                "entree": "renouveler-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "détournement",
+              "correction_ref": {
+                "entree": "detournement-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "phrase": "Donnez le nom de la famille d'innover qui désigne l'introduction d'une nouveauté.",
+              "correction": "innovation",
+              "criteres": [
+                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-memo-temps-01",
+      "type": "rappel",
+      "objectif": "Mémoriser les mots : temps",
+      "entrees": [
+        "recurrent-01",
+        "transitoire-01",
+        "passager-01",
+        "intemporel-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "vocabulaire-general"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "items": [
+            {
+              "mot": "récurrent",
+              "entree": "recurrent-01",
+              "indice": "r…",
+              "correction_ref": {
+                "entree": "recurrent-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "transitoire",
+              "entree": "transitoire-01",
+              "indice": "t…",
+              "correction_ref": {
+                "entree": "transitoire-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "passager",
+              "entree": "passager-01",
+              "indice": "p…",
+              "correction_ref": {
+                "entree": "passager-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "intemporel",
+              "entree": "intemporel-01",
+              "indice": "i…",
+              "correction_ref": {
+                "entree": "intemporel-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "items": [
+            {
+              "definition_ref": {
+                "entree": "recurrent-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ré…",
+              "reponses": [
+                "récurrent"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "transitoire-01",
+                "champ": "definition_simple"
+              },
+              "indice": "tr…",
+              "reponses": [
+                "transitoire"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "passager-01",
+                "champ": "definition_simple"
+              },
+              "indice": "pa…",
+              "reponses": [
+                "passager"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "intemporel-01",
+                "champ": "definition_simple"
+              },
+              "indice": "in…",
+              "reponses": [
+                "intemporel"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez chaque mot sans consulter le glossaire, puis réalisez la question complémentaire.",
+          "items": [
+            {
+              "mot": "récurrent",
+              "correction_ref": {
+                "entree": "recurrent-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "transitoire",
+              "correction_ref": {
+                "entree": "transitoire-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "passager",
+              "correction_ref": {
+                "entree": "passager-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "intemporel",
+              "correction_ref": {
+                "entree": "intemporel-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "phrase": "Donnez un adjectif synonyme de passager.",
+              "correction": "éphémère",
+              "criteres": [
+                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-memo-analyse-01",
+      "type": "rappel",
+      "objectif": "Mémoriser les mots : analyse",
+      "entrees": [
+        "suggerer-01",
+        "accentuer-01",
+        "souligner-01",
+        "expliciter-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "vocabulaire-general"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "items": [
+            {
+              "mot": "suggérer",
+              "entree": "suggerer-01",
+              "indice": "s…",
+              "correction_ref": {
+                "entree": "suggerer-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "accentuer",
+              "entree": "accentuer-01",
+              "indice": "a…",
+              "correction_ref": {
+                "entree": "accentuer-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "souligner",
+              "entree": "souligner-01",
+              "indice": "s…",
+              "correction_ref": {
+                "entree": "souligner-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "expliciter",
+              "entree": "expliciter-01",
+              "indice": "e…",
+              "correction_ref": {
+                "entree": "expliciter-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "items": [
+            {
+              "definition_ref": {
+                "entree": "suggerer-01",
+                "champ": "definition_simple"
+              },
+              "indice": "su…",
+              "reponses": [
+                "suggérer"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "accentuer-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ac…",
+              "reponses": [
+                "accentuer"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "souligner-01",
+                "champ": "definition_simple"
+              },
+              "indice": "so…",
+              "reponses": [
+                "souligner"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "expliciter-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ex…",
+              "reponses": [
+                "expliciter"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez chaque mot sans consulter le glossaire, puis réalisez la question complémentaire.",
+          "items": [
+            {
+              "mot": "suggérer",
+              "correction_ref": {
+                "entree": "suggerer-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "accentuer",
+              "correction_ref": {
+                "entree": "accentuer-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "souligner",
+              "correction_ref": {
+                "entree": "souligner-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "expliciter",
+              "correction_ref": {
+                "entree": "expliciter-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "phrase": "Donnez un synonyme d'accentuer.",
+              "correction": "renforcer",
+              "criteres": [
+                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-memo-societe-01",
+      "type": "rappel",
+      "objectif": "Mémoriser les mots : societe",
+      "entrees": [
+        "conformisme-01",
+        "anticonformiste-01",
+        "marginalisation-01",
+        "ordre-etabli-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "vocabulaire-general"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "items": [
+            {
+              "mot": "conformisme",
+              "entree": "conformisme-01",
+              "indice": "c…",
+              "correction_ref": {
+                "entree": "conformisme-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "anticonformiste",
+              "entree": "anticonformiste-01",
+              "indice": "a…",
+              "correction_ref": {
+                "entree": "anticonformiste-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "marginalisation",
+              "entree": "marginalisation-01",
+              "indice": "m…",
+              "correction_ref": {
+                "entree": "marginalisation-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "ordre établi",
+              "entree": "ordre-etabli-01",
+              "indice": "o…",
+              "correction_ref": {
+                "entree": "ordre-etabli-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "items": [
+            {
+              "definition_ref": {
+                "entree": "conformisme-01",
+                "champ": "definition_simple"
+              },
+              "indice": "co…",
+              "reponses": [
+                "conformisme"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "anticonformiste-01",
+                "champ": "definition_simple"
+              },
+              "indice": "an…",
+              "reponses": [
+                "anticonformiste"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "marginalisation-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ma…",
+              "reponses": [
+                "marginalisation"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "ordre-etabli-01",
+                "champ": "definition_simple"
+              },
+              "indice": "or…",
+              "reponses": [
+                "ordre établi"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez chaque mot sans consulter le glossaire, puis réalisez la question complémentaire.",
+          "items": [
+            {
+              "mot": "conformisme",
+              "correction_ref": {
+                "entree": "conformisme-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "anticonformiste",
+              "correction_ref": {
+                "entree": "anticonformiste-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "marginalisation",
+              "correction_ref": {
+                "entree": "marginalisation-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "ordre établi",
+              "correction_ref": {
+                "entree": "ordre-etabli-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "phrase": "Donnez le nom désignant le processus de mise à l'écart, de la famille de marginaliser.",
+              "correction": "marginalisation",
+              "criteres": [
+                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-memo-ideal-01",
+      "type": "rappel",
+      "objectif": "Mémoriser les mots : ideal",
+      "entrees": [
+        "ideal-01",
+        "chimere-01",
+        "utopie-01",
+        "aspiration-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "vocabulaire-general"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "items": [
+            {
+              "mot": "idéal",
+              "entree": "ideal-01",
+              "indice": "i…",
+              "correction_ref": {
+                "entree": "ideal-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "chimère",
+              "entree": "chimere-01",
+              "indice": "c…",
+              "correction_ref": {
+                "entree": "chimere-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "utopie",
+              "entree": "utopie-01",
+              "indice": "u…",
+              "correction_ref": {
+                "entree": "utopie-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "aspiration",
+              "entree": "aspiration-01",
+              "indice": "a…",
+              "correction_ref": {
+                "entree": "aspiration-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "items": [
+            {
+              "definition_ref": {
+                "entree": "ideal-01",
+                "champ": "definition_simple"
+              },
+              "indice": "id…",
+              "reponses": [
+                "idéal"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "chimere-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ch…",
+              "reponses": [
+                "chimère"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "utopie-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ut…",
+              "reponses": [
+                "utopie"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "aspiration-01",
+                "champ": "definition_simple"
+              },
+              "indice": "as…",
+              "reponses": [
+                "aspiration"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez chaque mot sans consulter le glossaire, puis réalisez la question complémentaire.",
+          "items": [
+            {
+              "mot": "idéal",
+              "correction_ref": {
+                "entree": "ideal-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "chimère",
+              "correction_ref": {
+                "entree": "chimere-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "utopie",
+              "correction_ref": {
+                "entree": "utopie-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "aspiration",
+              "correction_ref": {
+                "entree": "aspiration-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "phrase": "Donnez l'adjectif de la famille de chimère.",
+              "correction": "chimérique",
+              "criteres": [
+                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-memo-style-01",
+      "type": "rappel",
+      "objectif": "Mémoriser les mots : style",
+      "entrees": [
+        "trivial-01",
+        "prosaique-01",
+        "grandiloquence-01",
+        "solennite-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "vocabulaire-general"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "items": [
+            {
+              "mot": "trivial",
+              "entree": "trivial-01",
+              "indice": "t…",
+              "correction_ref": {
+                "entree": "trivial-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "prosaïque",
+              "entree": "prosaique-01",
+              "indice": "p…",
+              "correction_ref": {
+                "entree": "prosaique-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "grandiloquence",
+              "entree": "grandiloquence-01",
+              "indice": "g…",
+              "correction_ref": {
+                "entree": "grandiloquence-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "solennité",
+              "entree": "solennite-01",
+              "indice": "s…",
+              "correction_ref": {
+                "entree": "solennite-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "items": [
+            {
+              "definition_ref": {
+                "entree": "trivial-01",
+                "champ": "definition_simple"
+              },
+              "indice": "tr…",
+              "reponses": [
+                "trivial"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "prosaique-01",
+                "champ": "definition_simple"
+              },
+              "indice": "pr…",
+              "reponses": [
+                "prosaïque"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "grandiloquence-01",
+                "champ": "definition_simple"
+              },
+              "indice": "gr…",
+              "reponses": [
+                "grandiloquence"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "solennite-01",
+                "champ": "definition_simple"
+              },
+              "indice": "so…",
+              "reponses": [
+                "solennité"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez chaque mot sans consulter le glossaire, puis réalisez la question complémentaire.",
+          "items": [
+            {
+              "mot": "trivial",
+              "correction_ref": {
+                "entree": "trivial-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "prosaïque",
+              "correction_ref": {
+                "entree": "prosaique-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "grandiloquence",
+              "correction_ref": {
+                "entree": "grandiloquence-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "solennité",
+              "correction_ref": {
+                "entree": "solennite-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "phrase": "Donnez l'adjectif de la famille de grandiloquence.",
+              "correction": "grandiloquent",
+              "criteres": [
+                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-memo-nuances-01",
+      "type": "rappel",
+      "objectif": "Mémoriser les mots : nuances",
+      "entrees": [
+        "subjectif-01",
+        "objectivite-01",
+        "implicite-01",
+        "paradoxal-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "vocabulaire-general"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Lisez chaque mot. Essayez de retrouver son sens avant de révéler la définition. Indiquez ensuite si vous aviez retrouvé le sens.",
+          "items": [
+            {
+              "mot": "subjectif",
+              "entree": "subjectif-01",
+              "indice": "s…",
+              "correction_ref": {
+                "entree": "subjectif-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "objectivité",
+              "entree": "objectivite-01",
+              "indice": "o…",
+              "correction_ref": {
+                "entree": "objectivite-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "implicite",
+              "entree": "implicite-01",
+              "indice": "i…",
+              "correction_ref": {
+                "entree": "implicite-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            },
+            {
+              "mot": "paradoxal",
+              "entree": "paradoxal-01",
+              "indice": "p…",
+              "correction_ref": {
+                "entree": "paradoxal-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé."
+              ]
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le mot correspondant à chaque définition. Un indice est disponible après une première tentative.",
+          "items": [
+            {
+              "definition_ref": {
+                "entree": "subjectif-01",
+                "champ": "definition_simple"
+              },
+              "indice": "su…",
+              "reponses": [
+                "subjectif"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "objectivite-01",
+                "champ": "definition_simple"
+              },
+              "indice": "ob…",
+              "reponses": [
+                "objectivité"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "implicite-01",
+                "champ": "definition_simple"
+              },
+              "indice": "im…",
+              "reponses": [
+                "implicite"
+              ]
+            },
+            {
+              "definition_ref": {
+                "entree": "paradoxal-01",
+                "champ": "definition_simple"
+              },
+              "indice": "pa…",
+              "reponses": [
+                "paradoxal"
+              ]
+            }
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez chaque mot sans consulter le glossaire, puis réalisez la question complémentaire.",
+          "items": [
+            {
+              "mot": "subjectif",
+              "correction_ref": {
+                "entree": "subjectif-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "objectivité",
+              "correction_ref": {
+                "entree": "objectivite-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "implicite",
+              "correction_ref": {
+                "entree": "implicite-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "mot": "paradoxal",
+              "correction_ref": {
+                "entree": "paradoxal-01",
+                "champ": "definition_simple"
+              },
+              "criteres": [
+                "Le sens essentiel est retrouvé sans reprendre nécessairement les mêmes mots."
+              ]
+            },
+            {
+              "phrase": "Donnez l'antonyme d'implicite.",
+              "correction": "explicite",
+              "criteres": [
+                "La réponse respecte la relation lexicale demandée ; un équivalent exact peut être accepté."
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
