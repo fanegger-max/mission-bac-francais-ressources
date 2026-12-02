@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "exercices": [
+    {
+      "id": "lex-creation-01",
+      "type": "phrase-a-completer",
+      "objectif": "Distinguer innovation, réinvention et contraintes",
+      "entrees": [
+        "innover-01",
+        "reinventer-01",
+        "carcan-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Complétez avec chaque mot une fois.",
+          "choix": [
+            "innover",
+            "réinventer",
+            "carcan"
+          ],
+          "aides": [
+            "innover-01",
+            "reinventer-01",
+            "carcan-01"
+          ],
+          "items": [
+            {
+              "phrase": "Le poète refuse le … des règles trop rigides.",
+              "reponse": "carcan"
+            },
+            {
+              "phrase": "Introduire un procédé inédit, c'est …",
+              "reponse": "innover"
+            },
+            {
+              "phrase": "Transformer profondément une forme héritée, c'est la …",
+              "reponse": "réinventer"
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Retrouvez le nom figuré désignant des contraintes qui emprisonnent.",
+          "phrase": "Le poète s'affranchit du … des conventions.",
+          "reponses": [
+            "carcan"
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez comment un auteur peut réinventer une forme sans abandonner tout héritage.",
+          "correction": "Il conserve certains traits de la forme mais en transforme profondément d'autres.",
+          "criteres": [
+            "Distinguer héritage et transformation.",
+            "Employer réinventer à bon escient."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-critique-01",
+      "type": "nuance",
+      "objectif": "Distinguer condamnation, dépréciation et ridicule",
+      "entrees": [
+        "denoncer-01",
+        "denigrer-01",
+        "tourner-en-derision-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Associez chaque intention au verbe ou à l'expression.",
+          "aides": [
+            "denoncer-01",
+            "denigrer-01",
+            "tourner-en-derision-01"
+          ],
+          "choix": [
+            "dénoncer",
+            "dénigrer",
+            "tourner en dérision"
+          ],
+          "items": [
+            {
+              "phrase": "Condamner publiquement une injustice.",
+              "reponse": "dénoncer"
+            },
+            {
+              "phrase": "Rabaisser systématiquement les mérites d'un rival.",
+              "reponse": "dénigrer"
+            },
+            {
+              "phrase": "Rendre un personnage ridicule par la moquerie.",
+              "reponse": "tourner en dérision"
+            }
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Choisissez un verbe précis pour remplacer critiquer.",
+          "phrase": "Le texte critique une injustice en la condamnant ouvertement.",
+          "reponses": [
+            "dénoncer",
+            "condamner"
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez comment la satire peut associer dénonciation et dérision.",
+          "correction": "Elle peut condamner un défaut social en ridiculisant ceux qui l'incarnent.",
+          "criteres": [
+            "Identifier la cible de la critique.",
+            "Distinguer condamnation et ridicule."
+          ]
+        }
+      }
+    }
+  ]
+}
