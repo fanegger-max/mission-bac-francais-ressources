@@ -1,0 +1,571 @@
+[
+  {
+    "id": "metaphore-01",
+    "mot": "métaphore",
+    "nature": "nom féminin",
+    "sens": "Analogie implicite",
+    "definition_simple": "Figure qui rapproche deux réalités par analogie sans outil de comparaison explicite.",
+    "exemple_litteraire": "Cette ville est une fourmilière.",
+    "definition_approfondie": "La ville est assimilée à une fourmilière en raison de son agitation.",
+    "indice": "Repère le rapprochement sans outil comparatif.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "comparaison-01"
+    ]
+  },
+  {
+    "id": "tonalite-pathetique-01",
+    "mot": "tonalité pathétique",
+    "nature": "locution nominale",
+    "sens": "Compassion face à la souffrance",
+    "definition_simple": "Tonalité qui cherche à susciter la compassion du lecteur face à une souffrance.",
+    "exemple_litteraire": "L'enfant grelottait, seul, sans abri.",
+    "definition_approfondie": "La solitude et le froid invitent à éprouver de la compassion.",
+    "indice": "Repère la souffrance et les moyens de susciter la pitié.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "tonalite-lyrique-01",
+    "mot": "tonalité lyrique",
+    "nature": "locution nominale",
+    "sens": "Expression des émotions",
+    "definition_simple": "Tonalité qui exprime des sentiments et des émotions.",
+    "exemple_litteraire": "Ô joie de retrouver enfin les chemins de mon enfance !",
+    "definition_approfondie": "L'exclamation traduit une émotion intense.",
+    "indice": "Repère les marques de l'émotion et leur expression.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "tonalite-epique-01",
+    "mot": "tonalité épique",
+    "nature": "locution nominale",
+    "sens": "Grandeur exceptionnelle",
+    "definition_simple": "Tonalité qui donne aux actions ou aux personnages une grandeur exceptionnelle, souvent héroïque.",
+    "exemple_litteraire": "Seul face à la tempête, il défiait les montagnes d'eau.",
+    "definition_approfondie": "L'amplification donne au personnage une dimension héroïque.",
+    "indice": "Repère les hyperboles et les images grandioses.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "contraste-01",
+    "mot": "contraste",
+    "nature": "nom masculin",
+    "sens": "Opposition marquée",
+    "definition_simple": "Opposition marquée entre deux éléments qui fait ressortir leurs différences.",
+    "exemple_litteraire": "Dans la rue sombre brillait une fenêtre éclairée.",
+    "definition_approfondie": "L'opposition entre ombre et lumière met en relief la fenêtre.",
+    "indice": "Compare les éléments opposés.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "rupture-01",
+    "mot": "rupture",
+    "nature": "nom féminin",
+    "sens": "Interruption d'une continuité",
+    "definition_simple": "Changement marqué qui interrompt une continuité ou rompt avec une attente.",
+    "exemple_litteraire": "Après une déclaration solennelle, le personnage réclame un sandwich.",
+    "definition_approfondie": "Le changement de registre rompt avec l'attente créée.",
+    "indice": "Repère ce qui change et l'attente déjouée.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "langage-soutenu-01",
+    "mot": "langage soutenu",
+    "nature": "locution nominale",
+    "sens": "Registre de langue soigné",
+    "definition_simple": "Manière de s'exprimer qui emploie un vocabulaire et des constructions particulièrement soignés.",
+    "exemple_litteraire": "Je vous saurais gré de bien vouloir patienter.",
+    "definition_approfondie": "Le vocabulaire et la syntaxe relèvent d'un registre soutenu.",
+    "indice": "Observe le vocabulaire et la construction des phrases.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "personnification-01",
+    "mot": "personnification",
+    "nature": "nom féminin",
+    "sens": "Attribution de traits humains",
+    "definition_simple": "Figure qui attribue des caractéristiques humaines à un animal, un objet ou une idée.",
+    "exemple_litteraire": "La forêt murmure ses secrets.",
+    "definition_approfondie": "La forêt reçoit une capacité humaine : confier des secrets.",
+    "indice": "Identifie le trait humain attribué à un élément non humain.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "metaphore-01"
+    ]
+  },
+  {
+    "id": "apostrophe-01",
+    "mot": "apostrophe",
+    "nature": "nom féminin",
+    "sens": "Adresse directe",
+    "definition_simple": "Procédé qui consiste à s'adresser directement à une personne ou à un être réel ou imaginaire.",
+    "exemple_litteraire": "Ô mer, emporte mes soucis !",
+    "definition_approfondie": "Le locuteur s'adresse directement à la mer.",
+    "indice": "Repère l'être ou la chose à qui le locuteur s'adresse.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "ironie-01",
+    "mot": "ironie",
+    "nature": "nom féminin",
+    "sens": "Décalage critique",
+    "definition_simple": "Procédé qui fait comprendre une distance critique entre ce qui est dit et ce que l'on veut faire entendre.",
+    "exemple_litteraire": "Quelle ponctualité ! dit-elle à son ami arrivé une heure en retard.",
+    "definition_approfondie": "Le compliment apparent constitue un reproche.",
+    "indice": "Compare les paroles au contexte.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "satire-01"
+    ]
+  },
+  {
+    "id": "denoncer-01",
+    "mot": "dénoncer",
+    "nature": "verbe",
+    "sens": "Condamnation explicite",
+    "definition_simple": "Faire connaître et condamner ce que l'on considère comme injuste ou mauvais.",
+    "exemple_litteraire": "Le texte dénonce les injustices sociales.",
+    "definition_approfondie": "Le verbe indique que le texte met en cause ces injustices.",
+    "indice": "Dénoncer quelque chose.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "suggerer-01",
+    "mot": "suggérer",
+    "nature": "verbe",
+    "sens": "Expression indirecte",
+    "definition_simple": "Faire comprendre une idée sans l'exprimer directement.",
+    "exemple_litteraire": "Le silence du personnage suggère son malaise.",
+    "definition_approfondie": "Le malaise est donné à comprendre sans être nommé par le personnage.",
+    "indice": "Suggérer une idée ; suggérer que.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "accentuer-01",
+    "mot": "accentuer",
+    "nature": "verbe",
+    "sens": "Renforcement",
+    "definition_simple": "Rendre un élément ou un effet plus marqué.",
+    "exemple_litteraire": "La répétition accentue l'impression de solitude.",
+    "definition_approfondie": "Elle rend cette impression plus forte.",
+    "indice": "Accentuer un effet.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "souligner-01",
+    "mot": "souligner",
+    "nature": "verbe",
+    "sens": "Mise en évidence",
+    "definition_simple": "Attirer l'attention sur un élément pour en montrer l'importance.",
+    "exemple_litteraire": "Le contraste souligne la fragilité du personnage.",
+    "definition_approfondie": "Il attire l'attention sur cette fragilité.",
+    "indice": "Souligner un aspect ; souligner que.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "renouveler-01",
+    "mot": "renouveler",
+    "nature": "verbe",
+    "sens": "Transformation par la nouveauté",
+    "definition_simple": "Transformer une pratique ou une forme en y introduisant des éléments nouveaux.",
+    "exemple_litteraire": "Le poète renouvelle la forme du sonnet.",
+    "definition_approfondie": "Il introduit des changements dans une forme existante.",
+    "indice": "Renouveler une forme.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "devalorisant-01",
+    "mot": "dévalorisant",
+    "nature": "adjectif",
+    "sens": "Jugement défavorable",
+    "definition_simple": "Qui donne une image défavorable d'une personne ou d'une chose.",
+    "exemple_litteraire": "Le narrateur emploie un vocabulaire dévalorisant.",
+    "definition_approfondie": "Les mots donnent une image négative du personnage.",
+    "indice": "Un portrait dévalorisant.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "echo-litteraire-01",
+    "mot": "écho littéraire",
+    "nature": "locution nominale",
+    "sens": "Rapprochement entre textes",
+    "definition_simple": "Rapprochement perceptible entre des textes par leurs mots, leurs images, leurs thèmes ou leurs formes.",
+    "exemple_litteraire": "Un poème reprend une image célèbre d'un texte antérieur.",
+    "definition_approfondie": "Cette reprise peut rappeler le texte antérieur au lecteur.",
+    "indice": "Repère les ressemblances précises sans supposer automatiquement une intention.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "feal-01",
+    "mot": "féal",
+    "nature": "nom masculin",
+    "sens": "fidélité à un seigneur",
+    "definition_simple": "Personne fidèle à un seigneur auquel elle est liée.",
+    "exemple_courant": "Au Moyen Âge, un féal devait fidélité à son seigneur.",
+    "exemple_litteraire": "Dans Ma Bohème, le poète se présente comme le fidèle serviteur de la Muse.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "haillon-01",
+    "mot": "haillon",
+    "nature": "nom masculin",
+    "sens": "tissu déchiré",
+    "definition_simple": "Morceau de tissu déchiré ou vêtement en très mauvais état.",
+    "exemple_courant": "Son vieux manteau est réduit à des haillons.",
+    "exemple_litteraire": "Dans Le Dormeur du val, l'image des haillons d'argent évoque la lumière qui accroche les herbes.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "soupirail-01",
+    "mot": "soupirail",
+    "nature": "nom masculin",
+    "sens": "ouverture de sous-sol",
+    "definition_simple": "Petite ouverture au niveau du sol qui laisse entrer l'air ou la lumière dans un sous-sol.",
+    "exemple_courant": "La cave est éclairée par un soupirail.",
+    "exemple_litteraire": "Dans Les Effarés, les enfants regardent vers le soupirail de la boulangerie.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "variantes": [
+      "soupiraux"
+    ]
+  },
+  {
+    "id": "nubile-01",
+    "mot": "nubile",
+    "nature": "adjectif",
+    "sens": "âge du mariage dans un usage ancien",
+    "definition_simple": "Qui a atteint l'âge de se marier, selon les usages anciens.",
+    "exemple_courant": "Dans un récit ancien, une jeune femme peut être dite nubile.",
+    "exemple_litteraire": "Dans Soleil et Chair, la terre est personnifiée et associée à la fécondité.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "breloque-01",
+    "mot": "breloque",
+    "nature": "nom féminin",
+    "sens": "petit ornement suspendu",
+    "definition_simple": "Petit objet décoratif suspendu à une chaîne ou à un bijou.",
+    "exemple_courant": "Une breloque pend à son bracelet.",
+    "exemple_litteraire": "Dans À la musique, les breloques participent à la description des accessoires bourgeois.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "effare-01",
+    "mot": "effaré",
+    "nature": "adjectif",
+    "sens": "expression de peur ou de stupeur",
+    "definition_simple": "Très surpris ou effrayé, au point de paraître perdu.",
+    "exemple_courant": "Il reste effaré devant le spectacle.",
+    "exemple_litteraire": "Le titre Les Effarés invite à observer l'attitude des enfants.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "paletot-01",
+    "mot": "paletot",
+    "nature": "nom masculin",
+    "sens": "vêtement de dessus",
+    "definition_simple": "Veste ou manteau porté par-dessus les autres vêtements.",
+    "exemple_courant": "Il enfile son paletot avant de sortir.",
+    "exemple_litteraire": "Dans Ma Bohème, le paletot appartient à la tenue du jeune vagabond.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "creve-01",
+    "mot": "crevé",
+    "nature": "adjectif",
+    "sens": "troué ou déchiré",
+    "definition_simple": "Troué ou déchiré.",
+    "exemple_courant": "Il a les poches crevées.",
+    "exemple_litteraire": "Dans Ma Bohème, les poches crevées évoquent la pauvreté matérielle.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "egrener-01",
+    "mot": "égrener",
+    "nature": "verbe",
+    "sens": "production successive au sens figuré",
+    "definition_simple": "Au sens propre, détacher des grains un à un ; au sens figuré, dire ou produire des éléments les uns après les autres.",
+    "exemple_courant": "Elle égrène ses souvenirs.",
+    "exemple_litteraire": "Dans Ma Bohème, le poète égrène des rimes au fil de sa marche.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "frou-frou-01",
+    "mot": "frou-frou",
+    "nature": "nom masculin",
+    "sens": "bruit léger de frottement",
+    "definition_simple": "Léger bruit produit notamment par le frottement d'un tissu.",
+    "exemple_courant": "On entend le frou-frou de sa robe.",
+    "exemple_litteraire": "Dans Ma Bohème, le frou-frou est associé aux étoiles.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "auberge-01",
+    "mot": "auberge",
+    "nature": "nom féminin",
+    "sens": "hébergement et repas des voyageurs",
+    "definition_simple": "Établissement où les voyageurs peuvent manger et dormir.",
+    "exemple_courant": "Les voyageurs passent la nuit dans une auberge.",
+    "exemple_litteraire": "Dans Ma Bohème, la Grande-Ourse est présentée comme l'auberge du poète.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "lyre-01",
+    "mot": "lyre",
+    "nature": "nom féminin",
+    "sens": "instrument ancien à cordes",
+    "definition_simple": "Instrument de musique ancien à cordes pincées, traditionnellement associé à la poésie.",
+    "exemple_courant": "Le musicien pince les cordes de sa lyre.",
+    "exemple_litteraire": "Dans Ma Bohème, les élastiques des souliers sont comparés à des lyres.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "glaieul-01",
+    "mot": "glaïeul",
+    "nature": "nom masculin",
+    "sens": "plante à fleurs",
+    "definition_simple": "Plante dont les fleurs sont disposées le long d'une tige dressée.",
+    "exemple_courant": "Des glaïeuls poussent dans le jardin.",
+    "exemple_litteraire": "Dans Le Dormeur du val, les glaïeuls appartiennent au paysage qui entoure le soldat.",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
