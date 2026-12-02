@@ -1,0 +1,647 @@
+{
+  "version": 1,
+  "lot": "10E",
+  "statut": "a-verifier",
+  "exercices": [
+    {
+      "id": "lex-poeme-haillons-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre puis interpréter le vocabulaire dans Le Dormeur du val",
+      "entrees": [
+        "haillon-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "Le Dormeur du val"
+      ],
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "phrase": "« haillons / D’argent »",
+          "consigne": "Que désigne normalement un haillon ?",
+          "aides": [
+            "haillon-01"
+          ],
+          "choix": [
+            "Un morceau de tissu déchiré ou un vêtement en mauvais état.",
+            "Un bijou en argent.",
+            "Une plante aux feuilles argentées."
+          ],
+          "reponses": [
+            "Un morceau de tissu déchiré ou un vêtement en mauvais état."
+          ],
+          "correction": "Un morceau de tissu déchiré ou un vêtement en mauvais état.",
+          "suite": {
+            "consigne": "Pourquoi l'association de haillons et d'argent est-elle surprenante ?",
+            "correction": "Le tissu pauvre et déchiré est associé à un métal précieux. La métaphore évoque les reflets lumineux dans la végétation, sans imposer leur origine.",
+            "criteres": [
+              "S'appuyer précisément sur des éléments tirés du texte."
+            ]
+          }
+        },
+        "intermediaire": {
+          "phrase": "« haillons / D’argent »",
+          "consigne": "Expliquez le sens du vocabulaire étudié dans cet extrait, puis répondez à la question : Pourquoi l'association de haillons et d'argent est-elle surprenante ?",
+          "aides": [
+            "haillon-01"
+          ],
+          "correction": "Un morceau de tissu déchiré ou un vêtement en mauvais état. Le tissu pauvre et déchiré est associé à un métal précieux. La métaphore évoque les reflets lumineux dans la végétation, sans imposer leur origine.",
+          "criteres": [
+            "Distinguer le sens du mot et son effet dans le texte.",
+            "S'appuyer précisément sur des éléments tirés du texte."
+          ]
+        },
+        "autonome": {
+          "phrase": "« haillons / D’argent »",
+          "consigne": "Pourquoi l'association de haillons et d'argent est-elle surprenante ?",
+          "correction": "Le tissu pauvre et déchiré est associé à un métal précieux. La métaphore évoque les reflets lumineux dans la végétation, sans imposer leur origine.",
+          "criteres": [
+            "Expliquer le choix lexical.",
+            "S'appuyer précisément sur des éléments tirés du texte.",
+            "Ne pas présenter une interprétation incertaine comme un fait."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-poeme-plantes-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre puis interpréter le vocabulaire dans Le Dormeur du val",
+      "entrees": [
+        "glaieul-01",
+        "cresson-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "Le Dormeur du val"
+      ],
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "phrase": "« dans le frais cresson bleu » ; « Les pieds dans les glaïeuls »",
+          "consigne": "Que désignent le cresson et les glaïeuls ?",
+          "aides": [
+            "glaieul-01",
+            "cresson-01"
+          ],
+          "choix": [
+            "Des vêtements.",
+            "Des plantes.",
+            "Des parties du corps."
+          ],
+          "reponses": [
+            "Des plantes."
+          ],
+          "correction": "Des plantes.",
+          "suite": {
+            "consigne": "Quel cadre ces deux mots contribuent-ils à construire ?",
+            "correction": "Ils inscrivent le soldat dans un cadre végétal. Les précisions de couleur et de position rendent le paysage concret.",
+            "criteres": [
+              "S'appuyer précisément sur des éléments tirés du texte."
+            ]
+          }
+        },
+        "intermediaire": {
+          "phrase": "« dans le frais cresson bleu » ; « Les pieds dans les glaïeuls »",
+          "consigne": "Expliquez le sens du vocabulaire étudié dans cet extrait, puis répondez à la question : Quel cadre ces deux mots contribuent-ils à construire ?",
+          "aides": [
+            "glaieul-01",
+            "cresson-01"
+          ],
+          "correction": "Des plantes. Ils inscrivent le soldat dans un cadre végétal. Les précisions de couleur et de position rendent le paysage concret.",
+          "criteres": [
+            "Distinguer le sens du mot et son effet dans le texte.",
+            "S'appuyer précisément sur des éléments tirés du texte."
+          ]
+        },
+        "autonome": {
+          "phrase": "« dans le frais cresson bleu » ; « Les pieds dans les glaïeuls »",
+          "consigne": "Quel cadre ces deux mots contribuent-ils à construire ?",
+          "correction": "Ils inscrivent le soldat dans un cadre végétal. Les précisions de couleur et de position rendent le paysage concret.",
+          "criteres": [
+            "Expliquer le choix lexical.",
+            "S'appuyer précisément sur des éléments tirés du texte.",
+            "Ne pas présenter une interprétation incertaine comme un fait."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-poeme-vetements-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre puis interpréter le vocabulaire dans Ma Bohème",
+      "entrees": [
+        "creve-01",
+        "paletot-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "Ma Bohème"
+      ],
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "phrase": "« les poings dans mes poches crevées ; / Mon paletot aussi devenait idéal »",
+          "consigne": "Que signifient crevées et paletot dans ces vers ?",
+          "aides": [
+            "creve-01",
+            "paletot-01"
+          ],
+          "choix": [
+            "Fatiguées ; chaussures.",
+            "Pleines ; sac de voyage.",
+            "Trouées ; veste ou manteau."
+          ],
+          "reponses": [
+            "Trouées ; veste ou manteau."
+          ],
+          "correction": "Trouées ; veste ou manteau.",
+          "suite": {
+            "consigne": "Quel contraste apparaît entre l'état des vêtements et l'adjectif idéal ?",
+            "correction": "Les poches trouées évoquent le dénuement matériel, tandis qu'idéal introduit une valorisation inattendue.",
+            "criteres": [
+              "S'appuyer précisément sur des éléments tirés du texte."
+            ]
+          }
+        },
+        "intermediaire": {
+          "phrase": "« les poings dans mes poches crevées ; / Mon paletot aussi devenait idéal »",
+          "consigne": "Expliquez le sens du vocabulaire étudié dans cet extrait, puis répondez à la question : Quel contraste apparaît entre l'état des vêtements et l'adjectif idéal ?",
+          "aides": [
+            "creve-01",
+            "paletot-01"
+          ],
+          "correction": "Trouées ; veste ou manteau. Les poches trouées évoquent le dénuement matériel, tandis qu'idéal introduit une valorisation inattendue.",
+          "criteres": [
+            "Distinguer le sens du mot et son effet dans le texte.",
+            "S'appuyer précisément sur des éléments tirés du texte."
+          ]
+        },
+        "autonome": {
+          "phrase": "« les poings dans mes poches crevées ; / Mon paletot aussi devenait idéal »",
+          "consigne": "Quel contraste apparaît entre l'état des vêtements et l'adjectif idéal ?",
+          "correction": "Les poches trouées évoquent le dénuement matériel, tandis qu'idéal introduit une valorisation inattendue.",
+          "criteres": [
+            "Expliquer le choix lexical.",
+            "S'appuyer précisément sur des éléments tirés du texte.",
+            "Ne pas présenter une interprétation incertaine comme un fait."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-poeme-conte-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre puis interpréter le vocabulaire dans Ma Bohème",
+      "entrees": [
+        "petit-poucet-01",
+        "egrener-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "Ma Bohème"
+      ],
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "phrase": "« Petit-Poucet rêveur, j’égrenais dans ma course / Des rimes. »",
+          "consigne": "Que signifie égrener dans ce contexte ?",
+          "aides": [
+            "petit-poucet-01",
+            "egrener-01"
+          ],
+          "choix": [
+            "Produire des éléments les uns après les autres.",
+            "Effacer des éléments déjà écrits.",
+            "Rassembler des objets en un seul tas."
+          ],
+          "reponses": [
+            "Produire des éléments les uns après les autres."
+          ],
+          "correction": "Produire des éléments les uns après les autres.",
+          "suite": {
+            "consigne": "Comment le poète transforme-t-il la référence au conte ?",
+            "correction": "Comme le Petit Poucet sème des cailloux puis des miettes, le poète égrène des rimes au fil de son déplacement. Le trajet devient création poétique.",
+            "criteres": [
+              "S'appuyer précisément sur des éléments tirés du texte."
+            ]
+          }
+        },
+        "intermediaire": {
+          "phrase": "« Petit-Poucet rêveur, j’égrenais dans ma course / Des rimes. »",
+          "consigne": "Expliquez le sens du vocabulaire étudié dans cet extrait, puis répondez à la question : Comment le poète transforme-t-il la référence au conte ?",
+          "aides": [
+            "petit-poucet-01",
+            "egrener-01"
+          ],
+          "correction": "Produire des éléments les uns après les autres. Comme le Petit Poucet sème des cailloux puis des miettes, le poète égrène des rimes au fil de son déplacement. Le trajet devient création poétique.",
+          "criteres": [
+            "Distinguer le sens du mot et son effet dans le texte.",
+            "S'appuyer précisément sur des éléments tirés du texte."
+          ]
+        },
+        "autonome": {
+          "phrase": "« Petit-Poucet rêveur, j’égrenais dans ma course / Des rimes. »",
+          "consigne": "Comment le poète transforme-t-il la référence au conte ?",
+          "correction": "Comme le Petit Poucet sème des cailloux puis des miettes, le poète égrène des rimes au fil de son déplacement. Le trajet devient création poétique.",
+          "criteres": [
+            "Expliquer le choix lexical.",
+            "S'appuyer précisément sur des éléments tirés du texte.",
+            "Ne pas présenter une interprétation incertaine comme un fait."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-poeme-sons-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre puis interpréter le vocabulaire dans Ma Bohème",
+      "entrees": [
+        "frou-frou-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "Ma Bohème"
+      ],
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "phrase": "« Mes étoiles au ciel avaient un doux frou-frou »",
+          "consigne": "Que désigne habituellement un frou-frou ?",
+          "aides": [
+            "frou-frou-01"
+          ],
+          "choix": [
+            "Une lumière vive.",
+            "Un léger bruit, notamment de tissu.",
+            "Une odeur agréable."
+          ],
+          "reponses": [
+            "Un léger bruit, notamment de tissu."
+          ],
+          "correction": "Un léger bruit, notamment de tissu.",
+          "suite": {
+            "consigne": "Quelles sensations le vers rapproche-t-il ?",
+            "correction": "Les étoiles relèvent de la vue et le frou-frou de l'ouïe : leur association constitue une synesthésie.",
+            "criteres": [
+              "S'appuyer précisément sur des éléments tirés du texte."
+            ]
+          }
+        },
+        "intermediaire": {
+          "phrase": "« Mes étoiles au ciel avaient un doux frou-frou »",
+          "consigne": "Expliquez le sens du vocabulaire étudié dans cet extrait, puis répondez à la question : Quelles sensations le vers rapproche-t-il ?",
+          "aides": [
+            "frou-frou-01"
+          ],
+          "correction": "Un léger bruit, notamment de tissu. Les étoiles relèvent de la vue et le frou-frou de l'ouïe : leur association constitue une synesthésie.",
+          "criteres": [
+            "Distinguer le sens du mot et son effet dans le texte.",
+            "S'appuyer précisément sur des éléments tirés du texte."
+          ]
+        },
+        "autonome": {
+          "phrase": "« Mes étoiles au ciel avaient un doux frou-frou »",
+          "consigne": "Quelles sensations le vers rapproche-t-il ?",
+          "correction": "Les étoiles relèvent de la vue et le frou-frou de l'ouïe : leur association constitue une synesthésie.",
+          "criteres": [
+            "Expliquer le choix lexical.",
+            "S'appuyer précisément sur des éléments tirés du texte.",
+            "Ne pas présenter une interprétation incertaine comme un fait."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-poeme-religion-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre puis interpréter le vocabulaire dans Le Mal",
+      "entrees": [
+        "damasse-01",
+        "autel-01",
+        "encens-01",
+        "calice-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "Le Mal"
+      ],
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "phrase": "« Il est un Dieu, qui rit aux nappes damassées / Des autels, à l’encens, aux grands calices d’or »",
+          "consigne": "Que désignent les nappes damassées et les calices ?",
+          "aides": [
+            "damasse-01",
+            "autel-01",
+            "encens-01",
+            "calice-01"
+          ],
+          "choix": [
+            "Des tissus déchirés et des instruments de musique.",
+            "Des vêtements militaires et des pièces de monnaie.",
+            "Des tissus à motifs tissés et des coupes liturgiques."
+          ],
+          "reponses": [
+            "Des tissus à motifs tissés et des coupes liturgiques."
+          ],
+          "correction": "Des tissus à motifs tissés et des coupes liturgiques.",
+          "suite": {
+            "consigne": "Quels aspects du cadre religieux ces mots mettent-ils en évidence ?",
+            "correction": "Les motifs des nappes et l'or des calices évoquent le raffinement et la richesse des objets du culte. L'encens et les autels situent la scène dans un cadre religieux.",
+            "criteres": [
+              "S'appuyer précisément sur des éléments tirés du texte."
+            ]
+          }
+        },
+        "intermediaire": {
+          "phrase": "« Il est un Dieu, qui rit aux nappes damassées / Des autels, à l’encens, aux grands calices d’or »",
+          "consigne": "Expliquez le sens du vocabulaire étudié dans cet extrait, puis répondez à la question : Quels aspects du cadre religieux ces mots mettent-ils en évidence ?",
+          "aides": [
+            "damasse-01",
+            "autel-01",
+            "encens-01",
+            "calice-01"
+          ],
+          "correction": "Des tissus à motifs tissés et des coupes liturgiques. Les motifs des nappes et l'or des calices évoquent le raffinement et la richesse des objets du culte. L'encens et les autels situent la scène dans un cadre religieux.",
+          "criteres": [
+            "Distinguer le sens du mot et son effet dans le texte.",
+            "S'appuyer précisément sur des éléments tirés du texte."
+          ]
+        },
+        "autonome": {
+          "phrase": "« Il est un Dieu, qui rit aux nappes damassées / Des autels, à l’encens, aux grands calices d’or »",
+          "consigne": "Quels aspects du cadre religieux ces mots mettent-ils en évidence ?",
+          "correction": "Les motifs des nappes et l'or des calices évoquent le raffinement et la richesse des objets du culte. L'encens et les autels situent la scène dans un cadre religieux.",
+          "criteres": [
+            "Expliquer le choix lexical.",
+            "S'appuyer précisément sur des éléments tirés du texte.",
+            "Ne pas présenter une interprétation incertaine comme un fait."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-poeme-guerre-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre puis interpréter le vocabulaire dans Le Mal",
+      "entrees": [
+        "mitraille-01",
+        "ecarlate-01",
+        "bataillon-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "Le Mal"
+      ],
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "phrase": "« Tandis que les crachats rouges de la mitraille / Sifflent tout le jour par l’infini du ciel bleu ; / Qu’écarlates ou verts, près du Roi qui les raille, / Croulent les bataillons en masse dans le feu »",
+          "consigne": "Que signifie écarlates ?",
+          "aides": [
+            "mitraille-01",
+            "ecarlate-01",
+            "bataillon-01"
+          ],
+          "choix": [
+            "D'un rouge vif.",
+            "D'un vert sombre.",
+            "D'un bleu pâle."
+          ],
+          "reponses": [
+            "D'un rouge vif."
+          ],
+          "correction": "D'un rouge vif.",
+          "suite": {
+            "consigne": "Quel effet produit l'association des couleurs et du verbe croulent ?",
+            "correction": "Les couleurs rendent la scène visible, tandis que croulent et en masse mettent en évidence l'effondrement collectif des soldats.",
+            "criteres": [
+              "S'appuyer précisément sur des éléments tirés du texte."
+            ]
+          }
+        },
+        "intermediaire": {
+          "phrase": "« Tandis que les crachats rouges de la mitraille / Sifflent tout le jour par l’infini du ciel bleu ; / Qu’écarlates ou verts, près du Roi qui les raille, / Croulent les bataillons en masse dans le feu »",
+          "consigne": "Expliquez le sens du vocabulaire étudié dans cet extrait, puis répondez à la question : Quel effet produit l'association des couleurs et du verbe croulent ?",
+          "aides": [
+            "mitraille-01",
+            "ecarlate-01",
+            "bataillon-01"
+          ],
+          "correction": "D'un rouge vif. Les couleurs rendent la scène visible, tandis que croulent et en masse mettent en évidence l'effondrement collectif des soldats.",
+          "criteres": [
+            "Distinguer le sens du mot et son effet dans le texte.",
+            "S'appuyer précisément sur des éléments tirés du texte."
+          ]
+        },
+        "autonome": {
+          "phrase": "« Tandis que les crachats rouges de la mitraille / Sifflent tout le jour par l’infini du ciel bleu ; / Qu’écarlates ou verts, près du Roi qui les raille, / Croulent les bataillons en masse dans le feu »",
+          "consigne": "Quel effet produit l'association des couleurs et du verbe croulent ?",
+          "correction": "Les couleurs rendent la scène visible, tandis que croulent et en masse mettent en évidence l'effondrement collectif des soldats.",
+          "criteres": [
+            "Expliquer le choix lexical.",
+            "S'appuyer précisément sur des éléments tirés du texte.",
+            "Ne pas présenter une interprétation incertaine comme un fait."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-poeme-richesse-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre puis interpréter le vocabulaire dans À la musique",
+      "entrees": [
+        "breloque-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "À la musique"
+      ],
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "phrase": "« le notaire pend à ses breloques à chiffres »",
+          "consigne": "Qu'est-ce qu'une breloque ?",
+          "aides": [
+            "breloque-01"
+          ],
+          "choix": [
+            "Un document officiel.",
+            "Un petit objet décoratif suspendu notamment à une chaîne de montre.",
+            "Une pièce de vêtement."
+          ],
+          "reponses": [
+            "Un petit objet décoratif suspendu notamment à une chaîne de montre."
+          ],
+          "correction": "Un petit objet décoratif suspendu notamment à une chaîne de montre.",
+          "suite": {
+            "consigne": "Pourquoi la construction le notaire pend à ses breloques est-elle surprenante ?",
+            "correction": "On attendrait que les breloques pendent à la chaîne du notaire. L'inversion peut suggérer sa dépendance aux signes extérieurs de richesse.",
+            "criteres": [
+              "S'appuyer précisément sur des éléments tirés du texte."
+            ]
+          }
+        },
+        "intermediaire": {
+          "phrase": "« le notaire pend à ses breloques à chiffres »",
+          "consigne": "Expliquez le sens du vocabulaire étudié dans cet extrait, puis répondez à la question : Pourquoi la construction le notaire pend à ses breloques est-elle surprenante ?",
+          "aides": [
+            "breloque-01"
+          ],
+          "correction": "Un petit objet décoratif suspendu notamment à une chaîne de montre. On attendrait que les breloques pendent à la chaîne du notaire. L'inversion peut suggérer sa dépendance aux signes extérieurs de richesse.",
+          "criteres": [
+            "Distinguer le sens du mot et son effet dans le texte.",
+            "S'appuyer précisément sur des éléments tirés du texte."
+          ]
+        },
+        "autonome": {
+          "phrase": "« le notaire pend à ses breloques à chiffres »",
+          "consigne": "Pourquoi la construction le notaire pend à ses breloques est-elle surprenante ?",
+          "correction": "On attendrait que les breloques pendent à la chaîne du notaire. L'inversion peut suggérer sa dépendance aux signes extérieurs de richesse.",
+          "criteres": [
+            "Expliquer le choix lexical.",
+            "S'appuyer précisément sur des éléments tirés du texte.",
+            "Ne pas présenter une interprétation incertaine comme un fait."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-poeme-tartufe-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre puis interpréter le vocabulaire dans Le Châtiment de Tartufe",
+      "entrees": [
+        "tisonner-01",
+        "chaste-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "Le Châtiment de Tartufe"
+      ],
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "phrase": "« Tisonnant, tisonnant son cœur amoureux sous / Sa chaste robe noire »",
+          "consigne": "Quel est le sens figuré de tisonner ici ?",
+          "aides": [
+            "tisonner-01",
+            "chaste-01"
+          ],
+          "choix": [
+            "Éteindre un sentiment.",
+            "Dissimuler un vêtement.",
+            "Entretenir ou rendre plus vif un sentiment."
+          ],
+          "reponses": [
+            "Entretenir ou rendre plus vif un sentiment."
+          ],
+          "correction": "Entretenir ou rendre plus vif un sentiment.",
+          "suite": {
+            "consigne": "Quelle opposition se dessine entre cœur amoureux et chaste robe noire ?",
+            "correction": "Le désir évoqué par cœur amoureux contraste avec la retenue associée à chaste. Cette opposition peut mettre en évidence un décalage entre apparence et désir.",
+            "criteres": [
+              "S'appuyer précisément sur des éléments tirés du texte."
+            ]
+          }
+        },
+        "intermediaire": {
+          "phrase": "« Tisonnant, tisonnant son cœur amoureux sous / Sa chaste robe noire »",
+          "consigne": "Expliquez le sens du vocabulaire étudié dans cet extrait, puis répondez à la question : Quelle opposition se dessine entre cœur amoureux et chaste robe noire ?",
+          "aides": [
+            "tisonner-01",
+            "chaste-01"
+          ],
+          "correction": "Entretenir ou rendre plus vif un sentiment. Le désir évoqué par cœur amoureux contraste avec la retenue associée à chaste. Cette opposition peut mettre en évidence un décalage entre apparence et désir.",
+          "criteres": [
+            "Distinguer le sens du mot et son effet dans le texte.",
+            "S'appuyer précisément sur des éléments tirés du texte."
+          ]
+        },
+        "autonome": {
+          "phrase": "« Tisonnant, tisonnant son cœur amoureux sous / Sa chaste robe noire »",
+          "consigne": "Quelle opposition se dessine entre cœur amoureux et chaste robe noire ?",
+          "correction": "Le désir évoqué par cœur amoureux contraste avec la retenue associée à chaste. Cette opposition peut mettre en évidence un décalage entre apparence et désir.",
+          "criteres": [
+            "Expliquer le choix lexical.",
+            "S'appuyer précisément sur des éléments tirés du texte.",
+            "Ne pas présenter une interprétation incertaine comme un fait."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-poeme-nature-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre puis interpréter le vocabulaire dans Soleil et Chair",
+      "entrees": [
+        "nubile-01",
+        "seve-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "Soleil et Chair"
+      ],
+      "source": "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "phrase": "« Que la terre est nubile et déborde de sang » ; « gros de sève et de rayons »",
+          "consigne": "Que signifie nubile dans son sens ancien ?",
+          "aides": [
+            "nubile-01",
+            "seve-01"
+          ],
+          "choix": [
+            "Qui a atteint l'âge de pouvoir se marier.",
+            "Qui est couvert de fleurs.",
+            "Qui est privé de lumière."
+          ],
+          "reponses": [
+            "Qui a atteint l'âge de pouvoir se marier."
+          ],
+          "correction": "Qui a atteint l'âge de pouvoir se marier.",
+          "suite": {
+            "consigne": "Quel effet produit l'emploi de nubile pour qualifier la terre ?",
+            "correction": "Un adjectif habituellement appliqué à une personne est attribué à la terre. Cette personnification contribue à la représentation d'une nature vivante et féconde.",
+            "criteres": [
+              "S'appuyer précisément sur des éléments tirés du texte."
+            ]
+          }
+        },
+        "intermediaire": {
+          "phrase": "« Que la terre est nubile et déborde de sang » ; « gros de sève et de rayons »",
+          "consigne": "Expliquez le sens du vocabulaire étudié dans cet extrait, puis répondez à la question : Quel effet produit l'emploi de nubile pour qualifier la terre ?",
+          "aides": [
+            "nubile-01",
+            "seve-01"
+          ],
+          "correction": "Qui a atteint l'âge de pouvoir se marier. Un adjectif habituellement appliqué à une personne est attribué à la terre. Cette personnification contribue à la représentation d'une nature vivante et féconde.",
+          "criteres": [
+            "Distinguer le sens du mot et son effet dans le texte.",
+            "S'appuyer précisément sur des éléments tirés du texte."
+          ]
+        },
+        "autonome": {
+          "phrase": "« Que la terre est nubile et déborde de sang » ; « gros de sève et de rayons »",
+          "consigne": "Quel effet produit l'emploi de nubile pour qualifier la terre ?",
+          "correction": "Un adjectif habituellement appliqué à une personne est attribué à la terre. Cette personnification contribue à la représentation d'une nature vivante et féconde.",
+          "criteres": [
+            "Expliquer le choix lexical.",
+            "S'appuyer précisément sur des éléments tirés du texte.",
+            "Ne pas présenter une interprétation incertaine comme un fait."
+          ]
+        }
+      }
+    }
+  ]
+}
