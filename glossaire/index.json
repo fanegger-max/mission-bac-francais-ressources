@@ -138,7 +138,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -181,7 +181,7 @@
       ],
       "priorite": "complementaire",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -195,7 +195,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -322,7 +322,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -379,7 +379,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -701,11 +701,12 @@
         "convoquer"
       ],
       "categories": [
-        "verbes-consigne"
+        "verbes-consigne",
+        "verbes-analyse"
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -915,7 +916,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -1066,11 +1067,12 @@
         "enjeu"
       ],
       "categories": [
-        "general-abstrait"
+        "general-abstrait",
+        "methodologie"
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -1091,14 +1093,15 @@
       "id": "epris-de-01",
       "mot": "épris de",
       "cles": [
-        "epris de"
+        "epris de",
+        "eprise de"
       ],
       "categories": [
-        "general-abstrait"
+        "emotions-sentiments"
       ],
       "priorite": "complementaire",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -1224,7 +1227,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -1294,7 +1297,7 @@
       ],
       "priorite": "complementaire",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -1406,7 +1409,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -1547,7 +1550,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -1589,7 +1592,7 @@
       ],
       "priorite": "complementaire",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -1886,7 +1889,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -1928,7 +1931,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2251,7 +2254,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2293,7 +2296,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2307,7 +2310,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2335,7 +2338,7 @@
       ],
       "priorite": "complementaire",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2391,7 +2394,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2401,11 +2404,11 @@
         "programme poetique"
       ],
       "categories": [
-        "general-abstrait"
+        "notions-litteraires"
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2489,7 +2492,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2545,7 +2548,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2587,7 +2590,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2672,7 +2675,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2742,7 +2745,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2868,7 +2871,7 @@
       ],
       "priorite": "complementaire",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -2882,7 +2885,7 @@
       ],
       "priorite": "complementaire",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
@@ -3052,7 +3055,7 @@
       ],
       "priorite": "fondamental",
       "objectif_lexical": "comprehension-et-reemploi",
-      "statut": "a-verifier",
+      "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
