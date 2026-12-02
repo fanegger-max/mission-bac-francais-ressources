@@ -1,0 +1,633 @@
+{
+  "version": 1,
+  "lot": "10D",
+  "statut": "a-verifier",
+  "exercices": [
+    {
+      "id": "lex-sujets-consignes-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre les sujets et consignes : consignes",
+      "entrees": [
+        "reperer-01",
+        "reformuler-01",
+        "mobiliser-01",
+        "qualifier-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "phrase": "Repérez les termes importants, puis reformulez le sujet et mobilisez vos connaissances.",
+          "aides": [
+            "reperer-01",
+            "reformuler-01",
+            "mobiliser-01",
+            "qualifier-01"
+          ],
+          "choix": [
+            "Identifier les mots importants, exprimer le sujet autrement, puis utiliser les connaissances utiles.",
+            "Recopier le sujet et réciter tout le cours.",
+            "Donner immédiatement son avis."
+          ],
+          "reponses": [
+            "Identifier les mots importants, exprimer le sujet autrement, puis utiliser les connaissances utiles."
+          ],
+          "correction": "Identifier les mots importants, exprimer le sujet autrement, puis utiliser les connaissances utiles.",
+          "criteres": [
+            "Le choix est justifié à partir des mots du sujet ou de la consigne."
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "phrase": "Repérez les termes importants, puis reformulez le sujet et mobilisez vos connaissances.",
+          "aides": [
+            "reperer-01",
+            "reformuler-01",
+            "mobiliser-01",
+            "qualifier-01"
+          ],
+          "correction": "Identifier les mots importants, exprimer le sujet autrement, puis utiliser les connaissances utiles.",
+          "criteres": [
+            "Les mots essentiels sont compris.",
+            "La restriction ou la nuance éventuelle est conservée."
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez la différence entre repérer et reformuler.",
+          "phrase": "Repérez les termes importants, puis reformulez le sujet et mobilisez vos connaissances.",
+          "correction": "Repérer consiste à identifier ; reformuler consiste à exprimer le même sens autrement.",
+          "criteres": [
+            "La réponse respecte le sens des termes et le travail demandé.",
+            "La formulation est claire et précise."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-sujets-enjeu-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre les sujets et consignes : enjeu",
+      "entrees": [
+        "enjeu-01",
+        "problematique-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "phrase": "En quoi la poésie permet-elle de porter un regard nouveau sur le quotidien ?",
+          "aides": [
+            "enjeu-01",
+            "problematique-01"
+          ],
+          "choix": [
+            "Présenter la biographie du poète.",
+            "Examiner comment l'écriture poétique transforme notre perception du quotidien.",
+            "Énumérer les formes poétiques."
+          ],
+          "reponses": [
+            "Examiner comment l'écriture poétique transforme notre perception du quotidien."
+          ],
+          "correction": "Examiner comment l'écriture poétique transforme notre perception du quotidien.",
+          "criteres": [
+            "Le choix est justifié à partir des mots du sujet ou de la consigne."
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "phrase": "En quoi la poésie permet-elle de porter un regard nouveau sur le quotidien ?",
+          "aides": [
+            "enjeu-01",
+            "problematique-01"
+          ],
+          "correction": "Examiner comment l'écriture poétique transforme notre perception du quotidien.",
+          "criteres": [
+            "Les mots essentiels sont compris.",
+            "La restriction ou la nuance éventuelle est conservée."
+          ]
+        },
+        "autonome": {
+          "consigne": "Formulez une problématique pour ce sujet.",
+          "phrase": "En quoi la poésie permet-elle de porter un regard nouveau sur le quotidien ?",
+          "correction": "Comment les choix d'écriture du poète modifient-ils notre perception des réalités ordinaires ?",
+          "criteres": [
+            "La réponse respecte le sens des termes et le travail demandé.",
+            "La formulation est claire et précise."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-sujets-liberte-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre les sujets et consignes : liberte",
+      "entrees": [
+        "emancipation-01",
+        "contrainte-01",
+        "s-affranchir-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "phrase": "La création poétique est-elle nécessairement une forme d'émancipation ?",
+          "aides": [
+            "emancipation-01",
+            "contrainte-01",
+            "s-affranchir-01"
+          ],
+          "choix": [
+            "Montrer seulement que le poète voyage.",
+            "Décrire uniquement les règles de versification.",
+            "Examiner si créer implique toujours de se libérer de contraintes."
+          ],
+          "reponses": [
+            "Examiner si créer implique toujours de se libérer de contraintes."
+          ],
+          "correction": "Examiner si créer implique toujours de se libérer de contraintes.",
+          "criteres": [
+            "Le choix est justifié à partir des mots du sujet ou de la consigne."
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "phrase": "La création poétique est-elle nécessairement une forme d'émancipation ?",
+          "aides": [
+            "emancipation-01",
+            "contrainte-01",
+            "s-affranchir-01"
+          ],
+          "correction": "Examiner si créer implique toujours de se libérer de contraintes.",
+          "criteres": [
+            "Les mots essentiels sont compris.",
+            "La restriction ou la nuance éventuelle est conservée."
+          ]
+        },
+        "autonome": {
+          "consigne": "Reformulez le sujet en conservant la nuance de nécessairement.",
+          "phrase": "La création poétique est-elle nécessairement une forme d'émancipation ?",
+          "correction": "La création poétique implique-t-elle toujours une libération à l'égard de contraintes ?",
+          "criteres": [
+            "La réponse respecte le sens des termes et le travail demandé.",
+            "La formulation est claire et précise."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-sujets-ideal-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre les sujets et consignes : ideal",
+      "entrees": [
+        "ideal-01",
+        "aspiration-01",
+        "quete-01",
+        "absolu-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "phrase": "Comment la poésie exprime-t-elle une aspiration à l'idéal ?",
+          "aides": [
+            "ideal-01",
+            "aspiration-01",
+            "quete-01",
+            "absolu-01"
+          ],
+          "choix": [
+            "Étudier comment l'écriture exprime le désir d'atteindre une valeur ou un modèle.",
+            "Montrer que tous les poètes atteignent la perfection.",
+            "Raconter uniquement les voyages du poète."
+          ],
+          "reponses": [
+            "Étudier comment l'écriture exprime le désir d'atteindre une valeur ou un modèle."
+          ],
+          "correction": "Étudier comment l'écriture exprime le désir d'atteindre une valeur ou un modèle.",
+          "criteres": [
+            "Le choix est justifié à partir des mots du sujet ou de la consigne."
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "phrase": "Comment la poésie exprime-t-elle une aspiration à l'idéal ?",
+          "aides": [
+            "ideal-01",
+            "aspiration-01",
+            "quete-01",
+            "absolu-01"
+          ],
+          "correction": "Étudier comment l'écriture exprime le désir d'atteindre une valeur ou un modèle.",
+          "criteres": [
+            "Les mots essentiels sont compris.",
+            "La restriction ou la nuance éventuelle est conservée."
+          ]
+        },
+        "autonome": {
+          "consigne": "Distinguez aspiration et quête dans une réponse rédigée.",
+          "phrase": "Comment la poésie exprime-t-elle une aspiration à l'idéal ?",
+          "correction": "L'aspiration désigne le désir profond ; la quête désigne la recherche entreprise.",
+          "criteres": [
+            "La réponse respecte le sens des termes et le travail demandé.",
+            "La formulation est claire et précise."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-sujets-creation-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre les sujets et consignes : creation",
+      "entrees": [
+        "programme-poetique-01",
+        "innover-01",
+        "renouveler-01",
+        "reinventer-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "phrase": "Dans quelle mesure un poète peut-il renouveler les formes dont il hérite ?",
+          "aides": [
+            "programme-poetique-01",
+            "innover-01",
+            "renouveler-01",
+            "reinventer-01"
+          ],
+          "choix": [
+            "Prouver qu'il abandonne nécessairement toutes les traditions.",
+            "Examiner comment et jusqu'à quel point il transforme des formes existantes.",
+            "Décrire uniquement les formes anciennes."
+          ],
+          "reponses": [
+            "Examiner comment et jusqu'à quel point il transforme des formes existantes."
+          ],
+          "correction": "Examiner comment et jusqu'à quel point il transforme des formes existantes.",
+          "criteres": [
+            "Le choix est justifié à partir des mots du sujet ou de la consigne."
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "phrase": "Dans quelle mesure un poète peut-il renouveler les formes dont il hérite ?",
+          "aides": [
+            "programme-poetique-01",
+            "innover-01",
+            "renouveler-01",
+            "reinventer-01"
+          ],
+          "correction": "Examiner comment et jusqu'à quel point il transforme des formes existantes.",
+          "criteres": [
+            "Les mots essentiels sont compris.",
+            "La restriction ou la nuance éventuelle est conservée."
+          ]
+        },
+        "autonome": {
+          "consigne": "Reformulez en conservant la relation entre héritage et nouveauté.",
+          "phrase": "Dans quelle mesure un poète peut-il renouveler les formes dont il hérite ?",
+          "correction": "Jusqu'à quel point le poète transforme-t-il les formes transmises par la tradition ?",
+          "criteres": [
+            "La réponse respecte le sens des termes et le travail demandé.",
+            "La formulation est claire et précise."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-sujets-critique-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre les sujets et consignes : critique",
+      "entrees": [
+        "revolte-01",
+        "denoncer-01",
+        "satire-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "phrase": "La poésie de révolte se limite-t-elle à la dénonciation des injustices ?",
+          "aides": [
+            "revolte-01",
+            "denoncer-01",
+            "satire-01"
+          ],
+          "choix": [
+            "Énumérer les injustices sans discuter la restriction.",
+            "Prouver que toute poésie est satirique.",
+            "Examiner si la condamnation des injustices constitue son unique dimension."
+          ],
+          "reponses": [
+            "Examiner si la condamnation des injustices constitue son unique dimension."
+          ],
+          "correction": "Examiner si la condamnation des injustices constitue son unique dimension.",
+          "criteres": [
+            "Le choix est justifié à partir des mots du sujet ou de la consigne."
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "phrase": "La poésie de révolte se limite-t-elle à la dénonciation des injustices ?",
+          "aides": [
+            "revolte-01",
+            "denoncer-01",
+            "satire-01"
+          ],
+          "correction": "Examiner si la condamnation des injustices constitue son unique dimension.",
+          "criteres": [
+            "Les mots essentiels sont compris.",
+            "La restriction ou la nuance éventuelle est conservée."
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez le rôle de se limite-t-elle dans le sujet.",
+          "phrase": "La poésie de révolte se limite-t-elle à la dénonciation des injustices ?",
+          "correction": "Cette expression invite à examiner si la dénonciation suffit à définir la poésie de révolte ou si elle possède d'autres dimensions.",
+          "criteres": [
+            "La réponse respecte le sens des termes et le travail demandé.",
+            "La formulation est claire et précise."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-sujets-argument-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre les sujets et consignes : argument",
+      "entrees": [
+        "argument-01",
+        "exploiter-une-citation-01",
+        "pertinent-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "phrase": "Justifiez votre argument à l'aide d'une citation pertinente.",
+          "aides": [
+            "argument-01",
+            "exploiter-une-citation-01",
+            "pertinent-01"
+          ],
+          "choix": [
+            "Choisir une citation adaptée et expliquer son lien avec l'argument.",
+            "Recopier une citation sans l'expliquer.",
+            "Choisir la citation la plus longue."
+          ],
+          "reponses": [
+            "Choisir une citation adaptée et expliquer son lien avec l'argument."
+          ],
+          "correction": "Choisir une citation adaptée et expliquer son lien avec l'argument.",
+          "criteres": [
+            "Le choix est justifié à partir des mots du sujet ou de la consigne."
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "phrase": "Justifiez votre argument à l'aide d'une citation pertinente.",
+          "aides": [
+            "argument-01",
+            "exploiter-une-citation-01",
+            "pertinent-01"
+          ],
+          "correction": "Choisir une citation adaptée et expliquer son lien avec l'argument.",
+          "criteres": [
+            "Les mots essentiels sont compris.",
+            "La restriction ou la nuance éventuelle est conservée."
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez la différence entre un argument et une citation qui l'étaye.",
+          "phrase": "Justifiez votre argument à l'aide d'une citation pertinente.",
+          "correction": "L'argument est une idée justifiant la réponse ; la citation fournit un appui textuel dont il faut expliquer la pertinence.",
+          "criteres": [
+            "La réponse respecte le sens des termes et le travail demandé.",
+            "La formulation est claire et précise."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-sujets-plan-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre les sujets et consignes : plan",
+      "entrees": [
+        "axe-01",
+        "plan-analytique-01",
+        "plan-thematique-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "phrase": "Comment le poète exprime-t-il son désir de liberté ?",
+          "aides": [
+            "axe-01",
+            "plan-analytique-01",
+            "plan-thematique-01"
+          ],
+          "choix": [
+            "Organiser obligatoirement une partie oui et une partie non.",
+            "Organiser la réponse autour de différentes formes ou manifestations de ce désir.",
+            "Suivre uniquement l'ordre des poèmes."
+          ],
+          "reponses": [
+            "Organiser la réponse autour de différentes formes ou manifestations de ce désir."
+          ],
+          "correction": "Organiser la réponse autour de différentes formes ou manifestations de ce désir.",
+          "criteres": [
+            "Le choix est justifié à partir des mots du sujet ou de la consigne."
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "phrase": "Comment le poète exprime-t-il son désir de liberté ?",
+          "aides": [
+            "axe-01",
+            "plan-analytique-01",
+            "plan-thematique-01"
+          ],
+          "correction": "Organiser la réponse autour de différentes formes ou manifestations de ce désir.",
+          "criteres": [
+            "Les mots essentiels sont compris.",
+            "La restriction ou la nuance éventuelle est conservée."
+          ]
+        },
+        "autonome": {
+          "consigne": "Proposez deux axes distincts répondant à ce sujet.",
+          "phrase": "Comment le poète exprime-t-il son désir de liberté ?",
+          "correction": "La liberté dans les expériences représentées ; la liberté dans les choix d'écriture.",
+          "criteres": [
+            "La réponse respecte le sens des termes et le travail demandé.",
+            "La formulation est claire et précise."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-sujets-synthese-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre les sujets et consignes : synthese",
+      "entrees": [
+        "synthese-01",
+        "hors-sujet-01",
+        "pertinent-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "phrase": "Faites une synthèse des différentes manifestations de la liberté dans le recueil.",
+          "aides": [
+            "synthese-01",
+            "hors-sujet-01",
+            "pertinent-01"
+          ],
+          "choix": [
+            "Recopier intégralement le cours.",
+            "Raconter toute la vie du poète.",
+            "Organiser les idées essentielles et montrer leurs liens."
+          ],
+          "reponses": [
+            "Organiser les idées essentielles et montrer leurs liens."
+          ],
+          "correction": "Organiser les idées essentielles et montrer leurs liens.",
+          "criteres": [
+            "Le choix est justifié à partir des mots du sujet ou de la consigne."
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "phrase": "Faites une synthèse des différentes manifestations de la liberté dans le recueil.",
+          "aides": [
+            "synthese-01",
+            "hors-sujet-01",
+            "pertinent-01"
+          ],
+          "correction": "Organiser les idées essentielles et montrer leurs liens.",
+          "criteres": [
+            "Les mots essentiels sont compris.",
+            "La restriction ou la nuance éventuelle est conservée."
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez comment construire une synthèse sans recopier le cours.",
+          "phrase": "Faites une synthèse des différentes manifestations de la liberté dans le recueil.",
+          "correction": "Sélectionner les idées répondant à la question, les regrouper et les reformuler en montrant leurs liens.",
+          "criteres": [
+            "La réponse respecte le sens des termes et le travail demandé.",
+            "La formulation est claire et précise."
+          ]
+        }
+      }
+    },
+    {
+      "id": "lex-sujets-implicite-01",
+      "type": "comprehension-en-contexte",
+      "objectif": "Comprendre les sujets et consignes : implicite",
+      "entrees": [
+        "implicite-01",
+        "expliciter-01",
+        "sens-figure-01"
+      ],
+      "rattachements": [
+        "rimbaud",
+        "dissertation",
+        "methodologie"
+      ],
+      "statut": "a-verifier",
+      "variantes": {
+        "guide": {
+          "consigne": "Choisissez la proposition qui correspond au travail demandé, puis justifiez votre choix.",
+          "phrase": "Explicitez le sens de cette phrase : « Il a brisé ses chaînes. » dans un contexte où un personnage quitte un milieu oppressif.",
+          "aides": [
+            "implicite-01",
+            "expliciter-01",
+            "sens-figure-01"
+          ],
+          "choix": [
+            "Expliquer que le personnage se libère de contraintes, sans nécessairement briser des chaînes matérielles.",
+            "Affirmer qu'il a détruit un objet métallique.",
+            "Relever uniquement le verbe briser."
+          ],
+          "reponses": [
+            "Expliquer que le personnage se libère de contraintes, sans nécessairement briser des chaînes matérielles."
+          ],
+          "correction": "Expliquer que le personnage se libère de contraintes, sans nécessairement briser des chaînes matérielles.",
+          "criteres": [
+            "Le choix est justifié à partir des mots du sujet ou de la consigne."
+          ]
+        },
+        "intermediaire": {
+          "consigne": "Expliquez avec vos propres mots ce que vous devez faire, sans répondre au sujet.",
+          "phrase": "Explicitez le sens de cette phrase : « Il a brisé ses chaînes. » dans un contexte où un personnage quitte un milieu oppressif.",
+          "aides": [
+            "implicite-01",
+            "expliciter-01",
+            "sens-figure-01"
+          ],
+          "correction": "Expliquer que le personnage se libère de contraintes, sans nécessairement briser des chaînes matérielles.",
+          "criteres": [
+            "Les mots essentiels sont compris.",
+            "La restriction ou la nuance éventuelle est conservée."
+          ]
+        },
+        "autonome": {
+          "consigne": "Expliquez pourquoi le contexte est nécessaire pour interpréter cette phrase.",
+          "phrase": "Explicitez le sens de cette phrase : « Il a brisé ses chaînes. » dans un contexte où un personnage quitte un milieu oppressif.",
+          "correction": "Le contexte permet de déterminer si les chaînes sont matérielles ou représentent des contraintes.",
+          "criteres": [
+            "La réponse respecte le sens des termes et le travail demandé.",
+            "La formulation est claire et précise."
+          ]
+        }
+      }
+    }
+  ]
+}
