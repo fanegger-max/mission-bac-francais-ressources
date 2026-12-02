@@ -5,10 +5,11 @@
     "nature": "nom féminin",
     "sens": "libération d'une autorité ou de contraintes",
     "definition_simple": "Action de se libérer d'une autorité ou de contraintes.",
-    "exemple_courant": "L'émancipation des jeunes passe aussi par leur autonomie.",
+    "exemple_courant": "En quittant le domicile familial, elle poursuit son émancipation et prend ses propres décisions.",
     "exemple_litteraire": "La poésie devient un moyen d'émancipation.",
     "constructions": [
-      "émancipation à l'égard de"
+      "émancipation à l'égard de",
+      "émancipation de"
     ],
     "synonymes": [
       "libération"
@@ -24,14 +25,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "s-affranchir-01",
     "mot": "s'affranchir",
     "nature": "verbe pronominal",
-    "sens": "se libérer de contraintes",
-    "definition_simple": "Se libérer de ce qui limite notre liberté.",
+    "sens": "libération de contraintes",
+    "definition_simple": "Se libérer d'une règle, d'une autorité ou d'une pression qui nous empêche d'agir comme on le souhaite.",
     "exemple_courant": "Elle cherche à s'affranchir de la pression du groupe.",
     "exemple_litteraire": "Rimbaud cherche à s'affranchir des conventions poétiques.",
     "constructions": [
@@ -52,7 +53,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "antonymes": [
       "se soumettre à"
     ],
@@ -66,7 +67,7 @@
     "id": "contrainte-01",
     "mot": "contrainte",
     "nature": "nom féminin",
-    "sens": "contraintes familiales",
+    "sens": "obligation ou limitation",
     "definition_simple": "Obligation ou limite qui réduit la liberté d'agir.",
     "exemple_courant": "Les horaires imposent des contraintes.",
     "exemple_litteraire": "Le sonnet impose des contraintes formelles.",
@@ -90,13 +91,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "detournement-01",
     "mot": "détournement",
     "nature": "nom masculin",
-    "sens": "leur détournement",
+    "sens": "modification de l'usage ou du sens initial",
     "definition_simple": "Utilisation d'un élément d'une manière différente de celle qui était prévue.",
     "exemple_courant": "Le détournement d'un objet lui donne un nouvel usage.",
     "exemple_litteraire": "La parodie repose sur le détournement d'un modèle.",
@@ -115,21 +116,21 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "revendication-01",
     "mot": "revendication",
     "nature": "nom féminin",
-    "sens": "revendication de liberté",
-    "definition_simple": "Demande ou affirmation d'un droit que l'on estime légitime.",
+    "sens": "demande d'un droit",
+    "definition_simple": "Demande ferme d'un droit ou d'un changement que l'on juge juste.",
     "exemple_courant": "Les salariés présentent leurs revendications.",
     "exemple_litteraire": "Le recueil exprime une revendication de liberté.",
     "constructions": [
       "revendication de"
     ],
     "synonymes": [
-      "demande"
+      "exigence"
     ],
     "famille": [
       "revendiquer"
@@ -142,13 +143,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "precoce-01",
     "mot": "précoce",
     "nature": "adjectif",
-    "sens": "poète précoce",
+    "sens": "apparition plus tôt que prévu",
     "definition_simple": "Qui se manifeste plus tôt que d'habitude.",
     "exemple_courant": "Cet enfant manifeste un talent précoce.",
     "exemple_litteraire": "Rimbaud fait preuve d'un talent poétique précoce.",
@@ -167,13 +168,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "tumultueux-01",
     "mot": "tumultueux",
     "nature": "adjectif",
-    "sens": "relation tumultueuse",
+    "sens": "agitation ou conflits",
     "definition_simple": "Marqué par de nombreux conflits ou de fortes agitations.",
     "exemple_courant": "Leur relation est tumultueuse.",
     "exemple_litteraire": "Le récit présente une jeunesse tumultueuse.",
@@ -195,13 +196,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "conception-01",
     "mot": "conception",
     "nature": "nom féminin",
-    "sens": "conception nouvelle de la poésie",
+    "sens": "manière d'envisager",
     "definition_simple": "Manière de comprendre ou d'envisager quelque chose.",
     "exemple_courant": "Nous avons des conceptions différentes du bonheur.",
     "exemple_litteraire": "Le poète propose une nouvelle conception de la poésie.",
@@ -223,13 +224,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "conformisme-01",
     "mot": "conformisme",
     "nature": "nom masculin",
-    "sens": "conformisme de son professeur",
+    "sens": "adhésion aux usages dominants",
     "definition_simple": "Attitude qui consiste à suivre les règles et les opinions dominantes sans les remettre en question.",
     "exemple_courant": "Par conformisme, il suit l'avis du groupe.",
     "exemple_litteraire": "La satire critique le conformisme bourgeois.",
@@ -242,25 +243,27 @@
       "anticonformiste"
     ],
     "categories": [
-      "histoire-culture"
+      "relations-humaines",
+      "jugement-valeurs"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "insurge-01",
     "mot": "insurgé",
     "nature": "nom masculin",
-    "sens": "poète à l’insurgé",
+    "sens": "personne révoltée contre le pouvoir",
     "definition_simple": "Personne qui se révolte contre un pouvoir établi.",
     "exemple_courant": "Les insurgés refusent l'autorité du gouvernement.",
     "exemple_litteraire": "Le poème donne la parole à un insurgé.",
     "constructions": [
-      "un insurgé contre le pouvoir"
+      "les insurgés",
+      "s'insurger contre le pouvoir"
     ],
     "synonymes": [
       "révolté"
@@ -277,13 +280,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "irreverence-01",
     "mot": "irrévérence",
     "nature": "nom féminin",
-    "sens": "La provocation et l’irrévérence",
+    "sens": "manque de respect",
     "definition_simple": "Attitude qui manifeste un manque de respect envers ce qui est habituellement respecté.",
     "exemple_courant": "Sa plaisanterie manifeste une certaine irrévérence.",
     "exemple_litteraire": "La parodie témoigne de l'irrévérence du poète.",
@@ -304,13 +307,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "perception-01",
     "mot": "perception",
     "nature": "nom féminin",
-    "sens": "habitudes de perception",
+    "sens": "manière de percevoir",
     "definition_simple": "Manière dont on reçoit et comprend ce que l'on voit, entend ou ressent.",
     "exemple_courant": "Notre perception d'un bruit varie selon la distance.",
     "exemple_litteraire": "Le poème transforme notre perception du paysage.",
@@ -329,23 +332,21 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "intuition-01",
     "mot": "intuition",
     "nature": "nom féminin",
-    "sens": "les sensations et l’intuition",
-    "definition_simple": "Compréhension immédiate d'une chose sans raisonnement conscient.",
+    "sens": "compréhension immédiate",
+    "definition_simple": "Compréhension immédiate de quelque chose sans avoir besoin de raisonner étape par étape.",
     "exemple_courant": "Elle a l'intuition que son ami est inquiet.",
     "exemple_litteraire": "Le personnage agit par intuition.",
     "constructions": [
       "avoir l'intuition que",
       "par intuition"
     ],
-    "synonymes": [
-      "pressentiment"
-    ],
+    "synonymes": [],
     "famille": [
       "intuitif"
     ],
@@ -357,13 +358,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Un pressentiment concerne plutôt un événement que l'on croit imminent."
+    ]
   },
   {
     "id": "convention-01",
     "mot": "convention",
     "nature": "nom féminin",
-    "sens": "conventions bourgeoises",
+    "sens": "règle admise",
     "definition_simple": "Règle ou habitude admise par un groupe ou une société.",
     "exemple_courant": "Se saluer est une convention sociale.",
     "exemple_litteraire": "Le poète remet en question les conventions littéraires.",
@@ -379,20 +383,21 @@
       "conventionnel"
     ],
     "categories": [
-      "histoire-culture"
+      "relations-humaines",
+      "notions-litteraires"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "retrospectivement-01",
     "mot": "rétrospectivement",
     "nature": "adverbe",
-    "sens": "éclairent rétrospectivement le recueil",
+    "sens": "regard sur le passé",
     "definition_simple": "En portant un regard sur ce qui s'est passé auparavant.",
     "exemple_courant": "Rétrospectivement, je comprends mieux cette décision.",
     "exemple_litteraire": "Une lettre ultérieure éclaire rétrospectivement le recueil.",
@@ -414,13 +419,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "pacifiste-01",
     "mot": "pacifiste",
     "nature": "adjectif",
-    "sens": "profondément pacifiste",
+    "sens": "opposition à la guerre",
     "definition_simple": "Qui s'oppose à la guerre et défend la paix.",
     "exemple_courant": "Cette association pacifiste défend la paix.",
     "exemple_litteraire": "Le poème peut être lu comme une protestation pacifiste.",
@@ -441,13 +446,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "atrocite-01",
     "mot": "atrocité",
     "nature": "nom féminin",
-    "sens": "atrocités de la guerre",
+    "sens": "acte cruel",
     "definition_simple": "Acte d'une très grande cruauté.",
     "exemple_courant": "Les témoins dénoncent les atrocités commises.",
     "exemple_litteraire": "Le poème dénonce les atrocités de la guerre.",
@@ -468,13 +473,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "deshumanisation-01",
     "mot": "déshumanisation",
     "nature": "nom féminin",
-    "sens": "déshumanisation des soldats",
+    "sens": "négation de la dignité humaine",
     "definition_simple": "Fait de traiter des êtres humains comme s'ils n'étaient pas des personnes.",
     "exemple_courant": "Réduire une personne à un numéro peut participer à sa déshumanisation.",
     "exemple_litteraire": "Le texte dénonce la déshumanisation des soldats.",
@@ -494,13 +499,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "propagande-01",
     "mot": "propagande",
     "nature": "nom féminin",
-    "sens": "propagande impériale",
+    "sens": "influence organisée des opinions",
     "definition_simple": "Ensemble de moyens utilisés pour influencer les opinions en faveur d'une idée ou d'un pouvoir.",
     "exemple_courant": "Une affiche de propagande cherche à influencer la population.",
     "exemple_litteraire": "La satire remet en cause la propagande impériale.",
@@ -517,13 +522,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "exalter-01",
     "mot": "exalter",
     "nature": "verbe",
-    "sens": "exaltent le sentiment patriotique",
+    "sens": "célébration enthousiaste",
     "definition_simple": "Célébrer avec enthousiasme ou mettre fortement en valeur.",
     "exemple_courant": "Le discours exalte le courage des bénévoles.",
     "exemple_litteraire": "Le poème exalte la liberté.",
@@ -545,13 +550,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "requisitoire-01",
     "mot": "réquisitoire",
     "nature": "nom masculin",
-    "sens": "réquisitoire contre la monarchie",
+    "sens": "discours accusateur",
     "definition_simple": "Discours qui accuse ou critique fortement une personne, une institution ou une idée.",
     "exemple_courant": "Son discours constitue un réquisitoire contre l'injustice.",
     "exemple_litteraire": "Le poème prend la forme d'un réquisitoire contre la guerre.",
@@ -570,13 +575,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "pudeur-01",
     "mot": "pudeur",
     "nature": "nom féminin",
-    "sens": "pudeur du poète",
+    "sens": "retenue dans l'expression",
     "definition_simple": "Retenue qui empêche d'exposer trop directement ses sentiments ou son intimité.",
     "exemple_courant": "Il évoque sa peine avec pudeur.",
     "exemple_litteraire": "Le narrateur exprime son chagrin avec pudeur.",
@@ -597,13 +602,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "hypocrisie-01",
     "mot": "hypocrisie",
     "nature": "nom féminin",
-    "sens": "hypocrisie de la bourgeoisie",
+    "sens": "fausse apparence de vertu",
     "definition_simple": "Attitude qui consiste à faire croire que l'on possède des qualités ou des convictions que l'on n'a pas réellement.",
     "exemple_courant": "Il prétend respecter une règle qu'il enfreint lui-même : c'est de l'hypocrisie.",
     "exemple_litteraire": "La satire dénonce l'hypocrisie religieuse.",
@@ -624,14 +629,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "clerical-01",
     "mot": "clérical",
     "nature": "adjectif",
-    "sens": "hypocrisie cléricale",
-    "definition_simple": "Qui concerne le clergé, c'est-à-dire les membres d'une institution religieuse chargés du culte.",
+    "sens": "relatif au clergé",
+    "definition_simple": "Qui concerne le clergé, c'est-à-dire notamment les prêtres et les évêques.",
     "exemple_courant": "Le journal évoque l'influence cléricale.",
     "exemple_litteraire": "Le texte critique certains comportements du milieu clérical.",
     "constructions": [
@@ -652,14 +657,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "austere-01",
     "mot": "austère",
     "nature": "adjectif",
-    "sens": "très austère",
-    "definition_simple": "Strict et sans recherche de plaisir ou de confort.",
+    "sens": "sévérité ou simplicité de vie",
+    "definition_simple": "Qui est marqué par la sévérité ou par l'absence de confort et de plaisir.",
     "exemple_courant": "Il mène une vie austère, sans distractions.",
     "exemple_litteraire": "Le personnage reçoit une éducation austère.",
     "constructions": [
@@ -681,14 +686,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "hostile-01",
     "mot": "hostile",
     "nature": "adjectif",
-    "sens": "hostile à la religion",
-    "definition_simple": "Qui manifeste une opposition ou une forte aversion envers quelqu'un ou quelque chose.",
+    "sens": "opposition marquée",
+    "definition_simple": "Qui manifeste une forte opposition ou de l'animosité envers quelqu'un ou quelque chose.",
     "exemple_courant": "Elle est hostile à cette décision.",
     "exemple_litteraire": "Le personnage se montre hostile au pouvoir.",
     "constructions": [
@@ -708,13 +713,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "devot-01",
     "mot": "dévot",
     "nature": "nom masculin",
-    "sens": "faux dévot",
+    "sens": "personne attachée aux pratiques religieuses",
     "definition_simple": "Personne très attachée aux pratiques religieuses.",
     "exemple_courant": "Ce dévot participe régulièrement aux cérémonies religieuses.",
     "exemple_litteraire": "Tartufe se présente comme un dévot.",
@@ -733,22 +738,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "mesquin-01",
     "mot": "mesquin",
     "nature": "adjectif",
-    "sens": "mesquines",
-    "definition_simple": "Qui manque de générosité ou de grandeur d'esprit.",
+    "sens": "manque de générosité",
+    "definition_simple": "Qui manque de générosité, notamment dans les petites choses.",
     "exemple_courant": "Il refuse de partager par un calcul mesquin.",
     "exemple_litteraire": "Le narrateur dénonce les préoccupations mesquines du personnage.",
     "constructions": [
       "attitude mesquine"
     ],
-    "synonymes": [
-      "petit d'esprit"
-    ],
+    "synonymes": [],
     "famille": [
       "mesquinerie"
     ],
@@ -760,13 +763,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "errance-01",
     "mot": "errance",
     "nature": "nom féminin",
-    "sens": "lieux de l’errance",
+    "sens": "déplacement sans destination fixe",
     "definition_simple": "Déplacement sans destination fixe ou sans itinéraire précis.",
     "exemple_courant": "Après plusieurs jours d'errance, il trouve un refuge.",
     "exemple_litteraire": "L'errance nourrit la création poétique.",
@@ -788,14 +791,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "transitoire-01",
     "mot": "transitoire",
     "nature": "adjectif",
-    "sens": "lieux sont transitoires",
-    "definition_simple": "Qui ne dure qu'un certain temps avant une autre situation.",
+    "sens": "situation temporaire de transition",
+    "definition_simple": "Qui ne dure qu'un temps et précède une situation différente.",
     "exemple_courant": "Ce logement est transitoire.",
     "exemple_litteraire": "L'auberge constitue une étape transitoire dans le voyage.",
     "constructions": [
@@ -816,6 +819,6 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   }
 ]
