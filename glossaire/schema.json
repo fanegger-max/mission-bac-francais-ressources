@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "mot",
+    "nature",
+    "sens",
+    "definition_simple",
+    "categories",
+    "priorite",
+    "statut"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+-[0-9]{2,}$"
+    },
+    "mot": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nature": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sens": {
+      "type": "string",
+      "minLength": 1
+    },
+    "definition_simple": {
+      "type": "string",
+      "minLength": 1
+    },
+    "definition_approfondie": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exemple_courant": {
+      "type": "string",
+      "minLength": 1
+    },
+    "exemple_litteraire": {
+      "type": "string",
+      "minLength": 1
+    },
+    "synonymes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "antonymes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "famille": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "constructions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "confusions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "indice": {
+      "type": "string",
+      "minLength": 1
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "general-abstrait",
+          "emotions-sentiments",
+          "jugement-valeurs",
+          "relations-humaines",
+          "verbes-consigne",
+          "verbes-analyse",
+          "notions-litteraires",
+          "notions-grammaticales",
+          "methodologie",
+          "histoire-culture",
+          "vocabulaire-ancien",
+          "connecteurs-logiques"
+        ]
+      }
+    },
+    "priorite": {
+      "enum": [
+        "fondamental",
+        "complementaire",
+        "approfondissement"
+      ]
+    },
+    "ressources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "variantes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "statut": {
+      "enum": [
+        "a-verifier",
+        "valide",
+        "a-revoir"
+      ]
+    }
+  }
+}
