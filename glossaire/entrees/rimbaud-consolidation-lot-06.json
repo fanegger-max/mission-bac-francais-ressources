@@ -8,7 +8,7 @@
     "exemple_courant": "On prépare une salade de cresson.",
     "exemple_litteraire": "Le cresson contribue à la description végétale du vallon.",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
@@ -26,7 +26,7 @@
     "exemple_courant": "L'air entre par les narines.",
     "exemple_litteraire": "La narine du soldat est évoquée dans la description de son corps.",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
@@ -60,9 +60,9 @@
     "sens": "rouge vif",
     "definition_simple": "D'un rouge vif.",
     "exemple_courant": "Elle porte une écharpe écarlate.",
-    "exemple_litteraire": "Dans Le Mal, le rouge écarlate participe à la description des bataillons.",
+    "exemple_litteraire": "Dans « Le Mal », les adjectifs « écarlates ou verts » qualifient les bataillons et évoquent la couleur des uniformes.",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
@@ -209,7 +209,7 @@
     "exemple_courant": "Il plaisante au sujet de sa bedaine.",
     "exemple_litteraire": "Dans À la musique, la bedaine participe au portrait caricatural.",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
@@ -299,7 +299,7 @@
     "exemple_courant": "Un églantier pousse au bord du chemin.",
     "exemple_litteraire": "Dans Les Réparties de Nina, l'églantier appartient au paysage végétal.",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
@@ -317,7 +317,7 @@
     "exemple_courant": "Le cultivateur récolte de la luzerne pour ses animaux.",
     "exemple_litteraire": "Dans Les Réparties de Nina, la luzerne évoque la campagne.",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
@@ -335,7 +335,7 @@
     "exemple_courant": "La sève circule dans les tiges.",
     "exemple_litteraire": "Dans Soleil et Chair, la sève est associée à la vitalité de la terre.",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
@@ -351,7 +351,7 @@
     "sens": "dieu grec du ciel et de la foudre",
     "definition_simple": "Dans la mythologie grecque, roi des dieux, associé notamment au ciel et à la foudre.",
     "exemple_courant": "Dans les récits mythologiques, Zeus règne sur les dieux de l'Olympe.",
-    "exemple_litteraire": "Dans L'Éclatante Victoire de Sarrebrück, la comparaison avec Zeus évoque une grandeur divine.",
+    "exemple_litteraire": "Dans « L’Éclatante Victoire de Sarrebrück », l'empereur est comparé à Zeus : « Féroce comme Zeus ».",
     "categories": [
       "histoire-culture"
     ],
@@ -367,7 +367,7 @@
     "mot": "Muse",
     "nature": "nom féminin",
     "sens": "divinité inspiratrice des arts",
-    "definition_simple": "Dans la mythologie grecque, divinité protectrice des arts ; par extension, source d'inspiration artistique.",
+    "definition_simple": "Dans la mythologie grecque, chacune des divinités protectrices des arts et des savoirs ; par extension, personne ou figure qui inspire un artiste.",
     "exemple_courant": "Les poètes antiques invoquent les Muses.",
     "exemple_litteraire": "Dans Ma Bohème, le poète s'adresse à la Muse comme à une inspiratrice.",
     "categories": [
@@ -427,7 +427,7 @@
     "mot": "Tartufe",
     "nature": "nom propre",
     "sens": "personnage de faux dévot",
-    "definition_simple": "Personnage de Molière qui feint la dévotion religieuse pour tromper son entourage.",
+    "definition_simple": "Personnage de la comédie Tartuffe de Molière, qui simule la dévotion pour tromper son entourage ; par extension, hypocrite qui affiche une fausse vertu.",
     "exemple_courant": "Dans la pièce de Molière, Tartuffe trompe Orgon en feignant la piété.",
     "exemple_litteraire": "Le Châtiment de Tartufe reprend le nom du personnage de Molière.",
     "categories": [
@@ -466,7 +466,7 @@
     "mot": "Petit Poucet",
     "nature": "nom propre",
     "sens": "personnage de conte",
-    "definition_simple": "Personnage du conte de Perrault qui sème des cailloux pour retrouver son chemin.",
+    "definition_simple": "Personnage d'un conte de Charles Perrault qui sème des cailloux blancs pour retrouver son chemin, puis des miettes de pain.",
     "exemple_courant": "Le Petit Poucet sème des cailloux pour retrouver son chemin.",
     "exemple_litteraire": "Dans Ma Bohème, le poète se compare au Petit Poucet et sème des rimes plutôt que des cailloux.",
     "categories": [
