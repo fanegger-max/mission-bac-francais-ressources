@@ -1,0 +1,807 @@
+[
+  {
+    "id": "anticonformiste-01",
+    "mot": "anticonformiste",
+    "nature": "adjectif",
+    "sens": "Refus des habitudes dominantes",
+    "definition_simple": "Qui refuse de suivre les habitudes et les règles dominantes.",
+    "exemple_courant": "Son style vestimentaire est anticonformiste.",
+    "exemple_litteraire": "Le poète adopte une attitude anticonformiste.",
+    "constructions": [
+      "attitude anticonformiste"
+    ],
+    "synonymes": [
+      "non conformiste"
+    ],
+    "famille": [
+      "conformisme",
+      "conformiste"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "conformisme-01",
+      "convention-01"
+    ]
+  },
+  {
+    "id": "omnipresent-01",
+    "mot": "omniprésent",
+    "nature": "adjectif",
+    "sens": "Présence dans tout un ensemble",
+    "definition_simple": "Qui est présent partout ou dans presque toutes les parties d'un ensemble.",
+    "exemple_courant": "Les écrans sont omniprésents dans notre quotidien.",
+    "exemple_litteraire": "La nature est omniprésente dans le recueil.",
+    "constructions": [
+      "thème omniprésent"
+    ],
+    "synonymes": [
+      "présent partout"
+    ],
+    "famille": [
+      "omniprésence"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "trivial-01",
+    "mot": "trivial",
+    "nature": "adjectif",
+    "sens": "Caractère ordinaire ou grossier",
+    "definition_simple": "Qui relève de réalités ordinaires, peu nobles, ou d'un langage parfois grossier.",
+    "exemple_courant": "Il évite les plaisanteries triviales en réunion.",
+    "exemple_litteraire": "Le poète introduit des réalités triviales dans le sonnet.",
+    "constructions": [
+      "langage trivial"
+    ],
+    "synonymes": [],
+    "famille": [
+      "trivialité"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "passer-au-crible-01",
+    "mot": "passer au crible",
+    "nature": "locution verbale",
+    "sens": "Examen minutieux",
+    "definition_simple": "Examiner quelque chose très attentivement et en détail.",
+    "exemple_courant": "Le mécanicien passe le véhicule au crible.",
+    "exemple_litteraire": "Le satiriste passe les habitudes sociales au crible.",
+    "constructions": [
+      "passer quelque chose au crible"
+    ],
+    "synonymes": [
+      "examiner minutieusement"
+    ],
+    "famille": [],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "melancolie-01",
+    "mot": "mélancolie",
+    "nature": "nom féminin",
+    "sens": "Tristesse durable",
+    "definition_simple": "Tristesse profonde et souvent durable, parfois sans cause précise.",
+    "exemple_courant": "La fin des vacances lui laisse une certaine mélancolie.",
+    "exemple_litteraire": "Le paysage traduit la mélancolie du personnage.",
+    "constructions": [
+      "éprouver de la mélancolie"
+    ],
+    "synonymes": [
+      "tristesse"
+    ],
+    "famille": [
+      "mélancolique"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "idealiser-01",
+    "mot": "idéaliser",
+    "nature": "verbe",
+    "sens": "Représentation embellie",
+    "definition_simple": "Présenter ou imaginer quelque chose comme meilleur ou plus parfait qu'il ne l'est.",
+    "exemple_courant": "Il idéalise ses souvenirs d'enfance.",
+    "exemple_litteraire": "Le poète idéalise la nature.",
+    "constructions": [
+      "idéaliser quelque chose"
+    ],
+    "synonymes": [
+      "embellir"
+    ],
+    "famille": [
+      "idéal",
+      "idéalisation"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "solennite-01",
+    "mot": "solennité",
+    "nature": "nom féminin",
+    "sens": "Gravité cérémonieuse",
+    "definition_simple": "Caractère grave, sérieux et cérémonieux d'une attitude ou d'un discours.",
+    "exemple_courant": "La cérémonie se déroule avec solennité.",
+    "exemple_litteraire": "Le registre soutenu donne de la solennité au discours.",
+    "constructions": [
+      "avec solennité"
+    ],
+    "synonymes": [
+      "gravité"
+    ],
+    "famille": [
+      "solennel",
+      "solennellement"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "grandiloquence-01",
+    "mot": "grandiloquence",
+    "nature": "nom féminin",
+    "sens": "Expression excessivement emphatique",
+    "definition_simple": "Manière de s'exprimer avec des mots et des effets exagérément impressionnants.",
+    "exemple_courant": "Il annonce une nouvelle banale avec grandiloquence.",
+    "exemple_litteraire": "La parodie ridiculise la grandiloquence du discours.",
+    "constructions": [
+      "avec grandiloquence"
+    ],
+    "synonymes": [
+      "emphase excessive"
+    ],
+    "famille": [
+      "grandiloquent"
+    ],
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "epanchement-01",
+    "mot": "épanchement",
+    "nature": "nom masculin",
+    "sens": "Expression abondante des sentiments",
+    "definition_simple": "Expression libre et abondante de ses sentiments.",
+    "exemple_courant": "Elle se confie à son amie dans un long épanchement.",
+    "exemple_litteraire": "Le poème prend la forme d'un épanchement lyrique.",
+    "constructions": [
+      "épanchement de sentiments"
+    ],
+    "synonymes": [],
+    "famille": [
+      "s'épancher"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "prosaique-01",
+    "mot": "prosaïque",
+    "nature": "adjectif",
+    "sens": "Réalités ordinaires et matérielles",
+    "definition_simple": "Qui concerne les aspects ordinaires et matériels de la vie, sans idéalisation.",
+    "exemple_courant": "Après ses rêves de voyage, il revient aux soucis prosaïques du quotidien.",
+    "exemple_litteraire": "Le sonnet évoque une réalité prosaïque : un repas.",
+    "constructions": [
+      "réalité prosaïque"
+    ],
+    "synonymes": [
+      "terre à terre"
+    ],
+    "famille": [],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "fugue-01",
+    "mot": "fugue",
+    "nature": "nom féminin",
+    "sens": "Départ du domicile sans autorisation",
+    "definition_simple": "Départ d'une personne qui quitte son domicile sans autorisation.",
+    "exemple_courant": "La famille s'inquiète après la fugue de l'adolescent.",
+    "exemple_litteraire": "Les fugues éclairent le désir de liberté du jeune poète.",
+    "constructions": [
+      "faire une fugue"
+    ],
+    "synonymes": [],
+    "famille": [
+      "fuguer",
+      "fugueur"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "rhetorique-01",
+    "mot": "rhétorique",
+    "nature": "nom féminin",
+    "sens": "Art du discours",
+    "definition_simple": "Art de construire un discours pour convaincre ou produire un effet sur son public.",
+    "exemple_courant": "Elle étudie la rhétorique pour améliorer ses prises de parole.",
+    "exemple_litteraire": "L'orateur utilise les ressources de la rhétorique pour persuader son public.",
+    "constructions": [
+      "art de la rhétorique"
+    ],
+    "synonymes": [],
+    "famille": [],
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "expliciter-01",
+    "mot": "expliciter",
+    "nature": "verbe",
+    "sens": "Explication de ce qui reste peu clair",
+    "definition_simple": "Rendre clair ce qui n'était pas directement expliqué.",
+    "exemple_courant": "Peux-tu expliciter ton raisonnement ?",
+    "exemple_litteraire": "Le commentaire explicite le sens de la métaphore.",
+    "constructions": [
+      "expliciter une idée"
+    ],
+    "synonymes": [
+      "expliquer",
+      "clarifier"
+    ],
+    "famille": [
+      "explicite",
+      "explicitation"
+    ],
+    "categories": [
+      "verbes-consigne"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "railler-01",
+    "mot": "railler",
+    "nature": "verbe",
+    "sens": "Moquerie",
+    "definition_simple": "Se moquer de quelqu'un ou de quelque chose.",
+    "exemple_courant": "Il raille les prétentions de son camarade.",
+    "exemple_litteraire": "Le poète raille les bourgeois.",
+    "constructions": [
+      "railler quelqu'un"
+    ],
+    "synonymes": [
+      "se moquer de"
+    ],
+    "famille": [
+      "raillerie",
+      "railleur"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "ordre-etabli-01",
+    "mot": "ordre établi",
+    "nature": "locution nominale",
+    "sens": "Organisation sociale en place",
+    "definition_simple": "Organisation de la société et règles en place à une époque donnée.",
+    "exemple_courant": "Le mouvement de protestation remet en question l'ordre établi.",
+    "exemple_litteraire": "Le personnage conteste l'ordre établi.",
+    "constructions": [
+      "contester l'ordre établi"
+    ],
+    "synonymes": [],
+    "famille": [],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "nationalisme-01",
+    "mot": "nationalisme",
+    "nature": "nom masculin",
+    "sens": "Idéologie centrée sur la nation",
+    "definition_simple": "Idéologie qui place les intérêts et l'identité de la nation au premier plan.",
+    "exemple_courant": "Le débat porte sur la montée du nationalisme.",
+    "exemple_litteraire": "Le texte critique les discours nationalistes.",
+    "constructions": [
+      "nationalisme politique"
+    ],
+    "synonymes": [],
+    "famille": [
+      "nationaliste",
+      "nation"
+    ],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "subjectif-01",
+    "mot": "subjectif",
+    "nature": "adjectif",
+    "sens": "Dépendance au point de vue personnel",
+    "definition_simple": "Qui dépend du point de vue, des goûts ou des sentiments d'une personne.",
+    "exemple_courant": "Mon appréciation de ce film est subjective.",
+    "exemple_litteraire": "Le narrateur donne une vision subjective des événements.",
+    "constructions": [
+      "jugement subjectif"
+    ],
+    "synonymes": [
+      "personnel"
+    ],
+    "famille": [
+      "subjectivité",
+      "subjectivement"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "antonymes": [
+      "objectif"
+    ],
+    "entrees_associees": [
+      "objectivite-01"
+    ]
+  },
+  {
+    "id": "objectivite-01",
+    "mot": "objectivité",
+    "nature": "nom féminin",
+    "sens": "Examen impartial des faits",
+    "definition_simple": "Attitude qui consiste à examiner les faits sans se laisser guider par ses préférences personnelles.",
+    "exemple_courant": "Le journaliste cherche à rendre compte des faits avec objectivité.",
+    "exemple_litteraire": "Le narrateur donne une impression d'objectivité.",
+    "constructions": [
+      "faire preuve d'objectivité"
+    ],
+    "synonymes": [
+      "impartialité"
+    ],
+    "famille": [
+      "objectif",
+      "objectivement"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "antonymes": [
+      "subjectivité"
+    ],
+    "entrees_associees": [
+      "subjectif-01"
+    ]
+  },
+  {
+    "id": "eclosion-01",
+    "mot": "éclosion",
+    "nature": "nom féminin",
+    "sens": "Naissance et développement",
+    "definition_simple": "Apparition ou naissance de quelque chose qui se développe.",
+    "exemple_courant": "Ce projet favorise l'éclosion de nouveaux talents.",
+    "exemple_litteraire": "Le recueil témoigne de l'éclosion d'une vocation poétique.",
+    "constructions": [
+      "éclosion de"
+    ],
+    "synonymes": [
+      "apparition",
+      "émergence"
+    ],
+    "famille": [
+      "éclore"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "restituer-01",
+    "mot": "restituer",
+    "nature": "verbe",
+    "sens": "Représentation d'une expérience",
+    "definition_simple": "Faire retrouver ou rendre perceptible quelque chose par sa représentation.",
+    "exemple_courant": "La photographie restitue les couleurs du paysage.",
+    "exemple_litteraire": "Le poème restitue les sensations du promeneur.",
+    "constructions": [
+      "restituer une impression"
+    ],
+    "synonymes": [
+      "rendre perceptible"
+    ],
+    "famille": [
+      "restitution"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "une-fin-en-soi-01",
+    "mot": "une fin en soi",
+    "nature": "locution nominale",
+    "sens": "Objectif recherché pour lui-même",
+    "definition_simple": "Un objectif recherché pour lui-même et non pour atteindre un autre objectif.",
+    "exemple_courant": "Pour elle, apprendre est une fin en soi.",
+    "exemple_litteraire": "La beauté peut être envisagée comme une fin en soi.",
+    "constructions": [
+      "être une fin en soi"
+    ],
+    "synonymes": [],
+    "famille": [],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "amorcer-01",
+    "mot": "amorcer",
+    "nature": "verbe",
+    "sens": "Début d'un processus",
+    "definition_simple": "Commencer un processus qui pourra se poursuivre.",
+    "exemple_courant": "Cette réunion amorce un changement.",
+    "exemple_litteraire": "Le recueil amorce un renouvellement poétique.",
+    "constructions": [
+      "amorcer un changement"
+    ],
+    "synonymes": [
+      "entamer",
+      "commencer"
+    ],
+    "famille": [
+      "amorce"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "armistice-01",
+    "mot": "armistice",
+    "nature": "nom masculin",
+    "sens": "Accord d'arrêt des combats",
+    "definition_simple": "Accord entre des adversaires pour arrêter les combats, sans nécessairement mettre fin à la guerre.",
+    "exemple_courant": "Les adversaires signent un armistice.",
+    "exemple_litteraire": "Le récit situe les événements avant l'armistice.",
+    "constructions": [
+      "signer un armistice"
+    ],
+    "synonymes": [],
+    "famille": [],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "assieger-01",
+    "mot": "assiéger",
+    "nature": "verbe",
+    "sens": "Encerclement militaire",
+    "definition_simple": "Entourer un lieu pour empêcher les entrées et les sorties afin de le contraindre à se rendre.",
+    "exemple_courant": "Une armée assiège la ville.",
+    "exemple_litteraire": "Le récit évoque une capitale assiégée.",
+    "constructions": [
+      "assiéger une ville"
+    ],
+    "synonymes": [
+      "mettre le siège devant"
+    ],
+    "famille": [
+      "siège"
+    ],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "patriotique-01",
+    "mot": "patriotique",
+    "nature": "adjectif",
+    "sens": "Attachement à son pays",
+    "definition_simple": "Qui exprime l'attachement à son pays.",
+    "exemple_courant": "Le discours exprime un sentiment patriotique.",
+    "exemple_litteraire": "Le poème détourne les discours patriotiques.",
+    "constructions": [
+      "sentiment patriotique"
+    ],
+    "synonymes": [],
+    "famille": [
+      "patrie",
+      "patriote",
+      "patriotisme"
+    ],
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "autoritaire-01",
+    "mot": "autoritaire",
+    "nature": "adjectif",
+    "sens": "Pouvoir imposé",
+    "definition_simple": "Qui impose son pouvoir en laissant peu de liberté à ceux qui y sont soumis.",
+    "exemple_courant": "Un chef autoritaire refuse toute discussion.",
+    "exemple_litteraire": "Le personnage dénonce un pouvoir autoritaire.",
+    "constructions": [
+      "régime autoritaire"
+    ],
+    "synonymes": [],
+    "famille": [
+      "autorité",
+      "autoritarisme"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "rapport-de-force-01",
+    "mot": "rapport de force",
+    "nature": "locution nominale",
+    "sens": "Équilibre ou déséquilibre des pouvoirs",
+    "definition_simple": "Relation entre des personnes ou des groupes dans laquelle chacun dispose d'un pouvoir plus ou moins important.",
+    "exemple_courant": "La négociation modifie le rapport de force entre les groupes.",
+    "exemple_litteraire": "Le dialogue révèle un rapport de force entre les personnages.",
+    "constructions": [
+      "rapport de force entre"
+    ],
+    "synonymes": [],
+    "famille": [],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "detresse-01",
+    "mot": "détresse",
+    "nature": "nom féminin",
+    "sens": "Grande souffrance",
+    "definition_simple": "État de grande souffrance ou de profond désarroi.",
+    "exemple_courant": "Son ami remarque sa détresse et lui propose de l'aide.",
+    "exemple_litteraire": "Le poème évoque la détresse des mères.",
+    "constructions": [
+      "être en détresse"
+    ],
+    "synonymes": [
+      "désarroi"
+    ],
+    "famille": [],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "indifference-01",
+    "mot": "indifférence",
+    "nature": "nom féminin",
+    "sens": "Absence d'intérêt ou de réaction",
+    "definition_simple": "Absence d'intérêt ou de réaction face à quelqu'un ou quelque chose.",
+    "exemple_courant": "Il accueille la nouvelle avec indifférence.",
+    "exemple_litteraire": "Le poème dénonce l'indifférence face à la souffrance.",
+    "constructions": [
+      "indifférence à",
+      "indifférence envers"
+    ],
+    "synonymes": [
+      "désintérêt"
+    ],
+    "famille": [
+      "indifférent"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "agissement-01",
+    "mot": "agissement",
+    "nature": "nom masculin",
+    "sens": "Comportement jugé négativement",
+    "definition_simple": "Action ou comportement, souvent considéré comme condamnable.",
+    "exemple_courant": "Ses agissements inquiètent ses proches.",
+    "exemple_litteraire": "Le récit dévoile les agissements du personnage hypocrite.",
+    "constructions": [
+      "dénoncer les agissements de"
+    ],
+    "synonymes": [
+      "acte",
+      "comportement"
+    ],
+    "famille": [
+      "agir"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
