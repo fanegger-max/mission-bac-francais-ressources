@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "types": [
+    "association",
+    "rappel",
+    "phrase-a-completer",
+    "synonyme-antonyme",
+    "famille",
+    "nuance",
+    "comprehension-en-contexte",
+    "precision-redaction",
+    "reformulation",
+    "phrase-analyse"
+  ],
+  "niveaux": [
+    "guide",
+    "intermediaire",
+    "autonome"
+  ],
+  "regles": [
+    "Résoudre les définitions par identifiant lexical.",
+    "Publier uniquement les exercices et entrées validés.",
+    "Ne pas donner directement la réponse d'analyse dans une aide.",
+    "Pour les réponses ouvertes, fournir des critères et une correction, sans notation automatique.",
+    "Mélanger les choix et contrôler les ambiguïtés."
+  ],
+  "champs": [
+    "id",
+    "type",
+    "objectif",
+    "entrees",
+    "rattachements",
+    "statut",
+    "variantes"
+  ]
+}
