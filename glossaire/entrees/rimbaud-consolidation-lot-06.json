@@ -15,7 +15,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "narine-01",
@@ -24,7 +24,7 @@
     "sens": "ouverture du nez",
     "definition_simple": "Chacune des deux ouvertures du nez.",
     "exemple_courant": "L'air entre par les narines.",
-    "exemple_litteraire": "La narine du soldat est évoquée dans la description de son corps.",
+    "exemple_litteraire": "Dans « Le Dormeur du val », le mot apparaît au singulier dans la description du soldat.",
     "categories": [
       "vocabulaire-concret"
     ],
@@ -33,7 +33,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "mitraille-01",
@@ -51,7 +51,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "ecarlate-01",
@@ -60,7 +60,7 @@
     "sens": "rouge vif",
     "definition_simple": "D'un rouge vif.",
     "exemple_courant": "Elle porte une écharpe écarlate.",
-    "exemple_litteraire": "Dans « Le Mal », les adjectifs « écarlates ou verts » qualifient les bataillons et évoquent la couleur des uniformes.",
+    "exemple_litteraire": "Dans « Le Mal », les adjectifs « écarlates ou verts » qualifient les bataillons.",
     "categories": [
       "vocabulaire-concret"
     ],
@@ -69,7 +69,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "Ces couleurs peuvent évoquer celles des uniformes militaires."
   },
   {
     "id": "bataillon-01",
@@ -88,16 +89,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "damasse-01",
     "mot": "damassé",
     "nature": "adjectif",
     "sens": "motifs obtenus par tissage",
-    "definition_simple": "Se dit d'un tissu dont les motifs sont formés par le tissage lui-même.",
+    "definition_simple": "Se dit d'un tissu décoré de motifs obtenus par le tissage, et non par impression.",
     "exemple_courant": "La table est couverte d'une nappe damassée.",
-    "exemple_litteraire": "Les nappes damassées évoquent le luxe des objets religieux dans Le Mal.",
+    "exemple_litteraire": "Dans « Le Mal », le poète évoque les « nappes damassées ».",
     "categories": [
       "vocabulaire-concret"
     ],
@@ -106,7 +107,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "Ces nappes peuvent suggérer le luxe du décor religieux."
   },
   {
     "id": "autel-01",
@@ -125,7 +127,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "encens-01",
@@ -144,14 +146,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "calice-01",
     "mot": "calice",
     "nature": "nom masculin",
     "sens": "coupe liturgique",
-    "definition_simple": "Coupe utilisée pendant la messe pour contenir le vin.",
+    "definition_simple": "Coupe dans laquelle le prêtre verse le vin lors de la messe chrétienne.",
     "exemple_courant": "Le prêtre dépose le calice sur l'autel.",
     "exemple_litteraire": "Les calices d'or évoquent la richesse du culte dans Le Mal.",
     "categories": [
@@ -163,7 +165,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "hosanna-01",
@@ -181,7 +183,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "variantes": [
       "hosannah"
     ]
@@ -193,7 +195,7 @@
     "sens": "ancienne monnaie",
     "definition_simple": "Ancienne petite unité monétaire ; au XIXe siècle, nom courant d'une pièce de cinq centimes.",
     "exemple_courant": "Il ne lui reste qu'un sou.",
-    "exemple_litteraire": "Dans Le Mal, le sou donné par les mères est une somme modeste.",
+    "exemple_litteraire": "Dans « Le Mal », les mères donnent un sou.",
     "categories": [
       "histoire-culture",
       "vocabulaire-concret"
@@ -203,7 +205,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "La faible valeur de cette monnaie peut contribuer au contraste avec la richesse du décor religieux."
   },
   {
     "id": "bedaine-01",
@@ -221,14 +224,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "flamand-01",
     "mot": "flamand",
     "nature": "adjectif",
     "sens": "relatif à la Flandre",
-    "definition_simple": "Qui se rapporte à la Flandre, région historique du nord de l'Europe.",
+    "definition_simple": "Qui se rapporte à la Flandre, région historique située principalement dans le nord de la Belgique et en partie dans le nord de la France.",
     "exemple_courant": "Le musée expose des tableaux flamands.",
     "exemple_litteraire": "Dans À la musique, l'adjectif flamand qualifie la bedaine.",
     "categories": [
@@ -239,14 +242,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "tisonner-01",
     "mot": "tisonner",
     "nature": "verbe",
     "sens": "action de remuer les braises",
-    "definition_simple": "Remuer les braises d'un feu pour le ranimer ; au figuré, entretenir ou attiser un sentiment.",
+    "definition_simple": "Remuer les braises d'un feu ; au sens figuré, entretenir ou rendre plus vif un sentiment.",
     "exemple_courant": "Il tisonne le feu de la cheminée.",
     "exemple_litteraire": "Dans Le Châtiment de Tartufe, le verbe est employé au figuré à propos du cœur amoureux.",
     "categories": [
@@ -257,12 +260,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "famille": [
+      "tison"
+    ]
   },
   {
     "id": "jusques-01",
     "mot": "jusques",
-    "nature": "adverbe ou préposition selon l'emploi",
+    "nature": "variante ancienne de la préposition jusque",
     "sens": "variante ancienne de jusque",
     "definition_simple": "Ancienne variante de « jusque », employée notamment en poésie.",
     "exemple_courant": "Dans un texte ancien, on peut lire « jusques au soir ».",
@@ -275,7 +281,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "variantes": [
+      "jusque",
+      "jusqu'en"
+    ]
   },
   {
     "id": "dada-01",
@@ -286,14 +296,17 @@
     "exemple_courant": "L'enfant appelle le cheval un dada.",
     "exemple_litteraire": "Dans L'Éclatante Victoire de Sarrebrück, dada désigne la monture de l'empereur dans un registre enfantin.",
     "categories": [
-      "vocabulaire-ancien"
+      "vocabulaire-concret"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "confusions": [
+      "Dada peut aussi désigner un sujet de prédilection ; ce n'est pas le sens retenu ici."
+    ]
   },
   {
     "id": "eglantier-01",
@@ -311,7 +324,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "luzerne-01",
@@ -329,7 +342,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "seve-01",
@@ -347,7 +360,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "zeus-01",
@@ -365,7 +378,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "La comparaison avec un dieu peut donner une apparence grandiose au personnage ; son effet doit être interprété en tenant compte du contexte satirique."
   },
   {
     "id": "muse-01",
@@ -383,7 +397,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "lyre-01"
     ]
@@ -393,7 +407,7 @@
     "mot": "Vénus",
     "nature": "nom propre",
     "sens": "déesse romaine de l'amour et de la beauté",
-    "definition_simple": "Déesse romaine de l'amour et de la beauté.",
+    "definition_simple": "Déesse romaine de l'amour et de la beauté, assimilée à la déesse grecque Aphrodite.",
     "exemple_courant": "Une statue antique représente Vénus.",
     "exemple_litteraire": "Le titre Vénus Anadyomène rappelle une représentation traditionnelle de la déesse.",
     "categories": [
@@ -404,7 +418,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "anadyomene-01"
+    ]
   },
   {
     "id": "anadyomene-01",
@@ -422,7 +439,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "venus-01"
     ]
@@ -432,7 +449,7 @@
     "mot": "Tartufe",
     "nature": "nom propre",
     "sens": "personnage de faux dévot",
-    "definition_simple": "Personnage de la comédie Tartuffe de Molière, qui simule la dévotion pour tromper son entourage ; par extension, hypocrite qui affiche une fausse vertu.",
+    "definition_simple": "Personnage de la comédie Tartuffe de Molière, qui fait semblant d'être très religieux pour tromper son entourage ; par extension, personne hypocrite qui affiche de fausses qualités morales.",
     "exemple_courant": "Dans la pièce de Molière, Tartuffe trompe Orgon en feignant la piété.",
     "exemple_litteraire": "Le Châtiment de Tartufe reprend le nom du personnage de Molière.",
     "categories": [
@@ -443,7 +460,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "variantes": [
       "Tartuffe"
     ]
@@ -465,7 +482,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "petit-poucet-01",
@@ -474,7 +491,7 @@
     "sens": "personnage de conte",
     "definition_simple": "Personnage d'un conte de Charles Perrault qui sème des cailloux blancs pour retrouver son chemin, puis des miettes de pain.",
     "exemple_courant": "Le Petit Poucet sème des cailloux pour retrouver son chemin.",
-    "exemple_litteraire": "Dans Ma Bohème, le poète se compare au Petit Poucet et sème des rimes plutôt que des cailloux.",
+    "exemple_litteraire": "Dans « Ma Bohème », le poète se désigne comme un « Petit-Poucet rêveur » et égrène des rimes.",
     "categories": [
       "histoire-culture"
     ],
@@ -483,14 +500,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "Le rapprochement avec le conte invite à comparer les rimes aux éléments semés par le personnage."
   },
   {
     "id": "ideal-01",
     "mot": "idéal",
     "nature": "nom masculin",
     "sens": "modèle de perfection recherché",
-    "definition_simple": "Ce que l'on considère comme parfait et que l'on cherche à atteindre.",
+    "definition_simple": "Modèle ou valeur que l'on considère comme digne d'être recherché, même s'il est difficile à atteindre.",
     "exemple_courant": "Elle rêve d'un idéal de justice.",
     "exemple_litteraire": "Le poète poursuit un idéal de liberté.",
     "constructions": [
@@ -512,7 +530,7 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "entrees_associees": [
       "idealiser-01",
       "absolu-01",
@@ -524,7 +542,7 @@
     "mot": "absolu",
     "nature": "nom masculin",
     "sens": "perfection ou valeur sans limite",
-    "definition_simple": "Ce qui est considéré comme parfait, total ou indépendant de toute limite, et que l'on peut chercher à atteindre.",
+    "definition_simple": "Ce que l'on recherche comme une perfection ou une valeur qui ne connaît aucune limite.",
     "exemple_courant": "Il recherche l'absolu dans son art.",
     "exemple_litteraire": "La quête d'absolu peut nourrir la création poétique.",
     "constructions": [
@@ -545,14 +563,18 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "entrees_associees": [
+      "ideal-01",
+      "quete-01"
+    ]
   },
   {
     "id": "quete-01",
     "mot": "quête",
     "nature": "nom féminin",
     "sens": "recherche exigeante",
-    "definition_simple": "Recherche qui demande des efforts.",
+    "definition_simple": "Recherche de quelque chose que l'on souhaite atteindre ou découvrir, souvent au prix d'efforts.",
     "exemple_courant": "Elle entreprend une quête de vérité.",
     "exemple_litteraire": "Le voyage devient une quête de liberté.",
     "constructions": [
@@ -573,9 +595,14 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "synonymes": [
       "recherche"
+    ],
+    "entrees_associees": [
+      "ideal-01",
+      "absolu-01",
+      "aspiration-01"
     ]
   },
   {
@@ -604,9 +631,16 @@
       "https://missionbacfrancais.fr/atelier-dissertation-rimbaud-semelles-de-vent/",
       "https://missionbacfrancais.fr/automatismes-dissertation-rimbaud/"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "synonymes": [
       "désir profond"
+    ],
+    "confusions": [
+      "L'aspiration désigne le désir ; la quête désigne la recherche entreprise pour atteindre un objectif."
+    ],
+    "entrees_associees": [
+      "quete-01",
+      "ideal-01"
     ]
   }
 ]
