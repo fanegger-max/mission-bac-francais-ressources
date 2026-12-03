@@ -101,7 +101,7 @@
     "mot": "naturaliste",
     "nature": "nom masculin ou féminin",
     "sens": "étude de la nature",
-    "definition_simple": "Personne qui étudie les êtres vivants et la nature.",
+    "definition_simple": "Personne qui étudie la nature, notamment les animaux, les végétaux et les minéraux.",
     "exemple_courant": "Un naturaliste observe les animaux dans leur milieu.",
     "exemple_litteraire": "Exemple d'analyse complémentaire : Le mot naturaliste peut désigner un spécialiste de la nature, mais dans « romancier naturaliste », il désigne une appartenance littéraire.",
     "categories": [
@@ -110,13 +110,13 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension",
     "ressources": [
-      "https://missionbacfrancais.fr/therese-raquin/"
+      "https://missionbacfrancais.fr/therese-raquin/",
+      "https://www.cnrtl.fr/definition/naturaliste"
     ],
-    "statut": "a-verifier",
+    "statut": "valide",
     "famille": [
       "nature",
-      "naturel",
-      "naturalisme"
+      "naturel"
     ],
     "constructions": [
       "un naturaliste observe les espèces"
@@ -292,10 +292,11 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension",
     "ressources": [
-      "https://missionbacfrancais.fr/therese-raquin/"
+      "https://missionbacfrancais.fr/therese-raquin/",
+      "https://www.larousse.fr/dictionnaires/francais/g%C3%A9n%C3%A9tique/36556"
     ],
-    "statut": "a-verifier",
-    "definition_approfondie": "La génétique moderne est postérieure à Thérèse Raquin ; ne pas confondre les théories de Zola avec les connaissances actuelles.",
+    "statut": "valide",
+    "definition_approfondie": "Ne pas confondre les théories de l'hérédité utilisées par Zola avec les connaissances de la génétique actuelle.",
     "famille": [
       "gène",
       "généticien"
@@ -305,7 +306,7 @@
       "les facteurs génétiques"
     ],
     "confusions": [
-      "La génétique moderne n'était pas constituée comme science à l'époque où Zola formulait son projet naturaliste."
+      "Les théories de l'hérédité utilisées par Zola ne correspondent pas aux connaissances de la génétique actuelle."
     ]
   },
   {
@@ -825,7 +826,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
-      "https://missionbacfrancais.fr/therese-raquin/"
+      "https://missionbacfrancais.fr/therese-raquin/",
+      "https://www.cnrtl.fr/definition/omniscient"
     ],
     "statut": "a-verifier",
     "famille": [
