@@ -1,0 +1,180 @@
+{
+  "lot": "09A",
+  "counts": [
+    30,
+    25,
+    28,
+    30,
+    30,
+    26,
+    30,
+    20
+  ],
+  "total": 219,
+  "indexed": 447,
+  "uniqueIds": 666,
+  "duplicateIds": 0,
+  "errors": [],
+  "collisions": [
+    [
+      "aise-02",
+      "aise-01"
+    ]
+  ],
+  "objectifs": {
+    "comprehension-et-reemploi": 172,
+    "comprehension": 47
+  },
+  "statuts": {
+    "a-verifier": 219
+  },
+  "priorites": {
+    "fondamental": 181,
+    "complementaire": 38
+  },
+  "missingExamples": [
+    {
+      "id": "philosophie-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "philosophe-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "sec-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "badin-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "savant-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "gens-du-monde-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "piquer-la-curiosite-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "matiere-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "uniforme-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "tacher-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "convenir-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "ouir-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "teinture-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "entendre-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "ne-pas-laisser-de-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "nettement-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "se-representer-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "confusion-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "troupe-choisie-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "mystere-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "peuple-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "tout-au-long-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "grave-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "guere-01",
+      "courant": true,
+      "litteraire": false
+    },
+    {
+      "id": "s-embarrasser-de-01",
+      "courant": true,
+      "litteraire": false
+    }
+  ],
+  "sensIdentique": 166,
+  "links": 27,
+  "categories": {
+    "jugement-valeurs": 14,
+    "verbes-analyse": 16,
+    "histoire-culture": 36,
+    "general-abstrait": 97,
+    "emotions-sentiments": 2,
+    "notions-litteraires": 13,
+    "vocabulaire-ancien": 34,
+    "relations-humaines": 3,
+    "verbes-consigne": 4
+  },
+  "limites": [
+    "Contrôle des contraintes du schéma par vérifications JS explicites, pas un validateur JSON Schema complet.",
+    "Collisions de lemmes normalisés, pas de validation sémantique ni de toutes les variantes.",
+    "Définitions et citations à vérifier en 09B et 09D."
+  ]
+}
