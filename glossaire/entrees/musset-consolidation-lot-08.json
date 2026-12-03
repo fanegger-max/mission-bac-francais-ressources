@@ -15,7 +15,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/automatismes-dissertation-musset/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "dual"
+    ]
   },
   {
     "id": "sous-jacent-01",
@@ -33,7 +36,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/automatismes-dissertation-musset/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "latent"
+    ]
   },
   {
     "id": "transparence-01",
@@ -51,7 +57,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/automatismes-dissertation-musset/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "transparent"
+    ]
   },
   {
     "id": "entete-01",
@@ -69,7 +78,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/automatismes-dissertation-musset/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "s'entêter",
+      "entêtement"
+    ],
+    "synonymes": [
+      "obstiné"
+    ]
   },
   {
     "id": "proprement-01",
@@ -125,7 +141,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/automatismes-dissertation-musset/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "echo-litteraire-01"
+    ],
+    "confusions": [
+      "Faire écho à exprime une correspondance ; un écho littéraire désigne un rapprochement entre textes ou passages."
+    ]
   },
   {
     "id": "contribuer-a-01",
@@ -161,7 +183,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/automatismes-dissertation-musset/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "révélation"
+    ],
+    "entrees_associees": [
+      "suggerer-01"
+    ],
+    "confusions": [
+      "Révéler rend perceptible ce qui était caché ; suggérer laisse comprendre sans nécessairement exprimer directement."
+    ]
   },
   {
     "id": "discuter-01",
@@ -218,7 +249,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/automatismes-dissertation-musset/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "hiérarchie",
+      "hiérarchisation"
+    ]
   },
   {
     "id": "presupposer-01",
@@ -237,7 +272,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/automatismes-dissertation-musset/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "présupposé",
+      "présupposition"
+    ]
   },
   {
     "id": "semer-01",
@@ -273,7 +312,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/automatismes-dissertation-musset/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "badinage",
+      "badin"
+    ],
+    "synonymes": [
+      "plaisanter"
+    ],
+    "entrees_associees": [
+      "badinage-01"
+    ],
+    "confusions": [
+      "Badiner est le verbe ; badinage désigne la manière de parler ou d'agir avec légèreté."
+    ]
   },
   {
     "id": "nuancer-01",
@@ -292,6 +344,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/automatismes-dissertation-musset/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "nuance",
+      "nuancé"
+    ],
+    "entrees_associees": [
+      "relativiser-01"
+    ],
+    "confusions": [
+      "Nuancer apporte des distinctions ; relativiser replace une affirmation dans son contexte pour en limiter la portée."
+    ]
   }
 ]
