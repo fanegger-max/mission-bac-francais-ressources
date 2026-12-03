@@ -1,0 +1,512 @@
+[
+  {
+    "id": "galanterie-01",
+    "mot": "galanterie",
+    "nature": "nom féminin",
+    "sens": "Ensemble de manières raffinées et de paroles aimables, notamment dans les relations de séduction au XVIIe siècle.",
+    "definition_simple": "Ensemble de manières raffinées et de paroles aimables, notamment dans les relations de séduction au XVIIe siècle.",
+    "exemple_courant": "Il lui adresse un compliment par galanterie.",
+    "exemple_litteraire": "La galanterie donne à la conversation scientifique un caractère plaisant.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "galant-01"
+    ],
+    "confusions": [
+      "Galanterie est le nom ; galant est l'adjectif."
+    ]
+  },
+  {
+    "id": "complimenter-01",
+    "mot": "complimenter",
+    "nature": "verbe",
+    "sens": "Adresser à quelqu'un des paroles qui mettent en valeur ses qualités.",
+    "definition_simple": "Adresser à quelqu'un des paroles qui mettent en valeur ses qualités.",
+    "exemple_courant": "Elle complimente son ami sur son travail.",
+    "exemple_litteraire": "Le philosophe complimente la Marquise sur sa beauté.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "plaisant-01",
+    "mot": "plaisant",
+    "nature": "adjectif",
+    "sens": "Qui procure de l'agrément ou amuse.",
+    "definition_simple": "Qui procure de l'agrément ou amuse.",
+    "exemple_courant": "Le récit est plaisant à lire.",
+    "exemple_litteraire": "Les digressions plaisantes rendent les explications moins ardues.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "riant-01",
+    "mot": "riant",
+    "nature": "adjectif",
+    "sens": "Qui inspire la gaieté ou présente un aspect agréable.",
+    "definition_simple": "Qui inspire la gaieté ou présente un aspect agréable.",
+    "exemple_courant": "Le jardin offre un paysage riant.",
+    "exemple_litteraire": "Les idées physiques sont présentées comme riantes.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "passionnel-01",
+    "mot": "passionnel",
+    "nature": "adjectif",
+    "sens": "Qui relève de sentiments particulièrement intenses.",
+    "definition_simple": "Qui relève de sentiments particulièrement intenses.",
+    "exemple_courant": "Leur relation est passionnelle.",
+    "exemple_litteraire": "Le cours oppose les plaisirs passionnels aux plaisirs plus durables de la science.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "durable-01",
+    "mot": "durable",
+    "nature": "adjectif",
+    "sens": "Qui se maintient dans le temps.",
+    "definition_simple": "Qui se maintient dans le temps.",
+    "exemple_courant": "Ils cherchent une solution durable.",
+    "exemple_litteraire": "La connaissance procure des plaisirs plus durables que certains plaisirs amoureux.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "ephemere-01"
+    ],
+    "confusions": [
+      "Durable se maintient dans le temps ; éphémère dure très peu."
+    ]
+  },
+  {
+    "id": "libido-amandi-01",
+    "mot": "libido amandi",
+    "nature": "locution latine",
+    "sens": "Désir d'aimer, notamment au sens amoureux.",
+    "definition_simple": "Désir d'aimer, notamment au sens amoureux.",
+    "exemple_courant": "Dans une analyse, libido amandi désigne le désir amoureux.",
+    "exemple_litteraire": "Le cours rapproche la libido amandi du plaisir de connaître.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "libido-sciendi-01",
+    "mot": "libido sciendi",
+    "nature": "locution latine",
+    "sens": "Désir de savoir ou de connaître.",
+    "definition_simple": "Désir de savoir ou de connaître.",
+    "exemple_courant": "La libido sciendi désigne le désir de connaissance.",
+    "exemple_litteraire": "Cette notion complémentaire permet de nommer le désir de savoir dans les Entretiens.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "marquise-01",
+    "mot": "marquise",
+    "nature": "nom féminin",
+    "sens": "Femme portant le titre de noblesse de marquise.",
+    "definition_simple": "Femme portant le titre de noblesse de marquise.",
+    "exemple_courant": "Une marquise appartient à la noblesse titrée.",
+    "exemple_litteraire": "La Marquise de G*** est l'interlocutrice du philosophe.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "mondanite-01",
+    "mot": "mondanité",
+    "nature": "nom féminin",
+    "sens": "Pratique ou caractère des relations et activités propres à la vie en société mondaine.",
+    "definition_simple": "Pratique ou caractère des relations et activités propres à la vie en société mondaine.",
+    "exemple_courant": "Les mondanités occupent une partie de sa soirée.",
+    "exemple_litteraire": "La mondanité du cadre favorise une conversation raffinée.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "honnete-homme-01",
+    "mot": "honnête homme",
+    "nature": "locution nominale",
+    "sens": "Idéal social du XVIIe siècle : personne cultivée, mesurée et agréable en société, sans affectation de savoir.",
+    "definition_simple": "Idéal social du XVIIe siècle : personne cultivée, mesurée et agréable en société, sans affectation de savoir.",
+    "exemple_courant": "Dans un cours sur le classicisme, on étudie l'idéal de l'honnête homme.",
+    "exemple_litteraire": "Cet idéal éclaire les qualités attendues dans la conversation mondaine.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "affectation-01",
+    "mot": "affectation",
+    "nature": "nom féminin",
+    "sens": "Manière artificielle d'agir ou de parler pour produire une impression sur autrui.",
+    "definition_simple": "Manière artificielle d'agir ou de parler pour produire une impression sur autrui.",
+    "exemple_courant": "Il parle avec affectation pour paraître cultivé.",
+    "exemple_litteraire": "L'idéal mondain de naturel s'oppose à l'affectation du savoir.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "erudition-01",
+    "mot": "érudition",
+    "nature": "nom féminin",
+    "sens": "Ensemble de connaissances approfondies acquises par l'étude.",
+    "definition_simple": "Ensemble de connaissances approfondies acquises par l'étude.",
+    "exemple_courant": "Son érudition se manifeste dans ses références historiques.",
+    "exemple_litteraire": "Le philosophe adapte son érudition à son interlocutrice.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "erudit-01"
+    ],
+    "confusions": [
+      "L'érudition désigne les connaissances approfondies ; un érudit les possède."
+    ]
+  },
+  {
+    "id": "aisance-01",
+    "mot": "aisance",
+    "nature": "nom féminin",
+    "sens": "Facilité naturelle ou acquise à agir ou à s'exprimer.",
+    "definition_simple": "Facilité naturelle ou acquise à agir ou à s'exprimer.",
+    "exemple_courant": "Elle parle avec aisance devant la classe.",
+    "exemple_litteraire": "L'aisance de la conversation contraste avec la difficulté des sujets scientifiques.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "aise-02",
+    "mot": "aisé",
+    "nature": "adjectif",
+    "sens": "Facile à faire ou à comprendre.",
+    "definition_simple": "Facile à faire ou à comprendre.",
+    "exemple_courant": "Cet exercice est aisé.",
+    "exemple_litteraire": "La Marquise juge aisée une explication qu'elle a comprise.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "aise-01"
+    ],
+    "confusions": [
+      "Aisé signifie facile ; être à son aise signifie se sentir bien."
+    ]
+  },
+  {
+    "id": "mesure-01",
+    "mot": "mesure",
+    "nature": "nom féminin",
+    "sens": "Modération qui consiste à éviter les excès.",
+    "definition_simple": "Modération qui consiste à éviter les excès.",
+    "exemple_courant": "Elle exprime son désaccord avec mesure.",
+    "exemple_litteraire": "La recherche d'un juste milieu témoigne d'un souci de mesure.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "juste-milieu-01",
+    "mot": "juste milieu",
+    "nature": "locution nominale",
+    "sens": "Position équilibrée entre deux excès opposés.",
+    "definition_simple": "Position équilibrée entre deux excès opposés.",
+    "exemple_courant": "Il cherche un juste milieu entre prudence et audace.",
+    "exemple_litteraire": "Fontenelle cherche un juste milieu entre sécheresse et badinage.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "naturel-01",
+    "mot": "naturel",
+    "nature": "nom masculin",
+    "sens": "Qualité d'une manière de parler ou d'agir qui paraît spontanée et sans artifice.",
+    "definition_simple": "Qualité d'une manière de parler ou d'agir qui paraît spontanée et sans artifice.",
+    "exemple_courant": "Son discours séduit par son naturel.",
+    "exemple_litteraire": "Le naturel de la conversation contribue à rendre le savoir accessible.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "connivence-01",
+    "mot": "connivence",
+    "nature": "nom féminin",
+    "sens": "Entente implicite entre des personnes qui partagent des références ou des intentions.",
+    "definition_simple": "Entente implicite entre des personnes qui partagent des références ou des intentions.",
+    "exemple_courant": "Un regard révèle leur connivence.",
+    "exemple_litteraire": "Les références culturelles communes peuvent créer une connivence entre les interlocuteurs.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "complicite-01"
+    ],
+    "confusions": [
+      "La connivence insiste sur l'entente implicite ; la complicité peut aussi désigner une proximité affective."
+    ]
+  },
+  {
+    "id": "naivete-01",
+    "mot": "naïveté",
+    "nature": "nom féminin",
+    "sens": "Manque d'expérience ou de méfiance qui peut conduire à croire trop facilement.",
+    "definition_simple": "Manque d'expérience ou de méfiance qui peut conduire à croire trop facilement.",
+    "exemple_courant": "Sa naïveté le rend vulnérable aux mensonges.",
+    "exemple_litteraire": "Le cours rappelle que Fontenelle se moque de la naïveté humaine.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "credulite-01"
+    ],
+    "confusions": [
+      "La naïveté relève du manque d'expérience ou de méfiance ; la crédulité est la tendance à croire trop facilement."
+    ]
+  },
+  {
+    "id": "ignorance-01",
+    "mot": "ignorance",
+    "nature": "nom féminin",
+    "sens": "Absence de connaissances dans un domaine.",
+    "definition_simple": "Absence de connaissances dans un domaine.",
+    "exemple_courant": "Son ignorance de la règle explique son erreur.",
+    "exemple_litteraire": "L'ignorance scientifique initiale de la Marquise ne l'empêche pas d'apprendre.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "apte-01",
+    "mot": "apte",
+    "nature": "adjectif",
+    "sens": "Qui possède les capacités nécessaires pour accomplir une activité.",
+    "definition_simple": "Qui possède les capacités nécessaires pour accomplir une activité.",
+    "exemple_courant": "Elle est apte à effectuer cette tâche.",
+    "exemple_litteraire": "La Marquise est apte à se représenter les phénomènes expliqués.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "concevoir-01",
+    "mot": "concevoir",
+    "nature": "verbe",
+    "sens": "Former une idée de quelque chose et parvenir à la comprendre.",
+    "definition_simple": "Former une idée de quelque chose et parvenir à la comprendre.",
+    "exemple_courant": "Il peine à concevoir une autre solution.",
+    "exemple_litteraire": "La Marquise apprend à concevoir de nouvelles représentations du monde.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "prudent-01",
+    "mot": "prudent",
+    "nature": "adjectif",
+    "sens": "Qui agit en tenant compte des risques et évite les décisions imprudentes.",
+    "definition_simple": "Qui agit en tenant compte des risques et évite les décisions imprudentes.",
+    "exemple_courant": "Il reste prudent avant de diffuser cette information.",
+    "exemple_litteraire": "Le cours présente Fontenelle comme un mondain prudent.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "diffusion-01",
+    "mot": "diffusion",
+    "nature": "nom féminin",
+    "sens": "Action de faire circuler des connaissances ou des informations auprès d'un public.",
+    "definition_simple": "Action de faire circuler des connaissances ou des informations auprès d'un public.",
+    "exemple_courant": "La bibliothèque favorise la diffusion des savoirs.",
+    "exemple_litteraire": "Le cours distingue la prudence de Fontenelle du projet de diffusion des savoirs des Lumières.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "transmission-01"
+    ],
+    "confusions": [
+      "La diffusion insiste sur la circulation auprès d'un public ; la transmission sur le passage du savoir à autrui."
+    ]
+  },
+  {
+    "id": "emulation-01",
+    "mot": "émulation",
+    "nature": "nom féminin",
+    "sens": "Stimulation qui pousse à progresser en prenant exemple sur autrui ou en cherchant à l'égaler.",
+    "definition_simple": "Stimulation qui pousse à progresser en prenant exemple sur autrui ou en cherchant à l'égaler.",
+    "exemple_courant": "Le travail collectif crée une émulation.",
+    "exemple_litteraire": "Le personnage de la Marquise peut susciter une émulation chez les lectrices.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
