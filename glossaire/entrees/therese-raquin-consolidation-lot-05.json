@@ -6,7 +6,7 @@
     "sens": "souffrance morale liée à une faute",
     "definition_simple": "Souffrance morale éprouvée lorsqu'on se reproche une faute commise.",
     "exemple_courant": "Il éprouve des remords après avoir trahi son ami.",
-    "exemple_litteraire": "Les remords tourmentent les amants après le meurtre.",
+    "exemple_litteraire": "La préface de Zola invite à distinguer les remords moraux des troubles physiques éprouvés par les amants.",
     "categories": [
       "emotions-sentiments"
     ],
@@ -36,7 +36,7 @@
     "sens": "insatisfaction liée au passé",
     "definition_simple": "Tristesse ou insatisfaction à propos de ce qui s'est passé ou de ce qui n'a pas eu lieu.",
     "exemple_courant": "Elle regrette d'avoir manqué le spectacle.",
-    "exemple_litteraire": "Le regret d'une décision ne suppose pas nécessairement que les amants reconnaissent une faute morale.",
+    "exemple_litteraire": "On peut se demander si les amants regrettent leur crime ou seulement ses conséquences.",
     "categories": [
       "emotions-sentiments"
     ],
@@ -57,7 +57,7 @@
     "sens": "sentiment d'être responsable d'une faute",
     "definition_simple": "Sentiment d'avoir commis une faute ou d'être responsable d'un mal.",
     "exemple_courant": "Il éprouve de la culpabilité après avoir menti.",
-    "exemple_litteraire": "La culpabilité des amants modifie leur perception du réel.",
+    "exemple_litteraire": "On peut interroger le sentiment de culpabilité des amants, sans le confondre avec leur responsabilité dans le meurtre.",
     "categories": [
       "emotions-sentiments"
     ],
@@ -73,16 +73,17 @@
     ],
     "constructions": [
       "éprouver un sentiment de culpabilité"
-    ]
+    ],
+    "definition_approfondie": "Le mot désigne aussi le fait d'être responsable d'une faute ou d'une infraction. Être coupable et se sentir coupable sont deux choses distinctes."
   },
   {
     "id": "repentir-01",
     "mot": "repentir",
     "nature": "nom masculin",
     "sens": "reconnaissance et regret moral d'une faute",
-    "definition_simple": "Regret sincère d'une faute, accompagné du désir de ne plus la commettre.",
+    "definition_simple": "Regret sincère d'avoir mal agi, accompagné de la volonté de changer de conduite.",
     "exemple_courant": "Il manifeste son repentir en reconnaissant le tort causé.",
-    "exemple_litteraire": "Les remords des amants ne suffisent pas à établir un véritable repentir.",
+    "exemple_litteraire": "La souffrance des amants ne suffit pas à prouver leur repentir.",
     "categories": [
       "jugement-valeurs"
     ],
@@ -107,7 +108,7 @@
     "sens": "faire souffrir moralement",
     "definition_simple": "Causer une souffrance ou une inquiétude persistante.",
     "exemple_courant": "Cette question le tourmente depuis plusieurs jours.",
-    "exemple_litteraire": "Les remords tourmentent Thérèse et Laurent.",
+    "exemple_litteraire": "Le souvenir du meurtre tourmente Thérèse et Laurent.",
     "categories": [
       "emotions-sentiments"
     ],
@@ -125,9 +126,9 @@
     "sens": "faire souffrir progressivement, sens figuré",
     "definition_simple": "Faire souffrir intérieurement et de manière persistante.",
     "exemple_courant": "Le doute la ronge.",
-    "exemple_litteraire": "La culpabilité ronge les amants après le crime.",
+    "exemple_litteraire": "On peut dire que la peur et les souvenirs du meurtre rongent les amants.",
     "categories": [
-      "verbes-analyse"
+      "emotions-sentiments"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -186,7 +187,7 @@
     "exemple_courant": "Une angoisse l'étreint.",
     "exemple_litteraire": "La peur étreint les amants avant leur mariage.",
     "categories": [
-      "verbes-analyse"
+      "emotions-sentiments"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -200,9 +201,9 @@
     "mot": "hallucination",
     "nature": "nom féminin",
     "sens": "perception sans stimulus correspondant",
-    "definition_simple": "Perception qui paraît réelle alors qu'aucun élément extérieur correspondant n'est présent.",
-    "exemple_courant": "Un personnage croit entendre une voix alors que personne ne parle.",
-    "exemple_litteraire": "Le cours interprète certaines apparitions de Camille comme des hallucinations.",
+    "definition_simple": "Fait de voir, d'entendre ou de ressentir quelque chose alors qu'aucun élément extérieur correspondant n'est présent.",
+    "exemple_courant": "Dans un récit, un personnage entend une voix alors qu'aucun son n'est émis.",
+    "exemple_litteraire": "Certaines perceptions de Laurent peuvent être interprétées comme des hallucinations dans le récit.",
     "categories": [
       "general-abstrait"
     ],
@@ -420,7 +421,7 @@
     "sens": "souffrance et période suivant une mort",
     "definition_simple": "Souffrance liée à la perte d'une personne et période durant laquelle on vit cette perte.",
     "exemple_courant": "La famille traverse une période de deuil.",
-    "exemple_litteraire": "Les amants se marient après la période de deuil.",
+    "exemple_litteraire": "La mort de Camille ouvre une période de deuil dans la famille Raquin.",
     "categories": [
       "emotions-sentiments"
     ],
@@ -436,7 +437,7 @@
     "mot": "dégradation",
     "nature": "nom féminin",
     "sens": "détérioration progressive",
-    "definition_simple": "Transformation progressive qui rend une situation ou un état moins bon.",
+    "definition_simple": "Détérioration progressive d'un état, d'une situation ou d'une relation.",
     "exemple_courant": "La dégradation des relations inquiète le groupe.",
     "exemple_litteraire": "Le roman montre la dégradation des relations entre les époux.",
     "categories": [
@@ -498,7 +499,7 @@
     "mot": "nœud",
     "nature": "nom masculin",
     "sens": "concentration des conflits de l'intrigue",
-    "definition_simple": "Moment ou ensemble de circonstances où les conflits essentiels de l'intrigue se nouent et rendent leur résolution difficile.",
+    "definition_simple": "Partie de l'intrigue où les conflits et les obstacles se développent et rendent leur résolution difficile.",
     "exemple_courant": "Le nœud d'une pièce oppose les intérêts des personnages.",
     "exemple_litteraire": "Le cours rapproche le meurtre et ses conséquences du nœud tragique.",
     "categories": [
