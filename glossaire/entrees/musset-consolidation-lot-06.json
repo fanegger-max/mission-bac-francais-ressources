@@ -18,7 +18,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "fatigué"
+    ]
   },
   {
     "id": "gouvernail-01",
@@ -144,7 +147,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "converser"
+    ]
   },
   {
     "id": "gage-01",
@@ -270,7 +276,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "sensibilité",
+      "sensible",
+      "insensibilité"
+    ],
+    "antonymes": [
+      "sensible"
+    ]
   },
   {
     "id": "voute-01",
@@ -306,7 +320,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "sensé"
+    ]
   },
   {
     "id": "songe-01",
@@ -324,7 +341,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "rêve"
+    ]
   },
   {
     "id": "vain-01",
@@ -345,7 +365,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "inutile"
+    ],
+    "antonymes": [
+      "efficace"
+    ]
   },
   {
     "id": "funeste-01",
@@ -363,7 +389,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "désastreux"
+    ]
   },
   {
     "id": "ici-bas-01",
@@ -417,7 +446,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "estimer",
+      "estimation"
+    ]
   },
   {
     "id": "joyau-01",
@@ -507,7 +540,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "projet",
+      "intention"
+    ],
+    "entrees_associees": [
+      "stratageme-01"
+    ],
+    "confusions": [
+      "Le dessein est le projet ; le stratagème est un moyen de le réaliser."
+    ]
   },
   {
     "id": "augure-01",
@@ -525,7 +568,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "présage"
+    ]
   },
   {
     "id": "ecu-01",
