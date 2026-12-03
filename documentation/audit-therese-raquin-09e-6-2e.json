@@ -1,0 +1,51 @@
+{
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "passion-01",
+        "recueilli-01",
+        "angoisse-01",
+        "posseder-01",
+        "assouvir-01",
+        "repulsion-01"
+      ],
+      "commit": "9c42fc7674408449e525273591b247774987bece"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "tourmenter-01",
+        "terreur-01",
+        "hallucination-01",
+        "atroce-01",
+        "morgue-01"
+      ],
+      "commit": "8321f395b0a1f4a45a8c5f9af539b1f28fa67b23"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "epoux-01",
+        "nuit-de-noces-01",
+        "horrifie-01",
+        "perception-incertaine-01"
+      ],
+      "commit": "918b94a9bd2f5d57f3fa87bf3e96b758d896ac13"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "renversement-01"
+      ],
+      "commit": "fa0f8c2cf11997790437b4359fefbe2325dcbf56"
+    }
+  ],
+  "count": 16,
+  "sources": [
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/13",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/17",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/21"
+  ],
+  "limites": "Contrôle ciblé des passages consultés. Autres exemples, définitions contextualisées et références secondaires à contrôler. Statuts et index inchangés."
+}
