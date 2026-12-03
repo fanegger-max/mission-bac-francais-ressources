@@ -1,0 +1,518 @@
+[
+  {
+    "id": "astronomie-01",
+    "mot": "astronomie",
+    "nature": "nom féminin",
+    "sens": "science des astres",
+    "definition_simple": "Science qui étudie les objets célestes et les phénomènes de l'Univers.",
+    "exemple_courant": "L'astronomie permet d'étudier les étoiles.",
+    "exemple_litteraire": "Fontenelle rend l'astronomie accessible à la Marquise.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "astronome-01",
+    "mot": "astronome",
+    "nature": "nom",
+    "sens": "spécialiste des astres",
+    "definition_simple": "Personne qui étudie scientifiquement les astres et les phénomènes célestes.",
+    "exemple_courant": "Un astronome observe une étoile.",
+    "exemple_litteraire": "Le cours évoque les observations de Cassini.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "astre-01",
+    "mot": "astre",
+    "nature": "nom masculin",
+    "sens": "objet céleste",
+    "definition_simple": "Objet naturel situé dans l'espace, comme une étoile, une planète ou un satellite.",
+    "exemple_courant": "La Lune est un astre.",
+    "exemple_litteraire": "Les Entretiens invitent à réfléchir à la diversité des astres.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "cosmologie-01",
+    "mot": "cosmologie",
+    "nature": "nom féminin",
+    "sens": "étude de l'Univers",
+    "definition_simple": "Étude de l'Univers dans son ensemble, de sa structure et de son évolution.",
+    "exemple_courant": "La cosmologie étudie l'évolution de l'Univers.",
+    "exemple_litteraire": "Les Entretiens présentent une cosmologie marquée par les théories de leur époque.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "heliocentrisme-01",
+    "mot": "héliocentrisme",
+    "nature": "nom masculin",
+    "sens": "modèle astronomique",
+    "definition_simple": "Modèle dans lequel les planètes, dont la Terre, tournent autour du Soleil.",
+    "exemple_courant": "L'héliocentrisme remet en cause l'immobilité de la Terre.",
+    "exemple_litteraire": "Le Premier Soir présente le système héliocentrique.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "geocentrisme-01",
+    "mot": "géocentrisme",
+    "nature": "nom masculin",
+    "sens": "modèle astronomique ancien",
+    "definition_simple": "Ancien modèle qui place la Terre immobile au centre du monde et fait tourner les astres autour d'elle.",
+    "exemple_courant": "Le géocentrisme a longtemps dominé l'astronomie européenne.",
+    "exemple_litteraire": "Le premier décentrement de la Marquise consiste à abandonner le géocentrisme.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "confusions": [
+      "Ne pas confondre avec l'héliocentrisme ; le géocentrisme est un modèle historique."
+    ]
+  },
+  {
+    "id": "systeme-solaire-01",
+    "mot": "système solaire",
+    "nature": "locution nominale",
+    "sens": "ensemble astronomique",
+    "definition_simple": "Ensemble formé par le Soleil et les objets qui gravitent autour de lui, dont les planètes.",
+    "exemple_courant": "La Terre appartient au système solaire.",
+    "exemple_litteraire": "Fontenelle invite à imaginer d'autres systèmes comparables au système solaire.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "univers-01",
+    "mot": "univers",
+    "nature": "nom masculin",
+    "sens": "ensemble cosmique",
+    "definition_simple": "Ensemble de l'espace et de tout ce qu'il contient.",
+    "exemple_courant": "Les galaxies font partie de l'Univers.",
+    "exemple_litteraire": "L'immensité de l'Univers trouble la Marquise.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "planete-01",
+    "mot": "planète",
+    "nature": "nom féminin",
+    "sens": "astre en orbite",
+    "definition_simple": "Astre qui tourne autour d'une étoile, comme la Terre autour du Soleil.",
+    "exemple_courant": "Mars est une planète.",
+    "exemple_litteraire": "Fontenelle envisage des habitants sur d'autres planètes.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "etoile-01",
+    "mot": "étoile",
+    "nature": "nom féminin",
+    "sens": "astre lumineux",
+    "definition_simple": "Astre qui produit sa propre lumière et son énergie, comme le Soleil.",
+    "exemple_courant": "Le Soleil est l'étoile la plus proche de la Terre.",
+    "exemple_litteraire": "Le Cinquième Soir présente les étoiles fixes comme autant de soleils.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "etoile-fixe-01",
+    "mot": "étoile fixe",
+    "nature": "locution nominale",
+    "sens": "terme astronomique historique",
+    "definition_simple": "Étoile dont la position paraît stable par rapport aux autres étoiles lorsqu'on observe le ciel, contrairement aux planètes qui semblent s'y déplacer.",
+    "exemple_courant": "Les astronomes anciens distinguaient les étoiles fixes des planètes.",
+    "exemple_litteraire": "La Marquise imagine un tourbillon autour de chaque étoile fixe.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "confusions": [
+      "Les étoiles ne sont pas réellement immobiles."
+    ]
+  },
+  {
+    "id": "satellite-naturel-01",
+    "mot": "satellite naturel",
+    "nature": "locution nominale",
+    "sens": "astre en orbite autour d'un autre",
+    "definition_simple": "Astre qui tourne autour d'un autre astre, généralement une planète.",
+    "exemple_courant": "La Lune est le satellite naturel de la Terre.",
+    "exemple_litteraire": "Cette notion aide à comprendre les mouvements de la Lune étudiés au Deuxième Soir.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "rotation-01",
+    "mot": "rotation",
+    "nature": "nom féminin",
+    "sens": "mouvement sur soi-même",
+    "definition_simple": "Mouvement d'un corps qui tourne autour de son propre axe.",
+    "exemple_courant": "La rotation de la Terre explique l'alternance du jour et de la nuit.",
+    "exemple_litteraire": "Le philosophe propose une expérience de pensée pour expliquer la rotation terrestre.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "revolution-01",
+    "mot": "révolution",
+    "nature": "nom féminin",
+    "sens": "mouvement orbital",
+    "definition_simple": "Mouvement d'un astre autour d'un autre, notamment d'une planète autour du Soleil.",
+    "exemple_courant": "La révolution de la Terre autour du Soleil dure environ un an.",
+    "exemple_litteraire": "La distinction entre rotation et révolution aide à comprendre le modèle héliocentrique.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "orbite-01",
+    "mot": "orbite",
+    "nature": "nom féminin",
+    "sens": "trajectoire astronomique",
+    "definition_simple": "Trajectoire suivie par un astre autour d'un autre sous l'effet de la gravitation.",
+    "exemple_courant": "La Lune suit une orbite autour de la Terre.",
+    "exemple_litteraire": "Cette notion éclaire le mouvement lunaire évoqué dans le cours.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "phase-de-la-lune-01",
+    "mot": "phase de la Lune",
+    "nature": "locution nominale",
+    "sens": "aspect apparent",
+    "definition_simple": "Aspect de la partie éclairée de la Lune visible depuis la Terre, qui varie au cours de son orbite.",
+    "exemple_courant": "La pleine lune est une phase de la Lune.",
+    "exemple_litteraire": "La Marquise comprend progressivement les phases de la Lune.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "eclipse-01",
+    "mot": "éclipse",
+    "nature": "nom féminin",
+    "sens": "phénomène astronomique",
+    "definition_simple": "Phénomène qui se produit lorsqu'un astre en masque un autre ou passe dans son ombre.",
+    "exemple_courant": "Lors d'une éclipse solaire, la Lune masque tout ou partie du Soleil.",
+    "exemple_litteraire": "La Marquise passe des phases de la Lune à la question des éclipses.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "atmosphere-01",
+    "mot": "atmosphère",
+    "nature": "nom féminin",
+    "sens": "enveloppe gazeuse",
+    "definition_simple": "Enveloppe de gaz qui entoure un astre.",
+    "exemple_courant": "L'atmosphère terrestre contient notamment de l'azote et de l'oxygène.",
+    "exemple_litteraire": "Le philosophe envisage l'absence d'atmosphère lunaire comme un obstacle à la vie.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "exhalaison-01",
+    "mot": "exhalaison",
+    "nature": "nom féminin",
+    "sens": "vapeur dans le contexte ancien",
+    "definition_simple": "Vapeur ou émanation qui se dégage d'un corps ou du sol ; dans le cours, le terme est lié à la question de l'atmosphère lunaire.",
+    "exemple_courant": "Dans un texte ancien, les exhalaisons du sol désignent des vapeurs qui s'en dégagent.",
+    "exemple_litteraire": "Le cours rapproche les exhalaisons de la question de l'atmosphère de la Lune.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "tourbillon-01",
+    "mot": "tourbillon",
+    "nature": "nom masculin",
+    "sens": "théorie cartésienne",
+    "definition_simple": "Dans la théorie ancienne de Descartes, mouvement circulaire de matière censé entraîner les astres autour d'un centre.",
+    "exemple_courant": "Un tourbillon d'eau peut aider à imaginer un mouvement circulaire de matière, sans prouver la théorie.",
+    "exemple_litteraire": "Fontenelle reprend la théorie cartésienne des tourbillons.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "confusions": [
+      "La théorie cartésienne des tourbillons est un modèle historique abandonné, et non une explication astronomique actuelle."
+    ]
+  },
+  {
+    "id": "mecanisme-01",
+    "mot": "mécanisme",
+    "nature": "nom masculin",
+    "sens": "explication philosophique de la nature",
+    "definition_simple": "Conception selon laquelle les phénomènes naturels s'expliquent par la matière et ses mouvements, plutôt que par des qualités mystérieuses.",
+    "exemple_courant": "Un modèle mécanique cherche à expliquer un phénomène par des mouvements et des interactions.",
+    "exemple_litteraire": "L'image de l'opéra illustre le mécanisme cartésien.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "confusions": [
+      "Ne pas confondre le mécanisme cartésien avec l'ensemble des explications physiques actuelles."
+    ]
+  },
+  {
+    "id": "cartesien-01",
+    "mot": "cartésien",
+    "nature": "adjectif",
+    "sens": "relatif à Descartes",
+    "definition_simple": "Qui se rapporte à la pensée ou aux théories du philosophe René Descartes.",
+    "exemple_courant": "Le doute méthodique appartient à la pensée cartésienne.",
+    "exemple_litteraire": "La théorie cartésienne des tourbillons structure la représentation de l'Univers.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "pluralite-01",
+    "mot": "pluralité",
+    "nature": "nom féminin",
+    "sens": "existence de plusieurs éléments",
+    "definition_simple": "Fait qu'il existe plusieurs éléments et non un seul.",
+    "exemple_courant": "La pluralité des opinions enrichit le débat.",
+    "exemple_litteraire": "La pluralité des mondes remet en question l'unicité du monde habité.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "extraterrestre-01",
+    "mot": "extraterrestre",
+    "nature": "adjectif",
+    "sens": "extérieur à la Terre",
+    "definition_simple": "Qui se trouve ou provient de l'extérieur de la Terre.",
+    "exemple_courant": "Une roche extraterrestre peut provenir d'un astéroïde.",
+    "exemple_litteraire": "Les sociétés extraterrestres imaginées par Fontenelle restent hypothétiques.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "lunette-d-approche-01",
+    "mot": "lunette d'approche",
+    "nature": "locution nominale",
+    "sens": "instrument optique",
+    "definition_simple": "Instrument optique ancien qui permet de mieux voir des objets éloignés.",
+    "exemple_courant": "Une lunette d'approche permet d'observer un objet distant.",
+    "exemple_litteraire": "Le philosophe évoque les savants qui observent la Lune avec des lunettes d'approche.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "observatoire-01",
+    "mot": "observatoire",
+    "nature": "nom masculin",
+    "sens": "lieu de recherche",
+    "definition_simple": "Lieu équipé pour observer et étudier des phénomènes, notamment astronomiques.",
+    "exemple_courant": "Un observatoire astronomique abrite des instruments d'observation.",
+    "exemple_litteraire": "Le cours mentionne l'Observatoire de Paris et les travaux de Cassini.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "infini-01",
+    "mot": "infini",
+    "nature": "adjectif",
+    "sens": "absence de limite",
+    "definition_simple": "Qui n'a pas de limite ou de fin.",
+    "exemple_courant": "La suite des nombres entiers est infinie.",
+    "exemple_litteraire": "La représentation d'un Univers infini suscite des réactions opposées chez les interlocuteurs.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "immensite-01",
+    "mot": "immensité",
+    "nature": "nom féminin",
+    "sens": "très grande étendue",
+    "definition_simple": "Caractère de ce qui possède une étendue extrêmement grande.",
+    "exemple_courant": "L'immensité de l'océan impressionne.",
+    "exemple_litteraire": "L'immensité de l'Univers effraie la Marquise.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
