@@ -1,0 +1,146 @@
+{
+  "preuves": [
+    {
+      "id": "issue-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/32",
+      "lignes_extraction": "159–162",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXXII : Les époux ne voient plus d'issue à leur existence commune."
+    },
+    {
+      "id": "desequilibre-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/22",
+      "lignes_extraction": "126–131",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXII : Selon la conception historique des tempéraments adoptée par Zola, la prédominance des nerfs provoque un déséquilibre chez Laurent."
+    },
+    {
+      "id": "paralyse-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/26",
+      "lignes_extraction": "121–123",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXVI : Mme Raquin, paralysée, ne peut plus parler ni bouger ses membres ; ses regards restent expressifs."
+    },
+    {
+      "id": "assouvir-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/31",
+      "lignes_extraction": "137–140,182",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXXI : Laurent tente d'assouvir ses envies pour échapper à ses angoisses, mais n'en retire qu'une profonde tristesse."
+    },
+    {
+      "id": "regret-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/22",
+      "lignes_extraction": "132,138",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXII : Laurent n'éprouve aucun regret d'avoir tué Camille, contrairement à Thérèse qui éprouve des regrets inavoués."
+    },
+    {
+      "id": "culpabilite-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/28",
+      "lignes_extraction": "139–144,163–178",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXVIII : Les époux se renvoient la responsabilité du meurtre ; leur culpabilité au sens de responsabilité ne prouve pas qu'ils éprouvent tous deux des remords."
+    },
+    {
+      "id": "repentir-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/22",
+      "lignes_extraction": "132–138",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXII : Le narrateur distingue les souffrances physiques de Laurent de tout repentir moral."
+    },
+    {
+      "id": "ronger-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/28",
+      "lignes_extraction": "122–124,144–178",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXVIII : Le souvenir du crime ronge les époux et alimente leurs disputes."
+    },
+    {
+      "id": "degradation-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/28",
+      "lignes_extraction": "122–124",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXVIII : La transformation de l'amour en peur puis en haine illustre la dégradation de leur relation."
+    },
+    {
+      "id": "ironie-du-sort-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/32",
+      "lignes_extraction": "124–125,159–164",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXXII : Par une ironie du sort, le crime qui devait réunir les amants finit par les conduire à leur perte."
+    },
+    {
+      "id": "tordu-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/32",
+      "lignes_extraction": "164",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXXII : Dans le dernier paragraphe, les corps des époux sont décrits comme tordus, ce qui souligne la violence du dénouement."
+    },
+    {
+      "id": "exacerber-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/28",
+      "lignes_extraction": "178–183",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXVIII : Les accusations répétées de Thérèse exacerbent la colère de Laurent."
+    },
+    {
+      "id": "engrenage-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/32",
+      "lignes_extraction": "125–126",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XXXII : Mme Raquin compte sur les conséquences du crime pour entraîner les coupables à leur perte : cet enchaînement illustre un engrenage destructeur."
+    }
+  ],
+  "changes": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "issue-01"
+      ],
+      "commit": "30d84a03559f8bd24181c86a97571e476ad59baf"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "desequilibre-01"
+      ],
+      "commit": "7858c4875bb11ccca59dff0aff051aad7612d0f5"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "paralyse-01"
+      ],
+      "commit": "62f9cab843e5a89c03a9adcd3db12e2dd91ed463"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "assouvir-01"
+      ],
+      "commit": "052ad8b39aceb5986daf3e042cc99c8cf91f91ac"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "regret-01",
+        "culpabilite-01",
+        "repentir-01",
+        "ronger-01",
+        "degradation-01"
+      ],
+      "commit": "62f2068ba50810894237ab7312352f8ea50001b1"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "ids": [
+        "ironie-du-sort-01"
+      ],
+      "commit": "306016af71355b4eb1fb548ddc923ed2be9a1fe7"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "tordu-01"
+      ],
+      "commit": "d507691bbbd22154e03661b7b3a3ddcb3461d8ce"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "exacerber-01",
+        "engrenage-01"
+      ],
+      "commit": "fed0ad720d5e55885b670cd3a72ce554f1798118"
+    }
+  ],
+  "limites": "Passages des cinq chapitres consultés directement. Relecture ciblée des définitions et exemples littéraires; pas de recertification des lots précédents, ni de test navigateur. Index inchangé."
+}
