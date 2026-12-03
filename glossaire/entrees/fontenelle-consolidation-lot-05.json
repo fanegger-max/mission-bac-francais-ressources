@@ -1,0 +1,602 @@
+[
+  {
+    "id": "instruire-01",
+    "mot": "instruire",
+    "nature": "verbe",
+    "sens": "Transmettre des connaissances à quelqu'un.",
+    "definition_simple": "Transmettre des connaissances à quelqu'un.",
+    "exemple_courant": "Ce documentaire instruit le public.",
+    "exemple_litteraire": "Fontenelle cherche à instruire ses lecteurs.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "divertir-01",
+    "mot": "divertir",
+    "nature": "verbe",
+    "sens": "Procurer du plaisir en occupant agréablement l'esprit.",
+    "definition_simple": "Procurer du plaisir en occupant agréablement l'esprit.",
+    "exemple_courant": "Cette comédie divertit les spectateurs.",
+    "exemple_litteraire": "Fontenelle souhaite instruire et divertir tout ensemble.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "emouvoir-01",
+    "mot": "émouvoir",
+    "nature": "verbe",
+    "sens": "Faire naître une émotion chez quelqu'un.",
+    "definition_simple": "Faire naître une émotion chez quelqu'un.",
+    "exemple_courant": "Ce témoignage émeut le public.",
+    "exemple_litteraire": "Le cours distingue émouvoir, instruire et divertir.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "pedagogique-01",
+    "mot": "pédagogique",
+    "nature": "adjectif",
+    "sens": "Qui concerne l'enseignement ou facilite l'apprentissage.",
+    "definition_simple": "Qui concerne l'enseignement ou facilite l'apprentissage.",
+    "exemple_courant": "Cette explication est pédagogique.",
+    "exemple_litteraire": "Le dialogue remplit une fonction pédagogique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "didactique-01"
+    ],
+    "confusions": [
+      "Les deux termes sont proches ; didactique insiste sur la transmission de connaissances, pédagogique sur les moyens de faciliter l'apprentissage."
+    ]
+  },
+  {
+    "id": "transmission-01",
+    "mot": "transmission",
+    "nature": "nom féminin",
+    "sens": "Action de communiquer un savoir, une information ou une pratique à autrui.",
+    "definition_simple": "Action de communiquer un savoir, une information ou une pratique à autrui.",
+    "exemple_courant": "La transmission des connaissances se fait aussi à l'oral.",
+    "exemple_litteraire": "La forme dialoguée favorise la transmission du savoir.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "accessible-01",
+    "mot": "accessible",
+    "nature": "adjectif",
+    "sens": "Que l'on peut atteindre ou, pour un savoir, comprendre sans difficulté excessive.",
+    "definition_simple": "Que l'on peut atteindre ou, pour un savoir, comprendre sans difficulté excessive.",
+    "exemple_courant": "Ce manuel est accessible aux débutants.",
+    "exemple_litteraire": "Fontenelle rend les connaissances accessibles aux mondains.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "dialogue-01",
+    "mot": "dialogue",
+    "nature": "nom masculin",
+    "sens": "Échange de paroles entre plusieurs personnes ; en littérature, forme qui représente cet échange.",
+    "definition_simple": "Échange de paroles entre plusieurs personnes ; en littérature, forme qui représente cet échange.",
+    "exemple_courant": "Le dialogue permet aux élèves de confronter leurs idées.",
+    "exemple_litteraire": "Le dialogue entre la Marquise et le philosophe fait progresser la réflexion.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "essai-01",
+    "mot": "essai",
+    "nature": "nom masculin",
+    "sens": "Œuvre en prose dans laquelle un auteur développe une réflexion personnelle sur un sujet.",
+    "definition_simple": "Œuvre en prose dans laquelle un auteur développe une réflexion personnelle sur un sujet.",
+    "exemple_courant": "Elle lit un essai sur l'éducation.",
+    "exemple_litteraire": "Le cours oppose la conversation des Entretiens à un essai théorique d'astronomie.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "theorique-01",
+    "mot": "théorique",
+    "nature": "adjectif",
+    "sens": "Qui concerne les principes et les explications d'un domaine plutôt que leur application pratique.",
+    "definition_simple": "Qui concerne les principes et les explications d'un domaine plutôt que leur application pratique.",
+    "exemple_courant": "La formation comporte une partie théorique.",
+    "exemple_litteraire": "Le dialogue évite l'aridité d'un exposé théorique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "rigueur-01",
+    "mot": "rigueur",
+    "nature": "nom féminin",
+    "sens": "Qualité d'une démarche précise, méthodique et attentive à la validité de ses affirmations.",
+    "definition_simple": "Qualité d'une démarche précise, méthodique et attentive à la validité de ses affirmations.",
+    "exemple_courant": "La rigueur exige de vérifier les calculs.",
+    "exemple_litteraire": "Le dialogue associe conversation galante et rigueur scientifique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "progressif-01",
+    "mot": "progressif",
+    "nature": "adjectif",
+    "sens": "Qui se développe par étapes successives.",
+    "definition_simple": "Qui se développe par étapes successives.",
+    "exemple_courant": "L'apprentissage est progressif.",
+    "exemple_litteraire": "Les entretiens suivent un cheminement de pensée progressif.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "successif-01",
+    "mot": "successif",
+    "nature": "adjectif",
+    "sens": "Qui vient après un autre dans une suite.",
+    "definition_simple": "Qui vient après un autre dans une suite.",
+    "exemple_courant": "Les étapes successives du trajet sont indiquées.",
+    "exemple_litteraire": "Les décentrements successifs élargissent la vision du monde de la Marquise.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "elargissement-01",
+    "mot": "élargissement",
+    "nature": "nom masculin",
+    "sens": "Action d'étendre le domaine, la portée ou les limites de quelque chose.",
+    "definition_simple": "Action d'étendre le domaine, la portée ou les limites de quelque chose.",
+    "exemple_courant": "Cet échange favorise l'élargissement de ses connaissances.",
+    "exemple_litteraire": "La construction de l'œuvre repose sur un élargissement successif du monde envisagé.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "contre-argument-01",
+    "mot": "contre-argument",
+    "nature": "nom masculin",
+    "sens": "Argument présenté pour contester ou limiter la portée d'un autre argument.",
+    "definition_simple": "Argument présenté pour contester ou limiter la portée d'un autre argument.",
+    "exemple_courant": "Elle propose un contre-argument à son adversaire.",
+    "exemple_litteraire": "Le cours envisage le Sixième Soir comme une limite possible à la progression des cinq premiers.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "objection-01"
+    ],
+    "confusions": [
+      "Une objection soulève une difficulté ; un contre-argument oppose une raison à un argument."
+    ]
+  },
+  {
+    "id": "appropriation-01",
+    "mot": "appropriation",
+    "nature": "nom féminin",
+    "sens": "Processus par lequel une personne fait sien un savoir ou une méthode et devient capable de l'utiliser.",
+    "definition_simple": "Processus par lequel une personne fait sien un savoir ou une méthode et devient capable de l'utiliser.",
+    "exemple_courant": "L'appropriation d'une règle suppose de savoir l'appliquer.",
+    "exemple_litteraire": "La Marquise manifeste son appropriation du savoir en raisonnant seule.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "autonomie-01",
+    "mot": "autonomie",
+    "nature": "nom féminin",
+    "sens": "Capacité d'agir ou de réfléchir par soi-même sans dépendre constamment d'une aide.",
+    "definition_simple": "Capacité d'agir ou de réfléchir par soi-même sans dépendre constamment d'une aide.",
+    "exemple_courant": "L'élève gagne en autonomie.",
+    "exemple_litteraire": "La progression de la Marquise témoigne de son autonomie intellectuelle.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "emancipation-01"
+    ],
+    "confusions": [
+      "L'autonomie est une capacité à agir seul ; l'émancipation est un processus d'affranchissement."
+    ]
+  },
+  {
+    "id": "relancer-01",
+    "mot": "relancer",
+    "nature": "verbe",
+    "sens": "Donner un nouvel élan à une activité ou à un échange.",
+    "definition_simple": "Donner un nouvel élan à une activité ou à un échange.",
+    "exemple_courant": "Une question relance la discussion.",
+    "exemple_litteraire": "Les questions de la Marquise relancent la conversation.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "eveiller-01",
+    "mot": "éveiller",
+    "nature": "verbe",
+    "sens": "Faire naître ou stimuler un sentiment, un intérêt ou une disposition.",
+    "definition_simple": "Faire naître ou stimuler un sentiment, un intérêt ou une disposition.",
+    "exemple_courant": "Cette visite éveille sa curiosité.",
+    "exemple_litteraire": "Le philosophe éveille la curiosité de la Marquise.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "reference-01",
+    "mot": "référence",
+    "nature": "nom féminin",
+    "sens": "Mention d'une œuvre, d'un auteur ou d'un élément culturel auquel on renvoie.",
+    "definition_simple": "Mention d'une œuvre, d'un auteur ou d'un élément culturel auquel on renvoie.",
+    "exemple_courant": "Son exposé contient une référence à un roman.",
+    "exemple_litteraire": "Les références littéraires facilitent les explications du philosophe.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "familier-01",
+    "mot": "familier",
+    "nature": "adjectif",
+    "sens": "Que l'on connaît bien parce qu'on y est habitué.",
+    "definition_simple": "Que l'on connaît bien parce qu'on y est habitué.",
+    "exemple_courant": "Ce paysage lui est familier.",
+    "exemple_litteraire": "Fontenelle utilise des images familières à la Marquise.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "argumentation-01",
+    "mot": "argumentation",
+    "nature": "nom féminin",
+    "sens": "Ensemble organisé de raisons avancées pour défendre ou discuter une idée.",
+    "definition_simple": "Ensemble organisé de raisons avancées pour défendre ou discuter une idée.",
+    "exemple_courant": "Son argumentation s'appuie sur des exemples.",
+    "exemple_litteraire": "L'argumentation de Fontenelle associe raisonnement et images.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "argument-01"
+    ],
+    "confusions": [
+      "Un argument est une raison avancée ; l'argumentation organise les arguments."
+    ]
+  },
+  {
+    "id": "these-01",
+    "mot": "thèse",
+    "nature": "nom féminin",
+    "sens": "Idée ou position que l'on défend au moyen d'arguments.",
+    "definition_simple": "Idée ou position que l'on défend au moyen d'arguments.",
+    "exemple_courant": "Sa thèse est que la lecture développe l'esprit critique.",
+    "exemple_litteraire": "Le lecteur doit distinguer les thèses défendues des hypothèses explorées.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "hypothese-01"
+    ],
+    "confusions": [
+      "Une thèse est une position défendue ; une hypothèse est une proposition provisoire à examiner."
+    ]
+  },
+  {
+    "id": "convaincre-01",
+    "mot": "convaincre",
+    "nature": "verbe",
+    "sens": "Amener quelqu'un à accepter une idée en lui présentant des raisons qu'il juge solides.",
+    "definition_simple": "Amener quelqu'un à accepter une idée en lui présentant des raisons qu'il juge solides.",
+    "exemple_courant": "Elle convainc son interlocuteur par des arguments précis.",
+    "exemple_litteraire": "Le philosophe cherche à convaincre par le raisonnement.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "persuader-01"
+    ],
+    "confusions": [
+      "La distinction scolaire oppose souvent raisons et sentiments, mais les deux démarches peuvent se combiner."
+    ]
+  },
+  {
+    "id": "persuader-01",
+    "mot": "persuader",
+    "nature": "verbe",
+    "sens": "Amener quelqu'un à adhérer à une idée en agissant notamment sur ses sentiments, ses valeurs ou ses désirs.",
+    "definition_simple": "Amener quelqu'un à adhérer à une idée en agissant notamment sur ses sentiments, ses valeurs ou ses désirs.",
+    "exemple_courant": "Il la persuade en lui parlant de ce qui lui tient à cœur.",
+    "exemple_litteraire": "Les agréments du dialogue peuvent contribuer à persuader le lecteur.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "convaincre-01"
+    ],
+    "confusions": [
+      "La distinction scolaire oppose souvent raisons et sentiments, mais les deux démarches peuvent se combiner."
+    ]
+  },
+  {
+    "id": "refuter-01",
+    "mot": "réfuter",
+    "nature": "verbe",
+    "sens": "Contester une affirmation en montrant, par des arguments, qu'elle est fausse ou insuffisamment fondée.",
+    "definition_simple": "Contester une affirmation en montrant, par des arguments, qu'elle est fausse ou insuffisamment fondée.",
+    "exemple_courant": "Elle réfute cette affirmation à l'aide de données vérifiées.",
+    "exemple_litteraire": "Le philosophe remet en cause les explications anciennes des mouvements naturels.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "objection-01",
+    "mot": "objection",
+    "nature": "nom féminin",
+    "sens": "Difficulté ou raison opposée à une affirmation ou à une proposition.",
+    "definition_simple": "Difficulté ou raison opposée à une affirmation ou à une proposition.",
+    "exemple_courant": "Il soulève une objection à ce projet.",
+    "exemple_litteraire": "Les questions de la Marquise peuvent prendre la forme d'objections.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "contre-argument-01"
+    ],
+    "confusions": [
+      "Une objection soulève une difficulté ; un contre-argument oppose une raison à un argument."
+    ]
+  },
+  {
+    "id": "illustrer-01",
+    "mot": "illustrer",
+    "nature": "verbe",
+    "sens": "Rendre une idée plus claire ou concrète à l'aide d'un exemple ou d'une image.",
+    "definition_simple": "Rendre une idée plus claire ou concrète à l'aide d'un exemple ou d'une image.",
+    "exemple_courant": "Elle illustre sa définition par un exemple.",
+    "exemple_litteraire": "L'image de l'opéra illustre une conception mécanique de la nature.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "etayer-01"
+    ],
+    "confusions": [
+      "Illustrer rend une idée concrète ; étayer renforce sa justification."
+    ]
+  },
+  {
+    "id": "etayer-01",
+    "mot": "étayer",
+    "nature": "verbe",
+    "sens": "Renforcer une affirmation ou un raisonnement à l'aide d'arguments, de faits ou d'exemples.",
+    "definition_simple": "Renforcer une affirmation ou un raisonnement à l'aide d'arguments, de faits ou d'exemples.",
+    "exemple_courant": "Il étaye son avis par des documents.",
+    "exemple_litteraire": "Les observations scientifiques peuvent étayer une hypothèse.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "illustrer-01"
+    ],
+    "confusions": [
+      "Illustrer rend une idée concrète ; étayer renforce sa justification."
+    ]
+  },
+  {
+    "id": "litterature-d-idees-01",
+    "mot": "littérature d'idées",
+    "nature": "locution nominale",
+    "sens": "Ensemble d'œuvres littéraires qui développent, interrogent ou discutent des idées.",
+    "definition_simple": "Ensemble d'œuvres littéraires qui développent, interrogent ou discutent des idées.",
+    "exemple_courant": "Un essai philosophique relève de la littérature d'idées.",
+    "exemple_litteraire": "Les Entretiens associent réflexion scientifique et écriture littéraire.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "esprit-critique-01",
+    "mot": "esprit critique",
+    "nature": "locution nominale",
+    "sens": "Capacité à examiner les affirmations et leurs justifications avant de les accepter.",
+    "definition_simple": "Capacité à examiner les affirmations et leurs justifications avant de les accepter.",
+    "exemple_courant": "Elle exerce son esprit critique en vérifiant une information.",
+    "exemple_litteraire": "La remise en question des conjectures favorise l'esprit critique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
