@@ -1,0 +1,95 @@
+{
+  "count": 34,
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "preoccupation-01",
+        "financier-01",
+        "orphelin-01",
+        "protecteur-01",
+        "denue-de-01",
+        "relief-01",
+        "adequation-01",
+        "monotonie-01"
+      ],
+      "commit": "f0bcf7ea1a54bdd31c78bb917cf5173dabc83ed0"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "milieu-social-01"
+      ],
+      "commit": "717d844736aca02831422c3ca2f5c8c21673b1d3"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "malingre-01",
+        "souffreteux-01",
+        "chetif-01",
+        "languissant-01",
+        "fade-01",
+        "assoupi-01",
+        "animalisation-01",
+        "reprimer-01"
+      ],
+      "commit": "38048e1414065c56a7bd068908e5a940a3b58dc1"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "caprice-01"
+      ],
+      "commit": "fa9d949e4d097ebb36f4466acac254d71c130892"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "ids": [
+        "sous-la-coupe-de-01",
+        "emprise-01",
+        "domination-01",
+        "assujettir-01",
+        "enfermement-01",
+        "replie-sur-soi-01",
+        "centre-sur-soi-01",
+        "egocentrique-01",
+        "aveugle-a-01",
+        "surprotection-01",
+        "gate-01",
+        "ascension-sociale-01",
+        "sauvage-01"
+      ],
+      "commit": "c689ab4eb1cd4644fb5a936f17df178456040740"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "tache-de-rousseur-01",
+        "souplesse-01"
+      ],
+      "commit": "7a1176cd8224f8099cc78d881435c9a57c4340bf"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "ambition-01"
+      ],
+      "commit": "aca4f9922a9c00cf9dcc47f6317164da037a1ebc"
+    }
+  ],
+  "precisions": [
+    "souffreteux-01",
+    "adequation-01",
+    "ascension-sociale-01",
+    "sauvage-01",
+    "aveugle-a-01",
+    "denue-de-01"
+  ],
+  "sources": [
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/1",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/2",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/3"
+  ],
+  "limites": "Contrôle direct des chapitres I à III uniquement. Les chapitres V, VII, IX sont reportés au sous-lot suivant. Les références secondaires éventuelles non contrôlées restent à examiner. Statuts et index inchangés."
+}
