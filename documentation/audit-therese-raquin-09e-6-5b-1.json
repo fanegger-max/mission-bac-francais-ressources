@@ -1,0 +1,34 @@
+{
+  "counts": [
+    30,
+    26,
+    26,
+    24,
+    27,
+    24,
+    22,
+    14
+  ],
+  "total": 193,
+  "unique_ids": 193,
+  "collisions": [],
+  "errors": [],
+  "statuses": {
+    "valide": 193
+  },
+  "internal": 90,
+  "external": 55,
+  "missing": [],
+  "self": [],
+  "shared_headwords": [
+    [
+      "naturaliste",
+      [
+        "naturaliste-01",
+        "naturaliste-02"
+      ]
+    ]
+  ],
+  "cross_headwords": [],
+  "limites": "Contrôle JavaScript des contraintes du schéma actuel; cibles externes vérifiées dans index uniquement; aucune certification documentaire ni test navigateur. Index inchangé."
+}
