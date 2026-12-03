@@ -19,6 +19,20 @@
     "entrees_associees": [
       "chetif-01",
       "souffreteux-01"
+    ],
+    "synonymes": [
+      "chétif",
+      "frêle"
+    ],
+    "antonymes": [
+      "robuste",
+      "vigoureux"
+    ],
+    "constructions": [
+      "une silhouette malingre"
+    ],
+    "confusions": [
+      "Malingre suggère une faiblesse physique durable ; malade indique un état de santé."
     ]
   },
   {
@@ -37,7 +51,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "souffrir",
+      "souffrance"
+    ],
+    "synonymes": [
+      "maladif",
+      "fragile"
+    ],
+    "antonymes": [
+      "bien portant"
+    ],
+    "constructions": [
+      "un enfant souffreteux"
+    ],
+    "confusions": [
+      "Souffreteux suggère une santé fragile, sans nécessairement désigner une maladie précise."
+    ]
   },
   {
     "id": "chetif-01",
@@ -55,7 +86,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "frêle",
+      "malingre"
+    ],
+    "antonymes": [
+      "vigoureux",
+      "robuste"
+    ],
+    "constructions": [
+      "un corps chétif",
+      "une constitution chétive"
+    ],
+    "confusions": [
+      "Chétif insiste sur le manque de force ou de développement ; petit ne signifie pas nécessairement chétif."
+    ]
   },
   {
     "id": "languissant-01",
@@ -73,7 +119,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "languir",
+      "langueur"
+    ],
+    "synonymes": [
+      "affaibli",
+      "sans vigueur"
+    ],
+    "antonymes": [
+      "vigoureux"
+    ],
+    "constructions": [
+      "un regard languissant",
+      "un corps languissant"
+    ],
+    "confusions": [
+      "Languissant peut suggérer une faiblesse physique ou une attitude mélancolique selon le contexte."
+    ]
   },
   {
     "id": "fade-01",
@@ -91,7 +155,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "fadeur"
+    ],
+    "synonymes": [
+      "terne",
+      "sans éclat"
+    ],
+    "antonymes": [
+      "vif",
+      "éclatant"
+    ],
+    "constructions": [
+      "un visage fade",
+      "un personnage fade"
+    ],
+    "confusions": [
+      "Fade qualifie une impression de manque d'intensité ; ce mot n'est pas toujours synonyme de laid."
+    ]
   },
   {
     "id": "allure-01",
@@ -109,7 +191,18 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "apparence",
+      "silhouette"
+    ],
+    "constructions": [
+      "avoir une allure maladive",
+      "l'allure d'un personnage"
+    ],
+    "confusions": [
+      "Allure peut signifier apparence générale ou rythme du déplacement."
+    ]
   },
   {
     "id": "sanguin-01",
@@ -133,7 +226,16 @@
       "lymphatique-01",
       "nerveux-01"
     ],
-    "definition_approfondie": "Cette classification historique ne constitue pas une classification médicale ou psychologique validée aujourd'hui."
+    "definition_approfondie": "Cette classification historique ne constitue pas une classification médicale ou psychologique validée aujourd'hui.",
+    "famille": [
+      "sang"
+    ],
+    "constructions": [
+      "un tempérament sanguin"
+    ],
+    "confusions": [
+      "Dans les classifications anciennes, sanguin renvoie à une théorie des humeurs aujourd'hui dépassée ; dans l'usage courant, le mot peut évoquer un caractère vif."
+    ]
   },
   {
     "id": "lymphatique-01",
@@ -157,7 +259,24 @@
       "sanguin-01",
       "nerveux-01"
     ],
-    "definition_approfondie": "Cette classification historique ne constitue pas une classification médicale ou psychologique validée aujourd'hui."
+    "definition_approfondie": "Cette classification historique ne constitue pas une classification médicale ou psychologique validée aujourd'hui.",
+    "famille": [
+      "lymphe"
+    ],
+    "synonymes": [
+      "apathique",
+      "lent"
+    ],
+    "antonymes": [
+      "vif",
+      "énergique"
+    ],
+    "constructions": [
+      "un tempérament lymphatique"
+    ],
+    "confusions": [
+      "Lymphatique est associé à une théorie ancienne des tempéraments ; ce vocabulaire ne doit pas servir de diagnostic médical actuel."
+    ]
   },
   {
     "id": "nerveux-01",
@@ -181,7 +300,24 @@
       "sanguin-01",
       "lymphatique-01"
     ],
-    "definition_approfondie": "Cette classification historique ne constitue pas une classification médicale ou psychologique validée aujourd'hui."
+    "definition_approfondie": "Cette classification historique ne constitue pas une classification médicale ou psychologique validée aujourd'hui.",
+    "famille": [
+      "nerf",
+      "nervosité"
+    ],
+    "synonymes": [
+      "agité",
+      "excitable"
+    ],
+    "antonymes": [
+      "calme"
+    ],
+    "constructions": [
+      "un tempérament nerveux"
+    ],
+    "confusions": [
+      "Le tempérament nerveux est un type ancien dans le discours de Zola, à ne pas confondre avec un diagnostic clinique moderne."
+    ]
   },
   {
     "id": "physiologique-01",
@@ -207,6 +343,16 @@
     "famille": [
       "physiologie",
       "physiologiste"
+    ],
+    "synonymes": [
+      "relatif au fonctionnement du corps"
+    ],
+    "constructions": [
+      "un phénomène physiologique",
+      "une réaction physiologique"
+    ],
+    "confusions": [
+      "Physiologique concerne les fonctions du corps ; psychologique concerne la vie mentale."
     ]
   },
   {
@@ -225,7 +371,18 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "physiologique",
+      "physiologiste"
+    ],
+    "constructions": [
+      "la physiologie humaine",
+      "une explication physiologique"
+    ],
+    "confusions": [
+      "L'anatomie étudie surtout la structure du corps ; la physiologie s'intéresse à son fonctionnement."
+    ]
   },
   {
     "id": "corporel-01",
@@ -243,7 +400,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "corps",
+      "corporellement"
+    ],
+    "synonymes": [
+      "physique"
+    ],
+    "antonymes": [
+      "immatériel"
+    ],
+    "constructions": [
+      "une réaction corporelle",
+      "le langage corporel"
+    ],
+    "confusions": [
+      "Corporel est relatif au corps ; matériel qualifie plus largement ce qui appartient au monde physique."
+    ]
   },
   {
     "id": "cerebral-01",
@@ -261,7 +435,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "cerveau"
+    ],
+    "constructions": [
+      "une activité cérébrale"
+    ],
+    "confusions": [
+      "Cérébral renvoie au cerveau au sens propre ; au sens figuré, il peut qualifier un comportement très intellectuel."
+    ]
   },
   {
     "id": "detraquement-01",
@@ -282,6 +465,24 @@
     "statut": "a-verifier",
     "entrees_associees": [
       "desequilibre-01"
+    ],
+    "famille": [
+      "détraquer",
+      "détraqué"
+    ],
+    "synonymes": [
+      "dérèglement",
+      "désordre"
+    ],
+    "antonymes": [
+      "bon fonctionnement"
+    ],
+    "constructions": [
+      "le détraquement des nerfs",
+      "un mécanisme qui se détraque"
+    ],
+    "confusions": [
+      "Détraquement est un mot de dérèglement, souvent employé de manière imagée, pas un diagnostic médical précis."
     ]
   },
   {
@@ -303,6 +504,19 @@
     "statut": "a-verifier",
     "entrees_associees": [
       "charnel-01"
+    ],
+    "famille": [
+      "charnel"
+    ],
+    "synonymes": [
+      "corps vivant"
+    ],
+    "constructions": [
+      "la chair et le sang",
+      "les désirs de la chair"
+    ],
+    "confusions": [
+      "Chair peut désigner les tissus du corps ; au sens figuré, elle peut évoquer les désirs physiques."
     ]
   },
   {
@@ -321,7 +535,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "assoupir",
+      "assoupissement"
+    ],
+    "synonymes": [
+      "endormi",
+      "engourdi"
+    ],
+    "antonymes": [
+      "éveillé"
+    ],
+    "constructions": [
+      "un désir assoupi",
+      "être à demi assoupi"
+    ],
+    "confusions": [
+      "Assoupi peut décrire une personne proche du sommeil ou une force momentanément peu active."
+    ]
   },
   {
     "id": "felin-01",
@@ -339,7 +571,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "semblable à un chat"
+    ],
+    "constructions": [
+      "une démarche féline",
+      "une souplesse féline"
+    ],
+    "confusions": [
+      "Félin décrit une ressemblance avec un félin ; ce n'est pas nécessairement un jugement négatif."
+    ]
   },
   {
     "id": "animalisation-01",
@@ -362,6 +604,17 @@
       "felin-01",
       "deshumanisation-01",
       "comparaison-01"
+    ],
+    "famille": [
+      "animal",
+      "animaliser"
+    ],
+    "constructions": [
+      "animaliser un personnage",
+      "un procédé d'animalisation"
+    ],
+    "confusions": [
+      "Animalisation associe un humain à l'animal ; déshumanisation insiste sur la perte des qualités humaines."
     ]
   },
   {
@@ -380,7 +633,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "brutal",
+      "brutalité"
+    ],
+    "synonymes": [
+      "être violent",
+      "personne brutale"
+    ],
+    "antonymes": [
+      "personne douce"
+    ],
+    "constructions": [
+      "agir comme une brute",
+      "traiter quelqu'un de brute"
+    ],
+    "confusions": [
+      "Brute désigne une personne présentée comme violente ou dominée par ses instincts ; le mot est péjoratif."
+    ]
   },
   {
     "id": "appetit-01",
@@ -398,7 +669,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "appétence"
+    ],
+    "synonymes": [
+      "désir",
+      "avidité"
+    ],
+    "antonymes": [
+      "dégoût"
+    ],
+    "constructions": [
+      "avoir de l'appétit",
+      "un appétit de vivre"
+    ],
+    "confusions": [
+      "Appétit renvoie à la faim au sens propre et à un désir vif au sens figuré."
+    ]
   },
   {
     "id": "impetueux-01",
@@ -416,7 +704,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "impétuosité"
+    ],
+    "synonymes": [
+      "fougueux",
+      "ardent"
+    ],
+    "antonymes": [
+      "calme",
+      "retenu"
+    ],
+    "constructions": [
+      "un élan impétueux",
+      "un tempérament impétueux"
+    ],
+    "confusions": [
+      "Impétueux insiste sur la force de l'élan ; violent insiste sur la brutalité."
+    ]
   },
   {
     "id": "pamoison-01",
@@ -436,7 +742,17 @@
     ],
     "statut": "a-verifier",
     "constructions": [
-      "tomber en pâmoison"
+      "tomber en pâmoison",
+      "se pâmer d'admiration"
+    ],
+    "famille": [
+      "se pâmer"
+    ],
+    "synonymes": [
+      "évanouissement"
+    ],
+    "confusions": [
+      "La pâmoison peut désigner un évanouissement ou, dans un emploi emphatique, un ravissement excessif."
     ]
   },
   {
@@ -463,6 +779,21 @@
     "famille": [
       "répression",
       "réprimé"
+    ],
+    "synonymes": [
+      "retenir",
+      "empêcher de s'exprimer"
+    ],
+    "antonymes": [
+      "libérer",
+      "laisser s'exprimer"
+    ],
+    "constructions": [
+      "réprimer un désir",
+      "réprimer une émotion"
+    ],
+    "confusions": [
+      "Réprimer signifie empêcher une manifestation ; refouler peut suggérer le rejet hors de la conscience dans certains emplois psychologiques."
     ]
   },
   {
@@ -481,7 +812,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "paralyser",
+      "paralysie"
+    ],
+    "synonymes": [
+      "immobilisé"
+    ],
+    "antonymes": [
+      "mobile"
+    ],
+    "constructions": [
+      "être paralysé par la peur",
+      "un membre paralysé"
+    ],
+    "confusions": [
+      "Paralysé peut désigner une immobilité physique ou une incapacité d'agir figurée."
+    ]
   },
   {
     "id": "sourd-01",
@@ -499,7 +847,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "sourdement"
+    ],
+    "synonymes": [
+      "latent",
+      "étouffé"
+    ],
+    "antonymes": [
+      "manifeste",
+      "éclatant"
+    ],
+    "constructions": [
+      "une colère sourde",
+      "un grondement sourd"
+    ],
+    "confusions": [
+      "Dans une 'colère sourde', sourd signifie peu exprimé, pas privé d'audition."
+    ]
   },
   {
     "id": "poussee-01",
@@ -517,6 +883,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "pousser"
+    ],
+    "synonymes": [
+      "élan brusque",
+      "irruption"
+    ],
+    "constructions": [
+      "une poussée de colère",
+      "une poussée de fièvre"
+    ],
+    "confusions": [
+      "Une poussée désigne un épisode soudain ou une augmentation ponctuelle, pas forcément un mouvement physique."
+    ]
   }
 ]
