@@ -1,0 +1,39 @@
+{
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "desequilibre-01"
+      ],
+      "commit": "98edc21e5df9b9f1bf3c7194c20519cabd426314"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "remords-01",
+        "regret-01",
+        "culpabilite-01",
+        "repentir-01",
+        "ronger-01",
+        "hallucination-01",
+        "degradation-01",
+        "insupportable-01"
+      ],
+      "commit": "9403b7eac722fd5bfbb90f2932bd1b8338fde9c3"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "exacerber-01",
+        "engrenage-01"
+      ],
+      "commit": "e7b901a383a3298665dabafda5c7ae70d87dae0e"
+    }
+  ],
+  "count": 11,
+  "sources": [
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/22",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/28"
+  ],
+  "limites": "Contrôle direct des passages des chapitres XXII et XXVIII. Chapitre XXXI consulté partiellement ; dénouement à contrôler séparément. Statuts et index inchangés."
+}
