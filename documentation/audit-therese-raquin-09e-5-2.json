@@ -1,0 +1,421 @@
+{
+  "total": 58,
+  "cibles_uniques": 40,
+  "fichiers_sources": 18,
+  "cibles_absentes": 0,
+  "par_corpus": {
+    "fontenelle": 22,
+    "rimbaud": 22,
+    "musset": 14
+  },
+  "a_nuancer": 11,
+  "links": [
+    {
+      "source": "experimentation-01",
+      "target": "hypothese-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-04.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "experimentation-01",
+      "target": "observation-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-04.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "experimentation-01",
+      "target": "soumettre-a-l-epreuve-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-04.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "effet-de-reel-01",
+      "target": "illusion-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-07.json",
+      "decision": "a-nuancer",
+      "note": "Distinguer effet de réel littéraire et représentation trompeuse."
+    },
+    {
+      "source": "chair-01",
+      "target": "charnel-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "animalisation-01",
+      "target": "deshumanisation-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json",
+      "decision": "a-nuancer",
+      "note": "Animalisation et déshumanisation ne sont pas équivalentes."
+    },
+    {
+      "source": "animalisation-01",
+      "target": "comparaison-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-04.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "reprimer-01",
+      "target": "contrainte-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "reprimer-01",
+      "target": "vitalite-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "passion-01",
+      "target": "passionnel-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-06.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "passion-01",
+      "target": "ardeur-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-07.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "extase-01",
+      "target": "exalter-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json",
+      "decision": "a-nuancer",
+      "note": "Lien faible : exalter signifie ici célébrer, non éprouver un ravissement."
+    },
+    {
+      "source": "fougue-01",
+      "target": "ardeur-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-07.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "posseder-01",
+      "target": "rapport-de-force-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "posseder-01",
+      "target": "autonomie-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-05.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "frustration-01",
+      "target": "contrainte-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "ambivalence-01",
+      "target": "dualite-01",
+      "fichier": "entrees/musset-consolidation-lot-08.json",
+      "decision": "a-nuancer",
+      "note": "La dualité ne suppose pas nécessairement des aspects opposés."
+    },
+    {
+      "source": "ambivalence-01",
+      "target": "attirance-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-09-complements.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "repulsion-01",
+      "target": "attirance-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-09-complements.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "etouffer-01",
+      "target": "carcan-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "etouffer-01",
+      "target": "contrainte-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "terreur-01",
+      "target": "epouvante-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-07.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "hallucination-01",
+      "target": "perception-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "hallucination-01",
+      "target": "illusion-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-07.json",
+      "decision": "a-nuancer",
+      "note": "Distinguer perception sans stimulus correspondant et interprétation trompeuse d'un stimulus."
+    },
+    {
+      "source": "hanter-01",
+      "target": "obsession-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "tension-dramatique-01",
+      "target": "intrigue-01",
+      "fichier": "entrees/musset-consolidation-lot-05.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "tension-dramatique-01",
+      "target": "denouement-01",
+      "fichier": "entrees/musset-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "noeud-01",
+      "target": "denouement-01",
+      "fichier": "entrees/musset-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "noeud-01",
+      "target": "tragedie-01",
+      "fichier": "entrees/musset-consolidation-lot-05.json",
+      "decision": "a-nuancer",
+      "note": "Lien contextuel seulement : le nœud existe hors de la tragédie."
+    },
+    {
+      "source": "profiteur-01",
+      "target": "instrumentaliser-01",
+      "fichier": "entrees/musset-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "sous-la-coupe-de-01",
+      "target": "dependance-01",
+      "fichier": "entrees/musset-consolidation-lot-03.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "emprise-01",
+      "target": "dependance-01",
+      "fichier": "entrees/musset-consolidation-lot-03.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "emprise-01",
+      "target": "soumission-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "domination-01",
+      "target": "rapport-de-force-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "domination-01",
+      "target": "autonomie-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-05.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "assujettir-01",
+      "target": "soumission-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-03.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "assujettir-01",
+      "target": "servitude-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-07.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "enfermement-01",
+      "target": "carcan-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-08.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "enfermement-01",
+      "target": "contrainte-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "enfermement-01",
+      "target": "emancipation-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "egocentrique-01",
+      "target": "indifference-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-02.json",
+      "decision": "a-nuancer",
+      "note": "L'égocentrisme peut conduire à l'indifférence mais ne l'implique pas."
+    },
+    {
+      "source": "surprotection-01",
+      "target": "autonomie-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-05.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "ascension-sociale-01",
+      "target": "hierarchie-sociale-01",
+      "fichier": "entrees/musset-consolidation-lot-02.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "adultere-01",
+      "target": "infidelite-01",
+      "fichier": "entrees/musset-consolidation-lot-03.json",
+      "decision": "a-nuancer",
+      "note": "L'adultère implique un mariage, l'infidélité est plus large."
+    },
+    {
+      "source": "adultere-01",
+      "target": "liaison-01",
+      "fichier": "entrees/musset-consolidation-lot-05.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "adultere-01",
+      "target": "convenances-01",
+      "fichier": "entrees/musset-consolidation-lot-02.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "s-incarner-01",
+      "target": "materialiser-01",
+      "fichier": "entrees/musset-consolidation-lot-07.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "sembler-01",
+      "target": "perception-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "sembler-01",
+      "target": "incertitude-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-04.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "s-imaginer-01",
+      "target": "se-figurer-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-09-complements.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "s-imaginer-01",
+      "target": "illusion-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-07.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "horrifie-01",
+      "target": "epouvante-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-07.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "enumeration-01",
+      "target": "gradation-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-07.json",
+      "decision": "a-nuancer",
+      "note": "Une énumération ne constitue une gradation que si les termes sont ordonnés en intensité."
+    },
+    {
+      "source": "perception-incertaine-01",
+      "target": "perception-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-01.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "perception-incertaine-01",
+      "target": "illusion-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-07.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "renversement-01",
+      "target": "contraste-01",
+      "fichier": "entrees/rimbaud-consolidation-lot-05.json",
+      "decision": "a-nuancer",
+      "note": "Le renversement suppose une évolution, le contraste une opposition."
+    },
+    {
+      "source": "reducteur-01",
+      "target": "nuancer-01",
+      "fichier": "entrees/musset-consolidation-lot-08.json",
+      "decision": "conserver",
+      "note": "Association thématique, morphologique, conceptuelle ou opposition pertinente ; ne vaut pas synonymie."
+    },
+    {
+      "source": "indissociable-01",
+      "target": "complementarite-01",
+      "fichier": "entrees/fontenelle-consolidation-lot-08.json",
+      "decision": "a-nuancer",
+      "note": "Des éléments complémentaires ne sont pas nécessairement indissociables."
+    }
+  ],
+  "limites": "Les 40 cibles ont été retrouvées lors de la lecture des 18 fichiers sources ; rapprochements évalués éditorialement. Les liens faibles sont signalés sans modification des fiches ; réciprocité et cohérence globale de l'index non vérifiées."
+}
