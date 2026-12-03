@@ -1,0 +1,58 @@
+{
+  "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/Pr%C3%A9face_de_la_deuxi%C3%A8me_%C3%A9dition",
+  "edition": 1868,
+  "controle": "Confrontation ciblée des exemples à la préface ; reformulations explicites et références ajoutées.",
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "libre-arbitre-01",
+        "fatalite-01",
+        "temperament-01",
+        "caractere-01",
+        "instinct-01"
+      ],
+      "commit": "c2dff188f3d7f9bfb0925ddb6c2007e8b141cafe"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "sanguin-01",
+        "nerveux-01",
+        "physiologie-01",
+        "cerebral-01",
+        "detraquement-01",
+        "chair-01",
+        "brute-01",
+        "sourd-01",
+        "poussee-01"
+      ],
+      "commit": "5139efa52e838f8e94f7ad25b017a4a2aedf56f3"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "remords-01"
+      ],
+      "commit": "781ca23ba992f86c84c5476024d4b83bd565adb3"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "souverainement-01",
+        "depourvu-de-01",
+        "entrainer-01"
+      ],
+      "commit": "9d3314088daef9050d5fea94d52b173d22677a9c"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "nullement-01"
+      ],
+      "commit": "ed46949509850398173a3dc67c7bdb1944b20f95"
+    }
+  ],
+  "limites": "Statuts inchangés ; pas de validation exhaustive des synonymes, des chapitres ni de la couverture du cours.",
+  "suite": "Contrôle des portraits et des chapitres narratifs."
+}
