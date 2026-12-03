@@ -13,7 +13,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "dévot"
+      "dévot",
+      "dévotement"
     ],
     "constructions": [
       "faire preuve de dévotion"
@@ -233,7 +234,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "sacraliser"
+      "sacraliser",
+      "sacralisation"
     ],
     "constructions": [
       "lieu sacré"
@@ -241,7 +243,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "sacraliser-01"
+    ],
+    "confusions": [
+      "Sacré qualifie ce qui reçoit un respect religieux ou particulier ; sacraliser consiste à lui donner ce caractère."
+    ]
   },
   {
     "id": "sacraliser-01",
@@ -258,7 +266,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "sacralisation"
+      "sacralisation",
+      "sacré"
     ],
     "constructions": [
       "sacraliser une valeur"
@@ -266,7 +275,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "sacre-01"
+    ],
+    "confusions": [
+      "Sacré qualifie ce qui reçoit un respect religieux ou particulier ; sacraliser consiste à lui donner ce caractère."
+    ]
   },
   {
     "id": "serment-01",
@@ -399,7 +414,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "bienseance-01"
+    ],
+    "confusions": [
+      "Les convenances sont des usages sociaux ; la bienséance désigne ce qui est jugé approprié, notamment au théâtre."
+    ]
   },
   {
     "id": "malseant-01",
@@ -598,7 +619,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "préjuger"
+    ]
   },
   {
     "id": "hierarchie-sociale-01",
@@ -620,7 +644,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "hiérarchie",
+      "hiérarchiser"
+    ]
   },
   {
     "id": "bienseance-01",
@@ -642,7 +670,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "convenances-01"
+    ],
+    "confusions": [
+      "Les convenances sont des usages sociaux ; la bienséance désigne ce qui est jugé approprié, notamment au théâtre."
+    ]
   },
   {
     "id": "disproportionne-01",
