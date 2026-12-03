@@ -1,0 +1,101 @@
+{
+  "corpus": "Fontenelle",
+  "results": [
+    {
+      "p": "entrees/fontenelle-consolidation-lot-05.json",
+      "n": 30,
+      "index": 30,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 11,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/fontenelle-consolidation-lot-06.json",
+      "n": 26,
+      "index": 26,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 8,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/fontenelle-consolidation-lot-01.json",
+      "n": 30,
+      "index": 30,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 5,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/fontenelle-consolidation-lot-09-complements.json",
+      "n": 21,
+      "index": 21,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 0,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/fontenelle-consolidation-lot-04.json",
+      "n": 30,
+      "index": 30,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 15,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/fontenelle-consolidation-lot-07.json",
+      "n": 30,
+      "index": 30,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 2,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/fontenelle-consolidation-lot-03.json",
+      "n": 28,
+      "index": 28,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 4,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/fontenelle-consolidation-lot-02.json",
+      "n": 25,
+      "index": 25,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 1,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/fontenelle-consolidation-lot-08.json",
+      "n": 20,
+      "index": 20,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 2,
+      "missingLinks": []
+    }
+  ],
+  "dups": [],
+  "total": 240,
+  "indexTotal": 687,
+  "indexUnique": 687,
+  "links": 48,
+  "limite": "Contrôle interne des pointeurs et métadonnées ; existence des cibles dans l'index, pas vérification des URL externes ni test navigateur."
+}
