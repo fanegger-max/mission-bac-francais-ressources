@@ -4,14 +4,14 @@
     "mot": "souverainement",
     "nature": "adverbe",
     "sens": "intensité absolue",
-    "definition_simple": "De manière entière, sans partage.",
-    "exemple_courant": "Il se montre souverainement indifférent aux critiques.",
+    "definition_simple": "Totalement, sans que rien ne limite cette domination, dans l'expression employée par Zola.",
+    "exemple_courant": "Dans un récit ancien, un roi gouverne souverainement, sans partager son pouvoir.",
     "exemple_litteraire": "Dans la préface, « souverainement dominés » insiste sur la puissance des nerfs et du sang.",
     "categories": [
       "general-abstrait"
     ],
     "priorite": "fondamental",
-    "objectif_lexical": "comprehension-et-reemploi",
+    "objectif_lexical": "comprehension",
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
@@ -40,6 +40,9 @@
     "entrees_associees": [
       "denue-de-01",
       "libre-arbitre-01"
+    ],
+    "confusions": [
+      "Ces deux expressions sont généralement synonymes ; elles indiquent l'absence de quelque chose."
     ]
   },
   {
@@ -73,7 +76,7 @@
     "exemple_courant": "Elle a des taches de rousseur sur le nez.",
     "exemple_litteraire": "Le portrait de Camille mentionne ses taches de rousseur.",
     "categories": [
-      "general-abstrait"
+      "vocabulaire-concret"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
@@ -91,7 +94,7 @@
     "exemple_courant": "Dans le conte, le géant menace d'assommer son adversaire.",
     "exemple_litteraire": "Le poing de Laurent aurait pu « assommer un bœuf ».",
     "categories": [
-      "general-abstrait"
+      "vocabulaire-concret"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension",
@@ -109,7 +112,7 @@
     "exemple_courant": "Les feuilles sont étalées sur la table.",
     "exemple_litteraire": "Les mains de Laurent sont étalées sur ses genoux.",
     "categories": [
-      "general-abstrait"
+      "vocabulaire-concret"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension",
@@ -127,7 +130,7 @@
     "exemple_courant": "Il remue les jambes sous la table.",
     "exemple_litteraire": "Laurent souhaite satisfaire ses passions « sans remuer de place ».",
     "categories": [
-      "general-abstrait"
+      "vocabulaire-concret"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension",
@@ -205,7 +208,7 @@
     "exemple_courant": "Le vent secoue les branches.",
     "exemple_litteraire": "Laurent croit sentir son lit secoué.",
     "categories": [
-      "general-abstrait"
+      "vocabulaire-concret"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension",
@@ -219,11 +222,11 @@
     "mot": "tordu",
     "nature": "adjectif",
     "sens": "déformation physique",
-    "definition_simple": "Déformé par une torsion ou une courbure.",
+    "definition_simple": "Qui a été déformé, notamment en étant plié ou tourné.",
     "exemple_courant": "Le fil de fer est tordu.",
     "exemple_litteraire": "Les lèvres tordues du cadavre de Camille contribuent à son aspect inquiétant.",
     "categories": [
-      "general-abstrait"
+      "vocabulaire-concret"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension",
@@ -241,7 +244,7 @@
     "exemple_courant": "Les époux signent le document.",
     "exemple_litteraire": "Le spectre de Camille semble s'asseoir entre les nouveaux époux.",
     "categories": [
-      "general-abstrait"
+      "relations-humaines"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension",
@@ -259,7 +262,7 @@
     "exemple_courant": "Le récit évoque la nuit de noces du couple.",
     "exemple_litteraire": "Le spectre de Camille trouble la nuit de noces des amants.",
     "categories": [
-      "general-abstrait"
+      "relations-humaines"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
@@ -277,7 +280,7 @@
     "exemple_courant": "Dans ce conte, un esprit s'incarne dans un animal.",
     "exemple_litteraire": "Laurent croit que Camille s'est incarné dans le chat François.",
     "categories": [
-      "verbes-analyse"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -325,7 +328,7 @@
     "exemple_courant": "Elle s'imagine que la porte est ouverte.",
     "exemple_litteraire": "« Il s'imagina » signale le caractère subjectif de la perception de Laurent.",
     "categories": [
-      "verbes-analyse"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -361,11 +364,11 @@
     "mot": "horrifié",
     "nature": "adjectif",
     "sens": "horreur éprouvée",
-    "definition_simple": "Saisi d'une très forte horreur.",
+    "definition_simple": "Saisi d'une peur mêlée de dégoût ou d'une très forte horreur.",
     "exemple_courant": "Il est horrifié par la cruauté du personnage.",
     "exemple_litteraire": "Laurent est horrifié par la vision du corps de Camille.",
     "categories": [
-      "general-abstrait"
+      "emotions-sentiments"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -428,7 +431,7 @@
     "sens": "absence de certitude sensorielle",
     "definition_simple": "Impression reçue par les sens dont la réalité ou l'exactitude n'est pas assurée.",
     "exemple_courant": "Dans le brouillard, une silhouette peut donner lieu à une perception incertaine.",
-    "exemple_litteraire": "Le cours relève « il lui sembla » et « il s'imagina » comme marques de perception incertaine.",
+    "exemple_litteraire": "Les verbes sembler et s'imaginer invitent à douter de la réalité de ce que Laurent croit percevoir.",
     "categories": [
       "notions-litteraires"
     ],
