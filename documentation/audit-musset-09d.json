@@ -1,0 +1,1850 @@
+{
+  "version": 1,
+  "statut": "a-verifier",
+  "methode": "Correspondances lexicales exactes normalisées, à confirmer en contexte ; les formes fléchies ne sont pas exhaustivement couvertes.",
+  "sources": {
+    "cours": "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/",
+    "dissertation": "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-musset.html"
+  },
+  "citations": [
+    {
+      "mot": "las",
+      "citation": "« Non, je suis lasse. » (I, 3)",
+      "found": true
+    },
+    {
+      "mot": "gouvernail",
+      "citation": "« toi le gouvernail » (I, 3)",
+      "found": true
+    },
+    {
+      "mot": "nulle envie",
+      "citation": "« Je n'en ai nulle envie. » (I, 3)",
+      "found": true
+    },
+    {
+      "mot": "fendre l'âme",
+      "citation": "« Tu me fends l'âme. » (I, 3)",
+      "found": true
+    },
+    {
+      "mot": "niaiserie",
+      "citation": "« niaiseries délicieuses » (I, 3)",
+      "found": true
+    },
+    {
+      "mot": "plaindre",
+      "citation": "« je te plains sincèrement » (I, 3)",
+      "found": true
+    },
+    {
+      "mot": "aise",
+      "citation": "« je suis bien aise » (III, 3)",
+      "found": false
+    },
+    {
+      "mot": "causer",
+      "citation": "« causer avec une autre » (III, 3)",
+      "found": true
+    },
+    {
+      "mot": "gage",
+      "citation": "« le gage de notre amour » (III, 3)",
+      "found": false
+    },
+    {
+      "mot": "docteur",
+      "citation": "« tout docteur que je suis » (III, 3)",
+      "found": false
+    },
+    {
+      "mot": "cloître",
+      "citation": "« qui sortent des cloîtres » (III, 3)",
+      "found": true
+    },
+    {
+      "mot": "cellule",
+      "citation": "« l'atmosphère humide de leurs cellules » (III, 3)",
+      "found": false
+    },
+    {
+      "mot": "monseigneur",
+      "citation": "« Comme vous me parlez, monseigneur ! » (III, 3)",
+      "found": true
+    },
+    {
+      "mot": "dalle",
+      "citation": "« les dalles insensibles » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "insensible",
+      "citation": "« les dalles insensibles » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "voûte",
+      "citation": "« Qui parle sous cette voûte ? » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "insensé",
+      "citation": "« Insensés que nous sommes ! » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "songe",
+      "citation": "« Quel songe avons-nous fait » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "vain",
+      "citation": "« Quelles vaines paroles » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "funeste",
+      "citation": "« un vent funeste » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "ici-bas",
+      "citation": "« cet océan d'ici-bas » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "abîme",
+      "citation": "« des profondeurs de l'abîme » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "inestimable",
+      "citation": "« cet inestimable joyau » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "joyau",
+      "citation": "« cet inestimable joyau » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "informe",
+      "citation": "« leurs rochers informes » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "s'offenser",
+      "citation": "« ne s'en offensera pas » (III, 8)",
+      "found": true
+    },
+    {
+      "mot": "bombance",
+      "citation": "« quelque joyeuse bombance » (I, 1)",
+      "found": true
+    },
+    {
+      "mot": "dessein",
+      "citation": "« J'ai formé le dessein de marier mon fils » (I, 2)",
+      "found": true
+    },
+    {
+      "mot": "augure",
+      "citation": "« un commencement de mauvais augure » (I, 2)",
+      "found": true
+    },
+    {
+      "mot": "écu",
+      "citation": "« six mille écus » (I, 2)",
+      "found": true
+    },
+    {
+      "mot": "amphore",
+      "citation": "« pareil à une amphore antique » (I, 1)",
+      "found": true
+    }
+  ],
+  "rattachements": [
+    {
+      "id": "apostrophe-01",
+      "mot": "apostrophe",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "badine-texte-1",
+        "badine-texte-2",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "argument-01",
+      "mot": "argument",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "autel-01",
+      "mot": "autel",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "caricature-01",
+      "mot": "caricature",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "champ-lexical-01",
+      "mot": "champ lexical",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "communion-01",
+      "mot": "communion",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "comparaison-01",
+      "mot": "comparaison",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "badine-texte-3",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "concept-01",
+      "mot": "concept",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "conception-01",
+      "mot": "conception",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "contraste-01",
+      "mot": "contraste",
+      "origine": "rimbaud",
+      "sources": [
+        "badine-texte-3",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "convention-01",
+      "mot": "convention",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "decalage-01",
+      "mot": "décalage",
+      "origine": "rimbaud",
+      "sources": [
+        "badine-texte-2",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "detresse-01",
+      "mot": "détresse",
+      "origine": "rimbaud",
+      "sources": [
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "dimension-01",
+      "mot": "dimension",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "badine-texte-1",
+        "badine-texte-3",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "enjeu-01",
+      "mot": "enjeu",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "exacerbe-01",
+      "mot": "exacerbé",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "hors-sujet-01",
+      "mot": "hors-sujet",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "hostile-01",
+      "mot": "hostile",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "ideal-01",
+      "mot": "idéal",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "indifference-01",
+      "mot": "indifférence",
+      "origine": "rimbaud",
+      "sources": [
+        "badine-texte-2"
+      ]
+    },
+    {
+      "id": "melancolie-01",
+      "mot": "mélancolie",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "melioratif-01",
+      "mot": "mélioratif",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "metaphore-01",
+      "mot": "métaphore",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "badine-texte-2",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "mettre-a-distance-01",
+      "mot": "mettre à distance",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "perception-01",
+      "mot": "perception",
+      "origine": "rimbaud",
+      "sources": [
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "personnification-01",
+      "mot": "personnification",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "pertinent-01",
+      "mot": "pertinent",
+      "origine": "rimbaud",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "plan-thematique-01",
+      "mot": "plan thématique",
+      "origine": "rimbaud",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "problematique-01",
+      "mot": "problématique",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "qualifier-01",
+      "mot": "qualifier",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "quete-01",
+      "mot": "quête",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "reformuler-01",
+      "mot": "reformuler",
+      "origine": "rimbaud",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "rejet-01",
+      "mot": "rejet",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "renouveler-01",
+      "mot": "renouveler",
+      "origine": "rimbaud",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "reperer-01",
+      "mot": "repérer",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "rhetorique-01",
+      "mot": "rhétorique",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "rupture-01",
+      "mot": "rupture",
+      "origine": "rimbaud",
+      "sources": [
+        "cours",
+        "badine-texte-2",
+        "badine-texte-3",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "satire-01",
+      "mot": "satire",
+      "origine": "rimbaud",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "sens-figure-01",
+      "mot": "sens figuré",
+      "origine": "rimbaud",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "sens-propre-01",
+      "mot": "sens propre",
+      "origine": "rimbaud",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "sensualite-01",
+      "mot": "sensualité",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "synthese-01",
+      "mot": "synthèse",
+      "origine": "rimbaud",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "orgueil-01",
+      "mot": "orgueil",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-3",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "depit-01",
+      "mot": "dépit",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "inconstance-01",
+      "mot": "inconstance",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "sincerite-01",
+      "mot": "sincérité",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-3",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "desenchantement-01",
+      "mot": "désenchantement",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "nostalgie-01",
+      "mot": "nostalgie",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "amertume-01",
+      "mot": "amertume",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "compassion-01",
+      "mot": "compassion",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "desinvolture-01",
+      "mot": "désinvolture",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "paternaliste-01",
+      "mot": "paternaliste",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "subalterne-01",
+      "mot": "subalterne",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "pragmatique-01",
+      "mot": "pragmatique",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "factice-01",
+      "mot": "factice",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "denouement-01",
+      "mot": "dénouement",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-3",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "stichomythie-01",
+      "mot": "stichomythie",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "aparte-01",
+      "mot": "aparté",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2"
+      ]
+    },
+    {
+      "id": "didactique-01",
+      "mot": "didactique",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "leitmotiv-01",
+      "mot": "leitmotiv",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "edenique-01",
+      "mot": "édénique",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "tutelaire-01",
+      "mot": "tutélaire",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "discrediter-01",
+      "mot": "discréditer",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "connotation-01",
+      "mot": "connotation",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "stereotype-01",
+      "mot": "stéréotypé",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "devotion-01",
+      "mot": "dévotion",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "vocation-01",
+      "mot": "vocation",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "couvent-01",
+      "mot": "couvent",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2"
+      ]
+    },
+    {
+      "id": "prendre-le-voile-01",
+      "mot": "prendre le voile",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "nonne-01",
+      "mot": "nonne",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "chapelet-01",
+      "mot": "chapelet",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "crucifix-01",
+      "mot": "crucifix",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "oratoire-01",
+      "mot": "oratoire",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "celeste-01",
+      "mot": "céleste",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "terrestre-01",
+      "mot": "terrestre",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "sacre-01",
+      "mot": "sacré",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "serment-01",
+      "mot": "serment",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "paroisse-01",
+      "mot": "paroisse",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "office-01",
+      "mot": "office",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "onction-01",
+      "mot": "onction",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "componction-01",
+      "mot": "componction",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "convenances-01",
+      "mot": "convenances",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "malseant-01",
+      "mot": "malséant",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "mondain-01",
+      "mot": "mondain",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "noblesse-01",
+      "mot": "noblesse",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "soeur-de-lait-01",
+      "mot": "sœur de lait",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "nourrice-01",
+      "mot": "nourrice",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "matrimonial-01",
+      "mot": "matrimonial",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "hierarchie-sociale-01",
+      "mot": "hiérarchie sociale",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "bienseance-01",
+      "mot": "bienséance",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "disproportionne-01",
+      "mot": "disproportionné",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "seduction-01",
+      "mot": "séduction",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "badinage-01",
+      "mot": "badinage",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "fidelite-01",
+      "mot": "fidélité",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "jalousie-01",
+      "mot": "jalousie",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "vengeance-01",
+      "mot": "vengeance",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "manipulation-01",
+      "mot": "manipulation",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "stratageme-01",
+      "mot": "stratagème",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2"
+      ]
+    },
+    {
+      "id": "vulnerabilite-01",
+      "mot": "vulnérabilité",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "dependance-01",
+      "mot": "dépendance",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "substitut-01",
+      "mot": "substitut",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "inclination-01",
+      "mot": "inclination",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "aveu-01",
+      "mot": "aveu",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "revirement-01",
+      "mot": "revirement",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "sursaut-01",
+      "mot": "sursaut",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "vanite-01",
+      "mot": "vanité",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "deni-01",
+      "mot": "déni",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "impuissance-01",
+      "mot": "impuissance",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "desespoir-01",
+      "mot": "désespoir",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "aigreur-01",
+      "mot": "aigreur",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "pitie-01",
+      "mot": "pitié",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "feindre-01",
+      "mot": "feindre",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "par-procuration-01",
+      "mot": "par procuration",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "au-detriment-de-01",
+      "mot": "au détriment de",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "irrevocablement-01",
+      "mot": "irrévocablement",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "fraternite-01",
+      "mot": "fraternité",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "devoilement-01",
+      "mot": "dévoilement",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "ambiguite-01",
+      "mot": "ambiguïté",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-2"
+      ]
+    },
+    {
+      "id": "dissimuler-01",
+      "mot": "dissimuler",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "delibere-01",
+      "mot": "délibéré",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "inauthentique-01",
+      "mot": "inauthentique",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "suspect-01",
+      "mot": "suspect",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "intonation-01",
+      "mot": "intonation",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "destinataire-01",
+      "mot": "destinataire",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "triple-enonciation-01",
+      "mot": "triple énonciation",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "topos-01",
+      "mot": "topos",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "depreciatif-01",
+      "mot": "dépréciatif",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "categorique-01",
+      "mot": "catégorique",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "temperer-01",
+      "mot": "tempérer",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "advenir-01",
+      "mot": "advenir",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "interiorite-01",
+      "mot": "intériorité",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "correspondance-01",
+      "mot": "correspondance",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "billet-01",
+      "mot": "billet",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2"
+      ]
+    },
+    {
+      "id": "romantisme-01",
+      "mot": "romantisme",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "mal-du-siecle-01",
+      "mot": "mal du siècle",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "dandy-01",
+      "mot": "dandy",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "autobiographique-01",
+      "mot": "autobiographique",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "precieuses-01",
+      "mot": "précieuses",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "intrigue-01",
+      "mot": "intrigue",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "exposition-01",
+      "mot": "exposition",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "cadre-spatio-temporel-01",
+      "mot": "cadre spatio-temporel",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "unite-de-lieu-01",
+      "mot": "unité de lieu",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "unite-de-temps-01",
+      "mot": "unité de temps",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "mise-en-scene-01",
+      "mot": "mise en scène",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "didascalie-01",
+      "mot": "didascalie",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1",
+        "badine-texte-2",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "replique-01",
+      "mot": "réplique",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "choeur-01",
+      "mot": "chœur",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "comedie-01",
+      "mot": "comédie",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "tragedie-01",
+      "mot": "tragédie",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "tragique-01",
+      "mot": "tragique",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-3",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "tonalite-elegiaque-01",
+      "mot": "tonalité élégiaque",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "comique-de-situation-01",
+      "mot": "comique de situation",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "arroseur-arrose-01",
+      "mot": "arroseur arrosé",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "symbolique-01",
+      "mot": "symbolique",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2"
+      ]
+    },
+    {
+      "id": "rupture-generationnelle-01",
+      "mot": "rupture générationnelle",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "liaison-01",
+      "mot": "liaison",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "gouvernail-01",
+      "mot": "gouvernail",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "nulle-envie-01",
+      "mot": "nulle envie",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "plaindre-01",
+      "mot": "plaindre",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "aise-01",
+      "mot": "aise",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "causer-01",
+      "mot": "causer",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "gage-01",
+      "mot": "gage",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2"
+      ]
+    },
+    {
+      "id": "docteur-01",
+      "mot": "docteur",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2"
+      ]
+    },
+    {
+      "id": "monseigneur-01",
+      "mot": "monseigneur",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-2"
+      ]
+    },
+    {
+      "id": "voute-01",
+      "mot": "voûte",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "songe-01",
+      "mot": "songe",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "vain-01",
+      "mot": "vain",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "funeste-01",
+      "mot": "funeste",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-3",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "ici-bas-01",
+      "mot": "ici-bas",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "abime-01",
+      "mot": "abîme",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "inestimable-01",
+      "mot": "inestimable",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "joyau-01",
+      "mot": "joyau",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "bombance-01",
+      "mot": "bombance",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "dessein-01",
+      "mot": "dessein",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "augure-01",
+      "mot": "augure",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "amphore-01",
+      "mot": "amphore",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "litote-01",
+      "mot": "litote",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "hyperbole-01",
+      "mot": "hyperbole",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "parallelisme-01",
+      "mot": "parallélisme",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-1",
+        "badine-texte-2",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "antithese-01",
+      "mot": "antithèse",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "rythme-ternaire-01",
+      "mot": "rythme ternaire",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "champetre-01",
+      "mot": "champêtre",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-1",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "complicite-01",
+      "mot": "complicité",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "posture-01",
+      "mot": "posture",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "badine-texte-1",
+        "badine-texte-3"
+      ]
+    },
+    {
+      "id": "fosse-01",
+      "mot": "fossé",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "affectif-01",
+      "mot": "affectif",
+      "origine": "musset",
+      "sources": [
+        "cours"
+      ]
+    },
+    {
+      "id": "reactivation-01",
+      "mot": "réactivation",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-1"
+      ]
+    },
+    {
+      "id": "dualite-01",
+      "mot": "dualité",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "transparence-01",
+      "mot": "transparence",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "entete-01",
+      "mot": "entêté",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "proprement-01",
+      "mot": "proprement",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "jouer-la-comedie-01",
+      "mot": "jouer la comédie",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "faire-echo-a-01",
+      "mot": "faire écho à",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "reveler-01",
+      "mot": "révéler",
+      "origine": "musset",
+      "sources": [
+        "cours",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "discuter-01",
+      "mot": "discuter",
+      "origine": "musset",
+      "sources": [
+        "badine-texte-1",
+        "dissertation"
+      ]
+    },
+    {
+      "id": "dans-quelle-mesure-01",
+      "mot": "dans quelle mesure",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "hierarchiser-01",
+      "mot": "hiérarchiser",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "semer-01",
+      "mot": "semer",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "badiner-01",
+      "mot": "badiner",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    },
+    {
+      "id": "nuancer-01",
+      "mot": "nuancer",
+      "origine": "musset",
+      "sources": [
+        "dissertation"
+      ]
+    }
+  ]
+}
