@@ -1,0 +1,108 @@
+{
+  "preuves": [
+    {
+      "id": "dominical-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/11&oldid=5931132",
+      "lignes": "130",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XI : La promenade dominicale des trois personnages se termine par la mort de Camille."
+    },
+    {
+      "id": "etrique-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/13&oldid=9320481",
+      "lignes": "155",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XIII : L'aspect étriqué du cadavre de Camille rappelle sa maigreur et sa fragilité."
+    },
+    {
+      "id": "pamoison-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/11&oldid=5931132",
+      "lignes": "219,224,232",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XI : La pâmoison de Thérèse pendant le meurtre traduit la violence de sa réaction physique."
+    },
+    {
+      "id": "tourmenter-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/13&oldid=9320481",
+      "lignes": "135,150",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XIII : Les souvenirs des corps observés à la morgue tourmentent Laurent jusque dans ses rêves."
+    },
+    {
+      "id": "ricanement-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/13&oldid=9320481",
+      "lignes": "153",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XIII : Les lèvres déformées du cadavre de Camille semblent exprimer un ricanement inquiétant."
+    },
+    {
+      "id": "morgue-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/13&oldid=9320481",
+      "lignes": "127–128",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XIII : Laurent se rend chaque matin à la morgue pour retrouver le corps de Camille."
+    },
+    {
+      "id": "depouille-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/13&oldid=9320481",
+      "lignes": "150,157",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XIII : Laurent reconnaît la dépouille de Camille sur une dalle de la morgue."
+    },
+    {
+      "id": "tension-dramatique-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/11&oldid=5931132",
+      "lignes": "198–207",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XI : Le paysage crépusculaire et le silence des personnages renforcent la tension dramatique avant le meurtre."
+    },
+    {
+      "id": "meurtrier-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/11&oldid=5931132",
+      "lignes": "220–222",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XI : Laurent devient le meurtrier de Camille."
+    },
+    {
+      "id": "victime-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/11&oldid=5931132",
+      "lignes": "220–222",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XI : Camille est la victime du meurtre commis par Laurent."
+    },
+    {
+      "id": "horrifie-01",
+      "source": "https://fr.wikisource.org/w/index.php?title=Th%C3%A9r%C3%A8se_Raquin/13&oldid=9320481",
+      "lignes": "134–136,150–156",
+      "exemple": "Reformulation / analyse vérifiée : Chapitre XIII : Les visites à la morgue laissent Laurent horrifié par certains cadavres, même si la découverte de Camille suscite aussi une fascination."
+    }
+  ],
+  "changes": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "dominical-01",
+        "etrique-01"
+      ],
+      "commit": "20219b86208ab08008451ed33b4315b9b9434518"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "pamoison-01"
+      ],
+      "commit": "cda540cbbacef4ea6ecf8eeaab34ef23cf2a21e9"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "tourmenter-01",
+        "ricanement-01",
+        "morgue-01",
+        "depouille-01",
+        "tension-dramatique-01",
+        "meurtrier-01",
+        "victime-01"
+      ],
+      "commit": "3c99ce3e58177da34c7e48895e43cd08c40a9db9"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "horrifie-01"
+      ],
+      "commit": "5f9a15125094fc465abc49f4595d9113b6c88d4e"
+    }
+  ],
+  "limites": "Sources XI et XIII effectivement consultées. Les validations antérieures ne sont pas recertifiées. Index et moteur inchangés."
+}
