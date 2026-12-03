@@ -1,0 +1,49 @@
+{
+  "lots": [
+    30,
+    26,
+    26,
+    24,
+    27,
+    24,
+    22,
+    14
+  ],
+  "provisoires": 193,
+  "index": 687,
+  "ids_uniques": 880,
+  "total": 880,
+  "errors": [],
+  "collisions": [
+    [
+      "naturaliste-01",
+      "naturaliste-02"
+    ],
+    [
+      "naturaliste-02",
+      "naturaliste-01"
+    ]
+  ],
+  "liens": 144,
+  "sans_exemple": [],
+  "objectifs": {
+    "comprehension-et-reemploi": 175,
+    "comprehension": 18
+  },
+  "categories": {
+    "general-abstrait": 76,
+    "relations-humaines": 13,
+    "verbes-analyse": 22,
+    "jugement-valeurs": 18,
+    "emotions-sentiments": 25,
+    "notions-litteraires": 16,
+    "histoire-culture": 8,
+    "methodologie": 1,
+    "vocabulaire-concret": 12,
+    "vocabulaire-ancien": 2
+  },
+  "statuts": {
+    "a-verifier": 193
+  },
+  "limites": "Contrôles structurels explicites, pas de validation JSON Schema exhaustive ni de validation sémantique ou de couverture des textes."
+}
