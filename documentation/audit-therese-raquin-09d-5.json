@@ -1,0 +1,61 @@
+{
+  "edition": 1868,
+  "chapitres": [
+    17,
+    21,
+    22
+  ],
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "desequilibre-01"
+      ],
+      "commit": "927670380310ca37168e2de554794e84c40ef957"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "regret-01",
+        "repentir-01",
+        "ronger-01",
+        "terreur-01",
+        "hallucination-01",
+        "spectre-01",
+        "fantomatique-01",
+        "apparition-01",
+        "hanter-01",
+        "fantastique-01",
+        "surnaturel-01",
+        "atroce-01",
+        "degradation-01"
+      ],
+      "commit": "991382d031abc854e9a88b6907ea689738227ab4"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "couche-01",
+        "secouer-01",
+        "epoux-01",
+        "nuit-de-noces-01",
+        "sembler-01",
+        "s-imaginer-01",
+        "apercevoir-01",
+        "perception-incertaine-01"
+      ],
+      "commit": "55866a81f83982cdbd1ba286241f93d9a7f27f1f"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "renversement-01",
+        "exacerber-01"
+      ],
+      "commit": "bc6e34ada311f758158c09d505402872af14f7aa"
+    }
+  ],
+  "total": 24,
+  "limites": "Contrôle des exemples ciblés ; chapitre I et VII et morgue à compléter ; statuts inchangés.",
+  "suite": "Morgue, compléments des portraits et liaison."
+}
