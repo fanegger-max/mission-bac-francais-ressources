@@ -1,0 +1,47 @@
+{
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "recueilli-01",
+        "angoisse-01"
+      ],
+      "commit": "76358d7faf3389a7e33cb9640b48447c8410e509"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "atroce-01",
+        "insupportable-01"
+      ],
+      "commit": "0a65fdc66782a97cfb7d78685d33fa73590db13b"
+    }
+  ],
+  "preuves": [
+    {
+      "id": "recueilli-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/21",
+      "citation": "L’air était recueilli et apaisé",
+      "ligne_extraction": 124
+    },
+    {
+      "id": "angoisse-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/17",
+      "citation": "une lenteur qui redoubla les angoisses de Laurent",
+      "ligne_extraction": 127
+    },
+    {
+      "id": "atroce-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/13",
+      "citation": "le miroir verdâtre donnait à sa face une grimace atroce",
+      "ligne_extraction": 124
+    },
+    {
+      "id": "insupportable-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/31",
+      "citation": "tu me rends l’existence insupportable.",
+      "ligne_extraction": 171
+    }
+  ],
+  "limites": "Quatre citations contrôlées directement. Les autres mentions de vérification antérieures ne sont pas certifiées par ce lot. Statuts et index inchangés."
+}
