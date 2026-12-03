@@ -1,0 +1,607 @@
+[
+  {
+    "id": "hypothese-01",
+    "mot": "hypothèse",
+    "nature": "nom féminin",
+    "sens": "Explication ou proposition provisoire que l'on envisage et que l'on cherche à vérifier.",
+    "definition_simple": "Explication ou proposition provisoire que l'on envisage et que l'on cherche à vérifier.",
+    "exemple_courant": "Le médecin formule une hypothèse sur l'origine de la douleur.",
+    "exemple_litteraire": "Le philosophe envisage l'hypothèse d'une Lune habitée.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "conjecture-01"
+    ],
+    "confusions": [
+      "Les deux notions sont proches ; une conjecture insiste sur le caractère incertain d'une supposition fondée sur des indices."
+    ]
+  },
+  {
+    "id": "conjecture-01",
+    "mot": "conjecture",
+    "nature": "nom féminin",
+    "sens": "Supposition fondée sur des indices ou un raisonnement, mais qui n'est pas établie avec certitude.",
+    "definition_simple": "Supposition fondée sur des indices ou un raisonnement, mais qui n'est pas établie avec certitude.",
+    "exemple_courant": "Faute de preuves, son explication reste une conjecture.",
+    "exemple_litteraire": "Fontenelle soumet ses conjectures à l'épreuve du raisonnement.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "hypothese-01"
+    ],
+    "confusions": [
+      "Les deux notions sont proches ; une conjecture insiste sur le caractère incertain d'une supposition fondée sur des indices."
+    ]
+  },
+  {
+    "id": "syllogisme-01",
+    "mot": "syllogisme",
+    "nature": "nom masculin",
+    "sens": "Raisonnement déductif dans lequel une conclusion découle de deux propositions appelées prémisses.",
+    "definition_simple": "Raisonnement déductif dans lequel une conclusion découle de deux propositions appelées prémisses.",
+    "exemple_courant": "Tous les mammifères respirent ; la baleine est un mammifère ; donc la baleine respire.",
+    "exemple_litteraire": "Le cours présente le syllogisme comme un outil du raisonnement scientifique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "deduction-01"
+    ],
+    "confusions": [
+      "Le syllogisme est une forme de raisonnement déductif."
+    ]
+  },
+  {
+    "id": "premisse-01",
+    "mot": "prémisse",
+    "nature": "nom féminin",
+    "sens": "Proposition de départ sur laquelle repose un raisonnement.",
+    "definition_simple": "Proposition de départ sur laquelle repose un raisonnement.",
+    "exemple_courant": "Si une prémisse est fausse, la conclusion peut être erronée.",
+    "exemple_litteraire": "Les deux prémisses d'un syllogisme permettent de tirer une conclusion.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "premices-01"
+    ],
+    "confusions": [
+      "Une prémisse est une proposition de départ ; les prémices sont les premiers signes d'un événement."
+    ]
+  },
+  {
+    "id": "analogie-01",
+    "mot": "analogie",
+    "nature": "nom féminin",
+    "sens": "Rapprochement entre deux réalités qui présentent des ressemblances, afin d'éclairer l'une par l'autre.",
+    "definition_simple": "Rapprochement entre deux réalités qui présentent des ressemblances, afin d'éclairer l'une par l'autre.",
+    "exemple_courant": "On établit une analogie entre le cœur et une pompe.",
+    "exemple_litteraire": "L'analogie entre la nature et l'opéra rend les mécanismes naturels plus intelligibles.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "comparaison-01"
+    ],
+    "confusions": [
+      "Une analogie rapproche des réalités par leurs ressemblances ; une comparaison peut aussi simplement mettre en évidence une différence."
+    ]
+  },
+  {
+    "id": "raisonnement-01",
+    "mot": "raisonnement",
+    "nature": "nom masculin",
+    "sens": "Enchaînement d'idées ou de propositions permettant de parvenir à une conclusion.",
+    "definition_simple": "Enchaînement d'idées ou de propositions permettant de parvenir à une conclusion.",
+    "exemple_courant": "Elle explique les étapes de son raisonnement.",
+    "exemple_litteraire": "La Marquise apprend à construire son propre raisonnement.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "logique-01",
+    "mot": "logique",
+    "nature": "adjectif",
+    "sens": "Qui respecte les règles d'un raisonnement cohérent.",
+    "definition_simple": "Qui respecte les règles d'un raisonnement cohérent.",
+    "exemple_courant": "Cette conclusion est logique si les informations de départ sont exactes.",
+    "exemple_litteraire": "Le syllogisme est un raisonnement logique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "raisonner-01",
+    "mot": "raisonner",
+    "nature": "verbe",
+    "sens": "Enchaîner des idées de manière réfléchie pour comprendre une situation ou parvenir à une conclusion.",
+    "definition_simple": "Enchaîner des idées de manière réfléchie pour comprendre une situation ou parvenir à une conclusion.",
+    "exemple_courant": "Il faut raisonner avant de répondre.",
+    "exemple_litteraire": "Le philosophe apprend à la Marquise à raisonner.",
+    "categories": [
+      "general-abstrait",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "raison-01",
+    "mot": "raison",
+    "nature": "nom féminin",
+    "sens": "Faculté de réfléchir, de juger et de comprendre en s'appuyant sur des raisonnements.",
+    "definition_simple": "Faculté de réfléchir, de juger et de comprendre en s'appuyant sur des raisonnements.",
+    "exemple_courant": "Elle fait appel à la raison plutôt qu'à la peur.",
+    "exemple_litteraire": "Fontenelle place la raison au centre de son œuvre.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "rationnel-01",
+    "mot": "rationnel",
+    "nature": "adjectif",
+    "sens": "Qui repose sur la raison et sur un raisonnement plutôt que sur une croyance non examinée.",
+    "definition_simple": "Qui repose sur la raison et sur un raisonnement plutôt que sur une croyance non examinée.",
+    "exemple_courant": "Elle cherche une explication rationnelle au bruit.",
+    "exemple_litteraire": "Le philosophe privilégie les explications rationnelles des phénomènes.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "certitude-01",
+    "mot": "certitude",
+    "nature": "nom féminin",
+    "sens": "Conviction qu'une proposition est vraie, sans éprouver de doute à son sujet.",
+    "definition_simple": "Conviction qu'une proposition est vraie, sans éprouver de doute à son sujet.",
+    "exemple_courant": "Il a la certitude d'avoir fermé la porte.",
+    "exemple_litteraire": "La Marquise préfère d'abord les certitudes aux hypothèses.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "incertitude-01"
+    ],
+    "confusions": [
+      "Une certitude exclut le doute pour celui qui l'éprouve ; elle ne constitue pas nécessairement une preuve."
+    ]
+  },
+  {
+    "id": "incertitude-01",
+    "mot": "incertitude",
+    "nature": "nom féminin",
+    "sens": "Situation dans laquelle on ne dispose pas d'une réponse certaine.",
+    "definition_simple": "Situation dans laquelle on ne dispose pas d'une réponse certaine.",
+    "exemple_courant": "L'incertitude demeure sur la date du départ.",
+    "exemple_litteraire": "Fontenelle transmet le goût de l'incertitude scientifique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "certitude-01"
+    ],
+    "confusions": [
+      "Une certitude exclut le doute pour celui qui l'éprouve ; elle ne constitue pas nécessairement une preuve."
+    ]
+  },
+  {
+    "id": "vraisemblable-01",
+    "mot": "vraisemblable",
+    "nature": "adjectif",
+    "sens": "Qui paraît vrai ou possible au regard des connaissances disponibles, sans être nécessairement démontré.",
+    "definition_simple": "Qui paraît vrai ou possible au regard des connaissances disponibles, sans être nécessairement démontré.",
+    "exemple_courant": "Son explication paraît vraisemblable.",
+    "exemple_litteraire": "Les habitants de la Lune paraissent vraisemblables à la Marquise sans être certains.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "preuve-01"
+    ],
+    "confusions": [
+      "Ce qui paraît vraisemblable n'est pas nécessairement établi par une preuve."
+    ]
+  },
+  {
+    "id": "vraisemblance-01",
+    "mot": "vraisemblance",
+    "nature": "nom féminin",
+    "sens": "Caractère de ce qui paraît vrai ou crédible sans être nécessairement prouvé.",
+    "definition_simple": "Caractère de ce qui paraît vrai ou crédible sans être nécessairement prouvé.",
+    "exemple_courant": "La vraisemblance d'un récit ne garantit pas sa vérité.",
+    "exemple_litteraire": "La vraisemblance d'une conjecture ne suffit pas à en faire une certitude.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "observation-01",
+    "mot": "observation",
+    "nature": "nom féminin",
+    "sens": "Examen attentif d'un phénomène pour recueillir des informations.",
+    "definition_simple": "Examen attentif d'un phénomène pour recueillir des informations.",
+    "exemple_courant": "L'observation des oiseaux permet de connaître leurs habitudes.",
+    "exemple_litteraire": "Le cours évoque l'observation des bandes de Jupiter.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "preuve-01",
+    "mot": "preuve",
+    "nature": "nom féminin",
+    "sens": "Élément qui permet d'établir la vérité d'une affirmation dans un cadre donné.",
+    "definition_simple": "Élément qui permet d'établir la vérité d'une affirmation dans un cadre donné.",
+    "exemple_courant": "Une photographie peut constituer une preuve de présence.",
+    "exemple_litteraire": "Une analogie ne constitue pas à elle seule une preuve scientifique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "vraisemblable-01"
+    ],
+    "confusions": [
+      "Ce qui paraît vraisemblable n'est pas nécessairement établi par une preuve."
+    ]
+  },
+  {
+    "id": "experience-de-pensee-01",
+    "mot": "expérience de pensée",
+    "nature": "locution nominale",
+    "sens": "Situation imaginée que l'on examine par le raisonnement pour comprendre un phénomène ou explorer une hypothèse.",
+    "definition_simple": "Situation imaginée que l'on examine par le raisonnement pour comprendre un phénomène ou explorer une hypothèse.",
+    "exemple_courant": "On imagine un monde sans frottements pour réfléchir au mouvement.",
+    "exemple_litteraire": "Le philosophe invite la Marquise à s'imaginer suspendue au-dessus de la Terre.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "representation-mentale-01",
+    "mot": "représentation mentale",
+    "nature": "locution nominale",
+    "sens": "Image ou idée que l'esprit construit d'un objet ou d'une situation.",
+    "definition_simple": "Image ou idée que l'esprit construit d'un objet ou d'une situation.",
+    "exemple_courant": "Elle construit une représentation mentale du trajet.",
+    "exemple_litteraire": "La Marquise manipule des représentations mentales pour comprendre les phases lunaires.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "phenomene-01",
+    "mot": "phénomène",
+    "nature": "nom masculin",
+    "sens": "Fait ou événement que l'on peut observer ou étudier.",
+    "definition_simple": "Fait ou événement que l'on peut observer ou étudier.",
+    "exemple_courant": "La formation du brouillard est un phénomène naturel.",
+    "exemple_litteraire": "Fontenelle explique des phénomènes scientifiques par des images familières.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "theorie-01",
+    "mot": "théorie",
+    "nature": "nom féminin",
+    "sens": "Ensemble organisé de principes et d'explications destiné à rendre compte de phénomènes.",
+    "definition_simple": "Ensemble organisé de principes et d'explications destiné à rendre compte de phénomènes.",
+    "exemple_courant": "Une théorie scientifique doit être confrontée aux observations.",
+    "exemple_litteraire": "Fontenelle expose la théorie cartésienne des tourbillons.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "deduction-01",
+    "mot": "déduction",
+    "nature": "nom féminin",
+    "sens": "Raisonnement qui tire une conclusion nécessaire de propositions de départ, si le raisonnement est valide.",
+    "definition_simple": "Raisonnement qui tire une conclusion nécessaire de propositions de départ, si le raisonnement est valide.",
+    "exemple_courant": "Tous les élèves inscrits ont un badge ; Léa est inscrite ; elle a donc un badge.",
+    "exemple_litteraire": "Le syllogisme constitue une forme de déduction.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "syllogisme-01"
+    ],
+    "confusions": [
+      "Le syllogisme est une forme de raisonnement déductif."
+    ]
+  },
+  {
+    "id": "deduire-01",
+    "mot": "déduire",
+    "nature": "verbe transitif",
+    "sens": "Tirer une conclusion à partir d'informations ou de propositions de départ.",
+    "definition_simple": "Tirer une conclusion à partir d'informations ou de propositions de départ.",
+    "exemple_courant": "Elle déduit de ces indices que la porte a été ouverte.",
+    "exemple_litteraire": "La Marquise déduit les conséquences du modèle proposé par le philosophe.",
+    "categories": [
+      "general-abstrait",
+      "verbes-analyse"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "conclusion-01",
+    "mot": "conclusion",
+    "nature": "nom féminin",
+    "sens": "Proposition à laquelle aboutit un raisonnement.",
+    "definition_simple": "Proposition à laquelle aboutit un raisonnement.",
+    "exemple_courant": "Après avoir examiné les indices, elle formule une conclusion.",
+    "exemple_litteraire": "La Marquise devient capable de tirer ses propres conclusions.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "remettre-en-question-01",
+    "mot": "remettre en question",
+    "nature": "locution verbale",
+    "sens": "Examiner de nouveau une idée admise pour vérifier si elle reste justifiée.",
+    "definition_simple": "Examiner de nouveau une idée admise pour vérifier si elle reste justifiée.",
+    "exemple_courant": "Une découverte remet en question une ancienne explication.",
+    "exemple_litteraire": "Fontenelle remet en question certaines de ses conjectures.",
+    "categories": [
+      "general-abstrait",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "soumettre-a-l-epreuve-01",
+    "mot": "soumettre à l'épreuve",
+    "nature": "locution verbale",
+    "sens": "Confronter une idée à un test, à des faits ou à un raisonnement pour en examiner la solidité.",
+    "definition_simple": "Confronter une idée à un test, à des faits ou à un raisonnement pour en examiner la solidité.",
+    "exemple_courant": "Les chercheurs soumettent leur hypothèse à l'épreuve des observations.",
+    "exemple_litteraire": "Fontenelle soumet ses conjectures à l'épreuve du raisonnement.",
+    "categories": [
+      "general-abstrait",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "donnee-01",
+    "mot": "donnée",
+    "nature": "nom féminin",
+    "sens": "Information recueillie ou disponible sur laquelle peut s'appuyer une étude.",
+    "definition_simple": "Information recueillie ou disponible sur laquelle peut s'appuyer une étude.",
+    "exemple_courant": "Les températures relevées constituent des données.",
+    "exemple_litteraire": "Fontenelle intègre de nouvelles données scientifiques au fil des rééditions.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "envisager-01",
+    "mot": "envisager",
+    "nature": "verbe transitif",
+    "sens": "Considérer une possibilité sans nécessairement l'adopter comme vraie.",
+    "definition_simple": "Considérer une possibilité sans nécessairement l'adopter comme vraie.",
+    "exemple_courant": "Elle envisage plusieurs solutions.",
+    "exemple_litteraire": "Le philosophe envisage la possibilité d'une Lune habitée.",
+    "categories": [
+      "general-abstrait",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "destabiliser-01",
+    "mot": "déstabiliser",
+    "nature": "verbe transitif",
+    "sens": "Troubler quelqu'un en ébranlant ses repères ou ses certitudes.",
+    "definition_simple": "Troubler quelqu'un en ébranlant ses repères ou ses certitudes.",
+    "exemple_courant": "Cette nouvelle inattendue le déstabilise.",
+    "exemple_litteraire": "La succession des hypothèses déstabilise la Marquise.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "intellect-01",
+    "mot": "intellect",
+    "nature": "nom masculin",
+    "sens": "Faculté de comprendre et de réfléchir.",
+    "definition_simple": "Faculté de comprendre et de réfléchir.",
+    "exemple_courant": "Ce jeu sollicite l'intellect.",
+    "exemple_litteraire": "La science devient une source de plaisir pour l'intellect.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "intelligible-01",
+    "mot": "intelligible",
+    "nature": "adjectif",
+    "sens": "Que l'on peut comprendre par l'esprit.",
+    "definition_simple": "Que l'on peut comprendre par l'esprit.",
+    "exemple_courant": "Son explication rend le problème intelligible.",
+    "exemple_litteraire": "L'analogie de l'opéra rend la nature intelligible.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
