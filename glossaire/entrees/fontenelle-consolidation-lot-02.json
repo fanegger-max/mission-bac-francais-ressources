@@ -3,8 +3,8 @@
     "id": "philosophie-01",
     "mot": "philosophie",
     "nature": "nom féminin",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
-    "definition_simple": "Au XVIIe siècle, étude rationnelle du monde et de la nature, qui englobe notamment les sciences.",
+    "sens": "philosophie naturelle",
+    "definition_simple": "Dans le contexte des Entretiens, étude de la nature et de ses phénomènes par la raison. Au XVIIe siècle, la philosophie englobe aussi des domaines aujourd'hui rattachés aux sciences.",
     "exemple_litteraire": "« traiter la philosophie » (Préface)",
     "categories": [
       "vocabulaire-ancien"
@@ -14,13 +14,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "La philosophie antique étudiait aussi la nature."
   },
   {
     "id": "philosophe-01",
     "mot": "philosophe",
     "nature": "nom masculin",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "étude rationnelle de la nature",
     "definition_simple": "Dans les Entretiens, personne qui étudie les phénomènes naturels et cherche à les expliquer par la raison.",
     "exemple_litteraire": "« les philosophes » (Premier Soir)",
     "categories": [
@@ -31,14 +32,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Dans ce texte ancien, le philosophe cherche à expliquer le mouvement des astres."
   },
   {
     "id": "sec-01",
     "mot": "sec",
     "nature": "adjectif",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
-    "definition_simple": "En parlant d'un discours, qui manque d'agrément et risque d'ennuyer par son austérité.",
+    "sens": "discours sans agrément",
+    "definition_simple": "En parlant d'un discours, peu agréable à écouter ou à lire, faute d'exemples, de variété ou de charme.",
     "exemple_litteraire": "« ni trop sèche pour les gens du monde » (Préface)",
     "categories": [
       "vocabulaire-ancien"
@@ -48,13 +50,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Son exposé est sec : il accumule les faits sans rendre le sujet intéressant."
   },
   {
     "id": "badin-01",
     "mot": "badin",
     "nature": "adjectif",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "ton léger",
     "definition_simple": "Qui adopte un ton léger, plaisant, parfois peu sérieux.",
     "exemple_litteraire": "« ni trop badine pour les savants » (Préface)",
     "categories": [
@@ -65,30 +68,32 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Il répond sur un ton badin pour détendre l'atmosphère."
   },
   {
     "id": "savant-01",
     "mot": "savant",
     "nature": "nom masculin",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "personne instruite",
     "definition_simple": "Personne qui possède des connaissances approfondies dans un domaine du savoir.",
     "exemple_litteraire": "« ni trop badine pour les savants » (Préface)",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Un savant étudie les propriétés de la matière."
   },
   {
     "id": "gens-du-monde-01",
     "mot": "gens du monde",
     "nature": "locution nominale",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "société mondaine",
     "definition_simple": "Personnes fréquentant la société mondaine, cultivées dans les usages sociaux mais pas nécessairement spécialistes des sciences.",
     "exemple_litteraire": "« ni trop sèche pour les gens du monde » (Préface)",
     "categories": [
@@ -99,30 +104,32 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Au XVIIe siècle, les gens du monde fréquentent les salons."
   },
   {
     "id": "piquer-la-curiosite-01",
     "mot": "piquer la curiosité",
     "nature": "locution verbale",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "éveil de la curiosité",
     "definition_simple": "Éveiller le désir de découvrir ou de comprendre quelque chose.",
     "exemple_litteraire": "« la matière la plus capable de piquer la curiosité » (Préface)",
     "categories": [
-      "vocabulaire-ancien"
+      "emotions-sentiments"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Cette énigme pique ma curiosité."
   },
   {
     "id": "matiere-01",
     "mot": "matière",
     "nature": "nom féminin",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "sujet d'étude",
     "definition_simple": "Sujet dont on parle ou que l'on étudie.",
     "exemple_litteraire": "« la matière la plus capable de piquer la curiosité » (Préface)",
     "categories": [
@@ -133,47 +140,50 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "La matière de cet exposé est la liberté."
   },
   {
     "id": "uniforme-01",
     "mot": "uniforme",
     "nature": "adjectif",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "absence de variation",
     "definition_simple": "Qui présente peu de variations, toujours semblable à lui-même.",
     "exemple_litteraire": "« le spectacle du jour est trop uniforme » (Premier Soir)",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Le paysage est uniforme sur plusieurs kilomètres."
   },
   {
     "id": "tacher-01",
     "mot": "tâcher",
     "nature": "verbe",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "effort",
     "definition_simple": "S'efforcer de faire quelque chose.",
     "exemple_litteraire": "« j’ai tâché de l’amener à un point » (Préface)",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Je tâche de comprendre cette règle."
   },
   {
     "id": "convenir-01",
     "mot": "convenir",
     "nature": "verbe",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "adaptation",
     "definition_simple": "Être adapté à quelqu'un ou à une situation.",
     "exemple_litteraire": "« où la philosophie convînt à tout le monde » (Préface)",
     "categories": [
@@ -184,13 +194,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Cette méthode convient aux débutants."
   },
   {
     "id": "ouir-01",
     "mot": "ouïr",
     "nature": "verbe transitif",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "audition, emploi ancien",
     "definition_simple": "Entendre, notamment dans l'expression ouïr parler de quelque chose.",
     "exemple_litteraire": "« qui n’a jamais ouï parler de ces choses-là » (Préface)",
     "categories": [
@@ -201,14 +212,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Dans un récit ancien : je n'ai jamais ouï parler de cette affaire."
   },
   {
     "id": "teinture-01",
     "mot": "teinture",
     "nature": "nom féminin",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
-    "definition_simple": "Au sens figuré ancien, connaissance superficielle ou rudimentaire d'un domaine.",
+    "sens": "connaissance élémentaire, emploi ancien",
+    "definition_simple": "Dans cet emploi ancien, quelques connaissances élémentaires dans un domaine.",
     "exemple_litteraire": "« n’a nulle teinture de science » (Préface)",
     "categories": [
       "vocabulaire-ancien"
@@ -218,13 +230,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Dans un texte ancien : il possède une légère teinture de latin, c'est-à-dire quelques connaissances."
   },
   {
     "id": "entendre-01",
     "mot": "entendre",
     "nature": "verbe transitif",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "compréhension",
     "definition_simple": "Dans ce contexte, comprendre le sens de ce qui est dit.",
     "exemple_litteraire": "« entendre ce qu’on lui dit » (Préface)",
     "categories": [
@@ -235,14 +248,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Dans un texte ancien : j'entends votre propos, c'est-à-dire je le comprends."
   },
   {
     "id": "ne-pas-laisser-de-01",
     "mot": "ne pas laisser de",
     "nature": "locution verbale",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
-    "definition_simple": "Ne pas manquer de faire quelque chose, le faire malgré un obstacle ou une circonstance contraire.",
+    "sens": "action malgré un obstacle, emploi ancien",
+    "definition_simple": "Faire tout de même quelque chose, malgré ce qui pourrait l'empêcher.",
     "exemple_litteraire": "« elle ne laisse pas d’entendre ce qu’on lui dit » (Préface)",
     "categories": [
       "vocabulaire-ancien"
@@ -252,64 +266,68 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Dans un récit ancien : malgré sa fatigue, il ne laisse pas de travailler, c'est-à-dire qu'il travaille tout de même."
   },
   {
     "id": "nettement-01",
     "mot": "nettement",
     "nature": "adverbe",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "clarté",
     "definition_simple": "De façon claire et précise.",
     "exemple_litteraire": "« se représenter nettement » (Préface)",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Elle distingue nettement les deux notions."
   },
   {
     "id": "se-representer-01",
     "mot": "se représenter",
     "nature": "verbe pronominal",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "image mentale",
     "definition_simple": "Former mentalement une image ou une idée de quelque chose.",
     "exemple_litteraire": "« se représenter nettement » (Préface)",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Imagine le trajet pour te le représenter."
   },
   {
     "id": "confusion-01",
     "mot": "confusion",
     "nature": "nom féminin",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "désordre des idées",
     "definition_simple": "Mélange désordonné d'idées ou d'éléments que l'on ne distingue plus clairement.",
     "exemple_litteraire": "« ranger dans sa tête sans confusion les tourbillons et les mondes » (Préface)",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "La ressemblance des noms crée une confusion."
   },
   {
     "id": "troupe-choisie-01",
     "mot": "troupe choisie",
     "nature": "locution nominale",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "groupe sélectionné",
     "definition_simple": "Groupe restreint de personnes sélectionnées.",
     "exemple_litteraire": "« troupe choisie » (Sixième Soir)",
     "categories": [
@@ -320,13 +338,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Dans un récit ancien, une troupe choisie de lecteurs se réunit."
   },
   {
     "id": "mystere-01",
     "mot": "mystère",
     "nature": "nom masculin",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "savoir réservé",
     "definition_simple": "Connaissance ou réalité cachée, réservée à ceux qui peuvent y accéder.",
     "exemple_litteraire": "« mystères dans le peuple » (Sixième Soir)",
     "categories": [
@@ -337,13 +356,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Les initiés gardent le mystère de leur cérémonie."
   },
   {
     "id": "peuple-01",
     "mot": "peuple",
     "nature": "nom masculin",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "groupe exclu du savoir, contexte polémique",
     "definition_simple": "Dans ce passage, ensemble des personnes que le philosophe juge incapables de raisonner, y compris certains mondains.",
     "exemple_litteraire": "« mystères dans le peuple » (Sixième Soir)",
     "categories": [
@@ -354,13 +374,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Dans ce passage ancien, le mot peuple désigne ceux que le locuteur exclut du cercle des esprits éclairés."
   },
   {
     "id": "tout-au-long-01",
     "mot": "tout au long",
     "nature": "locution adverbiale",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "exposé détaillé",
     "definition_simple": "En détail, sans abréger.",
     "exemple_litteraire": "« m’être fait expliquer tout au long une chose si aisée » (Deuxième Soir)",
     "categories": [
@@ -371,47 +392,50 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Dans un récit ancien : il raconte l'affaire tout au long, sans rien abréger."
   },
   {
     "id": "grave-01",
     "mot": "grave",
     "nature": "adjectif",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "sérieux",
     "definition_simple": "Qui présente un caractère sérieux ou important.",
     "exemple_litteraire": "« ce ton frivole convient aux sujets graves » (Diderot, Le Rêve de d’Alembert (cité dans le cours))",
     "categories": [
-      "vocabulaire-ancien"
+      "jugement-valeurs"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "La guerre est un sujet grave."
   },
   {
     "id": "guere-01",
     "mot": "guère",
     "nature": "adverbe",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "faible quantité",
     "definition_simple": "Peu, pas beaucoup, généralement employé avec ne.",
     "exemple_litteraire": "« ne vous embarrassez vous guère » (Premier Soir)",
     "categories": [
-      "vocabulaire-ancien"
+      "general-abstrait"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Il ne parle guère pendant le repas."
   },
   {
     "id": "s-embarrasser-de-01",
     "mot": "s'embarrasser de",
     "nature": "locution verbale",
-    "sens": "Sens dans le contexte de Fontenelle et de son cours",
+    "sens": "préoccupation",
     "definition_simple": "Se soucier de quelque chose, s'en préoccuper.",
     "exemple_litteraire": "« ne vous embarrassez vous guère de deviner » (Premier Soir)",
     "categories": [
@@ -422,6 +446,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "exemple_courant": "Ne vous embarrassez pas de ces détails : ne vous en préoccupez pas."
   }
 ]
