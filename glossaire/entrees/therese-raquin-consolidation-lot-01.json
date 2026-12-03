@@ -1,0 +1,560 @@
+[
+  {
+    "id": "instabilite-01",
+    "mot": "instabilité",
+    "nature": "nom féminin",
+    "sens": "absence de stabilité",
+    "definition_simple": "Situation qui change souvent et ne dure pas dans un état donné.",
+    "exemple_courant": "L'instabilité du sol rend la construction difficile.",
+    "exemple_litteraire": "Le cours souligne l'instabilité politique du XIXe siècle.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "affrontement-01",
+    "mot": "affrontement",
+    "nature": "nom masculin",
+    "sens": "opposition conflictuelle",
+    "definition_simple": "Conflit entre des personnes ou des groupes qui s'opposent directement.",
+    "exemple_courant": "Un affrontement oppose deux équipes.",
+    "exemple_litteraire": "Le contexte historique évoque des affrontements meurtriers.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "mutation-01",
+    "mot": "mutation",
+    "nature": "nom féminin",
+    "sens": "transformation profonde",
+    "definition_simple": "Changement important qui transforme durablement une réalité.",
+    "exemple_courant": "Le quartier connaît une mutation rapide.",
+    "exemple_litteraire": "Les romantiques expriment leur mélancolie face à un monde en mutation.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "emergence-01",
+    "mot": "émergence",
+    "nature": "nom féminin",
+    "sens": "apparition progressive",
+    "definition_simple": "Apparition ou développement d'une réalité nouvelle.",
+    "exemple_courant": "On observe l'émergence de nouveaux métiers.",
+    "exemple_litteraire": "Le cours évoque l'émergence du roman du Moi.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "introspection-01",
+    "mot": "introspection",
+    "nature": "nom féminin",
+    "sens": "examen de soi",
+    "definition_simple": "Observation et analyse de ses propres pensées, sentiments et réactions.",
+    "exemple_courant": "Elle prend le temps de faire son introspection.",
+    "exemple_litteraire": "Le roman du Moi permet aux écrivains de pratiquer l'introspection.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "inaugurer-01",
+    "mot": "inaugurer",
+    "nature": "verbe",
+    "sens": "commencement",
+    "definition_simple": "Marquer le début d'une activité, d'une période ou d'une manière nouvelle de faire.",
+    "exemple_courant": "Ce spectacle inaugure une nouvelle saison.",
+    "exemple_litteraire": "Le cours présente Balzac comme celui qui inaugure le roman moderne.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "terreau-01",
+    "mot": "terreau",
+    "nature": "nom masculin",
+    "sens": "conditions favorables, sens figuré",
+    "definition_simple": "Ensemble de conditions qui favorisent le développement de quelque chose.",
+    "exemple_courant": "La confiance constitue un terreau favorable à la coopération.",
+    "exemple_litteraire": "Le roman balzacien constitue un terreau pour le réalisme.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "globalite-01",
+    "mot": "globalité",
+    "nature": "nom féminin",
+    "sens": "ensemble",
+    "definition_simple": "Caractère de ce qui est considéré dans son ensemble, sans se limiter à une partie.",
+    "exemple_courant": "Il faut examiner le problème dans sa globalité.",
+    "exemple_litteraire": "Le réalisme cherche à peindre la société dans sa globalité.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "constructions": [
+      "considérer quelque chose dans sa globalité"
+    ]
+  },
+  {
+    "id": "fidele-01",
+    "mot": "fidèle",
+    "nature": "adjectif",
+    "sens": "conformité à la réalité",
+    "definition_simple": "Qui respecte précisément ce qu'il représente ou reproduit.",
+    "exemple_courant": "Ce dessin est fidèle au modèle.",
+    "exemple_litteraire": "Le roman réaliste cherche à être fidèle au réel.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "preoccupation-01",
+    "mot": "préoccupation",
+    "nature": "nom féminin",
+    "sens": "objet d'attention",
+    "definition_simple": "Sujet auquel on accorde beaucoup d'attention, souvent parce qu'il inquiète ou importe.",
+    "exemple_courant": "Le logement est une préoccupation majeure.",
+    "exemple_litteraire": "Le cours évoque les préoccupations financières des personnages réalistes.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "financier-01",
+    "mot": "financier",
+    "nature": "adjectif",
+    "sens": "relatif à l'argent",
+    "definition_simple": "Qui concerne l'argent, les dépenses ou les ressources économiques.",
+    "exemple_courant": "Ils rencontrent des difficultés financières.",
+    "exemple_litteraire": "Les préoccupations financières font partie des thèmes réalistes.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "orphelin-01",
+    "mot": "orphelin",
+    "nature": "nom masculin ou adjectif",
+    "sens": "perte parentale",
+    "definition_simple": "Enfant qui a perdu l'un de ses parents ou les deux.",
+    "exemple_courant": "Un enfant orphelin est accueilli par sa famille.",
+    "exemple_litteraire": "Thérèse, orpheline, est élevée par sa tante.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "protecteur-01",
+    "mot": "protecteur",
+    "nature": "adjectif",
+    "sens": "protection",
+    "definition_simple": "Qui cherche à préserver quelqu'un d'un danger ou d'une difficulté.",
+    "exemple_courant": "Son frère est très protecteur envers elle.",
+    "exemple_litteraire": "Mme Raquin est très protectrice envers Camille.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "malaise-01",
+    "mot": "malaise",
+    "nature": "nom masculin",
+    "sens": "inconfort moral",
+    "definition_simple": "Sentiment de gêne ou de mal-être.",
+    "exemple_courant": "Un silence prolongé crée un malaise.",
+    "exemple_litteraire": "Thérèse éprouve un profond malaise dans son existence familiale.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "denue-de-01",
+    "mot": "dénué de",
+    "nature": "locution adjectivale",
+    "sens": "absence",
+    "definition_simple": "Qui ne possède pas ce dont il est question.",
+    "exemple_courant": "Son propos est dénué de logique.",
+    "exemple_litteraire": "Thérèse mène une existence dénuée de relief.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "constructions": [
+      "être dénué de quelque chose"
+    ]
+  },
+  {
+    "id": "relief-01",
+    "mot": "relief",
+    "nature": "nom masculin",
+    "sens": "intérêt, sens figuré",
+    "definition_simple": "Caractère de ce qui ressort et attire l'attention par son intérêt ou sa variété.",
+    "exemple_courant": "Cette anecdote donne du relief au récit.",
+    "exemple_litteraire": "L'existence de Thérèse est présentée comme dénuée de relief.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "consumer-01",
+    "mot": "consumer",
+    "nature": "verbe",
+    "sens": "destruction progressive, sens figuré",
+    "definition_simple": "Épuiser ou détruire peu à peu, notamment sous l'effet d'un sentiment intense.",
+    "exemple_courant": "L'inquiétude le consume.",
+    "exemple_litteraire": "Une passion amoureuse consume Thérèse et Laurent.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "confusions": [
+      "Consumer signifie brûler ou épuiser progressivement ; consommer signifie notamment utiliser ou absorber."
+    ]
+  },
+  {
+    "id": "dominical-01",
+    "mot": "dominical",
+    "nature": "adjectif",
+    "sens": "relatif au dimanche",
+    "definition_simple": "Qui a lieu le dimanche.",
+    "exemple_courant": "Ils font leur promenade dominicale.",
+    "exemple_litteraire": "Le meurtre de Camille survient lors d'une promenade dominicale.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "conjugal-01",
+    "mot": "conjugal",
+    "nature": "adjectif",
+    "sens": "relatif au mariage",
+    "definition_simple": "Qui concerne les relations entre époux.",
+    "exemple_courant": "Le couple partage la vie conjugale.",
+    "exemple_litteraire": "La vie conjugale de Thérèse et Laurent est marquée par les remords.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "mutuel-01",
+    "mot": "mutuel",
+    "nature": "adjectif",
+    "sens": "réciprocité",
+    "definition_simple": "Qui existe dans les deux sens entre plusieurs personnes.",
+    "exemple_courant": "Le respect mutuel facilite le dialogue.",
+    "exemple_litteraire": "Les époux éprouvent un rejet mutuel.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "incarner-01",
+    "mot": "incarner",
+    "nature": "verbe",
+    "sens": "représentation concrète",
+    "definition_simple": "Représenter concrètement une idée, une qualité ou un type de personnage.",
+    "exemple_courant": "Ce héros incarne le courage.",
+    "exemple_litteraire": "Thérèse incarne un tempérament nerveux dans l'étude de Zola.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "adequation-01",
+    "mot": "adéquation",
+    "nature": "nom féminin",
+    "sens": "correspondance",
+    "definition_simple": "Correspondance entre deux éléments qui s'accordent ou sont adaptés l'un à l'autre.",
+    "exemple_courant": "On vérifie l'adéquation du matériel aux besoins.",
+    "exemple_litteraire": "Le milieu familial est peu en adéquation avec le tempérament de Thérèse.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "constructions": [
+      "être en adéquation avec quelque chose"
+    ]
+  },
+  {
+    "id": "monotonie-01",
+    "mot": "monotonie",
+    "nature": "nom féminin",
+    "sens": "absence de variété",
+    "definition_simple": "Caractère de ce qui se répète sans changement et peut provoquer l'ennui.",
+    "exemple_courant": "Elle cherche à rompre la monotonie de ses journées.",
+    "exemple_litteraire": "L'arrivée de Laurent rompt la monotonie de l'existence de Thérèse.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "tolerer-01",
+    "mot": "tolérer",
+    "nature": "verbe",
+    "sens": "acceptation malgré le désaccord",
+    "definition_simple": "Accepter ou supporter quelque chose sans nécessairement l'apprécier.",
+    "exemple_courant": "Il tolère le bruit pendant les travaux.",
+    "exemple_litteraire": "Thérèse tolère Camille sans éprouver d'amour pour lui.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "se-substituer-01",
+    "mot": "se substituer",
+    "nature": "verbe pronominal",
+    "sens": "remplacement",
+    "definition_simple": "Prendre la place de quelqu'un ou de quelque chose.",
+    "exemple_courant": "Un nouveau règlement se substitue à l'ancien.",
+    "exemple_litteraire": "Les remords se substituent à la passion amoureuse.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "constructions": [
+      "se substituer à quelque chose"
+    ]
+  },
+  {
+    "id": "culminant-01",
+    "mot": "culminant",
+    "nature": "adjectif",
+    "sens": "intensité maximale",
+    "definition_simple": "Qui atteint le niveau le plus élevé.",
+    "exemple_courant": "Le point culminant du récit surprend le lecteur.",
+    "exemple_litteraire": "Le cours présente le meurtre comme le point culminant de la passion.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "issue-01",
+    "mot": "issue",
+    "nature": "nom féminin",
+    "sens": "solution ou sortie",
+    "definition_simple": "Moyen de sortir d'une situation ou résultat auquel elle aboutit.",
+    "exemple_courant": "Ils cherchent une issue au conflit.",
+    "exemple_litteraire": "Les personnages ne voient plus d'autre issue à leur situation.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "etrique-01",
+    "mot": "étriqué",
+    "nature": "adjectif",
+    "sens": "manque d'espace ou de possibilités",
+    "definition_simple": "Qui est trop limité et laisse peu de place à la liberté ou au développement.",
+    "exemple_courant": "Il refuse une vision étriquée du monde.",
+    "exemple_litteraire": "Le cours décrit la vie initiale de Thérèse comme étriquée.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "transcender-01",
+    "mot": "transcender",
+    "nature": "verbe",
+    "sens": "dépassement",
+    "definition_simple": "Dépasser les limites habituelles de quelque chose.",
+    "exemple_courant": "L'art peut transcender une expérience personnelle.",
+    "exemple_litteraire": "Le cours indique que le désir de Laurent transcende son tempérament.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "enclin-01",
+    "mot": "enclin",
+    "nature": "adjectif",
+    "sens": "tendance",
+    "definition_simple": "Qui a naturellement tendance à faire quelque chose.",
+    "exemple_courant": "Il est enclin à éviter les conflits.",
+    "exemple_litteraire": "Laurent est initialement peu enclin à fournir des efforts.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "constructions": [
+      "être enclin à faire quelque chose"
+    ]
+  }
+]
