@@ -1,0 +1,672 @@
+[
+  {
+    "id": "devotion-01",
+    "mot": "dévotion",
+    "nature": "nom féminin",
+    "sens": "attachement religieux",
+    "definition_simple": "Attachement profond à une religion, manifesté notamment par la prière et les pratiques religieuses.",
+    "exemple_courant": "Elle prie chaque jour avec dévotion.",
+    "exemple_litteraire": "La dévotion peut déterminer les choix d'un personnage.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "dévot"
+    ],
+    "constructions": [
+      "faire preuve de dévotion"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "vocation-01",
+    "mot": "vocation",
+    "nature": "nom féminin",
+    "sens": "appel à la vie religieuse",
+    "definition_simple": "Sentiment d'être appelé à consacrer sa vie à Dieu.",
+    "exemple_courant": "Elle envisage la vie monastique par vocation.",
+    "exemple_litteraire": "La vocation religieuse entre en conflit avec le désir amoureux.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "vocation religieuse"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "couvent-01",
+    "mot": "couvent",
+    "nature": "nom masculin",
+    "sens": "communauté religieuse et son lieu de vie",
+    "definition_simple": "Lieu où des religieux ou des religieuses vivent en communauté.",
+    "exemple_courant": "Le couvent accueille des visiteurs dans son jardin.",
+    "exemple_litteraire": "Le couvent constitue un cadre d'éducation religieuse.",
+    "categories": [
+      "histoire-culture",
+      "vocabulaire-concret"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "entrer au couvent"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "prendre-le-voile-01",
+    "mot": "prendre le voile",
+    "nature": "locution verbale",
+    "sens": "entrée dans la vie religieuse",
+    "definition_simple": "Devenir religieuse en s'engageant dans une communauté.",
+    "exemple_courant": "Dans ce récit ancien, une jeune femme décide de prendre le voile.",
+    "exemple_litteraire": "Le projet de prendre le voile peut s'opposer à celui du mariage.",
+    "categories": [
+      "histoire-culture",
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "décider de prendre le voile"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "nonne-01",
+    "mot": "nonne",
+    "nature": "nom féminin",
+    "sens": "religieuse",
+    "definition_simple": "Femme appartenant à une communauté religieuse et menant une vie consacrée à Dieu.",
+    "exemple_courant": "Une nonne accueille les visiteurs du monastère.",
+    "exemple_litteraire": "Les récits des nonnes peuvent influencer une héroïne.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "une nonne du couvent"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "chapelet-01",
+    "mot": "chapelet",
+    "nature": "nom masculin",
+    "sens": "objet de prière",
+    "definition_simple": "Ensemble de grains enfilés que l'on fait passer entre ses doigts pour compter certaines prières.",
+    "exemple_courant": "Elle tient un chapelet dans sa main.",
+    "exemple_litteraire": "Le chapelet peut caractériser la pratique religieuse d'un personnage.",
+    "categories": [
+      "histoire-culture",
+      "vocabulaire-concret"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "égrener son chapelet"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "crucifix-01",
+    "mot": "crucifix",
+    "nature": "nom masculin",
+    "sens": "croix représentant Jésus crucifié",
+    "definition_simple": "Croix sur laquelle est représenté Jésus Christ crucifié.",
+    "exemple_courant": "Un crucifix est accroché au mur de la chapelle.",
+    "exemple_litteraire": "Le crucifix peut prendre une valeur symbolique dans une scène.",
+    "categories": [
+      "histoire-culture",
+      "vocabulaire-concret"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "porter un crucifix"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "oratoire-01",
+    "mot": "oratoire",
+    "nature": "nom masculin",
+    "sens": "lieu de prière",
+    "definition_simple": "Petit lieu aménagé pour la prière, parfois situé dans une demeure privée.",
+    "exemple_courant": "Un petit oratoire se trouve dans le château.",
+    "exemple_litteraire": "Le choix de l'oratoire donne une dimension religieuse à la scène.",
+    "categories": [
+      "histoire-culture",
+      "vocabulaire-concret"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "prier dans un oratoire"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "celeste-01",
+    "mot": "céleste",
+    "nature": "adjectif",
+    "sens": "relatif au ciel religieux",
+    "definition_simple": "Qui se rapporte au ciel considéré comme le domaine de Dieu.",
+    "exemple_courant": "Dans un chant religieux, il est question de la gloire céleste.",
+    "exemple_litteraire": "L'amour céleste s'oppose à l'amour humain dans certains discours.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "amour céleste"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "terrestre-01",
+    "mot": "terrestre",
+    "nature": "adjectif",
+    "sens": "relatif à la vie humaine",
+    "definition_simple": "Qui appartient à la vie sur terre, par opposition à une existence divine ou spirituelle.",
+    "exemple_courant": "Le texte oppose la vie terrestre à la vie après la mort.",
+    "exemple_litteraire": "L'amour terrestre implique les limites de la condition humaine.",
+    "categories": [
+      "histoire-culture",
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "amour terrestre"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "sacre-01",
+    "mot": "sacré",
+    "nature": "adjectif",
+    "sens": "caractère religieux",
+    "definition_simple": "Qui est lié à la religion et considéré comme digne d'un respect particulier.",
+    "exemple_courant": "Ce lieu est sacré pour les fidèles.",
+    "exemple_litteraire": "Un lieu sacré peut renforcer la solennité d'une scène.",
+    "categories": [
+      "histoire-culture",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "sacraliser"
+    ],
+    "constructions": [
+      "lieu sacré"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "sacraliser-01",
+    "mot": "sacraliser",
+    "nature": "verbe transitif",
+    "sens": "attribution d'une valeur sacrée",
+    "definition_simple": "Donner à une personne, une chose ou une idée un caractère sacré ou une valeur presque intouchable.",
+    "exemple_courant": "Certains sacralisent les traditions familiales.",
+    "exemple_litteraire": "Un discours peut sacraliser l'amour en lui donnant une valeur supérieure.",
+    "categories": [
+      "verbes-analyse",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "sacralisation"
+    ],
+    "constructions": [
+      "sacraliser une valeur"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "serment-01",
+    "mot": "serment",
+    "nature": "nom masculin",
+    "sens": "promesse solennelle",
+    "definition_simple": "Promesse faite avec une grande solennité, par laquelle on s'engage à respecter sa parole.",
+    "exemple_courant": "Le témoin prête serment devant le tribunal.",
+    "exemple_litteraire": "Le serment donne à la parole une valeur d'engagement.",
+    "categories": [
+      "relations-humaines",
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "prêter serment"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "paroisse-01",
+    "mot": "paroisse",
+    "nature": "nom féminin",
+    "sens": "communauté chrétienne locale",
+    "definition_simple": "Communauté chrétienne rattachée à une église et à un territoire.",
+    "exemple_courant": "Les habitants participent à une fête de la paroisse.",
+    "exemple_litteraire": "Le curé de la paroisse représente une autorité religieuse locale.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "curé de la paroisse"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "office-01",
+    "mot": "office",
+    "nature": "nom masculin",
+    "sens": "cérémonie religieuse",
+    "definition_simple": "Ensemble de prières ou cérémonie célébrée selon les usages d'une religion.",
+    "exemple_courant": "Les fidèles assistent à l'office du matin.",
+    "exemple_litteraire": "L'évocation de l'office situe la scène dans un univers religieux.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "assister à l'office"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "onction-01",
+    "mot": "onction",
+    "nature": "nom féminin",
+    "sens": "douceur solennelle dans la manière de parler",
+    "definition_simple": "Manière de parler avec une douceur et une gravité marquées, parfois affectées.",
+    "exemple_courant": "Il prononce son discours avec une onction qui paraît exagérée.",
+    "exemple_litteraire": "L'onction d'un discours peut contribuer à la caricature.",
+    "categories": [
+      "vocabulaire-ancien",
+      "jugement-valeurs"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "parler avec onction"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "componction-01",
+    "mot": "componction",
+    "nature": "nom féminin",
+    "sens": "gravité affectée",
+    "definition_simple": "Attitude très grave et recueillie, qui peut paraître exagérée ou peu naturelle.",
+    "exemple_courant": "Il annonce une nouvelle banale avec componction.",
+    "exemple_litteraire": "La componction d'un personnage peut produire un effet comique.",
+    "categories": [
+      "vocabulaire-ancien",
+      "jugement-valeurs"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "avec componction"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "convenances-01",
+    "mot": "convenances",
+    "nature": "nom féminin pluriel",
+    "sens": "règles sociales de comportement",
+    "definition_simple": "Règles de comportement qu'un groupe social considère comme correctes ou acceptables.",
+    "exemple_courant": "Elle respecte les convenances lors d'une cérémonie officielle.",
+    "exemple_litteraire": "Les convenances peuvent empêcher l'expression libre des sentiments.",
+    "categories": [
+      "relations-humaines",
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "convenable"
+    ],
+    "constructions": [
+      "respecter les convenances"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "malseant-01",
+    "mot": "malséant",
+    "nature": "adjectif",
+    "sens": "contraire aux convenances",
+    "definition_simple": "Qui est jugé incorrect ou déplacé selon les règles de comportement d'une société.",
+    "exemple_courant": "Il était autrefois jugé malséant de parler ainsi à table.",
+    "exemple_litteraire": "Le terme malséant traduit un jugement fondé sur les convenances.",
+    "categories": [
+      "vocabulaire-ancien",
+      "jugement-valeurs"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "il est malséant de"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "mondain-01",
+    "mot": "mondain",
+    "nature": "adjectif",
+    "sens": "relatif à la vie en société privilégiée",
+    "definition_simple": "Qui concerne les relations, les rencontres et les divertissements des milieux sociaux aisés ou influents.",
+    "exemple_courant": "Elle participe à une réception mondaine.",
+    "exemple_litteraire": "Le salon mondain constitue un cadre de sociabilité.",
+    "categories": [
+      "histoire-culture",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "mondanité"
+    ],
+    "constructions": [
+      "société mondaine"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "noblesse-01",
+    "mot": "noblesse",
+    "nature": "nom féminin",
+    "sens": "groupe social privilégié historique",
+    "definition_simple": "Groupe social qui possède traditionnellement des titres et des privilèges, souvent transmis par la naissance.",
+    "exemple_courant": "Cette famille appartenait à la noblesse sous l'Ancien Régime.",
+    "exemple_litteraire": "L'appartenance à la noblesse peut déterminer les attentes matrimoniales.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "appartenir à la noblesse"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "bien-ne-01",
+    "mot": "bien né",
+    "nature": "locution adjectivale",
+    "sens": "issu d'une famille socialement privilégiée",
+    "definition_simple": "Qui est issu d'une famille considérée comme noble ou de haut rang social.",
+    "exemple_courant": "Dans ce roman ancien, les familles bien nées se fréquentent.",
+    "exemple_litteraire": "L'expression bien né révèle une hiérarchie fondée sur la naissance.",
+    "categories": [
+      "histoire-culture",
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "gens bien nés"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "soeur-de-lait-01",
+    "mot": "sœur de lait",
+    "nature": "locution nominale féminine",
+    "sens": "lien par une même nourrice",
+    "definition_simple": "Fille qui a été allaitée par la même femme qu'une autre personne, sans être nécessairement sa sœur biologique.",
+    "exemple_courant": "Les deux enfants élevés par la même nourrice sont sœurs de lait.",
+    "exemple_litteraire": "Le lien de sœur de lait peut rapprocher des personnages de milieux différents.",
+    "categories": [
+      "histoire-culture",
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "être la sœur de lait de"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "nourrice-01",
+    "mot": "nourrice",
+    "nature": "nom féminin",
+    "sens": "femme chargée d'allaiter un enfant",
+    "definition_simple": "Femme qui allaite un enfant qui n'est pas le sien, souvent en échange d'une rémunération.",
+    "exemple_courant": "Autrefois, certaines familles confiaient leur bébé à une nourrice.",
+    "exemple_litteraire": "La présence d'une nourrice éclaire les usages sociaux d'une époque.",
+    "categories": [
+      "histoire-culture",
+      "vocabulaire-ancien"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "confier un enfant à une nourrice"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "matrimonial-01",
+    "mot": "matrimonial",
+    "nature": "adjectif",
+    "sens": "relatif au mariage",
+    "definition_simple": "Qui concerne le mariage ou les projets de mariage.",
+    "exemple_courant": "La famille discute d'un projet matrimonial.",
+    "exemple_litteraire": "L'enjeu matrimonial organise souvent l'intrigue comique.",
+    "categories": [
+      "histoire-culture",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "projet matrimonial"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "marital-01",
+    "mot": "marital",
+    "nature": "adjectif",
+    "sens": "relatif à la vie des époux",
+    "definition_simple": "Qui concerne la vie commune des personnes mariées.",
+    "exemple_courant": "Ils rencontrent des difficultés dans leur vie maritale.",
+    "exemple_litteraire": "Le personnage imagine une vie maritale sans bonheur.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "vie maritale"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "prejuge-01",
+    "mot": "préjugé",
+    "nature": "nom masculin",
+    "sens": "jugement préalable non examiné",
+    "definition_simple": "Opinion adoptée à l'avance, sans examen suffisant des faits ou des personnes.",
+    "exemple_courant": "Il remet en question ses préjugés sur un métier.",
+    "exemple_litteraire": "La pièce peut dénoncer les préjugés sociaux.",
+    "categories": [
+      "jugement-valeurs",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "préjugé social"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "hierarchie-sociale-01",
+    "mot": "hiérarchie sociale",
+    "nature": "locution nominale féminine",
+    "sens": "classement des groupes sociaux",
+    "definition_simple": "Organisation d'une société en groupes qui n'ont pas le même pouvoir, le même prestige ou les mêmes ressources.",
+    "exemple_courant": "La richesse peut influencer la place dans la hiérarchie sociale.",
+    "exemple_litteraire": "La hiérarchie sociale explique certaines inégalités entre personnages.",
+    "categories": [
+      "histoire-culture",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "place dans la hiérarchie sociale"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "bienseance-01",
+    "mot": "bienséance",
+    "nature": "nom féminin",
+    "sens": "règles de ce qui est jugé acceptable",
+    "definition_simple": "Ensemble des règles qui définissent ce qu'il convient de montrer, de dire ou de faire dans un contexte donné.",
+    "exemple_courant": "La bienséance impose certaines règles lors d'une cérémonie.",
+    "exemple_litteraire": "Au théâtre classique, la bienséance limite notamment la représentation directe de certaines actions choquantes.",
+    "categories": [
+      "notions-litteraires",
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "règles de bienséance"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "disproportionne-01",
+    "mot": "disproportionné",
+    "nature": "adjectif",
+    "sens": "absence de proportion ou d'équilibre",
+    "definition_simple": "Qui présente un écart excessif entre deux éléments ou par rapport à ce qui serait attendu.",
+    "exemple_courant": "Sa réaction est disproportionnée par rapport à l'incident.",
+    "exemple_litteraire": "Le jugement porté sur une union disproportionnée peut révéler des préjugés sociaux.",
+    "categories": [
+      "jugement-valeurs",
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "disproportion"
+    ],
+    "constructions": [
+      "réaction disproportionnée"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
