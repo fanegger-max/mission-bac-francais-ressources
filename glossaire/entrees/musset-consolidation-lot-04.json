@@ -19,7 +19,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "expliciter",
+      "explicitement"
+    ],
+    "antonymes": [
+      "implicite"
+    ],
+    "entrees_associees": [
+      "implicite-01"
+    ],
+    "confusions": [
+      "L'explicite est directement formulé ; l'implicite doit être déduit."
+    ]
   },
   {
     "id": "sous-entendu-01",
@@ -41,7 +54,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "implicite-01"
+    ],
+    "confusions": [
+      "Implicite qualifie ce qui n'est pas directement exprimé ; un sous-entendu est une idée à déduire."
+    ]
   },
   {
     "id": "ambiguite-01",
@@ -63,7 +82,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "ambigu"
+    ]
   },
   {
     "id": "dissocier-01",
@@ -106,7 +128,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "dissimulation"
+    ],
+    "synonymes": [
+      "cacher"
+    ],
+    "antonymes": [
+      "révéler"
+    ],
+    "entrees_associees": [
+      "feindre-01"
+    ],
+    "confusions": [
+      "Feindre consiste à faire semblant ; dissimuler consiste à cacher."
+    ]
   },
   {
     "id": "delibere-01",
@@ -127,7 +164,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "intentionnel"
+    ],
+    "antonymes": [
+      "involontaire"
+    ]
   },
   {
     "id": "authenticite-01",
@@ -148,7 +191,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "authentique",
+      "inauthentique"
+    ],
+    "antonymes": [
+      "inauthenticité"
+    ],
+    "entrees_associees": [
+      "sincerite-01",
+      "inauthentique-01"
+    ],
+    "confusions": [
+      "La sincérité concerne l'accord entre ce que l'on exprime et ce que l'on pense ; l'authenticité concerne le caractère véritable.",
+      "Authenticité désigne le caractère véritable ; inauthentique qualifie ce qui ne l'est pas."
+    ]
   },
   {
     "id": "inauthentique-01",
@@ -169,7 +227,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "authentique",
+      "authenticité"
+    ],
+    "antonymes": [
+      "authentique"
+    ],
+    "entrees_associees": [
+      "factice-01",
+      "authenticite-01"
+    ],
+    "confusions": [
+      "Factice insiste sur le caractère artificiel ; inauthentique sur l'absence de caractère véritable.",
+      "Authenticité désigne le caractère véritable ; inauthentique qualifie ce qui ne l'est pas."
+    ]
   },
   {
     "id": "suspect-01",
@@ -211,7 +284,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "se méfier"
+    ]
   },
   {
     "id": "intonation-01",
@@ -254,7 +330,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "destinataire-01"
+    ],
+    "confusions": [
+      "L'interlocuteur participe à un échange ; le destinataire est la personne à qui le message est adressé."
+    ]
   },
   {
     "id": "destinataire-01",
@@ -275,7 +357,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "interlocuteur-01"
+    ],
+    "confusions": [
+      "L'interlocuteur participe à un échange ; le destinataire est la personne à qui le message est adressé."
+    ]
   },
   {
     "id": "triple-enonciation-01",
@@ -317,7 +405,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "proverbe"
+    ]
   },
   {
     "id": "adage-01",
@@ -360,7 +451,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "topos-01"
+    ],
+    "confusions": [
+      "Un cliché est banalisé par l'usage ; un topos est un motif littéraire traditionnel, pas nécessairement banal."
+    ]
   },
   {
     "id": "topos-01",
@@ -381,7 +478,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "cliche-01"
+    ],
+    "confusions": [
+      "Un cliché est banalisé par l'usage ; un topos est un motif littéraire traditionnel, pas nécessairement banal."
+    ]
   },
   {
     "id": "surjouer-01",
@@ -425,7 +528,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "déprécier",
+      "dépréciation"
+    ],
+    "entrees_associees": [
+      "pejoratif-01"
+    ],
+    "confusions": [
+      "Les deux termes sont proches : ils expriment un jugement défavorable."
+    ]
   },
   {
     "id": "categorique-01",
@@ -447,7 +560,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "catégoriquement"
+    ],
+    "entrees_associees": [
+      "peremptoire-01"
+    ],
+    "confusions": [
+      "Une affirmation catégorique est sans réserve ; une affirmation péremptoire tend en outre à exclure la discussion."
+    ]
   },
   {
     "id": "temperer-01",
@@ -468,7 +590,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "atténuer",
+      "modérer"
+    ]
   },
   {
     "id": "accabler-01",
@@ -512,7 +638,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "survenir",
+      "se produire"
+    ]
   },
   {
     "id": "apprehender-01",
@@ -533,7 +663,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "saisir",
+      "comprendre"
+    ]
   },
   {
     "id": "interiorite-01",
@@ -555,7 +689,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "intérieur",
+      "intérioriser"
+    ]
   },
   {
     "id": "correspondance-01",
