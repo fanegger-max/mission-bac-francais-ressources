@@ -70,14 +70,14 @@
     "mot": "recueilli",
     "nature": "adjectif",
     "sens": "concentration intérieure",
-    "definition_simple": "Absorbé dans une pensée ou un sentiment, dans une attitude calme et attentive.",
+    "definition_simple": "Très concentré sur ses pensées ou ses sentiments, dans une attitude calme.",
     "exemple_courant": "Le public écoute dans un silence recueilli.",
     "exemple_litteraire": "L'expression extase recueillie associe ravissement et concentration intérieure.",
     "categories": [
       "emotions-sentiments"
     ],
     "priorite": "complementaire",
-    "objectif_lexical": "comprehension-et-reemploi",
+    "objectif_lexical": "comprehension",
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
@@ -133,7 +133,7 @@
     "nature": "nom féminin",
     "sens": "inquiétude intense",
     "definition_simple": "Sentiment de peur ou d'inquiétude profonde, parfois sans danger clairement identifié.",
-    "exemple_courant": "L'attente des résultats provoque une angoisse.",
+    "exemple_courant": "L'attente des résultats lui cause une profonde angoisse.",
     "exemple_litteraire": "La rencontre de Laurent suscite chez Thérèse une angoisse nerveuse.",
     "categories": [
       "emotions-sentiments"
@@ -154,7 +154,7 @@
     "exemple_courant": "Cette nouvelle la trouble.",
     "exemple_litteraire": "La nature sanguine de Laurent trouble Thérèse.",
     "categories": [
-      "verbes-analyse"
+      "emotions-sentiments"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -208,7 +208,7 @@
     "exemple_courant": "Elle jouit d'une grande liberté.",
     "exemple_litteraire": "Laurent cherche à jouir des bonnes choses sans se fatiguer.",
     "categories": [
-      "verbes-analyse"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -225,11 +225,11 @@
     "mot": "posséder",
     "nature": "verbe",
     "sens": "appropriation d'autrui, sens figuré",
-    "definition_simple": "Chercher à disposer d'une personne comme si elle nous appartenait.",
+    "definition_simple": "Dans une relation, vouloir disposer de l'autre comme s'il nous appartenait.",
     "exemple_courant": "Dans une relation, vouloir posséder l'autre revient à nier son autonomie.",
     "exemple_litteraire": "Laurent veut posséder Thérèse pour lui tout seul.",
     "categories": [
-      "verbes-analyse"
+      "relations-humaines"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -265,7 +265,7 @@
     "mot": "frustration",
     "nature": "nom féminin",
     "sens": "désir empêché",
-    "definition_simple": "Sentiment d'insatisfaction lorsqu'un besoin, un désir ou une attente ne peut être satisfait.",
+    "definition_simple": "Déception ou mécontentement ressenti lorsqu'un désir ou un besoin ne peut être satisfait.",
     "exemple_courant": "L'annulation du voyage provoque sa frustration.",
     "exemple_litteraire": "La frustration permet d'analyser les désirs longtemps empêchés de Thérèse.",
     "categories": [
@@ -316,7 +316,7 @@
     "exemple_courant": "Elle cherche à assouvir sa soif de découvertes.",
     "exemple_litteraire": "On peut analyser la recherche de Laurent comme une volonté d'assouvir ses désirs.",
     "categories": [
-      "verbes-analyse"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -374,8 +374,8 @@
     "mot": "ambivalence",
     "nature": "nom féminin",
     "sens": "coexistence de sentiments opposés",
-    "definition_simple": "Présence simultanée de sentiments ou d'attitudes contradictoires envers une même réalité.",
-    "exemple_courant": "Elle ressent une ambivalence devant son départ, entre joie et inquiétude.",
+    "definition_simple": "Présence, chez une même personne, de sentiments ou d'attitudes opposés envers quelqu'un ou quelque chose.",
+    "exemple_courant": "Elle éprouve des sentiments ambivalents à l'idée de partir : de la joie et de l'inquiétude.",
     "exemple_litteraire": "L'attirance et l'angoisse de Thérèse lors de sa rencontre avec Laurent permettent d'étudier l'ambivalence de ses réactions.",
     "categories": [
       "emotions-sentiments"
@@ -422,7 +422,7 @@
     "mot": "aversion",
     "nature": "nom féminin",
     "sens": "antipathie profonde",
-    "definition_simple": "Sentiment durable de rejet ou de forte antipathie.",
+    "definition_simple": "Sentiment de rejet profond et généralement durable.",
     "exemple_courant": "Elle éprouve une aversion pour le mensonge.",
     "exemple_litteraire": "L'aversion des époux l'un pour l'autre peut caractériser leur relation après le crime.",
     "categories": [
