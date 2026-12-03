@@ -15,7 +15,11 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "La philosophie antique étudiait aussi la nature."
+    "exemple_courant": "La philosophie antique étudiait aussi la nature.",
+    "famille": [
+      "philosophe",
+      "philosophique"
+    ]
   },
   {
     "id": "philosophe-01",
@@ -33,7 +37,11 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Dans ce texte ancien, le philosophe cherche à expliquer le mouvement des astres."
+    "exemple_courant": "Dans ce texte ancien, le philosophe cherche à expliquer le mouvement des astres.",
+    "famille": [
+      "philosophie",
+      "philosophique"
+    ]
   },
   {
     "id": "sec-01",
@@ -51,7 +59,13 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Son exposé est sec : il accumule les faits sans rendre le sujet intéressant."
+    "exemple_courant": "Son exposé est sec : il accumule les faits sans rendre le sujet intéressant.",
+    "famille": [
+      "sécheresse"
+    ],
+    "synonymes": [
+      "austère"
+    ]
   },
   {
     "id": "badin-01",
@@ -69,7 +83,23 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Il répond sur un ton badin pour détendre l'atmosphère."
+    "exemple_courant": "Il répond sur un ton badin pour détendre l'atmosphère.",
+    "famille": [
+      "badiner",
+      "badinage"
+    ],
+    "synonymes": [
+      "enjoué"
+    ],
+    "antonymes": [
+      "grave"
+    ],
+    "entrees_associees": [
+      "badinage-01"
+    ],
+    "confusions": [
+      "Badin est un adjectif ; badinage désigne une manière légère de parler ou d'agir."
+    ]
   },
   {
     "id": "savant-01",
@@ -87,7 +117,13 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Un savant étudie les propriétés de la matière."
+    "exemple_courant": "Un savant étudie les propriétés de la matière.",
+    "famille": [
+      "savoir"
+    ],
+    "antonymes": [
+      "ignorant"
+    ]
   },
   {
     "id": "gens-du-monde-01",
@@ -123,7 +159,10 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Cette énigme pique ma curiosité."
+    "exemple_courant": "Cette énigme pique ma curiosité.",
+    "synonymes": [
+      "éveiller la curiosité"
+    ]
   },
   {
     "id": "matiere-01",
@@ -141,7 +180,11 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "La matière de cet exposé est la liberté."
+    "exemple_courant": "La matière de cet exposé est la liberté.",
+    "synonymes": [
+      "sujet",
+      "thème"
+    ]
   },
   {
     "id": "uniforme-01",
@@ -159,7 +202,17 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Le paysage est uniforme sur plusieurs kilomètres."
+    "exemple_courant": "Le paysage est uniforme sur plusieurs kilomètres.",
+    "famille": [
+      "uniformité",
+      "uniformiser"
+    ],
+    "synonymes": [
+      "monotone"
+    ],
+    "antonymes": [
+      "varié"
+    ]
   },
   {
     "id": "tacher-01",
@@ -177,7 +230,13 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Je tâche de comprendre cette règle."
+    "exemple_courant": "Je tâche de comprendre cette règle.",
+    "synonymes": [
+      "s'efforcer"
+    ],
+    "constructions": [
+      "tâcher de comprendre"
+    ]
   },
   {
     "id": "convenir-01",
@@ -195,7 +254,16 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Cette méthode convient aux débutants."
+    "exemple_courant": "Cette méthode convient aux débutants.",
+    "famille": [
+      "convenable"
+    ],
+    "synonymes": [
+      "être adapté"
+    ],
+    "constructions": [
+      "convenir à un public"
+    ]
   },
   {
     "id": "ouir-01",
@@ -213,7 +281,13 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Dans un récit ancien : je n'ai jamais ouï parler de cette affaire."
+    "exemple_courant": "Dans un récit ancien : je n'ai jamais ouï parler de cette affaire.",
+    "synonymes": [
+      "entendre"
+    ],
+    "constructions": [
+      "ouïr parler de"
+    ]
   },
   {
     "id": "teinture-01",
@@ -231,7 +305,10 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Dans un texte ancien : il possède une légère teinture de latin, c'est-à-dire quelques connaissances."
+    "exemple_courant": "Dans un texte ancien : il possède une légère teinture de latin, c'est-à-dire quelques connaissances.",
+    "synonymes": [
+      "notions élémentaires"
+    ]
   },
   {
     "id": "entendre-01",
@@ -249,7 +326,10 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Dans un texte ancien : j'entends votre propos, c'est-à-dire je le comprends."
+    "exemple_courant": "Dans un texte ancien : j'entends votre propos, c'est-à-dire je le comprends.",
+    "synonymes": [
+      "comprendre"
+    ]
   },
   {
     "id": "ne-pas-laisser-de-01",
@@ -267,7 +347,10 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Dans un récit ancien : malgré sa fatigue, il ne laisse pas de travailler, c'est-à-dire qu'il travaille tout de même."
+    "exemple_courant": "Dans un récit ancien : malgré sa fatigue, il ne laisse pas de travailler, c'est-à-dire qu'il travaille tout de même.",
+    "constructions": [
+      "ne pas laisser de comprendre"
+    ]
   },
   {
     "id": "nettement-01",
@@ -285,7 +368,17 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Elle distingue nettement les deux notions."
+    "exemple_courant": "Elle distingue nettement les deux notions.",
+    "famille": [
+      "net",
+      "netteté"
+    ],
+    "synonymes": [
+      "clairement"
+    ],
+    "antonymes": [
+      "confusément"
+    ]
   },
   {
     "id": "se-representer-01",
@@ -303,7 +396,16 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Imagine le trajet pour te le représenter."
+    "exemple_courant": "Imagine le trajet pour te le représenter.",
+    "famille": [
+      "représentation"
+    ],
+    "synonymes": [
+      "imaginer"
+    ],
+    "constructions": [
+      "se représenter un phénomène"
+    ]
   },
   {
     "id": "confusion-01",
@@ -321,7 +423,17 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "La ressemblance des noms crée une confusion."
+    "exemple_courant": "La ressemblance des noms crée une confusion.",
+    "famille": [
+      "confus",
+      "confondre"
+    ],
+    "synonymes": [
+      "désordre"
+    ],
+    "antonymes": [
+      "clarté"
+    ]
   },
   {
     "id": "troupe-choisie-01",
@@ -411,7 +523,16 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "La guerre est un sujet grave."
+    "exemple_courant": "La guerre est un sujet grave.",
+    "famille": [
+      "gravité"
+    ],
+    "synonymes": [
+      "sérieux"
+    ],
+    "antonymes": [
+      "frivole"
+    ]
   },
   {
     "id": "guere-01",
@@ -429,7 +550,13 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Il ne parle guère pendant le repas."
+    "exemple_courant": "Il ne parle guère pendant le repas.",
+    "synonymes": [
+      "peu"
+    ],
+    "constructions": [
+      "ne pas remplacer ne par pas : il ne parle guère"
+    ]
   },
   {
     "id": "s-embarrasser-de-01",
@@ -447,6 +574,12 @@
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
     "statut": "a-verifier",
-    "exemple_courant": "Ne vous embarrassez pas de ces détails : ne vous en préoccupez pas."
+    "exemple_courant": "Ne vous embarrassez pas de ces détails : ne vous en préoccupez pas.",
+    "synonymes": [
+      "se soucier de"
+    ],
+    "constructions": [
+      "s'embarrasser de détails"
+    ]
   }
 ]
