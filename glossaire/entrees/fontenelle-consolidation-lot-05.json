@@ -15,7 +15,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "instruction",
+      "instruit"
+    ],
+    "synonymes": [
+      "enseigner"
+    ],
+    "constructions": [
+      "instruire le lecteur"
+    ]
   },
   {
     "id": "divertir-01",
@@ -33,7 +43,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "divertissement",
+      "divertissant"
+    ],
+    "synonymes": [
+      "amuser"
+    ],
+    "antonymes": [
+      "ennuyer"
+    ]
   },
   {
     "id": "emouvoir-01",
@@ -51,7 +71,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "émotion",
+      "émouvant"
+    ],
+    "synonymes": [
+      "toucher"
+    ]
   },
   {
     "id": "pedagogique-01",
@@ -75,6 +102,10 @@
     ],
     "confusions": [
       "Les deux termes sont proches ; didactique insiste sur la transmission de connaissances, pédagogique sur les moyens de faciliter l'apprentissage."
+    ],
+    "famille": [
+      "pédagogie",
+      "pédagogue"
     ]
   },
   {
@@ -93,7 +124,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "transmettre"
+    ],
+    "synonymes": [
+      "communication"
+    ],
+    "constructions": [
+      "transmission du savoir"
+    ]
   },
   {
     "id": "accessible-01",
@@ -111,7 +151,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "accès",
+      "accessibilité"
+    ],
+    "synonymes": [
+      "compréhensible"
+    ],
+    "antonymes": [
+      "inaccessible"
+    ]
   },
   {
     "id": "dialogue-01",
@@ -129,7 +179,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "dialoguer"
+    ]
   },
   {
     "id": "essai-01",
@@ -147,7 +200,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "essayiste"
+    ]
   },
   {
     "id": "theorique-01",
@@ -165,7 +221,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "théorie",
+      "théoriser"
+    ],
+    "antonymes": [
+      "pratique"
+    ]
   },
   {
     "id": "rigueur-01",
@@ -183,7 +246,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "rigoureux",
+      "rigoureusement"
+    ],
+    "synonymes": [
+      "précision"
+    ],
+    "antonymes": [
+      "négligence"
+    ]
   },
   {
     "id": "progressif-01",
@@ -201,7 +274,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "progression",
+      "progresser"
+    ],
+    "synonymes": [
+      "graduel"
+    ],
+    "antonymes": [
+      "brutal"
+    ]
   },
   {
     "id": "successif-01",
@@ -219,7 +302,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "succéder",
+      "succession"
+    ]
   },
   {
     "id": "elargissement-01",
@@ -237,7 +324,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "élargir",
+      "large"
+    ],
+    "synonymes": [
+      "extension"
+    ],
+    "antonymes": [
+      "rétrécissement"
+    ]
   },
   {
     "id": "contre-argument-01",
@@ -261,6 +358,10 @@
     ],
     "confusions": [
       "Une objection soulève une difficulté ; un contre-argument oppose une raison à un argument."
+    ],
+    "famille": [
+      "argument",
+      "argumenter"
     ]
   },
   {
@@ -279,7 +380,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "s'approprier"
+    ]
   },
   {
     "id": "autonomie-01",
@@ -303,6 +407,15 @@
     ],
     "confusions": [
       "L'autonomie est une capacité à agir seul ; l'émancipation est un processus d'affranchissement."
+    ],
+    "famille": [
+      "autonome"
+    ],
+    "synonymes": [
+      "indépendance"
+    ],
+    "antonymes": [
+      "dépendance"
     ]
   },
   {
@@ -321,7 +434,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "relance"
+    ]
   },
   {
     "id": "eveiller-01",
@@ -339,7 +455,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "éveil"
+    ],
+    "synonymes": [
+      "susciter"
+    ],
+    "constructions": [
+      "éveiller la curiosité"
+    ]
   },
   {
     "id": "reference-01",
@@ -357,7 +482,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "référer",
+      "référentiel"
+    ]
   },
   {
     "id": "familier-01",
@@ -375,7 +504,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "familiarité",
+      "familiariser"
+    ],
+    "antonymes": [
+      "inconnu"
+    ]
   },
   {
     "id": "argumentation-01",
@@ -399,6 +535,11 @@
     ],
     "confusions": [
       "Un argument est une raison avancée ; l'argumentation organise les arguments."
+    ],
+    "famille": [
+      "argument",
+      "argumenter",
+      "argumentatif"
     ]
   },
   {
@@ -423,6 +564,9 @@
     ],
     "confusions": [
       "Une thèse est une position défendue ; une hypothèse est une proposition provisoire à examiner."
+    ],
+    "constructions": [
+      "défendre une thèse"
     ]
   },
   {
@@ -447,6 +591,10 @@
     ],
     "confusions": [
       "La distinction scolaire oppose souvent raisons et sentiments, mais les deux démarches peuvent se combiner."
+    ],
+    "famille": [
+      "conviction",
+      "convaincant"
     ]
   },
   {
@@ -471,6 +619,10 @@
     ],
     "confusions": [
       "La distinction scolaire oppose souvent raisons et sentiments, mais les deux démarches peuvent se combiner."
+    ],
+    "famille": [
+      "persuasion",
+      "persuasif"
     ]
   },
   {
@@ -489,7 +641,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "réfutation"
+    ],
+    "synonymes": [
+      "contester"
+    ],
+    "constructions": [
+      "réfuter un argument"
+    ],
+    "entrees_associees": [
+      "confirmer-01"
+    ],
+    "confusions": [
+      "Confirmer renforce une affirmation ; réfuter la conteste par des arguments."
+    ]
   },
   {
     "id": "objection-01",
@@ -513,6 +680,9 @@
     ],
     "confusions": [
       "Une objection soulève une difficulté ; un contre-argument oppose une raison à un argument."
+    ],
+    "famille": [
+      "objecter"
     ]
   },
   {
@@ -537,6 +707,12 @@
     ],
     "confusions": [
       "Illustrer rend une idée concrète ; étayer renforce sa justification."
+    ],
+    "famille": [
+      "illustration"
+    ],
+    "constructions": [
+      "illustrer une idée par un exemple"
     ]
   },
   {
@@ -561,6 +737,12 @@
     ],
     "confusions": [
       "Illustrer rend une idée concrète ; étayer renforce sa justification."
+    ],
+    "synonymes": [
+      "appuyer"
+    ],
+    "constructions": [
+      "étayer une affirmation par des preuves"
     ]
   },
   {
@@ -597,6 +779,9 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "constructions": [
+      "exercer son esprit critique"
+    ]
   }
 ]
