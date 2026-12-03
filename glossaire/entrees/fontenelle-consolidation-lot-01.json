@@ -15,7 +15,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "crédule"
+    ],
+    "synonymes": [
+      "naïveté"
+    ],
+    "antonymes": [
+      "méfiance"
+    ]
   },
   {
     "id": "demystifier-01",
@@ -33,7 +42,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "démystification"
+    ],
+    "synonymes": [
+      "dissiper les illusions"
+    ],
+    "constructions": [
+      "démystifier une croyance"
+    ]
   },
   {
     "id": "superstition-01",
@@ -51,7 +69,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "superstitieux"
+    ],
+    "synonymes": [
+      "croyance superstitieuse"
+    ]
   },
   {
     "id": "vulgariser-01",
@@ -69,7 +93,23 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "vulgarisation",
+      "vulgarisateur"
+    ],
+    "synonymes": [
+      "rendre accessible"
+    ],
+    "constructions": [
+      "vulgariser un savoir"
+    ],
+    "entrees_associees": [
+      "divulguer-01"
+    ],
+    "confusions": [
+      "Vulgariser rend un savoir compréhensible ; divulguer révèle une information jusque-là réservée."
+    ]
   },
   {
     "id": "indepassable-01",
@@ -87,7 +127,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "dépasser",
+      "dépassement"
+    ],
+    "antonymes": [
+      "dépassable"
+    ]
   },
   {
     "id": "surpasser-01",
@@ -105,7 +152,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "surpassement"
+    ],
+    "synonymes": [
+      "dépasser"
+    ],
+    "constructions": [
+      "surpasser ses prédécesseurs"
+    ]
   },
   {
     "id": "raffinement-01",
@@ -123,7 +179,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "raffiné",
+      "raffiner"
+    ],
+    "synonymes": [
+      "finesse"
+    ],
+    "antonymes": [
+      "grossièreté"
+    ]
   },
   {
     "id": "propice-01",
@@ -141,7 +207,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "favorable"
+    ],
+    "antonymes": [
+      "défavorable"
+    ],
+    "constructions": [
+      "propice à la réflexion"
+    ]
   },
   {
     "id": "reverie-01",
@@ -159,7 +234,18 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "rêver",
+      "rêve",
+      "rêveur"
+    ],
+    "entrees_associees": [
+      "conjecture-01"
+    ],
+    "confusions": [
+      "Une rêverie peut être librement imaginée ; une conjecture repose sur des indices ou un raisonnement."
+    ]
   },
   {
     "id": "digression-01",
@@ -177,7 +263,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "digressif"
+    ],
+    "synonymes": [
+      "détour"
+    ],
+    "constructions": [
+      "faire une digression"
+    ]
   },
   {
     "id": "ornement-01",
@@ -195,7 +290,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "orner",
+      "ornemental"
+    ],
+    "synonymes": [
+      "embellissement"
+    ]
   },
   {
     "id": "agrement-01",
@@ -213,7 +315,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "agréable"
+    ],
+    "synonymes": [
+      "plaisir"
+    ],
+    "antonymes": [
+      "désagrément"
+    ]
   },
   {
     "id": "obscur-01",
@@ -231,7 +342,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "obscurité",
+      "obscurcir"
+    ],
+    "synonymes": [
+      "peu clair"
+    ],
+    "antonymes": [
+      "clair"
+    ]
   },
   {
     "id": "s-appliquer-01",
@@ -249,7 +370,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "application",
+      "appliqué"
+    ],
+    "constructions": [
+      "s'appliquer à comprendre"
+    ]
   },
   {
     "id": "parangon-01",
@@ -267,7 +395,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "modèle exemplaire"
+    ],
+    "constructions": [
+      "un parangon de vertu"
+    ]
   },
   {
     "id": "apanage-01",
@@ -285,7 +419,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "privilège"
+    ],
+    "constructions": [
+      "être l'apanage de"
+    ]
   },
   {
     "id": "divulguer-01",
@@ -303,7 +443,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "divulgation"
+    ],
+    "synonymes": [
+      "révéler"
+    ],
+    "antonymes": [
+      "dissimuler"
+    ],
+    "constructions": [
+      "divulguer une information"
+    ],
+    "entrees_associees": [
+      "vulgariser-01"
+    ],
+    "confusions": [
+      "Vulgariser rend un savoir compréhensible ; divulguer révèle une information jusque-là réservée."
+    ]
   },
   {
     "id": "disposition-01",
@@ -321,7 +479,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "aptitude"
+    ],
+    "constructions": [
+      "avoir des dispositions pour"
+    ]
   },
   {
     "id": "aiguise-01",
@@ -339,7 +503,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "aiguiser"
+    ],
+    "synonymes": [
+      "vif"
+    ],
+    "constructions": [
+      "un esprit aiguisé"
+    ]
   },
   {
     "id": "galant-01",
@@ -357,7 +530,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "galanterie"
+    ],
+    "antonymes": [
+      "grossier"
+    ]
   },
   {
     "id": "fastidieux-01",
@@ -375,7 +554,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "ennuyeux"
+    ],
+    "antonymes": [
+      "captivant"
+    ]
   },
   {
     "id": "frivole-01",
@@ -393,7 +578,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "frivolité"
+    ],
+    "synonymes": [
+      "léger"
+    ],
+    "antonymes": [
+      "sérieux"
+    ]
   },
   {
     "id": "linearite-01",
@@ -411,7 +605,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "linéaire"
+    ]
   },
   {
     "id": "cheminement-01",
@@ -429,7 +626,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "cheminer"
+    ],
+    "synonymes": [
+      "progression"
+    ]
   },
   {
     "id": "decentrement-01",
@@ -447,7 +650,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "décentrer",
+      "décentré"
+    ],
+    "entrees_associees": [
+      "prejuge-01"
+    ],
+    "confusions": [
+      "Le décentrement invite à changer de point de vue ; le préjugé est une opinion formée sans examen suffisant."
+    ]
   },
   {
     "id": "demultiplication-01",
@@ -465,7 +678,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "démultiplier"
+    ],
+    "synonymes": [
+      "multiplication"
+    ]
   },
   {
     "id": "pallier-01",
@@ -485,10 +704,18 @@
     ],
     "statut": "a-verifier",
     "constructions": [
-      "pallier une difficulté (sans préposition à)"
+      "pallier une difficulté (sans préposition à)",
+      "pallier un manque"
     ],
     "confusions": [
-      "Ne pas construire pallier sur le modèle de remédier à."
+      "Ne pas construire pallier sur le modèle de remédier à.",
+      "Pallier signifie compenser une difficulté, non la contester."
+    ],
+    "synonymes": [
+      "compenser"
+    ],
+    "entrees_associees": [
+      "remettre-en-question-01"
     ]
   },
   {
@@ -507,7 +734,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "difficile"
+    ],
+    "antonymes": [
+      "facile"
+    ]
   },
   {
     "id": "ephemere-01",
@@ -525,7 +758,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "passager"
+    ],
+    "antonymes": [
+      "durable"
+    ]
   },
   {
     "id": "contemplation-01",
@@ -543,6 +782,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "contempler",
+      "contemplatif"
+    ]
   }
 ]
