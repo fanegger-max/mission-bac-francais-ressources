@@ -1,0 +1,80 @@
+{
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "consumer-01",
+        "dominical-01",
+        "conjugal-01",
+        "mutuel-01",
+        "incarner-01",
+        "tolerer-01",
+        "se-substituer-01",
+        "culminant-01",
+        "transcender-01",
+        "enclin-01"
+      ],
+      "commit": "9f0e9ce8c38c6d87476ba8efcae96c2a6c756a37"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "extase-01",
+        "recueilli-01",
+        "jouir-de-01",
+        "plaisir-01",
+        "satisfaction-01",
+        "ebat-01",
+        "aversion-01",
+        "destructeur-01"
+      ],
+      "commit": "d6f4b1cb5a542be45328daeae862a6c282bbae58"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "panique-01",
+        "etreindre-01",
+        "deuil-01",
+        "noeud-01"
+      ],
+      "commit": "4e261155fb50a519f334f0acf11b9c76570d51cd"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "ids": [
+        "profiteur-01",
+        "materiel-01",
+        "s-impliquer-01",
+        "interdit-01"
+      ],
+      "commit": "87c41b8cc9a51f4cb6b0a73441e4ce9159a28ca0"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "s-incarner-01"
+      ],
+      "commit": "067af4e6924e4ca7f286544c3bc450d6198460c9"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "anatomie-01",
+        "destin-01",
+        "portee-01",
+        "complexite-01",
+        "interaction-01",
+        "irreversible-01",
+        "reducteur-01",
+        "indissociable-01"
+      ],
+      "commit": "c29fd6a7fc44f35dac21b4f0dcbba42c7548d463"
+    }
+  ],
+  "total": 35,
+  "precedents_ids_uniques": 158,
+  "couverture_preliminaire": 193,
+  "limites": "Relecture éditoriale des exemples, non confrontation directe aux sources dans ce lot. Les références existantes restent à vérifier, ainsi que les synonymes et doublons. Tous les statuts restent provisoires.",
+  "suite": "Audit transversal des références, schéma, doublons et validation lexicale."
+}
