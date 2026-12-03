@@ -1,0 +1,507 @@
+[
+  {
+    "id": "oisif-01",
+    "mot": "oisif",
+    "nature": "adjectif",
+    "sens": "absence d'activité",
+    "definition_simple": "Qui ne travaille pas ou ne se livre à aucune activité régulière.",
+    "exemple_courant": "Il mène une vie oisive.",
+    "exemple_litteraire": "Le cours présente Laurent comme un oisif profiteur.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "oisivete-01",
+      "paresseux-01"
+    ],
+    "famille": [
+      "oisiveté"
+    ]
+  },
+  {
+    "id": "oisivete-01",
+    "mot": "oisiveté",
+    "nature": "nom féminin",
+    "sens": "absence d'occupation",
+    "definition_simple": "État d'une personne qui reste sans occupation régulière.",
+    "exemple_courant": "Il supporte mal l'oisiveté.",
+    "exemple_litteraire": "L'oisiveté est un idéal de vie pour Laurent.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "oisif-01",
+      "confort-01"
+    ]
+  },
+  {
+    "id": "profiteur-01",
+    "mot": "profiteur",
+    "nature": "nom masculin",
+    "sens": "avantage aux dépens d'autrui",
+    "definition_simple": "Personne qui cherche à tirer avantage d'une situation ou des autres, sans se soucier de leur intérêt.",
+    "exemple_courant": "Ce profiteur laisse ses collègues faire tout le travail.",
+    "exemple_litteraire": "Le cours qualifie Laurent de profiteur.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "instrumentaliser-01",
+      "oisif-01"
+    ]
+  },
+  {
+    "id": "paresseux-01",
+    "mot": "paresseux",
+    "nature": "adjectif",
+    "sens": "répugnance à l'effort",
+    "definition_simple": "Qui cherche à éviter le travail ou les efforts.",
+    "exemple_courant": "Il est trop paresseux pour ranger sa chambre.",
+    "exemple_litteraire": "Au chapitre 5, le narrateur présente Laurent comme un paresseux.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "sous-la-coupe-de-01",
+    "mot": "sous la coupe de",
+    "nature": "locution prépositive",
+    "sens": "dépendance à une autorité",
+    "definition_simple": "Sous l'autorité ou le contrôle d'une personne.",
+    "exemple_courant": "Il vit sous la coupe de son associé.",
+    "exemple_litteraire": "Camille est élevé sous la coupe de sa mère.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "emprise-01",
+      "dependance-01"
+    ]
+  },
+  {
+    "id": "emprise-01",
+    "mot": "emprise",
+    "nature": "nom féminin",
+    "sens": "contrôle exercé sur autrui",
+    "definition_simple": "Influence forte qui limite la liberté d'une autre personne.",
+    "exemple_courant": "Elle cherche à échapper à l'emprise du groupe.",
+    "exemple_litteraire": "L'emprise familiale permet d'analyser l'enfermement de Thérèse.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "domination-01",
+      "dependance-01",
+      "soumission-01"
+    ],
+    "constructions": [
+      "exercer une emprise sur quelqu'un",
+      "être sous l'emprise de quelqu'un"
+    ]
+  },
+  {
+    "id": "domination-01",
+    "mot": "domination",
+    "nature": "nom féminin",
+    "sens": "pouvoir sur autrui",
+    "definition_simple": "Situation dans laquelle une personne ou un groupe exerce un pouvoir sur un autre.",
+    "exemple_courant": "Il refuse cette relation de domination.",
+    "exemple_litteraire": "La domination familiale limite la liberté de Thérèse.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "rapport-de-force-01",
+      "emprise-01",
+      "autonomie-01"
+    ]
+  },
+  {
+    "id": "assujettir-01",
+    "mot": "assujettir",
+    "nature": "verbe",
+    "sens": "soumission à un pouvoir",
+    "definition_simple": "Placer quelqu'un sous une autorité qui limite sa liberté.",
+    "exemple_courant": "Le pouvoir cherche à assujettir la population.",
+    "exemple_litteraire": "Le milieu familial assujettit Thérèse à des exigences qui ne sont pas les siennes.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "soumission-01",
+      "servitude-01"
+    ]
+  },
+  {
+    "id": "enfermement-01",
+    "mot": "enfermement",
+    "nature": "nom masculin",
+    "sens": "privation de liberté",
+    "definition_simple": "Situation dans laquelle une personne est privée de liberté physique ou de possibilités d'agir.",
+    "exemple_courant": "L'isolement peut créer un sentiment d'enfermement.",
+    "exemple_litteraire": "Le cours insiste sur l'enfermement de Thérèse dans une existence étriquée.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "carcan-01",
+      "contrainte-01",
+      "emancipation-01"
+    ]
+  },
+  {
+    "id": "replie-sur-soi-01",
+    "mot": "replié sur soi",
+    "nature": "locution adjectivale",
+    "sens": "retrait relationnel",
+    "definition_simple": "Qui se tourne vers sa vie intérieure et limite ses échanges avec les autres.",
+    "exemple_courant": "Après cette dispute, il reste replié sur lui-même.",
+    "exemple_litteraire": "Thérèse vit repliée sur elle-même durant son enfance.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "variantes": [
+      "replié sur lui-même",
+      "repliée sur elle-même"
+    ]
+  },
+  {
+    "id": "centre-sur-soi-01",
+    "mot": "centré sur soi",
+    "nature": "locution adjectivale",
+    "sens": "attention portée à ses propres besoins",
+    "definition_simple": "Qui accorde surtout de l'attention à ses propres besoins et préoccupations.",
+    "exemple_courant": "Il est trop centré sur lui-même pour écouter ses amis.",
+    "exemple_litteraire": "Le cours présente Camille comme centré sur lui-même.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "variantes": [
+      "centré sur lui-même",
+      "centrée sur elle-même"
+    ]
+  },
+  {
+    "id": "egocentrique-01",
+    "mot": "égocentrique",
+    "nature": "adjectif",
+    "sens": "centré sur soi-même",
+    "definition_simple": "Qui considère surtout les choses à partir de ses propres intérêts ou de son propre point de vue.",
+    "exemple_courant": "Son attitude égocentrique l'empêche d'écouter les autres.",
+    "exemple_litteraire": "L'égocentrisme permet de caractériser l'attitude de Camille envers Thérèse.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "centre-sur-soi-01",
+      "indifference-01"
+    ],
+    "famille": [
+      "égocentrisme"
+    ]
+  },
+  {
+    "id": "aveugle-a-01",
+    "mot": "aveugle à",
+    "nature": "locution adjectivale",
+    "sens": "absence de prise de conscience",
+    "definition_simple": "Qui ne remarque pas ou ne comprend pas une réalité pourtant présente.",
+    "exemple_courant": "Il reste aveugle aux difficultés de son ami.",
+    "exemple_litteraire": "Camille est aveugle aux besoins de sa femme.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "constructions": [
+      "être aveugle aux besoins de quelqu'un"
+    ]
+  },
+  {
+    "id": "surprotection-01",
+    "mot": "surprotection",
+    "nature": "nom féminin",
+    "sens": "protection excessive",
+    "definition_simple": "Protection si importante qu'elle peut limiter l'autonomie de la personne protégée.",
+    "exemple_courant": "La surprotection peut empêcher un enfant de gagner en autonomie.",
+    "exemple_litteraire": "La surprotection de Camille éclaire les relations au sein de la famille Raquin.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "protecteur-01",
+      "autonomie-01"
+    ]
+  },
+  {
+    "id": "gate-01",
+    "mot": "gâté",
+    "nature": "adjectif",
+    "sens": "excès de complaisance",
+    "definition_simple": "Qui a reçu trop de satisfactions ou de concessions de son entourage.",
+    "exemple_courant": "Un enfant gâté accepte mal les refus.",
+    "exemple_litteraire": "Le portrait de Camille le rapproche d'un enfant malade et gâté.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "materiel-01",
+    "mot": "matériel",
+    "nature": "adjectif",
+    "sens": "conditions concrètes d'existence",
+    "definition_simple": "Qui concerne les biens, l'argent ou les conditions concrètes de la vie.",
+    "exemple_courant": "Ils disposent de bonnes conditions matérielles.",
+    "exemple_litteraire": "Le cours souligne les aspirations essentiellement matérielles de Laurent.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "confort-01",
+    "mot": "confort",
+    "nature": "nom masculin",
+    "sens": "bien-être matériel",
+    "definition_simple": "Ensemble des conditions qui rendent la vie agréable et peu pénible.",
+    "exemple_courant": "Il apprécie le confort de son logement.",
+    "exemple_litteraire": "Laurent recherche le confort et les plaisirs physiques.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "s-impliquer-01",
+    "mot": "s'impliquer",
+    "nature": "verbe pronominal",
+    "sens": "engagement personnel",
+    "definition_simple": "Prendre une part active à une action ou à un projet.",
+    "exemple_courant": "Elle s'implique dans la vie de son quartier.",
+    "exemple_litteraire": "Laurent est d'abord peu enclin à s'impliquer dans des actions coûteuses en efforts.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "ascension-sociale-01",
+    "mot": "ascension sociale",
+    "nature": "locution nominale",
+    "sens": "amélioration de la position sociale",
+    "definition_simple": "Passage vers une position plus élevée dans la société, notamment par le métier ou les ressources.",
+    "exemple_courant": "Les études peuvent favoriser une ascension sociale.",
+    "exemple_litteraire": "Le cours présente l'ascension sociale comme un thème du réalisme.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "classe-sociale-01",
+      "hierarchie-sociale-01"
+    ]
+  },
+  {
+    "id": "classe-sociale-01",
+    "mot": "classe sociale",
+    "nature": "locution nominale",
+    "sens": "groupe défini par sa position sociale",
+    "definition_simple": "Groupe de personnes partageant des conditions économiques et sociales relativement proches.",
+    "exemple_courant": "Le roman décrit plusieurs classes sociales.",
+    "exemple_litteraire": "Le réalisme cherche à représenter toutes les classes sociales.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "ironie-du-sort-01",
+    "mot": "ironie du sort",
+    "nature": "locution nominale",
+    "sens": "renversement inattendu des circonstances",
+    "definition_simple": "Situation dans laquelle les événements produisent un résultat contraire à ce que l'on pouvait attendre.",
+    "exemple_courant": "Par ironie du sort, le spécialiste des trains manque son départ.",
+    "exemple_litteraire": "Par ironie du sort, Camille présente lui-même Laurent à Thérèse.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "interdit-01",
+    "mot": "interdit",
+    "nature": "adjectif",
+    "sens": "défense sociale ou morale",
+    "definition_simple": "Qui n'est pas permis par une règle, une loi ou une convention.",
+    "exemple_courant": "L'accès à cette salle est interdit.",
+    "exemple_litteraire": "Le cours présente la relation des amants comme une passion interdite.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "adultere-01",
+    "mot": "adultère",
+    "nature": "nom masculin ou adjectif",
+    "sens": "infidélité conjugale",
+    "definition_simple": "Relation amoureuse ou sexuelle d'une personne mariée avec une autre personne que son conjoint.",
+    "exemple_courant": "L'adultère constitue un ressort de nombreux romans du XIXe siècle.",
+    "exemple_litteraire": "La relation de Thérèse avec Laurent est adultère.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "infidelite-01",
+      "liaison-01",
+      "convenances-01"
+    ]
+  },
+  {
+    "id": "sauvage-01",
+    "mot": "sauvage",
+    "nature": "adjectif",
+    "sens": "comportement non domestiqué, sens figuré",
+    "definition_simple": "Qui paraît peu soumis aux habitudes sociales ou manifeste une énergie difficile à contenir.",
+    "exemple_courant": "Le personnage conserve une énergie sauvage.",
+    "exemple_litteraire": "Le cours intitule le portrait de Thérèse « Thérèse, la sauvage ».",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  }
+]
