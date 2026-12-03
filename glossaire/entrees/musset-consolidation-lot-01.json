@@ -1,0 +1,813 @@
+[
+  {
+    "id": "orgueil-01",
+    "mot": "orgueil",
+    "nature": "nom masculin",
+    "sens": "fierté excessive",
+    "definition_simple": "Fierté excessive qui pousse à se croire supérieur ou à refuser de reconnaître ses torts.",
+    "exemple_courant": "Par orgueil, il refuse de présenter ses excuses.",
+    "exemple_litteraire": "L'orgueil peut empêcher un personnage d'avouer ses sentiments.",
+    "categories": [
+      "emotions-sentiments",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "orgueilleux"
+    ],
+    "constructions": [
+      "par orgueil"
+    ],
+    "confusions": [
+      "Ne pas confondre avec la fierté légitime."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "depit-01",
+    "mot": "dépit",
+    "nature": "nom masculin",
+    "sens": "déception mêlée de vexation",
+    "definition_simple": "Sentiment de déception et de contrariété lorsque ce que l'on espérait ne se réalise pas.",
+    "exemple_courant": "Par dépit, elle refuse de participer à la fête.",
+    "exemple_litteraire": "Un personnage peut chercher à se venger par dépit.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "dépité"
+    ],
+    "constructions": [
+      "par dépit"
+    ],
+    "confusions": [
+      "Le dépit n'est pas nécessairement de la jalousie."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "inconstance-01",
+    "mot": "inconstance",
+    "nature": "nom féminin",
+    "sens": "changements de sentiments",
+    "definition_simple": "Tendance à changer facilement de sentiments, de décisions ou d'attachement.",
+    "exemple_courant": "Son inconstance rend ses engagements difficiles à croire.",
+    "exemple_litteraire": "L'inconstance amoureuse nourrit le conflit dramatique.",
+    "categories": [
+      "emotions-sentiments",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "inconstant"
+    ],
+    "constructions": [
+      "inconstance des sentiments"
+    ],
+    "confusions": [
+      "L'infidélité est le non-respect d'un engagement amoureux ; l'inconstance est plus large."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "sincerite-01",
+    "mot": "sincérité",
+    "nature": "nom féminin",
+    "sens": "accord entre parole et pensée",
+    "definition_simple": "Qualité d'une personne qui exprime réellement ce qu'elle pense ou ressent, sans chercher à tromper.",
+    "exemple_courant": "Elle lui parle avec sincérité.",
+    "exemple_litteraire": "Le dialogue interroge la sincérité des aveux.",
+    "categories": [
+      "jugement-valeurs",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "sincère"
+    ],
+    "constructions": [
+      "avec sincérité"
+    ],
+    "confusions": [
+      "Une personne sincère peut se tromper."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "desenchantement-01",
+    "mot": "désenchantement",
+    "nature": "nom masculin",
+    "sens": "perte des illusions",
+    "definition_simple": "Déception qui apparaît lorsque la réalité détruit les espoirs ou les illusions que l'on avait.",
+    "exemple_courant": "Son premier emploi lui apporte un certain désenchantement.",
+    "exemple_litteraire": "Le désenchantement du héros traduit la perte de ses idéaux.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "désenchanté"
+    ],
+    "constructions": [
+      "éprouver un désenchantement"
+    ],
+    "confusions": [
+      "Plus durable qu'une simple contrariété."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "nostalgie-01",
+    "mot": "nostalgie",
+    "nature": "nom féminin",
+    "sens": "regret du passé",
+    "definition_simple": "Sentiment de regret et d'attachement envers un passé que l'on aimerait retrouver.",
+    "exemple_courant": "Elle regarde ses photos d'enfance avec nostalgie.",
+    "exemple_litteraire": "La nostalgie nourrit l'évocation du temps perdu.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "nostalgique"
+    ],
+    "constructions": [
+      "nostalgie de l'enfance"
+    ],
+    "confusions": [
+      "La mélancolie n'est pas nécessairement liée au passé."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "amertume-01",
+    "mot": "amertume",
+    "nature": "nom féminin",
+    "sens": "déception douloureuse persistante",
+    "definition_simple": "Sentiment durable de tristesse et de ressentiment après une déception ou une injustice.",
+    "exemple_courant": "Il évoque son échec avec amertume.",
+    "exemple_litteraire": "L'amertume colore les paroles du personnage.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "amer"
+    ],
+    "constructions": [
+      "avec amertume"
+    ],
+    "confusions": [
+      "À distinguer du goût amer au sens propre."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "compassion-01",
+    "mot": "compassion",
+    "nature": "nom féminin",
+    "sens": "sensibilité à la souffrance d'autrui",
+    "definition_simple": "Sentiment qui fait partager la souffrance d'une autre personne et souhaiter la soulager.",
+    "exemple_courant": "Elle écoute son amie avec compassion.",
+    "exemple_litteraire": "Le récit suscite la compassion du lecteur.",
+    "categories": [
+      "emotions-sentiments",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "compatir"
+    ],
+    "constructions": [
+      "éprouver de la compassion pour"
+    ],
+    "confusions": [
+      "La compassion ne suppose pas de mépriser la personne qui souffre."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "desinvolture-01",
+    "mot": "désinvolture",
+    "nature": "nom féminin",
+    "sens": "aisance parfois négligente",
+    "definition_simple": "Manière d'agir avec une liberté et une légèreté qui peuvent donner l'impression de ne pas prendre les choses au sérieux.",
+    "exemple_courant": "Il répond avec désinvolture à une remarque importante.",
+    "exemple_litteraire": "La désinvolture du personnage contraste avec la gravité de la situation.",
+    "categories": [
+      "jugement-valeurs",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "désinvolte"
+    ],
+    "constructions": [
+      "avec désinvolture"
+    ],
+    "confusions": [
+      "Ne signifie pas forcément indifférence."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "paternaliste-01",
+    "mot": "paternaliste",
+    "nature": "adjectif",
+    "sens": "attitude protectrice et dominante",
+    "definition_simple": "Qui traite une autre personne comme si elle était incapable de décider seule, en prétendant agir pour son bien.",
+    "exemple_courant": "Un responsable adopte un ton paternaliste avec ses collègues.",
+    "exemple_litteraire": "Une apostrophe affectueuse peut prendre une valeur paternaliste.",
+    "categories": [
+      "relations-humaines",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "paternalisme"
+    ],
+    "constructions": [
+      "ton paternaliste"
+    ],
+    "confusions": [
+      "Une attitude protectrice n'est pas toujours paternaliste."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "instrumentaliser-01",
+    "mot": "instrumentaliser",
+    "nature": "verbe transitif",
+    "sens": "utilisation d'autrui comme moyen",
+    "definition_simple": "Utiliser une personne ou une chose pour atteindre son propre objectif, sans tenir compte de sa valeur ou de ses intérêts.",
+    "exemple_courant": "Il instrumentalise son amitié pour obtenir un avantage.",
+    "exemple_litteraire": "Le personnage instrumentalise autrui dans sa stratégie.",
+    "categories": [
+      "relations-humaines",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "instrumentalisation"
+    ],
+    "constructions": [
+      "instrumentaliser quelqu'un"
+    ],
+    "confusions": [
+      "Ne pas confondre avec aider ou coopérer."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "subalterne-01",
+    "mot": "subalterne",
+    "nature": "adjectif",
+    "sens": "position hiérarchique inférieure",
+    "definition_simple": "Qui occupe une position inférieure dans une hiérarchie et dépend de l'autorité d'une autre personne.",
+    "exemple_courant": "Il occupe une fonction subalterne dans l'entreprise.",
+    "exemple_litteraire": "La position subalterne d'un personnage limite sa liberté d'action.",
+    "categories": [
+      "relations-humaines",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "subalterne"
+    ],
+    "constructions": [
+      "position subalterne"
+    ],
+    "confusions": [
+      "Une position inférieure ne signifie pas une valeur humaine inférieure."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "peremptoire-01",
+    "mot": "péremptoire",
+    "nature": "adjectif",
+    "sens": "affirmation sans discussion",
+    "definition_simple": "Qui affirme quelque chose avec une assurance telle qu'aucune discussion ne semble possible.",
+    "exemple_courant": "Elle répond sur un ton péremptoire.",
+    "exemple_litteraire": "Les affirmations péremptoires ferment le dialogue.",
+    "categories": [
+      "jugement-valeurs",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "péremptoirement"
+    ],
+    "constructions": [
+      "ton péremptoire"
+    ],
+    "confusions": [
+      "Une affirmation ferme peut néanmoins rester ouverte à la discussion."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "evasif-01",
+    "mot": "évasif",
+    "nature": "adjectif",
+    "sens": "réponse imprécise qui évite de s'engager",
+    "definition_simple": "Qui évite de répondre clairement ou précisément à une question.",
+    "exemple_courant": "Il reste évasif sur ses projets.",
+    "exemple_litteraire": "Une réponse évasive entretient l'incertitude du dialogue.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "évasive"
+    ],
+    "constructions": [
+      "réponse évasive"
+    ],
+    "confusions": [
+      "Une réponse évasive n'est pas forcément mensongère."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "pragmatique-01",
+    "mot": "pragmatique",
+    "nature": "adjectif",
+    "sens": "attention aux réalités pratiques",
+    "definition_simple": "Qui privilégie les réalités concrètes et les solutions pratiques plutôt que les principes ou les idéaux.",
+    "exemple_courant": "Elle adopte une solution pragmatique pour organiser le voyage.",
+    "exemple_litteraire": "Une conception pragmatique s'oppose à une vision idéalisée.",
+    "categories": [
+      "jugement-valeurs",
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "pragmatisme"
+    ],
+    "constructions": [
+      "approche pragmatique"
+    ],
+    "confusions": [
+      "Ne signifie pas dépourvu de sentiments."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "factice-01",
+    "mot": "factice",
+    "nature": "adjectif",
+    "sens": "absence d'authenticité",
+    "definition_simple": "Qui est fabriqué ou imité et ne correspond pas à une réalité authentique.",
+    "exemple_courant": "Son sourire factice ne convainc personne.",
+    "exemple_litteraire": "Une attitude factice peut masquer les sentiments véritables.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "sourire factice"
+    ],
+    "confusions": [
+      "Ne pas confondre avec factuel, qui repose sur des faits."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "irreconciliable-01",
+    "mot": "irréconciliable",
+    "nature": "adjectif",
+    "sens": "impossibilité de concilier",
+    "definition_simple": "Qui ne peut pas être mis en accord avec autre chose.",
+    "exemple_courant": "Leurs exigences semblent irréconciliables.",
+    "exemple_litteraire": "Deux conceptions irréconciliables alimentent le conflit.",
+    "categories": [
+      "general-abstrait",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "réconcilier"
+    ],
+    "constructions": [
+      "positions irréconciliables"
+    ],
+    "confusions": [
+      "Un simple désaccord n'est pas nécessairement irréconciliable."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "perfide-01",
+    "mot": "perfide",
+    "nature": "adjectif",
+    "sens": "trahison dissimulée",
+    "definition_simple": "Qui trompe ou trahit quelqu'un en cachant ses mauvaises intentions.",
+    "exemple_courant": "Une remarque perfide cherche à blesser sous une apparence aimable.",
+    "exemple_litteraire": "La parole perfide peut devenir une arme dramatique.",
+    "categories": [
+      "jugement-valeurs",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "perfidie"
+    ],
+    "constructions": [
+      "parole perfide"
+    ],
+    "confusions": [
+      "Plus précis que méchant : implique une forme de dissimulation."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "denouement-01",
+    "mot": "dénouement",
+    "nature": "nom masculin",
+    "sens": "issue de l'intrigue",
+    "definition_simple": "Dernière partie d'une intrigue dans laquelle le conflit principal trouve son issue.",
+    "exemple_courant": "Le dénouement du film surprend les spectateurs.",
+    "exemple_litteraire": "Le dénouement tragique met fin au conflit dramatique.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "dénouer"
+    ],
+    "constructions": [
+      "dénouement tragique"
+    ],
+    "confusions": [
+      "Ne pas confondre avec la dernière scène : le dénouement peut s'étendre sur plusieurs scènes."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "quiproquo-01",
+    "mot": "quiproquo",
+    "nature": "nom masculin",
+    "sens": "malentendu sur une identité ou une situation",
+    "definition_simple": "Malentendu dans lequel une personne prend quelqu'un ou quelque chose pour quelqu'un ou quelque chose d'autre.",
+    "exemple_courant": "Deux personnes croient parler du même rendez-vous alors qu'il s'agit de deux événements différents.",
+    "exemple_litteraire": "Le quiproquo peut produire un effet comique ou dramatique.",
+    "categories": [
+      "notions-litteraires",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "provoquer un quiproquo"
+    ],
+    "confusions": [
+      "Tout mensonge n'est pas un quiproquo."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "stichomythie-01",
+    "mot": "stichomythie",
+    "nature": "nom féminin",
+    "sens": "échange de répliques très brèves",
+    "definition_simple": "Succession rapide de répliques très courtes entre des personnages au théâtre.",
+    "exemple_courant": "Dans un atelier théâtre, deux élèves échangent rapidement de courtes répliques.",
+    "exemple_litteraire": "La stichomythie peut accentuer la tension du dialogue.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "recourir à la stichomythie"
+    ],
+    "confusions": [
+      "Dans le théâtre en vers, elle correspond traditionnellement à un échange vers par vers."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "aparte-01",
+    "mot": "aparté",
+    "nature": "nom masculin",
+    "sens": "parole théâtrale non entendue par certains personnages",
+    "definition_simple": "Parole prononcée sur scène que le public entend mais que certains autres personnages sont censés ne pas entendre.",
+    "exemple_courant": "Lors d'une répétition, un acteur adresse un aparté au public.",
+    "exemple_litteraire": "L'aparté révèle parfois une intention cachée.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "dire en aparté"
+    ],
+    "confusions": [
+      "Ne pas confondre avec le monologue."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "fantoche-01",
+    "mot": "fantoche",
+    "nature": "nom masculin",
+    "sens": "personnage ridicule ou sans autonomie",
+    "definition_simple": "Personne ou personnage présenté comme ridicule, sans véritable consistance ou manipulé par d'autres.",
+    "exemple_courant": "Dans une satire, le dirigeant apparaît comme un fantoche.",
+    "exemple_litteraire": "Le fantoche peut contribuer à la caricature théâtrale.",
+    "categories": [
+      "notions-litteraires",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "personnage de fantoche"
+    ],
+    "confusions": [
+      "Au sens propre, désigne une marionnette."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "didactique-01",
+    "mot": "didactique",
+    "nature": "adjectif",
+    "sens": "intention d'enseigner",
+    "definition_simple": "Qui vise à transmettre un savoir ou à faire comprendre une leçon.",
+    "exemple_courant": "Une vidéo didactique explique une règle de grammaire.",
+    "exemple_litteraire": "La dimension didactique d'une œuvre invite à en tirer un enseignement.",
+    "categories": [
+      "notions-litteraires",
+      "methodologie"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "didactisme"
+    ],
+    "constructions": [
+      "visée didactique"
+    ],
+    "confusions": [
+      "Ne signifie pas nécessairement moralisateur."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "leitmotiv-01",
+    "mot": "leitmotiv",
+    "nature": "nom masculin",
+    "sens": "élément récurrent",
+    "definition_simple": "Mot, formule, image ou thème qui revient régulièrement dans une œuvre.",
+    "exemple_courant": "Le même refrain revient comme un leitmotiv dans le spectacle.",
+    "exemple_litteraire": "Un souvenir récurrent peut constituer un leitmotiv du récit.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "constituer un leitmotiv"
+    ],
+    "confusions": [
+      "À distinguer d'une répétition ponctuelle."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "edenique-01",
+    "mot": "édénique",
+    "nature": "adjectif",
+    "sens": "évocation d'un paradis idéal",
+    "definition_simple": "Qui évoque un lieu ou un état de bonheur parfait, à l'image du paradis terrestre.",
+    "exemple_courant": "Elle conserve une image édénique de ses vacances d'enfance.",
+    "exemple_litteraire": "Le souvenir édénique du passé peut s'opposer au présent.",
+    "categories": [
+      "notions-litteraires",
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "Éden"
+    ],
+    "constructions": [
+      "passé édénique"
+    ],
+    "confusions": [
+      "Ne désigne pas nécessairement un lieu réel."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "tutelaire-01",
+    "mot": "tutélaire",
+    "nature": "adjectif",
+    "sens": "protection ou influence dominante",
+    "definition_simple": "Qui exerce une protection ou une influence importante sur une personne.",
+    "exemple_courant": "Son ancienne professeure demeure une figure tutélaire.",
+    "exemple_litteraire": "Une figure tutélaire peut orienter les choix d'un personnage.",
+    "categories": [
+      "relations-humaines",
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "tutelle"
+    ],
+    "constructions": [
+      "figure tutélaire"
+    ],
+    "confusions": [
+      "L'influence n'est pas nécessairement bienfaisante."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "discrediter-01",
+    "mot": "discréditer",
+    "nature": "verbe transitif",
+    "sens": "perte de confiance",
+    "definition_simple": "Faire perdre à une personne, une idée ou une parole la confiance qu'on lui accordait.",
+    "exemple_courant": "Une preuve de mensonge discrédite son témoignage.",
+    "exemple_litteraire": "Le personnage cherche à discréditer le discours adverse.",
+    "categories": [
+      "verbes-analyse",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "discrédit"
+    ],
+    "constructions": [
+      "discréditer une parole"
+    ],
+    "confusions": [
+      "Ne pas confondre avec réfuter, qui consiste à montrer qu'une affirmation est fausse."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "connotation-01",
+    "mot": "connotation",
+    "nature": "nom féminin",
+    "sens": "sens associé",
+    "definition_simple": "Idée, sentiment ou jugement qu'un mot évoque en plus de son sens principal.",
+    "exemple_courant": "Le mot foyer peut évoquer la chaleur et la sécurité.",
+    "exemple_litteraire": "Une connotation péjorative oriente le jugement du lecteur.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "connoter"
+    ],
+    "constructions": [
+      "connotation péjorative"
+    ],
+    "confusions": [
+      "À distinguer du sens principal du mot."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "stereotype-01",
+    "mot": "stéréotypé",
+    "nature": "adjectif",
+    "sens": "formule ou représentation toute faite",
+    "definition_simple": "Qui reprend une idée ou une manière de s'exprimer très répandue, sans originalité ni nuance.",
+    "exemple_courant": "Le film propose une représentation stéréotypée des adolescents.",
+    "exemple_litteraire": "Un discours stéréotypé peut révéler le poids des conventions.",
+    "categories": [
+      "jugement-valeurs",
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "stéréotype"
+    ],
+    "constructions": [
+      "discours stéréotypé"
+    ],
+    "confusions": [
+      "Une convention n'est pas forcément un stéréotype."
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
