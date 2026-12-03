@@ -17,10 +17,15 @@
     ],
     "statut": "a-verifier",
     "entrees_associees": [
-      "galant-01"
+      "galant-01",
+      "seduction-01"
     ],
     "confusions": [
-      "Galanterie est le nom ; galant est l'adjectif."
+      "Galanterie est le nom ; galant est l'adjectif.",
+      "La galanterie désigne des codes et manières ; la séduction vise à attirer ou charmer."
+    ],
+    "famille": [
+      "galant"
     ]
   },
   {
@@ -39,7 +44,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "compliment"
+    ],
+    "synonymes": [
+      "féliciter"
+    ]
   },
   {
     "id": "plaisant-01",
@@ -57,7 +68,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "plaisanter",
+      "plaisanterie"
+    ],
+    "synonymes": [
+      "agréable"
+    ],
+    "antonymes": [
+      "déplaisant"
+    ]
   },
   {
     "id": "riant-01",
@@ -75,7 +96,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "gai"
+    ]
   },
   {
     "id": "passionnel-01",
@@ -93,7 +117,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "passion",
+      "passionné"
+    ]
   },
   {
     "id": "durable-01",
@@ -117,6 +145,16 @@
     ],
     "confusions": [
       "Durable se maintient dans le temps ; éphémère dure très peu."
+    ],
+    "famille": [
+      "durer",
+      "durée"
+    ],
+    "synonymes": [
+      "pérenne"
+    ],
+    "antonymes": [
+      "éphémère"
     ]
   },
   {
@@ -171,7 +209,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "marquis",
+      "marquisat"
+    ]
   },
   {
     "id": "mondanite-01",
@@ -189,7 +231,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "mondain"
+    ]
   },
   {
     "id": "honnete-homme-01",
@@ -225,7 +270,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "affecté"
+    ],
+    "synonymes": [
+      "artificialité"
+    ],
+    "antonymes": [
+      "naturel"
+    ]
   },
   {
     "id": "erudition-01",
@@ -248,7 +302,14 @@
       "erudit-01"
     ],
     "confusions": [
-      "L'érudition désigne les connaissances approfondies ; un érudit les possède."
+      "L'érudition désigne les connaissances approfondies ; un érudit les possède.",
+      "L'érudition désigne le savoir approfondi ; l'érudit est celui qui le possède."
+    ],
+    "famille": [
+      "érudit"
+    ],
+    "synonymes": [
+      "savoir approfondi"
     ]
   },
   {
@@ -267,7 +328,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "aise",
+      "aisé"
+    ],
+    "synonymes": [
+      "facilité"
+    ],
+    "antonymes": [
+      "gêne"
+    ]
   },
   {
     "id": "aise-02",
@@ -291,6 +362,16 @@
     ],
     "confusions": [
       "Aisé signifie facile ; être à son aise signifie se sentir bien."
+    ],
+    "famille": [
+      "aise",
+      "aisance"
+    ],
+    "synonymes": [
+      "facile"
+    ],
+    "antonymes": [
+      "ardu"
     ]
   },
   {
@@ -309,7 +390,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "mesuré",
+      "démesure"
+    ],
+    "synonymes": [
+      "modération"
+    ],
+    "antonymes": [
+      "excès"
+    ]
   },
   {
     "id": "juste-milieu-01",
@@ -327,7 +418,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "équilibre"
+    ]
   },
   {
     "id": "naturel-01",
@@ -345,7 +439,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "naturellement"
+    ],
+    "synonymes": [
+      "spontanéité"
+    ],
+    "antonymes": [
+      "affectation"
+    ]
   },
   {
     "id": "connivence-01",
@@ -369,6 +472,9 @@
     ],
     "confusions": [
       "La connivence insiste sur l'entente implicite ; la complicité peut aussi désigner une proximité affective."
+    ],
+    "synonymes": [
+      "entente"
     ]
   },
   {
@@ -393,6 +499,13 @@
     ],
     "confusions": [
       "La naïveté relève du manque d'expérience ou de méfiance ; la crédulité est la tendance à croire trop facilement."
+    ],
+    "famille": [
+      "naïf",
+      "naïvement"
+    ],
+    "synonymes": [
+      "ingénuité"
     ]
   },
   {
@@ -411,7 +524,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "ignorer",
+      "ignorant"
+    ],
+    "antonymes": [
+      "connaissance"
+    ]
   },
   {
     "id": "apte-01",
@@ -429,7 +549,19 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "aptitude"
+    ],
+    "synonymes": [
+      "capable"
+    ],
+    "antonymes": [
+      "inapte"
+    ],
+    "constructions": [
+      "apte à raisonner"
+    ]
   },
   {
     "id": "concevoir-01",
@@ -447,7 +579,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "conception"
+    ],
+    "synonymes": [
+      "se représenter"
+    ],
+    "constructions": [
+      "concevoir une idée"
+    ]
   },
   {
     "id": "prudent-01",
@@ -465,7 +606,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "prudence",
+      "prudemment"
+    ],
+    "synonymes": [
+      "circonspect"
+    ],
+    "antonymes": [
+      "imprudent"
+    ]
   },
   {
     "id": "diffusion-01",
@@ -489,6 +640,15 @@
     ],
     "confusions": [
       "La diffusion insiste sur la circulation auprès d'un public ; la transmission sur le passage du savoir à autrui."
+    ],
+    "famille": [
+      "diffuser"
+    ],
+    "synonymes": [
+      "propagation"
+    ],
+    "constructions": [
+      "diffusion des connaissances"
     ]
   },
   {
@@ -507,6 +667,9 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "stimulation"
+    ]
   }
 ]
