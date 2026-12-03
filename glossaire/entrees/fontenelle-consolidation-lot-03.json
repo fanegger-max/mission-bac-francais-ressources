@@ -15,7 +15,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "astronome",
+      "astronomique"
+    ]
   },
   {
     "id": "astronome-01",
@@ -33,7 +37,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "astronomie",
+      "astronomique"
+    ]
   },
   {
     "id": "astre-01",
@@ -51,7 +59,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "astral"
+    ]
   },
   {
     "id": "cosmologie-01",
@@ -69,7 +80,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "cosmologique",
+      "cosmologue"
+    ]
   },
   {
     "id": "heliocentrisme-01",
@@ -87,7 +102,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "héliocentrique"
+    ]
   },
   {
     "id": "geocentrisme-01",
@@ -108,6 +126,9 @@
     "statut": "a-verifier",
     "confusions": [
       "Ne pas confondre avec l'héliocentrisme ; le géocentrisme est un modèle historique."
+    ],
+    "famille": [
+      "géocentrique"
     ]
   },
   {
@@ -162,7 +183,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "planétaire"
+    ]
   },
   {
     "id": "etoile-01",
@@ -237,7 +261,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "revolution-01"
+    ],
+    "confusions": [
+      "La rotation se fait autour de son axe ; la révolution autour d'un autre astre."
+    ]
   },
   {
     "id": "revolution-01",
@@ -255,7 +285,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "rotation-01"
+    ],
+    "confusions": [
+      "La rotation se fait autour de son axe ; la révolution autour d'un autre astre."
+    ]
   },
   {
     "id": "orbite-01",
@@ -273,7 +309,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "orbital"
+    ]
   },
   {
     "id": "phase-de-la-lune-01",
@@ -309,7 +348,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "éclipser"
+    ]
   },
   {
     "id": "atmosphere-01",
@@ -327,7 +369,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "atmosphérique"
+    ]
   },
   {
     "id": "exhalaison-01",
@@ -345,7 +390,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "exhaler"
+    ],
+    "synonymes": [
+      "émanation"
+    ]
   },
   {
     "id": "tourbillon-01",
@@ -387,6 +438,10 @@
     "statut": "a-verifier",
     "confusions": [
       "Ne pas confondre le mécanisme cartésien avec l'ensemble des explications physiques actuelles."
+    ],
+    "famille": [
+      "mécanique",
+      "mécaniste"
     ]
   },
   {
@@ -405,7 +460,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "cartésianisme"
+    ]
   },
   {
     "id": "pluralite-01",
@@ -423,7 +481,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "pluriel"
+    ],
+    "synonymes": [
+      "multiplicité"
+    ],
+    "antonymes": [
+      "unicité"
+    ]
   },
   {
     "id": "extraterrestre-01",
@@ -441,7 +508,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "terrestre"
+    ]
   },
   {
     "id": "lunette-d-approche-01",
@@ -477,7 +547,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "observer",
+      "observation"
+    ]
   },
   {
     "id": "infini-01",
@@ -495,7 +569,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "infinité",
+      "infiniment"
+    ],
+    "antonymes": [
+      "fini"
+    ],
+    "entrees_associees": [
+      "immensite-01"
+    ],
+    "confusions": [
+      "Une étendue immense peut avoir des limites ; l'infini n'en a pas."
+    ]
   },
   {
     "id": "immensite-01",
@@ -513,6 +600,18 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "immense"
+    ],
+    "synonymes": [
+      "grande étendue"
+    ],
+    "entrees_associees": [
+      "infini-01"
+    ],
+    "confusions": [
+      "Une étendue immense peut avoir des limites ; l'infini n'en a pas."
+    ]
   }
 ]
