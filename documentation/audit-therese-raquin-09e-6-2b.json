@@ -1,0 +1,71 @@
+{
+  "source": "https://fr.wikisource.org/w/index.php?title=Thérèse_Raquin/Préface_de_la_deuxième_édition&oldid=7030675",
+  "date_source": "15 avril 1868",
+  "count": 20,
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "incarner-01"
+      ],
+      "commit": "2d6e0a3cca8649d9d65f88a876e9ac59b900ab5a"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "fatalite-01",
+        "temperament-01",
+        "caractere-01",
+        "psychologie-01",
+        "instinct-01"
+      ],
+      "commit": "b506af3756eae453c2ed8291d35d6f84df647b77"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "sanguin-01",
+        "nerveux-01",
+        "physiologie-01",
+        "cerebral-01",
+        "detraquement-01",
+        "chair-01",
+        "brute-01",
+        "sourd-01",
+        "poussee-01"
+      ],
+      "commit": "a518376ae8d684c2268e4b64e855684d89a7f29b"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "remords-01"
+      ],
+      "commit": "332e444d54ad16ed3f85ec591a44b9e3858c9dd5"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "depourvu-de-01",
+        "entrainer-01"
+      ],
+      "commit": "34fe015dc700872bfe94b89936bf09a8ff546eaa"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "indissociable-01",
+        "nullement-01"
+      ],
+      "commit": "90ccb812d88b62f80c36427f5079bd7be642a2f8"
+    }
+  ],
+  "reformulations_precisees": [
+    "incarner-01",
+    "psychologie-01",
+    "nerveux-01",
+    "physiologie-01",
+    "remords-01"
+  ],
+  "limites": "Contrôle des reformulations explicitement référencées à la préface uniquement ; statuts et index inchangés. Les autres exemples et citations des chapitres ne sont pas revérifiés dans ce lot."
+}
