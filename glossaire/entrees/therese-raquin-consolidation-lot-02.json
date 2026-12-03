@@ -65,12 +65,12 @@
     "sens": "étude de la nature",
     "definition_simple": "Personne qui étudie les êtres vivants et la nature.",
     "exemple_courant": "Un naturaliste observe les animaux dans leur milieu.",
-    "exemple_litteraire": "Le cours emploie ce terme à propos de Claude Bernard, médecin et physiologiste.",
+    "exemple_litteraire": "Le sens scientifique du mot permet de distinguer l'étude de la nature du mouvement littéraire de Zola.",
     "categories": [
       "histoire-culture"
     ],
     "priorite": "fondamental",
-    "objectif_lexical": "comprehension-et-reemploi",
+    "objectif_lexical": "comprehension",
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
@@ -97,7 +97,8 @@
       "hypothese-01",
       "observation-01",
       "soumettre-a-l-epreuve-01"
-    ]
+    ],
+    "definition_approfondie": "L'expérimentation romanesque est une démarche de fiction inspirée des sciences, non une expérience scientifique contrôlée."
   },
   {
     "id": "experimental-01",
@@ -171,11 +172,12 @@
       "histoire-culture"
     ],
     "priorite": "fondamental",
-    "objectif_lexical": "comprehension-et-reemploi",
+    "objectif_lexical": "comprehension",
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "definition_approfondie": "La génétique moderne est postérieure à Thérèse Raquin ; ne pas confondre les théories de Zola avec les connaissances actuelles."
   },
   {
     "id": "milieu-social-01",
@@ -236,7 +238,7 @@
     "mot": "déterminisme",
     "nature": "nom masculin",
     "sens": "explication par des causes",
-    "definition_simple": "Conception selon laquelle les phénomènes ou les actes résultent de causes qui les déterminent.",
+    "definition_simple": "Conception selon laquelle chaque événement résulte de causes antérieures et de conditions précises.",
     "exemple_courant": "Le déterminisme interroge la place de la liberté individuelle.",
     "exemple_litteraire": "La préface présente les personnages comme soumis à des causes corporelles ; le déterminisme est un terme utile pour analyser ce projet.",
     "categories": [
@@ -298,7 +300,7 @@
     "mot": "tempérament",
     "nature": "nom masculin",
     "sens": "dispositions corporelles et comportementales",
-    "definition_simple": "Ensemble de dispositions qui influencent les réactions d'une personne. Zola insiste sur leurs causes corporelles selon les conceptions de son époque.",
+    "definition_simple": "Manière habituelle de réagir, liée notamment aux dispositions naturelles d'une personne.",
     "exemple_courant": "Deux personnes peuvent avoir des tempéraments différents.",
     "exemple_litteraire": "Zola annonce vouloir étudier des tempéraments plutôt que des caractères.",
     "categories": [
@@ -313,7 +315,8 @@
     "entrees_associees": [
       "caractere-01",
       "instinct-01"
-    ]
+    ],
+    "definition_approfondie": "Chez Zola, les réactions des personnages sont expliquées par leur constitution corporelle, selon les conceptions du XIXe siècle."
   },
   {
     "id": "caractere-01",
@@ -392,7 +395,7 @@
     "mot": "déséquilibre",
     "nature": "nom masculin",
     "sens": "rupture d'équilibre",
-    "definition_simple": "Situation dans laquelle un équilibre est rompu.",
+    "definition_simple": "Situation dans laquelle des éléments ne sont plus en harmonie ou dans des proportions adaptées.",
     "exemple_courant": "Un déséquilibre entre les dépenses et les recettes crée des difficultés.",
     "exemple_litteraire": "Le cours évoque les déséquilibres de la machine humaine selon Zola.",
     "categories": [
@@ -446,7 +449,7 @@
     "mot": "effet de réel",
     "nature": "locution nominale",
     "sens": "impression de réalité",
-    "definition_simple": "Détail du récit qui contribue à donner au lecteur l'impression d'un monde réel.",
+    "definition_simple": "Impression de réalité produite par certains détails concrets d'un récit.",
     "exemple_courant": "Une adresse précise peut produire un effet de réel.",
     "exemple_litteraire": "Le cours associe les lieux et dates réels aux effets de réel.",
     "categories": [
