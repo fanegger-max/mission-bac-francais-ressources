@@ -20,7 +20,22 @@
       "passion-01",
       "physiologie-01"
     ],
-    "definition_approfondie": "Au sens propre, étude de la structure du corps. Le titre du parcours emploie le mot au sens figuré."
+    "definition_approfondie": "Au sens propre, étude de la structure du corps. Le titre du parcours emploie le mot au sens figuré.",
+    "famille": [
+      "anatomique",
+      "anatomiste"
+    ],
+    "synonymes": [
+      "analyse détaillée",
+      "étude des mécanismes"
+    ],
+    "constructions": [
+      "faire l'anatomie d'une passion",
+      "une anatomie des passions"
+    ],
+    "confusions": [
+      "Au sens propre, l'anatomie étudie les structures du corps ; au figuré, elle désigne l'analyse minutieuse d'un phénomène."
+    ]
   },
   {
     "id": "ambition-01",
@@ -38,7 +53,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "ambitieux"
+    ],
+    "synonymes": [
+      "aspiration",
+      "désir de réussir"
+    ],
+    "antonymes": [
+      "absence d'ambition"
+    ],
+    "constructions": [
+      "nourrir une ambition",
+      "avoir l'ambition de + infinitif"
+    ],
+    "confusions": [
+      "Ambition peut désigner une aspiration légitime ; le mot ne signifie pas automatiquement arrivisme."
+    ]
   },
   {
     "id": "confronter-01",
@@ -56,7 +88,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "confrontation"
+    ],
+    "synonymes": [
+      "comparer",
+      "mettre en présence"
+    ],
+    "antonymes": [
+      "séparer"
+    ],
+    "constructions": [
+      "confronter une hypothèse aux faits",
+      "confronter deux points de vue"
+    ],
+    "confusions": [
+      "Confronter des idées revient à les mettre en rapport ; affronter quelqu'un suggère plus nettement un conflit."
+    ]
   },
   {
     "id": "destin-01",
@@ -74,7 +123,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "destinée",
+      "destiner"
+    ],
+    "synonymes": [
+      "sort",
+      "destinée"
+    ],
+    "constructions": [
+      "le destin d'un personnage",
+      "échapper à son destin"
+    ],
+    "confusions": [
+      "Le destin est le cours d'une existence, parfois perçu comme fixé ; la fatalité insiste sur l'inévitable."
+    ]
   },
   {
     "id": "renversement-01",
@@ -96,6 +160,23 @@
     "entrees_associees": [
       "contraste-01",
       "repulsion-01"
+    ],
+    "famille": [
+      "renverser"
+    ],
+    "synonymes": [
+      "inversion",
+      "retournement"
+    ],
+    "antonymes": [
+      "maintien"
+    ],
+    "constructions": [
+      "un renversement de situation",
+      "un renversement du rapport de force"
+    ],
+    "confusions": [
+      "Un renversement inverse une situation ; une évolution peut simplement la modifier progressivement."
     ]
   },
   {
@@ -114,7 +195,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "porter"
+    ],
+    "synonymes": [
+      "importance",
+      "signification"
+    ],
+    "antonymes": [
+      "insignifiance"
+    ],
+    "constructions": [
+      "la portée d'un passage",
+      "mesurer la portée d'un propos"
+    ],
+    "confusions": [
+      "La portée d'un texte est son importance ou sa signification au-delà du sens immédiat ; en grammaire, la portée peut désigner ce sur quoi s'applique une négation."
+    ]
   },
   {
     "id": "complexite-01",
@@ -132,7 +230,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "complexe",
+      "complexifier"
+    ],
+    "synonymes": [
+      "multiplicité des aspects",
+      "enchevêtrement"
+    ],
+    "antonymes": [
+      "simplicité"
+    ],
+    "constructions": [
+      "la complexité d'un personnage",
+      "rendre compte de la complexité d'une situation"
+    ],
+    "confusions": [
+      "Complexité ne signifie pas confusion : un phénomène complexe peut être décrit rigoureusement."
+    ]
   },
   {
     "id": "interaction-01",
@@ -154,6 +270,23 @@
     "entrees_associees": [
       "influence-01",
       "milieu-social-01"
+    ],
+    "famille": [
+      "interagir",
+      "interactif"
+    ],
+    "synonymes": [
+      "influence réciproque"
+    ],
+    "antonymes": [
+      "absence d'interaction"
+    ],
+    "constructions": [
+      "une interaction entre deux facteurs",
+      "interagir avec quelqu'un"
+    ],
+    "confusions": [
+      "Une interaction suppose une action réciproque ; une influence peut être à sens unique."
     ]
   },
   {
@@ -172,7 +305,26 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "exacerbation",
+      "exacerbé"
+    ],
+    "synonymes": [
+      "intensifier",
+      "aggraver"
+    ],
+    "antonymes": [
+      "atténuer",
+      "apaiser"
+    ],
+    "constructions": [
+      "exacerber une tension",
+      "exacerber les passions"
+    ],
+    "confusions": [
+      "Exacerber signifie rendre plus intense, souvent un phénomène négatif ; exacerber ne signifie pas simplement révéler."
+    ]
   },
   {
     "id": "irreversible-01",
@@ -193,6 +345,24 @@
     "statut": "a-verifier",
     "entrees_associees": [
       "fatalite-01"
+    ],
+    "famille": [
+      "réversible",
+      "irréversibilité"
+    ],
+    "synonymes": [
+      "définitif",
+      "sans retour possible"
+    ],
+    "antonymes": [
+      "réversible"
+    ],
+    "constructions": [
+      "une évolution irréversible",
+      "un acte irréversible"
+    ],
+    "confusions": [
+      "Irréversible signifie qu'on ne peut revenir à l'état antérieur ; irrévocable qualifie plutôt une décision qu'on ne peut annuler."
     ]
   },
   {
@@ -215,6 +385,20 @@
     "entrees_associees": [
       "fatalite-01",
       "determinisme-01"
+    ],
+    "famille": [
+      "engrener"
+    ],
+    "synonymes": [
+      "enchaînement",
+      "spirale"
+    ],
+    "constructions": [
+      "être pris dans un engrenage",
+      "l'engrenage de la violence"
+    ],
+    "confusions": [
+      "Au sens propre, un engrenage transmet un mouvement entre des roues dentées ; au sens figuré, il évoque une suite de conséquences qui s'enchaînent."
     ]
   },
   {
@@ -236,6 +420,24 @@
     "statut": "a-verifier",
     "entrees_associees": [
       "nuancer-01"
+    ],
+    "famille": [
+      "réduire",
+      "réduction"
+    ],
+    "synonymes": [
+      "simplificateur",
+      "qui appauvrit la réalité"
+    ],
+    "antonymes": [
+      "nuancé"
+    ],
+    "constructions": [
+      "une interprétation réductrice",
+      "il serait réducteur de + infinitif"
+    ],
+    "confusions": [
+      "Une explication réductrice néglige des aspects importants ; une explication concise peut rester exacte."
     ]
   },
   {
@@ -257,6 +459,25 @@
     "statut": "a-verifier",
     "entrees_associees": [
       "complementarite-01"
+    ],
+    "famille": [
+      "dissocier",
+      "dissociation"
+    ],
+    "synonymes": [
+      "inséparable",
+      "étroitement lié"
+    ],
+    "antonymes": [
+      "dissociable",
+      "séparable"
+    ],
+    "constructions": [
+      "être indissociable de quelque chose",
+      "deux aspects indissociables"
+    ],
+    "confusions": [
+      "Indissociable signifie qu'on ne peut séparer deux aspects sans perdre du sens ; identique signifie qu'ils sont les mêmes."
     ]
   },
   {
@@ -275,6 +496,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "nul",
+      "nullité"
+    ],
+    "synonymes": [
+      "pas du tout",
+      "en aucune manière"
+    ],
+    "antonymes": [
+      "pleinement",
+      "tout à fait"
+    ],
+    "constructions": [
+      "n'être nullement convaincu",
+      "ne nullement + infinitif"
+    ],
+    "confusions": [
+      "Nullement renforce la négation ; dans l'emploi standard, on dit 'il n'est nullement satisfait', et non 'il est nullement satisfait'."
+    ]
   }
 ]
