@@ -1,0 +1,65 @@
+{
+  "edition": 1868,
+  "chapitres": [
+    2,
+    3,
+    5
+  ],
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "preoccupation-01",
+        "financier-01",
+        "orphelin-01",
+        "protecteur-01",
+        "denue-de-01",
+        "relief-01",
+        "adequation-01",
+        "monotonie-01"
+      ],
+      "commit": "0e931988a2952db95d7fd86b8a8042e920a92f69"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "milieu-social-01"
+      ],
+      "commit": "c071a4695567ad6f4c3dd0bc6dd2a46a0e6c038b"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "caprice-01"
+      ],
+      "commit": "4b169c7c9f29bc9ecb451848f41e7a212a0a4db8"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "ids": [
+        "sous-la-coupe-de-01",
+        "emprise-01",
+        "domination-01",
+        "assujettir-01",
+        "enfermement-01",
+        "centre-sur-soi-01",
+        "egocentrique-01",
+        "aveugle-a-01",
+        "ascension-sociale-01",
+        "ironie-du-sort-01",
+        "sauvage-01"
+      ],
+      "commit": "44c49f07ee948e3f400484a4c95681d0d010f3b9"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "ambition-01"
+      ],
+      "commit": "b1aaff3043e53aa6d1940c2bcb05a588b5829e5b"
+    }
+  ],
+  "total": 22,
+  "limites": "Exemples interprétatifs reformulés ; pas de validation exhaustive des synonymes ni de la couverture du cours. Statuts inchangés.",
+  "suite": "Vocabulaire historique, réalisme et naturalisme ; vérification du cours."
+}
