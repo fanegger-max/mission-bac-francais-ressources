@@ -7,14 +7,15 @@
     "definition_simple": "Dans le passage, attirance supposée d'un corps vers un lieu.",
     "exemple_litteraire": "Phaéton a une certaine amitié pour le haut du théâtre.",
     "categories": [
-      "general-abstrait"
+      "vocabulaire-ancien"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Dans un texte ancien, une amitié entre deux corps peut désigner une attirance supposée."
   },
   {
     "id": "mecanique-01",
@@ -31,7 +32,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Une explication mécanique décrit comment les pièces d'une machine agissent les unes sur les autres."
   },
   {
     "id": "coulisses-01",
@@ -48,7 +50,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Les acteurs attendent dans les coulisses."
   },
   {
     "id": "reputation-01",
@@ -65,7 +68,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Cette chercheuse a une excellente réputation."
   },
   {
     "id": "extravagant-01",
@@ -82,7 +86,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Il propose une solution extravagante."
   },
   {
     "id": "scolastique-01",
@@ -99,7 +104,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Dans un cours d'histoire, on étudie la pensée scolastique du Moyen Âge."
   },
   {
     "id": "attirance-01",
@@ -116,7 +122,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Elle éprouve une attirance pour les arts."
   },
   {
     "id": "penchant-01",
@@ -133,14 +140,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Il a un penchant pour la musique."
   },
   {
     "id": "incapacite-01",
     "mot": "incapacité",
     "nature": "nom féminin",
     "sens": "absence de capacité",
-    "definition_simple": "Impossibilité ou difficulté à accomplir quelque chose.",
+    "definition_simple": "Absence de capacité à accomplir quelque chose.",
     "exemple_litteraire": "Le philosophe oppose le désir de bonheur à l'incapacité d'être heureux.",
     "categories": [
       "general-abstrait"
@@ -150,7 +158,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Son incapacité à lire ce panneau l'empêche de trouver son chemin."
   },
   {
     "id": "genre-humain-01",
@@ -167,7 +176,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "La question de la liberté concerne le genre humain."
   },
   {
     "id": "de-bonne-foi-01",
@@ -184,7 +194,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Il s'est trompé de bonne foi."
   },
   {
     "id": "se-figurer-01",
@@ -201,7 +212,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Elle se figure le paysage décrit dans le roman."
   },
   {
     "id": "considerable-01",
@@ -218,7 +230,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Le chantier demande un effort considérable."
   },
   {
     "id": "impatience-01",
@@ -228,14 +241,15 @@
     "definition_simple": "Difficulté à attendre calmement quelque chose.",
     "exemple_litteraire": "La Marquise manifeste son impatience.",
     "categories": [
-      "general-abstrait"
+      "emotions-sentiments"
     ],
     "priorite": "complementaire",
     "objectif_lexical": "comprehension-et-reemploi",
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Il attend les résultats avec impatience."
   },
   {
     "id": "pareil-01",
@@ -252,7 +266,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Ils ont rencontré une difficulté pareille à la nôtre."
   },
   {
     "id": "comprendre-01",
@@ -269,7 +284,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Le prix comprend le transport."
   },
   {
     "id": "epargner-01",
@@ -286,7 +302,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Elle n'épargne aucun effort pour réussir."
   },
   {
     "id": "etendue-01",
@@ -303,7 +320,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "L'étendue du lac impressionne les visiteurs."
   },
   {
     "id": "confusement-01",
@@ -320,7 +338,8 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Il raconte les événements confusément."
   },
   {
     "id": "esprit-01",
@@ -337,14 +356,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Elle a beaucoup d'esprit et trouve des réponses fines."
   },
   {
     "id": "phaeton-01",
     "mot": "Phaéton",
     "nature": "nom propre",
     "sens": "personnage mythologique",
-    "definition_simple": "Personnage de la mythologie grecque, fils du Soleil, qui tente de conduire le char solaire.",
+    "definition_simple": "Personnage de la mythologie grecque, fils du dieu Soleil, qui tente de conduire le char solaire.",
     "exemple_litteraire": "Le Premier Soir évoque le vol de Phaéton dans un opéra.",
     "categories": [
       "histoire-culture"
@@ -354,6 +374,7 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "valide",
+    "exemple_courant": "Dans un cours de mythologie, on étudie le récit de Phaéton."
   }
 ]
