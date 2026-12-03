@@ -1,0 +1,397 @@
+{
+  "source": "https://missionbacfrancais.fr/therese-raquin/",
+  "date": "2026-12-03",
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "count": 16,
+      "commit": "52ea7c47bc522caa507c9db0aa040fd3dceeb51e"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "count": 18,
+      "commit": "db7b2b4d59589b49a34cbcab1bad54da274b033f"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "count": 3,
+      "commit": "15316e01d36be8ecdee2dc75c1afc2a0d0ee5a59"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "count": 3,
+      "commit": "d2f3de584cd2fcd1f15534a113f357e887349de9"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "count": 4,
+      "commit": "ebde2be9d675ec161973623a4aa8f3f9ef0b0828"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "count": 4,
+      "commit": "e52f98e32df3ceb12761fae8aa317ba2b8d19316"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "count": 1,
+      "commit": "3c88c6d3b74fae7e392a20e638461b47fb897fea"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "count": 8,
+      "commit": "6fcb15142b56f7fed179953a04855a9f588f91e3"
+    }
+  ],
+  "review": [
+    {
+      "id": "instabilite-01",
+      "section_lignes": "51–61",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "affrontement-01",
+      "section_lignes": "51–61",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "mutation-01",
+      "section_lignes": "63–71",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "emergence-01",
+      "section_lignes": "63–71",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "introspection-01",
+      "section_lignes": "63–71",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "inaugurer-01",
+      "section_lignes": "86–96",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "terreau-01",
+      "section_lignes": "86–96",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "globalite-01",
+      "section_lignes": "91–112",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "fidele-01",
+      "section_lignes": "91–112",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "consumer-01",
+      "section_lignes": "184–189",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "conjugal-01",
+      "section_lignes": "184–189",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "mutuel-01",
+      "section_lignes": "184–189",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "tolerer-01",
+      "section_lignes": "282–289",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "se-substituer-01",
+      "section_lignes": "282–289",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "culminant-01",
+      "section_lignes": "319–337",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "transcender-01",
+      "section_lignes": "235–239",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "realisme-01",
+      "section_lignes": "86–112",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "naturalisme-01",
+      "section_lignes": "144–155",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "naturaliste-01",
+      "section_lignes": "144–163",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "naturaliste-02",
+      "section_lignes": "144–163",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "experimentation-01",
+      "section_lignes": "144–155",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "experimental-01",
+      "section_lignes": "144–155",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "se-documenter-01",
+      "section_lignes": "144–149",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "heredite-01",
+      "section_lignes": "150–155",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "genetique-01",
+      "section_lignes": "150–155",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "influence-01",
+      "section_lignes": "150–155",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "determiner-01",
+      "section_lignes": "196–202",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "determinisme-01",
+      "section_lignes": "196–202",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "comportement-01",
+      "section_lignes": "150–155",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "cycle-romanesque-01",
+      "section_lignes": "150–155",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "romanesque-01",
+      "section_lignes": "144–149",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "effet-de-reel-01",
+      "section_lignes": "98–101",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "omniscient-01",
+      "section_lignes": "109–112",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "lexique-specialise-01",
+      "section_lignes": "98–101",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "lymphatique-01",
+      "section_lignes": "196–202",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "physiologique-01",
+      "section_lignes": "244–250",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "corporel-01",
+      "section_lignes": "270–280",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "ebat-01",
+      "section_lignes": "326–328",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "aversion-01",
+      "section_lignes": "297–306",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "destructeur-01",
+      "section_lignes": "282–306",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "panique-01",
+      "section_lignes": "344–355",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "etreindre-01",
+      "section_lignes": "344–355",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "deuil-01",
+      "section_lignes": "184–189",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "noeud-01",
+      "section_lignes": "329–331",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "profiteur-01",
+      "section_lignes": "235–250",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "s-impliquer-01",
+      "section_lignes": "235–239",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "classe-sociale-01",
+      "section_lignes": "91–100",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "interdit-01",
+      "section_lignes": "35–41",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "s-incarner-01",
+      "section_lignes": "344–357",
+      "type": "cohérent avec le cours",
+      "reformule": false
+    },
+    {
+      "id": "anatomie-01",
+      "section_lignes": "35–41",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "confronter-01",
+      "section_lignes": "109–112",
+      "type": "cohérent avec le cours",
+      "reformule": true
+    },
+    {
+      "id": "destin-01",
+      "section_lignes": "252–257",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "portee-01",
+      "section_lignes": "196–202",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "complexite-01",
+      "section_lignes": "282–306",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "interaction-01",
+      "section_lignes": "150–155",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "irreversible-01",
+      "section_lignes": "297–306",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    },
+    {
+      "id": "reducteur-01",
+      "section_lignes": "282–317",
+      "type": "complément analytique à distinguer du cours",
+      "reformule": false
+    }
+  ],
+  "reserves_cours": [
+    "Claude Bernard est médecin et physiologiste : le cours le qualifie de naturaliste.",
+    "Le résumé place la paralysie après le meurtre de façon ambiguë et emploie s'entretuer alors que le cours évoque ensuite leur suicide.",
+    "Le cours attribue le portrait de Camille au chapitre I : référence à vérifier dans le roman.",
+    "Le cours situe le début des tonalités fantastiques à la fois après la mort et à l'acte IV, découpage à préciser."
+  ],
+  "limites": "Contrôle de cohérence avec le cours public, pas validation indépendante du roman ni des compléments analytiques. Aucun statut ni index modifié."
+}
