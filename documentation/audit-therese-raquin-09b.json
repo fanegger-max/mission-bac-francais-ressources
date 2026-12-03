@@ -1,0 +1,93 @@
+{
+  "counts": {
+    "definitions": 25,
+    "exemples_courants": 8,
+    "exemples_litteraires": 11,
+    "categories": 21,
+    "objectifs": 4
+  },
+  "commits": [
+    {
+      "lot": 1,
+      "changed": 7,
+      "result": {
+        "result": {
+          "commit_sha": "40bf495f4a404f5e930d2777c08927bbe4662d28",
+          "content_sha": "788269fe8ff40c106d6d831b27ff396960b0b3c8"
+        }
+      }
+    },
+    {
+      "lot": 2,
+      "changed": 7,
+      "result": {
+        "result": {
+          "commit_sha": "13bac9cd6354123a21a12689ad6c39d150b62646",
+          "content_sha": "d3f42a47ba7e539d5c9cf1b4868fab6d31742d6f"
+        }
+      }
+    },
+    {
+      "lot": 3,
+      "changed": 6,
+      "result": {
+        "result": {
+          "commit_sha": "e9a4f839b183d4e98a356c734f4ca2eca39e1a1e",
+          "content_sha": "69c34a3863fafd289fd702c8816b6f59231f0273"
+        }
+      }
+    },
+    {
+      "lot": 4,
+      "changed": 9,
+      "result": {
+        "result": {
+          "commit_sha": "743134fa894bf30a10ec69c0fe73b01b137e4945",
+          "content_sha": "27d951859050cc638a4e1051e7e69b49f87cdfa9"
+        }
+      }
+    },
+    {
+      "lot": 5,
+      "changed": 11,
+      "result": {
+        "result": {
+          "commit_sha": "753e699dc015967c4f1c4d8382645ecc0b88dfa5",
+          "content_sha": "aa9c2806c167ed5f1d50425f7abaf6459efa5bba"
+        }
+      }
+    },
+    {
+      "lot": 6,
+      "changed": 1,
+      "result": {
+        "result": {
+          "commit_sha": "596f0be120dd97051e730fad27d68a8314d53b40",
+          "content_sha": "6b15d40d1fca36d0d2be9bf8ccfd02690a68323d"
+        }
+      }
+    },
+    {
+      "lot": 7,
+      "changed": 14,
+      "result": {
+        "result": {
+          "commit_sha": "d3fcededae42aac99a77f3f9c182f42813b249fb",
+          "content_sha": "98c499548ed49a102160eeed9a8f8e30b2c338b3"
+        }
+      }
+    },
+    {
+      "lot": 8,
+      "changed": 4,
+      "result": {
+        "result": {
+          "commit_sha": "6ef38823b1c0a3312b7eaff393cca2861fe6ea1c",
+          "content_sha": "55b335cb157638e495bab4ceb15f2d5fa58dd2fb"
+        }
+      }
+    }
+  ],
+  "statut": "a-verifier",
+  "limites": "Révision ciblée des définitions et exemples. Citations et couverture à vérifier en 09D ; synonymes et fusion éventuelle en 09C. Pas de validation exhaustive."
+}
