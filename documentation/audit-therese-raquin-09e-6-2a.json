@@ -1,0 +1,35 @@
+{
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "libre-arbitre-01"
+      ],
+      "commit": "8f176e48ea64b73bdbc94694c438056cc5c30659"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "felin-01"
+      ],
+      "commit": "1714c12d8141135f94e37477f763d0e02b86333e"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "souverainement-01",
+        "assommer-01",
+        "sembler-01"
+      ],
+      "commit": "35584bda092bd9ecb102b0253ef7300db15e12a2"
+    }
+  ],
+  "citations_verifiees": 5,
+  "sources": [
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/Pr%C3%A9face_de_la_deuxi%C3%A8me_%C3%A9dition",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/2",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/5",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/17"
+  ],
+  "limites": "Cinq citations contrôlées directement. Les 131 reformulations référencées et 57 exemples d'analyse restent à contrôler. Statuts et index inchangés."
+}
