@@ -15,7 +15,16 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "visée"
+    ],
+    "synonymes": [
+      "avoir pour objectif"
+    ],
+    "constructions": [
+      "viser à instruire"
+    ]
   },
   {
     "id": "non-initie-01",
@@ -33,7 +42,14 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "initier",
+      "initiation"
+    ],
+    "antonymes": [
+      "spécialiste"
+    ]
   },
   {
     "id": "pedagogie-01",
@@ -51,7 +67,11 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "pédagogique",
+      "pédagogue"
+    ]
   },
   {
     "id": "enjoue-01",
@@ -69,7 +89,16 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "enjouement"
+    ],
+    "synonymes": [
+      "gai"
+    ],
+    "antonymes": [
+      "morose"
+    ]
   },
   {
     "id": "fiction-01",
@@ -87,7 +116,20 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "fictif",
+      "fictionnel"
+    ],
+    "antonymes": [
+      "réalité"
+    ],
+    "entrees_associees": [
+      "illusion-01"
+    ],
+    "confusions": [
+      "Une fiction est une création imaginaire ; une illusion est une perception ou représentation trompeuse."
+    ]
   },
   {
     "id": "fort-01",
@@ -141,7 +183,22 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "confirmation"
+    ],
+    "synonymes": [
+      "corroborer"
+    ],
+    "antonymes": [
+      "infirmer"
+    ],
+    "entrees_associees": [
+      "refuter-01"
+    ],
+    "confusions": [
+      "Confirmer renforce une affirmation ; réfuter la conteste par des arguments."
+    ]
   },
   {
     "id": "technicien-01",
@@ -159,7 +216,11 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "technique",
+      "technicité"
+    ]
   },
   {
     "id": "savoir-faire-01",
@@ -195,7 +256,14 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "merveille",
+      "merveilleusement"
+    ],
+    "synonymes": [
+      "remarquable"
+    ]
   },
   {
     "id": "imperceptible-01",
@@ -213,7 +281,14 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "perceptible",
+      "perception"
+    ],
+    "antonymes": [
+      "perceptible"
+    ]
   },
   {
     "id": "traiter-01",
@@ -231,7 +306,17 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "traitement"
+    ],
+    "synonymes": [
+      "aborder"
+    ],
+    "constructions": [
+      "traiter un sujet",
+      "traiter de la philosophie"
+    ]
   },
   {
     "id": "compromettre-01",
@@ -249,7 +334,13 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "mettre en danger"
+    ],
+    "constructions": [
+      "compromettre la réussite"
+    ]
   },
   {
     "id": "contenter-01",
@@ -267,7 +358,14 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "content",
+      "contentement"
+    ],
+    "synonymes": [
+      "satisfaire"
+    ]
   },
   {
     "id": "simultaneite-01",
@@ -285,7 +383,11 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "simultané",
+      "simultanément"
+    ]
   },
   {
     "id": "complementarite-01",
@@ -303,7 +405,11 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "complémentaire",
+      "compléter"
+    ]
   },
   {
     "id": "eclairer-01",
@@ -321,7 +427,16 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "éclairage"
+    ],
+    "synonymes": [
+      "élucider"
+    ],
+    "constructions": [
+      "éclairer le sens d'un texte"
+    ]
   },
   {
     "id": "compatibilite-01",
@@ -339,7 +454,13 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "compatible"
+    ],
+    "antonymes": [
+      "incompatibilité"
+    ]
   },
   {
     "id": "efficacite-01",
@@ -357,6 +478,13 @@
     "ressources": [
       "https://fanegger-max.github.io/mission-bac-exercices/automatismes-dissertation-fontenelle.html"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "efficace",
+      "efficacement"
+    ],
+    "antonymes": [
+      "inefficacité"
+    ]
   }
 ]
