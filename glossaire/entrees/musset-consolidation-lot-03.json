@@ -1,0 +1,711 @@
+[
+  {
+    "id": "seduction-01",
+    "mot": "séduction",
+    "nature": "nom féminin",
+    "sens": "action de susciter l'attirance",
+    "definition_simple": "Action de chercher à plaire à quelqu'un ou à susciter son attirance.",
+    "exemple_courant": "Il cherche à la séduire par son humour.",
+    "exemple_litteraire": "La séduction devient un moyen d'obtenir un aveu.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "séduire"
+    ],
+    "constructions": [
+      "jeu de séduction"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "badinage-01",
+    "mot": "badinage",
+    "nature": "nom masculin",
+    "sens": "jeu léger dans les paroles",
+    "definition_simple": "Manière de parler ou d'agir avec légèreté, en plaisantant, notamment dans les relations amoureuses.",
+    "exemple_courant": "Leur conversation prend un ton de badinage.",
+    "exemple_litteraire": "Le badinage amoureux contraste avec la gravité du dénouement.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "badiner"
+    ],
+    "constructions": [
+      "badinage amoureux"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "fidelite-01",
+    "mot": "fidélité",
+    "nature": "nom féminin",
+    "sens": "respect d'un engagement",
+    "definition_simple": "Qualité d'une personne qui reste attachée à quelqu'un et respecte les engagements pris envers lui.",
+    "exemple_courant": "Ils accordent une grande importance à la fidélité dans leur couple.",
+    "exemple_litteraire": "L'exigence de fidélité oppose deux conceptions de l'amour.",
+    "categories": [
+      "relations-humaines",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "fidèle"
+    ],
+    "constructions": [
+      "fidélité à"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "infidelite-01",
+    "mot": "infidélité",
+    "nature": "nom féminin",
+    "sens": "non-respect d'un engagement amoureux",
+    "definition_simple": "Fait de ne pas respecter un engagement de fidélité dans une relation amoureuse.",
+    "exemple_courant": "Le couple se sépare après une infidélité.",
+    "exemple_litteraire": "La crainte de l'infidélité peut expliquer la méfiance d'un personnage.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "infidèle"
+    ],
+    "constructions": [
+      "crainte de l'infidélité"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "jalousie-01",
+    "mot": "jalousie",
+    "nature": "nom féminin",
+    "sens": "crainte de perdre une affection",
+    "definition_simple": "Sentiment douloureux éprouvé lorsqu'on craint qu'une autre personne obtienne l'affection ou l'attention que l'on souhaite garder pour soi.",
+    "exemple_courant": "Il éprouve de la jalousie lorsque son ami se rapproche d'un autre camarade.",
+    "exemple_litteraire": "La jalousie peut pousser un personnage à élaborer un piège.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "jaloux"
+    ],
+    "constructions": [
+      "par jalousie"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "vengeance-01",
+    "mot": "vengeance",
+    "nature": "nom féminin",
+    "sens": "volonté de rendre le mal subi",
+    "definition_simple": "Action de chercher à faire souffrir quelqu'un en retour du mal qu'il nous a fait ou que l'on croit avoir subi.",
+    "exemple_courant": "Il renonce à se venger de son ancien ami.",
+    "exemple_litteraire": "La vengeance transforme le conflit amoureux en affrontement.",
+    "categories": [
+      "relations-humaines",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "venger"
+    ],
+    "constructions": [
+      "par vengeance"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "manipulation-01",
+    "mot": "manipulation",
+    "nature": "nom féminin",
+    "sens": "influence dissimulée sur autrui",
+    "definition_simple": "Action d'influencer les décisions ou les sentiments de quelqu'un en cachant ses véritables intentions.",
+    "exemple_courant": "Elle découvre que les compliments étaient une forme de manipulation.",
+    "exemple_litteraire": "La manipulation repose sur un écart entre les paroles et les intentions.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "manipuler"
+    ],
+    "constructions": [
+      "stratégie de manipulation"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "stratageme-01",
+    "mot": "stratagème",
+    "nature": "nom masculin",
+    "sens": "ruse préparée",
+    "definition_simple": "Moyen habile et souvent trompeur imaginé pour atteindre un objectif.",
+    "exemple_courant": "Il invente un stratagème pour découvrir la surprise.",
+    "exemple_litteraire": "Le stratagème amoureux organise une scène de tromperie.",
+    "categories": [
+      "relations-humaines",
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "mettre en place un stratagème"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "duper-01",
+    "mot": "duper",
+    "nature": "verbe transitif",
+    "sens": "tromper quelqu'un",
+    "definition_simple": "Faire croire quelque chose de faux à quelqu'un pour obtenir un avantage ou atteindre un but.",
+    "exemple_courant": "Un faux vendeur a dupé plusieurs clients.",
+    "exemple_litteraire": "Le personnage croit duper son interlocuteur.",
+    "categories": [
+      "relations-humaines",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "dupe"
+    ],
+    "constructions": [
+      "se laisser duper"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "vulnerabilite-01",
+    "mot": "vulnérabilité",
+    "nature": "nom féminin",
+    "sens": "possibilité d'être blessé",
+    "definition_simple": "Situation ou caractéristique qui rend une personne particulièrement exposée à une blessure, à une souffrance ou à un danger.",
+    "exemple_courant": "La maladie augmente sa vulnérabilité.",
+    "exemple_litteraire": "La vulnérabilité d'un personnage renforce la dimension tragique.",
+    "categories": [
+      "general-abstrait",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "vulnérable"
+    ],
+    "constructions": [
+      "exploiter la vulnérabilité"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "dependance-01",
+    "mot": "dépendance",
+    "nature": "nom féminin",
+    "sens": "besoin d'autrui ou de quelque chose",
+    "definition_simple": "Situation dans laquelle une personne a besoin de quelqu'un ou de quelque chose et ne peut pas agir entièrement seule.",
+    "exemple_courant": "Sa dépendance financière limite ses choix.",
+    "exemple_litteraire": "La dépendance sociale rend les rapports entre personnages inégaux.",
+    "categories": [
+      "general-abstrait",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "dépendre"
+    ],
+    "constructions": [
+      "dépendance à l'égard de"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "substitut-01",
+    "mot": "substitut",
+    "nature": "nom masculin",
+    "sens": "élément de remplacement",
+    "definition_simple": "Personne ou chose qui prend la place d'une autre.",
+    "exemple_courant": "Il utilise un substitut au sucre.",
+    "exemple_litteraire": "Un personnage peut devenir le substitut d'un être absent.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "substituer"
+    ],
+    "constructions": [
+      "servir de substitut à"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "inclination-01",
+    "mot": "inclination",
+    "nature": "nom féminin",
+    "sens": "attirance affective",
+    "definition_simple": "Attirance spontanée ou sentiment favorable envers une personne.",
+    "exemple_courant": "Elle éprouve une inclination pour son ami.",
+    "exemple_litteraire": "L'inclination amoureuse se heurte aux conventions.",
+    "categories": [
+      "emotions-sentiments",
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "inclination pour"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "aveu-01",
+    "mot": "aveu",
+    "nature": "nom masculin",
+    "sens": "reconnaissance d'un fait ou sentiment caché",
+    "definition_simple": "Parole par laquelle on reconnaît un fait, une faute ou un sentiment que l'on gardait jusque-là caché.",
+    "exemple_courant": "Il finit par avouer sa peur.",
+    "exemple_litteraire": "L'aveu amoureux marque un tournant dans le dialogue.",
+    "categories": [
+      "relations-humaines",
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "avouer"
+    ],
+    "constructions": [
+      "obtenir un aveu"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "revirement-01",
+    "mot": "revirement",
+    "nature": "nom masculin",
+    "sens": "changement marqué d'attitude",
+    "definition_simple": "Changement important de décision, d'opinion ou d'attitude, souvent dans un sens opposé au précédent.",
+    "exemple_courant": "Son revirement surprend ses collègues.",
+    "exemple_litteraire": "Le revirement du personnage relance l'intrigue.",
+    "categories": [
+      "general-abstrait",
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "revirement de situation"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "sursaut-01",
+    "mot": "sursaut",
+    "nature": "nom masculin",
+    "sens": "réaction soudaine figurée",
+    "definition_simple": "Réaction brusque par laquelle une personne retrouve une énergie ou une volonté d'agir.",
+    "exemple_courant": "Dans un sursaut de courage, il prend la parole.",
+    "exemple_litteraire": "Un sursaut d'orgueil peut provoquer une décision irréfléchie.",
+    "categories": [
+      "emotions-sentiments",
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "sursaut d'orgueil"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "vanite-01",
+    "mot": "vanité",
+    "nature": "nom féminin",
+    "sens": "désir excessif d'être admiré",
+    "definition_simple": "Tendance à accorder trop d'importance à ses qualités ou à l'admiration des autres.",
+    "exemple_courant": "Par vanité, il raconte sans cesse ses réussites.",
+    "exemple_litteraire": "La vanité peut expliquer le besoin de triompher d'autrui.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "vaniteux"
+    ],
+    "constructions": [
+      "par vanité"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "deni-01",
+    "mot": "déni",
+    "nature": "nom masculin",
+    "sens": "refus de reconnaître une réalité",
+    "definition_simple": "Refus d'admettre une réalité pourtant présente ou établie.",
+    "exemple_courant": "Il reste dans le déni face aux difficultés de son projet.",
+    "exemple_litteraire": "Le déni des sentiments retarde leur reconnaissance.",
+    "categories": [
+      "general-abstrait",
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "être dans le déni"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "impuissance-01",
+    "mot": "impuissance",
+    "nature": "nom féminin",
+    "sens": "incapacité d'agir efficacement",
+    "definition_simple": "Situation dans laquelle on ne peut pas agir ou empêcher un événement malgré sa volonté.",
+    "exemple_courant": "Elle éprouve un sentiment d'impuissance devant la panne.",
+    "exemple_litteraire": "L'impuissance du personnage accentue le tragique.",
+    "categories": [
+      "general-abstrait",
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "impuissant"
+    ],
+    "constructions": [
+      "sentiment d'impuissance"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "desespoir-01",
+    "mot": "désespoir",
+    "nature": "nom masculin",
+    "sens": "perte de tout espoir",
+    "definition_simple": "Souffrance profonde liée au sentiment qu'aucune amélioration n'est possible.",
+    "exemple_courant": "Il sombre dans le désespoir après plusieurs échecs.",
+    "exemple_litteraire": "Le désespoir du personnage donne une tonalité pathétique à la scène.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "désespérer"
+    ],
+    "constructions": [
+      "sombrer dans le désespoir"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "aigreur-01",
+    "mot": "aigreur",
+    "nature": "nom féminin",
+    "sens": "ressentiment durable",
+    "definition_simple": "Disposition à éprouver ou à exprimer de l'hostilité et de l'amertume après des déceptions.",
+    "exemple_courant": "Il parle de ses anciens collègues avec aigreur.",
+    "exemple_litteraire": "L'aigreur du discours révèle une souffrance persistante.",
+    "categories": [
+      "emotions-sentiments",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "aigre"
+    ],
+    "constructions": [
+      "avec aigreur"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "pitie-01",
+    "mot": "pitié",
+    "nature": "nom féminin",
+    "sens": "sentiment devant la souffrance d'autrui",
+    "definition_simple": "Sentiment de tristesse ou de compassion devant le malheur d'une autre personne, parfois accompagné d'un regard de supériorité.",
+    "exemple_courant": "Il éprouve de la pitié pour l'animal blessé.",
+    "exemple_litteraire": "La pitié peut être sincère ou feinte dans un dialogue.",
+    "categories": [
+      "emotions-sentiments",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "éprouver de la pitié pour"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "feindre-01",
+    "mot": "feindre",
+    "nature": "verbe transitif",
+    "sens": "simuler un état ou un sentiment",
+    "definition_simple": "Faire semblant d'éprouver un sentiment ou de se trouver dans une situation.",
+    "exemple_courant": "Elle feint de dormir pour éviter la conversation.",
+    "exemple_litteraire": "Le personnage feint l'indifférence pour cacher son trouble.",
+    "categories": [
+      "relations-humaines",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "feinte"
+    ],
+    "constructions": [
+      "feindre de"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "faire-la-cour-01",
+    "mot": "faire la cour",
+    "nature": "locution verbale",
+    "sens": "chercher à séduire",
+    "definition_simple": "Chercher à gagner l'affection amoureuse de quelqu'un par des attentions et des paroles.",
+    "exemple_courant": "Dans ce récit ancien, il fait la cour à une jeune femme.",
+    "exemple_litteraire": "Faire la cour peut relever d'une stratégie de séduction.",
+    "categories": [
+      "relations-humaines",
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "faire la cour à"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "par-procuration-01",
+    "mot": "par procuration",
+    "nature": "locution adverbiale",
+    "sens": "à travers l'expérience d'autrui",
+    "definition_simple": "En éprouvant indirectement une expérience vécue par une autre personne.",
+    "exemple_courant": "Elle vit ses aventures par procuration en lisant ses récits.",
+    "exemple_litteraire": "Un personnage peut vivre les souffrances amoureuses par procuration.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "vivre par procuration"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "au-detriment-de-01",
+    "mot": "au détriment de",
+    "nature": "locution prépositive",
+    "sens": "en causant un désavantage",
+    "definition_simple": "En favorisant quelque chose ou quelqu'un tout en causant du tort à autre chose ou à une autre personne.",
+    "exemple_courant": "Il privilégie ses loisirs au détriment de son sommeil.",
+    "exemple_litteraire": "Le personnage cherche à triompher au détriment d'autrui.",
+    "categories": [
+      "connecteurs-logiques",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "agir au détriment de"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "irrevocablement-01",
+    "mot": "irrévocablement",
+    "nature": "adverbe",
+    "sens": "de manière définitive",
+    "definition_simple": "D'une manière qui ne peut plus être annulée ou remise en question.",
+    "exemple_courant": "Le contrat prend fin irrévocablement à cette date.",
+    "exemple_litteraire": "L'adverbe souligne le caractère définitif d'une décision annoncée.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "irrévocable"
+    ],
+    "constructions": [
+      "décider irrévocablement"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "entreprenant-01",
+    "mot": "entreprenant",
+    "nature": "adjectif",
+    "sens": "qui prend activement des initiatives",
+    "definition_simple": "Qui prend volontiers des initiatives pour obtenir ce qu'il souhaite, notamment dans une relation.",
+    "exemple_courant": "Il se montre entreprenant dans son nouveau travail.",
+    "exemple_litteraire": "Une attitude entreprenante peut gêner un interlocuteur.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "se montrer entreprenant"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "fraternite-01",
+    "mot": "fraternité",
+    "nature": "nom féminin",
+    "sens": "lien d'affection et de solidarité",
+    "definition_simple": "Sentiment d'affection et de solidarité comparable à celui qui unit des frères et sœurs.",
+    "exemple_courant": "La fraternité unit les membres de l'équipe.",
+    "exemple_litteraire": "Le personnage présente son attachement comme un lien de fraternité.",
+    "categories": [
+      "relations-humaines",
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "fraternel"
+    ],
+    "constructions": [
+      "lien de fraternité"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "devoilement-01",
+    "mot": "dévoilement",
+    "nature": "nom masculin",
+    "sens": "révélation de ce qui était caché",
+    "definition_simple": "Action de rendre visible ou de faire connaître ce qui était jusque-là caché.",
+    "exemple_courant": "Le dévoilement du secret surprend la famille.",
+    "exemple_litteraire": "Le dévoilement progressif des sentiments structure l'intrigue.",
+    "categories": [
+      "notions-litteraires",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "famille": [
+      "dévoiler"
+    ],
+    "constructions": [
+      "dévoilement des sentiments"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
