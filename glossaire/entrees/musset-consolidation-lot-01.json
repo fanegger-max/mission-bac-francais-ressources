@@ -14,18 +14,23 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "orgueilleux"
+      "orgueilleux",
+      "s'enorgueillir"
     ],
     "constructions": [
       "par orgueil"
     ],
     "confusions": [
-      "Ne pas confondre avec la fierté légitime."
+      "Ne pas confondre avec la fierté légitime.",
+      "L'orgueil insiste sur l'estime excessive de soi ; la vanité sur le désir d'être admiré."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "vanite-01"
+    ]
   },
   {
     "id": "depit-01",
@@ -47,12 +52,20 @@
       "par dépit"
     ],
     "confusions": [
-      "Le dépit n'est pas nécessairement de la jalousie."
+      "Le dépit n'est pas nécessairement de la jalousie.",
+      "Le dépit est une contrariété liée à une déception ; l'amertume peut persister longtemps."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "contrariété",
+      "déception"
+    ],
+    "entrees_associees": [
+      "amertume-01"
+    ]
   },
   {
     "id": "inconstance-01",
@@ -69,18 +82,30 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "inconstant"
+      "inconstant",
+      "constance",
+      "constant"
     ],
     "constructions": [
       "inconstance des sentiments"
     ],
     "confusions": [
-      "L'infidélité est le non-respect d'un engagement amoureux ; l'inconstance est plus large."
+      "L'infidélité est le non-respect d'un engagement amoureux ; l'inconstance est plus large.",
+      "L'inconstance est l'instabilité des sentiments ; l'infidélité rompt un engagement."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "instabilité"
+    ],
+    "antonymes": [
+      "constance"
+    ],
+    "entrees_associees": [
+      "infidelite-01"
+    ]
   },
   {
     "id": "sincerite-01",
@@ -97,18 +122,26 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "sincère"
+      "sincère",
+      "sincèrement"
     ],
     "constructions": [
       "avec sincérité"
     ],
     "confusions": [
-      "Une personne sincère peut se tromper."
+      "Une personne sincère peut se tromper.",
+      "La sincérité concerne l'accord entre ce que l'on exprime et ce que l'on pense ; l'authenticité concerne le caractère véritable."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "antonymes": [
+      "insincérité"
+    ],
+    "entrees_associees": [
+      "authenticite-01"
+    ]
   },
   {
     "id": "desenchantement-01",
@@ -124,18 +157,26 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "désenchanté"
+      "désenchanté",
+      "désenchanter"
     ],
     "constructions": [
       "éprouver un désenchantement"
     ],
     "confusions": [
-      "Plus durable qu'une simple contrariété."
+      "Plus durable qu'une simple contrariété.",
+      "Le désenchantement naît de la perte des illusions ; la nostalgie est le regret d'un passé."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "désillusion"
+    ],
+    "entrees_associees": [
+      "nostalgie-01"
+    ]
   },
   {
     "id": "nostalgie-01",
@@ -157,12 +198,16 @@
       "nostalgie de l'enfance"
     ],
     "confusions": [
-      "La mélancolie n'est pas nécessairement liée au passé."
+      "La mélancolie n'est pas nécessairement liée au passé.",
+      "Le désenchantement naît de la perte des illusions ; la nostalgie est le regret d'un passé."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "desenchantement-01"
+    ]
   },
   {
     "id": "amertume-01",
@@ -184,12 +229,18 @@
       "avec amertume"
     ],
     "confusions": [
-      "À distinguer du goût amer au sens propre."
+      "À distinguer du goût amer au sens propre.",
+      "Le dépit est une contrariété liée à une déception ; l'amertume peut persister longtemps.",
+      "L'amertume désigne un sentiment pénible ; l'aigreur peut se manifester par une attitude hostile."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "depit-01",
+      "aigreur-01"
+    ]
   },
   {
     "id": "compassion-01",
@@ -206,18 +257,23 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "compatir"
+      "compatir",
+      "compatissant"
     ],
     "constructions": [
       "éprouver de la compassion pour"
     ],
     "confusions": [
-      "La compassion ne suppose pas de mépriser la personne qui souffre."
+      "La compassion ne suppose pas de mépriser la personne qui souffre.",
+      "Les deux mots expriment une sensibilité au malheur d'autrui ; la pitié peut parfois suggérer une distance ou une supériorité."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "pitie-01"
+    ]
   },
   {
     "id": "desinvolture-01",
@@ -326,7 +382,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "antonymes": [
+      "supérieur"
+    ]
   },
   {
     "id": "peremptoire-01",
@@ -349,12 +408,16 @@
       "ton péremptoire"
     ],
     "confusions": [
-      "Une affirmation ferme peut néanmoins rester ouverte à la discussion."
+      "Une affirmation ferme peut néanmoins rester ouverte à la discussion.",
+      "Une affirmation catégorique est sans réserve ; une affirmation péremptoire tend en outre à exclure la discussion."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "categorique-01"
+    ]
   },
   {
     "id": "evasif-01",
@@ -378,7 +441,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "imprécis"
+    ]
   },
   {
     "id": "pragmatique-01",
@@ -425,12 +491,16 @@
       "sourire factice"
     ],
     "confusions": [
-      "Ne pas confondre avec factuel, qui repose sur des faits."
+      "Ne pas confondre avec factuel, qui repose sur des faits.",
+      "Factice insiste sur le caractère artificiel ; inauthentique sur l'absence de caractère véritable."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "inauthentique-01"
+    ]
   },
   {
     "id": "irreconciliable-01",
@@ -447,7 +517,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "réconcilier"
+      "réconcilier",
+      "réconciliation"
     ],
     "constructions": [
       "positions irréconciliables"
@@ -458,7 +529,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "antonymes": [
+      "conciliable"
+    ]
   },
   {
     "id": "perfide-01",
@@ -486,7 +560,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "déloyal",
+      "traître"
+    ]
   },
   {
     "id": "denouement-01",
@@ -508,12 +586,16 @@
       "dénouement tragique"
     ],
     "confusions": [
-      "Ne pas confondre avec la dernière scène : le dénouement peut s'étendre sur plusieurs scènes."
+      "Ne pas confondre avec la dernière scène : le dénouement peut s'étendre sur plusieurs scènes.",
+      "L'exposition présente la situation initiale ; le dénouement apporte une issue au conflit."
     ],
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "exposition-01"
+    ]
   },
   {
     "id": "quiproquo-01",
@@ -791,7 +873,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "stéréotype"
+      "stéréotype",
+      "stéréotyper"
     ],
     "constructions": [
       "discours stéréotypé"
