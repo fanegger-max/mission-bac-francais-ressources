@@ -1,0 +1,56 @@
+{
+  "lot": "09C",
+  "date": "2026-12-03",
+  "corpus": "Thérèse Raquin",
+  "total": 193,
+  "statut": "a-verifier",
+  "sous_lots": [
+    30,
+    26,
+    26,
+    24,
+    27,
+    24,
+    22,
+    14
+  ],
+  "champs_renseignes": {
+    "famille": 179,
+    "synonymes": 176,
+    "antonymes": 124,
+    "constructions": 193,
+    "confusions": 193,
+    "entrees_associees": 71
+  },
+  "renvois_vers_corpus_precedents": {
+    "fontenelle": 22,
+    "rimbaud": 22,
+    "musset": 14
+  },
+  "renvois_intercorpus": 58,
+  "erreurs": {
+    "ids_dupliques": 0,
+    "categories_invalides": 0,
+    "liens_inexistants": 0,
+    "fiches_sans_construction": 0,
+    "fiches_sans_confusion": 0
+  },
+  "conservation": {
+    "moteur_de_revision": "non modifié",
+    "glossaire_index": "non modifié",
+    "nombre_fiches": "193 fiches provisoires",
+    "citations_authentiques": "non vérifiées"
+  },
+  "arbitrages": [
+    "Les synonymes sont dépendants du contexte et ne sont pas interchangeables dans tous les emplois.",
+    "Conservation distincte de naturaliste au sens littéraire et au sens scientifique.",
+    "Les formulations proches dénué de / dépourvu de restent distinctes jusqu'à l'examen des fusions.",
+    "Liens vers Rimbaud, Musset et Fontenelle maintenus par leurs identifiants existants, sans duplication de définitions.",
+    "Les citations authentiques, la couverture des textes et la révision pédagogique exhaustive restent à effectuer au lot 09D."
+  ],
+  "limites": [
+    "Validation structurelle de premier niveau, sans validation automatique exhaustive contre JSON Schema.",
+    "Pas de validation finale du contenu de chaque exemple ou synonyme.",
+    "Les renvois vers les corpus précédents ne sont pas encore rendus réciproques."
+  ]
+}
