@@ -15,7 +15,13 @@
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#analyse-badine-rencontre"
     ],
     "statut": "a-verifier",
-    "exemple_litteraire": "La litote permet au personnage de formuler un reproche de manière atténuée."
+    "exemple_litteraire": "La litote permet au personnage de formuler un reproche de manière atténuée.",
+    "entrees_associees": [
+      "hyperbole-01"
+    ],
+    "confusions": [
+      "La litote atténue l'expression pour suggérer davantage ; l'hyperbole exagère."
+    ]
   },
   {
     "id": "hyperbole-01",
@@ -33,7 +39,13 @@
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#analyse-badine-rencontre"
     ],
     "statut": "a-verifier",
-    "exemple_litteraire": "L'hyperbole traduit l'intensité de la souffrance du personnage."
+    "exemple_litteraire": "L'hyperbole traduit l'intensité de la souffrance du personnage.",
+    "entrees_associees": [
+      "litote-01"
+    ],
+    "confusions": [
+      "La litote atténue l'expression pour suggérer davantage ; l'hyperbole exagère."
+    ]
   },
   {
     "id": "parallelisme-01",
@@ -51,7 +63,13 @@
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#analyse-badine-rencontre"
     ],
     "statut": "a-verifier",
-    "exemple_litteraire": "Le parallélisme rapproche deux attitudes en reprenant la même construction grammaticale."
+    "exemple_litteraire": "Le parallélisme rapproche deux attitudes en reprenant la même construction grammaticale.",
+    "entrees_associees": [
+      "antithese-01"
+    ],
+    "confusions": [
+      "Le parallélisme répète une construction ; l'antithèse rapproche des idées opposées. Ils peuvent se combiner."
+    ]
   },
   {
     "id": "antithese-01",
@@ -69,7 +87,13 @@
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#analyse-badine-rencontre"
     ],
     "statut": "a-verifier",
-    "exemple_litteraire": "L'antithèse met en évidence l'opposition entre deux attitudes."
+    "exemple_litteraire": "L'antithèse met en évidence l'opposition entre deux attitudes.",
+    "entrees_associees": [
+      "parallelisme-01"
+    ],
+    "confusions": [
+      "Le parallélisme répète une construction ; l'antithèse rapproche des idées opposées. Ils peuvent se combiner."
+    ]
   },
   {
     "id": "rythme-ternaire-01",
@@ -141,7 +165,11 @@
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#analyse-badine-rencontre"
     ],
     "statut": "a-verifier",
-    "exemple_litteraire": "Camille invoque la fatigue pour expliquer son refus."
+    "exemple_litteraire": "Camille invoque la fatigue pour expliquer son refus.",
+    "synonymes": [
+      "avancer",
+      "alléguer"
+    ]
   },
   {
     "id": "materialiser-01",
@@ -159,7 +187,11 @@
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#analyse-badine-rencontre"
     ],
     "statut": "a-verifier",
-    "exemple_litteraire": "La didascalie finale matérialise la séparation des personnages."
+    "exemple_litteraire": "La didascalie finale matérialise la séparation des personnages.",
+    "famille": [
+      "matériel",
+      "matérialisation"
+    ]
   },
   {
     "id": "posture-01",
@@ -214,7 +246,10 @@
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#analyse-badine-rencontre"
     ],
     "statut": "a-verifier",
-    "exemple_litteraire": "Les refus successifs traduisent une froideur croissante."
+    "exemple_litteraire": "Les refus successifs traduisent une froideur croissante.",
+    "antonymes": [
+      "décroissant"
+    ]
   },
   {
     "id": "fosse-01",
@@ -250,7 +285,11 @@
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#analyse-badine-rencontre"
     ],
     "statut": "a-verifier",
-    "exemple_litteraire": "La séparation physique traduit leur distance affective."
+    "exemple_litteraire": "La séparation physique traduit leur distance affective.",
+    "famille": [
+      "affection",
+      "affectivité"
+    ]
   },
   {
     "id": "manifester-01",
@@ -286,6 +325,10 @@
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#analyse-badine-rencontre"
     ],
     "statut": "a-verifier",
-    "exemple_litteraire": "La réactivation des souvenirs peut favoriser un rapprochement."
+    "exemple_litteraire": "La réactivation des souvenirs peut favoriser un rapprochement.",
+    "famille": [
+      "réactiver",
+      "activation"
+    ]
   }
 ]
