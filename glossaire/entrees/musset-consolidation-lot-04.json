@@ -1,0 +1,604 @@
+[
+  {
+    "id": "explicite-01",
+    "mot": "explicite",
+    "nature": "adjectif",
+    "sens": "sens directement formulé",
+    "definition_simple": "Qui est exprimé clairement et directement dans les mots.",
+    "exemple_courant": "La consigne est explicite : il faut répondre en deux phrases.",
+    "exemple_litteraire": "L'aveu explicite met fin à une partie de l'incertitude.",
+    "categories": [
+      "notions-litteraires",
+      "methodologie"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "aveu explicite"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "sous-entendu-01",
+    "mot": "sous-entendu",
+    "nature": "nom masculin",
+    "sens": "message indirect à déduire",
+    "definition_simple": "Idée qu'une personne fait comprendre sans l'exprimer directement.",
+    "exemple_courant": "En disant qu'il est tard, elle sous-entend qu'il faudrait partir.",
+    "exemple_litteraire": "Le sous-entendu peut donner au dialogue une dimension conflictuelle.",
+    "categories": [
+      "notions-litteraires",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "percevoir un sous-entendu"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "ambiguite-01",
+    "mot": "ambiguïté",
+    "nature": "nom féminin",
+    "sens": "pluralité d'interprétations",
+    "definition_simple": "Caractère d'une parole, d'un geste ou d'une situation qui peut être compris de plusieurs manières.",
+    "exemple_courant": "L'ambiguïté du message provoque une hésitation.",
+    "exemple_litteraire": "L'ambiguïté des répliques entretient le doute sur les intentions.",
+    "categories": [
+      "general-abstrait",
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "entretenir une ambiguïté"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "dissocier-01",
+    "mot": "dissocier",
+    "nature": "verbe transitif",
+    "sens": "séparer deux éléments associés",
+    "definition_simple": "Séparer deux éléments ou les considérer indépendamment l'un de l'autre.",
+    "exemple_courant": "Il faut dissocier les faits des opinions.",
+    "exemple_litteraire": "Le personnage dissocie les paroles des sentiments.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "dissocier X de Y"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "dissimuler-01",
+    "mot": "dissimuler",
+    "nature": "verbe transitif",
+    "sens": "cacher une réalité",
+    "definition_simple": "Cacher quelque chose pour empêcher les autres de le découvrir.",
+    "exemple_courant": "Elle dissimule sa déception derrière un sourire.",
+    "exemple_litteraire": "Le personnage dissimule ses intentions véritables.",
+    "categories": [
+      "verbes-analyse",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "dissimuler ses intentions"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "delibere-01",
+    "mot": "délibéré",
+    "nature": "adjectif",
+    "sens": "résultat d'une décision consciente",
+    "definition_simple": "Qui résulte d'un choix conscient et non du hasard.",
+    "exemple_courant": "Son silence est délibéré.",
+    "exemple_litteraire": "Une omission délibérée peut orienter l'interprétation du destinataire.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "choix délibéré"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "authenticite-01",
+    "mot": "authenticité",
+    "nature": "nom féminin",
+    "sens": "caractère véritable",
+    "definition_simple": "Qualité de ce qui est véritable et ne relève pas d'une imitation ou d'une mise en scène trompeuse.",
+    "exemple_courant": "Elle apprécie l'authenticité de son témoignage.",
+    "exemple_litteraire": "La scène interroge l'authenticité des sentiments exprimés.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "authenticité des sentiments"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "inauthentique-01",
+    "mot": "inauthentique",
+    "nature": "adjectif",
+    "sens": "absence de caractère véritable",
+    "definition_simple": "Qui ne correspond pas à une réalité véritable ou qui donne une apparence trompeuse.",
+    "exemple_courant": "Son enthousiasme paraît inauthentique.",
+    "exemple_litteraire": "Une parole inauthentique peut masquer une intention hostile.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "parole inauthentique"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "suspect-01",
+    "mot": "suspect",
+    "nature": "adjectif",
+    "sens": "qui inspire la méfiance",
+    "definition_simple": "Qui donne des raisons de douter de sa sincérité, de sa vérité ou de ses intentions.",
+    "exemple_courant": "Son explication paraît suspecte.",
+    "exemple_litteraire": "Le contexte rend suspecte la déclaration du personnage.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "discours suspect"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "se-defier-01",
+    "mot": "se défier",
+    "nature": "verbe pronominal",
+    "sens": "se méfier",
+    "definition_simple": "Ne pas accorder facilement sa confiance à quelqu'un ou à quelque chose.",
+    "exemple_courant": "Elle se défie des promesses trop faciles.",
+    "exemple_litteraire": "Le personnage se défie du langage amoureux.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "se défier de"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "intonation-01",
+    "mot": "intonation",
+    "nature": "nom féminin",
+    "sens": "variation de la hauteur de la voix",
+    "definition_simple": "Variation de la hauteur de la voix au cours d'une phrase, qui peut contribuer à en modifier le sens ou l'effet.",
+    "exemple_courant": "Son intonation transforme la question en reproche.",
+    "exemple_litteraire": "L'intonation peut révéler un sentiment que les mots dissimulent.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "intonation interrogative"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "interlocuteur-01",
+    "mot": "interlocuteur",
+    "nature": "nom masculin",
+    "sens": "personne à qui l'on parle ou avec qui l'on échange",
+    "definition_simple": "Personne avec laquelle on est en train de parler.",
+    "exemple_courant": "Il laisse son interlocuteur terminer sa phrase.",
+    "exemple_litteraire": "Le personnage adapte son discours à son interlocuteur.",
+    "categories": [
+      "relations-humaines",
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "s'adresser à son interlocuteur"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "destinataire-01",
+    "mot": "destinataire",
+    "nature": "nom masculin",
+    "sens": "personne à laquelle un message est destiné",
+    "definition_simple": "Personne ou groupe de personnes à qui un message est adressé.",
+    "exemple_courant": "Le destinataire de la lettre a changé d'adresse.",
+    "exemple_litteraire": "Le destinataire apparent d'une réplique peut différer de sa cible réelle.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "destinataire d'un message"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "triple-enonciation-01",
+    "mot": "triple énonciation",
+    "nature": "locution nominale féminine",
+    "sens": "configuration théâtrale à trois niveaux de réception",
+    "definition_simple": "Situation théâtrale dans laquelle une parole s'adresse à un personnage, vise aussi un autre personnage qui l'entend, et est reçue par le public.",
+    "exemple_courant": "Dans un atelier théâtre, un acteur parle à un partenaire pour être entendu par un troisième personnage, devant le public.",
+    "exemple_litteraire": "La triple énonciation peut transformer une déclaration en piège.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "jeu de triple énonciation"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "proverbial-01",
+    "mot": "proverbial",
+    "nature": "adjectif",
+    "sens": "qui a la forme ou le caractère d'un proverbe",
+    "definition_simple": "Qui ressemble à une formule traditionnelle exprimant une vérité générale ou une leçon.",
+    "exemple_courant": "Il termine son discours par une formule proverbiale.",
+    "exemple_litteraire": "Une parole proverbiale peut refléter les valeurs collectives.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "formule proverbiale"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "adage-01",
+    "mot": "adage",
+    "nature": "nom masculin",
+    "sens": "formule traditionnelle exprimant une règle",
+    "definition_simple": "Formule courte et traditionnelle qui exprime une règle de conduite ou une vérité générale.",
+    "exemple_courant": "Il rappelle l'adage selon lequel il vaut mieux prévenir que guérir.",
+    "exemple_litteraire": "L'adage peut donner une portée générale au dialogue.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "reprendre un adage"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "cliche-01",
+    "mot": "cliché",
+    "nature": "nom masculin",
+    "sens": "expression ou représentation banalisée",
+    "definition_simple": "Expression ou représentation tellement utilisée qu'elle a perdu son originalité.",
+    "exemple_courant": "Le film accumule les clichés sur les vacances.",
+    "exemple_litteraire": "Les clichés amoureux peuvent rendre une déclaration peu convaincante.",
+    "categories": [
+      "notions-litteraires",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "cliché amoureux"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "topos-01",
+    "mot": "topos",
+    "nature": "nom masculin",
+    "sens": "motif littéraire traditionnel",
+    "definition_simple": "Thème, motif ou situation qui revient régulièrement dans les œuvres littéraires et appartient à une tradition.",
+    "exemple_courant": "Le récit d'une rencontre au premier regard reprend un topos amoureux.",
+    "exemple_litteraire": "La promenade dans un cadre naturel peut reprendre un topos romantique.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "topos littéraire"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "surjouer-01",
+    "mot": "surjouer",
+    "nature": "verbe transitif",
+    "sens": "exagérer une expression ou un rôle",
+    "definition_simple": "Exprimer un sentiment ou jouer un rôle de manière volontairement excessive.",
+    "exemple_courant": "Il surjoue sa surprise pour faire rire.",
+    "exemple_litteraire": "Le personnage surjoue son enthousiasme afin de convaincre.",
+    "categories": [
+      "verbes-analyse",
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "surjouer un sentiment"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "depreciatif-01",
+    "mot": "dépréciatif",
+    "nature": "adjectif",
+    "sens": "qui exprime un jugement défavorable",
+    "definition_simple": "Qui présente une personne ou une chose sous un jour défavorable, en diminuant sa valeur.",
+    "exemple_courant": "Il emploie des termes dépréciatifs pour parler du projet.",
+    "exemple_litteraire": "Une désignation dépréciative révèle le jugement du locuteur.",
+    "categories": [
+      "notions-litteraires",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "terme dépréciatif"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "categorique-01",
+    "mot": "catégorique",
+    "nature": "adjectif",
+    "sens": "affirmation ou refus sans réserve",
+    "definition_simple": "Qui exprime une affirmation, une décision ou un refus de manière nette, sans laisser de place au doute.",
+    "exemple_courant": "Elle oppose un refus catégorique à la proposition.",
+    "exemple_litteraire": "Une réplique catégorique peut interrompre la négociation.",
+    "categories": [
+      "jugement-valeurs",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "refus catégorique"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "temperer-01",
+    "mot": "tempérer",
+    "nature": "verbe transitif",
+    "sens": "atténuer une intensité",
+    "definition_simple": "Rendre moins fort un sentiment, un jugement ou une affirmation.",
+    "exemple_courant": "Il tempère son enthousiasme en rappelant les difficultés.",
+    "exemple_litteraire": "Une concession peut tempérer la violence d'un reproche.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "tempérer un jugement"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "accabler-01",
+    "mot": "accabler",
+    "nature": "verbe transitif",
+    "sens": "faire peser une charge morale",
+    "definition_simple": "Faire souffrir quelqu'un en lui imposant une accumulation de reproches, de difficultés ou de mauvaises nouvelles.",
+    "exemple_courant": "Les reproches répétés finissent par l'accabler.",
+    "exemple_litteraire": "Le personnage accable son adversaire d'accusations.",
+    "categories": [
+      "relations-humaines",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "accabler de reproches"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "advenir-01",
+    "mot": "advenir",
+    "nature": "verbe intransitif",
+    "sens": "se produire",
+    "definition_simple": "Arriver ou se produire, notamment lorsqu'il est question d'un événement.",
+    "exemple_courant": "Nul ne sait ce qui peut advenir.",
+    "exemple_litteraire": "Le dialogue fait advenir une vérité jusque-là cachée.",
+    "categories": [
+      "general-abstrait",
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "faire advenir"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "apprehender-01",
+    "mot": "appréhender",
+    "nature": "verbe transitif",
+    "sens": "saisir par la pensée",
+    "definition_simple": "Comprendre ou saisir une réalité par l'observation ou la réflexion.",
+    "exemple_courant": "Elle cherche à appréhender le fonctionnement du système.",
+    "exemple_litteraire": "Le spectateur appréhende les personnages à travers leurs paroles.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "appréhender une réalité"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "interiorite-01",
+    "mot": "intériorité",
+    "nature": "nom féminin",
+    "sens": "vie intérieure d'une personne",
+    "definition_simple": "Ensemble des pensées, des émotions et des sentiments qui constituent la vie intérieure d'une personne.",
+    "exemple_courant": "Son journal permet de découvrir son intériorité.",
+    "exemple_litteraire": "Le monologue donne accès à l'intériorité du personnage.",
+    "categories": [
+      "notions-litteraires",
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "révéler l'intériorité"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "correspondance-01",
+    "mot": "correspondance",
+    "nature": "nom féminin",
+    "sens": "échange de lettres",
+    "definition_simple": "Ensemble des lettres échangées entre deux ou plusieurs personnes.",
+    "exemple_courant": "Elle conserve sa correspondance avec son amie.",
+    "exemple_litteraire": "La correspondance peut devenir un ressort de l'intrigue.",
+    "categories": [
+      "notions-litteraires",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "constructions": [
+      "entretenir une correspondance"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "billet-01",
+    "mot": "billet",
+    "nature": "nom masculin",
+    "sens": "court message écrit",
+    "definition_simple": "Petit message écrit, généralement adressé à une personne.",
+    "exemple_courant": "Il lui laisse un billet pour annoncer son départ.",
+    "exemple_litteraire": "Le billet peut déclencher un malentendu dans l'intrigue.",
+    "categories": [
+      "vocabulaire-ancien",
+      "notions-litteraires"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "constructions": [
+      "envoyer un billet"
+    ],
+    "ressources": [
+      "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
+    ],
+    "statut": "a-verifier"
+  }
+]
