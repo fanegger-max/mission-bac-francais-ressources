@@ -1,0 +1,116 @@
+{
+  "changes": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "changes": [
+        {
+          "id": "effet-de-reel-01",
+          "target": "illusion-01",
+          "removed": true,
+          "note": "L'effet de réel est un procédé littéraire qui donne une impression de réalité ; une illusion est une représentation trompeuse."
+        }
+      ],
+      "commit": "f9c61de27af8733ba42d7918bf8cc37eb31b65a8"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "changes": [
+        {
+          "id": "animalisation-01",
+          "target": "deshumanisation-01",
+          "removed": false,
+          "note": "L'animalisation attribue des traits animaux à un humain ; elle peut contribuer à la déshumanisation sans nécessairement la produire."
+        }
+      ],
+      "commit": "9bb41773d11243e4ddb007e4b9db706a7e5fe0c3"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "changes": [
+        {
+          "id": "extase-01",
+          "target": "exalter-01",
+          "removed": true,
+          "note": "L'extase est un ravissement intense ; exalter, au sens de célébrer avec enthousiasme, n'en est pas un synonyme."
+        },
+        {
+          "id": "ambivalence-01",
+          "target": "dualite-01",
+          "removed": false,
+          "note": "La dualité désigne deux aspects distincts, pas nécessairement opposés ; l'ambivalence implique des tendances ou sentiments opposés."
+        }
+      ],
+      "commit": "07f41160a2869ae6f7398b9dfef02a4915cffd65"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "changes": [
+        {
+          "id": "hallucination-01",
+          "target": "illusion-01",
+          "removed": false,
+          "note": "Une hallucination est une perception sans stimulus extérieur correspondant ; une illusion perceptive déforme un stimulus réel."
+        },
+        {
+          "id": "noeud-01",
+          "target": "tragedie-01",
+          "removed": true,
+          "note": "Le nœud de l'intrigue existe dans différents genres narratifs ou dramatiques, pas seulement dans la tragédie."
+        }
+      ],
+      "commit": "9cb157939057f536e7c2970f662f9a55ac63018a"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "changes": [
+        {
+          "id": "egocentrique-01",
+          "target": "indifference-01",
+          "removed": false,
+          "note": "Une personne égocentrique privilégie son propre point de vue ; cela ne signifie pas nécessairement qu'elle est indifférente aux autres."
+        },
+        {
+          "id": "adultere-01",
+          "target": "infidelite-01",
+          "removed": false,
+          "note": "L'adultère est une infidélité conjugale dans le cadre du mariage ; l'infidélité amoureuse est une notion plus large."
+        }
+      ],
+      "commit": "c124fe65d34181d2bc4f55d75f518874e04b652c"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "changes": [
+        {
+          "id": "enumeration-01",
+          "target": "gradation-01",
+          "removed": false,
+          "note": "Une énumération devient une gradation lorsque ses éléments suivent une progression d'intensité croissante ou décroissante."
+        }
+      ],
+      "commit": "10b6f680b4588509a7c3bfa63a289c114cbf1ee6"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "changes": [
+        {
+          "id": "renversement-01",
+          "target": "contraste-01",
+          "removed": false,
+          "note": "Le renversement suppose un changement vers une situation opposée ; le contraste peut être une opposition sans évolution."
+        },
+        {
+          "id": "indissociable-01",
+          "target": "complementarite-01",
+          "removed": false,
+          "note": "Deux éléments complémentaires se complètent, mais ne sont pas nécessairement impossibles à séparer."
+        }
+      ],
+      "commit": "d0fb68bed63135fe8cbfeaee9b6af09f94186d97"
+    }
+  ],
+  "count": 11,
+  "removed": 3,
+  "total_links": 145,
+  "limites": "Corrections ciblées sur les 11 rapprochements ; aucune publication, aucune validation documentaire supplémentaire, aucune vérification navigateur. Les anciens corpus et index restent inchangés."
+}
