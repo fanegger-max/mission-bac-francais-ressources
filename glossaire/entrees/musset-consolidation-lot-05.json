@@ -16,7 +16,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "romantique"
+    ]
   },
   {
     "id": "mal-du-siecle-01",
@@ -90,7 +93,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "autobiographie"
+    ]
   },
   {
     "id": "proverbe-dramatique-01",
@@ -181,7 +187,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "denouement-01"
+    ],
+    "confusions": [
+      "L'exposition présente la situation initiale ; le dénouement apporte une issue au conflit."
+    ]
   },
   {
     "id": "cadre-spatio-temporel-01",
@@ -364,7 +376,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "tragique"
+    ],
+    "entrees_associees": [
+      "tragique-01"
+    ],
+    "confusions": [
+      "La tragédie est un genre théâtral ; le tragique est un caractère ou une tonalité qui peut apparaître dans d'autres genres."
+    ]
   },
   {
     "id": "tragique-01",
@@ -382,7 +403,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "tragedie-01"
+    ],
+    "confusions": [
+      "La tragédie est un genre théâtral ; le tragique est un caractère ou une tonalité qui peut apparaître dans d'autres genres."
+    ]
   },
   {
     "id": "tonalite-elegiaque-01",
@@ -400,7 +427,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "tonalite-lyrique-01"
+    ],
+    "confusions": [
+      "L'élégiaque exprime particulièrement la plainte et le regret ; le lyrique exprime plus largement les sentiments."
+    ]
   },
   {
     "id": "grotesque-01",
@@ -419,7 +452,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "cocasse-01"
+    ],
+    "confusions": [
+      "Le grotesque repose souvent sur une déformation excessive ; le cocasse fait rire par son caractère inattendu."
+    ]
   },
   {
     "id": "cocasse-01",
@@ -438,7 +477,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "amusant"
+    ],
+    "entrees_associees": [
+      "grotesque-01"
+    ],
+    "confusions": [
+      "Le grotesque repose souvent sur une déformation excessive ; le cocasse fait rire par son caractère inattendu."
+    ]
   },
   {
     "id": "comique-de-situation-01",
@@ -511,7 +559,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/#cours"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "symbole",
+      "symboliser"
+    ]
   },
   {
     "id": "rupture-generationnelle-01",
