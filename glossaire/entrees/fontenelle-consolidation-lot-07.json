@@ -15,7 +15,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "machine",
+      "machinerie"
+    ]
   },
   {
     "id": "parterre-01",
@@ -51,7 +55,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "élucider"
+    ],
+    "constructions": [
+      "démêler une difficulté"
+    ]
   },
   {
     "id": "vertu-secrete-01",
@@ -87,7 +97,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "poids"
+    ]
   },
   {
     "id": "ressort-01",
@@ -123,7 +136,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "affirmatif"
+    ]
   },
   {
     "id": "face-01",
@@ -141,7 +157,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "aspect"
+    ]
   },
   {
     "id": "moeurs-01",
@@ -159,7 +178,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "usages",
+      "coutumes"
+    ]
   },
   {
     "id": "vues-01",
@@ -177,7 +200,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "projets",
+      "intentions"
+    ]
   },
   {
     "id": "servitude-01",
@@ -195,7 +222,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "servile",
+      "asservir"
+    ],
+    "synonymes": [
+      "asservissement"
+    ],
+    "antonymes": [
+      "liberté"
+    ]
   },
   {
     "id": "ardeur-01",
@@ -213,7 +250,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "ardent",
+      "ardemment"
+    ],
+    "synonymes": [
+      "enthousiasme"
+    ]
   },
   {
     "id": "incessamment-01",
@@ -231,7 +275,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "sans cesse"
+    ]
   },
   {
     "id": "nectar-01",
@@ -267,7 +314,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "avec calme"
+    ]
   },
   {
     "id": "parcelle-01",
@@ -285,7 +335,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "parcellaire"
+    ],
+    "synonymes": [
+      "fragment"
+    ]
   },
   {
     "id": "confondre-01",
@@ -303,7 +359,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "confusion"
+    ],
+    "synonymes": [
+      "stupéfier"
+    ]
   },
   {
     "id": "epouvante-01",
@@ -321,7 +383,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "épouvanter",
+      "épouvantable"
+    ],
+    "synonymes": [
+      "terreur"
+    ]
   },
   {
     "id": "oppresse-01",
@@ -339,7 +408,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "oppresser",
+      "oppression"
+    ],
+    "synonymes": [
+      "étouffé"
+    ]
   },
   {
     "id": "presentement-01",
@@ -357,7 +433,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "maintenant"
+    ]
   },
   {
     "id": "magnificence-01",
@@ -375,7 +454,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "magnifique"
+    ],
+    "synonymes": [
+      "splendeur"
+    ]
   },
   {
     "id": "profusion-01",
@@ -393,7 +478,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "abondance"
+    ],
+    "antonymes": [
+      "rareté"
+    ]
   },
   {
     "id": "prodigieux-01",
@@ -411,7 +502,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "prodige"
+    ],
+    "synonymes": [
+      "extraordinaire"
+    ]
   },
   {
     "id": "gradation-01",
@@ -429,7 +526,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "graduel",
+      "graduellement"
+    ]
   },
   {
     "id": "question-rhetorique-01",
@@ -465,7 +566,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "accord"
+    ],
+    "antonymes": [
+      "désaccord"
+    ],
+    "constructions": [
+      "donner son assentiment à"
+    ]
   },
   {
     "id": "plausible-01",
@@ -483,7 +593,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "plausibilité"
+    ],
+    "synonymes": [
+      "crédible"
+    ],
+    "antonymes": [
+      "implausible"
+    ],
+    "entrees_associees": [
+      "vraisemblable-01"
+    ],
+    "confusions": [
+      "Ces deux adjectifs sont proches et ne garantissent pas la vérité."
+    ]
   },
   {
     "id": "existentiel-01",
@@ -501,7 +626,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "existence",
+      "exister"
+    ]
   },
   {
     "id": "prestige-01",
@@ -519,7 +648,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "prestigieux"
+    ],
+    "synonymes": [
+      "renommée"
+    ]
   },
   {
     "id": "illusion-01",
@@ -537,6 +672,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "illusoire",
+      "illusionner"
+    ],
+    "entrees_associees": [
+      "fiction-01"
+    ],
+    "confusions": [
+      "Une fiction est une création imaginaire ; une illusion est une perception ou représentation trompeuse."
+    ]
   }
 ]
