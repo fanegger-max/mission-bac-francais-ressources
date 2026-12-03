@@ -1,0 +1,52 @@
+{
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "issue-01"
+      ],
+      "commit": "90b107ab5b3cecac09817aaa90737d35c280d035"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "assouvir-01"
+      ],
+      "commit": "841b4bfa291deffbd8cf62c8f37d61ae0e456f28"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "insupportable-01"
+      ],
+      "commit": "ea9605f1c9d696df31b28a51e1a3d7196dfe2e46"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "ids": [
+        "ironie-du-sort-01"
+      ],
+      "commit": "8f86531ae64f4976afb8c7af6be2213c8a1ec4c9"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "tordu-01"
+      ],
+      "commit": "6c6fdd0ffbecd664fa8d48231b3c4035c52af37c"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "engrenage-01"
+      ],
+      "commit": "1a0e6f1f9e7a17f18d93d46507f6921f582c88b1"
+    }
+  ],
+  "count": 6,
+  "sources": [
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/31",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/32"
+  ],
+  "limites": "Chapitres XXXI et XXXII consultés. Contrôle limité à six entrées ; autres références romanesques à inventorier avant validation. Statuts et index inchangés."
+}
