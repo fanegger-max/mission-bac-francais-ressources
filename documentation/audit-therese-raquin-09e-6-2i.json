@@ -1,0 +1,82 @@
+{
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "dominical-01",
+        "etrique-01"
+      ],
+      "commit": "b2689c09896209ad51fb27229c48cb71e0475364"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "pamoison-01",
+        "paralyse-01"
+      ],
+      "commit": "b61be98aa8f25c1da1cfca78f29bc772fdcafbbc"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "passion-01",
+        "fougue-01",
+        "brutalite-01",
+        "posseder-01",
+        "repulsion-01"
+      ],
+      "commit": "562319c2dbd3af749e287f532bfaa7eb7b9c8221"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "tourmenter-01",
+        "terreur-01",
+        "spectre-01",
+        "fantomatique-01",
+        "apparition-01",
+        "hanter-01",
+        "fantastique-01",
+        "surnaturel-01",
+        "ricanement-01",
+        "morgue-01",
+        "depouille-01",
+        "tension-dramatique-01",
+        "meurtrier-01",
+        "victime-01"
+      ],
+      "commit": "03de94dd1d719dcf0f6c0696884519475d3f45f8"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "couche-01",
+        "secouer-01",
+        "epoux-01",
+        "nuit-de-noces-01",
+        "s-imaginer-01",
+        "apercevoir-01",
+        "horrifie-01",
+        "perception-incertaine-01"
+      ],
+      "commit": "9210b75a95aa83d91ec43ec036a4293ab8f471f1"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "renversement-01"
+      ],
+      "commit": "4c30752496be4e178372b7252b54bfbc73ca546b"
+    }
+  ],
+  "count": 32,
+  "sources": [
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/11",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/13",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/17",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/21",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/26",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/31"
+  ],
+  "limites": "32 reformulations confrontées aux passages consultés. Quatre citations à contrôler dans un sous-lot distinct. Statuts et index inchangés."
+}
