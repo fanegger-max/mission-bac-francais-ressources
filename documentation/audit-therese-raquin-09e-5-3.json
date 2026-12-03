@@ -1,0 +1,77 @@
+{
+  "index_version": 2,
+  "existing": 687,
+  "added": 193,
+  "total": 880,
+  "unique_ids": 880,
+  "existing_unchanged": true,
+  "statuses": {
+    "valide": 687,
+    "a-verifier": 193
+  },
+  "cross_key_collisions": [
+    {
+      "cle": "naturaliste",
+      "ids": [
+        "naturaliste-01",
+        "naturaliste-02"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "q": "naturalisme",
+      "public": [],
+      "brouillons": [
+        "naturalisme-01"
+      ]
+    },
+    {
+      "q": "naturaliste",
+      "public": [],
+      "brouillons": [
+        "naturaliste-01",
+        "naturaliste-02"
+      ]
+    },
+    {
+      "q": "dénué de",
+      "public": [],
+      "brouillons": [
+        "denue-de-01"
+      ]
+    },
+    {
+      "q": "s’incarner",
+      "public": [],
+      "brouillons": [
+        "s-incarner-01"
+      ]
+    },
+    {
+      "q": "Thérèse",
+      "public": [],
+      "brouillons": []
+    },
+    {
+      "q": "passion",
+      "public": [
+        "compassion-01",
+        "passionnel-01"
+      ],
+      "brouillons": [
+        "compassion-01",
+        "passion-01",
+        "passionnel-01"
+      ]
+    },
+    {
+      "q": "nœud",
+      "public": [],
+      "brouillons": [
+        "noeud-01"
+      ]
+    }
+  ],
+  "limites": "Index candidat hors chemin de production. Simulation de la logique de recherche lue dans recherche.mjs, pas exécution du module ni test navigateur. Les 687 pointeurs historiques n'ont pas tous été confrontés à leurs fichiers sources dans ce lot. Contrôle documentaire et nuances 09E.5.2 restent ouverts."
+}
