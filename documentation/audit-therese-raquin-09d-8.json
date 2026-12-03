@@ -1,0 +1,75 @@
+{
+  "source": "https://missionbacfrancais.fr/therese-raquin/",
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "instabilite-01",
+        "affrontement-01",
+        "mutation-01",
+        "emergence-01",
+        "introspection-01",
+        "inaugurer-01",
+        "terreau-01",
+        "globalite-01",
+        "fidele-01"
+      ],
+      "commit": "ad192a295da65b13e88f61fa3595150d44789bb4"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "realisme-01",
+        "naturalisme-01",
+        "naturaliste-01",
+        "naturaliste-02",
+        "experimentation-01",
+        "experimental-01",
+        "se-documenter-01",
+        "heredite-01",
+        "genetique-01",
+        "influence-01",
+        "determiner-01",
+        "determinisme-01",
+        "psychologie-01",
+        "comportement-01",
+        "cycle-romanesque-01",
+        "romanesque-01",
+        "effet-de-reel-01",
+        "omniscient-01",
+        "lexique-specialise-01"
+      ],
+      "commit": "c10d4a2a69f357082cf1922ff0c7dc6ba18d2f9e"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "lymphatique-01",
+        "physiologique-01",
+        "corporel-01"
+      ],
+      "commit": "88d98a9951dc8fcc4ac2f9696351b0ef271e1b07"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "ids": [
+        "classe-sociale-01"
+      ],
+      "commit": "87135f9c7700a116052ac5f2c963405b2545ca49"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "confronter-01"
+      ],
+      "commit": "eb9b5580a753decfa58ee2d393aaf61b0b756983"
+    }
+  ],
+  "total": 33,
+  "points_cours_a_revoir": [
+    "Claude Bernard : médecin et physiologiste plutôt que naturaliste au sens strict.",
+    "Effet de réel : distinguer sens large et notion de Barthes.",
+    "Distinguer expérimentation romanesque et preuve scientifique."
+  ],
+  "limites": "Contrôle du cours public, pas de vérification exhaustive des sources historiques primaires ni des synonymes. Statuts inchangés."
+}
