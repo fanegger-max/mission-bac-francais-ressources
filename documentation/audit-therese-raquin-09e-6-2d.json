@@ -1,0 +1,75 @@
+{
+  "count": 29,
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "malaise-01",
+        "enclin-01"
+      ],
+      "commit": "85a7da86328b47d377fe7dfc07db9cdeb9bf0720"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "allure-01",
+        "appetit-01",
+        "impetueux-01"
+      ],
+      "commit": "f22d4d6f3415b379325042f81cb33ee6ee4c4fdb"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "desir-01",
+        "extase-01",
+        "degout-01",
+        "troubler-01",
+        "jouir-de-01",
+        "plaisir-01",
+        "frustration-01",
+        "pulsion-01",
+        "satisfaction-01",
+        "ambivalence-01",
+        "emportement-01",
+        "etouffer-01"
+      ],
+      "commit": "a214f290a58a58c2064118d4a3d2b8fd1842a55e"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "ids": [
+        "oisif-01",
+        "oisivete-01",
+        "paresseux-01",
+        "materiel-01",
+        "confort-01",
+        "ironie-du-sort-01",
+        "adultere-01"
+      ],
+      "commit": "3c19d5aa705235191be6971e0fc2690b28c66c0d"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "etale-01",
+        "remuer-01",
+        "eclater-01",
+        "portrait-moral-01",
+        "enumeration-01"
+      ],
+      "commit": "b976d73403f6c27423cf8ec4892a26eeead29b20"
+    }
+  ],
+  "reserves": [
+    "recueilli-01",
+    "posseder-01",
+    "angoisse-01"
+  ],
+  "sources": [
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/5",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/7",
+    "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/9"
+  ],
+  "limites": "Trois exemples réservés pour remplacement ; statuts et index inchangés. Contrôle ciblé, non exhaustif des autres références."
+}
