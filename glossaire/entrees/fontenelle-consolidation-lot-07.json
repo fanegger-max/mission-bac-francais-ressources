@@ -1,0 +1,542 @@
+[
+  {
+    "id": "machiniste-01",
+    "mot": "machiniste",
+    "nature": "nom masculin",
+    "sens": "Personne chargée de faire fonctionner les machines d'un théâtre.",
+    "definition_simple": "Personne chargée de faire fonctionner les machines d'un théâtre.",
+    "exemple_courant": "Le machiniste actionne le décor.",
+    "exemple_litteraire": "« ce machiniste-là est assez fait comme les philosophes » (Premier Soir)",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "parterre-01",
+    "mot": "parterre",
+    "nature": "nom masculin",
+    "sens": "Dans un théâtre du XVIIe siècle, partie de la salle où les spectateurs se tenaient debout.",
+    "definition_simple": "Dans un théâtre du XVIIe siècle, partie de la salle où les spectateurs se tenaient debout.",
+    "exemple_courant": "Le public du parterre regarde la scène.",
+    "exemple_litteraire": "« machiniste caché dans le parterre » (Premier Soir)",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "demeler-01",
+    "mot": "démêler",
+    "nature": "verbe",
+    "sens": "Parvenir à comprendre ou à expliquer ce qui paraît compliqué.",
+    "definition_simple": "Parvenir à comprendre ou à expliquer ce qui paraît compliqué.",
+    "exemple_courant": "Elle tente de démêler cette affaire.",
+    "exemple_litteraire": "« démêler comment ce vol a été exécuté » (Premier Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "vertu-secrete-01",
+    "mot": "vertu secrète",
+    "nature": "locution nominale",
+    "sens": "Dans le passage, qualité cachée invoquée pour expliquer un phénomène sans en décrire le mécanisme.",
+    "definition_simple": "Dans le passage, qualité cachée invoquée pour expliquer un phénomène sans en décrire le mécanisme.",
+    "exemple_courant": "Dans une explication ancienne, une vertu secrète est supposée agir sur un corps.",
+    "exemple_litteraire": "« C’est une certaine vertu secrète » (Premier Soir)",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "contrepoids-01",
+    "mot": "contrepoids",
+    "nature": "nom masculin",
+    "sens": "Poids servant à équilibrer un autre poids ou à faciliter un mouvement.",
+    "definition_simple": "Poids servant à équilibrer un autre poids ou à faciliter un mouvement.",
+    "exemple_courant": "Un contrepoids facilite le déplacement d'une charge.",
+    "exemple_litteraire": "« ces roues et ces contrepoids » (Premier Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "ressort-01",
+    "mot": "ressort",
+    "nature": "nom masculin",
+    "sens": "Pièce élastique qui exerce une force lorsqu'elle reprend sa forme.",
+    "definition_simple": "Pièce élastique qui exerce une force lorsqu'elle reprend sa forme.",
+    "exemple_courant": "Le ressort du stylo permet de déplacer la pointe.",
+    "exemple_litteraire": "« par l’effet d’un contrepoids ou d’un ressort » (Premier Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "positif-01",
+    "mot": "positif",
+    "nature": "adjectif",
+    "sens": "Dans ce passage, net et affirmatif, sans laisser de doute sur ce que l'on affirme.",
+    "definition_simple": "Dans ce passage, net et affirmatif, sans laisser de doute sur ce que l'on affirme.",
+    "exemple_courant": "Il donne une réponse positive au sens ancien d'affirmative.",
+    "exemple_litteraire": "« d’une manière assez positive » (Second Soir)",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "face-01",
+    "mot": "face",
+    "nature": "nom féminin",
+    "sens": "Aspect sous lequel une réalité se présente.",
+    "definition_simple": "Aspect sous lequel une réalité se présente.",
+    "exemple_courant": "La ville change de face après les travaux.",
+    "exemple_litteraire": "« la face de la nature » (Second Soir)",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "moeurs-01",
+    "mot": "mœurs",
+    "nature": "nom féminin pluriel",
+    "sens": "Habitudes et usages propres à un groupe ou à une société.",
+    "definition_simple": "Habitudes et usages propres à un groupe ou à une société.",
+    "exemple_courant": "Les mœurs varient selon les époques.",
+    "exemple_litteraire": "« d’autres figures, d’autres mœurs » (Second Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "vues-01",
+    "mot": "vues",
+    "nature": "nom féminin pluriel",
+    "sens": "Dans ce passage, projets ou intentions concernant l'avenir.",
+    "definition_simple": "Dans ce passage, projets ou intentions concernant l'avenir.",
+    "exemple_courant": "Il a des vues à long terme.",
+    "exemple_litteraire": "« des vues si longues » (Second Soir)",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "servitude-01",
+    "mot": "servitude",
+    "nature": "nom féminin",
+    "sens": "État de dépendance ou de soumission qui prive une personne de liberté.",
+    "definition_simple": "État de dépendance ou de soumission qui prive une personne de liberté.",
+    "exemple_courant": "La servitude s'oppose à la liberté.",
+    "exemple_litteraire": "« tant d’inclination à la servitude » (Second Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "ardeur-01",
+    "mot": "ardeur",
+    "nature": "nom féminin",
+    "sens": "Énergie ou intensité avec laquelle on éprouve un désir ou poursuit un objectif.",
+    "definition_simple": "Énergie ou intensité avec laquelle on éprouve un désir ou poursuit un objectif.",
+    "exemple_courant": "Elle défend son projet avec ardeur.",
+    "exemple_litteraire": "« tant d’ardeur pour la liberté » (Second Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "incessamment-01",
+    "mot": "incessamment",
+    "nature": "adverbe",
+    "sens": "Dans ce passage, sans cesse, continuellement.",
+    "definition_simple": "Dans ce passage, sans cesse, continuellement.",
+    "exemple_courant": "Dans un texte ancien, travailler incessamment signifie travailler sans cesse.",
+    "exemple_litteraire": "« Nous nous voyons incessamment nous-mêmes » (Second Soir)",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "nectar-01",
+    "mot": "nectar",
+    "nature": "nom masculin",
+    "sens": "Dans la mythologie grecque, boisson des dieux.",
+    "definition_simple": "Dans la mythologie grecque, boisson des dieux.",
+    "exemple_courant": "Les dieux de l'Olympe boivent du nectar.",
+    "exemple_litteraire": "« les dieux étaient ivres de nectar » (Second Soir)",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "de-sang-froid-01",
+    "mot": "de sang-froid",
+    "nature": "locution adverbiale",
+    "sens": "Avec calme et lucidité ; ici, après dissipation de l'ivresse.",
+    "definition_simple": "Avec calme et lucidité ; ici, après dissipation de l'ivresse.",
+    "exemple_courant": "Elle examine la situation de sang-froid.",
+    "exemple_litteraire": "« regarder leur ouvrage de sang-froid » (Second Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "parcelle-01",
+    "mot": "parcelle",
+    "nature": "nom féminin",
+    "sens": "Petite partie d'un ensemble.",
+    "definition_simple": "Petite partie d'un ensemble.",
+    "exemple_courant": "Une parcelle de terrain appartient à la commune.",
+    "exemple_litteraire": "« une petite parcelle de l’univers » (Cinquième Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "confondre-01",
+    "mot": "confondre",
+    "nature": "verbe",
+    "sens": "Dans ce passage, stupéfier ou troubler profondément.",
+    "definition_simple": "Dans ce passage, stupéfier ou troubler profondément.",
+    "exemple_courant": "Cette révélation le confond.",
+    "exemple_litteraire": "« Cela me confond » (Cinquième Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "epouvante-01",
+    "mot": "épouvante",
+    "nature": "nom féminin",
+    "sens": "Peur très intense.",
+    "definition_simple": "Peur très intense.",
+    "exemple_courant": "Elle éprouve de l'épouvante devant le danger.",
+    "exemple_litteraire": "Le verbe « m’épouvante » exprime une peur intense. (Cinquième Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "oppresse-01",
+    "mot": "oppressé",
+    "nature": "adjectif",
+    "sens": "Qui éprouve un sentiment d'étouffement physique ou moral.",
+    "definition_simple": "Qui éprouve un sentiment d'étouffement physique ou moral.",
+    "exemple_courant": "Il se sent oppressé dans cet espace fermé.",
+    "exemple_litteraire": "« je m’y sentais comme oppressé » (Cinquième Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "presentement-01",
+    "mot": "présentement",
+    "nature": "adverbe",
+    "sens": "À présent, maintenant.",
+    "definition_simple": "À présent, maintenant.",
+    "exemple_courant": "Dans un texte ancien, présentement signifie maintenant.",
+    "exemple_litteraire": "« présentement qu’on a donné infiniment plus d’étendue » (Cinquième Soir)",
+    "categories": [
+      "vocabulaire-ancien"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "magnificence-01",
+    "mot": "magnificence",
+    "nature": "nom féminin",
+    "sens": "Grande beauté qui impressionne par sa richesse ou sa grandeur.",
+    "definition_simple": "Grande beauté qui impressionne par sa richesse ou sa grandeur.",
+    "exemple_courant": "La magnificence du palais impressionne.",
+    "exemple_litteraire": "« l’univers a toute une autre magnificence » (Cinquième Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "profusion-01",
+    "mot": "profusion",
+    "nature": "nom féminin",
+    "sens": "Très grande abondance.",
+    "definition_simple": "Très grande abondance.",
+    "exemple_courant": "Le jardin offre une profusion de fleurs.",
+    "exemple_litteraire": "« une profusion de richesses » (Cinquième Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "prodigieux-01",
+    "mot": "prodigieux",
+    "nature": "adjectif",
+    "sens": "Extraordinaire par son importance, sa grandeur ou son nombre.",
+    "definition_simple": "Extraordinaire par son importance, sa grandeur ou son nombre.",
+    "exemple_courant": "Elle possède une mémoire prodigieuse.",
+    "exemple_litteraire": "« ce nombre prodigieux de tourbillons » (Cinquième Soir)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "gradation-01",
+    "mot": "gradation",
+    "nature": "nom féminin",
+    "sens": "Succession de termes organisés selon une intensité croissante ou décroissante.",
+    "definition_simple": "Succession de termes organisés selon une intensité croissante ou décroissante.",
+    "exemple_courant": "Il murmure, parle, crie : cette gradation augmente l'intensité.",
+    "exemple_litteraire": "« Cela me confond, me trouble, m’épouvante » (Cinquième Soir)",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "question-rhetorique-01",
+    "mot": "question rhétorique",
+    "nature": "locution nominale",
+    "sens": "Question qui sert surtout à affirmer une idée ou à produire un effet plutôt qu'à obtenir une information.",
+    "definition_simple": "Question qui sert surtout à affirmer une idée ou à produire un effet plutôt qu'à obtenir une information.",
+    "exemple_courant": "Qui pourrait nier cette évidence ?",
+    "exemple_litteraire": "« Ne me trompai-je point » (Cinquième Soir)",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "assentiment-01",
+    "mot": "assentiment",
+    "nature": "nom masculin",
+    "sens": "Accord donné à une proposition ou à une affirmation.",
+    "definition_simple": "Accord donné à une proposition ou à une affirmation.",
+    "exemple_courant": "Elle demande l'assentiment du groupe.",
+    "exemple_litteraire": "La question de la Marquise demande l'assentiment du philosophe. (Analyse du texte 3)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "plausible-01",
+    "mot": "plausible",
+    "nature": "adjectif",
+    "sens": "Qui paraît acceptable ou crédible au regard des éléments connus.",
+    "definition_simple": "Qui paraît acceptable ou crédible au regard des éléments connus.",
+    "exemple_courant": "Cette explication semble plausible.",
+    "exemple_litteraire": "La Marquise formule des hypothèses plausibles. (Analyse du texte 3)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "existentiel-01",
+    "mot": "existentiel",
+    "nature": "adjectif",
+    "sens": "Qui concerne l'existence humaine, son sens ou la place de l'individu dans le monde.",
+    "definition_simple": "Qui concerne l'existence humaine, son sens ou la place de l'individu dans le monde.",
+    "exemple_courant": "Il traverse une inquiétude existentielle.",
+    "exemple_litteraire": "La connaissance de l'immensité provoque une angoisse existentielle. (Analyse du texte 3)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "prestige-01",
+    "mot": "prestige",
+    "nature": "nom masculin",
+    "sens": "Admiration ou considération dont bénéficie une personne ou une institution.",
+    "definition_simple": "Admiration ou considération dont bénéficie une personne ou une institution.",
+    "exemple_courant": "Le prestige de cette école attire les candidats.",
+    "exemple_litteraire": "Le prestige des Anciens ne garantit pas la vérité de leurs explications. (Analyse du texte 1)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "illusion-01",
+    "mot": "illusion",
+    "nature": "nom féminin",
+    "sens": "Perception ou représentation qui ne correspond pas à la réalité.",
+    "definition_simple": "Perception ou représentation qui ne correspond pas à la réalité.",
+    "exemple_courant": "Le décor crée une illusion de profondeur.",
+    "exemple_litteraire": "La distance produit une illusion agréable. (Analyse du texte 1)",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
+    ],
+    "statut": "a-verifier"
+  }
+]
