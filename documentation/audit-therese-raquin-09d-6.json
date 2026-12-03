@@ -1,0 +1,78 @@
+{
+  "edition": 1868,
+  "chapitres": [
+    1,
+    7,
+    13,
+    26
+  ],
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "etrique-01"
+      ],
+      "commit": "5c39d65b9c449c558de18bbf1ec0db102080e89f"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "malingre-01",
+        "souffreteux-01",
+        "chetif-01",
+        "languissant-01",
+        "fade-01",
+        "impetueux-01",
+        "paralyse-01"
+      ],
+      "commit": "98bad76d83b46e505a5b9171880883a734322199"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "pulsion-01",
+        "ambivalence-01",
+        "etouffer-01"
+      ],
+      "commit": "b84d735a20765b34bd2feaca67fe6def5731a5c4"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "tourmenter-01",
+        "atroce-01",
+        "ricanement-01",
+        "morgue-01",
+        "depouille-01"
+      ],
+      "commit": "ffb0bd912c7b8abf6afdcd9063cecee45e0a7559"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "ids": [
+        "gate-01"
+      ],
+      "commit": "cad3fc139df036842e4154eab59d2dac4c00cdac"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "tache-de-rousseur-01",
+        "eclater-01",
+        "tordu-01",
+        "horrifie-01"
+      ],
+      "commit": "53f2541a489eed6516282627efb23cccf4376a82"
+    }
+  ],
+  "total": 21,
+  "revisites": [
+    "chetif-01",
+    "fade-01",
+    "gate-01",
+    "atroce-01"
+  ],
+  "nouvelles": 17,
+  "limites": "Exemples contextualisés à partir des passages consultés. Statuts inchangés ; validation lexicale exhaustive et couverture du cours restantes.",
+  "suite": "Vocabulaire familial, social et historique."
+}
