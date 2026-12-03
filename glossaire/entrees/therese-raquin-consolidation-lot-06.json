@@ -22,6 +22,21 @@
     ],
     "famille": [
       "oisiveté"
+    ],
+    "synonymes": [
+      "inactif",
+      "désœuvré"
+    ],
+    "antonymes": [
+      "actif",
+      "occupé"
+    ],
+    "constructions": [
+      "mener une vie oisive",
+      "rester oisif"
+    ],
+    "confusions": [
+      "Oisif décrit une personne sans occupation ; paresseux désigne quelqu'un qui évite l'effort, même lorsqu'il a des tâches."
     ]
   },
   {
@@ -44,6 +59,23 @@
     "entrees_associees": [
       "oisif-01",
       "confort-01"
+    ],
+    "famille": [
+      "oisif"
+    ],
+    "synonymes": [
+      "inactivité",
+      "désœuvrement"
+    ],
+    "antonymes": [
+      "activité"
+    ],
+    "constructions": [
+      "vivre dans l'oisiveté",
+      "l'oisiveté d'un personnage"
+    ],
+    "confusions": [
+      "L'oisiveté est l'absence d'occupation ; la paresse est une réticence à faire des efforts."
     ]
   },
   {
@@ -66,6 +98,24 @@
     "entrees_associees": [
       "instrumentaliser-01",
       "oisif-01"
+    ],
+    "famille": [
+      "profiter",
+      "profit"
+    ],
+    "synonymes": [
+      "opportuniste",
+      "exploiteur"
+    ],
+    "antonymes": [
+      "désintéressé"
+    ],
+    "constructions": [
+      "profiter de quelqu'un",
+      "agir en profiteur"
+    ],
+    "confusions": [
+      "Profiter d'une occasion n'implique pas nécessairement d'exploiter quelqu'un ; profiteur est péjoratif."
     ]
   },
   {
@@ -84,7 +134,26 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "paresse",
+      "paresseusement"
+    ],
+    "synonymes": [
+      "indolent",
+      "fainéant"
+    ],
+    "antonymes": [
+      "travailleur",
+      "assidu"
+    ],
+    "constructions": [
+      "être paresseux",
+      "agir par paresse"
+    ],
+    "confusions": [
+      "Un personnage peut être oisif sans être paresseux : l'absence d'activité ne prouve pas un refus de l'effort."
+    ]
   },
   {
     "id": "sous-la-coupe-de-01",
@@ -106,6 +175,19 @@
     "entrees_associees": [
       "emprise-01",
       "dependance-01"
+    ],
+    "synonymes": [
+      "sous l'autorité de",
+      "sous la domination de"
+    ],
+    "antonymes": [
+      "indépendant de"
+    ],
+    "constructions": [
+      "être sous la coupe de quelqu'un"
+    ],
+    "confusions": [
+      "Cette expression signifie être dominé par quelqu'un ; elle n'évoque pas une coupe au sens matériel."
     ]
   },
   {
@@ -133,6 +215,20 @@
     "constructions": [
       "exercer une emprise sur quelqu'un",
       "être sous l'emprise de quelqu'un"
+    ],
+    "famille": [
+      "emprise"
+    ],
+    "synonymes": [
+      "ascendant",
+      "contrôle"
+    ],
+    "antonymes": [
+      "autonomie",
+      "indépendance"
+    ],
+    "confusions": [
+      "L'emprise désigne un pouvoir qui limite l'autonomie d'autrui ; une simple influence n'est pas nécessairement une emprise."
     ]
   },
   {
@@ -156,6 +252,26 @@
       "rapport-de-force-01",
       "emprise-01",
       "autonomie-01"
+    ],
+    "famille": [
+      "dominer",
+      "dominant",
+      "dominateur"
+    ],
+    "synonymes": [
+      "pouvoir exercé",
+      "ascendant"
+    ],
+    "antonymes": [
+      "égalité",
+      "indépendance"
+    ],
+    "constructions": [
+      "exercer une domination sur quelqu'un",
+      "dominer un groupe"
+    ],
+    "confusions": [
+      "La domination peut être sociale, matérielle ou psychologique ; elle ne suppose pas toujours une violence physique."
     ]
   },
   {
@@ -178,6 +294,25 @@
     "entrees_associees": [
       "soumission-01",
       "servitude-01"
+    ],
+    "famille": [
+      "assujettissement",
+      "sujet"
+    ],
+    "synonymes": [
+      "soumettre",
+      "subordonner"
+    ],
+    "antonymes": [
+      "émanciper",
+      "libérer"
+    ],
+    "constructions": [
+      "assujettir quelqu'un à une autorité",
+      "être assujetti à une règle"
+    ],
+    "confusions": [
+      "Assujettir signifie placer sous une dépendance ; obéir ponctuellement ne signifie pas être durablement assujetti."
     ]
   },
   {
@@ -201,6 +336,24 @@
       "carcan-01",
       "contrainte-01",
       "emancipation-01"
+    ],
+    "famille": [
+      "enfermer"
+    ],
+    "synonymes": [
+      "claustration",
+      "privation de liberté"
+    ],
+    "antonymes": [
+      "libération",
+      "ouverture"
+    ],
+    "constructions": [
+      "vivre dans l'enfermement",
+      "l'enfermement social"
+    ],
+    "confusions": [
+      "L'enfermement peut être matériel ou figuré, lorsque les contraintes sociales empêchent d'agir librement."
     ]
   },
   {
@@ -223,6 +376,24 @@
     "variantes": [
       "replié sur lui-même",
       "repliée sur elle-même"
+    ],
+    "famille": [
+      "repli",
+      "se replier"
+    ],
+    "synonymes": [
+      "renfermé",
+      "isolé"
+    ],
+    "antonymes": [
+      "ouvert aux autres"
+    ],
+    "constructions": [
+      "être replié sur soi",
+      "se replier sur soi-même"
+    ],
+    "confusions": [
+      "Être replié sur soi traduit un retrait relationnel ; être centré sur soi insiste sur l'attention à ses intérêts."
     ]
   },
   {
@@ -245,6 +416,22 @@
     "variantes": [
       "centré sur lui-même",
       "centrée sur elle-même"
+    ],
+    "famille": [
+      "centrer"
+    ],
+    "synonymes": [
+      "préoccupé de soi"
+    ],
+    "antonymes": [
+      "attentif aux autres"
+    ],
+    "constructions": [
+      "être centré sur soi",
+      "centrer son attention sur soi"
+    ],
+    "confusions": [
+      "Centré sur soi décrit une attention majoritaire à soi ; égocentrique exprime un trait plus marqué, souvent péjoratif."
     ]
   },
   {
@@ -270,6 +457,19 @@
     ],
     "famille": [
       "égocentrisme"
+    ],
+    "synonymes": [
+      "centré sur soi-même"
+    ],
+    "antonymes": [
+      "altruiste"
+    ],
+    "constructions": [
+      "un personnage égocentrique",
+      "une attitude égocentrique"
+    ],
+    "confusions": [
+      "Égocentrique signifie ramener les choses à soi ; égoïste signifie privilégier son intérêt au détriment des autres."
     ]
   },
   {
@@ -290,7 +490,23 @@
     ],
     "statut": "a-verifier",
     "constructions": [
-      "être aveugle aux besoins de quelqu'un"
+      "être aveugle aux besoins de quelqu'un",
+      "être aveugle aux besoins d'autrui",
+      "rester aveugle à une évidence"
+    ],
+    "famille": [
+      "aveuglement"
+    ],
+    "synonymes": [
+      "insensible à",
+      "incapable de percevoir"
+    ],
+    "antonymes": [
+      "conscient de",
+      "attentif à"
+    ],
+    "confusions": [
+      "Au sens figuré, aveugle à n'évoque pas une déficience visuelle, mais un manque de lucidité."
     ]
   },
   {
@@ -313,6 +529,23 @@
     "entrees_associees": [
       "protecteur-01",
       "autonomie-01"
+    ],
+    "famille": [
+      "surprotéger",
+      "surprotecteur"
+    ],
+    "synonymes": [
+      "protection excessive"
+    ],
+    "antonymes": [
+      "autonomie laissée"
+    ],
+    "constructions": [
+      "la surprotection d'un enfant",
+      "une attitude de surprotection"
+    ],
+    "confusions": [
+      "Protéger répond à un besoin ; surprotéger peut empêcher une personne d'acquérir de l'autonomie."
     ]
   },
   {
@@ -331,7 +564,23 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "gâter"
+    ],
+    "synonymes": [
+      "trop choyé"
+    ],
+    "antonymes": [
+      "privé d'attentions"
+    ],
+    "constructions": [
+      "un enfant gâté",
+      "gâter quelqu'un"
+    ],
+    "confusions": [
+      "Gâté signifie ici habitué à trop de complaisance ; le mot peut aussi signifier abîmé, comme un fruit gâté."
+    ]
   },
   {
     "id": "materiel-01",
@@ -349,7 +598,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "matière",
+      "matériellement"
+    ],
+    "synonymes": [
+      "concret",
+      "relatif aux conditions de vie"
+    ],
+    "antonymes": [
+      "immatériel"
+    ],
+    "constructions": [
+      "le confort matériel",
+      "des conditions matérielles"
+    ],
+    "confusions": [
+      "Matériel renvoie aux objets ou aux conditions de vie ; affectif concerne les émotions et les liens."
+    ]
   },
   {
     "id": "confort-01",
@@ -367,7 +634,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "confortable"
+    ],
+    "synonymes": [
+      "bien-être matériel",
+      "commodité"
+    ],
+    "antonymes": [
+      "inconfort"
+    ],
+    "constructions": [
+      "vivre dans le confort",
+      "rechercher le confort"
+    ],
+    "confusions": [
+      "Le confort matériel ne garantit pas le bonheur ou l'épanouissement affectif."
+    ]
   },
   {
     "id": "s-impliquer-01",
@@ -385,7 +669,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "implication",
+      "impliqué"
+    ],
+    "synonymes": [
+      "s'engager",
+      "participer activement"
+    ],
+    "antonymes": [
+      "se désengager"
+    ],
+    "constructions": [
+      "s'impliquer dans une relation",
+      "s'impliquer dans une activité"
+    ],
+    "confusions": [
+      "S'impliquer signifie participer avec un engagement personnel ; être concerné peut rester passif."
+    ]
   },
   {
     "id": "ascension-sociale-01",
@@ -407,6 +709,24 @@
     "entrees_associees": [
       "classe-sociale-01",
       "hierarchie-sociale-01"
+    ],
+    "famille": [
+      "ascension"
+    ],
+    "synonymes": [
+      "élévation sociale",
+      "progression sociale"
+    ],
+    "antonymes": [
+      "déclassement",
+      "déchéance sociale"
+    ],
+    "constructions": [
+      "connaître une ascension sociale",
+      "rechercher l'ascension sociale"
+    ],
+    "confusions": [
+      "L'ascension sociale décrit un changement de position sociale, pas simplement un enrichissement personnel."
     ]
   },
   {
@@ -425,7 +745,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "social"
+    ],
+    "synonymes": [
+      "groupe social"
+    ],
+    "constructions": [
+      "appartenir à une classe sociale",
+      "les classes sociales"
+    ],
+    "confusions": [
+      "Une classe sociale regroupe des personnes selon des critères sociaux ; elle ne se réduit pas à leur niveau de richesse."
+    ]
   },
   {
     "id": "ironie-du-sort-01",
@@ -443,7 +776,21 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "ironique",
+      "ironie"
+    ],
+    "synonymes": [
+      "retournement paradoxal"
+    ],
+    "constructions": [
+      "par une ironie du sort",
+      "l'ironie du sort veut que"
+    ],
+    "confusions": [
+      "L'ironie du sort désigne un contraste paradoxal entre attente et résultat ; ce n'est pas la même chose qu'une parole ironique."
+    ]
   },
   {
     "id": "interdit-01",
@@ -461,7 +808,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "interdire",
+      "interdiction"
+    ],
+    "synonymes": [
+      "défense",
+      "prohibition"
+    ],
+    "antonymes": [
+      "autorisation"
+    ],
+    "constructions": [
+      "transgresser un interdit",
+      "frapper quelque chose d'interdit"
+    ],
+    "confusions": [
+      "Un interdit peut être juridique, social ou moral ; tout interdit n'est pas inscrit dans la loi."
+    ]
   },
   {
     "id": "adultere-01",
@@ -484,6 +849,22 @@
       "infidelite-01",
       "liaison-01",
       "convenances-01"
+    ],
+    "famille": [
+      "adultérin"
+    ],
+    "synonymes": [
+      "infidélité conjugale"
+    ],
+    "antonymes": [
+      "fidélité conjugale"
+    ],
+    "constructions": [
+      "commettre un adultère",
+      "une relation adultère"
+    ],
+    "confusions": [
+      "Adultère désigne une infidélité au sein d'un mariage ; infidélité peut désigner d'autres relations également."
     ]
   },
   {
@@ -502,6 +883,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "sauvagerie"
+    ],
+    "synonymes": [
+      "indompté",
+      "non maîtrisé"
+    ],
+    "antonymes": [
+      "domestiqué",
+      "maîtrisé"
+    ],
+    "constructions": [
+      "un élan sauvage",
+      "un comportement sauvage"
+    ],
+    "confusions": [
+      "Au sens figuré, sauvage peut suggérer une énergie indomptée ; il ne signifie pas nécessairement cruel."
+    ]
   }
 ]
