@@ -1,0 +1,102 @@
+{
+  "changes": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "libre-arbitre-01"
+      ],
+      "commit": "d125b785a91f9bd7e26c3a04db6486374edcd335"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "felin-01"
+      ],
+      "commit": "812026a0312f2fe0322249fd5a17cad0fffddfe9"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "recueilli-01",
+        "angoisse-01"
+      ],
+      "commit": "faa24217df2263827e6421a6ea2bf925e8cb9738"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "atroce-01",
+        "insupportable-01"
+      ],
+      "commit": "fb04aee383550e0ff7ebbdc873c23068e39c936f"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "souverainement-01",
+        "assommer-01",
+        "sembler-01"
+      ],
+      "commit": "1a8161f514e90859625656c0260d2d1bf2102d54"
+    }
+  ],
+  "preuves": [
+    {
+      "id": "libre-arbitre-01",
+      "ligne_extraction": 128,
+      "chapitre": "préface",
+      "source": "Wikisource, édition 1868"
+    },
+    {
+      "id": "souverainement-01",
+      "ligne_extraction": 128,
+      "chapitre": "préface",
+      "source": "Wikisource, édition 1868"
+    },
+    {
+      "id": "felin-01",
+      "ligne_extraction": 138,
+      "chapitre": "II",
+      "source": "Wikisource, édition 1868"
+    },
+    {
+      "id": "assommer-01",
+      "ligne_extraction": 136,
+      "chapitre": "V",
+      "source": "Wikisource, édition 1868"
+    },
+    {
+      "id": "atroce-01",
+      "ligne_extraction": 124,
+      "chapitre": "XIII",
+      "source": "Wikisource, édition 1868"
+    },
+    {
+      "id": "angoisse-01",
+      "ligne_extraction": 127,
+      "chapitre": "XVII",
+      "source": "Wikisource, édition 1868"
+    },
+    {
+      "id": "sembler-01",
+      "ligne_extraction": 144,
+      "chapitre": "XVII",
+      "source": "Wikisource, édition 1868"
+    },
+    {
+      "id": "recueilli-01",
+      "ligne_extraction": 124,
+      "chapitre": "XXI",
+      "source": "Wikisource, édition 1868"
+    },
+    {
+      "id": "insupportable-01",
+      "ligne_extraction": 171,
+      "chapitre": "XXXI",
+      "source": "Wikisource, édition 1868"
+    }
+  ],
+  "valides": 9,
+  "restants": 184,
+  "limites": "Contrôle direct des citations et relecture des définitions et exemples courants. Index de production inchangé; autres fiches non validées."
+}
