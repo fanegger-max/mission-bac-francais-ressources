@@ -196,7 +196,7 @@
     "mot": "compassion",
     "nature": "nom féminin",
     "sens": "sensibilité à la souffrance d'autrui",
-    "definition_simple": "Sentiment qui fait partager la souffrance d'une autre personne et souhaiter la soulager.",
+    "definition_simple": "Sentiment éprouvé devant la souffrance d'autrui, qui nous rend sensibles à cette souffrance.",
     "exemple_courant": "Elle écoute son amie avec compassion.",
     "exemple_litteraire": "Le récit suscite la compassion du lecteur.",
     "categories": [
@@ -252,7 +252,7 @@
     "mot": "paternaliste",
     "nature": "adjectif",
     "sens": "attitude protectrice et dominante",
-    "definition_simple": "Qui traite une autre personne comme si elle était incapable de décider seule, en prétendant agir pour son bien.",
+    "definition_simple": "Qui adopte une attitude protectrice mais dominatrice, en traitant les autres comme s'ils n'étaient pas capables de décider seuls.",
     "exemple_courant": "Un responsable adopte un ton paternaliste avec ses collègues.",
     "exemple_litteraire": "Une apostrophe affectueuse peut prendre une valeur paternaliste.",
     "categories": [
@@ -317,9 +317,6 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "famille": [
-      "subalterne"
-    ],
     "constructions": [
       "position subalterne"
     ],
@@ -372,9 +369,6 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "famille": [
-      "évasive"
-    ],
     "constructions": [
       "réponse évasive"
     ],
@@ -526,7 +520,7 @@
     "mot": "quiproquo",
     "nature": "nom masculin",
     "sens": "malentendu sur une identité ou une situation",
-    "definition_simple": "Malentendu dans lequel une personne prend quelqu'un ou quelque chose pour quelqu'un ou quelque chose d'autre.",
+    "definition_simple": "Malentendu qui conduit des personnes à interpréter différemment une même situation, notamment en prenant une personne ou une chose pour une autre.",
     "exemple_courant": "Deux personnes croient parler du même rendez-vous alors qu'il s'agit de deux événements différents.",
     "exemple_litteraire": "Le quiproquo peut produire un effet comique ou dramatique.",
     "categories": [
@@ -551,7 +545,7 @@
     "mot": "stichomythie",
     "nature": "nom féminin",
     "sens": "échange de répliques très brèves",
-    "definition_simple": "Succession rapide de répliques très courtes entre des personnages au théâtre.",
+    "definition_simple": "Échange rapide de répliques très courtes, correspondant à l'origine chacune à un vers.",
     "exemple_courant": "Dans un atelier théâtre, deux élèves échangent rapidement de courtes répliques.",
     "exemple_litteraire": "La stichomythie peut accentuer la tension du dialogue.",
     "categories": [
