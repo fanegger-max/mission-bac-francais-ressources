@@ -15,7 +15,18 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "réaliste",
+      "réel"
+    ],
+    "constructions": [
+      "le réalisme du XIXe siècle",
+      "un roman réaliste"
+    ],
+    "confusions": [
+      "Le réalisme est un mouvement littéraire ; l'effet de réel est un procédé qui produit une impression de réalité."
+    ]
   },
   {
     "id": "naturalisme-01",
@@ -38,6 +49,16 @@
       "realisme-01",
       "experimentation-01",
       "milieu-social-01"
+    ],
+    "famille": [
+      "naturaliste"
+    ],
+    "constructions": [
+      "le naturalisme de Zola",
+      "un roman naturaliste"
+    ],
+    "confusions": [
+      "Naturalisme désigne ici un courant littéraire ; naturaliste peut aussi désigner une personne qui étudie la nature."
     ]
   },
   {
@@ -56,7 +77,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "naturalisme"
+    ],
+    "synonymes": [
+      "relevant du naturalisme"
+    ],
+    "constructions": [
+      "un écrivain naturaliste",
+      "une démarche naturaliste"
+    ],
+    "confusions": [
+      "Au sens littéraire, naturaliste renvoie au mouvement représenté par Zola, non à l'étude des espèces animales ou végétales."
+    ],
+    "entrees_associees": [
+      "naturaliste-02",
+      "naturalisme-01"
+    ]
   },
   {
     "id": "naturaliste-02",
@@ -74,7 +112,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "nature",
+      "histoire naturelle"
+    ],
+    "constructions": [
+      "un naturaliste observe les espèces"
+    ],
+    "confusions": [
+      "Un naturaliste peut être un scientifique qui étudie la nature ; ce sens est distinct de l'écrivain naturaliste."
+    ],
+    "entrees_associees": [
+      "naturaliste-01"
+    ]
   },
   {
     "id": "experimentation-01",
@@ -98,7 +149,23 @@
       "observation-01",
       "soumettre-a-l-epreuve-01"
     ],
-    "definition_approfondie": "L'expérimentation romanesque est une démarche de fiction inspirée des sciences, non une expérience scientifique contrôlée."
+    "definition_approfondie": "L'expérimentation romanesque est une démarche de fiction inspirée des sciences, non une expérience scientifique contrôlée.",
+    "famille": [
+      "expérimenter",
+      "expérimental",
+      "expérience"
+    ],
+    "synonymes": [
+      "mise à l'épreuve",
+      "essai"
+    ],
+    "constructions": [
+      "mener une expérimentation",
+      "soumettre une hypothèse à l'expérience"
+    ],
+    "confusions": [
+      "Une expérimentation consiste à mettre à l'épreuve une hypothèse ; l'observation ne suppose pas forcément d'intervenir."
+    ]
   },
   {
     "id": "experimental-01",
@@ -116,7 +183,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "expérience",
+      "expérimenter",
+      "expérimentation"
+    ],
+    "synonymes": [
+      "fondé sur l'expérience"
+    ],
+    "antonymes": [
+      "purement théorique"
+    ],
+    "constructions": [
+      "une démarche expérimentale",
+      "un roman expérimental"
+    ],
+    "confusions": [
+      "Expérimental signifie fondé sur la mise à l'épreuve ; ce n'est pas simplement synonyme de nouveau ou d'original."
+    ]
   },
   {
     "id": "se-documenter-01",
@@ -136,7 +221,20 @@
     ],
     "statut": "a-verifier",
     "constructions": [
-      "se documenter sur un sujet"
+      "se documenter sur un sujet",
+      "se documenter à partir de sources"
+    ],
+    "famille": [
+      "document",
+      "documentation",
+      "documenter"
+    ],
+    "synonymes": [
+      "se renseigner",
+      "faire des recherches"
+    ],
+    "confusions": [
+      "Se documenter vise à recueillir des informations, pas encore à démontrer une hypothèse."
     ]
   },
   {
@@ -158,6 +256,20 @@
     "statut": "a-verifier",
     "entrees_associees": [
       "genetique-01"
+    ],
+    "famille": [
+      "héréditaire",
+      "hériter"
+    ],
+    "synonymes": [
+      "transmission héréditaire"
+    ],
+    "constructions": [
+      "l'hérédité des caractères",
+      "une maladie héréditaire"
+    ],
+    "confusions": [
+      "L'hérédité concerne la transmission de caractères biologiques ; l'héritage peut désigner aussi la transmission de biens ou de traditions."
     ]
   },
   {
@@ -177,7 +289,18 @@
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
     "statut": "a-verifier",
-    "definition_approfondie": "La génétique moderne est postérieure à Thérèse Raquin ; ne pas confondre les théories de Zola avec les connaissances actuelles."
+    "definition_approfondie": "La génétique moderne est postérieure à Thérèse Raquin ; ne pas confondre les théories de Zola avec les connaissances actuelles.",
+    "famille": [
+      "gène",
+      "généticien"
+    ],
+    "constructions": [
+      "la génétique moderne",
+      "les facteurs génétiques"
+    ],
+    "confusions": [
+      "La génétique moderne n'était pas constituée comme science à l'époque où Zola formulait son projet naturaliste."
+    ]
   },
   {
     "id": "milieu-social-01",
@@ -195,7 +318,21 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "social",
+      "société"
+    ],
+    "synonymes": [
+      "environnement social"
+    ],
+    "constructions": [
+      "grandir dans un milieu social",
+      "l'influence du milieu social"
+    ],
+    "confusions": [
+      "Le milieu social concerne le cadre social et matériel ; l'hérédité concerne la transmission biologique."
+    ]
   },
   {
     "id": "influence-01",
@@ -213,7 +350,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "influencer",
+      "influent"
+    ],
+    "synonymes": [
+      "action exercée sur",
+      "ascendant"
+    ],
+    "constructions": [
+      "avoir une influence sur quelqu'un",
+      "subir l'influence de son milieu"
+    ],
+    "confusions": [
+      "Influencer oriente un comportement ; déterminer suppose une relation causale plus contraignante."
+    ]
   },
   {
     "id": "determiner-01",
@@ -231,7 +383,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "déterminant",
+      "détermination"
+    ],
+    "synonymes": [
+      "conditionner",
+      "provoquer"
+    ],
+    "constructions": [
+      "déterminer un comportement",
+      "être déterminé par son milieu"
+    ],
+    "confusions": [
+      "Déterminer peut signifier provoquer ou conditionner ; cela ne signifie pas simplement choisir dans tous les contextes."
+    ]
   },
   {
     "id": "determinisme-01",
@@ -254,6 +421,17 @@
       "libre-arbitre-01",
       "fatalite-01",
       "determiner-01"
+    ],
+    "famille": [
+      "déterminer",
+      "déterminant"
+    ],
+    "constructions": [
+      "le déterminisme social",
+      "le déterminisme biologique"
+    ],
+    "confusions": [
+      "Le déterminisme explique des phénomènes par des causes ; la fatalité les présente comme inévitables."
     ]
   },
   {
@@ -274,7 +452,21 @@
     ],
     "statut": "a-verifier",
     "constructions": [
-      "être dépourvu de libre arbitre"
+      "être dépourvu de libre arbitre",
+      "exercer son libre arbitre"
+    ],
+    "famille": [
+      "libre",
+      "liberté"
+    ],
+    "synonymes": [
+      "liberté de choisir"
+    ],
+    "antonymes": [
+      "absence de choix"
+    ],
+    "confusions": [
+      "Le libre arbitre porte sur la capacité de choisir ; l'autonomie porte plus largement sur la possibilité d'agir par soi-même."
     ]
   },
   {
@@ -293,7 +485,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "fatal",
+      "fatalement"
+    ],
+    "synonymes": [
+      "destin inévitable",
+      "nécessité"
+    ],
+    "constructions": [
+      "subir la fatalité",
+      "le sentiment de fatalité"
+    ],
+    "confusions": [
+      "La fatalité renvoie à un événement perçu comme inévitable ; le déterminisme recherche les causes d'un phénomène."
+    ]
   },
   {
     "id": "temperament-01",
@@ -316,7 +523,14 @@
       "caractere-01",
       "instinct-01"
     ],
-    "definition_approfondie": "Chez Zola, les réactions des personnages sont expliquées par leur constitution corporelle, selon les conceptions du XIXe siècle."
+    "definition_approfondie": "Chez Zola, les réactions des personnages sont expliquées par leur constitution corporelle, selon les conceptions du XIXe siècle.",
+    "constructions": [
+      "un tempérament nerveux",
+      "le tempérament d'un personnage"
+    ],
+    "confusions": [
+      "Le tempérament renvoie traditionnellement aux dispositions corporelles et aux réactions ; le caractère aux traits psychologiques."
+    ]
   },
   {
     "id": "caractere-01",
@@ -334,7 +548,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "caractériser",
+      "caractéristique"
+    ],
+    "synonymes": [
+      "personnalité",
+      "traits psychologiques"
+    ],
+    "constructions": [
+      "avoir du caractère",
+      "le caractère d'un personnage"
+    ],
+    "confusions": [
+      "Le caractère n'est pas le tempérament : le premier insiste sur les traits psychologiques et le second sur les dispositions et réactions."
+    ]
   },
   {
     "id": "psychologie-01",
@@ -352,7 +581,18 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "psychologique",
+      "psychologue"
+    ],
+    "constructions": [
+      "la psychologie d'un personnage",
+      "une analyse psychologique"
+    ],
+    "confusions": [
+      "Psychologie peut désigner une discipline ou, dans un commentaire, le fonctionnement intérieur d'un personnage."
+    ]
   },
   {
     "id": "comportement-01",
@@ -370,7 +610,21 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "se comporter"
+    ],
+    "synonymes": [
+      "conduite",
+      "manière d'agir"
+    ],
+    "constructions": [
+      "observer un comportement",
+      "le comportement d'un personnage"
+    ],
+    "confusions": [
+      "Le comportement est observable ; les intentions et les pensées ne se déduisent pas toujours directement des actes."
+    ]
   },
   {
     "id": "instinct-01",
@@ -388,7 +642,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "instinctif",
+      "instinctivement"
+    ],
+    "synonymes": [
+      "tendance spontanée",
+      "impulsion"
+    ],
+    "antonymes": [
+      "réflexion délibérée"
+    ],
+    "constructions": [
+      "agir par instinct",
+      "suivre son instinct"
+    ],
+    "confusions": [
+      "L'instinct est une disposition spontanée ; la pulsion insiste sur une poussée intérieure pressante."
+    ]
   },
   {
     "id": "desequilibre-01",
@@ -406,7 +678,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "déséquilibrer",
+      "équilibre"
+    ],
+    "synonymes": [
+      "instabilité",
+      "rupture d'équilibre"
+    ],
+    "antonymes": [
+      "équilibre"
+    ],
+    "constructions": [
+      "un déséquilibre psychologique",
+      "rompre l'équilibre"
+    ],
+    "confusions": [
+      "Le déséquilibre peut être physique ou psychologique : préciser ce qui est déséquilibré."
+    ]
   },
   {
     "id": "cycle-romanesque-01",
@@ -424,7 +714,18 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "roman",
+      "romanesque"
+    ],
+    "constructions": [
+      "un cycle romanesque",
+      "appartenir à un cycle romanesque"
+    ],
+    "confusions": [
+      "Un cycle romanesque regroupe plusieurs romans liés ; une série n'implique pas toujours la même construction d'ensemble."
+    ]
   },
   {
     "id": "romanesque-01",
@@ -442,7 +743,18 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "roman",
+      "romancier"
+    ],
+    "constructions": [
+      "un personnage romanesque",
+      "un univers romanesque"
+    ],
+    "confusions": [
+      "Romanesque signifie relatif au roman mais peut aussi évoquer une aventure extraordinaire : le contexte distingue les emplois."
+    ]
   },
   {
     "id": "effet-de-reel-01",
@@ -464,6 +776,20 @@
     "entrees_associees": [
       "realisme-01",
       "illusion-01"
+    ],
+    "famille": [
+      "réel",
+      "réaliste"
+    ],
+    "synonymes": [
+      "impression de réalité"
+    ],
+    "constructions": [
+      "produire un effet de réel",
+      "renforcer l'effet de réel"
+    ],
+    "confusions": [
+      "L'effet de réel est un effet de lecture ; il ne garantit pas que les faits racontés soient vrais."
     ]
   },
   {
@@ -482,7 +808,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "omniscience"
+    ],
+    "synonymes": [
+      "qui sait tout"
+    ],
+    "constructions": [
+      "un narrateur omniscient",
+      "un point de vue omniscient"
+    ],
+    "confusions": [
+      "Omniscient qualifie un narrateur qui connaît notamment les pensées des personnages ; ce n'est pas un personnage qui voit tout."
+    ]
   },
   {
     "id": "lexique-specialise-01",
@@ -500,6 +839,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "lexical",
+      "lexique",
+      "spécialiser"
+    ],
+    "synonymes": [
+      "vocabulaire technique"
+    ],
+    "constructions": [
+      "employer un lexique spécialisé"
+    ],
+    "confusions": [
+      "Un champ lexical regroupe des mots liés à un thème ; un lexique spécialisé relève d'un domaine particulier."
+    ]
   }
 ]
