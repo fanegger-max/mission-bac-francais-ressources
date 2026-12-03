@@ -17,10 +17,21 @@
     ],
     "statut": "a-verifier",
     "entrees_associees": [
-      "conjecture-01"
+      "conjecture-01",
+      "theorie-01"
     ],
     "confusions": [
-      "Les deux notions sont proches ; une conjecture insiste sur le caractère incertain d'une supposition fondée sur des indices."
+      "Les deux notions sont proches ; une conjecture insiste sur le caractère incertain d'une supposition fondée sur des indices.",
+      "Une hypothèse est provisoire ; une théorie organise des explications."
+    ],
+    "famille": [
+      "hypothétique"
+    ],
+    "synonymes": [
+      "supposition"
+    ],
+    "constructions": [
+      "formuler une hypothèse"
     ]
   },
   {
@@ -41,10 +52,21 @@
     ],
     "statut": "a-verifier",
     "entrees_associees": [
-      "hypothese-01"
+      "hypothese-01",
+      "reverie-01"
     ],
     "confusions": [
-      "Les deux notions sont proches ; une conjecture insiste sur le caractère incertain d'une supposition fondée sur des indices."
+      "Les deux notions sont proches ; une conjecture insiste sur le caractère incertain d'une supposition fondée sur des indices.",
+      "Une rêverie peut être librement imaginée ; une conjecture repose sur des indices ou un raisonnement."
+    ],
+    "famille": [
+      "conjecturer"
+    ],
+    "synonymes": [
+      "supposition"
+    ],
+    "constructions": [
+      "émettre une conjecture"
     ]
   },
   {
@@ -69,6 +91,9 @@
     ],
     "confusions": [
       "Le syllogisme est une forme de raisonnement déductif."
+    ],
+    "constructions": [
+      "construire un syllogisme"
     ]
   },
   {
@@ -93,6 +118,9 @@
     ],
     "confusions": [
       "Une prémisse est une proposition de départ ; les prémices sont les premiers signes d'un événement."
+    ],
+    "constructions": [
+      "poser une prémisse"
     ]
   },
   {
@@ -117,6 +145,16 @@
     ],
     "confusions": [
       "Une analogie rapproche des réalités par leurs ressemblances ; une comparaison peut aussi simplement mettre en évidence une différence."
+    ],
+    "famille": [
+      "analogue",
+      "analogique"
+    ],
+    "synonymes": [
+      "rapprochement"
+    ],
+    "constructions": [
+      "établir une analogie entre deux réalités"
     ]
   },
   {
@@ -135,7 +173,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "raisonner",
+      "raison"
+    ],
+    "synonymes": [
+      "enchaînement d'idées"
+    ],
+    "constructions": [
+      "construire un raisonnement"
+    ]
   },
   {
     "id": "logique-01",
@@ -153,7 +201,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "logiquement"
+    ],
+    "synonymes": [
+      "cohérent"
+    ],
+    "antonymes": [
+      "illogique"
+    ]
   },
   {
     "id": "raisonner-01",
@@ -172,7 +229,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "raison",
+      "raisonnement"
+    ],
+    "synonymes": [
+      "réfléchir"
+    ],
+    "constructions": [
+      "raisonner à partir de faits"
+    ]
   },
   {
     "id": "raison-01",
@@ -190,7 +257,12 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "raisonner",
+      "raisonnable",
+      "raisonnement"
+    ]
   },
   {
     "id": "rationnel-01",
@@ -208,7 +280,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "rationalité",
+      "rationnellement"
+    ],
+    "synonymes": [
+      "raisonné"
+    ],
+    "antonymes": [
+      "irrationnel"
+    ]
   },
   {
     "id": "certitude-01",
@@ -232,6 +314,16 @@
     ],
     "confusions": [
       "Une certitude exclut le doute pour celui qui l'éprouve ; elle ne constitue pas nécessairement une preuve."
+    ],
+    "famille": [
+      "certain",
+      "certainement"
+    ],
+    "synonymes": [
+      "conviction"
+    ],
+    "antonymes": [
+      "incertitude"
     ]
   },
   {
@@ -256,6 +348,15 @@
     ],
     "confusions": [
       "Une certitude exclut le doute pour celui qui l'éprouve ; elle ne constitue pas nécessairement une preuve."
+    ],
+    "famille": [
+      "incertain"
+    ],
+    "synonymes": [
+      "doute"
+    ],
+    "antonymes": [
+      "certitude"
     ]
   },
   {
@@ -276,10 +377,21 @@
     ],
     "statut": "a-verifier",
     "entrees_associees": [
-      "preuve-01"
+      "preuve-01",
+      "plausible-01"
     ],
     "confusions": [
-      "Ce qui paraît vraisemblable n'est pas nécessairement établi par une preuve."
+      "Ce qui paraît vraisemblable n'est pas nécessairement établi par une preuve.",
+      "Ces deux adjectifs sont proches et ne garantissent pas la vérité."
+    ],
+    "famille": [
+      "vraisemblance"
+    ],
+    "synonymes": [
+      "plausible"
+    ],
+    "antonymes": [
+      "invraisemblable"
     ]
   },
   {
@@ -298,7 +410,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "vraisemblable"
+    ],
+    "synonymes": [
+      "crédibilité"
+    ],
+    "antonymes": [
+      "invraisemblance"
+    ]
   },
   {
     "id": "observation-01",
@@ -316,7 +437,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "observer",
+      "observateur"
+    ],
+    "synonymes": [
+      "examen"
+    ],
+    "constructions": [
+      "procéder à une observation"
+    ]
   },
   {
     "id": "preuve-01",
@@ -340,6 +471,15 @@
     ],
     "confusions": [
       "Ce qui paraît vraisemblable n'est pas nécessairement établi par une preuve."
+    ],
+    "famille": [
+      "prouver"
+    ],
+    "synonymes": [
+      "justification"
+    ],
+    "constructions": [
+      "apporter une preuve"
     ]
   },
   {
@@ -376,7 +516,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "représenter",
+      "représentation"
+    ],
+    "synonymes": [
+      "image mentale"
+    ]
   },
   {
     "id": "phenomene-01",
@@ -394,7 +541,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "phénoménal"
+    ]
   },
   {
     "id": "theorie-01",
@@ -412,7 +562,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "théorique",
+      "théoriser"
+    ],
+    "entrees_associees": [
+      "hypothese-01"
+    ],
+    "confusions": [
+      "Une hypothèse est provisoire ; une théorie organise des explications."
+    ]
   },
   {
     "id": "deduction-01",
@@ -436,6 +596,10 @@
     ],
     "confusions": [
       "Le syllogisme est une forme de raisonnement déductif."
+    ],
+    "famille": [
+      "déduire",
+      "déductif"
     ]
   },
   {
@@ -455,7 +619,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "déduction",
+      "déductif"
+    ],
+    "synonymes": [
+      "tirer une conclusion"
+    ],
+    "constructions": [
+      "déduire une conséquence de faits"
+    ]
   },
   {
     "id": "conclusion-01",
@@ -473,7 +647,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "conclure"
+    ]
   },
   {
     "id": "remettre-en-question-01",
@@ -492,7 +669,19 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "réexaminer"
+    ],
+    "constructions": [
+      "remettre en question une certitude"
+    ],
+    "entrees_associees": [
+      "pallier-01"
+    ],
+    "confusions": [
+      "Pallier signifie compenser une difficulté, non la contester."
+    ]
   },
   {
     "id": "soumettre-a-l-epreuve-01",
@@ -511,7 +700,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "mettre à l'essai"
+    ],
+    "constructions": [
+      "soumettre une hypothèse à l'épreuve des faits"
+    ]
   },
   {
     "id": "donnee-01",
@@ -529,7 +724,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "information"
+    ]
   },
   {
     "id": "envisager-01",
@@ -548,7 +746,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "considérer"
+    ],
+    "constructions": [
+      "envisager une possibilité"
+    ]
   },
   {
     "id": "destabiliser-01",
@@ -566,7 +770,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "déstabilisation",
+      "stabiliser"
+    ],
+    "synonymes": [
+      "troubler"
+    ],
+    "antonymes": [
+      "rassurer"
+    ]
   },
   {
     "id": "intellect-01",
@@ -584,7 +798,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "intellectuel"
+    ]
   },
   {
     "id": "intelligible-01",
@@ -602,6 +819,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/entretiens-sur-la-pluralite-des-mondes-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "intelligibilité"
+    ],
+    "synonymes": [
+      "compréhensible"
+    ],
+    "antonymes": [
+      "inintelligible"
+    ]
   }
 ]
