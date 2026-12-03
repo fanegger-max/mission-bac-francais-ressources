@@ -1,0 +1,181 @@
+{
+  "total_relus": 193,
+  "total_modifies": 60,
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "emergence-01",
+        "globalite-01",
+        "fidele-01",
+        "financier-01",
+        "protecteur-01",
+        "denue-de-01",
+        "consumer-01",
+        "mutuel-01",
+        "incarner-01"
+      ],
+      "commit": "c293346bf31c03c794d36c1e789e88752567f204"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "influence-01",
+        "determinisme-01",
+        "fatalite-01",
+        "instinct-01",
+        "effet-de-reel-01"
+      ],
+      "commit": "217ac4544dac7cb957d35ddaf814cbd31c6df99c"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "malingre-01",
+        "souffreteux-01",
+        "chetif-01",
+        "languissant-01",
+        "lymphatique-01",
+        "nerveux-01",
+        "corporel-01",
+        "appetit-01"
+      ],
+      "commit": "fb788cdcd320d6c4afdb03b4dd2753ae397bca53"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "degout-01",
+        "angoisse-01",
+        "caprice-01",
+        "pulsion-01",
+        "repulsion-01",
+        "aversion-01"
+      ],
+      "commit": "742df6856c49c07927317f29e187b9e4e016ec27"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "remords-01",
+        "regret-01",
+        "culpabilite-01",
+        "repentir-01",
+        "terreur-01",
+        "panique-01",
+        "fantomatique-01",
+        "surnaturel-01",
+        "ricanement-01",
+        "victime-01"
+      ],
+      "commit": "da665df85eb82ddb640f8f5a3a990e36e7d6c72f"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "ids": [
+        "profiteur-01",
+        "emprise-01",
+        "domination-01",
+        "assujettir-01",
+        "surprotection-01",
+        "gate-01",
+        "classe-sociale-01"
+      ],
+      "commit": "da3994a40770d6cbe8a7e6202217d41abe7a6769"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "souverainement-01",
+        "depourvu-de-01",
+        "entrainer-01",
+        "etale-01",
+        "epoux-01",
+        "s-incarner-01",
+        "sembler-01",
+        "apercevoir-01",
+        "enumeration-01"
+      ],
+      "commit": "d168db02c169d5c71bd8201996a0e894c0c86393"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "ambition-01",
+        "confronter-01",
+        "destin-01",
+        "complexite-01",
+        "interaction-01",
+        "nullement-01"
+      ],
+      "commit": "e2e53344d4fb5c5a09650cd18c86d19703eb4b0a"
+    }
+  ],
+  "groupes": [
+    {
+      "ids": [
+        "denue-de-01",
+        "depourvu-de-01"
+      ],
+      "note": "Quasi-synonymes dans le sens d'absence d'une qualité ; dénué de s'emploie volontiers pour une qualité abstraite. Candidats à mutualisation avec alias, après contrôle du moteur."
+    },
+    {
+      "ids": [
+        "malingre-01",
+        "chetif-01",
+        "souffreteux-01",
+        "languissant-01"
+      ],
+      "note": "Malingre insiste sur la faiblesse physique, chétif sur le faible développement, souffreteux sur la santé fragile, languissant sur le manque de vigueur."
+    },
+    {
+      "ids": [
+        "aversion-01",
+        "repulsion-01",
+        "degout-01"
+      ],
+      "note": "Aversion : rejet souvent durable ; répulsion : mouvement de rejet intense ; dégoût : rejet pouvant être sensoriel ou moral."
+    },
+    {
+      "ids": [
+        "panique-01",
+        "terreur-01",
+        "angoisse-01"
+      ],
+      "note": "Panique : peur soudaine avec perte possible de maîtrise ; terreur : peur extrême ; angoisse : inquiétude intense parfois sans objet précis."
+    },
+    {
+      "ids": [
+        "destin-01",
+        "fatalite-01",
+        "determinisme-01"
+      ],
+      "note": "Destin : cours d'une existence ; fatalité : caractère inévitable ; déterminisme : explication des phénomènes par des causes, sans supposer un destin écrit."
+    },
+    {
+      "ids": [
+        "incarner-01",
+        "s-incarner-01"
+      ],
+      "note": "Incarner une idée : la représenter concrètement ; s'incarner dans une figure : prendre une forme concrète."
+    },
+    {
+      "ids": [
+        "emprise-01",
+        "domination-01",
+        "assujettir-01"
+      ],
+      "note": "Emprise : contrôle exercé sur autrui ; domination : rapport de pouvoir ; assujettir : soumettre à une autorité."
+    },
+    {
+      "ids": [
+        "remords-01",
+        "regret-01",
+        "repentir-01",
+        "culpabilite-01"
+      ],
+      "note": "Regret : peine liée au passé ; remords : souffrance morale liée à une faute ; repentir : regret moral accompagné d'une volonté de changement ; culpabilité : sentiment d'être responsable d'une faute."
+    }
+  ],
+  "limites": "Relecture éditoriale des listes du corpus TR ; pas de consultation systématique de dictionnaires ni comparaison exhaustive des synonymes des 687 fiches antérieures. Aucune fusion ni modification du moteur ou de l'index. Statuts inchangés."
+}
