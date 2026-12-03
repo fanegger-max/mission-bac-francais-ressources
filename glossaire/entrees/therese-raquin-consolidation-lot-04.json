@@ -20,6 +20,24 @@
       "passionnel-01",
       "desir-01",
       "ardeur-01"
+    ],
+    "famille": [
+      "passionné",
+      "passionnel"
+    ],
+    "synonymes": [
+      "sentiment ardent",
+      "ardeur"
+    ],
+    "antonymes": [
+      "indifférence"
+    ],
+    "constructions": [
+      "éprouver une passion pour quelqu'un",
+      "être dévoré par la passion"
+    ],
+    "confusions": [
+      "La passion est un sentiment d'une grande intensité ; l'amour peut être durable sans être passionnel."
     ]
   },
   {
@@ -38,7 +56,26 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "désirer",
+      "désirable"
+    ],
+    "synonymes": [
+      "envie",
+      "aspiration"
+    ],
+    "antonymes": [
+      "répulsion",
+      "indifférence"
+    ],
+    "constructions": [
+      "désirer quelque chose",
+      "éprouver du désir pour quelqu'un"
+    ],
+    "confusions": [
+      "Désir est une aspiration ; besoin renvoie à ce qui est nécessaire."
+    ]
   },
   {
     "id": "extase-01",
@@ -62,7 +99,22 @@
       "exalter-01"
     ],
     "constructions": [
-      "être en extase"
+      "être en extase",
+      "s'extasier devant quelque chose"
+    ],
+    "famille": [
+      "extatique",
+      "s'extasier"
+    ],
+    "synonymes": [
+      "ravissement",
+      "transport"
+    ],
+    "antonymes": [
+      "indifférence"
+    ],
+    "confusions": [
+      "Extase désigne une joie ou une admiration très intense, pas simplement une satisfaction ordinaire."
     ]
   },
   {
@@ -81,7 +133,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "recueillement",
+      "se recueillir"
+    ],
+    "synonymes": [
+      "concentré",
+      "absorbé"
+    ],
+    "antonymes": [
+      "distrait"
+    ],
+    "constructions": [
+      "demeurer recueilli",
+      "se recueillir en silence"
+    ],
+    "confusions": [
+      "Recueilli exprime la concentration intérieure ; réservé décrit plutôt une attitude sociale."
+    ]
   },
   {
     "id": "fougue-01",
@@ -103,6 +173,23 @@
     "entrees_associees": [
       "impetueux-01",
       "ardeur-01"
+    ],
+    "famille": [
+      "fougueux"
+    ],
+    "synonymes": [
+      "ardeur",
+      "impétuosité"
+    ],
+    "antonymes": [
+      "retenue"
+    ],
+    "constructions": [
+      "agir avec fougue",
+      "la fougue de la jeunesse"
+    ],
+    "confusions": [
+      "La fougue évoque un élan intense ; l'agressivité implique une attitude hostile."
     ]
   },
   {
@@ -125,6 +212,24 @@
     "entrees_associees": [
       "repulsion-01",
       "aversion-01"
+    ],
+    "famille": [
+      "dégoûter",
+      "dégoûté"
+    ],
+    "synonymes": [
+      "répulsion",
+      "écœurement"
+    ],
+    "antonymes": [
+      "attirance"
+    ],
+    "constructions": [
+      "éprouver du dégoût pour quelqu'un",
+      "inspirer le dégoût"
+    ],
+    "confusions": [
+      "Dégoût peut être une réaction physique ou un rejet moral."
     ]
   },
   {
@@ -143,7 +248,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "angoisser",
+      "angoissé"
+    ],
+    "synonymes": [
+      "anxiété intense",
+      "inquiétude profonde"
+    ],
+    "antonymes": [
+      "sérénité"
+    ],
+    "constructions": [
+      "éprouver de l'angoisse",
+      "être saisi d'angoisse"
+    ],
+    "confusions": [
+      "L'angoisse peut être diffuse et durable ; la panique est souvent soudaine et aiguë."
+    ]
   },
   {
     "id": "troubler-01",
@@ -161,7 +284,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "trouble",
+      "troublant"
+    ],
+    "synonymes": [
+      "perturber",
+      "bouleverser"
+    ],
+    "antonymes": [
+      "apaiser"
+    ],
+    "constructions": [
+      "troubler quelqu'un",
+      "être troublé par une rencontre"
+    ],
+    "confusions": [
+      "Troubler peut signifier perturber un sentiment, mais aussi rendre un liquide moins clair."
+    ]
   },
   {
     "id": "brutalite-01",
@@ -179,7 +320,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "brutal",
+      "brutaliser"
+    ],
+    "synonymes": [
+      "violence",
+      "rudesse"
+    ],
+    "antonymes": [
+      "douceur"
+    ],
+    "constructions": [
+      "agir avec brutalité",
+      "la brutalité d'un geste"
+    ],
+    "confusions": [
+      "La brutalité insiste sur la violence ou la rudesse ; la force n'est pas forcément brutale."
+    ]
   },
   {
     "id": "caprice-01",
@@ -197,7 +356,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "capricieux"
+    ],
+    "synonymes": [
+      "fantaisie",
+      "envie passagère"
+    ],
+    "antonymes": [
+      "constance"
+    ],
+    "constructions": [
+      "agir par caprice",
+      "céder à un caprice"
+    ],
+    "confusions": [
+      "Caprice désigne une envie changeante, qui n'est pas toujours motivée par un besoin réel."
+    ]
   },
   {
     "id": "jouir-de-01",
@@ -217,7 +393,22 @@
     ],
     "statut": "a-verifier",
     "constructions": [
-      "jouir de quelque chose"
+      "jouir de quelque chose",
+      "jouir d'un privilège"
+    ],
+    "famille": [
+      "jouissance",
+      "jouir"
+    ],
+    "synonymes": [
+      "profiter de",
+      "bénéficier de"
+    ],
+    "antonymes": [
+      "être privé de"
+    ],
+    "confusions": [
+      "Jouir de peut signifier bénéficier de, sans nécessairement avoir un sens sexuel."
     ]
   },
   {
@@ -240,6 +431,24 @@
     "entrees_associees": [
       "rapport-de-force-01",
       "autonomie-01"
+    ],
+    "famille": [
+      "possession",
+      "possessif"
+    ],
+    "synonymes": [
+      "tenir sous son pouvoir",
+      "s'approprier"
+    ],
+    "antonymes": [
+      "laisser libre"
+    ],
+    "constructions": [
+      "chercher à posséder quelqu'un",
+      "être possédé par une passion"
+    ],
+    "confusions": [
+      "Posséder une personne est une image de domination ; personne ne peut être légitimement la propriété d'autrui."
     ]
   },
   {
@@ -258,7 +467,26 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "plaisant",
+      "plaire"
+    ],
+    "synonymes": [
+      "satisfaction agréable",
+      "jouissance"
+    ],
+    "antonymes": [
+      "déplaisir",
+      "souffrance"
+    ],
+    "constructions": [
+      "éprouver du plaisir",
+      "prendre plaisir à faire quelque chose"
+    ],
+    "confusions": [
+      "Plaisir est une sensation agréable ; bonheur désigne un état plus global et souvent durable."
+    ]
   },
   {
     "id": "frustration-01",
@@ -282,7 +510,22 @@
       "desir-01"
     ],
     "constructions": [
-      "éprouver de la frustration"
+      "éprouver de la frustration",
+      "être frustré de quelque chose"
+    ],
+    "famille": [
+      "frustrer",
+      "frustré"
+    ],
+    "synonymes": [
+      "insatisfaction",
+      "privation ressentie"
+    ],
+    "antonymes": [
+      "satisfaction"
+    ],
+    "confusions": [
+      "La frustration suppose un désir contrarié, pas simplement une tristesse sans objet."
     ]
   },
   {
@@ -305,6 +548,23 @@
     "entrees_associees": [
       "instinct-01",
       "desir-01"
+    ],
+    "famille": [
+      "pulsionnel"
+    ],
+    "synonymes": [
+      "impulsion pressante",
+      "élan intérieur"
+    ],
+    "antonymes": [
+      "maîtrise volontaire"
+    ],
+    "constructions": [
+      "céder à une pulsion",
+      "résister à une pulsion"
+    ],
+    "confusions": [
+      "Une pulsion est une poussée intérieure ; un instinct renvoie à une tendance spontanée plus générale."
     ]
   },
   {
@@ -331,6 +591,20 @@
     "constructions": [
       "assouvir un désir",
       "assouvir sa soif de quelque chose"
+    ],
+    "famille": [
+      "assouvissement",
+      "inassouvi"
+    ],
+    "synonymes": [
+      "satisfaire pleinement",
+      "combler"
+    ],
+    "antonymes": [
+      "frustrer"
+    ],
+    "confusions": [
+      "Assouvir s'emploie notamment avec un désir ou un besoin intense, et non avec toute action ordinaire."
     ]
   },
   {
@@ -349,7 +623,26 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "satisfaire",
+      "satisfait",
+      "insatisfaction"
+    ],
+    "synonymes": [
+      "contentement"
+    ],
+    "antonymes": [
+      "frustration",
+      "insatisfaction"
+    ],
+    "constructions": [
+      "éprouver une satisfaction",
+      "tirer satisfaction de quelque chose"
+    ],
+    "confusions": [
+      "Satisfaction peut désigner le plaisir éprouvé ou le fait qu'une demande a été satisfaite."
+    ]
   },
   {
     "id": "ebat-01",
@@ -367,7 +660,19 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "s'ébattre"
+    ],
+    "synonymes": [
+      "jeux amoureux"
+    ],
+    "constructions": [
+      "des ébats amoureux"
+    ],
+    "confusions": [
+      "Ébats, au pluriel, peut renvoyer aux jeux physiques amoureux ; au singulier, ébat peut désigner un divertissement."
+    ]
   },
   {
     "id": "ambivalence-01",
@@ -390,6 +695,19 @@
       "dualite-01",
       "attirance-01",
       "angoisse-01"
+    ],
+    "famille": [
+      "ambivalent"
+    ],
+    "synonymes": [
+      "sentiments contradictoires"
+    ],
+    "constructions": [
+      "l'ambivalence d'un sentiment",
+      "une attitude ambivalente"
+    ],
+    "confusions": [
+      "Ambivalence implique des tendances opposées ; dualité suppose seulement deux aspects distincts."
     ]
   },
   {
@@ -415,6 +733,20 @@
     ],
     "constructions": [
       "éprouver de la répulsion pour quelque chose"
+    ],
+    "famille": [
+      "repousser",
+      "répulsif"
+    ],
+    "synonymes": [
+      "dégoût",
+      "rejet"
+    ],
+    "antonymes": [
+      "attirance"
+    ],
+    "confusions": [
+      "Répulsion est un rejet intense ; aversion désigne une antipathie profonde qui peut être plus durable."
     ]
   },
   {
@@ -435,7 +767,19 @@
     ],
     "statut": "a-verifier",
     "constructions": [
-      "éprouver une aversion pour quelque chose"
+      "éprouver une aversion pour quelque chose",
+      "avoir de l'aversion pour quelqu'un"
+    ],
+    "synonymes": [
+      "antipathie",
+      "répugnance"
+    ],
+    "antonymes": [
+      "sympathie",
+      "attirance"
+    ],
+    "confusions": [
+      "L'aversion est un rejet durable ; le dégoût peut être immédiat et sensoriel."
     ]
   },
   {
@@ -454,7 +798,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "s'emporter",
+      "emporté"
+    ],
+    "synonymes": [
+      "accès de colère",
+      "violence soudaine"
+    ],
+    "antonymes": [
+      "sang-froid"
+    ],
+    "constructions": [
+      "un emportement de colère",
+      "céder à l'emportement"
+    ],
+    "confusions": [
+      "L'emportement est une perte de maîtrise ; il n'implique pas nécessairement une violence physique."
+    ]
   },
   {
     "id": "destructeur-01",
@@ -472,7 +834,26 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "détruire",
+      "destruction"
+    ],
+    "synonymes": [
+      "ravageur",
+      "dévastateur"
+    ],
+    "antonymes": [
+      "constructif",
+      "protecteur"
+    ],
+    "constructions": [
+      "un effet destructeur",
+      "une passion destructrice"
+    ],
+    "confusions": [
+      "Destructeur qualifie ce qui provoque des dommages ; violent décrit davantage l'intensité ou la brutalité."
+    ]
   },
   {
     "id": "etouffer-01",
@@ -494,6 +875,24 @@
     "entrees_associees": [
       "carcan-01",
       "contrainte-01"
+    ],
+    "famille": [
+      "étouffement",
+      "étouffant"
+    ],
+    "synonymes": [
+      "opprimer",
+      "empêcher de s'exprimer"
+    ],
+    "antonymes": [
+      "libérer"
+    ],
+    "constructions": [
+      "étouffer une révolte",
+      "étouffer sous les contraintes"
+    ],
+    "confusions": [
+      "Étouffer peut signifier empêcher de respirer ou, au sens figuré, empêcher de s'exprimer ou d'agir."
     ]
   }
 ]
