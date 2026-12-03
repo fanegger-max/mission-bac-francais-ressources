@@ -1,0 +1,70 @@
+{
+  "edition": 1868,
+  "chapitres": [
+    2,
+    5,
+    7,
+    9
+  ],
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "malaise-01"
+      ],
+      "commit": "c575dadbe43b0330fcc76c1df71404ba2b71b241"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "fade-01",
+        "allure-01",
+        "assoupi-01",
+        "felin-01",
+        "animalisation-01",
+        "appetit-01",
+        "reprimer-01"
+      ],
+      "commit": "3677acab280b61d96703824985bf796e9c729787"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "degout-01",
+        "angoisse-01",
+        "troubler-01",
+        "posseder-01"
+      ],
+      "commit": "970f41f1398f96e8b6c8f61ebd47607842b54007"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-06.json",
+      "ids": [
+        "oisif-01",
+        "oisivete-01",
+        "paresseux-01",
+        "replie-sur-soi-01",
+        "surprotection-01",
+        "gate-01",
+        "confort-01",
+        "adultere-01"
+      ],
+      "commit": "b67f53ffd34720f6806920689420c71fffc68a27"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "assommer-01",
+        "etale-01",
+        "remuer-01",
+        "souplesse-01",
+        "portrait-moral-01",
+        "enumeration-01"
+      ],
+      "commit": "4e71f46a0cacb89d7f9c5770da686f5be39b025c"
+    }
+  ],
+  "total": 26,
+  "limites": "Exemples contextualisés, pas de validation exhaustive des fiches. Statuts inchangés. Portrait de Camille au chapitre 1 à compléter.",
+  "suite": "Portrait de Camille chapitre 1, puis passion et meurtre."
+}
