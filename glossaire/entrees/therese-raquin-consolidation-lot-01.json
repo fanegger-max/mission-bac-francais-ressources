@@ -4,7 +4,7 @@
     "mot": "instabilité",
     "nature": "nom féminin",
     "sens": "absence de stabilité",
-    "definition_simple": "Situation qui change souvent et ne dure pas dans un état donné.",
+    "definition_simple": "Caractère de ce qui change souvent ou risque de changer brusquement.",
     "exemple_courant": "L'instabilité du sol rend la construction difficile.",
     "exemple_litteraire": "Le cours souligne l'instabilité politique du XIXe siècle.",
     "categories": [
@@ -77,7 +77,7 @@
     "nature": "nom féminin",
     "sens": "examen de soi",
     "definition_simple": "Observation et analyse de ses propres pensées, sentiments et réactions.",
-    "exemple_courant": "Elle prend le temps de faire son introspection.",
+    "exemple_courant": "Avant de prendre une décision, elle examine ses propres motivations : elle fait un travail d'introspection.",
     "exemple_litteraire": "Le roman du Moi permet aux écrivains de pratiquer l'introspection.",
     "categories": [
       "general-abstrait"
@@ -207,7 +207,7 @@
     "sens": "perte parentale",
     "definition_simple": "Enfant qui a perdu l'un de ses parents ou les deux.",
     "exemple_courant": "Un enfant orphelin est accueilli par sa famille.",
-    "exemple_litteraire": "Thérèse, orpheline, est élevée par sa tante.",
+    "exemple_litteraire": "Thérèse, privée de ses parents dans son enfance, est élevée par sa tante.",
     "categories": [
       "relations-humaines"
     ],
@@ -273,6 +273,9 @@
     "statut": "a-verifier",
     "constructions": [
       "être dénué de quelque chose"
+    ],
+    "confusions": [
+      "Ces deux expressions sont généralement synonymes ; elles indiquent l'absence de quelque chose."
     ]
   },
   {
@@ -302,7 +305,7 @@
     "exemple_courant": "L'inquiétude le consume.",
     "exemple_litteraire": "Une passion amoureuse consume Thérèse et Laurent.",
     "categories": [
-      "verbes-analyse"
+      "general-abstrait"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
@@ -338,7 +341,7 @@
     "nature": "adjectif",
     "sens": "relatif au mariage",
     "definition_simple": "Qui concerne les relations entre époux.",
-    "exemple_courant": "Le couple partage la vie conjugale.",
+    "exemple_courant": "Le couple traverse une crise conjugale.",
     "exemple_litteraire": "La vie conjugale de Thérèse et Laurent est marquée par les remords.",
     "categories": [
       "relations-humaines"
@@ -391,7 +394,7 @@
     "mot": "adéquation",
     "nature": "nom féminin",
     "sens": "correspondance",
-    "definition_simple": "Correspondance entre deux éléments qui s'accordent ou sont adaptés l'un à l'autre.",
+    "definition_simple": "Bonne correspondance entre deux éléments, par exemple entre un moyen et un besoin.",
     "exemple_courant": "On vérifie l'adéquation du matériel aux besoins.",
     "exemple_litteraire": "Le milieu familial est peu en adéquation avec le tempérament de Thérèse.",
     "categories": [
