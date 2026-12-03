@@ -1,0 +1,89 @@
+{
+  "corpus": "Musset",
+  "results": [
+    {
+      "p": "entrees/musset-consolidation-lot-06.json",
+      "n": 31,
+      "index": 31,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 1,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/musset-consolidation-lot-04.json",
+      "n": 28,
+      "index": 28,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 13,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/musset-consolidation-lot-07.json",
+      "n": 16,
+      "index": 16,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 4,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/musset-consolidation-lot-03.json",
+      "n": 30,
+      "index": 30,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 16,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/musset-consolidation-lot-01.json",
+      "n": 30,
+      "index": 30,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 12,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/musset-consolidation-lot-05.json",
+      "n": 30,
+      "index": 30,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 6,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/musset-consolidation-lot-08.json",
+      "n": 16,
+      "index": 16,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 4,
+      "missingLinks": []
+    },
+    {
+      "p": "entrees/musset-consolidation-lot-02.json",
+      "n": 30,
+      "index": 30,
+      "missing": [],
+      "orphans": [],
+      "mismatch": [],
+      "links": 4,
+      "missingLinks": []
+    }
+  ],
+  "dups": [],
+  "total": 211,
+  "links": 60,
+  "limite": "Contrôle interne des pointeurs et métadonnées ; existence des cibles dans l'index, pas vérification des URL externes ni test navigateur."
+}
