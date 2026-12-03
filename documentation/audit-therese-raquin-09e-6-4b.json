@@ -1,0 +1,186 @@
+{
+  "source": "https://fr.wikisource.org/w/index.php?title=Thérèse_Raquin/Préface_de_la_deuxième_édition&oldid=7030675",
+  "date": "2026-12-03",
+  "preuves": [
+    {
+      "id": "incarner-01",
+      "ligne": 131,
+      "type": "interpretation",
+      "exemple": "Reformulation / analyse vérifiée : Thérèse incarne le tempérament nerveux dans la lecture du projet exposé par Zola."
+    },
+    {
+      "id": "fatalite-01",
+      "ligne": 128,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface de 1868, les fatalités de la chair désignent les contraintes corporelles auxquelles Zola soumet ses personnages."
+    },
+    {
+      "id": "temperament-01",
+      "ligne": 128,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Zola privilégie l'étude des tempéraments, entendus ici comme des dispositions corporelles."
+    },
+    {
+      "id": "caractere-01",
+      "ligne": 128,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface de 1868, Zola oppose les traits psychologiques aux dispositions physiques de ses personnages."
+    },
+    {
+      "id": "psychologie-01",
+      "ligne": 128,
+      "type": "interpretation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface, Zola annonce qu'il privilégie les dispositions corporelles plutôt que les traits psychologiques de ses personnages."
+    },
+    {
+      "id": "instinct-01",
+      "ligne": 129,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface de 1868, Zola étudie les impulsions spontanées qui gouvernent ses personnages."
+    },
+    {
+      "id": "sanguin-01",
+      "ligne": 131,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface de 1868, Zola oppose une nature sanguine à une nature nerveuse selon des classifications historiques."
+    },
+    {
+      "id": "nerveux-01",
+      "ligne": 131,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface, Zola oppose les tempéraments nerveux et sanguin selon des classifications historiques, qui ne constituent pas des catégories médicales actuelles."
+    },
+    {
+      "id": "physiologie-01",
+      "ligne": 131,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface, Zola présente son roman comme une étude du fonctionnement du corps ; il s'agit d'une ambition littéraire inspirée des sciences, non d'une preuve scientifique."
+    },
+    {
+      "id": "cerebral-01",
+      "ligne": 129,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Zola évoque les troubles cérébraux qui suivent une crise nerveuse."
+    },
+    {
+      "id": "detraquement-01",
+      "ligne": 129,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Zola étudie les détraquements du cerveau consécutifs à une crise nerveuse."
+    },
+    {
+      "id": "chair-01",
+      "ligne": 128,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface de 1868, la chair désigne le corps et ses exigences physiques."
+    },
+    {
+      "id": "brute-01",
+      "ligne": 128,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Zola présente ses personnages comme des brutes dominées par leurs dispositions corporelles."
+    },
+    {
+      "id": "sourd-01",
+      "ligne": 129,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface de 1868, le travail sourd des passions désigne leur action peu perceptible."
+    },
+    {
+      "id": "poussee-01",
+      "ligne": 129,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface de 1868, les poussées de l'instinct désignent les manifestations impérieuses des tendances instinctives."
+    },
+    {
+      "id": "remords-01",
+      "ligne": 130,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Dans la préface de 1868, Zola interprète les remords de ses héros comme un dérèglement organique plutôt que comme une souffrance morale. Cette interprétation se distingue du sens courant."
+    },
+    {
+      "id": "depourvu-de-01",
+      "ligne": 128,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Zola présente ses personnages comme dépourvus de liberté de décision."
+    },
+    {
+      "id": "entrainer-01",
+      "ligne": 128,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Selon Zola, les contraintes corporelles entraînent ses personnages à agir."
+    },
+    {
+      "id": "indissociable-01",
+      "ligne": 128,
+      "type": "interpretation",
+      "exemple": "Reformulation / analyse vérifiée : Dans le projet exposé par Zola, l'étude des passions est indissociable de celle du corps : il s'agit d'une synthèse interprétative."
+    },
+    {
+      "id": "nullement-01",
+      "ligne": 125,
+      "type": "reformulation",
+      "exemple": "Reformulation / analyse vérifiée : Zola affirme ne se plaindre nullement de l'accueil de son roman, mais reproche aux critiques de ne pas l'avoir compris."
+    }
+  ],
+  "changes": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-01.json",
+      "ids": [
+        "incarner-01"
+      ],
+      "commit": "f9f3f6958b30839f380b1bd2a014108204c1ba47"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "fatalite-01",
+        "temperament-01",
+        "caractere-01",
+        "psychologie-01",
+        "instinct-01"
+      ],
+      "commit": "63b96d7a889afca06db70290b1236756206c4a9d"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-03.json",
+      "ids": [
+        "sanguin-01",
+        "nerveux-01",
+        "physiologie-01",
+        "cerebral-01",
+        "detraquement-01",
+        "chair-01",
+        "brute-01",
+        "sourd-01",
+        "poussee-01"
+      ],
+      "commit": "e74b118fdb077db5aa25c57eb6732a8426048e12"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "remords-01"
+      ],
+      "commit": "e9a97d6cce856042718ba22b106f3dd7ce4e004a"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-07.json",
+      "ids": [
+        "depourvu-de-01",
+        "entrainer-01"
+      ],
+      "commit": "3a4fd47c31276fbd1828f5e2f34798fb5ab72ac6"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "indissociable-01",
+        "nullement-01"
+      ],
+      "commit": "cda516a23d5a4471d5960a4f2ed832d56bc5f213"
+    }
+  ],
+  "valides_lot": 20,
+  "limites": "Contrôle direct de la préface, pas du chapitre 22 ni des autres sources. Les lignes sont celles de l'extraction web. Index inchangé. Les neuf statuts antérieurs ne sont pas recertifiés par ce lot."
+}
