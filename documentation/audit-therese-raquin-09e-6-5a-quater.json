@@ -1,0 +1,33 @@
+{
+  "changes": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-02.json",
+      "ids": [
+        "omniscient-01"
+      ],
+      "commit": "e2a1c9394b658556282cb0ebf01e6e085e3c328a"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "deuil-01"
+      ],
+      "commit": "29018b58cecbd92b672bcfc482fb2107952b82d6"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-08.json",
+      "ids": [
+        "anatomie-01",
+        "destin-01",
+        "portee-01",
+        "complexite-01",
+        "interaction-01",
+        "irreversible-01",
+        "reducteur-01"
+      ],
+      "commit": "9a884477de118f0bf8b02be8bde24a6e9a58db5b"
+    }
+  ],
+  "source_verifiee": "https://wp.unil.ch/narratologie/2025/03/perspective/",
+  "validation": "Omniscient : référence narratologique consultée. Huit autres : validation lexicale éditoriale sur connaissances générales, exemples explicitement non cités; aucune consultation indépendante de dictionnaire ni du roman dans ce lot. Les statuts antérieurs ne sont pas recertifiés. Index inchangé."
+}
