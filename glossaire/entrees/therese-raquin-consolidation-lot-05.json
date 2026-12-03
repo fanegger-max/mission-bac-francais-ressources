@@ -22,11 +22,15 @@
       "repentir-01"
     ],
     "confusions": [
-      "Le regret ne suppose pas nécessairement une faute morale ; le remords implique que l'on se reproche une faute."
+      "Le regret ne suppose pas nécessairement une faute morale ; le remords implique que l'on se reproche une faute.",
+      "Un regret peut porter sur un choix malheureux ; le remords suppose que l'on se reproche une faute."
     ],
     "constructions": [
       "éprouver des remords",
       "être rongé par le remords"
+    ],
+    "synonymes": [
+      "tourment de conscience"
     ]
   },
   {
@@ -48,6 +52,23 @@
     "statut": "a-verifier",
     "entrees_associees": [
       "remords-01"
+    ],
+    "famille": [
+      "regretter",
+      "regrettable"
+    ],
+    "synonymes": [
+      "peine liée au passé"
+    ],
+    "antonymes": [
+      "satisfaction"
+    ],
+    "constructions": [
+      "éprouver du regret",
+      "regretter une décision"
+    ],
+    "confusions": [
+      "Le regret ne suppose pas nécessairement une faute morale, contrairement au remords."
     ]
   },
   {
@@ -72,9 +93,23 @@
       "repentir-01"
     ],
     "constructions": [
-      "éprouver un sentiment de culpabilité"
+      "éprouver un sentiment de culpabilité",
+      "être rongé par la culpabilité"
     ],
-    "definition_approfondie": "Le mot désigne aussi le fait d'être responsable d'une faute ou d'une infraction. Être coupable et se sentir coupable sont deux choses distinctes."
+    "definition_approfondie": "Le mot désigne aussi le fait d'être responsable d'une faute ou d'une infraction. Être coupable et se sentir coupable sont deux choses distinctes.",
+    "famille": [
+      "coupable",
+      "culpabiliser"
+    ],
+    "synonymes": [
+      "sentiment de faute"
+    ],
+    "antonymes": [
+      "innocence"
+    ],
+    "confusions": [
+      "La culpabilité peut désigner la responsabilité d'une faute ou le sentiment d'être fautif, même sans culpabilité établie."
+    ]
   },
   {
     "id": "repentir-01",
@@ -98,7 +133,19 @@
       "culpabilite-01"
     ],
     "confusions": [
-      "Le remords est une souffrance morale ; le repentir implique aussi le désir de changer de conduite."
+      "Le remords est une souffrance morale ; le repentir implique aussi le désir de changer de conduite.",
+      "Le repentir suppose la reconnaissance d'une faute et une volonté de changer ; le remords n'implique pas toujours cette volonté."
+    ],
+    "famille": [
+      "se repentir",
+      "repentant"
+    ],
+    "synonymes": [
+      "regret moral avec volonté de changer"
+    ],
+    "constructions": [
+      "éprouver du repentir",
+      "se repentir de ses actes"
     ]
   },
   {
@@ -117,7 +164,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "tourment",
+      "tourmenté"
+    ],
+    "synonymes": [
+      "faire souffrir",
+      "obséder"
+    ],
+    "antonymes": [
+      "apaiser"
+    ],
+    "constructions": [
+      "être tourmenté par le remords",
+      "tourmenter quelqu'un"
+    ],
+    "confusions": [
+      "Tourmenter exprime une souffrance répétée ou intense ; inquiéter peut être plus modéré."
+    ]
   },
   {
     "id": "ronger-01",
@@ -135,7 +200,21 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "consumer intérieurement",
+      "tourmenter"
+    ],
+    "antonymes": [
+      "apaiser"
+    ],
+    "constructions": [
+      "être rongé par le remords",
+      "la culpabilité le ronge"
+    ],
+    "confusions": [
+      "Au sens figuré, ronger évoque une souffrance progressive ; au sens propre, un animal ronge un objet."
+    ]
   },
   {
     "id": "terreur-01",
@@ -158,6 +237,24 @@
       "angoisse-01",
       "panique-01",
       "epouvante-01"
+    ],
+    "famille": [
+      "terrifier",
+      "terrifiant"
+    ],
+    "synonymes": [
+      "épouvante",
+      "peur extrême"
+    ],
+    "antonymes": [
+      "sérénité"
+    ],
+    "constructions": [
+      "être saisi de terreur",
+      "inspirer la terreur"
+    ],
+    "confusions": [
+      "Terreur est une peur extrême ; panique ajoute souvent une perte de contrôle soudaine."
     ]
   },
   {
@@ -176,7 +273,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "paniquer"
+    ],
+    "synonymes": [
+      "affolement",
+      "peur soudaine"
+    ],
+    "antonymes": [
+      "calme",
+      "sang-froid"
+    ],
+    "constructions": [
+      "céder à la panique",
+      "être pris de panique"
+    ],
+    "confusions": [
+      "La panique est souvent soudaine et incontrôlable ; l'angoisse peut être diffuse."
+    ]
   },
   {
     "id": "etreindre-01",
@@ -194,7 +309,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "étreinte"
+    ],
+    "synonymes": [
+      "serrer",
+      "saisir fortement"
+    ],
+    "antonymes": [
+      "relâcher"
+    ],
+    "constructions": [
+      "étreindre quelqu'un",
+      "être étreint par la peur"
+    ],
+    "confusions": [
+      "Étreindre peut exprimer un geste physique ou, au sens figuré, un sentiment qui saisit fortement."
+    ]
   },
   {
     "id": "hallucination-01",
@@ -218,7 +350,16 @@
       "illusion-01"
     ],
     "confusions": [
-      "Une illusion correspond à une interprétation erronée d'un stimulus réel ; une hallucination ne repose pas sur un stimulus extérieur correspondant."
+      "Une illusion correspond à une interprétation erronée d'un stimulus réel ; une hallucination ne repose pas sur un stimulus extérieur correspondant.",
+      "Une illusion déforme la perception d'un objet réel ; une hallucination correspond à une perception sans stimulus extérieur correspondant."
+    ],
+    "famille": [
+      "halluciner",
+      "hallucinatoire"
+    ],
+    "constructions": [
+      "avoir une hallucination",
+      "être victime d'hallucinations"
     ]
   },
   {
@@ -241,6 +382,20 @@
     "entrees_associees": [
       "fantomatique-01",
       "apparition-01"
+    ],
+    "famille": [
+      "spectral"
+    ],
+    "synonymes": [
+      "fantôme",
+      "apparition"
+    ],
+    "constructions": [
+      "le spectre d'un mort",
+      "être hanté par un spectre"
+    ],
+    "confusions": [
+      "Spectre peut désigner une apparition de mort ou, figurément, la menace persistante d'un événement."
     ]
   },
   {
@@ -259,7 +414,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "fantôme"
+    ],
+    "synonymes": [
+      "spectral",
+      "irréel"
+    ],
+    "antonymes": [
+      "tangible"
+    ],
+    "constructions": [
+      "une silhouette fantomatique",
+      "une présence fantomatique"
+    ],
+    "confusions": [
+      "Fantomatique décrit une apparence évoquant un fantôme, sans prouver une présence surnaturelle."
+    ]
   },
   {
     "id": "apparition-01",
@@ -277,7 +449,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "apparaître"
+    ],
+    "synonymes": [
+      "manifestation",
+      "vision"
+    ],
+    "antonymes": [
+      "disparition"
+    ],
+    "constructions": [
+      "une apparition inquiétante",
+      "avoir une apparition"
+    ],
+    "confusions": [
+      "Une apparition peut relever d'une perception, d'une illusion ou d'un événement surnaturel selon l'interprétation."
+    ]
   },
   {
     "id": "hanter-01",
@@ -299,6 +488,24 @@
     "entrees_associees": [
       "obsession-01",
       "spectre-01"
+    ],
+    "famille": [
+      "hantise",
+      "hanté"
+    ],
+    "synonymes": [
+      "obséder",
+      "poursuivre"
+    ],
+    "antonymes": [
+      "laisser en paix"
+    ],
+    "constructions": [
+      "être hanté par un souvenir",
+      "hanter l'esprit de quelqu'un"
+    ],
+    "confusions": [
+      "Hanter peut désigner une présence fantomatique ou une pensée qui revient sans cesse."
     ]
   },
   {
@@ -322,6 +529,17 @@
       "surnaturel-01",
       "hallucination-01",
       "spectre-01"
+    ],
+    "famille": [
+      "fantastique",
+      "fantastiquement"
+    ],
+    "constructions": [
+      "une tonalité fantastique",
+      "une hésitation fantastique"
+    ],
+    "confusions": [
+      "Le fantastique repose souvent sur l'hésitation entre explication rationnelle et surnaturelle ; un récit étrange n'est pas nécessairement fantastique."
     ]
   },
   {
@@ -340,7 +558,23 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "naturel"
+    ],
+    "synonymes": [
+      "qui dépasse les lois de la nature"
+    ],
+    "antonymes": [
+      "naturel",
+      "explicable"
+    ],
+    "constructions": [
+      "un phénomène surnaturel"
+    ],
+    "confusions": [
+      "Surnaturel désigne ce qui dépasserait les lois de la nature ; étrange ne prouve pas qu'un fait soit surnaturel."
+    ]
   },
   {
     "id": "atroce-01",
@@ -358,7 +592,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "atrocité"
+    ],
+    "synonymes": [
+      "horrible",
+      "cruel"
+    ],
+    "antonymes": [
+      "supportable"
+    ],
+    "constructions": [
+      "une douleur atroce",
+      "un crime atroce"
+    ],
+    "confusions": [
+      "Atroce exprime une intensité extrême et souvent une horreur morale ; désagréable est bien moins fort."
+    ]
   },
   {
     "id": "ricanement-01",
@@ -376,7 +627,24 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "ricaner"
+    ],
+    "synonymes": [
+      "rire moqueur",
+      "rire méprisant"
+    ],
+    "antonymes": [
+      "rire bienveillant"
+    ],
+    "constructions": [
+      "un ricanement cruel",
+      "laisser échapper un ricanement"
+    ],
+    "confusions": [
+      "Le ricanement est un rire moqueur, contrairement au sourire qui peut être neutre ou bienveillant."
+    ]
   },
   {
     "id": "morgue-01",
@@ -394,7 +662,14 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "constructions": [
+      "être conduit à la morgue",
+      "reconnaître un corps à la morgue"
+    ],
+    "confusions": [
+      "Morgue peut aussi signifier arrogance dans un autre emploi ; ici il désigne un lieu lié aux corps des défunts."
+    ]
   },
   {
     "id": "depouille-01",
@@ -412,7 +687,21 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "dépouiller"
+    ],
+    "synonymes": [
+      "corps sans vie",
+      "cadavre"
+    ],
+    "constructions": [
+      "la dépouille d'un défunt",
+      "identifier une dépouille"
+    ],
+    "confusions": [
+      "Dépouille peut désigner le corps d'un mort ou ce dont un être a été dépouillé."
+    ]
   },
   {
     "id": "deuil-01",
@@ -430,7 +719,20 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "endeuillé"
+    ],
+    "synonymes": [
+      "peine après une mort"
+    ],
+    "constructions": [
+      "porter le deuil",
+      "faire son deuil"
+    ],
+    "confusions": [
+      "Deuil désigne à la fois une période, des pratiques sociales et le vécu d'une perte."
+    ]
   },
   {
     "id": "degradation-01",
@@ -452,6 +754,24 @@
     "entrees_associees": [
       "desequilibre-01",
       "repulsion-01"
+    ],
+    "famille": [
+      "dégrader",
+      "dégradé"
+    ],
+    "synonymes": [
+      "détérioration",
+      "altération"
+    ],
+    "antonymes": [
+      "amélioration"
+    ],
+    "constructions": [
+      "la dégradation d'un état",
+      "une dégradation progressive"
+    ],
+    "confusions": [
+      "Dégradation signale une perte de qualité ; transformation n'implique pas toujours une détérioration."
     ]
   },
   {
@@ -470,7 +790,25 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "supporter",
+      "supportable"
+    ],
+    "synonymes": [
+      "intolérable",
+      "invivable"
+    ],
+    "antonymes": [
+      "supportable"
+    ],
+    "constructions": [
+      "une situation insupportable",
+      "devenir insupportable"
+    ],
+    "confusions": [
+      "Insupportable qualifie ce qu'on ne peut endurer ; impossible qualifie ce qui ne peut se réaliser."
+    ]
   },
   {
     "id": "tension-dramatique-01",
@@ -492,6 +830,20 @@
     "entrees_associees": [
       "intrigue-01",
       "denouement-01"
+    ],
+    "famille": [
+      "dramatique",
+      "tension"
+    ],
+    "synonymes": [
+      "attente inquiète"
+    ],
+    "constructions": [
+      "faire monter la tension dramatique",
+      "entretenir la tension dramatique"
+    ],
+    "confusions": [
+      "La tension dramatique existe aussi dans un récit romanesque ; elle n'est pas réservée au théâtre."
     ]
   },
   {
@@ -514,6 +866,21 @@
     "entrees_associees": [
       "denouement-01",
       "tragedie-01"
+    ],
+    "famille": [
+      "nouer",
+      "dénouer",
+      "dénouement"
+    ],
+    "synonymes": [
+      "enchevêtrement des conflits"
+    ],
+    "constructions": [
+      "le nœud de l'intrigue",
+      "nouer une intrigue"
+    ],
+    "confusions": [
+      "Le nœud correspond à l'organisation des difficultés ; le dénouement à leur résolution ou à la fin de l'intrigue."
     ]
   },
   {
@@ -532,7 +899,21 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "meurtre",
+      "meurtrière"
+    ],
+    "synonymes": [
+      "auteur d'un meurtre"
+    ],
+    "constructions": [
+      "le meurtrier de quelqu'un",
+      "un acte meurtrier"
+    ],
+    "confusions": [
+      "Meurtrier peut être un nom (l'auteur d'un meurtre) ou un adjectif (qui cause la mort)."
+    ]
   },
   {
     "id": "victime-01",
@@ -550,6 +931,22 @@
     "ressources": [
       "https://missionbacfrancais.fr/therese-raquin/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "victimiser"
+    ],
+    "synonymes": [
+      "personne qui subit un dommage"
+    ],
+    "antonymes": [
+      "agresseur"
+    ],
+    "constructions": [
+      "être victime d'un crime",
+      "faire une victime"
+    ],
+    "confusions": [
+      "Une victime est la personne qui subit un préjudice ; le mot ne désigne pas nécessairement une personne morte."
+    ]
   }
 ]
