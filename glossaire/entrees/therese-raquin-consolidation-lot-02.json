@@ -1,0 +1,502 @@
+[
+  {
+    "id": "realisme-01",
+    "mot": "réalisme",
+    "nature": "nom masculin",
+    "sens": "mouvement littéraire",
+    "definition_simple": "Mouvement littéraire du XIXe siècle qui cherche à représenter la société et la vie quotidienne sans les idéaliser.",
+    "exemple_courant": "Un récit réaliste décrit précisément les conditions de vie de ses personnages.",
+    "exemple_litteraire": "Le cours présente Balzac comme un précurseur du réalisme.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "naturalisme-01",
+    "mot": "naturalisme",
+    "nature": "nom masculin",
+    "sens": "mouvement littéraire",
+    "definition_simple": "Mouvement littéraire de la seconde moitié du XIXe siècle qui prolonge le réalisme en s'inspirant des méthodes scientifiques pour étudier les êtres humains et leur milieu.",
+    "exemple_courant": "Un roman naturaliste étudie les effets du milieu sur ses personnages.",
+    "exemple_litteraire": "Zola met en relation les tempéraments et les milieux dans Thérèse Raquin.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "realisme-01",
+      "experimentation-01",
+      "milieu-social-01"
+    ]
+  },
+  {
+    "id": "naturaliste-01",
+    "mot": "naturaliste",
+    "nature": "adjectif",
+    "sens": "appartenance au naturalisme littéraire",
+    "definition_simple": "Qui relève du mouvement littéraire naturaliste.",
+    "exemple_courant": "Une description naturaliste peut insister sur les conditions matérielles de vie.",
+    "exemple_litteraire": "La démarche naturaliste de Zola s'inspire de Claude Bernard.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "naturaliste-02",
+    "mot": "naturaliste",
+    "nature": "nom masculin ou féminin",
+    "sens": "étude de la nature",
+    "definition_simple": "Personne qui étudie les êtres vivants et la nature.",
+    "exemple_courant": "Un naturaliste observe les animaux dans leur milieu.",
+    "exemple_litteraire": "Le cours emploie ce terme à propos de Claude Bernard, médecin et physiologiste.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "experimentation-01",
+    "mot": "expérimentation",
+    "nature": "nom féminin",
+    "sens": "mise à l'essai",
+    "definition_simple": "Action de mettre une idée ou une hypothèse à l'épreuve par une expérience organisée.",
+    "exemple_courant": "L'expérimentation permet de tester une hypothèse.",
+    "exemple_litteraire": "Zola conçoit la fiction comme un lieu d'expérimentation romanesque.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "hypothese-01",
+      "observation-01",
+      "soumettre-a-l-epreuve-01"
+    ]
+  },
+  {
+    "id": "experimental-01",
+    "mot": "expérimental",
+    "nature": "adjectif",
+    "sens": "fondé sur l'expérience",
+    "definition_simple": "Qui repose sur des expériences destinées à examiner une hypothèse.",
+    "exemple_courant": "Un protocole expérimental précise les conditions d'une expérience.",
+    "exemple_litteraire": "Le Roman expérimental expose la conception romanesque de Zola.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "se-documenter-01",
+    "mot": "se documenter",
+    "nature": "verbe pronominal",
+    "sens": "recherche d'informations",
+    "definition_simple": "Chercher des informations précises dans des sources pour mieux connaître un sujet.",
+    "exemple_courant": "Elle se documente avant de rédiger son exposé.",
+    "exemple_litteraire": "Le romancier naturaliste se documente avant d'écrire.",
+    "categories": [
+      "methodologie"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "constructions": [
+      "se documenter sur un sujet"
+    ]
+  },
+  {
+    "id": "heredite-01",
+    "mot": "hérédité",
+    "nature": "nom féminin",
+    "sens": "transmission biologique",
+    "definition_simple": "Transmission de caractéristiques biologiques entre générations. Chez Zola, cette notion s'inscrit dans les théories du XIXe siècle.",
+    "exemple_courant": "L'hérédité contribue à certaines ressemblances familiales.",
+    "exemple_litteraire": "Le cours distingue l'hérédité, les milieux et les tempéraments.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "genetique-01"
+    ]
+  },
+  {
+    "id": "genetique-01",
+    "mot": "génétique",
+    "nature": "nom féminin",
+    "sens": "science de l'hérédité",
+    "definition_simple": "Science qui étudie les gènes, leur transmission et leurs effets.",
+    "exemple_courant": "La génétique étudie notamment la transmission de certaines caractéristiques.",
+    "exemple_litteraire": "Les conceptions de Zola précèdent la génétique moderne.",
+    "categories": [
+      "histoire-culture"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "milieu-social-01",
+    "mot": "milieu social",
+    "nature": "locution nominale",
+    "sens": "environnement social",
+    "definition_simple": "Ensemble des conditions de vie et des relations sociales dans lesquelles une personne évolue.",
+    "exemple_courant": "Le milieu social peut influencer les possibilités d'études.",
+    "exemple_litteraire": "Zola étudie l'influence du milieu social sur les personnages.",
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "influence-01",
+    "mot": "influence",
+    "nature": "nom féminin",
+    "sens": "action sur autrui ou sur une situation",
+    "definition_simple": "Action exercée sur une personne ou une réalité, qui peut modifier son évolution.",
+    "exemple_courant": "Le groupe exerce une influence sur ses membres.",
+    "exemple_litteraire": "Le cours étudie l'influence des tempéraments et des milieux.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "determiner-01",
+    "mot": "déterminer",
+    "nature": "verbe",
+    "sens": "action causale",
+    "definition_simple": "Être à l'origine d'un résultat ou contribuer à le fixer.",
+    "exemple_courant": "Plusieurs facteurs déterminent le résultat.",
+    "exemple_litteraire": "Zola cherche à comprendre ce qui détermine les actes de ses personnages.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "determinisme-01",
+    "mot": "déterminisme",
+    "nature": "nom masculin",
+    "sens": "explication par des causes",
+    "definition_simple": "Conception selon laquelle les phénomènes ou les actes résultent de causes qui les déterminent.",
+    "exemple_courant": "Le déterminisme interroge la place de la liberté individuelle.",
+    "exemple_litteraire": "La préface présente les personnages comme soumis à des causes corporelles ; le déterminisme est un terme utile pour analyser ce projet.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "libre-arbitre-01",
+      "fatalite-01",
+      "determiner-01"
+    ]
+  },
+  {
+    "id": "libre-arbitre-01",
+    "mot": "libre arbitre",
+    "nature": "locution nominale",
+    "sens": "liberté de choix",
+    "definition_simple": "Capacité supposée de choisir librement ses actes.",
+    "exemple_courant": "La question du libre arbitre oppose liberté et nécessité.",
+    "exemple_litteraire": "Dans la préface, Zola présente ses personnages comme dépourvus de libre arbitre.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "constructions": [
+      "être dépourvu de libre arbitre"
+    ]
+  },
+  {
+    "id": "fatalite-01",
+    "mot": "fatalité",
+    "nature": "nom féminin",
+    "sens": "nécessité inévitable",
+    "definition_simple": "Force ou enchaînement de circonstances auquel on semble ne pas pouvoir échapper.",
+    "exemple_courant": "Le héros croit ne pouvoir échapper à la fatalité.",
+    "exemple_litteraire": "La préface évoque les fatalités de la chair.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "temperament-01",
+    "mot": "tempérament",
+    "nature": "nom masculin",
+    "sens": "dispositions corporelles et comportementales",
+    "definition_simple": "Ensemble de dispositions qui influencent les réactions d'une personne. Zola insiste sur leurs causes corporelles selon les conceptions de son époque.",
+    "exemple_courant": "Deux personnes peuvent avoir des tempéraments différents.",
+    "exemple_litteraire": "Zola annonce vouloir étudier des tempéraments plutôt que des caractères.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "caractere-01",
+      "instinct-01"
+    ]
+  },
+  {
+    "id": "caractere-01",
+    "mot": "caractère",
+    "nature": "nom masculin",
+    "sens": "traits psychologiques",
+    "definition_simple": "Ensemble des traits relativement durables qui distinguent la manière de penser et d'agir d'une personne.",
+    "exemple_courant": "Elle a un caractère réservé.",
+    "exemple_litteraire": "Zola oppose l'étude des caractères à celle des tempéraments dans sa préface.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "psychologie-01",
+    "mot": "psychologie",
+    "nature": "nom féminin",
+    "sens": "étude de la vie mentale",
+    "definition_simple": "Étude des pensées, des émotions et des comportements humains ; aussi ensemble des traits mentaux d'une personne.",
+    "exemple_courant": "La psychologie étudie les émotions.",
+    "exemple_litteraire": "Le cours oppose l'explication psychologique à l'étude des tempéraments privilégiée par Zola.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "comportement-01",
+    "mot": "comportement",
+    "nature": "nom masculin",
+    "sens": "manière d'agir",
+    "definition_simple": "Manière dont une personne ou un être vivant agit et réagit.",
+    "exemple_courant": "Son comportement change selon la situation.",
+    "exemple_litteraire": "Zola observe les comportements de ses personnages.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "instinct-01",
+    "mot": "instinct",
+    "nature": "nom masculin",
+    "sens": "tendance spontanée",
+    "definition_simple": "Tendance à agir spontanément, sans apprentissage conscient ni réflexion préalable. Dans le roman, Zola insiste sur les impulsions corporelles.",
+    "exemple_courant": "Un animal peut agir par instinct.",
+    "exemple_litteraire": "La préface évoque les poussées de l'instinct.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "desequilibre-01",
+    "mot": "déséquilibre",
+    "nature": "nom masculin",
+    "sens": "rupture d'équilibre",
+    "definition_simple": "Situation dans laquelle un équilibre est rompu.",
+    "exemple_courant": "Un déséquilibre entre les dépenses et les recettes crée des difficultés.",
+    "exemple_litteraire": "Le cours évoque les déséquilibres de la machine humaine selon Zola.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "cycle-romanesque-01",
+    "mot": "cycle romanesque",
+    "nature": "locution nominale",
+    "sens": "ensemble de romans liés",
+    "definition_simple": "Ensemble de romans reliés par des personnages, un univers ou un projet commun.",
+    "exemple_courant": "Un cycle romanesque peut suivre plusieurs générations.",
+    "exemple_litteraire": "Les Rougon-Macquart constituent un cycle romanesque.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "romanesque-01",
+    "mot": "romanesque",
+    "nature": "adjectif",
+    "sens": "relatif au roman",
+    "definition_simple": "Qui concerne le roman, sa construction ou son écriture.",
+    "exemple_courant": "L'auteur renouvelle la construction romanesque.",
+    "exemple_litteraire": "Le cours évoque la théorie romanesque de Zola.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "effet-de-reel-01",
+    "mot": "effet de réel",
+    "nature": "locution nominale",
+    "sens": "impression de réalité",
+    "definition_simple": "Détail du récit qui contribue à donner au lecteur l'impression d'un monde réel.",
+    "exemple_courant": "Une adresse précise peut produire un effet de réel.",
+    "exemple_litteraire": "Le cours associe les lieux et dates réels aux effets de réel.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "realisme-01",
+      "illusion-01"
+    ]
+  },
+  {
+    "id": "omniscient-01",
+    "mot": "omniscient",
+    "nature": "adjectif",
+    "sens": "connaissance étendue du narrateur",
+    "definition_simple": "Se dit d'un narrateur qui peut connaître les pensées des personnages et des événements au-delà de ce que chacun perçoit.",
+    "exemple_courant": "Un narrateur omniscient peut révéler les pensées de deux personnages.",
+    "exemple_litteraire": "Le cours relie le point de vue omniscient à la représentation globale de la société.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "lexique-specialise-01",
+    "mot": "lexique spécialisé",
+    "nature": "locution nominale",
+    "sens": "vocabulaire d'un domaine",
+    "definition_simple": "Ensemble de mots propres à une activité ou à un domaine de connaissances.",
+    "exemple_courant": "Le lexique médical comprend des termes techniques.",
+    "exemple_litteraire": "Le cours présente le lexique spécialisé comme un moyen de rendre les descriptions précises.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  }
+]
