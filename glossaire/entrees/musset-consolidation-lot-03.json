@@ -13,7 +13,9 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "séduire"
+      "séduire",
+      "séducteur",
+      "séduisant"
     ],
     "constructions": [
       "jeu de séduction"
@@ -21,7 +23,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "manipulation-01"
+    ],
+    "confusions": [
+      "Séduire consiste à susciter l'attirance ; manipuler consiste à orienter autrui dans son propre intérêt."
+    ]
   },
   {
     "id": "badinage-01",
@@ -37,7 +45,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "badiner"
+      "badiner",
+      "badin"
     ],
     "constructions": [
       "badinage amoureux"
@@ -45,7 +54,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "badiner-01"
+    ],
+    "confusions": [
+      "Badiner est le verbe ; badinage désigne la manière de parler ou d'agir avec légèreté."
+    ]
   },
   {
     "id": "fidelite-01",
@@ -62,7 +77,9 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "fidèle"
+      "fidèle",
+      "fidèlement",
+      "infidélité"
     ],
     "constructions": [
       "fidélité à"
@@ -70,7 +87,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "antonymes": [
+      "infidélité"
+    ],
+    "entrees_associees": [
+      "infidelite-01"
+    ],
+    "confusions": [
+      "Dans une relation, la fidélité respecte un engagement ; l'infidélité le rompt."
+    ]
   },
   {
     "id": "infidelite-01",
@@ -86,7 +112,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "infidèle"
+      "infidèle",
+      "fidélité"
     ],
     "constructions": [
       "crainte de l'infidélité"
@@ -94,7 +121,18 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "antonymes": [
+      "fidélité"
+    ],
+    "entrees_associees": [
+      "inconstance-01",
+      "fidelite-01"
+    ],
+    "confusions": [
+      "L'inconstance est l'instabilité des sentiments ; l'infidélité rompt un engagement.",
+      "Dans une relation, la fidélité respecte un engagement ; l'infidélité le rompt."
+    ]
   },
   {
     "id": "jalousie-01",
@@ -110,7 +148,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "jaloux"
+      "jaloux",
+      "jalousement"
     ],
     "constructions": [
       "par jalousie"
@@ -135,7 +174,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "venger"
+      "venger",
+      "vengeur"
     ],
     "constructions": [
       "par vengeance"
@@ -159,7 +199,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "manipuler"
+      "manipuler",
+      "manipulateur"
     ],
     "constructions": [
       "stratégie de manipulation"
@@ -167,7 +208,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "seduction-01",
+      "stratageme-01"
+    ],
+    "confusions": [
+      "Séduire consiste à susciter l'attirance ; manipuler consiste à orienter autrui dans son propre intérêt.",
+      "Un stratagème est un moyen imaginé pour atteindre un but ; la manipulation concerne l'influence exercée sur autrui."
+    ]
   },
   {
     "id": "stratageme-01",
@@ -189,7 +238,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "manipulation-01",
+      "dessein-01"
+    ],
+    "confusions": [
+      "Un stratagème est un moyen imaginé pour atteindre un but ; la manipulation concerne l'influence exercée sur autrui.",
+      "Le dessein est le projet ; le stratagème est un moyen de le réaliser."
+    ]
   },
   {
     "id": "duper-01",
@@ -214,7 +271,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "tromper",
+      "berner"
+    ]
   },
   {
     "id": "vulnerabilite-01",
@@ -256,7 +317,9 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "dépendre"
+      "dépendre",
+      "dépendant",
+      "indépendance"
     ],
     "constructions": [
       "dépendance à l'égard de"
@@ -264,7 +327,16 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "antonymes": [
+      "indépendance"
+    ],
+    "entrees_associees": [
+      "emancipation-01"
+    ],
+    "confusions": [
+      "La dépendance limite l'autonomie ; l'émancipation est un processus d'affranchissement."
+    ]
   },
   {
     "id": "substitut-01",
@@ -288,7 +360,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "remplaçant"
+    ]
   },
   {
     "id": "inclination-01",
@@ -310,7 +385,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "incliner"
+    ]
   },
   {
     "id": "aveu-01",
@@ -335,7 +413,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "devoilement-01"
+    ],
+    "confusions": [
+      "Un aveu est une reconnaissance exprimée par une personne ; un dévoilement peut se produire sans aveu."
+    ]
   },
   {
     "id": "revirement-01",
@@ -403,7 +487,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "orgueil-01"
+    ],
+    "confusions": [
+      "L'orgueil insiste sur l'estime excessive de soi ; la vanité sur le désir d'être admiré."
+    ]
   },
   {
     "id": "deni-01",
@@ -425,7 +515,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "famille": [
+      "dénier"
+    ]
   },
   {
     "id": "impuissance-01",
@@ -442,7 +535,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "impuissant"
+      "impuissant",
+      "puissance"
     ],
     "constructions": [
       "sentiment d'impuissance"
@@ -450,7 +544,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "antonymes": [
+      "puissance"
+    ]
   },
   {
     "id": "desespoir-01",
@@ -466,7 +563,8 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "famille": [
-      "désespérer"
+      "désespérer",
+      "désespéré"
     ],
     "constructions": [
       "sombrer dans le désespoir"
@@ -474,7 +572,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "antonymes": [
+      "espoir"
+    ]
   },
   {
     "id": "aigreur-01",
@@ -499,7 +600,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "amertume-01"
+    ],
+    "confusions": [
+      "L'amertume désigne un sentiment pénible ; l'aigreur peut se manifester par une attitude hostile."
+    ]
   },
   {
     "id": "pitie-01",
@@ -521,7 +628,13 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "compassion-01"
+    ],
+    "confusions": [
+      "Les deux mots expriment une sensibilité au malheur d'autrui ; la pitié peut parfois suggérer une distance ou une supériorité."
+    ]
   },
   {
     "id": "feindre-01",
@@ -546,7 +659,17 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "simuler",
+      "faire semblant"
+    ],
+    "entrees_associees": [
+      "dissimuler-01"
+    ],
+    "confusions": [
+      "Feindre consiste à faire semblant ; dissimuler consiste à cacher."
+    ]
   },
   {
     "id": "faire-la-cour-01",
@@ -635,7 +758,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "synonymes": [
+      "définitivement"
+    ]
   },
   {
     "id": "entreprenant-01",
@@ -706,6 +832,15 @@
     "ressources": [
       "https://missionbacfrancais.fr/on-ne-badine-pas-avec-lamour-cours-et-explications/"
     ],
-    "statut": "a-verifier"
+    "statut": "a-verifier",
+    "antonymes": [
+      "dissimulation"
+    ],
+    "entrees_associees": [
+      "aveu-01"
+    ],
+    "confusions": [
+      "Un aveu est une reconnaissance exprimée par une personne ; un dévoilement peut se produire sans aveu."
+    ]
   }
 ]
