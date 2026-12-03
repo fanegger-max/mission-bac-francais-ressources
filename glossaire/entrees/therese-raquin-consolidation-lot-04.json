@@ -1,0 +1,499 @@
+[
+  {
+    "id": "passion-01",
+    "mot": "passion",
+    "nature": "nom féminin",
+    "sens": "sentiment intense",
+    "definition_simple": "Sentiment ou désir très intense qui peut occuper une place dominante dans la vie d'une personne.",
+    "exemple_courant": "Sa passion pour la musique occupe ses journées.",
+    "exemple_litteraire": "La passion amoureuse de Thérèse et Laurent bouleverse leur existence.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "passionnel-01",
+      "desir-01",
+      "ardeur-01"
+    ]
+  },
+  {
+    "id": "desir-01",
+    "mot": "désir",
+    "nature": "nom masculin",
+    "sens": "aspiration à une satisfaction",
+    "definition_simple": "Envie de posséder, de faire ou d'éprouver quelque chose.",
+    "exemple_courant": "Elle éprouve le désir de voyager.",
+    "exemple_litteraire": "Le désir de Laurent de vivre avec Thérèse contribue au projet criminel.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "extase-01",
+    "mot": "extase",
+    "nature": "nom féminin",
+    "sens": "ravissement intense",
+    "definition_simple": "État de bonheur ou d'admiration si intense qu'il absorbe presque toute l'attention.",
+    "exemple_courant": "Il contemple le paysage avec extase.",
+    "exemple_litteraire": "Le cours évoque l'extase recueillie de Thérèse.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "plaisir-01",
+      "exalter-01"
+    ],
+    "constructions": [
+      "être en extase"
+    ]
+  },
+  {
+    "id": "recueilli-01",
+    "mot": "recueilli",
+    "nature": "adjectif",
+    "sens": "concentration intérieure",
+    "definition_simple": "Absorbé dans une pensée ou un sentiment, dans une attitude calme et attentive.",
+    "exemple_courant": "Le public écoute dans un silence recueilli.",
+    "exemple_litteraire": "L'expression extase recueillie associe ravissement et concentration intérieure.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "fougue-01",
+    "mot": "fougue",
+    "nature": "nom féminin",
+    "sens": "élan passionné",
+    "definition_simple": "Élan intense et énergique qui pousse à agir ou à s'exprimer.",
+    "exemple_courant": "Elle défend son projet avec fougue.",
+    "exemple_litteraire": "Le cours évoque la fougue impétueuse des amants.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "impetueux-01",
+      "ardeur-01"
+    ]
+  },
+  {
+    "id": "degout-01",
+    "mot": "dégoût",
+    "nature": "nom féminin",
+    "sens": "répulsion",
+    "definition_simple": "Sentiment de rejet intense envers quelque chose ou quelqu'un.",
+    "exemple_courant": "Cette injustice lui inspire du dégoût.",
+    "exemple_litteraire": "Thérèse évoque son passé et son mariage avec dégoût.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "repulsion-01",
+      "aversion-01"
+    ]
+  },
+  {
+    "id": "angoisse-01",
+    "mot": "angoisse",
+    "nature": "nom féminin",
+    "sens": "inquiétude intense",
+    "definition_simple": "Sentiment de peur ou d'inquiétude profonde, parfois sans danger clairement identifié.",
+    "exemple_courant": "L'attente des résultats provoque une angoisse.",
+    "exemple_litteraire": "La rencontre de Laurent suscite chez Thérèse une angoisse nerveuse.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "troubler-01",
+    "mot": "troubler",
+    "nature": "verbe",
+    "sens": "perturbation émotionnelle",
+    "definition_simple": "Perturber le calme ou l'équilibre émotionnel de quelqu'un.",
+    "exemple_courant": "Cette nouvelle la trouble.",
+    "exemple_litteraire": "La nature sanguine de Laurent trouble Thérèse.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "brutalite-01",
+    "mot": "brutalité",
+    "nature": "nom féminin",
+    "sens": "violence sans douceur",
+    "definition_simple": "Caractère d'un geste ou d'une parole marqué par la violence ou le manque de douceur.",
+    "exemple_courant": "La brutalité de sa réponse surprend ses amis.",
+    "exemple_litteraire": "Le cours insiste sur la brutalité de l'expression des désirs.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "caprice-01",
+    "mot": "caprice",
+    "nature": "nom masculin",
+    "sens": "envie soudaine",
+    "definition_simple": "Envie souvent passagère, imposée sans raison suffisante ou sans tenir compte des autres.",
+    "exemple_courant": "Il change de projet par caprice.",
+    "exemple_litteraire": "Le cours attribue à un caprice de Camille le déménagement à Paris.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "jouir-de-01",
+    "mot": "jouir de",
+    "nature": "locution verbale",
+    "sens": "profiter d'un bien ou d'un plaisir",
+    "definition_simple": "Profiter de quelque chose et en éprouver de la satisfaction.",
+    "exemple_courant": "Elle jouit d'une grande liberté.",
+    "exemple_litteraire": "Laurent cherche à jouir des bonnes choses sans se fatiguer.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "constructions": [
+      "jouir de quelque chose"
+    ]
+  },
+  {
+    "id": "posseder-01",
+    "mot": "posséder",
+    "nature": "verbe",
+    "sens": "appropriation d'autrui, sens figuré",
+    "definition_simple": "Chercher à disposer d'une personne comme si elle nous appartenait.",
+    "exemple_courant": "Dans une relation, vouloir posséder l'autre revient à nier son autonomie.",
+    "exemple_litteraire": "Laurent veut posséder Thérèse pour lui tout seul.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "rapport-de-force-01",
+      "autonomie-01"
+    ]
+  },
+  {
+    "id": "plaisir-01",
+    "mot": "plaisir",
+    "nature": "nom masculin",
+    "sens": "satisfaction agréable",
+    "definition_simple": "Sensation ou sentiment agréable éprouvé lorsqu'un besoin ou un désir est satisfait.",
+    "exemple_courant": "Elle éprouve du plaisir à lire.",
+    "exemple_litteraire": "Laurent recherche les plaisirs physiques.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "frustration-01",
+    "mot": "frustration",
+    "nature": "nom féminin",
+    "sens": "désir empêché",
+    "definition_simple": "Sentiment d'insatisfaction lorsqu'un besoin, un désir ou une attente ne peut être satisfait.",
+    "exemple_courant": "L'annulation du voyage provoque sa frustration.",
+    "exemple_litteraire": "La frustration permet d'analyser les désirs longtemps empêchés de Thérèse.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "contrainte-01",
+      "desir-01"
+    ],
+    "constructions": [
+      "éprouver de la frustration"
+    ]
+  },
+  {
+    "id": "pulsion-01",
+    "mot": "pulsion",
+    "nature": "nom féminin",
+    "sens": "impulsion intérieure",
+    "definition_simple": "Force intérieure qui pousse à agir ou à satisfaire un besoin ou un désir.",
+    "exemple_courant": "Il résiste à une pulsion de colère.",
+    "exemple_litteraire": "La notion de pulsion peut éclairer la représentation des instincts chez Zola, sans assimiler sa démarche à la psychanalyse.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "instinct-01",
+      "desir-01"
+    ]
+  },
+  {
+    "id": "assouvir-01",
+    "mot": "assouvir",
+    "nature": "verbe",
+    "sens": "satisfaction d'un désir intense",
+    "definition_simple": "Satisfaire pleinement un désir ou un besoin intense.",
+    "exemple_courant": "Elle cherche à assouvir sa soif de découvertes.",
+    "exemple_litteraire": "On peut analyser la recherche de Laurent comme une volonté d'assouvir ses désirs.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "appetit-01",
+      "satisfaction-01"
+    ],
+    "constructions": [
+      "assouvir un désir",
+      "assouvir sa soif de quelque chose"
+    ]
+  },
+  {
+    "id": "satisfaction-01",
+    "mot": "satisfaction",
+    "nature": "nom féminin",
+    "sens": "contentement",
+    "definition_simple": "Sentiment éprouvé lorsqu'un besoin ou une attente est comblé.",
+    "exemple_courant": "Elle éprouve de la satisfaction après son travail.",
+    "exemple_litteraire": "Laurent recherche la satisfaction de ses besoins corporels.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "ebat-01",
+    "mot": "ébat",
+    "nature": "nom masculin",
+    "sens": "manifestation physique amoureuse, au pluriel",
+    "definition_simple": "Au pluriel, jeux ou rapprochements physiques entre amants.",
+    "exemple_courant": "Un récit peut évoquer les ébats amoureux sans les décrire.",
+    "exemple_litteraire": "Le cours évoque les premiers ébats amoureux de Thérèse et Laurent.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "complementaire",
+    "objectif_lexical": "comprehension",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "ambivalence-01",
+    "mot": "ambivalence",
+    "nature": "nom féminin",
+    "sens": "coexistence de sentiments opposés",
+    "definition_simple": "Présence simultanée de sentiments ou d'attitudes contradictoires envers une même réalité.",
+    "exemple_courant": "Elle ressent une ambivalence devant son départ, entre joie et inquiétude.",
+    "exemple_litteraire": "L'attirance et l'angoisse de Thérèse lors de sa rencontre avec Laurent permettent d'étudier l'ambivalence de ses réactions.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "dualite-01",
+      "attirance-01",
+      "angoisse-01"
+    ]
+  },
+  {
+    "id": "repulsion-01",
+    "mot": "répulsion",
+    "nature": "nom féminin",
+    "sens": "rejet intense",
+    "definition_simple": "Sentiment qui pousse à s'éloigner de quelqu'un ou de quelque chose.",
+    "exemple_courant": "Il éprouve une répulsion pour la cruauté.",
+    "exemple_litteraire": "La répulsion succède progressivement à l'attirance dans la relation des amants.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "attirance-01",
+      "degout-01"
+    ],
+    "constructions": [
+      "éprouver de la répulsion pour quelque chose"
+    ]
+  },
+  {
+    "id": "aversion-01",
+    "mot": "aversion",
+    "nature": "nom féminin",
+    "sens": "antipathie profonde",
+    "definition_simple": "Sentiment durable de rejet ou de forte antipathie.",
+    "exemple_courant": "Elle éprouve une aversion pour le mensonge.",
+    "exemple_litteraire": "L'aversion des époux l'un pour l'autre peut caractériser leur relation après le crime.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "constructions": [
+      "éprouver une aversion pour quelque chose"
+    ]
+  },
+  {
+    "id": "emportement-01",
+    "mot": "emportement",
+    "nature": "nom masculin",
+    "sens": "perte de maîtrise émotionnelle",
+    "definition_simple": "Réaction vive dans laquelle une personne se laisse dominer par une émotion, souvent la colère.",
+    "exemple_courant": "Il regrette son emportement.",
+    "exemple_litteraire": "Les violences conjugales peuvent être analysées à travers les emportements des personnages.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "destructeur-01",
+    "mot": "destructeur",
+    "nature": "adjectif",
+    "sens": "effet de destruction",
+    "definition_simple": "Qui détruit ou cause des dommages importants.",
+    "exemple_courant": "Une rivalité destructrice divise le groupe.",
+    "exemple_litteraire": "Le cours présente le roman comme celui d'une passion destructrice.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier"
+  },
+  {
+    "id": "etouffer-01",
+    "mot": "étouffer",
+    "nature": "verbe",
+    "sens": "privation de liberté, sens figuré",
+    "definition_simple": "Se sentir privé d'espace, de liberté ou de possibilité de s'exprimer.",
+    "exemple_courant": "Elle étouffe dans un cadre trop contraignant.",
+    "exemple_litteraire": "Le cours résume l'existence initiale de Thérèse en indiquant qu'elle étouffe.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "ressources": [
+      "https://missionbacfrancais.fr/therese-raquin/"
+    ],
+    "statut": "a-verifier",
+    "entrees_associees": [
+      "carcan-01",
+      "contrainte-01"
+    ]
+  }
+]
