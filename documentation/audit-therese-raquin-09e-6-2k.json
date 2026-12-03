@@ -1,0 +1,91 @@
+{
+  "total": 193,
+  "citations_controlees": [
+    {
+      "id": "libre-arbitre-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/Pr%C3%A9face_de_la_deuxi%C3%A8me_%C3%A9dition",
+      "ligne": 128,
+      "exemple": "Citation vérifiée (préface de la deuxième édition, 1868) : Zola présente ses personnages comme « dépourvus de libre arbitre ».",
+      "controle": "citation retrouvée mot pour mot"
+    },
+    {
+      "id": "felin-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/2",
+      "ligne": 138,
+      "exemple": "Citation vérifiée (chapitre II) : les « souplesses félines » de Thérèse évoquent son agilité animale.",
+      "controle": "citation retrouvée mot pour mot"
+    },
+    {
+      "id": "recueilli-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/21",
+      "ligne": 124,
+      "exemple": "Citation vérifiée (chapitre 21) : « L’air était recueilli et apaisé » Le calme de la chambre contraste avec la peur des époux.",
+      "controle": "citation retrouvée mot pour mot"
+    },
+    {
+      "id": "angoisse-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/17",
+      "ligne": 127,
+      "exemple": "Citation vérifiée (chapitre 17) : « une lenteur qui redoubla les angoisses de Laurent » La difficulté à allumer une allumette accentue sa peur.",
+      "controle": "citation retrouvée mot pour mot"
+    },
+    {
+      "id": "atroce-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/13",
+      "ligne": 124,
+      "exemple": "Citation vérifiée (chapitre 13) : « le miroir verdâtre donnait à sa face une grimace atroce » Laurent examine sa blessure.",
+      "controle": "citation retrouvée mot pour mot"
+    },
+    {
+      "id": "insupportable-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/31",
+      "ligne": 171,
+      "exemple": "Citation vérifiée (chapitre 31) : « tu me rends l’existence insupportable. » Laurent s’adresse à Thérèse pendant une dispute.",
+      "controle": "citation retrouvée mot pour mot"
+    },
+    {
+      "id": "souverainement-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/Pr%C3%A9face_de_la_deuxi%C3%A8me_%C3%A9dition",
+      "ligne": 128,
+      "exemple": "Citation vérifiée (préface de la deuxième édition, 1868) : « souverainement dominés » signifie entièrement soumis à leurs dispositions physiques.",
+      "controle": "citation retrouvée mot pour mot"
+    },
+    {
+      "id": "assommer-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/5",
+      "ligne": 136,
+      "exemple": "Citation vérifiée (chapitre V) : le poing de Laurent aurait pu « assommer un bœuf ».",
+      "controle": "citation retrouvée mot pour mot"
+    },
+    {
+      "id": "sembler-01",
+      "source": "https://fr.wikisource.org/wiki/Th%C3%A9r%C3%A8se_Raquin/17",
+      "ligne": 144,
+      "exemple": "Citation vérifiée (chapitre XVII) : « il lui sembla que sa couche était étrangement secouée » traduit une perception incertaine de Laurent.",
+      "controle": "citation retrouvée mot pour mot"
+    }
+  ],
+  "modifications": [
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-04.json",
+      "ids": [
+        "recueilli-01",
+        "angoisse-01"
+      ],
+      "commit": "b5c57ab26e16bbafbf8a9c5b8648e8ffa1468f5f"
+    },
+    {
+      "path": "glossaire/entrees/therese-raquin-consolidation-lot-05.json",
+      "ids": [
+        "atroce-01",
+        "insupportable-01"
+      ],
+      "commit": "ee2f072ba1170f84b865044f2dfa7ab170815e4b"
+    }
+  ],
+  "reformulations_a_recontroler": 127,
+  "exemples_cours_a_recontroler": 41,
+  "complements_a_recontroler": 16,
+  "statuts": "a-verifier",
+  "limites": "Les neuf citations ont été retrouvées dans Wikisource édition 1868 lors de ce contrôle. Les 184 autres exemples ne sont pas certifiés par ce lot. Les marqueurs antérieurs ne suffisent pas à établir une preuve documentaire. Index et moteur inchangés."
+}
