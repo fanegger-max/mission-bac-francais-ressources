@@ -1,0 +1,40 @@
+{
+  "lot": "09E.6.6B",
+  "base": "80beced11425443d7f5567363583b6385ab38a18",
+  "head": "5824aab88dc824de711b682576a08b5fdb5a4fb5",
+  "index": {
+    "avant": 687,
+    "apres": 880,
+    "ajouts": 193,
+    "suppressions": 0,
+    "modifications_anciennes": 0,
+    "identifiants_dupliques": 0,
+    "collisions_mots_normalises": 0,
+    "corpus": {
+      "rimbaud": 236,
+      "musset": 211,
+      "fontenelle": 240,
+      "zola": 193
+    }
+  },
+  "fichiers_anciens": {
+    "total": 25,
+    "modifies": 0
+  },
+  "recherche": {
+    "code_identique": true,
+    "methode": "Reproduction JavaScript de rechercher et normaliser, comparaison des identifiants anciens et de leur ordre relatif; pas import direct.",
+    "requetes": 2192,
+    "echecs": 0,
+    "premiers_resultats_modifies": 34,
+    "comparaisons_categories": 28496,
+    "echecs_categories": 0
+  },
+  "limites": [
+    "Pas de filtre auteur/oeuvre dans recherche.mjs; interface non testee.",
+    "Absence de collision de libelles ne prouve pas absence de synonymes redondants.",
+    "Contenus anciens inchanges par SHA; exactitude documentaire non revalidee.",
+    "Coups de pouce et moteur de revision non executes en navigateur."
+  ],
+  "statut": "non_regression_donnees_et_recherche_reproduite_validee_interface_a_tester"
+}
