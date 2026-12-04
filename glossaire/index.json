@@ -2807,6 +2807,22 @@
       "fichier": "entrees/fontenelle-consolidation-lot-01.json"
     },
     {
+      "id": "declore-01",
+      "mot": "déclore",
+      "cles": [
+        "declore",
+        "declose",
+        "declos"
+      ],
+      "categories": [
+        "vocabulaire-ancien"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
+    },
+    {
       "id": "dedain-01",
       "mot": "dédain",
       "cles": [
@@ -2905,6 +2921,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-07.json"
+    },
+    {
+      "id": "demeure-01",
+      "mot": "demeure",
+      "cles": [
+        "demeure"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
     },
     {
       "id": "demultiplication-01",
@@ -6683,6 +6713,21 @@
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
     },
     {
+      "id": "lactescent-01",
+      "mot": "lactescent",
+      "cles": [
+        "lactescent",
+        "lactescente"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
+    },
+    {
       "id": "langage-soutenu-01",
       "mot": "langage soutenu",
       "cles": [
@@ -6695,6 +6740,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "langueur-01",
+      "mot": "langueur",
+      "cles": [
+        "langueur"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
     },
     {
       "id": "languissant-01",
@@ -6825,6 +6884,21 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
+      "id": "lierre-01",
+      "mot": "lierre",
+      "cles": [
+        "lierre",
+        "lierres"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
+    },
+    {
       "id": "linearite-01",
       "mot": "linéarité",
       "cles": [
@@ -6879,6 +6953,23 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-04.json"
+    },
+    {
+      "id": "luire-01",
+      "mot": "luire",
+      "cles": [
+        "luire",
+        "luit",
+        "luisent",
+        "luisait"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
     },
     {
       "id": "lunette-d-approche-01",
@@ -9025,6 +9116,21 @@
       "fichier": "entrees/musset-consolidation-lot-07.json"
     },
     {
+      "id": "pourpre-01",
+      "mot": "pourpre",
+      "cles": [
+        "pourpre",
+        "pourpree"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
+    },
+    {
       "id": "poussee-01",
       "mot": "poussée",
       "cles": [
@@ -10382,6 +10488,20 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
+      "id": "rosee-01",
+      "mot": "rosée",
+      "cles": [
+        "rosee"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
+    },
+    {
       "id": "rotation-01",
       "mot": "rotation",
       "cles": [
@@ -10691,6 +10811,21 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
+    },
+    {
+      "id": "schako-01",
+      "mot": "schako",
+      "cles": [
+        "schako",
+        "shako"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
     },
     {
       "id": "sclerose-01",
@@ -12282,6 +12417,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-07.json"
     },
     {
+      "id": "vespree-01",
+      "mot": "vesprée",
+      "cles": [
+        "vespree"
+      ],
+      "categories": [
+        "vocabulaire-ancien"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
+    },
+    {
       "id": "victime-01",
       "mot": "victime",
       "cles": [
@@ -12294,6 +12443,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
+      "id": "vigueur-01",
+      "mot": "vigueur",
+      "cles": [
+        "vigueur"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/entrainements-litteraires-lot-01.json"
     },
     {
       "id": "viser-01",
