@@ -87,6 +87,34 @@
       "fichier": "entrees/musset-consolidation-lot-04.json"
     },
     {
+      "id": "adequation-01",
+      "mot": "adéquation",
+      "cles": [
+        "adequation"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
+      "id": "adultere-01",
+      "mot": "adultère",
+      "cles": [
+        "adultere"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
       "id": "advenir-01",
       "mot": "advenir",
       "cles": [
@@ -128,6 +156,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-07.json"
+    },
+    {
+      "id": "affrontement-01",
+      "mot": "affrontement",
+      "cles": [
+        "affrontement"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
     },
     {
       "id": "agissement-01",
@@ -271,6 +313,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-04.json"
     },
     {
+      "id": "allure-01",
+      "mot": "allure",
+      "cles": [
+        "allure"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "ambiguite-01",
       "mot": "ambiguïté",
       "cles": [
@@ -284,6 +340,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-04.json"
+    },
+    {
+      "id": "ambition-01",
+      "mot": "ambition",
+      "cles": [
+        "ambition"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
+      "id": "ambivalence-01",
+      "mot": "ambivalence",
+      "cles": [
+        "ambivalence"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
     },
     {
       "id": "amertume-01",
@@ -384,6 +468,48 @@
       "fichier": "entrees/rimbaud-consolidation-lot-04.json"
     },
     {
+      "id": "anatomie-01",
+      "mot": "anatomie",
+      "cles": [
+        "anatomie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
+      "id": "angoisse-01",
+      "mot": "angoisse",
+      "cles": [
+        "angoisse"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
+      "id": "animalisation-01",
+      "mot": "animalisation",
+      "cles": [
+        "animalisation"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "anticiper-01",
       "mot": "anticiper",
       "cles": [
@@ -455,6 +581,20 @@
       "fichier": "entrees/musset-consolidation-lot-01.json"
     },
     {
+      "id": "apercevoir-01",
+      "mot": "apercevoir",
+      "cles": [
+        "apercevoir"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
       "id": "apostrophe-01",
       "mot": "apostrophe",
       "cles": [
@@ -469,6 +609,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
     },
     {
+      "id": "apparition-01",
+      "mot": "apparition",
+      "cles": [
+        "apparition"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "appeler-de-ses-voeux-01",
       "mot": "appeler de ses vœux",
       "cles": [
@@ -481,6 +635,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "appetit-01",
+      "mot": "appétit",
+      "cles": [
+        "appetit"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
     },
     {
       "id": "apprehender-01",
@@ -609,6 +777,20 @@
       "fichier": "entrees/musset-consolidation-lot-05.json"
     },
     {
+      "id": "ascension-sociale-01",
+      "mot": "ascension sociale",
+      "cles": [
+        "ascension sociale"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
       "id": "aspiration-01",
       "mot": "aspiration",
       "cles": [
@@ -649,6 +831,62 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "assommer-01",
+      "mot": "assommer",
+      "cles": [
+        "assommer"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
+      "id": "assoupi-01",
+      "mot": "assoupi",
+      "cles": [
+        "assoupi"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
+      "id": "assouvir-01",
+      "mot": "assouvir",
+      "cles": [
+        "assouvir"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
+      "id": "assujettir-01",
+      "mot": "assujettir",
+      "cles": [
+        "assujettir"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "astre-01",
@@ -705,6 +943,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
+    },
+    {
+      "id": "atroce-01",
+      "mot": "atroce",
+      "cles": [
+        "atroce"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "atrocite-01",
@@ -863,6 +1115,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
     },
     {
+      "id": "aversion-01",
+      "mot": "aversion",
+      "cles": [
+        "aversion"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
       "id": "aveu-01",
       "mot": "aveu",
       "cles": [
@@ -876,6 +1142,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-03.json"
+    },
+    {
+      "id": "aveugle-a-01",
+      "mot": "aveugle à",
+      "cles": [
+        "aveugle a"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "axe-01",
@@ -1107,6 +1387,34 @@
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
     },
     {
+      "id": "brutalite-01",
+      "mot": "brutalité",
+      "cles": [
+        "brutalite"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
+      "id": "brute-01",
+      "mot": "brute",
+      "cles": [
+        "brute"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "cadre-spatio-temporel-01",
       "mot": "cadre spatio-temporel",
       "cles": [
@@ -1134,6 +1442,34 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "caprice-01",
+      "mot": "caprice",
+      "cles": [
+        "caprice"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
+      "id": "caractere-01",
+      "mot": "caractère",
+      "cles": [
+        "caractere"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "carcan-01",
@@ -1235,6 +1571,36 @@
       "fichier": "entrees/musset-consolidation-lot-06.json"
     },
     {
+      "id": "centre-sur-soi-01",
+      "mot": "centré sur soi",
+      "cles": [
+        "centre sur soi",
+        "centre sur lui meme",
+        "centree sur elle meme"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
+      "id": "cerebral-01",
+      "mot": "cérébral",
+      "cles": [
+        "cerebral"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "certitude-01",
       "mot": "certitude",
       "cles": [
@@ -1261,6 +1627,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "chair-01",
+      "mot": "chair",
+      "cles": [
+        "chair"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
     },
     {
       "id": "champ-lexical-01",
@@ -1363,6 +1743,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-01.json"
     },
     {
+      "id": "chetif-01",
+      "mot": "chétif",
+      "cles": [
+        "chetif"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "chimere-01",
       "mot": "chimère",
       "cles": [
@@ -1390,6 +1784,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-05.json"
+    },
+    {
+      "id": "classe-sociale-01",
+      "mot": "classe sociale",
+      "cles": [
+        "classe sociale"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "clerical-01",
@@ -1564,6 +1972,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
     },
     {
+      "id": "complexite-01",
+      "mot": "complexité",
+      "cles": [
+        "complexite"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
       "id": "complicite-01",
       "mot": "complicité",
       "cles": [
@@ -1605,6 +2027,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-02.json"
+    },
+    {
+      "id": "comportement-01",
+      "mot": "comportement",
+      "cles": [
+        "comportement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "comprendre-01",
@@ -1734,6 +2170,34 @@
       "fichier": "entrees/rimbaud-consolidation-lot-01.json"
     },
     {
+      "id": "confort-01",
+      "mot": "confort",
+      "cles": [
+        "confort"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
+      "id": "confronter-01",
+      "mot": "confronter",
+      "cles": [
+        "confronter"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
       "id": "confusement-01",
       "mot": "confusément",
       "cles": [
@@ -1776,6 +2240,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-04.json"
     },
     {
+      "id": "conjugal-01",
+      "mot": "conjugal",
+      "cles": [
+        "conjugal"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "connivence-01",
       "mot": "connivence",
       "cles": [
@@ -1816,6 +2294,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-09-complements.json"
+    },
+    {
+      "id": "consumer-01",
+      "mot": "consumer",
+      "cles": [
+        "consumer"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
     },
     {
       "id": "contemplation-01",
@@ -1989,6 +2481,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
+      "id": "corporel-01",
+      "mot": "corporel",
+      "cles": [
+        "corporel"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "correspondance-01",
       "mot": "correspondance",
       "cles": [
@@ -2016,6 +2522,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
+    },
+    {
+      "id": "couche-01",
+      "mot": "couche",
+      "cles": [
+        "couche"
+      ],
+      "categories": [
+        "vocabulaire-ancien"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
     },
     {
       "id": "coulisses-01",
@@ -2116,6 +2636,48 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-02.json"
+    },
+    {
+      "id": "culminant-01",
+      "mot": "culminant",
+      "cles": [
+        "culminant"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
+      "id": "culpabilite-01",
+      "mot": "culpabilité",
+      "cles": [
+        "culpabilite"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
+      "id": "cycle-romanesque-01",
+      "mot": "cycle romanesque",
+      "cles": [
+        "cycle romanesque"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "dada-01",
@@ -2289,6 +2851,34 @@
       "fichier": "entrees/fontenelle-consolidation-lot-04.json"
     },
     {
+      "id": "degout-01",
+      "mot": "dégoût",
+      "cles": [
+        "degout"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
+      "id": "degradation-01",
+      "mot": "dégradation",
+      "cles": [
+        "degradation"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "delibere-01",
       "mot": "délibéré",
       "cles": [
@@ -2402,6 +2992,20 @@
       "fichier": "entrees/musset-consolidation-lot-01.json"
     },
     {
+      "id": "denue-de-01",
+      "mot": "dénué de",
+      "cles": [
+        "denue de"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "dependance-01",
       "mot": "dépendance",
       "cles": [
@@ -2445,6 +3049,34 @@
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
     },
     {
+      "id": "depouille-01",
+      "mot": "dépouille",
+      "cles": [
+        "depouille"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
+      "id": "depourvu-de-01",
+      "mot": "dépourvu de",
+      "cles": [
+        "depourvu de"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
       "id": "depreciatif-01",
       "mot": "dépréciatif",
       "cles": [
@@ -2472,6 +3104,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-01.json"
+    },
+    {
+      "id": "desequilibre-01",
+      "mot": "déséquilibre",
+      "cles": [
+        "desequilibre"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "desespoir-01",
@@ -2517,6 +3163,20 @@
       "fichier": "entrees/musset-consolidation-lot-01.json"
     },
     {
+      "id": "desir-01",
+      "mot": "désir",
+      "cles": [
+        "desir"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
       "id": "dessein-01",
       "mot": "dessein",
       "cles": [
@@ -2545,6 +3205,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-04.json"
     },
     {
+      "id": "destin-01",
+      "mot": "destin",
+      "cles": [
+        "destin"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
       "id": "destinataire-01",
       "mot": "destinataire",
       "cles": [
@@ -2557,6 +3231,48 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-04.json"
+    },
+    {
+      "id": "destructeur-01",
+      "mot": "destructeur",
+      "cles": [
+        "destructeur"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
+      "id": "determiner-01",
+      "mot": "déterminer",
+      "cles": [
+        "determiner"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
+      "id": "determinisme-01",
+      "mot": "déterminisme",
+      "cles": [
+        "determinisme"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "detournement-01",
@@ -2573,6 +3289,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-01.json"
     },
     {
+      "id": "detraquement-01",
+      "mot": "détraquement",
+      "cles": [
+        "detraquement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "detresse-01",
       "mot": "détresse",
       "cles": [
@@ -2585,6 +3315,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "deuil-01",
+      "mot": "deuil",
+      "cles": [
+        "deuil"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "devalorisant-01",
@@ -2859,6 +3603,34 @@
       "fichier": "entrees/musset-consolidation-lot-06.json"
     },
     {
+      "id": "domination-01",
+      "mot": "domination",
+      "cles": [
+        "domination"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
+      "id": "dominical-01",
+      "mot": "dominical",
+      "cles": [
+        "dominical"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "donnee-01",
       "mot": "donnée",
       "cles": [
@@ -2916,6 +3688,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
     },
     {
+      "id": "ebat-01",
+      "mot": "ébat",
+      "cles": [
+        "ebat"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
       "id": "ecarlate-01",
       "mot": "écarlate",
       "cles": [
@@ -2956,6 +3742,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
+    },
+    {
+      "id": "eclater-01",
+      "mot": "éclater",
+      "cles": [
+        "eclater"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
     },
     {
       "id": "eclipse-01",
@@ -3029,6 +3829,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
     },
     {
+      "id": "effet-de-reel-01",
+      "mot": "effet de réel",
+      "cles": [
+        "effet de reel"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
       "id": "efficacite-01",
       "mot": "efficacité",
       "cles": [
@@ -3055,6 +3869,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "egocentrique-01",
+      "mot": "égocentrique",
+      "cles": [
+        "egocentrique"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "egrener-01",
@@ -3099,6 +3927,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-01.json"
     },
     {
+      "id": "emergence-01",
+      "mot": "émergence",
+      "cles": [
+        "emergence"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "emouvoir-01",
       "mot": "émouvoir",
       "cles": [
@@ -3111,6 +3953,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-05.json"
+    },
+    {
+      "id": "emportement-01",
+      "mot": "emportement",
+      "cles": [
+        "emportement"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
+      "id": "emprise-01",
+      "mot": "emprise",
+      "cles": [
+        "emprise"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "emulation-01",
@@ -3154,6 +4024,48 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "enclin-01",
+      "mot": "enclin",
+      "cles": [
+        "enclin"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
+      "id": "enfermement-01",
+      "mot": "enfermement",
+      "cles": [
+        "enfermement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
+      "id": "engrenage-01",
+      "mot": "engrenage",
+      "cles": [
+        "engrenage"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
     },
     {
       "id": "enjambement-01",
@@ -3227,6 +4139,20 @@
       "fichier": "entrees/musset-consolidation-lot-08.json"
     },
     {
+      "id": "entrainer-01",
+      "mot": "entraîner",
+      "cles": [
+        "entrainer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
       "id": "entreprenant-01",
       "mot": "entreprenant",
       "cles": [
@@ -3239,6 +4165,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-03.json"
+    },
+    {
+      "id": "enumeration-01",
+      "mot": "énumération",
+      "cles": [
+        "enumeration"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
     },
     {
       "id": "envisager-01",
@@ -3310,6 +4250,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-07.json"
+    },
+    {
+      "id": "epoux-01",
+      "mot": "époux",
+      "cles": [
+        "epoux"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
     },
     {
       "id": "epris-de-01",
@@ -3439,6 +4393,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-08.json"
     },
     {
+      "id": "etale-01",
+      "mot": "étalé",
+      "cles": [
+        "etale"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
       "id": "etayer-01",
       "mot": "étayer",
       "cles": [
@@ -3495,6 +4463,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
     },
     {
+      "id": "etouffer-01",
+      "mot": "étouffer",
+      "cles": [
+        "etouffer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
       "id": "etre-en-etat-de-01",
       "mot": "être en état de",
       "cles": [
@@ -3507,6 +4489,34 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
+    },
+    {
+      "id": "etreindre-01",
+      "mot": "étreindre",
+      "cles": [
+        "etreindre"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
+      "id": "etrique-01",
+      "mot": "étriqué",
+      "cles": [
+        "etrique"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
     },
     {
       "id": "etroitesse-d-esprit-01",
@@ -3565,6 +4575,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-08.json"
     },
     {
+      "id": "exacerber-01",
+      "mot": "exacerber",
+      "cles": [
+        "exacerber"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
       "id": "exalter-01",
       "mot": "exalter",
       "cles": [
@@ -3619,6 +4643,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-04.json"
+    },
+    {
+      "id": "experimental-01",
+      "mot": "expérimental",
+      "cles": [
+        "experimental"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
+      "id": "experimentation-01",
+      "mot": "expérimentation",
+      "cles": [
+        "experimentation"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "explicite-01",
@@ -3678,6 +4730,20 @@
       "fichier": "entrees/musset-consolidation-lot-05.json"
     },
     {
+      "id": "extase-01",
+      "mot": "extase",
+      "cles": [
+        "extase"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
       "id": "extraterrestre-01",
       "mot": "extraterrestre",
       "cles": [
@@ -3734,6 +4800,20 @@
       "fichier": "entrees/musset-consolidation-lot-01.json"
     },
     {
+      "id": "fade-01",
+      "mot": "fade",
+      "cles": [
+        "fade"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "faire-echo-a-01",
       "mot": "faire écho à",
       "cles": [
@@ -3778,6 +4858,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-05.json"
     },
     {
+      "id": "fantastique-01",
+      "mot": "fantastique",
+      "cles": [
+        "fantastique"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "fantoche-01",
       "mot": "fantoche",
       "cles": [
@@ -3793,6 +4887,20 @@
       "fichier": "entrees/musset-consolidation-lot-01.json"
     },
     {
+      "id": "fantomatique-01",
+      "mot": "fantomatique",
+      "cles": [
+        "fantomatique"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "fastidieux-01",
       "mot": "fastidieux",
       "cles": [
@@ -3805,6 +4913,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-01.json"
+    },
+    {
+      "id": "fatalite-01",
+      "mot": "fatalité",
+      "cles": [
+        "fatalite"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "fatuite-01",
@@ -3850,6 +4972,20 @@
       "fichier": "entrees/musset-consolidation-lot-03.json"
     },
     {
+      "id": "felin-01",
+      "mot": "félin",
+      "cles": [
+        "felin"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "fendre-l-ame-01",
       "mot": "fendre l'âme",
       "cles": [
@@ -3878,6 +5014,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
     },
     {
+      "id": "fidele-01",
+      "mot": "fidèle",
+      "cles": [
+        "fidele"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "fidelite-01",
       "mot": "fidélité",
       "cles": [
@@ -3891,6 +5041,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-03.json"
+    },
+    {
+      "id": "financier-01",
+      "mot": "financier",
+      "cles": [
+        "financier"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
     },
     {
       "id": "flamand-01",
@@ -3963,6 +5127,20 @@
       "fichier": "entrees/musset-consolidation-lot-07.json"
     },
     {
+      "id": "fougue-01",
+      "mot": "fougue",
+      "cles": [
+        "fougue"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
       "id": "fraternite-01",
       "mot": "fraternité",
       "cles": [
@@ -4004,6 +5182,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "frustration-01",
+      "mot": "frustration",
+      "cles": [
+        "frustration"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
     },
     {
       "id": "fugue-01",
@@ -4076,6 +5268,34 @@
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
     },
     {
+      "id": "gate-01",
+      "mot": "gâté",
+      "cles": [
+        "gate"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
+      "id": "genetique-01",
+      "mot": "génétique",
+      "cles": [
+        "genetique"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
       "id": "genre-humain-01",
       "mot": "genre humain",
       "cles": [
@@ -4130,6 +5350,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "globalite-01",
+      "mot": "globalité",
+      "cles": [
+        "globalite"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
     },
     {
       "id": "gouvernail-01",
@@ -4246,6 +5480,34 @@
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
     },
     {
+      "id": "hallucination-01",
+      "mot": "hallucination",
+      "cles": [
+        "hallucination"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
+      "id": "hanter-01",
+      "mot": "hanter",
+      "cles": [
+        "hanter"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "heliocentrisme-01",
       "mot": "héliocentrisme",
       "cles": [
@@ -4258,6 +5520,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
+    },
+    {
+      "id": "heredite-01",
+      "mot": "hérédité",
+      "cles": [
+        "heredite"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "heterometrique-01",
@@ -4316,6 +5592,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
+    },
+    {
+      "id": "horrifie-01",
+      "mot": "horrifié",
+      "cles": [
+        "horrifie"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
     },
     {
       "id": "hors-sujet-01",
@@ -4585,6 +5875,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
     },
     {
+      "id": "impetueux-01",
+      "mot": "impétueux",
+      "cles": [
+        "impetueux"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "implicite-01",
       "mot": "implicite",
       "cles": [
@@ -4614,6 +5918,20 @@
       "fichier": "entrees/musset-consolidation-lot-03.json"
     },
     {
+      "id": "inaugurer-01",
+      "mot": "inaugurer",
+      "cles": [
+        "inaugurer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "inauthentique-01",
       "mot": "inauthentique",
       "cles": [
@@ -4640,6 +5958,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-09-complements.json"
+    },
+    {
+      "id": "incarner-01",
+      "mot": "incarner",
+      "cles": [
+        "incarner"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
     },
     {
       "id": "incertitude-01",
@@ -4728,6 +6060,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
     },
     {
+      "id": "indissociable-01",
+      "mot": "indissociable",
+      "cles": [
+        "indissociable"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
       "id": "inestimable-01",
       "mot": "inestimable",
       "cles": [
@@ -4768,6 +6114,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
+    },
+    {
+      "id": "influence-01",
+      "mot": "influence",
+      "cles": [
+        "influence"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "informe-01",
@@ -4854,6 +6214,34 @@
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
     },
     {
+      "id": "instabilite-01",
+      "mot": "instabilité",
+      "cles": [
+        "instabilite"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
+      "id": "instinct-01",
+      "mot": "instinct",
+      "cles": [
+        "instinct"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
       "id": "instruire-01",
       "mot": "instruire",
       "cles": [
@@ -4881,6 +6269,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-01.json"
+    },
+    {
+      "id": "insupportable-01",
+      "mot": "insupportable",
+      "cles": [
+        "insupportable"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "insurge-01",
@@ -4937,6 +6339,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "interaction-01",
+      "mot": "interaction",
+      "cles": [
+        "interaction"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
+      "id": "interdit-01",
+      "mot": "interdit",
+      "cles": [
+        "interdit"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "interiorite-01",
@@ -5011,6 +6441,20 @@
       "fichier": "entrees/musset-consolidation-lot-05.json"
     },
     {
+      "id": "introspection-01",
+      "mot": "introspection",
+      "cles": [
+        "introspection"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "intuition-01",
       "mot": "intuition",
       "cles": [
@@ -5053,6 +6497,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
     },
     {
+      "id": "ironie-du-sort-01",
+      "mot": "ironie du sort",
+      "cles": [
+        "ironie du sort"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
       "id": "irreconciliable-01",
       "mot": "irréconciliable",
       "cles": [
@@ -5082,6 +6540,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-01.json"
     },
     {
+      "id": "irreversible-01",
+      "mot": "irréversible",
+      "cles": [
+        "irreversible"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
       "id": "irrevocablement-01",
       "mot": "irrévocablement",
       "cles": [
@@ -5094,6 +6566,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-03.json"
+    },
+    {
+      "id": "issue-01",
+      "mot": "issue",
+      "cles": [
+        "issue"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
     },
     {
       "id": "jalonner-01",
@@ -5137,6 +6623,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-08.json"
+    },
+    {
+      "id": "jouir-de-01",
+      "mot": "jouir de",
+      "cles": [
+        "jouir de"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
     },
     {
       "id": "joyau-01",
@@ -5197,6 +6697,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
     },
     {
+      "id": "languissant-01",
+      "mot": "languissant",
+      "cles": [
+        "languissant"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "las-01",
       "mot": "las",
       "cles": [
@@ -5224,6 +6738,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-01.json"
+    },
+    {
+      "id": "lexique-specialise-01",
+      "mot": "lexique spécialisé",
+      "cles": [
+        "lexique specialise"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "liaison-01",
@@ -5281,6 +6809,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
+    },
+    {
+      "id": "libre-arbitre-01",
+      "mot": "libre arbitre",
+      "cles": [
+        "libre arbitre"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "linearite-01",
@@ -5367,6 +6909,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
     },
     {
+      "id": "lymphatique-01",
+      "mot": "lymphatique",
+      "cles": [
+        "lymphatique"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "lyre-01",
       "mot": "lyre",
       "cles": [
@@ -5437,6 +6993,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-05.json"
+    },
+    {
+      "id": "malaise-01",
+      "mot": "malaise",
+      "cles": [
+        "malaise"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
+      "id": "malingre-01",
+      "mot": "malingre",
+      "cles": [
+        "malingre"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
     },
     {
       "id": "malseant-01",
@@ -5536,6 +7120,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-07.json"
+    },
+    {
+      "id": "materiel-01",
+      "mot": "matériel",
+      "cles": [
+        "materiel"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "matiere-01",
@@ -5707,6 +7305,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
+      "id": "meurtrier-01",
+      "mot": "meurtrier",
+      "cles": [
+        "meurtrier"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "meurtrir-01",
       "mot": "meurtrir",
       "cles": [
@@ -5719,6 +7331,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "milieu-social-01",
+      "mot": "milieu social",
+      "cles": [
+        "milieu social"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "mise-en-scene-01",
@@ -5820,6 +7446,20 @@
       "fichier": "entrees/musset-consolidation-lot-05.json"
     },
     {
+      "id": "monotonie-01",
+      "mot": "monotonie",
+      "cles": [
+        "monotonie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "monseigneur-01",
       "mot": "monseigneur",
       "cles": [
@@ -5834,6 +7474,20 @@
       "fichier": "entrees/musset-consolidation-lot-06.json"
     },
     {
+      "id": "morgue-01",
+      "mot": "morgue",
+      "cles": [
+        "morgue"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "muse-01",
       "mot": "Muse",
       "cles": [
@@ -5846,6 +7500,34 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "mutation-01",
+      "mot": "mutation",
+      "cles": [
+        "mutation"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
+      "id": "mutuel-01",
+      "mot": "mutuel",
+      "cles": [
+        "mutuel"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
     },
     {
       "id": "mystere-01",
@@ -5904,6 +7586,48 @@
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
     },
     {
+      "id": "naturalisme-01",
+      "mot": "naturalisme",
+      "cles": [
+        "naturalisme"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
+      "id": "naturaliste-01",
+      "mot": "naturaliste",
+      "cles": [
+        "naturaliste"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
+      "id": "naturaliste-02",
+      "mot": "naturaliste",
+      "cles": [
+        "naturaliste"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
       "id": "naturel-01",
       "mot": "naturel",
       "cles": [
@@ -5960,6 +7684,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-04.json"
     },
     {
+      "id": "nerveux-01",
+      "mot": "nerveux",
+      "cles": [
+        "nerveux"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "nettement-01",
       "mot": "nettement",
       "cles": [
@@ -6000,6 +7738,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-02.json"
+    },
+    {
+      "id": "noeud-01",
+      "mot": "nœud",
+      "cles": [
+        "noeud"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "non-initie-01",
@@ -6088,6 +7840,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
     },
     {
+      "id": "nuit-de-noces-01",
+      "mot": "nuit de noces",
+      "cles": [
+        "nuit de noces"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
       "id": "nulle-envie-01",
       "mot": "nulle envie",
       "cles": [
@@ -6100,6 +7866,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-06.json"
+    },
+    {
+      "id": "nullement-01",
+      "mot": "nullement",
+      "cles": [
+        "nullement"
+      ],
+      "categories": [
+        "notions-grammaticales"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
     },
     {
       "id": "objection-01",
@@ -6214,6 +7994,34 @@
       "fichier": "entrees/musset-consolidation-lot-02.json"
     },
     {
+      "id": "oisif-01",
+      "mot": "oisif",
+      "cles": [
+        "oisif"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
+      "id": "oisivete-01",
+      "mot": "oisiveté",
+      "cles": [
+        "oisivete"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
       "id": "omnipresent-01",
       "mot": "omniprésent",
       "cles": [
@@ -6226,6 +8034,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "omniscient-01",
+      "mot": "omniscient",
+      "cles": [
+        "omniscient"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
       "id": "onction-01",
@@ -6343,6 +8165,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-01.json"
     },
     {
+      "id": "orphelin-01",
+      "mot": "orphelin",
+      "cles": [
+        "orphelin"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "ouir-01",
       "mot": "ouïr",
       "cles": [
@@ -6400,6 +8236,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-01.json"
     },
     {
+      "id": "pamoison-01",
+      "mot": "pâmoison",
+      "cles": [
+        "pamoison"
+      ],
+      "categories": [
+        "vocabulaire-ancien"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "panache-01",
       "mot": "panache",
       "cles": [
@@ -6412,6 +8262,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "panique-01",
+      "mot": "panique",
+      "cles": [
+        "panique"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "par-procuration-01",
@@ -6456,6 +8320,20 @@
       "fichier": "entrees/musset-consolidation-lot-07.json"
     },
     {
+      "id": "paralyse-01",
+      "mot": "paralysé",
+      "cles": [
+        "paralyse"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "parangon-01",
       "mot": "parangon",
       "cles": [
@@ -6496,6 +8374,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-09-complements.json"
+    },
+    {
+      "id": "paresseux-01",
+      "mot": "paresseux",
+      "cles": [
+        "paresseux"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "parodie-01",
@@ -6566,6 +8458,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "passion-01",
+      "mot": "passion",
+      "cles": [
+        "passion"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
     },
     {
       "id": "passionnel-01",
@@ -6679,6 +8585,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "perception-incertaine-01",
+      "mot": "perception incertaine",
+      "cles": [
+        "perception incertaine"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
     },
     {
       "id": "peremptoire-01",
@@ -6865,6 +8785,34 @@
       "fichier": "entrees/fontenelle-consolidation-lot-02.json"
     },
     {
+      "id": "physiologie-01",
+      "mot": "physiologie",
+      "cles": [
+        "physiologie"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
+      "id": "physiologique-01",
+      "mot": "physiologique",
+      "cles": [
+        "physiologique"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "piquer-la-curiosite-01",
       "mot": "piquer la curiosité",
       "cles": [
@@ -6920,6 +8868,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
+    },
+    {
+      "id": "plaisir-01",
+      "mot": "plaisir",
+      "cles": [
+        "plaisir"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
     },
     {
       "id": "plan-analytique-01",
@@ -6992,6 +8954,34 @@
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
     },
     {
+      "id": "portee-01",
+      "mot": "portée",
+      "cles": [
+        "portee"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
+      "id": "portrait-moral-01",
+      "mot": "portrait moral",
+      "cles": [
+        "portrait moral"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
       "id": "positif-01",
       "mot": "positif",
       "cles": [
@@ -7004,6 +8994,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-07.json"
+    },
+    {
+      "id": "posseder-01",
+      "mot": "posséder",
+      "cles": [
+        "posseder"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
     },
     {
       "id": "posture-01",
@@ -7019,6 +9023,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-07.json"
+    },
+    {
+      "id": "poussee-01",
+      "mot": "poussée",
+      "cles": [
+        "poussee"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
     },
     {
       "id": "pragmatique-01",
@@ -7150,6 +9168,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
     },
     {
+      "id": "preoccupation-01",
+      "mot": "préoccupation",
+      "cles": [
+        "preoccupation"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "presentement-01",
       "mot": "présentement",
       "cles": [
@@ -7247,6 +9279,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-07.json"
+    },
+    {
+      "id": "profiteur-01",
+      "mot": "profiteur",
+      "cles": [
+        "profiteur"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "profusion-01",
@@ -7361,6 +9407,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
     },
     {
+      "id": "protecteur-01",
+      "mot": "protecteur",
+      "cles": [
+        "protecteur"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "proverbe-dramatique-01",
       "mot": "proverbe dramatique",
       "cles": [
@@ -7404,6 +9464,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
     },
     {
+      "id": "psychologie-01",
+      "mot": "psychologie",
+      "cles": [
+        "psychologie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
       "id": "pudeur-01",
       "mot": "pudeur",
       "cles": [
@@ -7430,6 +9504,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "pulsion-01",
+      "mot": "pulsion",
+      "cles": [
+        "pulsion"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
     },
     {
       "id": "qualifier-01",
@@ -7630,6 +9718,34 @@
       "fichier": "entrees/musset-consolidation-lot-07.json"
     },
     {
+      "id": "realisme-01",
+      "mot": "réalisme",
+      "cles": [
+        "realisme"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
+      "id": "recueilli-01",
+      "mot": "recueilli",
+      "cles": [
+        "recueilli"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
       "id": "recurrent-01",
       "mot": "récurrent",
       "cles": [
@@ -7642,6 +9758,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "reducteur-01",
+      "mot": "réducteur",
+      "cles": [
+        "reducteur"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
     },
     {
       "id": "reference-01",
@@ -7701,6 +9831,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-05.json"
     },
     {
+      "id": "regret-01",
+      "mot": "regret",
+      "cles": [
+        "regret"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "reinventer-01",
       "mot": "réinventer",
       "cles": [
@@ -7757,6 +9901,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-08.json"
     },
     {
+      "id": "relief-01",
+      "mot": "relief",
+      "cles": [
+        "relief"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "remettre-en-question-01",
       "mot": "remettre en question",
       "cles": [
@@ -7770,6 +9928,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-04.json"
+    },
+    {
+      "id": "remords-01",
+      "mot": "remords",
+      "cles": [
+        "remords"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
+      "id": "remuer-01",
+      "mot": "remuer",
+      "cles": [
+        "remuer"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
     },
     {
       "id": "renouveler-01",
@@ -7786,6 +9972,34 @@
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
     },
     {
+      "id": "renversement-01",
+      "mot": "renversement",
+      "cles": [
+        "renversement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
+      "id": "repentir-01",
+      "mot": "repentir",
+      "cles": [
+        "repentir"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "reperer-01",
       "mot": "repérer",
       "cles": [
@@ -7798,6 +10012,22 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
+    },
+    {
+      "id": "replie-sur-soi-01",
+      "mot": "replié sur soi",
+      "cles": [
+        "replie sur soi",
+        "replie sur lui meme",
+        "repliee sur elle meme"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "replique-01",
@@ -7826,6 +10056,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-04.json"
+    },
+    {
+      "id": "reprimer-01",
+      "mot": "réprimer",
+      "cles": [
+        "reprimer"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
+      "id": "repulsion-01",
+      "mot": "répulsion",
+      "cles": [
+        "repulsion"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
     },
     {
       "id": "reputation-01",
@@ -8025,6 +10283,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
     },
     {
+      "id": "ricanement-01",
+      "mot": "ricanement",
+      "cles": [
+        "ricanement"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "rigueur-01",
       "mot": "rigueur",
       "cles": [
@@ -8067,6 +10339,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-04.json"
     },
     {
+      "id": "romanesque-01",
+      "mot": "romanesque",
+      "cles": [
+        "romanesque"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
       "id": "romantisme-01",
       "mot": "romantisme",
       "cles": [
@@ -8080,6 +10366,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-05.json"
+    },
+    {
+      "id": "ronger-01",
+      "mot": "ronger",
+      "cles": [
+        "ronger"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "rotation-01",
@@ -8181,6 +10481,48 @@
       "fichier": "entrees/fontenelle-consolidation-lot-02.json"
     },
     {
+      "id": "s-imaginer-01",
+      "mot": "s'imaginer",
+      "cles": [
+        "s imaginer"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
+      "id": "s-impliquer-01",
+      "mot": "s'impliquer",
+      "cles": [
+        "s impliquer"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
+      "id": "s-incarner-01",
+      "mot": "s'incarner",
+      "cles": [
+        "s incarner"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
       "id": "s-offenser-01",
       "mot": "s'offenser",
       "cles": [
@@ -8239,6 +10581,20 @@
       "fichier": "entrees/musset-consolidation-lot-05.json"
     },
     {
+      "id": "sanguin-01",
+      "mot": "sanguin",
+      "cles": [
+        "sanguin"
+      ],
+      "categories": [
+        "histoire-culture"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "sans-lendemain-01",
       "mot": "sans lendemain",
       "cles": [
@@ -8279,6 +10635,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "satisfaction-01",
+      "mot": "satisfaction",
+      "cles": [
+        "satisfaction"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
+      "id": "sauvage-01",
+      "mot": "sauvage",
+      "cles": [
+        "sauvage"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "savant-01",
@@ -8352,6 +10736,20 @@
       "fichier": "entrees/musset-consolidation-lot-04.json"
     },
     {
+      "id": "se-documenter-01",
+      "mot": "se documenter",
+      "cles": [
+        "se documenter"
+      ],
+      "categories": [
+        "methodologie"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
       "id": "se-figurer-01",
       "mot": "se figurer",
       "cles": [
@@ -8380,6 +10778,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-02.json"
     },
     {
+      "id": "se-substituer-01",
+      "mot": "se substituer",
+      "cles": [
+        "se substituer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "sec-01",
       "mot": "sec",
       "cles": [
@@ -8394,6 +10806,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-02.json"
     },
     {
+      "id": "secouer-01",
+      "mot": "secouer",
+      "cles": [
+        "secouer"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
       "id": "seduction-01",
       "mot": "séduction",
       "cles": [
@@ -8406,6 +10832,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-03.json"
+    },
+    {
+      "id": "sembler-01",
+      "mot": "sembler",
+      "cles": [
+        "sembler"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
     },
     {
       "id": "semer-01",
@@ -8622,6 +11062,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
     },
     {
+      "id": "souffreteux-01",
+      "mot": "souffreteux",
+      "cles": [
+        "souffreteux"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
       "id": "souligner-01",
       "mot": "souligner",
       "cles": [
@@ -8680,6 +11134,48 @@
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
     },
     {
+      "id": "souplesse-01",
+      "mot": "souplesse",
+      "cles": [
+        "souplesse"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
+      "id": "sourd-01",
+      "mot": "sourd",
+      "cles": [
+        "sourd"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
+    },
+    {
+      "id": "sous-la-coupe-de-01",
+      "mot": "sous la coupe de",
+      "cles": [
+        "sous la coupe de"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
       "id": "sous-entendu-01",
       "mot": "sous-entendu",
       "cles": [
@@ -8707,6 +11203,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-08.json"
+    },
+    {
+      "id": "souverainement-01",
+      "mot": "souverainement",
+      "cles": [
+        "souverainement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
+      "id": "spectre-01",
+      "mot": "spectre",
+      "cles": [
+        "spectre"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "stereotype-01",
@@ -8853,6 +11377,20 @@
       "fichier": "entrees/musset-consolidation-lot-04.json"
     },
     {
+      "id": "surnaturel-01",
+      "mot": "surnaturel",
+      "cles": [
+        "surnaturel"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
       "id": "surpasser-01",
       "mot": "surpasser",
       "cles": [
@@ -8865,6 +11403,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-01.json"
+    },
+    {
+      "id": "surprotection-01",
+      "mot": "surprotection",
+      "cles": [
+        "surprotection"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
     },
     {
       "id": "sursaut-01",
@@ -8981,6 +11533,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
     },
     {
+      "id": "tache-de-rousseur-01",
+      "mot": "tache de rousseur",
+      "cles": [
+        "tache de rousseur"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
       "id": "tacher-01",
       "mot": "tâcher",
       "cles": [
@@ -9038,6 +11604,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-02.json"
     },
     {
+      "id": "temperament-01",
+      "mot": "tempérament",
+      "cles": [
+        "temperament"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
+    },
+    {
       "id": "temperer-01",
       "mot": "tempérer",
       "cles": [
@@ -9050,6 +11630,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-04.json"
+    },
+    {
+      "id": "tension-dramatique-01",
+      "mot": "tension dramatique",
+      "cles": [
+        "tension dramatique"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "tercet-01",
@@ -9066,6 +11660,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-04.json"
     },
     {
+      "id": "terreau-01",
+      "mot": "terreau",
+      "cles": [
+        "terreau"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "terrestre-01",
       "mot": "terrestre",
       "cles": [
@@ -9079,6 +11687,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-02.json"
+    },
+    {
+      "id": "terreur-01",
+      "mot": "terreur",
+      "cles": [
+        "terreur"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "tetrasyllabe-01",
@@ -9151,6 +11773,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
     },
     {
+      "id": "tolerer-01",
+      "mot": "tolérer",
+      "cles": [
+        "tolerer"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "tonalite-elegiaque-01",
       "mot": "tonalité élégiaque",
       "cles": [
@@ -9221,6 +11857,20 @@
       "fichier": "entrees/musset-consolidation-lot-04.json"
     },
     {
+      "id": "tordu-01",
+      "mot": "tordu",
+      "cles": [
+        "tordu"
+      ],
+      "categories": [
+        "vocabulaire-concret"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
       "id": "tourbillon-01",
       "mot": "tourbillon",
       "cles": [
@@ -9233,6 +11883,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
+    },
+    {
+      "id": "tourmenter-01",
+      "mot": "tourmenter",
+      "cles": [
+        "tourmenter"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "tourner-en-derision-01",
@@ -9305,6 +11969,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
     },
     {
+      "id": "transcender-01",
+      "mot": "transcender",
+      "cles": [
+        "transcender"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
       "id": "transitoire-01",
       "mot": "transitoire",
       "cles": [
@@ -9373,6 +12051,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "troubler-01",
+      "mot": "troubler",
+      "cles": [
+        "troubler"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
     },
     {
       "id": "troupe-choisie-01",
@@ -9588,6 +12280,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-07.json"
+    },
+    {
+      "id": "victime-01",
+      "mot": "victime",
+      "cles": [
+        "victime"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
     },
     {
       "id": "viser-01",
