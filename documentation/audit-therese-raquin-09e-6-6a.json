@@ -1,0 +1,173 @@
+{
+  "total": 880,
+  "tests": [
+    {
+      "q": "naturalisme",
+      "expected": [
+        "naturalisme-01"
+      ],
+      "got": [
+        "naturalisme-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "naturaliste",
+      "expected": [
+        "naturaliste-01",
+        "naturaliste-02"
+      ],
+      "got": [
+        "naturaliste-01",
+        "naturaliste-02"
+      ],
+      "ok": true
+    },
+    {
+      "q": "aise",
+      "expected": [
+        "aise-01",
+        "aise-02"
+      ],
+      "got": [
+        "aise-01",
+        "aise-02",
+        "malaise-01",
+        "niaiserie-01",
+        "vraisemblable-01",
+        "vraisemblance-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "aisé",
+      "expected": [
+        "aise-01",
+        "aise-02"
+      ],
+      "got": [
+        "aise-01",
+        "aise-02",
+        "malaise-01",
+        "niaiserie-01",
+        "vraisemblable-01",
+        "vraisemblance-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "determinisme",
+      "expected": [
+        "determinisme-01"
+      ],
+      "got": [
+        "determinisme-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "dénué de",
+      "expected": [
+        "denue-de-01"
+      ],
+      "got": [
+        "denue-de-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "s'incarner",
+      "expected": [
+        "s-incarner-01"
+      ],
+      "got": [
+        "s-incarner-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "s’incarner",
+      "expected": [
+        "s-incarner-01"
+      ],
+      "got": [
+        "s-incarner-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "nœud",
+      "expected": [
+        "noeud-01"
+      ],
+      "got": [
+        "noeud-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "noeud",
+      "expected": [
+        "noeud-01"
+      ],
+      "got": [
+        "noeud-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "libre arbitre",
+      "expected": [
+        "libre-arbitre-01"
+      ],
+      "got": [
+        "libre-arbitre-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "libre-arbitre",
+      "expected": [
+        "libre-arbitre-01"
+      ],
+      "got": [
+        "libre-arbitre-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "effet de réel",
+      "expected": [
+        "effet-de-reel-01"
+      ],
+      "got": [
+        "effet-de-reel-01"
+      ],
+      "ok": true
+    },
+    {
+      "q": "",
+      "expected": [],
+      "got": [],
+      "ok": true
+    },
+    {
+      "q": "   ",
+      "expected": [],
+      "got": [],
+      "ok": true
+    },
+    {
+      "q": "zzzxxyy",
+      "expected": [],
+      "got": [],
+      "ok": true
+    }
+  ],
+  "filter": [
+    "naturaliste-01"
+  ],
+  "filter_ok": true,
+  "unreachable": [],
+  "limites": "Exécution d'une reproduction fidèle des fonctions de recherche lues sur GitHub, pas import direct du module ni test navigateur."
+}
