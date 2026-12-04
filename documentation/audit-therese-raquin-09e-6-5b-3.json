@@ -1,0 +1,30 @@
+{
+  "files": 9,
+  "counts": {
+    "entrees/fontenelle-consolidation-lot-05.json": 30,
+    "entrees/fontenelle-consolidation-lot-06.json": 26,
+    "entrees/fontenelle-consolidation-lot-01.json": 30,
+    "entrees/fontenelle-consolidation-lot-09-complements.json": 21,
+    "entrees/fontenelle-consolidation-lot-04.json": 30,
+    "entrees/fontenelle-consolidation-lot-07.json": 30,
+    "entrees/fontenelle-consolidation-lot-03.json": 28,
+    "entrees/fontenelle-consolidation-lot-02.json": 25,
+    "entrees/fontenelle-consolidation-lot-08.json": 20
+  },
+  "total": 240,
+  "statuses": {
+    "valide": 240
+  },
+  "errors": [],
+  "dups": [],
+  "links": 48,
+  "missing": [],
+  "self": [],
+  "meta": [],
+  "orphans": [],
+  "shared_headwords": [],
+  "cross_headwords": [
+    "aise-01"
+  ],
+  "limites": "Contrôle JavaScript des contraintes du schéma; liens vérifiés dans index, pas de test navigateur ni de validation documentaire. Index inchangé."
+}
