@@ -4069,6 +4069,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
     },
     {
+      "id": "effraction-01",
+      "mot": "effraction",
+      "cles": [
+        "effraction"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/lexique-confusions-lot-14c3.json"
+    },
+    {
       "id": "eglantier-01",
       "mot": "églantier",
       "cles": [
@@ -4123,6 +4137,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-05.json"
+    },
+    {
+      "id": "elucider-01",
+      "mot": "élucider",
+      "cles": [
+        "elucider"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/lexique-confusions-lot-14c3.json"
+    },
+    {
+      "id": "eluder-01",
+      "mot": "éluder",
+      "cles": [
+        "eluder"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/lexique-confusions-lot-14c3.json"
     },
     {
       "id": "emancipation-01",
@@ -4827,6 +4869,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-05.json"
+    },
+    {
+      "id": "evoquer-01",
+      "mot": "évoquer",
+      "cles": [
+        "evoquer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/lexique-confusions-lot-14c3.json"
     },
     {
       "id": "exacerbe-01",
@@ -6552,6 +6608,20 @@
       "fichier": "entrees/musset-consolidation-lot-06.json"
     },
     {
+      "id": "infraction-01",
+      "mot": "infraction",
+      "cles": [
+        "infraction"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/lexique-confusions-lot-14c3.json"
+    },
+    {
       "id": "innover-01",
       "mot": "innover",
       "cles": [
@@ -7858,6 +7928,20 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
+      "id": "minimiser-01",
+      "mot": "minimiser",
+      "cles": [
+        "minimiser"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/lexique-confusions-lot-14c3.json"
+    },
+    {
       "id": "mise-en-scene-01",
       "mot": "mise en scène",
       "cles": [
@@ -8590,6 +8674,20 @@
       "fichier": "entrees/musset-consolidation-lot-02.json"
     },
     {
+      "id": "oppressant-01",
+      "mot": "oppressant",
+      "cles": [
+        "oppressant"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/lexique-confusions-lot-14c3.json"
+    },
+    {
       "id": "oppresse-01",
       "mot": "oppressé",
       "cles": [
@@ -8602,6 +8700,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-07.json"
+    },
+    {
+      "id": "oppressif-01",
+      "mot": "oppressif",
+      "cles": [
+        "oppressif"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/lexique-confusions-lot-14c3.json"
     },
     {
       "id": "oralite-01",
@@ -10412,6 +10524,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
     },
     {
+      "id": "recuser-01",
+      "mot": "récuser",
+      "cles": [
+        "recuser"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/lexique-confusions-lot-14c3.json"
+    },
+    {
       "id": "reducteur-01",
       "mot": "réducteur",
       "cles": [
@@ -12097,6 +12223,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-01.json"
+    },
+    {
+      "id": "surestimer-01",
+      "mot": "surestimer",
+      "cles": [
+        "surestimer"
+      ],
+      "categories": [
+        "verbes-analyse"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "a-verifier",
+      "fichier": "entrees/lexique-confusions-lot-14c3.json"
     },
     {
       "id": "surjouer-01",
