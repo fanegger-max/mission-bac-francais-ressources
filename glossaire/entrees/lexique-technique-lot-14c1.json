@@ -1,0 +1,268 @@
+[
+  {
+    "id": "prefixe-01",
+    "mot": "préfixe",
+    "nature": "nom masculin",
+    "sens": "Élément placé avant une base pour former un mot.",
+    "definition_simple": "Élément placé avant une base pour former un mot.",
+    "exemple_courant": "Dans relire, re- indique la répétition.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "suffixe-01",
+    "mot": "suffixe",
+    "nature": "nom masculin",
+    "sens": "Élément placé après une base pour former un mot.",
+    "definition_simple": "Élément placé après une base pour former un mot.",
+    "exemple_courant": "Dans lavable, -able indique une possibilité.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "derivation-01",
+    "mot": "dérivation",
+    "nature": "nom féminin",
+    "sens": "Formation d’un mot à partir d’une base, notamment par ajout d’un préfixe ou d’un suffixe.",
+    "definition_simple": "Formation d’un mot à partir d’une base, notamment par ajout d’un préfixe ou d’un suffixe.",
+    "exemple_courant": "Jardinier est formé à partir de jardin.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "radical-01",
+    "mot": "radical",
+    "nature": "nom masculin",
+    "sens": "Partie d’un mot qui porte son sens lexical et que l’on retrouve, parfois sous une forme modifiée, dans des mots apparentés.",
+    "definition_simple": "Partie d’un mot qui porte son sens lexical et que l’on retrouve, parfois sous une forme modifiée, dans des mots apparentés.",
+    "exemple_courant": "On retrouve chant- dans chanter et chanteur.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "famille-de-mots-01",
+    "mot": "famille de mots",
+    "nature": "nom féminin",
+    "sens": "Ensemble de mots apparentés par leur formation ou leur origine et par leur sens.",
+    "definition_simple": "Ensemble de mots apparentés par leur formation ou leur origine et par leur sens.",
+    "exemple_courant": "Dent, dentiste et dentition appartiennent à une même famille.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "composition-01",
+    "mot": "composition",
+    "nature": "nom féminin",
+    "sens": "Formation d’un mot par association de plusieurs éléments lexicaux, autonomes ou savants.",
+    "definition_simple": "Formation d’un mot par association de plusieurs éléments lexicaux, autonomes ou savants.",
+    "exemple_courant": "Porte-clés associe une forme verbale et un nom.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "emprunt-01",
+    "mot": "emprunt",
+    "nature": "nom masculin",
+    "sens": "Mot ou expression qu’une langue reprend à une autre langue.",
+    "definition_simple": "Mot ou expression qu’une langue reprend à une autre langue.",
+    "exemple_courant": "Week-end est un emprunt à l’anglais.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "sigle-01",
+    "mot": "sigle",
+    "nature": "nom masculin",
+    "sens": "Forme abrégée constituée généralement des initiales de plusieurs mots.",
+    "definition_simple": "Forme abrégée constituée généralement des initiales de plusieurs mots.",
+    "exemple_courant": "SNCF est un sigle.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "abreviation-01",
+    "mot": "abréviation",
+    "nature": "nom féminin",
+    "sens": "Forme raccourcie d’un mot ou d’une expression.",
+    "definition_simple": "Forme raccourcie d’un mot ou d’une expression.",
+    "exemple_courant": "Mme est l’abréviation de Madame.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "synonyme-01",
+    "mot": "synonyme",
+    "nature": "nom masculin",
+    "sens": "Mot de sens identique ou proche d’un autre dans un contexte donné.",
+    "definition_simple": "Mot de sens identique ou proche d’un autre dans un contexte donné.",
+    "exemple_courant": "Heureux et content sont proches dans certains contextes.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "antonyme-01",
+    "mot": "antonyme",
+    "nature": "nom masculin",
+    "sens": "Mot dont le sens s’oppose à celui d’un autre dans un contexte donné.",
+    "definition_simple": "Mot dont le sens s’oppose à celui d’un autre dans un contexte donné.",
+    "exemple_courant": "Lent est un antonyme de rapide.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "hyperonyme-01",
+    "mot": "hyperonyme",
+    "nature": "nom masculin",
+    "sens": "Mot de sens général qui englobe des mots plus précis.",
+    "definition_simple": "Mot de sens général qui englobe des mots plus précis.",
+    "exemple_courant": "Arbre est un hyperonyme de chêne.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "hyponyme-01",
+    "mot": "hyponyme",
+    "nature": "nom masculin",
+    "sens": "Mot de sens plus précis compris dans une catégorie désignée par un terme général.",
+    "definition_simple": "Mot de sens plus précis compris dans une catégorie désignée par un terme général.",
+    "exemple_courant": "Chêne est un hyponyme d’arbre.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "homophone-01",
+    "mot": "homophone",
+    "nature": "nom masculin",
+    "sens": "Mot ou forme qui se prononce comme un autre mais en diffère par le sens ou la fonction.",
+    "definition_simple": "Mot ou forme qui se prononce comme un autre mais en diffère par le sens ou la fonction.",
+    "exemple_courant": "Mer et mère sont homophones.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "homographe-01",
+    "mot": "homographe",
+    "nature": "nom masculin",
+    "sens": "Mot ou forme qui s’écrit comme un autre mais en diffère par le sens ou la fonction.",
+    "definition_simple": "Mot ou forme qui s’écrit comme un autre mais en diffère par le sens ou la fonction.",
+    "exemple_courant": "Le nom couvent et le verbe couvent ont la même graphie.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "paronyme-01",
+    "mot": "paronyme",
+    "nature": "nom masculin",
+    "sens": "Mot qui ressemble à un autre par sa forme ou sa prononciation, mais dont le sens est différent.",
+    "definition_simple": "Mot qui ressemble à un autre par sa forme ou sa prononciation, mais dont le sens est différent.",
+    "exemple_courant": "Infraction et effraction sont des paronymes.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "polysemie-01",
+    "mot": "polysémie",
+    "nature": "nom féminin",
+    "sens": "Propriété d’un mot qui possède plusieurs sens liés.",
+    "definition_simple": "Propriété d’un mot qui possède plusieurs sens liés.",
+    "exemple_courant": "Une feuille peut être celle d’un arbre ou une feuille de papier.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "denotation-01",
+    "mot": "dénotation",
+    "nature": "nom féminin",
+    "sens": "Sens descriptif d’un mot, indépendamment des associations affectives ou culturelles qu’il peut susciter.",
+    "definition_simple": "Sens descriptif d’un mot, indépendamment des associations affectives ou culturelles qu’il peut susciter.",
+    "exemple_courant": "Le mot colombe désigne un oiseau.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "modalisation-01",
+    "mot": "modalisation",
+    "nature": "nom féminin",
+    "sens": "Ensemble des procédés par lesquels un locuteur manifeste son attitude envers ce qu’il dit, notamment son degré de certitude ou son jugement.",
+    "definition_simple": "Ensemble des procédés par lesquels un locuteur manifeste son attitude envers ce qu’il dit, notamment son degré de certitude ou son jugement.",
+    "exemple_courant": "Dans Il viendra peut-être, peut-être marque l’incertitude.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  }
+]
