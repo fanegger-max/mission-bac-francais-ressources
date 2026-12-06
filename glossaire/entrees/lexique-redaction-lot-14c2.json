@@ -1,0 +1,672 @@
+[
+  {
+    "id": "perplexe-01",
+    "mot": "perplexe",
+    "nature": "adjectif",
+    "sens": "Qui ne sait que penser face à une situation.",
+    "definition_simple": "Qui ne sait que penser face à une situation.",
+    "exemple_courant": "Le comportement du héros laisse le lecteur perplexe.",
+    "synonymes": [
+      "déconcerté",
+      "dubitatif"
+    ],
+    "antonymes": [
+      "convaincu"
+    ],
+    "famille": [
+      "perplexité"
+    ],
+    "constructions": [
+      "rester perplexe devant quelque chose"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "furtivement-01",
+    "mot": "furtivement",
+    "nature": "adverbe",
+    "sens": "De manière discrète, en cherchant à ne pas être remarqué.",
+    "definition_simple": "De manière discrète, en cherchant à ne pas être remarqué.",
+    "exemple_courant": "Le personnage observe furtivement son adversaire.",
+    "synonymes": [
+      "discrètement",
+      "à la dérobée"
+    ],
+    "antonymes": [
+      "ostensiblement"
+    ],
+    "famille": [
+      "furtif",
+      "furtive"
+    ],
+    "constructions": [
+      "regarder furtivement"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "equivoque-01",
+    "mot": "équivoque",
+    "nature": "adjectif",
+    "sens": "Qui peut recevoir plusieurs interprétations et manque de clarté.",
+    "definition_simple": "Qui peut recevoir plusieurs interprétations et manque de clarté.",
+    "exemple_courant": "La réponse équivoque entretient le doute.",
+    "synonymes": [
+      "ambigu"
+    ],
+    "antonymes": [
+      "univoque",
+      "clair"
+    ],
+    "famille": [
+      "équivoque (nom)"
+    ],
+    "constructions": [
+      "une formulation équivoque"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "precaire-01",
+    "mot": "précaire",
+    "nature": "adjectif",
+    "sens": "Qui manque de stabilité ou de sécurité.",
+    "definition_simple": "Qui manque de stabilité ou de sécurité.",
+    "exemple_courant": "Le personnage vit dans une situation précaire.",
+    "synonymes": [
+      "instable",
+      "fragile"
+    ],
+    "antonymes": [
+      "stable"
+    ],
+    "famille": [
+      "précarité"
+    ],
+    "constructions": [
+      "une situation précaire"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "docile-01",
+    "mot": "docile",
+    "nature": "adjectif",
+    "sens": "Qui se laisse facilement diriger ou obéit sans résistance.",
+    "definition_simple": "Qui se laisse facilement diriger ou obéit sans résistance.",
+    "exemple_courant": "Le héros refuse de rester docile face à son maître.",
+    "synonymes": [
+      "obéissant",
+      "soumis"
+    ],
+    "antonymes": [
+      "rebelle"
+    ],
+    "famille": [
+      "docilité"
+    ],
+    "constructions": [
+      "se montrer docile"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "escarpe-01",
+    "mot": "escarpé",
+    "nature": "adjectif",
+    "sens": "Qui présente une pente très raide.",
+    "definition_simple": "Qui présente une pente très raide.",
+    "exemple_courant": "Les voyageurs gravissent un sentier escarpé.",
+    "synonymes": [
+      "abrupt"
+    ],
+    "antonymes": [
+      "plat"
+    ],
+    "famille": [
+      "escarpement"
+    ],
+    "constructions": [
+      "un versant escarpé"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "decousu-01",
+    "mot": "décousu",
+    "nature": "adjectif",
+    "sens": "Dont les éléments s’enchaînent sans lien logique apparent.",
+    "definition_simple": "Dont les éléments s’enchaînent sans lien logique apparent.",
+    "exemple_courant": "Le récit décousu traduit la confusion du personnage.",
+    "synonymes": [
+      "incohérent",
+      "désordonné"
+    ],
+    "antonymes": [
+      "cohérent"
+    ],
+    "famille": [
+      "découdre"
+    ],
+    "constructions": [
+      "un discours décousu"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "impassible-01",
+    "mot": "impassible",
+    "nature": "adjectif",
+    "sens": "Qui ne laisse paraître aucune émotion.",
+    "definition_simple": "Qui ne laisse paraître aucune émotion.",
+    "exemple_courant": "Le personnage demeure impassible devant les accusations.",
+    "synonymes": [
+      "imperturbable"
+    ],
+    "antonymes": [
+      "expressif"
+    ],
+    "famille": [
+      "impassibilité"
+    ],
+    "constructions": [
+      "rester impassible devant quelque chose"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "aride-01",
+    "mot": "aride",
+    "nature": "adjectif",
+    "sens": "Très sec, en parlant d’un terrain ou d’un climat ; au figuré, peu attrayant ou difficile à aborder.",
+    "definition_simple": "Très sec, en parlant d’un terrain ou d’un climat ; au figuré, peu attrayant ou difficile à aborder.",
+    "exemple_courant": "Le narrateur traverse une région aride.",
+    "synonymes": [
+      "sec",
+      "desséché"
+    ],
+    "antonymes": [
+      "humide"
+    ],
+    "famille": [
+      "aridité"
+    ],
+    "constructions": [
+      "un paysage aride",
+      "un exposé aride"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "inflexible-01",
+    "mot": "inflexible",
+    "nature": "adjectif",
+    "sens": "Qui refuse de céder ou de modifier sa décision.",
+    "definition_simple": "Qui refuse de céder ou de modifier sa décision.",
+    "exemple_courant": "Le père reste inflexible malgré les supplications.",
+    "synonymes": [
+      "intransigeant",
+      "ferme"
+    ],
+    "antonymes": [
+      "conciliant"
+    ],
+    "famille": [
+      "inflexibilité"
+    ],
+    "constructions": [
+      "rester inflexible face à une demande"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "insalubre-01",
+    "mot": "insalubre",
+    "nature": "adjectif",
+    "sens": "Qui présente des conditions nuisibles à la santé.",
+    "definition_simple": "Qui présente des conditions nuisibles à la santé.",
+    "exemple_courant": "Le roman décrit des logements insalubres.",
+    "synonymes": [
+      "malsain"
+    ],
+    "antonymes": [
+      "salubre"
+    ],
+    "famille": [
+      "insalubrité",
+      "salubrité"
+    ],
+    "constructions": [
+      "un logement insalubre"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "defiance-01",
+    "mot": "défiance",
+    "nature": "nom féminin",
+    "sens": "Manque de confiance envers quelqu’un ou quelque chose.",
+    "definition_simple": "Manque de confiance envers quelqu’un ou quelque chose.",
+    "exemple_courant": "Le héros accueille cette promesse avec défiance.",
+    "synonymes": [
+      "méfiance"
+    ],
+    "antonymes": [
+      "confiance"
+    ],
+    "famille": [
+      "se défier"
+    ],
+    "constructions": [
+      "éprouver de la défiance envers quelqu’un"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "conciliant-01",
+    "mot": "conciliant",
+    "nature": "adjectif",
+    "sens": "Disposé à rechercher un accord et à éviter le conflit.",
+    "definition_simple": "Disposé à rechercher un accord et à éviter le conflit.",
+    "exemple_courant": "L’orateur adopte un ton conciliant.",
+    "synonymes": [
+      "accommodant"
+    ],
+    "antonymes": [
+      "intransigeant"
+    ],
+    "famille": [
+      "concilier",
+      "conciliation"
+    ],
+    "constructions": [
+      "se montrer conciliant envers quelqu’un"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "altruiste-01",
+    "mot": "altruiste",
+    "nature": "adjectif",
+    "sens": "Qui se soucie du bien des autres.",
+    "definition_simple": "Qui se soucie du bien des autres.",
+    "exemple_courant": "Le geste altruiste du personnage contraste avec l’égoïsme de son entourage.",
+    "synonymes": [
+      "désintéressé"
+    ],
+    "antonymes": [
+      "égoïste"
+    ],
+    "famille": [
+      "altruisme"
+    ],
+    "constructions": [
+      "un comportement altruiste"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "saugrenu-01",
+    "mot": "saugrenu",
+    "nature": "adjectif",
+    "sens": "Qui paraît étrange, déplacé ou peu raisonnable.",
+    "definition_simple": "Qui paraît étrange, déplacé ou peu raisonnable.",
+    "exemple_courant": "Le personnage avance une idée saugrenue.",
+    "synonymes": [
+      "incongru",
+      "absurde"
+    ],
+    "antonymes": [
+      "raisonnable"
+    ],
+    "constructions": [
+      "une proposition saugrenue"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "tenacite-01",
+    "mot": "ténacité",
+    "nature": "nom féminin",
+    "sens": "Qualité de celui qui poursuit son objectif malgré les difficultés.",
+    "definition_simple": "Qualité de celui qui poursuit son objectif malgré les difficultés.",
+    "exemple_courant": "Le héros fait preuve de ténacité.",
+    "synonymes": [
+      "persévérance",
+      "détermination"
+    ],
+    "antonymes": [
+      "renoncement"
+    ],
+    "famille": [
+      "tenace"
+    ],
+    "constructions": [
+      "faire preuve de ténacité"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "entetement-01",
+    "mot": "entêtement",
+    "nature": "nom masculin",
+    "sens": "Attitude de celui qui persiste dans son opinion ou sa décision malgré les objections.",
+    "definition_simple": "Attitude de celui qui persiste dans son opinion ou sa décision malgré les objections.",
+    "exemple_courant": "Son entêtement empêche toute réconciliation.",
+    "synonymes": [
+      "obstination"
+    ],
+    "antonymes": [
+      "souplesse"
+    ],
+    "famille": [
+      "s’entêter",
+      "entêté"
+    ],
+    "constructions": [
+      "s’entêter à faire quelque chose"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "pretendument-01",
+    "mot": "prétendument",
+    "nature": "adverbe",
+    "sens": "Présenté comme vrai sans que le locuteur confirme cette affirmation.",
+    "definition_simple": "Présenté comme vrai sans que le locuteur confirme cette affirmation.",
+    "exemple_courant": "Cette décision prétendument juste favorise les puissants.",
+    "synonymes": [
+      "soi-disant"
+    ],
+    "famille": [
+      "prétendre",
+      "prétention"
+    ],
+    "constructions": [
+      "prétendument nécessaire"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "prudence-01",
+    "mot": "prudence",
+    "nature": "nom féminin",
+    "sens": "Attitude qui consiste à réfléchir aux risques avant d’agir.",
+    "definition_simple": "Attitude qui consiste à réfléchir aux risques avant d’agir.",
+    "exemple_courant": "Le personnage agit avec prudence.",
+    "synonymes": [
+      "circonspection"
+    ],
+    "antonymes": [
+      "imprudence"
+    ],
+    "famille": [
+      "prudent",
+      "imprudent"
+    ],
+    "constructions": [
+      "faire preuve de prudence"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "lachete-01",
+    "mot": "lâcheté",
+    "nature": "nom féminin",
+    "sens": "Manque de courage devant un danger ou une responsabilité.",
+    "definition_simple": "Manque de courage devant un danger ou une responsabilité.",
+    "exemple_courant": "Le narrateur condamne la lâcheté du témoin.",
+    "synonymes": [
+      "couardise"
+    ],
+    "antonymes": [
+      "courage"
+    ],
+    "famille": [
+      "lâche",
+      "lâchement"
+    ],
+    "constructions": [
+      "agir par lâcheté"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "affirmer-01",
+    "mot": "affirmer",
+    "nature": "verbe",
+    "sens": "Présenter une idée ou un fait comme vrai ou certain.",
+    "definition_simple": "Présenter une idée ou un fait comme vrai ou certain.",
+    "exemple_courant": "L’auteur affirme que la liberté est essentielle.",
+    "synonymes": [
+      "déclarer",
+      "soutenir"
+    ],
+    "antonymes": [
+      "nier"
+    ],
+    "famille": [
+      "affirmation",
+      "affirmatif"
+    ],
+    "constructions": [
+      "affirmer que + indicatif",
+      "affirmer une idée"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "masure-01",
+    "mot": "masure",
+    "nature": "nom féminin",
+    "sens": "Petite habitation misérable ou délabrée.",
+    "definition_simple": "Petite habitation misérable ou délabrée.",
+    "exemple_courant": "Les personnages vivent dans une masure.",
+    "synonymes": [
+      "taudis"
+    ],
+    "constructions": [
+      "habiter une masure"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "havre-01",
+    "mot": "havre",
+    "nature": "nom masculin",
+    "sens": "Lieu abrité ; au figuré, refuge où l’on trouve la tranquillité.",
+    "definition_simple": "Lieu abrité ; au figuré, refuge où l’on trouve la tranquillité.",
+    "exemple_courant": "La maison devient un havre de paix.",
+    "synonymes": [
+      "refuge",
+      "abri"
+    ],
+    "constructions": [
+      "un havre de paix"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "frele-01",
+    "mot": "frêle",
+    "nature": "adjectif",
+    "sens": "Qui paraît délicat, mince ou fragile.",
+    "definition_simple": "Qui paraît délicat, mince ou fragile.",
+    "exemple_courant": "La silhouette frêle contraste avec la détermination du personnage.",
+    "synonymes": [
+      "fragile",
+      "délicat"
+    ],
+    "antonymes": [
+      "robuste"
+    ],
+    "constructions": [
+      "une silhouette frêle"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "callosite-01",
+    "mot": "callosité",
+    "nature": "nom féminin",
+    "sens": "Épaississement dur de la peau, souvent dû à des frottements répétés.",
+    "definition_simple": "Épaississement dur de la peau, souvent dû à des frottements répétés.",
+    "exemple_courant": "Les callosités de ses mains témoignent de son travail manuel.",
+    "famille": [
+      "calleux"
+    ],
+    "constructions": [
+      "des callosités aux mains"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  },
+  {
+    "id": "rouage-01",
+    "mot": "rouage",
+    "nature": "nom masculin",
+    "sens": "Élément d’un mécanisme ; au figuré, élément participant au fonctionnement d’un ensemble.",
+    "definition_simple": "Élément d’un mécanisme ; au figuré, élément participant au fonctionnement d’un ensemble.",
+    "exemple_courant": "Le personnage n’est qu’un rouage de l’administration.",
+    "synonymes": [
+      "élément",
+      "pièce"
+    ],
+    "famille": [
+      "roue"
+    ],
+    "constructions": [
+      "un rouage de l’administration"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "statut": "a-verifier"
+  }
+]
