@@ -11,7 +11,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "suffixe-01",
@@ -25,7 +25,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "derivation-01",
@@ -39,7 +39,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "radical-01",
@@ -53,21 +53,21 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "famille-de-mots-01",
     "mot": "famille de mots",
     "nature": "nom féminin",
-    "sens": "Ensemble de mots apparentés par leur formation ou leur origine et par leur sens.",
-    "definition_simple": "Ensemble de mots apparentés par leur formation ou leur origine et par leur sens.",
+    "sens": "Ensemble de mots apparentés par leur formation ou leur origine, dont les sens présentent un lien.",
+    "definition_simple": "Ensemble de mots apparentés par leur formation ou leur origine, dont les sens présentent un lien.",
     "exemple_courant": "Dent, dentiste et dentition appartiennent à une même famille.",
     "categories": [
       "notions-grammaticales"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "composition-01",
@@ -81,7 +81,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "emprunt-01",
@@ -95,7 +95,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "sigle-01",
@@ -109,7 +109,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "abreviation-01",
@@ -123,7 +123,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "synonyme-01",
@@ -137,7 +137,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "antonyme-01",
@@ -151,7 +151,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "hyperonyme-01",
@@ -165,7 +165,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "hyponyme-01",
@@ -179,7 +179,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "homophone-01",
@@ -193,7 +193,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "homographe-01",
@@ -207,7 +207,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "paronyme-01",
@@ -221,7 +221,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "polysemie-01",
@@ -235,7 +235,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "denotation-01",
@@ -249,7 +249,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "modalisation-01",
@@ -263,6 +263,6 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   }
 ]
