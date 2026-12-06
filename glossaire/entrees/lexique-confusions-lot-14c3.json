@@ -28,7 +28,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "elucider-01",
@@ -56,7 +56,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "recuser-01",
@@ -84,7 +84,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "evoquer-01",
@@ -112,7 +112,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "infraction-01",
@@ -140,7 +140,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "effraction-01",
@@ -167,7 +167,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "oppressant-01",
@@ -198,7 +198,8 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide",
+    "definition_approfondie": "Oppressant insiste souvent sur le malaise ressenti ; oppressif sur la contrainte exercée. Les usages peuvent se recouvrir."
   },
   {
     "id": "oppressif-01",
@@ -226,7 +227,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "surestimer-01",
@@ -253,7 +254,7 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   },
   {
     "id": "minimiser-01",
@@ -263,8 +264,7 @@
     "definition_simple": "Présenter quelque chose comme moins important ou moins grave qu’il ne l’est.",
     "exemple_courant": "Le narrateur minimise la gravité de son acte.",
     "synonymes": [
-      "atténuer",
-      "relativiser"
+      "amoindrir l’importance"
     ],
     "antonymes": [
       "exagérer",
@@ -275,13 +275,13 @@
       "minimiser la gravité d’un acte"
     ],
     "confusions": [
-      "Minimiser ne signifie pas supprimer : on réduit l’importance accordée à quelque chose."
+      "Relativiser consiste à replacer un fait dans son contexte, sans nécessairement en réduire abusivement l’importance."
     ],
     "categories": [
       "verbes-analyse"
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "a-verifier"
+    "statut": "valide"
   }
 ]
