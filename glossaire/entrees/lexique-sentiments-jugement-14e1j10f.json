@@ -1,0 +1,520 @@
+[
+  {
+    "id": "tristesse-01",
+    "mot": "tristesse",
+    "nature": "nom féminin",
+    "sens": "État affectif marqué par la peine.",
+    "definition_simple": "État affectif marqué par la peine.",
+    "exemple_courant": "Le départ provoque sa tristesse.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "chagrin-01",
+    "mot": "chagrin",
+    "nature": "nom masculin",
+    "sens": "Peine morale liée notamment à une perte ou une déception.",
+    "definition_simple": "Peine morale liée notamment à une perte ou une déception.",
+    "exemple_courant": "Le personnage dissimule son chagrin.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "colere-01",
+    "mot": "colère",
+    "nature": "nom féminin",
+    "sens": "Émotion vive de mécontentement ou de révolte.",
+    "definition_simple": "Émotion vive de mécontentement ou de révolte.",
+    "exemple_courant": "Sa colère éclate dans cette réplique.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "irritation-01",
+    "mot": "irritation",
+    "nature": "nom féminin",
+    "sens": "État de contrariété ou d'agacement.",
+    "definition_simple": "État de contrariété ou d'agacement.",
+    "exemple_courant": "Les interruptions suscitent son irritation.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "fureur-01",
+    "mot": "fureur",
+    "nature": "nom féminin",
+    "sens": "Colère d'une très grande violence.",
+    "definition_simple": "Colère d'une très grande violence.",
+    "exemple_courant": "Il laisse éclater sa fureur.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "inquietude-01",
+    "mot": "inquiétude",
+    "nature": "nom féminin",
+    "sens": "Trouble lié à la crainte d'un événement ou d'une situation.",
+    "definition_simple": "Trouble lié à la crainte d'un événement ou d'une situation.",
+    "exemple_courant": "Son silence traduit son inquiétude.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "joie-01",
+    "mot": "joie",
+    "nature": "nom féminin",
+    "sens": "Sentiment de plaisir et de bonheur.",
+    "definition_simple": "Sentiment de plaisir et de bonheur.",
+    "exemple_courant": "Le retour du personnage suscite la joie.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "allegresse-01",
+    "mot": "allégresse",
+    "nature": "nom féminin",
+    "sens": "Joie vive qui se manifeste avec entrain.",
+    "definition_simple": "Joie vive qui se manifeste avec entrain.",
+    "exemple_courant": "La foule manifeste son allégresse.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "enthousiasme-01",
+    "mot": "enthousiasme",
+    "nature": "nom masculin",
+    "sens": "Élan vif d'intérêt, d'admiration ou d'adhésion.",
+    "definition_simple": "Élan vif d'intérêt, d'admiration ou d'adhésion.",
+    "exemple_courant": "Le projet suscite son enthousiasme.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "euphorie-01",
+    "mot": "euphorie",
+    "nature": "nom féminin",
+    "sens": "Sentiment intense de bien-être ou d'exaltation.",
+    "definition_simple": "Sentiment intense de bien-être ou d'exaltation.",
+    "exemple_courant": "La victoire provoque une brève euphorie.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "exaltation-01",
+    "mot": "exaltation",
+    "nature": "nom féminin",
+    "sens": "État d'enthousiasme ou d'émotion particulièrement intense.",
+    "definition_simple": "État d'enthousiasme ou d'émotion particulièrement intense.",
+    "exemple_courant": "Le rythme traduit son exaltation.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "scepticisme-01",
+    "mot": "scepticisme",
+    "nature": "nom masculin",
+    "sens": "Attitude consistant à douter ou à ne pas adhérer sans preuve suffisante.",
+    "definition_simple": "Attitude consistant à douter ou à ne pas adhérer sans preuve suffisante.",
+    "exemple_courant": "Il accueille cette promesse avec scepticisme.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "hesitation-01",
+    "mot": "hésitation",
+    "nature": "nom féminin",
+    "sens": "Incertitude qui retarde une décision ou une action.",
+    "definition_simple": "Incertitude qui retarde une décision ou une action.",
+    "exemple_courant": "Les pauses révèlent son hésitation.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "mefiance-01",
+    "mot": "méfiance",
+    "nature": "nom féminin",
+    "sens": "Attitude de réserve liée à un manque de confiance.",
+    "definition_simple": "Attitude de réserve liée à un manque de confiance.",
+    "exemple_courant": "Il observe son rival avec méfiance.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "reserve-01",
+    "mot": "réservé",
+    "nature": "adjectif",
+    "sens": "Qui exprime peu ses sentiments ou ses opinions ; peut aussi marquer une réticence.",
+    "definition_simple": "Qui exprime peu ses sentiments ou ses opinions ; peut aussi marquer une réticence.",
+    "exemple_courant": "Le personnage demeure réservé.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "rancunier-01",
+    "mot": "rancunier",
+    "nature": "adjectif",
+    "sens": "Qui conserve durablement le souvenir amer d'un tort subi.",
+    "definition_simple": "Qui conserve durablement le souvenir amer d'un tort subi.",
+    "exemple_courant": "Son attitude rancunière entretient le conflit.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "agressif-01",
+    "mot": "agressif",
+    "nature": "adjectif",
+    "sens": "Qui manifeste une hostilité ou une tendance à attaquer.",
+    "definition_simple": "Qui manifeste une hostilité ou une tendance à attaquer.",
+    "exemple_courant": "Le ton agressif accentue la tension.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "honte-01",
+    "mot": "honte",
+    "nature": "nom féminin",
+    "sens": "Sentiment pénible lié à la conscience d'un acte ou d'une situation jugés dévalorisants.",
+    "definition_simple": "Sentiment pénible lié à la conscience d'un acte ou d'une situation jugés dévalorisants.",
+    "exemple_courant": "Il éprouve de la honte après son mensonge.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "embarras-01",
+    "mot": "embarras",
+    "nature": "nom masculin",
+    "sens": "Gêne ou difficulté à agir, à répondre ou à choisir.",
+    "definition_simple": "Gêne ou difficulté à agir, à répondre ou à choisir.",
+    "exemple_courant": "Son silence révèle son embarras.",
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "convaincant-01",
+    "mot": "convaincant",
+    "nature": "adjectif",
+    "sens": "Qui emporte ou peut emporter l'adhésion par sa force persuasive.",
+    "definition_simple": "Qui emporte ou peut emporter l'adhésion par sa force persuasive.",
+    "exemple_courant": "Cet argument est convaincant.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "remarquable-01",
+    "mot": "remarquable",
+    "nature": "adjectif",
+    "sens": "Qui mérite d'être remarqué par une qualité ou un caractère particulier.",
+    "definition_simple": "Qui mérite d'être remarqué par une qualité ou un caractère particulier.",
+    "exemple_courant": "Le passage présente une remarquable précision.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "incoherent-01",
+    "mot": "incohérent",
+    "nature": "adjectif",
+    "sens": "Dont les éléments ne s'accordent pas logiquement.",
+    "definition_simple": "Dont les éléments ne s'accordent pas logiquement.",
+    "exemple_courant": "Son raisonnement est incohérent.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "infonde-01",
+    "mot": "infondé",
+    "nature": "adjectif",
+    "sens": "Qui ne repose pas sur des raisons ou des preuves suffisantes.",
+    "definition_simple": "Qui ne repose pas sur des raisons ou des preuves suffisantes.",
+    "exemple_courant": "Cette accusation est infondée.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "derisoire-01",
+    "mot": "dérisoire",
+    "nature": "adjectif",
+    "sens": "Si faible ou insignifiant qu'il paraît ridicule ou négligeable.",
+    "definition_simple": "Si faible ou insignifiant qu'il paraît ridicule ou négligeable.",
+    "exemple_courant": "La récompense paraît dérisoire.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "banal-01",
+    "mot": "banal",
+    "nature": "adjectif",
+    "sens": "Courant, sans originalité particulière.",
+    "definition_simple": "Courant, sans originalité particulière.",
+    "exemple_courant": "Le récit commence par une scène banale.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "artificiel-01",
+    "mot": "artificiel",
+    "nature": "adjectif",
+    "sens": "Produit par l'intervention humaine plutôt que naturellement ; au figuré, qui manque de naturel.",
+    "definition_simple": "Produit par l'intervention humaine plutôt que naturellement ; au figuré, qui manque de naturel.",
+    "exemple_courant": "Le dialogue paraît artificiel.",
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "certainement-01",
+    "mot": "certainement",
+    "nature": "adverbe",
+    "sens": "Marque une certitude ou une forte conviction du locuteur, selon le contexte.",
+    "definition_simple": "Marque une certitude ou une forte conviction du locuteur, selon le contexte.",
+    "exemple_courant": "Il a certainement compris l'allusion.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "indubitablement-01",
+    "mot": "indubitablement",
+    "nature": "adverbe",
+    "sens": "D'une manière présentée comme ne laissant aucun doute.",
+    "definition_simple": "D'une manière présentée comme ne laissant aucun doute.",
+    "exemple_courant": "Ce passage constitue indubitablement un tournant.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "incontestablement-01",
+    "mot": "incontestablement",
+    "nature": "adverbe",
+    "sens": "D'une manière présentée comme ne pouvant être contestée.",
+    "definition_simple": "D'une manière présentée comme ne pouvant être contestée.",
+    "exemple_courant": "Cette scène est incontestablement importante.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "probablement-01",
+    "mot": "probablement",
+    "nature": "adverbe",
+    "sens": "Selon ce qui paraît le plus probable.",
+    "definition_simple": "Selon ce qui paraît le plus probable.",
+    "exemple_courant": "Il agit probablement par crainte.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "possible-01",
+    "mot": "possible",
+    "nature": "adjectif",
+    "sens": "Qui peut se produire, exister ou être envisagé.",
+    "definition_simple": "Qui peut se produire, exister ou être envisagé.",
+    "exemple_courant": "Cette interprétation est possible.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "eventuellement-01",
+    "mot": "éventuellement",
+    "nature": "adverbe",
+    "sens": "Si les circonstances le permettent ou l'exigent ; marque une possibilité.",
+    "definition_simple": "Si les circonstances le permettent ou l'exigent ; marque une possibilité.",
+    "exemple_courant": "On pourrait éventuellement rapprocher ces passages.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "soi-disant-01",
+    "mot": "soi-disant",
+    "nature": "adjectif invariable ou adverbe",
+    "sens": "Présente une qualité revendiquée ou une affirmation avec une prise de distance.",
+    "definition_simple": "Présente une qualité revendiquée ou une affirmation avec une prise de distance.",
+    "exemple_courant": "Ce soi-disant expert ne fournit aucune preuve.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "apparemment-01",
+    "mot": "apparemment",
+    "nature": "adverbe",
+    "sens": "D'après ce qui semble être le cas, sans garantie de certitude.",
+    "definition_simple": "D'après ce qui semble être le cas, sans garantie de certitude.",
+    "exemple_courant": "Le personnage est apparemment rassuré.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "supposement-01",
+    "mot": "supposément",
+    "nature": "adverbe",
+    "sens": "Selon une supposition ou une affirmation qui n'est pas établie.",
+    "definition_simple": "Selon une supposition ou une affirmation qui n'est pas établie.",
+    "exemple_courant": "Le document est supposément authentique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "ambigu-01",
+    "mot": "ambigu",
+    "nature": "adjectif",
+    "sens": "Qui peut recevoir plusieurs interprétations ou dont le sens n'est pas clair.",
+    "definition_simple": "Qui peut recevoir plusieurs interprétations ou dont le sens n'est pas clair.",
+    "exemple_courant": "La réponse du personnage demeure ambiguë.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "objectif-01",
+    "mot": "objectif",
+    "nature": "adjectif",
+    "sens": "Qui cherche à s'appuyer sur les faits plutôt que sur les préférences personnelles.",
+    "definition_simple": "Qui cherche à s'appuyer sur les faits plutôt que sur les préférences personnelles.",
+    "exemple_courant": "Le narrateur adopte en apparence un ton objectif.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  }
+]
