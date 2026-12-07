@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "groups": [
+    {
+      "id": "portrait",
+      "terms": [
+        {
+          "word": "frêle",
+          "ids": [
+            "frele-01"
+          ]
+        },
+        {
+          "word": "décharné",
+          "ids": []
+        },
+        {
+          "word": "élancé",
+          "ids": []
+        },
+        {
+          "word": "robuste",
+          "ids": []
+        },
+        {
+          "word": "voûté",
+          "ids": []
+        },
+        {
+          "word": "émacié",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "paysage",
+      "terms": [
+        {
+          "word": "escarpé",
+          "ids": [
+            "escarpe-01"
+          ]
+        },
+        {
+          "word": "aride",
+          "ids": [
+            "aride-01"
+          ]
+        },
+        {
+          "word": "luxuriant",
+          "ids": []
+        },
+        {
+          "word": "verdoyant",
+          "ids": []
+        },
+        {
+          "word": "rocailleux",
+          "ids": []
+        },
+        {
+          "word": "désolé",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "habitat",
+      "terms": [
+        {
+          "word": "vétuste",
+          "ids": []
+        },
+        {
+          "word": "exigu",
+          "ids": []
+        },
+        {
+          "word": "insalubre",
+          "ids": [
+            "insalubre-01"
+          ]
+        },
+        {
+          "word": "exposé",
+          "ids": []
+        },
+        {
+          "word": "délabré",
+          "ids": []
+        },
+        {
+          "word": "opulent",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "lumiere",
+      "terms": [
+        {
+          "word": "blafard",
+          "ids": []
+        },
+        {
+          "word": "tamisé",
+          "ids": []
+        },
+        {
+          "word": "éclatant",
+          "ids": []
+        },
+        {
+          "word": "lugubre",
+          "ids": []
+        },
+        {
+          "word": "crépusculaire",
+          "ids": []
+        },
+        {
+          "word": "chatoyant",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "couleurs",
+      "terms": [
+        {
+          "word": "terne",
+          "ids": []
+        },
+        {
+          "word": "diaphane",
+          "ids": []
+        },
+        {
+          "word": "écarlate",
+          "ids": [
+            "ecarlate-01"
+          ]
+        },
+        {
+          "word": "livide",
+          "ids": []
+        },
+        {
+          "word": "irisé",
+          "ids": []
+        },
+        {
+          "word": "opalescent",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "sons",
+      "terms": [
+        {
+          "word": "cristallin",
+          "ids": []
+        },
+        {
+          "word": "rauque",
+          "ids": []
+        },
+        {
+          "word": "strident",
+          "ids": []
+        },
+        {
+          "word": "assourdissant",
+          "ids": []
+        },
+        {
+          "word": "feutré",
+          "ids": []
+        },
+        {
+          "word": "discordant",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "odeurs",
+      "terms": [
+        {
+          "word": "âcre",
+          "ids": []
+        },
+        {
+          "word": "suave",
+          "ids": []
+        },
+        {
+          "word": "nauséabond",
+          "ids": []
+        },
+        {
+          "word": "entêtant",
+          "ids": []
+        },
+        {
+          "word": "putride",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "toucher",
+      "terms": [
+        {
+          "word": "calleux",
+          "ids": []
+        },
+        {
+          "word": "rugueux",
+          "ids": []
+        },
+        {
+          "word": "soyeux",
+          "ids": []
+        },
+        {
+          "word": "visqueux",
+          "ids": []
+        },
+        {
+          "word": "abrasif",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "mouvement",
+      "terms": [
+        {
+          "word": "furtif",
+          "ids": []
+        },
+        {
+          "word": "saccadé",
+          "ids": []
+        },
+        {
+          "word": "nonchalant",
+          "ids": []
+        },
+        {
+          "word": "précipité",
+          "ids": []
+        },
+        {
+          "word": "majestueux",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "regard",
+      "terms": [
+        {
+          "word": "contempler",
+          "ids": []
+        },
+        {
+          "word": "scruter",
+          "ids": []
+        },
+        {
+          "word": "observer",
+          "ids": []
+        },
+        {
+          "word": "dévisager",
+          "ids": []
+        },
+        {
+          "word": "entrevoir",
+          "ids": []
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "uniqueWords": 56,
+    "existing": 5,
+    "notFound": 51,
+    "drafts": 17
+  },
+  "drafts": [
+    {
+      "word": "décharné",
+      "nature": "adjectif",
+      "definition": "Qui a très peu de chair, au point de laisser deviner les os.",
+      "construction": "un visage décharné",
+      "example": "Le portrait insiste sur la maigreur du personnage en évoquant son visage décharné."
+    },
+    {
+      "word": "élancé",
+      "nature": "adjectif",
+      "definition": "Dont la silhouette est haute et mince.",
+      "construction": "une silhouette élancée",
+      "example": "La silhouette élancée du personnage se détache dans l’encadrement de la porte."
+    },
+    {
+      "word": "émacié",
+      "nature": "adjectif",
+      "definition": "Très amaigri, notamment à la suite d’une maladie ou de privations.",
+      "construction": "des traits émaciés",
+      "example": "Les traits émaciés du personnage suggèrent les privations qu’il a subies."
+    },
+    {
+      "word": "vétuste",
+      "nature": "adjectif",
+      "definition": "Dégradé par l’ancienneté et l’usure.",
+      "construction": "un bâtiment vétuste",
+      "example": "La description du bâtiment vétuste souligne son mauvais état."
+    },
+    {
+      "word": "exigu",
+      "nature": "adjectif",
+      "definition": "Qui offre très peu d’espace.",
+      "construction": "une chambre exiguë",
+      "example": "L’exiguïté de la chambre contribue à l’impression d’enfermement."
+    },
+    {
+      "word": "luxuriant",
+      "nature": "adjectif",
+      "definition": "Qui pousse ou se développe avec une grande abondance.",
+      "construction": "une végétation luxuriante",
+      "example": "La végétation luxuriante donne une impression de profusion."
+    },
+    {
+      "word": "blafard",
+      "nature": "adjectif",
+      "definition": "D’une pâleur terne, souvent peu agréable.",
+      "construction": "une lumière blafarde",
+      "example": "La lumière blafarde contribue à l’atmosphère inquiétante."
+    },
+    {
+      "word": "diaphane",
+      "nature": "adjectif",
+      "definition": "Qui laisse passer la lumière ; par extension, très pâle ou délicat.",
+      "construction": "un voile diaphane",
+      "example": "Le voile diaphane laisse deviner la silhouette."
+    },
+    {
+      "word": "chatoyant",
+      "nature": "adjectif",
+      "definition": "Qui présente des reflets changeants et brillants.",
+      "construction": "des étoffes chatoyantes",
+      "example": "Les étoffes chatoyantes suggèrent le luxe du décor."
+    },
+    {
+      "word": "rauque",
+      "nature": "adjectif",
+      "definition": "Dont le son est rude et généralement grave.",
+      "construction": "une voix rauque",
+      "example": "La voix rauque du personnage contraste avec la douceur de ses paroles."
+    },
+    {
+      "word": "strident",
+      "nature": "adjectif",
+      "definition": "Dont le son est aigu et perçant.",
+      "construction": "un cri strident",
+      "example": "Le cri strident rompt brutalement le silence."
+    },
+    {
+      "word": "âcre",
+      "nature": "adjectif",
+      "definition": "Qui irrite le goût ou l’odorat.",
+      "construction": "une odeur âcre",
+      "example": "L’odeur âcre de la fumée rend la scène plus concrète."
+    },
+    {
+      "word": "suave",
+      "nature": "adjectif",
+      "definition": "D’une douceur agréable aux sens.",
+      "construction": "un parfum suave",
+      "example": "Le parfum suave participe à la sensualité de la description."
+    },
+    {
+      "word": "calleux",
+      "nature": "adjectif",
+      "definition": "Qui présente des callosités, des épaississements de la peau.",
+      "construction": "des mains calleuses",
+      "example": "Les mains calleuses peuvent suggérer un travail manuel répété."
+    },
+    {
+      "word": "furtif",
+      "nature": "adjectif",
+      "definition": "Qui cherche à passer inaperçu ou se produit très brièvement.",
+      "construction": "un regard furtif",
+      "example": "Le regard furtif du personnage suggère sa volonté de rester discret."
+    },
+    {
+      "word": "scruter",
+      "nature": "verbe",
+      "definition": "Examiner avec attention pour découvrir quelque chose.",
+      "construction": "scruter l’horizon",
+      "example": "Le personnage scrute l’horizon à la recherche d’un signe."
+    },
+    {
+      "word": "dévisager",
+      "nature": "verbe",
+      "definition": "Regarder attentivement le visage de quelqu’un, souvent avec insistance.",
+      "construction": "dévisager quelqu’un",
+      "example": "Le personnage dévisage son interlocuteur, ce qui peut traduire sa surprise."
+    }
+  ],
+  "limitations": [
+    "Exemples construits, non citations.",
+    "Connotations et effets à justifier par le contexte, non automatiques.",
+    "Recherche dans l’index uniquement ; vérifier variantes et sens avant création.",
+    "Aucune entrée active modifiée."
+  ]
+}
