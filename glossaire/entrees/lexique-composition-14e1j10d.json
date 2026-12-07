@@ -1,0 +1,590 @@
+[
+  {
+    "id": "anthropologie-01",
+    "mot": "anthropologie",
+    "nature": "nom féminin",
+    "sens": "Étude des êtres humains, de leurs sociétés et de leurs cultures.",
+    "definition_simple": "Étude des êtres humains, de leurs sociétés et de leurs cultures.",
+    "exemple_courant": "Un ouvrage d’anthropologie.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "anthropomorphisme-01",
+    "mot": "anthropomorphisme",
+    "nature": "nom masculin",
+    "sens": "Attribution de caractéristiques humaines à des animaux, des objets ou des êtres non humains.",
+    "definition_simple": "Attribution de caractéristiques humaines à des animaux, des objets ou des êtres non humains.",
+    "exemple_courant": "La fable recourt à l’anthropomorphisme.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "anthropocentrisme-01",
+    "mot": "anthropocentrisme",
+    "nature": "nom masculin",
+    "sens": "Conception qui place l’être humain au centre de la réflexion sur le monde.",
+    "definition_simple": "Conception qui place l’être humain au centre de la réflexion sur le monde.",
+    "exemple_courant": "Le récit remet en question l’anthropocentrisme.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "autobiographie-01",
+    "mot": "autobiographie",
+    "nature": "nom féminin",
+    "sens": "Récit rétrospectif dans lequel une personne raconte sa propre vie.",
+    "definition_simple": "Récit rétrospectif dans lequel une personne raconte sa propre vie.",
+    "exemple_courant": "Écrire une autobiographie.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "autoportrait-01",
+    "mot": "autoportrait",
+    "nature": "nom masculin",
+    "sens": "Représentation de soi-même, par l’image ou par les mots.",
+    "definition_simple": "Représentation de soi-même, par l’image ou par les mots.",
+    "exemple_courant": "Le poème prend la forme d’un autoportrait.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "autocritique-01",
+    "mot": "autocritique",
+    "nature": "nom féminin",
+    "sens": "Examen critique de ses propres actes, idées ou productions.",
+    "definition_simple": "Examen critique de ses propres actes, idées ou productions.",
+    "exemple_courant": "Faire son autocritique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "biographie-01",
+    "mot": "biographie",
+    "nature": "nom féminin",
+    "sens": "Récit de la vie d’une personne, écrit par une autre personne.",
+    "definition_simple": "Récit de la vie d’une personne, écrit par une autre personne.",
+    "exemple_courant": "Lire une biographie de Rimbaud.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "bibliographie-01",
+    "mot": "bibliographie",
+    "nature": "nom féminin",
+    "sens": "Liste de documents ou d’ouvrages relatifs à un sujet ou utilisés dans un travail.",
+    "definition_simple": "Liste de documents ou d’ouvrages relatifs à un sujet ou utilisés dans un travail.",
+    "exemple_courant": "Joindre une bibliographie à son exposé.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "calligraphie-01",
+    "mot": "calligraphie",
+    "nature": "nom féminin",
+    "sens": "Art de former des lettres avec soin et élégance.",
+    "definition_simple": "Art de former des lettres avec soin et élégance.",
+    "exemple_courant": "Admirer la calligraphie d’un manuscrit.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "cartographie-01",
+    "mot": "cartographie",
+    "nature": "nom féminin",
+    "sens": "Ensemble des techniques de réalisation et d’étude des cartes.",
+    "definition_simple": "Ensemble des techniques de réalisation et d’étude des cartes.",
+    "exemple_courant": "La cartographie permet de représenter un territoire.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "sociologie-01",
+    "mot": "sociologie",
+    "nature": "nom féminin",
+    "sens": "Étude scientifique des sociétés et des relations sociales.",
+    "definition_simple": "Étude scientifique des sociétés et des relations sociales.",
+    "exemple_courant": "Une enquête de sociologie.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "mythologie-01",
+    "mot": "mythologie",
+    "nature": "nom féminin",
+    "sens": "Ensemble des mythes d’une culture ; étude de ces mythes.",
+    "definition_simple": "Ensemble des mythes d’une culture ; étude de ces mythes.",
+    "exemple_courant": "Une référence à la mythologie grecque.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "democratie-01",
+    "mot": "démocratie",
+    "nature": "nom féminin",
+    "sens": "Régime politique dans lequel le pouvoir appartient au peuple, directement ou par ses représentants.",
+    "definition_simple": "Régime politique dans lequel le pouvoir appartient au peuple, directement ou par ses représentants.",
+    "exemple_courant": "Le texte défend les principes de la démocratie.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "aristocratie-01",
+    "mot": "aristocratie",
+    "nature": "nom féminin",
+    "sens": "Régime dans lequel le pouvoir appartient à une élite ; désigne aussi une classe sociale privilégiée.",
+    "definition_simple": "Régime dans lequel le pouvoir appartient à une élite ; désigne aussi une classe sociale privilégiée.",
+    "exemple_courant": "Le roman décrit les habitudes de l’aristocratie.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "technocratie-01",
+    "mot": "technocratie",
+    "nature": "nom féminin",
+    "sens": "Organisation du pouvoir donnant une place prépondérante aux experts et aux techniciens.",
+    "definition_simple": "Organisation du pouvoir donnant une place prépondérante aux experts et aux techniciens.",
+    "exemple_courant": "Le débat porte sur les limites de la technocratie.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "bibliophile-01",
+    "mot": "bibliophile",
+    "nature": "nom et adjectif",
+    "sens": "Personne qui aime les livres, notamment les éditions rares ou précieuses ; qui manifeste cet intérêt.",
+    "definition_simple": "Personne qui aime les livres, notamment les éditions rares ou précieuses ; qui manifeste cet intérêt.",
+    "exemple_courant": "Un collectionneur bibliophile.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "francophile-01",
+    "mot": "francophile",
+    "nature": "nom et adjectif",
+    "sens": "Qui apprécie la France, sa langue ou sa culture.",
+    "definition_simple": "Qui apprécie la France, sa langue ou sa culture.",
+    "exemple_courant": "Un écrivain francophile.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "cinephile-01",
+    "mot": "cinéphile",
+    "nature": "nom et adjectif",
+    "sens": "Qui aime particulièrement le cinéma.",
+    "definition_simple": "Qui aime particulièrement le cinéma.",
+    "exemple_courant": "Une spectatrice cinéphile.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "xenophobe-01",
+    "mot": "xénophobe",
+    "nature": "nom et adjectif",
+    "sens": "Qui manifeste une hostilité envers les étrangers ou les personnes perçues comme étrangères.",
+    "definition_simple": "Qui manifeste une hostilité envers les étrangers ou les personnes perçues comme étrangères.",
+    "exemple_courant": "Le texte dénonce un discours xénophobe.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "technophobe-01",
+    "mot": "technophobe",
+    "nature": "nom et adjectif",
+    "sens": "Qui éprouve une forte réticence ou aversion envers les technologies.",
+    "definition_simple": "Qui éprouve une forte réticence ou aversion envers les technologies.",
+    "exemple_courant": "Un personnage technophobe.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "claustrophobe-01",
+    "mot": "claustrophobe",
+    "nature": "nom et adjectif",
+    "sens": "Qui éprouve une peur intense des espaces clos.",
+    "definition_simple": "Qui éprouve une peur intense des espaces clos.",
+    "exemple_courant": "Un personnage claustrophobe redoute les ascenseurs.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "polyphonie-01",
+    "mot": "polyphonie",
+    "nature": "nom féminin",
+    "sens": "Présence de plusieurs voix simultanées en musique ; en littérature, coexistence de plusieurs voix ou points de vue.",
+    "definition_simple": "Présence de plusieurs voix simultanées en musique ; en littérature, coexistence de plusieurs voix ou points de vue.",
+    "exemple_courant": "La polyphonie du roman fait entendre des perspectives différentes.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "polytheisme-01",
+    "mot": "polythéisme",
+    "nature": "nom masculin",
+    "sens": "Croyance en plusieurs divinités.",
+    "definition_simple": "Croyance en plusieurs divinités.",
+    "exemple_courant": "Le polythéisme de la Grèce antique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "monotheisme-01",
+    "mot": "monothéisme",
+    "nature": "nom masculin",
+    "sens": "Croyance en un seul Dieu.",
+    "definition_simple": "Croyance en un seul Dieu.",
+    "exemple_courant": "Étudier le monothéisme dans l’histoire des religions.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "monochrome-01",
+    "mot": "monochrome",
+    "nature": "nom et adjectif",
+    "sens": "Qui est réalisé dans une seule couleur ou dans les nuances de celle-ci.",
+    "definition_simple": "Qui est réalisé dans une seule couleur ou dans les nuances de celle-ci.",
+    "exemple_courant": "Une peinture monochrome.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "pseudoscience-01",
+    "mot": "pseudoscience",
+    "nature": "nom féminin",
+    "sens": "Ensemble de pratiques ou d’affirmations présentées comme scientifiques sans satisfaire aux exigences de la démarche scientifique.",
+    "definition_simple": "Ensemble de pratiques ou d’affirmations présentées comme scientifiques sans satisfaire aux exigences de la démarche scientifique.",
+    "exemple_courant": "Distinguer une science d’une pseudoscience.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "pseudo-intellectuel-01",
+    "mot": "pseudo-intellectuel",
+    "nature": "nom et adjectif",
+    "sens": "Terme péjoratif désignant une personne à laquelle on attribue une apparence d’activité intellectuelle sans réelle profondeur.",
+    "definition_simple": "Terme péjoratif désignant une personne à laquelle on attribue une apparence d’activité intellectuelle sans réelle profondeur.",
+    "exemple_courant": "Le satiriste caricature un pseudo-intellectuel.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "pseudonyme-01",
+    "mot": "pseudonyme",
+    "nature": "nom masculin",
+    "sens": "Nom choisi pour remplacer son nom véritable dans certaines activités.",
+    "definition_simple": "Nom choisi pour remplacer son nom véritable dans certaines activités.",
+    "exemple_courant": "Publier un roman sous un pseudonyme.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "chronologie-01",
+    "mot": "chronologie",
+    "nature": "nom féminin",
+    "sens": "Ordre dans lequel les événements se succèdent dans le temps.",
+    "definition_simple": "Ordre dans lequel les événements se succèdent dans le temps.",
+    "exemple_courant": "Reconstituer la chronologie du récit.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "chronometre-01",
+    "mot": "chronomètre",
+    "nature": "nom masculin",
+    "sens": "Instrument permettant de mesurer précisément une durée.",
+    "definition_simple": "Instrument permettant de mesurer précisément une durée.",
+    "exemple_courant": "Utiliser un chronomètre pendant un exercice oral.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "chronophotographie-01",
+    "mot": "chronophotographie",
+    "nature": "nom féminin",
+    "sens": "Technique photographique qui enregistre les phases successives d’un mouvement.",
+    "definition_simple": "Technique photographique qui enregistre les phases successives d’un mouvement.",
+    "exemple_courant": "Une chronophotographie décompose le mouvement.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "homonyme-01",
+    "mot": "homonyme",
+    "nature": "nom et adjectif",
+    "sens": "Mot qui se prononce ou s’écrit comme un autre mot de sens différent.",
+    "definition_simple": "Mot qui se prononce ou s’écrit comme un autre mot de sens différent.",
+    "exemple_courant": "Les mots verre et vers sont des homonymes.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "multicolore-01",
+    "mot": "multicolore",
+    "nature": "adjectif",
+    "sens": "Qui présente plusieurs couleurs.",
+    "definition_simple": "Qui présente plusieurs couleurs.",
+    "exemple_courant": "Une étoffe multicolore.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "multilingue-01",
+    "mot": "multilingue",
+    "nature": "adjectif",
+    "sens": "Qui utilise plusieurs langues ou concerne plusieurs langues.",
+    "definition_simple": "Qui utilise plusieurs langues ou concerne plusieurs langues.",
+    "exemple_courant": "Un dictionnaire multilingue.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "multiforme-01",
+    "mot": "multiforme",
+    "nature": "adjectif",
+    "sens": "Qui présente plusieurs formes ou aspects.",
+    "definition_simple": "Qui présente plusieurs formes ou aspects.",
+    "exemple_courant": "Une critique sociale multiforme.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "omnipotent-01",
+    "mot": "omnipotent",
+    "nature": "adjectif",
+    "sens": "Qui possède un pouvoir sans limites.",
+    "definition_simple": "Qui possède un pouvoir sans limites.",
+    "exemple_courant": "Un souverain présenté comme omnipotent.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "interculturel-01",
+    "mot": "interculturel",
+    "nature": "adjectif",
+    "sens": "Qui concerne les échanges ou relations entre différentes cultures.",
+    "definition_simple": "Qui concerne les échanges ou relations entre différentes cultures.",
+    "exemple_courant": "Un dialogue interculturel.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "interdisciplinaire-01",
+    "mot": "interdisciplinaire",
+    "nature": "adjectif",
+    "sens": "Qui associe plusieurs disciplines dans une même démarche.",
+    "definition_simple": "Qui associe plusieurs disciplines dans une même démarche.",
+    "exemple_courant": "Un projet interdisciplinaire.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "intertextualite-01",
+    "mot": "intertextualité",
+    "nature": "nom féminin",
+    "sens": "Ensemble des relations qu’un texte entretient avec d’autres textes, notamment par citation, allusion ou réécriture.",
+    "definition_simple": "Ensemble des relations qu’un texte entretient avec d’autres textes, notamment par citation, allusion ou réécriture.",
+    "exemple_courant": "L’intertextualité enrichit l’interprétation du poème.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "transatlantique-01",
+    "mot": "transatlantique",
+    "nature": "adjectif",
+    "sens": "Qui traverse l’Atlantique ou concerne les relations entre ses deux rives.",
+    "definition_simple": "Qui traverse l’Atlantique ou concerne les relations entre ses deux rives.",
+    "exemple_courant": "Une traversée transatlantique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "transfrontalier-01",
+    "mot": "transfrontalier",
+    "nature": "adjectif",
+    "sens": "Qui traverse une frontière ou concerne plusieurs territoires de part et d’autre d’une frontière.",
+    "definition_simple": "Qui traverse une frontière ou concerne plusieurs territoires de part et d’autre d’une frontière.",
+    "exemple_courant": "Un projet transfrontalier.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  },
+  {
+    "id": "transcontinental-01",
+    "mot": "transcontinental",
+    "nature": "adjectif",
+    "sens": "Qui traverse un continent ou relie des continents.",
+    "definition_simple": "Qui traverse un continent ou relie des continents.",
+    "exemple_courant": "Une liaison transcontinentale.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "complementaire",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi"
+  }
+]
