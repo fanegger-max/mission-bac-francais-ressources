@@ -191,7 +191,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "passager-01"
+    ]
   },
   {
     "id": "boheme-01",
@@ -604,6 +607,9 @@
     "statut": "valide",
     "confusions": [
       "Charnel évoque souvent le désir physique, tandis que corporel peut simplement concerner le corps."
+    ],
+    "entrees_associees": [
+      "sensualite-01"
     ]
   },
   {
@@ -657,7 +663,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "intemporel-01"
+    ]
   },
   {
     "id": "codifie-01",
