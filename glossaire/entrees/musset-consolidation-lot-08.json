@@ -18,6 +18,9 @@
     "statut": "valide",
     "famille": [
       "dual"
+    ],
+    "entrees_associees": [
+      "ambivalence-01"
     ]
   },
   {
@@ -350,7 +353,8 @@
       "nuancé"
     ],
     "entrees_associees": [
-      "relativiser-01"
+      "relativiser-01",
+      "reducteur-01"
     ],
     "confusions": [
       "Nuancer apporte des distinctions ; relativiser replace une affirmation dans son contexte pour en limiter la portée."
