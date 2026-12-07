@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "status": "audit-index",
+  "entries": 946,
+  "uniqueIds": 946,
+  "statusCounts": {
+    "valide": 946
+  },
+  "priorityCounts": {
+    "complementaire": 216,
+    "fondamental": 730
+  },
+  "categories": {
+    "vocabulaire-ancien": 70,
+    "notions-grammaticales": 21,
+    "general-abstrait": 295,
+    "relations-humaines": 83,
+    "verbes-analyse": 94,
+    "notions-litteraires": 139,
+    "jugement-valeurs": 84,
+    "emotions-sentiments": 68,
+    "vocabulaire-concret": 66,
+    "histoire-culture": 113,
+    "methodologie": 18,
+    "connecteurs-logiques": 1,
+    "verbes-consigne": 11
+  },
+  "audit": [
+    {
+      "domain": "analyse et argumentation",
+      "terms": [
+        {
+          "word": "affirmer",
+          "matches": [
+            {
+              "id": "affirmer-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "objecter",
+          "matches": []
+        },
+        {
+          "word": "concéder",
+          "matches": []
+        },
+        {
+          "word": "contester",
+          "matches": []
+        },
+        {
+          "word": "étayer",
+          "matches": [
+            {
+              "id": "etayer-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "corroborer",
+          "matches": []
+        },
+        {
+          "word": "récuser",
+          "matches": [
+            {
+              "id": "recuser-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "infirmer",
+          "matches": []
+        },
+        {
+          "word": "relativiser",
+          "matches": [
+            {
+              "id": "relativiser-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "persuader",
+          "matches": [
+            {
+              "id": "persuader-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "convaincre",
+          "matches": [
+            {
+              "id": "convaincre-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "réfuter",
+          "matches": [
+            {
+              "id": "refuter-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "invoquer",
+          "matches": [
+            {
+              "id": "invoquer-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "expliciter",
+          "matches": [
+            {
+              "id": "expliciter-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "nuancer",
+          "matches": [
+            {
+              "id": "nuancer-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "démontrer",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "domain": "sentiments et attitudes",
+      "terms": [
+        {
+          "word": "affliction",
+          "matches": []
+        },
+        {
+          "word": "mélancolie",
+          "matches": [
+            {
+              "id": "melancolie-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "désarroi",
+          "matches": []
+        },
+        {
+          "word": "accablement",
+          "matches": []
+        },
+        {
+          "word": "irritation",
+          "matches": []
+        },
+        {
+          "word": "indignation",
+          "matches": []
+        },
+        {
+          "word": "exaspération",
+          "matches": []
+        },
+        {
+          "word": "fureur",
+          "matches": []
+        },
+        {
+          "word": "appréhension",
+          "matches": []
+        },
+        {
+          "word": "effroi",
+          "matches": []
+        },
+        {
+          "word": "épouvante",
+          "matches": [
+            {
+              "id": "epouvante-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "circonspect",
+          "matches": []
+        },
+        {
+          "word": "désinvolte",
+          "matches": []
+        },
+        {
+          "word": "vindicatif",
+          "matches": []
+        },
+        {
+          "word": "impétueux",
+          "matches": [
+            {
+              "id": "impetueux-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "taciturne",
+          "matches": []
+        },
+        {
+          "word": "réticence",
+          "matches": []
+        },
+        {
+          "word": "perplexité",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "domain": "jugement et modalisation",
+      "terms": [
+        {
+          "word": "assurément",
+          "matches": []
+        },
+        {
+          "word": "vraisemblablement",
+          "matches": []
+        },
+        {
+          "word": "prétendument",
+          "matches": [
+            {
+              "id": "pretendument-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "manifestement",
+          "matches": []
+        },
+        {
+          "word": "insipide",
+          "matches": []
+        },
+        {
+          "word": "indigent",
+          "matches": []
+        },
+        {
+          "word": "fallacieux",
+          "matches": []
+        },
+        {
+          "word": "spécieux",
+          "matches": []
+        },
+        {
+          "word": "outrancier",
+          "matches": []
+        },
+        {
+          "word": "subtil",
+          "matches": []
+        },
+        {
+          "word": "probant",
+          "matches": []
+        },
+        {
+          "word": "judicieux",
+          "matches": []
+        },
+        {
+          "word": "éloquent",
+          "matches": []
+        },
+        {
+          "word": "ambivalent",
+          "matches": []
+        },
+        {
+          "word": "équivoque",
+          "matches": [
+            {
+              "id": "equivoque-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "latent",
+          "matches": []
+        },
+        {
+          "word": "sous-jacent",
+          "matches": [
+            {
+              "id": "sous-jacent-01",
+              "status": "valide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "domain": "confusions",
+      "terms": [
+        {
+          "word": "allusion",
+          "matches": []
+        },
+        {
+          "word": "illusion",
+          "matches": [
+            {
+              "id": "illusion-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "évoquer",
+          "matches": [
+            {
+              "id": "evoquer-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "invoquer",
+          "matches": [
+            {
+              "id": "invoquer-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "éluder",
+          "matches": [
+            {
+              "id": "eluder-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "élucider",
+          "matches": [
+            {
+              "id": "elucider-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "empreint",
+          "matches": []
+        },
+        {
+          "word": "emprunt",
+          "matches": [
+            {
+              "id": "emprunt-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "oppressant",
+          "matches": [
+            {
+              "id": "oppressant-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "oppressif",
+          "matches": [
+            {
+              "id": "oppressif-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "éminent",
+          "matches": []
+        },
+        {
+          "word": "imminent",
+          "matches": []
+        },
+        {
+          "word": "sceptique",
+          "matches": []
+        },
+        {
+          "word": "septique",
+          "matches": []
+        },
+        {
+          "word": "censé",
+          "matches": []
+        },
+        {
+          "word": "sensé",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "domain": "composition savante",
+      "terms": [
+        {
+          "word": "anthropologie",
+          "matches": []
+        },
+        {
+          "word": "anthropomorphisme",
+          "matches": []
+        },
+        {
+          "word": "autoportrait",
+          "matches": []
+        },
+        {
+          "word": "autobiographie",
+          "matches": []
+        },
+        {
+          "word": "autocritique",
+          "matches": []
+        },
+        {
+          "word": "biographie",
+          "matches": []
+        },
+        {
+          "word": "bibliographie",
+          "matches": []
+        },
+        {
+          "word": "calligraphie",
+          "matches": []
+        },
+        {
+          "word": "idéologie",
+          "matches": []
+        },
+        {
+          "word": "mythologie",
+          "matches": []
+        },
+        {
+          "word": "psychologie",
+          "matches": [
+            {
+              "id": "psychologie-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "démocratie",
+          "matches": []
+        },
+        {
+          "word": "aristocratie",
+          "matches": []
+        },
+        {
+          "word": "technocratie",
+          "matches": []
+        },
+        {
+          "word": "bibliophile",
+          "matches": []
+        },
+        {
+          "word": "francophile",
+          "matches": []
+        },
+        {
+          "word": "xénophobe",
+          "matches": []
+        },
+        {
+          "word": "technophobe",
+          "matches": []
+        },
+        {
+          "word": "polysémie",
+          "matches": [
+            {
+              "id": "polysemie-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "polyphonie",
+          "matches": []
+        },
+        {
+          "word": "polythéisme",
+          "matches": []
+        },
+        {
+          "word": "monologue",
+          "matches": [
+            {
+              "id": "monologue-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "monothéisme",
+          "matches": []
+        },
+        {
+          "word": "monochrome",
+          "matches": []
+        },
+        {
+          "word": "pseudonyme",
+          "matches": []
+        },
+        {
+          "word": "pseudoscience",
+          "matches": []
+        },
+        {
+          "word": "chronologie",
+          "matches": []
+        },
+        {
+          "word": "anachronisme",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "domain": "description",
+      "terms": [
+        {
+          "word": "escarpé",
+          "matches": [
+            {
+              "id": "escarpe-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "aride",
+          "matches": [
+            {
+              "id": "aride-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "insalubre",
+          "matches": [
+            {
+              "id": "insalubre-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "vétuste",
+          "matches": []
+        },
+        {
+          "word": "exigu",
+          "matches": []
+        },
+        {
+          "word": "frêle",
+          "matches": [
+            {
+              "id": "frele-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "décharné",
+          "matches": []
+        },
+        {
+          "word": "élancé",
+          "matches": []
+        },
+        {
+          "word": "cristallin",
+          "matches": []
+        },
+        {
+          "word": "calleux",
+          "matches": []
+        }
+      ]
+    },
+    {
+      "domain": "relations sociales",
+      "terms": [
+        {
+          "word": "autonomie",
+          "matches": [
+            {
+              "id": "autonomie-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "indépendance",
+          "matches": []
+        },
+        {
+          "word": "émancipation",
+          "matches": [
+            {
+              "id": "emancipation-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "assujettissement",
+          "matches": []
+        },
+        {
+          "word": "oppression",
+          "matches": []
+        },
+        {
+          "word": "servitude",
+          "matches": [
+            {
+              "id": "servitude-01",
+              "status": "valide"
+            }
+          ]
+        },
+        {
+          "word": "domination",
+          "matches": [
+            {
+              "id": "domination-01",
+              "status": "valide"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Recherche normalisée dans l’index uniquement ; pas de validation des définitions ni des relations internes.",
+    "Liste de candidats ciblée, non exhaustive ; vérifier les variantes et les sens avant création."
+  ]
+}
