@@ -453,6 +453,20 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
     },
     {
+      "id": "allusion-01",
+      "mot": "allusion",
+      "cles": [
+        "allusion"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
+    },
+    {
       "id": "altruiste-01",
       "mot": "altruiste",
       "cles": [
@@ -1494,6 +1508,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
     },
     {
+      "id": "auteur-01",
+      "mot": "auteur",
+      "cles": [
+        "auteur"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
+    },
+    {
       "id": "authenticite-01",
       "mot": "authenticité",
       "cles": [
@@ -2172,6 +2200,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-06.json"
+    },
+    {
+      "id": "cense-01",
+      "mot": "censé",
+      "cles": [
+        "cense"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
     },
     {
       "id": "centre-sur-soi-01",
@@ -4244,6 +4286,34 @@
       "fichier": "entrees/rimbaud-consolidation-lot-01.json"
     },
     {
+      "id": "desinteressement-01",
+      "mot": "désintéressement",
+      "cles": [
+        "desinteressement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
+    },
+    {
+      "id": "desinteret-01",
+      "mot": "désintérêt",
+      "cles": [
+        "desinteret"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
+    },
+    {
       "id": "desinvolte-01",
       "mot": "désinvolte",
       "cles": [
@@ -4468,6 +4538,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
+    },
+    {
+      "id": "developper-01",
+      "mot": "développer",
+      "cles": [
+        "developper"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
     },
     {
       "id": "deverrouiller-01",
@@ -5263,6 +5347,20 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
     },
     {
+      "id": "eminent-01",
+      "mot": "éminent",
+      "cles": [
+        "eminent"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
+    },
+    {
       "id": "emouvoir-01",
       "mot": "émouvoir",
       "cles": [
@@ -5289,6 +5387,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
+    },
+    {
+      "id": "empreint-01",
+      "mot": "empreint",
+      "cles": [
+        "empreint"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
     },
     {
       "id": "emprise-01",
@@ -5447,6 +5559,34 @@
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
     },
     {
+      "id": "enonce-01",
+      "mot": "énoncé",
+      "cles": [
+        "enonce"
+      ],
+      "categories": [
+        "notions-grammaticales"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
+    },
+    {
+      "id": "enonciation-01",
+      "mot": "énonciation",
+      "cles": [
+        "enonciation"
+      ],
+      "categories": [
+        "notions-grammaticales"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
+    },
+    {
       "id": "entendre-01",
       "mot": "entendre",
       "cles": [
@@ -5543,6 +5683,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/therese-raquin-consolidation-lot-07.json"
+    },
+    {
+      "id": "enveloppe-01",
+      "mot": "enveloppe",
+      "cles": [
+        "enveloppe"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
     },
     {
       "id": "envisager-01",
@@ -7629,6 +7783,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
+    },
+    {
+      "id": "imminent-01",
+      "mot": "imminent",
+      "cles": [
+        "imminent"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
     },
     {
       "id": "impassible-01",
@@ -10129,6 +10297,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
+    },
+    {
+      "id": "narrateur-01",
+      "mot": "narrateur",
+      "cles": [
+        "narrateur"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
     },
     {
       "id": "nationalisme-01",
@@ -13970,6 +14152,20 @@
       "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
+      "id": "sceptique-01",
+      "mot": "sceptique",
+      "cles": [
+        "sceptique"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
+    },
+    {
       "id": "schako-01",
       "mot": "schako",
       "cles": [
@@ -14196,6 +14392,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-07.json"
     },
     {
+      "id": "sense-01",
+      "mot": "sensé",
+      "cles": [
+        "sense"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
+    },
+    {
       "id": "sensualite-01",
       "mot": "sensualité",
       "cles": [
@@ -14208,6 +14418,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "septique-01",
+      "mot": "septique",
+      "cles": [
+        "septique"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-confusions-14e1j10g.json"
     },
     {
       "id": "serment-01",
