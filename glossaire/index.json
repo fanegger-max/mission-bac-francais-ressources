@@ -228,6 +228,20 @@
       "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
     },
     {
+      "id": "affranchissement-01",
+      "mot": "affranchissement",
+      "cles": [
+        "affranchissement"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
+    },
+    {
       "id": "affrontement-01",
       "mot": "affrontement",
       "cles": [
@@ -608,6 +622,20 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
     },
     {
+      "id": "antagonisme-01",
+      "mot": "antagonisme",
+      "cles": [
+        "antagonisme"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
+    },
+    {
       "id": "anticiper-01",
       "mot": "anticiper",
       "cles": [
@@ -903,6 +931,21 @@
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
     },
     {
+      "id": "arrivisme-01",
+      "mot": "arrivisme",
+      "cles": [
+        "arrivisme"
+      ],
+      "categories": [
+        "relations-humaines",
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
+    },
+    {
       "id": "arroseur-arrose-01",
       "mot": "arroseur arrosé",
       "cles": [
@@ -915,6 +958,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-05.json"
+    },
+    {
+      "id": "ascendant-01",
+      "mot": "ascendant",
+      "cles": [
+        "ascendant"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
     },
     {
       "id": "ascension-sociale-01",
@@ -1027,6 +1084,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
+      "id": "assujettissement-01",
+      "mot": "assujettissement",
+      "cles": [
+        "assujettissement"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
     },
     {
       "id": "assurement-01",
@@ -2095,6 +2166,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "coercition-01",
+      "mot": "coercition",
+      "cles": [
+        "coercition"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
     },
     {
       "id": "comedie-01",
@@ -4152,6 +4237,21 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-03.json"
+    },
+    {
+      "id": "duplicite-01",
+      "mot": "duplicité",
+      "cles": [
+        "duplicite"
+      ],
+      "categories": [
+        "relations-humaines",
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
     },
     {
       "id": "durable-01",
@@ -9322,6 +9422,35 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
     },
     {
+      "id": "ostentation-01",
+      "mot": "ostentation",
+      "cles": [
+        "ostentation"
+      ],
+      "categories": [
+        "relations-humaines",
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
+    },
+    {
+      "id": "ostracisme-01",
+      "mot": "ostracisme",
+      "cles": [
+        "ostracisme"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
+    },
+    {
       "id": "ouir-01",
       "mot": "ouïr",
       "cles": [
@@ -9800,6 +9929,21 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-01.json"
+    },
+    {
+      "id": "perfidie-01",
+      "mot": "perfidie",
+      "cles": [
+        "perfidie"
+      ],
+      "categories": [
+        "relations-humaines",
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
     },
     {
       "id": "perplexe-01",
@@ -10535,6 +10679,21 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-jugement-14e1j10b3.json"
+    },
+    {
+      "id": "probite-01",
+      "mot": "probité",
+      "cles": [
+        "probite"
+      ],
+      "categories": [
+        "relations-humaines",
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
     },
     {
       "id": "problematique-01",
@@ -11452,6 +11611,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "ressentiment-01",
+      "mot": "ressentiment",
+      "cles": [
+        "ressentiment"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
     },
     {
       "id": "ressort-01",
@@ -12456,6 +12629,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-07.json"
+    },
+    {
+      "id": "sollicitude-01",
+      "mot": "sollicitude",
+      "cles": [
+        "sollicitude"
+      ],
+      "categories": [
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
     },
     {
       "id": "songe-01",
