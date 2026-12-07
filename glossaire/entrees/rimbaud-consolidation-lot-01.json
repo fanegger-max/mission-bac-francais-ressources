@@ -25,7 +25,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "s-affranchir-01",
+      "soumission-01"
+    ]
   },
   {
     "id": "s-affranchir-01",
@@ -60,7 +64,8 @@
     "entrees_associees": [
       "emancipation-01",
       "contrainte-01",
-      "convention-01"
+      "convention-01",
+      "carcan-01"
     ]
   },
   {
@@ -91,7 +96,12 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "s-affranchir-01",
+      "soumission-01",
+      "carcan-01"
+    ]
   },
   {
     "id": "detournement-01",
@@ -251,7 +261,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "anticonformiste-01"
+    ]
   },
   {
     "id": "insurge-01",
@@ -332,7 +345,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "sensualite-01"
+    ]
   },
   {
     "id": "intuition-01",
@@ -391,7 +407,11 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "s-affranchir-01",
+      "anticonformiste-01"
+    ]
   },
   {
     "id": "retrospectivement-01",
@@ -819,6 +839,9 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "passager-01"
+    ]
   }
 ]
