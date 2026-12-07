@@ -77,7 +77,9 @@
     "priorite": "fondamental",
     "statut": "valide",
     "objectif_lexical": "comprehension-et-reemploi",
-    "entrees_associees": []
+    "entrees_associees": [
+      "defaire-01"
+    ]
   },
   {
     "id": "recommencer-01",
@@ -310,7 +312,9 @@
     "statut": "valide",
     "objectif_lexical": "comprehension-et-reemploi",
     "entrees_associees": [
-      "pertinent-01"
+      "pertinent-01",
+      "impertinent-01",
+      "impertinence-01"
     ]
   },
   {
@@ -518,7 +522,8 @@
     "entrees_associees": [
       "libre-01",
       "liberer-01",
-      "liberation-01"
+      "liberation-01",
+      "independance-01"
     ]
   },
   {
