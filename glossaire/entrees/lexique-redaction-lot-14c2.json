@@ -75,7 +75,10 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "statut": "valide",
-    "definition_approfondie": "Une équivoque (nom féminin) est une ambiguïté."
+    "definition_approfondie": "Une équivoque (nom féminin) est une ambiguïté.",
+    "entrees_associees": [
+      "ambivalent-01"
+    ]
   },
   {
     "id": "precaire-01",
@@ -235,7 +238,10 @@
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
     "statut": "valide",
-    "definition_approfondie": "Au sens propre : un sol très sec. Au sens figuré : un sujet difficile ou peu attrayant."
+    "definition_approfondie": "Au sens propre : un sol très sec. Au sens figuré : un sujet difficile ou peu attrayant.",
+    "entrees_associees": [
+      "luxuriant-01"
+    ]
   },
   {
     "id": "inflexible-01",
@@ -315,7 +321,10 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "reticence-01"
+    ]
   },
   {
     "id": "conciliant-01",
@@ -503,7 +512,13 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "imprudence-01",
+      "imprudent-01",
+      "prudemment-01",
+      "circonspect-01"
+    ]
   },
   {
     "id": "lachete-01",
@@ -559,7 +574,10 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "soutenir-01"
+    ]
   },
   {
     "id": "masure-01",
@@ -624,7 +642,11 @@
     ],
     "priorite": "fondamental",
     "objectif_lexical": "comprehension-et-reemploi",
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "decharne-01",
+      "elance-01"
+    ]
   },
   {
     "id": "callosite-01",
