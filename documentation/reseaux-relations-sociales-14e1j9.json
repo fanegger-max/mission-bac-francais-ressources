@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "groups": [
+    {
+      "id": "domination",
+      "terms": [
+        {
+          "word": "domination",
+          "ids": [
+            "domination-01"
+          ]
+        },
+        {
+          "word": "assujettissement",
+          "ids": []
+        },
+        {
+          "word": "oppression",
+          "ids": []
+        },
+        {
+          "word": "servitude",
+          "ids": [
+            "servitude-01"
+          ]
+        },
+        {
+          "word": "subordination",
+          "ids": []
+        },
+        {
+          "word": "emprise",
+          "ids": [
+            "emprise-01"
+          ]
+        },
+        {
+          "word": "aliénation",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "liberte",
+      "terms": [
+        {
+          "word": "liberté",
+          "ids": []
+        },
+        {
+          "word": "autonomie",
+          "ids": [
+            "autonomie-01"
+          ]
+        },
+        {
+          "word": "indépendance",
+          "ids": []
+        },
+        {
+          "word": "émancipation",
+          "ids": [
+            "emancipation-01"
+          ]
+        },
+        {
+          "word": "affranchissement",
+          "ids": []
+        },
+        {
+          "word": "révolte",
+          "ids": [
+            "revolte-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "affection",
+      "terms": [
+        {
+          "word": "attachement",
+          "ids": []
+        },
+        {
+          "word": "tendresse",
+          "ids": []
+        },
+        {
+          "word": "sollicitude",
+          "ids": []
+        },
+        {
+          "word": "compassion",
+          "ids": [
+            "compassion-01"
+          ]
+        },
+        {
+          "word": "empathie",
+          "ids": []
+        },
+        {
+          "word": "dévouement",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "conflit",
+      "terms": [
+        {
+          "word": "rivalité",
+          "ids": []
+        },
+        {
+          "word": "antagonisme",
+          "ids": []
+        },
+        {
+          "word": "discorde",
+          "ids": []
+        },
+        {
+          "word": "ressentiment",
+          "ids": []
+        },
+        {
+          "word": "hostilité",
+          "ids": []
+        },
+        {
+          "word": "conciliation",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "morale",
+      "terms": [
+        {
+          "word": "intégrité",
+          "ids": []
+        },
+        {
+          "word": "probité",
+          "ids": []
+        },
+        {
+          "word": "loyauté",
+          "ids": []
+        },
+        {
+          "word": "duplicité",
+          "ids": []
+        },
+        {
+          "word": "hypocrisie",
+          "ids": [
+            "hypocrisie-01"
+          ]
+        },
+        {
+          "word": "perfidie",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "societe",
+      "terms": [
+        {
+          "word": "conformisme",
+          "ids": [
+            "conformisme-01"
+          ]
+        },
+        {
+          "word": "convention",
+          "ids": [
+            "convention-01"
+          ]
+        },
+        {
+          "word": "préjugé",
+          "ids": [
+            "prejuge-01"
+          ]
+        },
+        {
+          "word": "ostracisme",
+          "ids": []
+        },
+        {
+          "word": "exclusion",
+          "ids": []
+        },
+        {
+          "word": "hiérarchie",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "interets",
+      "terms": [
+        {
+          "word": "altruisme",
+          "ids": []
+        },
+        {
+          "word": "égoïsme",
+          "ids": []
+        },
+        {
+          "word": "opportunisme",
+          "ids": []
+        },
+        {
+          "word": "arrivisme",
+          "ids": []
+        },
+        {
+          "word": "vanité",
+          "ids": [
+            "vanite-01"
+          ]
+        },
+        {
+          "word": "ostentation",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "influence",
+      "terms": [
+        {
+          "word": "ascendant",
+          "ids": []
+        },
+        {
+          "word": "manipulation",
+          "ids": [
+            "manipulation-01"
+          ]
+        },
+        {
+          "word": "coercition",
+          "ids": []
+        },
+        {
+          "word": "intimidation",
+          "ids": []
+        },
+        {
+          "word": "séduction",
+          "ids": [
+            "seduction-01"
+          ]
+        },
+        {
+          "word": "persuasion",
+          "ids": []
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "uniqueWords": 49,
+    "existing": 14,
+    "notFound": 35,
+    "drafts": 13
+  },
+  "drafts": [
+    {
+      "word": "assujettissement",
+      "nature": "nom",
+      "definition": "Action de soumettre quelqu’un à un pouvoir ou état qui en résulte.",
+      "construction": "assujettissement à une autorité",
+      "example": "Le récit dénonce l’assujettissement des individus à un pouvoir arbitraire."
+    },
+    {
+      "word": "affranchissement",
+      "nature": "nom",
+      "definition": "Action de libérer ou de se libérer d’une dépendance ou d’une contrainte.",
+      "construction": "affranchissement des contraintes",
+      "example": "Le récit présente son départ comme un affranchissement des conventions."
+    },
+    {
+      "word": "sollicitude",
+      "nature": "nom",
+      "definition": "Attention bienveillante portée aux besoins d’autrui.",
+      "construction": "témoigner de la sollicitude à quelqu’un",
+      "example": "Les gestes du personnage témoignent de sa sollicitude envers son ami."
+    },
+    {
+      "word": "antagonisme",
+      "nature": "nom",
+      "definition": "Opposition profonde entre des intérêts, des idées ou des personnes.",
+      "construction": "antagonisme entre deux groupes",
+      "example": "Le dialogue révèle un antagonisme entre les deux personnages."
+    },
+    {
+      "word": "ressentiment",
+      "nature": "nom",
+      "definition": "Sentiment durable d’amertume ou d’hostilité lié à un tort éprouvé.",
+      "construction": "éprouver du ressentiment envers",
+      "example": "Les reproches du personnage révèlent son ressentiment envers son frère."
+    },
+    {
+      "word": "probité",
+      "nature": "nom",
+      "definition": "Honnêteté et respect des principes moraux, notamment dans ses actes.",
+      "construction": "faire preuve de probité",
+      "example": "Le récit oppose la probité du personnage aux pratiques corrompues de son entourage."
+    },
+    {
+      "word": "duplicité",
+      "nature": "nom",
+      "definition": "Comportement trompeur consistant à dissimuler ses véritables intentions.",
+      "construction": "faire preuve de duplicité",
+      "example": "Le contraste entre ses paroles et ses actes révèle sa duplicité."
+    },
+    {
+      "word": "perfidie",
+      "nature": "nom",
+      "definition": "Déloyauté malveillante, souvent dissimulée.",
+      "construction": "agir avec perfidie",
+      "example": "Le personnage découvre la perfidie de celui qui prétendait l’aider."
+    },
+    {
+      "word": "ostracisme",
+      "nature": "nom",
+      "definition": "Exclusion ou mise à l’écart d’une personne par un groupe.",
+      "construction": "être victime d’ostracisme",
+      "example": "Le récit met en évidence l’ostracisme dont souffre le personnage."
+    },
+    {
+      "word": "arrivisme",
+      "nature": "nom",
+      "definition": "Recherche de réussite sociale ou professionnelle au mépris des scrupules.",
+      "construction": "faire preuve d’arrivisme",
+      "example": "Le portrait souligne l’arrivisme du personnage."
+    },
+    {
+      "word": "ostentation",
+      "nature": "nom",
+      "definition": "Action de montrer avec affectation sa richesse, ses qualités ou ses avantages.",
+      "construction": "avec ostentation",
+      "example": "Le personnage exhibe ses richesses avec ostentation."
+    },
+    {
+      "word": "ascendant",
+      "nature": "nom",
+      "definition": "Influence importante exercée sur une personne.",
+      "construction": "prendre de l’ascendant sur",
+      "example": "Le dialogue montre comment le personnage prend de l’ascendant sur son interlocuteur."
+    },
+    {
+      "word": "coercition",
+      "nature": "nom",
+      "definition": "Action de contraindre quelqu’un à agir par la force ou la menace.",
+      "construction": "recourir à la coercition",
+      "example": "Le discours dénonce le recours à la coercition."
+    }
+  ],
+  "limitations": [
+    "Exemples construits, non citations.",
+    "Réseaux thématiques, non synonymes stricts.",
+    "Recherche index normalisé seulement ; vérifier les fiches et variantes avant création.",
+    "Aucune entrée active modifiée."
+  ]
+}
