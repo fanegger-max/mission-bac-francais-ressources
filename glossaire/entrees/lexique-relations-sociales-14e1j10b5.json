@@ -20,7 +20,10 @@
     "objectif_lexical": "comprehension-et-reemploi",
     "entrees_associees": [
       "domination-01",
-      "servitude-01"
+      "servitude-01",
+      "coercition-01",
+      "oppression-01",
+      "alienation-01"
     ]
   },
   {
@@ -65,7 +68,10 @@
     "statut": "valide",
     "objectif_lexical": "comprehension-et-reemploi",
     "entrees_associees": [
-      "compassion-01"
+      "compassion-01",
+      "tendresse-01",
+      "empathie-01",
+      "devouement-01"
     ]
   },
   {
@@ -87,7 +93,12 @@
     "priorite": "fondamental",
     "statut": "valide",
     "objectif_lexical": "comprehension-et-reemploi",
-    "entrees_associees": []
+    "entrees_associees": [
+      "rivalite-01",
+      "discorde-01",
+      "hostilite-01",
+      "conciliation-01"
+    ]
   },
   {
     "id": "ressentiment-01",
@@ -132,7 +143,10 @@
     "priorite": "fondamental",
     "statut": "valide",
     "objectif_lexical": "comprehension-et-reemploi",
-    "entrees_associees": []
+    "entrees_associees": [
+      "integrite-01",
+      "loyaute-01"
+    ]
   },
   {
     "id": "duplicite-01",
@@ -198,7 +212,9 @@
     "priorite": "fondamental",
     "statut": "valide",
     "objectif_lexical": "comprehension-et-reemploi",
-    "entrees_associees": []
+    "entrees_associees": [
+      "exclusion-01"
+    ]
   },
   {
     "id": "arrivisme-01",
@@ -220,7 +236,9 @@
     "priorite": "fondamental",
     "statut": "valide",
     "objectif_lexical": "comprehension-et-reemploi",
-    "entrees_associees": []
+    "entrees_associees": [
+      "opportunisme-01"
+    ]
   },
   {
     "id": "ostentation-01",
@@ -289,7 +307,8 @@
     "objectif_lexical": "comprehension-et-reemploi",
     "entrees_associees": [
       "assujettissement-01",
-      "domination-01"
+      "domination-01",
+      "intimidation-01"
     ]
   }
 ]
