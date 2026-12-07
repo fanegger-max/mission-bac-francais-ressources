@@ -162,7 +162,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "ideal-01"
+    ]
   },
   {
     "id": "solennite-01",
@@ -351,7 +354,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "implicite-01"
+    ]
   },
   {
     "id": "railler-01",
