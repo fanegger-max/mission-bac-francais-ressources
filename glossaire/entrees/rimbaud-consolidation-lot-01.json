@@ -30,7 +30,8 @@
       "s-affranchir-01",
       "soumission-01",
       "dependance-01",
-      "autonomie-01"
+      "autonomie-01",
+      "enfermement-01"
     ]
   },
   {
@@ -102,7 +103,11 @@
     "entrees_associees": [
       "s-affranchir-01",
       "soumission-01",
-      "carcan-01"
+      "carcan-01",
+      "reprimer-01",
+      "frustration-01",
+      "etouffer-01",
+      "enfermement-01"
     ]
   },
   {
@@ -349,7 +354,9 @@
     ],
     "statut": "valide",
     "entrees_associees": [
-      "sensualite-01"
+      "sensualite-01",
+      "hallucination-01",
+      "perception-incertaine-01"
     ]
   },
   {
@@ -521,7 +528,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "animalisation-01"
+    ]
   },
   {
     "id": "propagande-01",
