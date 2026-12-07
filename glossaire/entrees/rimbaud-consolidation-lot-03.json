@@ -77,7 +77,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "hanter-01"
+    ]
   },
   {
     "id": "prendre-parti-01",
@@ -543,7 +546,9 @@
     "antonymes": [],
     "entrees_associees": [
       "emancipation-01",
-      "contrainte-01"
+      "contrainte-01",
+      "emprise-01",
+      "assujettir-01"
     ],
     "confusions": [
       "L'émancipation est le processus qui permet de sortir d'une situation de soumission."
@@ -609,7 +614,8 @@
       "Charnel évoque souvent le désir physique, tandis que corporel peut simplement concerner le corps."
     ],
     "entrees_associees": [
-      "sensualite-01"
+      "sensualite-01",
+      "chair-01"
     ]
   },
   {
