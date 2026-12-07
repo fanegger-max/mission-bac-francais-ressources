@@ -1,0 +1,426 @@
+[
+  {
+    "id": "mettre-en-relief-01",
+    "mot": "mettre en relief",
+    "nature": "locution verbale",
+    "sens": "Faire ressortir un élément pour attirer l’attention sur lui.",
+    "definition_simple": "Faire ressortir un élément pour attirer l’attention sur lui.",
+    "constructions": [
+      "mettre en relief un contraste"
+    ],
+    "exemple_courant": "La répétition met en relief la solitude du personnage.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "souligner-01",
+      "accentuer-01"
+    ]
+  },
+  {
+    "id": "insister-01",
+    "mot": "insister",
+    "nature": "verbe",
+    "sens": "Accorder une importance particulière à un élément, notamment en y revenant.",
+    "definition_simple": "Accorder une importance particulière à un élément, notamment en y revenant.",
+    "constructions": [
+      "insister sur un détail"
+    ],
+    "exemple_courant": "Le narrateur insiste sur la pauvreté du décor.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "souligner-01"
+    ]
+  },
+  {
+    "id": "amplifier-01",
+    "mot": "amplifier",
+    "nature": "verbe",
+    "sens": "Augmenter l’intensité, l’ampleur ou l’importance de quelque chose.",
+    "definition_simple": "Augmenter l’intensité, l’ampleur ou l’importance de quelque chose.",
+    "constructions": [
+      "amplifier un effet"
+    ],
+    "exemple_courant": "La gradation amplifie l’impression de menace.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "accentuer-01"
+    ]
+  },
+  {
+    "id": "exprimer-01",
+    "mot": "exprimer",
+    "nature": "verbe",
+    "sens": "Manifester ou communiquer une idée, un sentiment ou une attitude.",
+    "definition_simple": "Manifester ou communiquer une idée, un sentiment ou une attitude.",
+    "constructions": [
+      "exprimer un sentiment"
+    ],
+    "exemple_courant": "Les exclamations expriment l’indignation du locuteur.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "traduire-01"
+    ]
+  },
+  {
+    "id": "traduire-01",
+    "mot": "traduire",
+    "nature": "verbe",
+    "sens": "Dans une analyse, manifester ou rendre perceptible un sentiment ou une idée ; désigne aussi le passage d’une langue à une autre.",
+    "definition_simple": "Dans une analyse, manifester ou rendre perceptible un sentiment ou une idée ; désigne aussi le passage d’une langue à une autre.",
+    "constructions": [
+      "traduire une émotion"
+    ],
+    "exemple_courant": "Les hésitations traduisent le désarroi du personnage.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "exprimer-01"
+    ]
+  },
+  {
+    "id": "soutenir-01",
+    "mot": "soutenir",
+    "nature": "verbe",
+    "sens": "Défendre une idée ou une thèse ; peut aussi signifier apporter un appui.",
+    "definition_simple": "Défendre une idée ou une thèse ; peut aussi signifier apporter un appui.",
+    "constructions": [
+      "soutenir que…"
+    ],
+    "exemple_courant": "L’essayiste soutient que la liberté suppose une responsabilité.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "affirmer-01"
+    ]
+  },
+  {
+    "id": "justifier-01",
+    "mot": "justifier",
+    "nature": "verbe",
+    "sens": "Donner des raisons qui rendent une affirmation, une décision ou une interprétation recevable.",
+    "definition_simple": "Donner des raisons qui rendent une affirmation, une décision ou une interprétation recevable.",
+    "constructions": [
+      "justifier une interprétation par des citations"
+    ],
+    "exemple_courant": "L’élève justifie son interprétation par deux citations.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "etayer-01"
+    ]
+  },
+  {
+    "id": "dementir-01",
+    "mot": "démentir",
+    "nature": "verbe",
+    "sens": "Contredire une affirmation ou montrer qu’elle ne correspond pas aux faits.",
+    "definition_simple": "Contredire une affirmation ou montrer qu’elle ne correspond pas aux faits.",
+    "constructions": [
+      "démentir une affirmation"
+    ],
+    "exemple_courant": "Les actes du personnage démentent ses promesses.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "infirmer-01"
+    ]
+  },
+  {
+    "id": "moderer-01",
+    "mot": "modérer",
+    "nature": "verbe",
+    "sens": "Réduire l’intensité ou l’excès de quelque chose.",
+    "definition_simple": "Réduire l’intensité ou l’excès de quelque chose.",
+    "constructions": [
+      "modérer ses propos"
+    ],
+    "exemple_courant": "Le locuteur modère ses critiques dans la dernière phrase.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "temperer-01"
+    ]
+  },
+  {
+    "id": "critiquer-01",
+    "mot": "critiquer",
+    "nature": "verbe",
+    "sens": "Examiner et juger quelque chose, notamment pour en relever les défauts.",
+    "definition_simple": "Examiner et juger quelque chose, notamment pour en relever les défauts.",
+    "constructions": [
+      "critiquer une pratique"
+    ],
+    "exemple_courant": "Le moraliste critique la vanité des courtisans.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "denoncer-01"
+    ]
+  },
+  {
+    "id": "fustiger-01",
+    "mot": "fustiger",
+    "nature": "verbe",
+    "sens": "Critiquer avec une grande sévérité.",
+    "definition_simple": "Critiquer avec une grande sévérité.",
+    "constructions": [
+      "fustiger un comportement"
+    ],
+    "exemple_courant": "Le satiriste fustige l’hypocrisie des puissants.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "critiquer-01",
+      "denoncer-01"
+    ]
+  },
+  {
+    "id": "stigmatiser-01",
+    "mot": "stigmatiser",
+    "nature": "verbe",
+    "sens": "Désigner une personne ou une pratique à la réprobation ; peut aussi signifier marquer quelqu’un d’un discrédit social.",
+    "definition_simple": "Désigner une personne ou une pratique à la réprobation ; peut aussi signifier marquer quelqu’un d’un discrédit social.",
+    "constructions": [
+      "stigmatiser une pratique"
+    ],
+    "exemple_courant": "Le polémiste stigmatise les abus du pouvoir.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "denoncer-01"
+    ]
+  },
+  {
+    "id": "vilipender-01",
+    "mot": "vilipender",
+    "nature": "verbe",
+    "sens": "Dénigrer quelqu’un ou quelque chose avec violence et mépris.",
+    "definition_simple": "Dénigrer quelqu’un ou quelque chose avec violence et mépris.",
+    "constructions": [
+      "vilipender un adversaire"
+    ],
+    "exemple_courant": "Le personnage vilipende ses adversaires.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "critiquer-01",
+      "fustiger-01"
+    ]
+  },
+  {
+    "id": "susciter-01",
+    "mot": "susciter",
+    "nature": "verbe",
+    "sens": "Faire naître un sentiment, une réaction ou une réflexion.",
+    "definition_simple": "Faire naître un sentiment, une réaction ou une réflexion.",
+    "constructions": [
+      "susciter une émotion"
+    ],
+    "exemple_courant": "La chute du récit suscite la surprise du lecteur.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "provoquer-01",
+      "eveiller-01"
+    ]
+  },
+  {
+    "id": "provoquer-01",
+    "mot": "provoquer",
+    "nature": "verbe",
+    "sens": "Être à l’origine d’une réaction ou d’un événement ; peut aussi signifier chercher à faire réagir quelqu’un.",
+    "definition_simple": "Être à l’origine d’une réaction ou d’un événement ; peut aussi signifier chercher à faire réagir quelqu’un.",
+    "constructions": [
+      "provoquer une réaction"
+    ],
+    "exemple_courant": "Le contraste provoque un effet comique.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "susciter-01"
+    ]
+  },
+  {
+    "id": "attenuer-01",
+    "mot": "atténuer",
+    "nature": "verbe",
+    "sens": "Diminuer l’intensité ou la force de quelque chose.",
+    "definition_simple": "Diminuer l’intensité ou la force de quelque chose.",
+    "constructions": [
+      "atténuer une critique"
+    ],
+    "exemple_courant": "La modalisation atténue la portée de l’affirmation.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "moderer-01"
+    ]
+  },
+  {
+    "id": "renforcer-01",
+    "mot": "renforcer",
+    "nature": "verbe",
+    "sens": "Rendre plus fort, plus intense ou plus convaincant.",
+    "definition_simple": "Rendre plus fort, plus intense ou plus convaincant.",
+    "constructions": [
+      "renforcer un effet"
+    ],
+    "exemple_courant": "La répétition renforce l’impression d’urgence.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "amplifier-01"
+    ]
+  },
+  {
+    "id": "opposer-01",
+    "mot": "opposer",
+    "nature": "verbe",
+    "sens": "Mettre en contraste des éléments ou les présenter comme contradictoires.",
+    "definition_simple": "Mettre en contraste des éléments ou les présenter comme contradictoires.",
+    "constructions": [
+      "opposer une idée à une autre"
+    ],
+    "exemple_courant": "Le poète oppose la liberté à la contrainte.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "rapprocher-01"
+    ]
+  },
+  {
+    "id": "rapprocher-01",
+    "mot": "rapprocher",
+    "nature": "verbe",
+    "sens": "Mettre des éléments en relation pour faire apparaître leurs ressemblances ou leurs liens.",
+    "definition_simple": "Mettre des éléments en relation pour faire apparaître leurs ressemblances ou leurs liens.",
+    "constructions": [
+      "rapprocher deux passages"
+    ],
+    "exemple_courant": "On peut rapprocher ces deux passages par leur thème commun.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "opposer-01"
+    ]
+  },
+  {
+    "id": "articuler-01",
+    "mot": "articuler",
+    "nature": "verbe",
+    "sens": "Organiser des éléments en montrant leurs relations logiques ; peut aussi signifier prononcer distinctement.",
+    "definition_simple": "Organiser des éléments en montrant leurs relations logiques ; peut aussi signifier prononcer distinctement.",
+    "constructions": [
+      "articuler deux arguments"
+    ],
+    "exemple_courant": "L’auteur articule son raisonnement autour de deux idées.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "argumenter-01"
+    ]
+  },
+  {
+    "id": "exemplifier-01",
+    "mot": "exemplifier",
+    "nature": "verbe",
+    "sens": "Rendre une idée plus concrète ou intelligible en donnant un exemple.",
+    "definition_simple": "Rendre une idée plus concrète ou intelligible en donnant un exemple.",
+    "constructions": [
+      "exemplifier une notion"
+    ],
+    "exemple_courant": "Le professeur exemplifie la notion par une citation.",
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "illustrer-01"
+    ]
+  }
+]
