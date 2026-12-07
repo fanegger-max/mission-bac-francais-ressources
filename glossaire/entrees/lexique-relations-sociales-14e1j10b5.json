@@ -1,0 +1,295 @@
+[
+  {
+    "id": "assujettissement-01",
+    "mot": "assujettissement",
+    "nature": "nom masculin",
+    "sens": "Action de soumettre quelqu’un à un pouvoir ou état qui en résulte.",
+    "definition_simple": "Action de soumettre quelqu’un à un pouvoir ou état qui en résulte.",
+    "exemple_courant": "Le récit dénonce l’assujettissement des individus à un pouvoir arbitraire.",
+    "famille": [
+      "assujettir"
+    ],
+    "constructions": [
+      "assujettissement à une autorité"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "domination-01",
+      "servitude-01"
+    ]
+  },
+  {
+    "id": "affranchissement-01",
+    "mot": "affranchissement",
+    "nature": "nom masculin",
+    "sens": "Action de libérer ou de se libérer d’une dépendance ou d’une contrainte.",
+    "definition_simple": "Action de libérer ou de se libérer d’une dépendance ou d’une contrainte.",
+    "exemple_courant": "Le récit présente son départ comme un affranchissement des conventions.",
+    "famille": [
+      "affranchir"
+    ],
+    "constructions": [
+      "affranchissement des contraintes"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "emancipation-01",
+      "autonomie-01"
+    ]
+  },
+  {
+    "id": "sollicitude-01",
+    "mot": "sollicitude",
+    "nature": "nom féminin",
+    "sens": "Attention bienveillante portée aux besoins d’autrui.",
+    "definition_simple": "Attention bienveillante portée aux besoins d’autrui.",
+    "exemple_courant": "Les gestes du personnage témoignent de sa sollicitude envers son ami.",
+    "famille": [],
+    "constructions": [
+      "témoigner de la sollicitude à quelqu’un"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "compassion-01"
+    ]
+  },
+  {
+    "id": "antagonisme-01",
+    "mot": "antagonisme",
+    "nature": "nom masculin",
+    "sens": "Opposition profonde entre des intérêts, des idées ou des personnes.",
+    "definition_simple": "Opposition profonde entre des intérêts, des idées ou des personnes.",
+    "exemple_courant": "Le dialogue révèle un antagonisme entre les deux personnages.",
+    "famille": [
+      "antagoniste"
+    ],
+    "constructions": [
+      "antagonisme entre deux groupes"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "ressentiment-01",
+    "mot": "ressentiment",
+    "nature": "nom masculin",
+    "sens": "Sentiment durable d’amertume ou d’hostilité lié à un tort éprouvé.",
+    "definition_simple": "Sentiment durable d’amertume ou d’hostilité lié à un tort éprouvé.",
+    "exemple_courant": "Les reproches du personnage révèlent son ressentiment envers son frère.",
+    "famille": [
+      "ressentir"
+    ],
+    "constructions": [
+      "éprouver du ressentiment envers"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "indignation-01"
+    ]
+  },
+  {
+    "id": "probite-01",
+    "mot": "probité",
+    "nature": "nom féminin",
+    "sens": "Honnêteté et respect des principes moraux, notamment dans ses actes.",
+    "definition_simple": "Honnêteté et respect des principes moraux, notamment dans ses actes.",
+    "exemple_courant": "Le récit oppose la probité du personnage aux pratiques corrompues de son entourage.",
+    "famille": [
+      "probe"
+    ],
+    "constructions": [
+      "faire preuve de probité"
+    ],
+    "categories": [
+      "relations-humaines",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "duplicite-01",
+    "mot": "duplicité",
+    "nature": "nom féminin",
+    "sens": "Comportement trompeur consistant à dissimuler ses véritables intentions.",
+    "definition_simple": "Comportement trompeur consistant à dissimuler ses véritables intentions.",
+    "exemple_courant": "Le contraste entre ses paroles et ses actes révèle sa duplicité.",
+    "famille": [],
+    "constructions": [
+      "faire preuve de duplicité"
+    ],
+    "categories": [
+      "relations-humaines",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "hypocrisie-01",
+      "perfidie-01"
+    ]
+  },
+  {
+    "id": "perfidie-01",
+    "mot": "perfidie",
+    "nature": "nom féminin",
+    "sens": "Déloyauté malveillante, souvent dissimulée.",
+    "definition_simple": "Déloyauté malveillante, souvent dissimulée.",
+    "exemple_courant": "Le personnage découvre la perfidie de celui qui prétendait l’aider.",
+    "famille": [
+      "perfide"
+    ],
+    "constructions": [
+      "agir avec perfidie"
+    ],
+    "categories": [
+      "relations-humaines",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "duplicite-01"
+    ]
+  },
+  {
+    "id": "ostracisme-01",
+    "mot": "ostracisme",
+    "nature": "nom masculin",
+    "sens": "Exclusion ou mise à l’écart d’une personne par un groupe.",
+    "definition_simple": "Exclusion ou mise à l’écart d’une personne par un groupe.",
+    "exemple_courant": "Le récit met en évidence l’ostracisme dont souffre le personnage.",
+    "famille": [],
+    "constructions": [
+      "être victime d’ostracisme"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "arrivisme-01",
+    "mot": "arrivisme",
+    "nature": "nom masculin",
+    "sens": "Recherche de réussite sociale ou professionnelle au mépris des scrupules.",
+    "definition_simple": "Recherche de réussite sociale ou professionnelle au mépris des scrupules.",
+    "exemple_courant": "Le portrait souligne l’arrivisme du personnage.",
+    "famille": [
+      "arriviste"
+    ],
+    "constructions": [
+      "faire preuve d’arrivisme"
+    ],
+    "categories": [
+      "relations-humaines",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "ostentation-01",
+    "mot": "ostentation",
+    "nature": "nom féminin",
+    "sens": "Action de montrer avec affectation sa richesse, ses qualités ou ses avantages.",
+    "definition_simple": "Action de montrer avec affectation sa richesse, ses qualités ou ses avantages.",
+    "exemple_courant": "Le personnage exhibe ses richesses avec ostentation.",
+    "famille": [
+      "ostentatoire"
+    ],
+    "constructions": [
+      "avec ostentation"
+    ],
+    "categories": [
+      "relations-humaines",
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "vanite-01"
+    ]
+  },
+  {
+    "id": "ascendant-01",
+    "mot": "ascendant",
+    "nature": "nom masculin",
+    "sens": "Influence importante exercée sur une personne.",
+    "definition_simple": "Influence importante exercée sur une personne.",
+    "exemple_courant": "Le dialogue montre comment le personnage prend de l’ascendant sur son interlocuteur.",
+    "famille": [],
+    "constructions": [
+      "prendre de l’ascendant sur"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "emprise-01",
+      "domination-01"
+    ]
+  },
+  {
+    "id": "coercition-01",
+    "mot": "coercition",
+    "nature": "nom féminin",
+    "sens": "Action de contraindre quelqu’un à agir par la force ou la menace.",
+    "definition_simple": "Action de contraindre quelqu’un à agir par la force ou la menace.",
+    "exemple_courant": "Le discours dénonce le recours à la coercition.",
+    "famille": [
+      "coercitif"
+    ],
+    "constructions": [
+      "recourir à la coercition"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "assujettissement-01",
+      "domination-01"
+    ]
+  }
+]
