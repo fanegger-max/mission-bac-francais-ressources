@@ -650,6 +650,48 @@
       "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
     },
     {
+      "id": "anthropocentrisme-01",
+      "mot": "anthropocentrisme",
+      "cles": [
+        "anthropocentrisme"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "anthropologie-01",
+      "mot": "anthropologie",
+      "cles": [
+        "anthropologie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "anthropomorphisme-01",
+      "mot": "anthropomorphisme",
+      "cles": [
+        "anthropomorphisme"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "anticiper-01",
       "mot": "anticiper",
       "cles": [
@@ -957,6 +999,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-redaction-lot-14c2.json"
+    },
+    {
+      "id": "aristocratie-01",
+      "mot": "aristocratie",
+      "cles": [
+        "aristocratie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "armistice-01",
@@ -1340,6 +1396,20 @@
       "fichier": "entrees/musset-consolidation-lot-04.json"
     },
     {
+      "id": "autobiographie-01",
+      "mot": "autobiographie",
+      "cles": [
+        "autobiographie"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "autobiographique-01",
       "mot": "autobiographique",
       "cles": [
@@ -1354,6 +1424,20 @@
       "fichier": "entrees/musset-consolidation-lot-05.json"
     },
     {
+      "id": "autocritique-01",
+      "mot": "autocritique",
+      "cles": [
+        "autocritique"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "autonomie-01",
       "mot": "autonomie",
       "cles": [
@@ -1366,6 +1450,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-05.json"
+    },
+    {
+      "id": "autoportrait-01",
+      "mot": "autoportrait",
+      "cles": [
+        "autoportrait"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "autoritaire-01",
@@ -1510,6 +1608,34 @@
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
     },
     {
+      "id": "bibliographie-01",
+      "mot": "bibliographie",
+      "cles": [
+        "bibliographie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "bibliophile-01",
+      "mot": "bibliophile",
+      "cles": [
+        "bibliophile"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "bien-ne-01",
       "mot": "bien né",
       "cles": [
@@ -1567,6 +1693,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-04.json"
+    },
+    {
+      "id": "biographie-01",
+      "mot": "biographie",
+      "cles": [
+        "biographie"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "biographique-01",
@@ -1739,6 +1879,20 @@
       "fichier": "entrees/lexique-description-14e1j10b4.json"
     },
     {
+      "id": "calligraphie-01",
+      "mot": "calligraphie",
+      "cles": [
+        "calligraphie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "callosite-01",
       "mot": "callosité",
       "cles": [
@@ -1821,6 +1975,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
+    },
+    {
+      "id": "cartographie-01",
+      "mot": "cartographie",
+      "cles": [
+        "cartographie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "categorique-01",
@@ -2109,6 +2277,62 @@
       "fichier": "entrees/musset-consolidation-lot-05.json"
     },
     {
+      "id": "chronologie-01",
+      "mot": "chronologie",
+      "cles": [
+        "chronologie"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "chronometre-01",
+      "mot": "chronomètre",
+      "cles": [
+        "chronometre"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "chronophotographie-01",
+      "mot": "chronophotographie",
+      "cles": [
+        "chronophotographie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "cinephile-01",
+      "mot": "cinéphile",
+      "cles": [
+        "cinephile"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "circonspect-01",
       "mot": "circonspect",
       "cles": [
@@ -2136,6 +2360,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
+      "id": "claustrophobe-01",
+      "mot": "claustrophobe",
+      "cles": [
+        "claustrophobe"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "clerical-01",
@@ -3441,6 +3679,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/entrainements-litteraires-lot-01.json"
+    },
+    {
+      "id": "democratie-01",
+      "mot": "démocratie",
+      "cles": [
+        "democratie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "demontrer-01",
@@ -6141,6 +6393,20 @@
       "fichier": "entrees/lexique-morphologie-14e1j10c.json"
     },
     {
+      "id": "francophile-01",
+      "mot": "francophile",
+      "cles": [
+        "francophile"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "fraternite-01",
       "mot": "fraternité",
       "cles": [
@@ -6648,6 +6914,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-technique-lot-14c1.json"
+    },
+    {
+      "id": "homonyme-01",
+      "mot": "homonyme",
+      "cles": [
+        "homonyme"
+      ],
+      "categories": [
+        "notions-grammaticales"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "homophone-01",
@@ -7677,6 +7957,34 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
     },
     {
+      "id": "interculturel-01",
+      "mot": "interculturel",
+      "cles": [
+        "interculturel"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "interdisciplinaire-01",
+      "mot": "interdisciplinaire",
+      "cles": [
+        "interdisciplinaire"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "interdit-01",
       "mot": "interdit",
       "cles": [
@@ -7775,6 +8083,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-morphologie-14e1j10c.json"
+    },
+    {
+      "id": "intertextualite-01",
+      "mot": "intertextualité",
+      "cles": [
+        "intertextualite"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "intonation-01",
@@ -9039,6 +9361,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
     },
     {
+      "id": "monochrome-01",
+      "mot": "monochrome",
+      "cles": [
+        "monochrome"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "monologue-01",
       "mot": "monologue",
       "cles": [
@@ -9051,6 +9387,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-05.json"
+    },
+    {
+      "id": "monotheisme-01",
+      "mot": "monothéisme",
+      "cles": [
+        "monotheisme"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "monotonie-01",
@@ -9093,6 +9443,48 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/therese-raquin-consolidation-lot-05.json"
+    },
+    {
+      "id": "multicolore-01",
+      "mot": "multicolore",
+      "cles": [
+        "multicolore"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "multiforme-01",
+      "mot": "multiforme",
+      "cles": [
+        "multiforme"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "multilingue-01",
+      "mot": "multilingue",
+      "cles": [
+        "multilingue"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "muse-01",
@@ -9149,6 +9541,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-02.json"
+    },
+    {
+      "id": "mythologie-01",
+      "mot": "mythologie",
+      "cles": [
+        "mythologie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "naivete-01",
@@ -9641,6 +10047,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/therese-raquin-consolidation-lot-06.json"
+    },
+    {
+      "id": "omnipotent-01",
+      "mot": "omnipotent",
+      "cles": [
+        "omnipotent"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "omnipresent-01",
@@ -10717,6 +11137,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
     },
     {
+      "id": "polyphonie-01",
+      "mot": "polyphonie",
+      "cles": [
+        "polyphonie"
+      ],
+      "categories": [
+        "notions-litteraires"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "polysemie-01",
       "mot": "polysémie",
       "cles": [
@@ -10729,6 +11163,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-technique-lot-14c1.json"
+    },
+    {
+      "id": "polytheisme-01",
+      "mot": "polythéisme",
+      "cles": [
+        "polytheisme"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "portee-01",
@@ -11353,6 +11801,48 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
+    },
+    {
+      "id": "pseudo-intellectuel-01",
+      "mot": "pseudo-intellectuel",
+      "cles": [
+        "pseudo-intellectuel"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "pseudonyme-01",
+      "mot": "pseudonyme",
+      "cles": [
+        "pseudonyme"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "pseudoscience-01",
+      "mot": "pseudoscience",
+      "cles": [
+        "pseudoscience"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "psychologie-01",
@@ -13106,6 +13596,20 @@
       "fichier": "entrees/musset-consolidation-lot-01.json"
     },
     {
+      "id": "sociologie-01",
+      "mot": "sociologie",
+      "cles": [
+        "sociologie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "soeur-de-lait-01",
       "mot": "sœur de lait",
       "cles": [
@@ -13861,6 +14365,34 @@
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
     },
     {
+      "id": "technocratie-01",
+      "mot": "technocratie",
+      "cles": [
+        "technocratie"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "technophobe-01",
+      "mot": "technophobe",
+      "cles": [
+        "technophobe"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "teinture-01",
       "mot": "teinture",
       "cles": [
@@ -14254,6 +14786,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
     },
     {
+      "id": "transatlantique-01",
+      "mot": "transatlantique",
+      "cles": [
+        "transatlantique"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
       "id": "transcender-01",
       "mot": "transcender",
       "cles": [
@@ -14266,6 +14812,34 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/therese-raquin-consolidation-lot-01.json"
+    },
+    {
+      "id": "transcontinental-01",
+      "mot": "transcontinental",
+      "cles": [
+        "transcontinental"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
+    },
+    {
+      "id": "transfrontalier-01",
+      "mot": "transfrontalier",
+      "cles": [
+        "transfrontalier"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "transitoire-01",
@@ -14791,6 +15365,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-03.json"
+    },
+    {
+      "id": "xenophobe-01",
+      "mot": "xénophobe",
+      "cles": [
+        "xenophobe"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "complementaire",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-composition-14e1j10d.json"
     },
     {
       "id": "zeus-01",
