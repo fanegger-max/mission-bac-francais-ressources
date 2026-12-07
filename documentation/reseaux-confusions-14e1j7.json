@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "contrasts": [
+    {
+      "type": "paronymie",
+      "terms": [
+        {
+          "word": "allusion",
+          "ids": [],
+          "example": "Le poète fait allusion à un mythe."
+        },
+        {
+          "word": "illusion",
+          "ids": [
+            "illusion-01"
+          ],
+          "example": "Le personnage se berce d’illusions."
+        }
+      ],
+      "distinction": "Référence indirecte / perception ou croyance trompeuse."
+    },
+    {
+      "type": "paronymie",
+      "terms": [
+        {
+          "word": "éminent",
+          "ids": [],
+          "example": "Un éminent spécialiste intervient."
+        },
+        {
+          "word": "imminent",
+          "ids": [],
+          "example": "Le danger est imminent."
+        }
+      ],
+      "distinction": "Remarquable par sa valeur ou son rang / sur le point de se produire."
+    },
+    {
+      "type": "paronymie",
+      "terms": [
+        {
+          "word": "évoquer",
+          "ids": [
+            "evoquer-01"
+          ],
+          "example": "Le paysage évoque l’enfance."
+        },
+        {
+          "word": "invoquer",
+          "ids": [
+            "invoquer-01"
+          ],
+          "example": "Il invoque la justice pour défendre sa décision."
+        }
+      ],
+      "distinction": "Faire penser à ou mentionner / faire appel à une autorité, une raison."
+    },
+    {
+      "type": "paronymie",
+      "terms": [
+        {
+          "word": "éluder",
+          "ids": [
+            "eluder-01"
+          ],
+          "example": "Il élude la question."
+        },
+        {
+          "word": "élucider",
+          "ids": [
+            "elucider-01"
+          ],
+          "example": "Le récit élucide le mystère."
+        }
+      ],
+      "distinction": "Éviter de traiter / rendre clair ce qui était obscur."
+    },
+    {
+      "type": "paronymie",
+      "terms": [
+        {
+          "word": "infraction",
+          "ids": [
+            "infraction-01"
+          ],
+          "example": "Le conducteur commet une infraction."
+        },
+        {
+          "word": "effraction",
+          "ids": [
+            "effraction-01"
+          ],
+          "example": "Le voleur entre par effraction."
+        }
+      ],
+      "distinction": "Violation d’une règle juridique / forcement d’une fermeture ou clôture."
+    },
+    {
+      "type": "paronymie",
+      "terms": [
+        {
+          "word": "oppressant",
+          "ids": [
+            "oppressant-01"
+          ],
+          "example": "L’atmosphère est oppressante."
+        },
+        {
+          "word": "oppressif",
+          "ids": [
+            "oppressif-01"
+          ],
+          "example": "Le régime est oppressif."
+        }
+      ],
+      "distinction": "Qui provoque un sentiment d’oppression / qui exerce une oppression."
+    },
+    {
+      "type": "paronymie",
+      "terms": [
+        {
+          "word": "sceptique",
+          "ids": [],
+          "example": "Le lecteur reste sceptique."
+        },
+        {
+          "word": "septique",
+          "ids": [],
+          "example": "Une fosse septique."
+        }
+      ],
+      "distinction": "Qui doute / relatif à une infection ou à des dispositifs de traitement des eaux usées."
+    },
+    {
+      "type": "homophonie",
+      "terms": [
+        {
+          "word": "censé",
+          "ids": [],
+          "example": "Il est censé répondre."
+        },
+        {
+          "word": "sensé",
+          "ids": [],
+          "example": "Son conseil est sensé."
+        }
+      ],
+      "distinction": "Supposé / qui fait preuve de bon sens."
+    },
+    {
+      "type": "homophonie",
+      "terms": [
+        {
+          "word": "empreint",
+          "ids": [],
+          "example": "Un discours empreint de nostalgie."
+        },
+        {
+          "word": "emprunt",
+          "ids": [
+            "emprunt-01"
+          ],
+          "example": "Un emprunt lexical."
+        }
+      ],
+      "distinction": "Marqué par / action d’emprunter ou élément emprunté."
+    },
+    {
+      "type": "distinction",
+      "terms": [
+        {
+          "word": "réfuter",
+          "ids": [
+            "refuter-01"
+          ],
+          "example": "Elle réfute cet argument."
+        },
+        {
+          "word": "récuser",
+          "ids": [
+            "recuser-01"
+          ],
+          "example": "Il récuse ce témoignage."
+        }
+      ],
+      "distinction": "Combattre une affirmation en montrant ses défauts / refuser de reconnaître une autorité, une compétence ou une validité."
+    },
+    {
+      "type": "distinction",
+      "terms": [
+        {
+          "word": "convaincre",
+          "ids": [
+            "convaincre-01"
+          ],
+          "example": "Il convainc par ses preuves."
+        },
+        {
+          "word": "persuader",
+          "ids": [
+            "persuader-01"
+          ],
+          "example": "Il cherche à persuader par un récit émouvant."
+        }
+      ],
+      "distinction": "Faire adhérer à une idée ; distinction pédagogique entre recours privilégié au raisonnement et aux émotions, sans opposition absolue."
+    },
+    {
+      "type": "notions",
+      "terms": [
+        {
+          "word": "auteur",
+          "ids": [],
+          "example": "L’auteur publie un roman."
+        },
+        {
+          "word": "narrateur",
+          "ids": [],
+          "example": "Le narrateur raconte son enfance."
+        }
+      ],
+      "distinction": "Personne réelle qui écrit / instance qui raconte."
+    },
+    {
+      "type": "notions",
+      "terms": [
+        {
+          "word": "énoncé",
+          "ids": [],
+          "example": "Cet énoncé est interrogatif."
+        },
+        {
+          "word": "énonciation",
+          "ids": [],
+          "example": "Les pronoms renseignent sur la situation d’énonciation."
+        }
+      ],
+      "distinction": "Production linguistique / acte et situation de production."
+    },
+    {
+      "type": "distinction",
+      "terms": [
+        {
+          "word": "explicite",
+          "ids": [
+            "explicite-01"
+          ],
+          "example": "Le reproche est explicite."
+        },
+        {
+          "word": "implicite",
+          "ids": [
+            "implicite-01"
+          ],
+          "example": "La menace reste implicite."
+        }
+      ],
+      "distinction": "Formulé directement / suggéré sans être formulé directement."
+    },
+    {
+      "type": "distinction",
+      "terms": [
+        {
+          "word": "désintérêt",
+          "ids": [],
+          "example": "Il manifeste son désintérêt pour le débat."
+        },
+        {
+          "word": "désintéressement",
+          "ids": [],
+          "example": "Elle agit avec désintéressement."
+        }
+      ],
+      "distinction": "Absence d’intérêt / absence de recherche d’avantage personnel."
+    }
+  ],
+  "constructions": [
+    {
+      "error": "se révolter à une injustice",
+      "preferred": "se révolter contre une injustice",
+      "explanation": "Le verbe se révolter se construit ici avec contre."
+    },
+    {
+      "error": "cela nous fait rappeler notre enfance",
+      "preferred": "cela nous rappelle notre enfance",
+      "explanation": "Rappeler quelque chose à quelqu’un ; la construction causative n’est pas nécessaire ici."
+    },
+    {
+      "error": "pallier à une difficulté",
+      "preferred": "pallier une difficulté",
+      "explanation": "Pallier est transitif direct dans l’usage standard."
+    },
+    {
+      "error": "remédier une difficulté",
+      "preferred": "remédier à une difficulté",
+      "explanation": "Remédier se construit avec à."
+    },
+    {
+      "error": "malgré que le personnage soit inquiet",
+      "preferred": "bien que le personnage soit inquiet",
+      "explanation": "Dans cet emploi concessif, préférer bien que suivi du subjonctif dans une copie scolaire."
+    }
+  ],
+  "orthographe": [
+    {
+      "word": "psychologie",
+      "ids": [
+        "psychologie-01"
+      ],
+      "hint": "psy"
+    },
+    {
+      "word": "métaphore",
+      "ids": [
+        "metaphore-01"
+      ],
+      "hint": "méta-"
+    },
+    {
+      "word": "enveloppe",
+      "ids": [],
+      "hint": "un l, deux p"
+    },
+    {
+      "word": "développer",
+      "ids": [],
+      "hint": "un l, deux p"
+    },
+    {
+      "word": "parallélisme",
+      "ids": [
+        "parallelisme-01"
+      ],
+      "hint": "deux l consécutifs puis un l"
+    }
+  ],
+  "counts": {
+    "pairs": 15,
+    "words": 35,
+    "existing": 19,
+    "missing": 16
+  },
+  "limitations": [
+    "Exemples construits ; pas de fréquence mesurée dans les copies.",
+    "Recherche avec accents conservés ; vérifier les clés et variantes avant création.",
+    "Les constructions et l’orthographe sont des ressources distinctes, pas des paronymes.",
+    "Aucune fiche active modifiée."
+  ]
+}
