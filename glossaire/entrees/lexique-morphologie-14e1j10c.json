@@ -1,0 +1,813 @@
+[
+  {
+    "id": "relecture-01",
+    "mot": "relecture",
+    "nature": "nom féminin",
+    "sens": "Action de lire de nouveau un texte.",
+    "definition_simple": "Action de lire de nouveau un texte.",
+    "exemple_courant": "La relecture permet de corriger les erreurs.",
+    "famille": [
+      "relire",
+      "lecture"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "relire-01"
+    ]
+  },
+  {
+    "id": "relire-01",
+    "mot": "relire",
+    "nature": "verbe",
+    "sens": "Lire de nouveau.",
+    "definition_simple": "Lire de nouveau.",
+    "exemple_courant": "Relire son introduction avant de rendre sa copie.",
+    "famille": [
+      "relecture",
+      "lecture"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "relecture-01"
+    ]
+  },
+  {
+    "id": "reecrire-01",
+    "mot": "réécrire",
+    "nature": "verbe",
+    "sens": "Écrire de nouveau, souvent en modifiant le texte initial.",
+    "definition_simple": "Écrire de nouveau, souvent en modifiant le texte initial.",
+    "exemple_courant": "Réécrire un paragraphe pour clarifier son raisonnement.",
+    "famille": [
+      "écrire",
+      "écriture",
+      "réécriture"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "refaire-01",
+    "mot": "refaire",
+    "nature": "verbe",
+    "sens": "Faire de nouveau.",
+    "definition_simple": "Faire de nouveau.",
+    "exemple_courant": "Refaire un exercice pour mieux comprendre la règle.",
+    "famille": [
+      "faire"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "recommencer-01",
+    "mot": "recommencer",
+    "nature": "verbe",
+    "sens": "Commencer de nouveau.",
+    "definition_simple": "Commencer de nouveau.",
+    "exemple_courant": "Recommencer la rédaction du passage.",
+    "famille": [
+      "commencer",
+      "commencement"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "incertain-01",
+    "mot": "incertain",
+    "nature": "adjectif",
+    "sens": "Qui n'est pas assuré ou déterminé.",
+    "definition_simple": "Qui n'est pas assuré ou déterminé.",
+    "exemple_courant": "Le dénouement demeure incertain.",
+    "famille": [
+      "certain",
+      "certitude",
+      "incertitude"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "certitude-01",
+      "incertitude-01"
+    ]
+  },
+  {
+    "id": "illisible-01",
+    "mot": "illisible",
+    "nature": "adjectif",
+    "sens": "Qui ne peut pas être lu ou se lit très difficilement.",
+    "definition_simple": "Qui ne peut pas être lu ou se lit très difficilement.",
+    "exemple_courant": "Une écriture illisible.",
+    "famille": [
+      "lisible",
+      "lisibilité"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "defaire-01",
+    "mot": "défaire",
+    "nature": "verbe",
+    "sens": "Décomposer ou annuler ce qui a été fait.",
+    "definition_simple": "Décomposer ou annuler ce qui a été fait.",
+    "exemple_courant": "Défaire un nœud.",
+    "famille": [
+      "faire",
+      "refaire"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "refaire-01"
+    ]
+  },
+  {
+    "id": "denouer-01",
+    "mot": "dénouer",
+    "nature": "verbe",
+    "sens": "Défaire un nœud ; au figuré, résoudre une situation complexe.",
+    "definition_simple": "Défaire un nœud ; au figuré, résoudre une situation complexe.",
+    "exemple_courant": "Le dialogue permet de dénouer le conflit.",
+    "famille": [
+      "nouer",
+      "nœud",
+      "dénouement"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "noeud-01",
+      "denouement-01"
+    ]
+  },
+  {
+    "id": "deverrouiller-01",
+    "mot": "déverrouiller",
+    "nature": "verbe",
+    "sens": "Ouvrir ou libérer ce qui est verrouillé.",
+    "definition_simple": "Ouvrir ou libérer ce qui est verrouillé.",
+    "exemple_courant": "Déverrouiller une porte.",
+    "famille": [
+      "verrou",
+      "verrouiller",
+      "verrouillage"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "desamorcer-01",
+    "mot": "désamorcer",
+    "nature": "verbe",
+    "sens": "Rendre inactif un dispositif ; au figuré, apaiser une tension avant qu'elle ne s'aggrave.",
+    "definition_simple": "Rendre inactif un dispositif ; au figuré, apaiser une tension avant qu'elle ne s'aggrave.",
+    "exemple_courant": "Désamorcer un conflit.",
+    "famille": [
+      "amorcer",
+      "amorce"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "amorcer-01"
+    ]
+  },
+  {
+    "id": "desobeir-01",
+    "mot": "désobéir",
+    "nature": "verbe",
+    "sens": "Refuser ou omettre de se conformer à un ordre ou à une règle.",
+    "definition_simple": "Refuser ou omettre de se conformer à un ordre ou à une règle.",
+    "exemple_courant": "Désobéir à un ordre.",
+    "famille": [
+      "obéir",
+      "obéissance",
+      "désobéissance"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "imprudence-01",
+    "mot": "imprudence",
+    "nature": "nom féminin",
+    "sens": "Manque de prudence face à un risque.",
+    "definition_simple": "Manque de prudence face à un risque.",
+    "exemple_courant": "Le personnage agit avec imprudence.",
+    "famille": [
+      "prudent",
+      "prudence",
+      "imprudent"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "prudent-01",
+      "prudence-01",
+      "imprudent-01"
+    ]
+  },
+  {
+    "id": "imprudent-01",
+    "mot": "imprudent",
+    "nature": "adjectif",
+    "sens": "Qui manque de prudence.",
+    "definition_simple": "Qui manque de prudence.",
+    "exemple_courant": "Une décision imprudente.",
+    "famille": [
+      "prudence",
+      "prudent",
+      "imprudence"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "prudence-01",
+      "prudent-01",
+      "imprudence-01"
+    ]
+  },
+  {
+    "id": "pertinence-01",
+    "mot": "pertinence",
+    "nature": "nom féminin",
+    "sens": "Qualité de ce qui convient précisément à la question ou à la situation.",
+    "definition_simple": "Qualité de ce qui convient précisément à la question ou à la situation.",
+    "exemple_courant": "La pertinence de cet exemple renforce le raisonnement.",
+    "famille": [
+      "pertinent"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "pertinent-01"
+    ]
+  },
+  {
+    "id": "impertinent-01",
+    "mot": "impertinent",
+    "nature": "adjectif",
+    "sens": "Qui manque de respect par ses paroles ou son attitude ; dans un autre emploi, qui manque de pertinence.",
+    "definition_simple": "Qui manque de respect par ses paroles ou son attitude ; dans un autre emploi, qui manque de pertinence.",
+    "exemple_courant": "Une réponse impertinente à son interlocuteur.",
+    "famille": [
+      "pertinent",
+      "pertinence",
+      "impertinence"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "pertinent-01",
+      "pertinence-01",
+      "impertinence-01"
+    ]
+  },
+  {
+    "id": "impertinence-01",
+    "mot": "impertinence",
+    "nature": "nom féminin",
+    "sens": "Manque de respect manifesté dans les paroles ou le comportement ; peut aussi désigner un manque de pertinence.",
+    "definition_simple": "Manque de respect manifesté dans les paroles ou le comportement ; peut aussi désigner un manque de pertinence.",
+    "exemple_courant": "Le personnage répond avec impertinence.",
+    "famille": [
+      "impertinent",
+      "pertinence"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "impertinent-01",
+      "pertinence-01"
+    ]
+  },
+  {
+    "id": "interpreter-01",
+    "mot": "interpréter",
+    "nature": "verbe",
+    "sens": "Donner un sens à un texte, un signe ou un comportement.",
+    "definition_simple": "Donner un sens à un texte, un signe ou un comportement.",
+    "exemple_courant": "Interpréter le silence du personnage.",
+    "famille": [
+      "interprétation",
+      "interprétatif"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "interpretation-01",
+      "interpretatif-01"
+    ]
+  },
+  {
+    "id": "interpretation-01",
+    "mot": "interprétation",
+    "nature": "nom féminin",
+    "sens": "Sens que l'on attribue à un texte, un signe ou un comportement.",
+    "definition_simple": "Sens que l'on attribue à un texte, un signe ou un comportement.",
+    "exemple_courant": "Justifier son interprétation par des citations.",
+    "famille": [
+      "interpréter",
+      "interprétatif"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "interpreter-01",
+      "interpretatif-01"
+    ]
+  },
+  {
+    "id": "interpretatif-01",
+    "mot": "interprétatif",
+    "nature": "adjectif",
+    "sens": "Qui relève de l'interprétation.",
+    "definition_simple": "Qui relève de l'interprétation.",
+    "exemple_courant": "Une hypothèse interprétative.",
+    "famille": [
+      "interpréter",
+      "interprétation"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "interpreter-01",
+      "interpretation-01"
+    ]
+  },
+  {
+    "id": "argumenter-01",
+    "mot": "argumenter",
+    "nature": "verbe",
+    "sens": "Défendre une idée en présentant des raisons.",
+    "definition_simple": "Défendre une idée en présentant des raisons.",
+    "exemple_courant": "Argumenter en s'appuyant sur des exemples précis.",
+    "famille": [
+      "argument",
+      "argumentation",
+      "argumentatif"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "argument-01",
+      "argumentation-01",
+      "argumentatif-01"
+    ]
+  },
+  {
+    "id": "argumentatif-01",
+    "mot": "argumentatif",
+    "nature": "adjectif",
+    "sens": "Qui vise à défendre ou discuter une idée par des arguments.",
+    "definition_simple": "Qui vise à défendre ou discuter une idée par des arguments.",
+    "exemple_courant": "Un texte argumentatif.",
+    "famille": [
+      "argument",
+      "argumenter",
+      "argumentation"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "argument-01",
+      "argumenter-01",
+      "argumentation-01"
+    ]
+  },
+  {
+    "id": "libre-01",
+    "mot": "libre",
+    "nature": "adjectif",
+    "sens": "Qui peut agir ou décider sans contrainte imposée.",
+    "definition_simple": "Qui peut agir ou décider sans contrainte imposée.",
+    "exemple_courant": "Le personnage souhaite rester libre.",
+    "famille": [
+      "liberté",
+      "libérer",
+      "libération"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "liberte-01",
+      "liberer-01",
+      "liberation-01"
+    ]
+  },
+  {
+    "id": "liberte-01",
+    "mot": "liberté",
+    "nature": "nom féminin",
+    "sens": "Possibilité d'agir ou de choisir sans contrainte injustifiée.",
+    "definition_simple": "Possibilité d'agir ou de choisir sans contrainte injustifiée.",
+    "exemple_courant": "Le poète revendique sa liberté de création.",
+    "famille": [
+      "libre",
+      "libérer",
+      "libération"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "libre-01",
+      "liberer-01",
+      "liberation-01"
+    ]
+  },
+  {
+    "id": "liberer-01",
+    "mot": "libérer",
+    "nature": "verbe",
+    "sens": "Délivrer d'une contrainte, d'une captivité ou d'une dépendance.",
+    "definition_simple": "Délivrer d'une contrainte, d'une captivité ou d'une dépendance.",
+    "exemple_courant": "Se libérer des conventions.",
+    "famille": [
+      "libre",
+      "liberté",
+      "libération"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "libre-01",
+      "liberte-01",
+      "liberation-01"
+    ]
+  },
+  {
+    "id": "liberation-01",
+    "mot": "libération",
+    "nature": "nom féminin",
+    "sens": "Action de libérer ou de se libérer d'une contrainte.",
+    "definition_simple": "Action de libérer ou de se libérer d'une contrainte.",
+    "exemple_courant": "Le départ marque une libération.",
+    "famille": [
+      "libre",
+      "liberté",
+      "libérer"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "libre-01",
+      "liberte-01",
+      "liberer-01"
+    ]
+  },
+  {
+    "id": "emanciper-01",
+    "mot": "émanciper",
+    "nature": "verbe",
+    "sens": "Libérer d'une tutelle ou d'une dépendance.",
+    "definition_simple": "Libérer d'une tutelle ou d'une dépendance.",
+    "exemple_courant": "S'émanciper des conventions sociales.",
+    "famille": [
+      "émancipation"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "emancipation-01"
+    ]
+  },
+  {
+    "id": "contestable-01",
+    "mot": "contestable",
+    "nature": "adjectif",
+    "sens": "Dont la validité ou la légitimité peut être mise en cause.",
+    "definition_simple": "Dont la validité ou la légitimité peut être mise en cause.",
+    "exemple_courant": "Une affirmation contestable.",
+    "famille": [
+      "contester",
+      "contestation"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "contester-01"
+    ]
+  },
+  {
+    "id": "refutable-01",
+    "mot": "réfutable",
+    "nature": "adjectif",
+    "sens": "Dont on peut démontrer la fausseté ou l'invalidité.",
+    "definition_simple": "Dont on peut démontrer la fausseté ou l'invalidité.",
+    "exemple_courant": "Une hypothèse réfutable.",
+    "famille": [
+      "réfuter",
+      "réfutation"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "refuter-01"
+    ]
+  },
+  {
+    "id": "acceptable-01",
+    "mot": "acceptable",
+    "nature": "adjectif",
+    "sens": "Que l'on peut accepter.",
+    "definition_simple": "Que l'on peut accepter.",
+    "exemple_courant": "Une solution acceptable.",
+    "famille": [
+      "accepter",
+      "acceptation"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "comprehensible-01",
+    "mot": "compréhensible",
+    "nature": "adjectif",
+    "sens": "Que l'on peut comprendre.",
+    "definition_simple": "Que l'on peut comprendre.",
+    "exemple_courant": "Une explication compréhensible.",
+    "famille": [
+      "comprendre",
+      "compréhension"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "comprendre-01"
+    ]
+  },
+  {
+    "id": "lucidite-01",
+    "mot": "lucidité",
+    "nature": "nom féminin",
+    "sens": "Capacité à percevoir et juger une situation clairement.",
+    "definition_simple": "Capacité à percevoir et juger une situation clairement.",
+    "exemple_courant": "Le narrateur fait preuve de lucidité.",
+    "famille": [
+      "lucide"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "fragilite-01",
+    "mot": "fragilité",
+    "nature": "nom féminin",
+    "sens": "Caractère de ce qui est fragile ou vulnérable.",
+    "definition_simple": "Caractère de ce qui est fragile ou vulnérable.",
+    "exemple_courant": "Le portrait révèle la fragilité du personnage.",
+    "famille": [
+      "fragile",
+      "fragiliser"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "spontaneite-01",
+    "mot": "spontanéité",
+    "nature": "nom féminin",
+    "sens": "Caractère de ce qui se produit ou s'exprime naturellement, sans préparation.",
+    "definition_simple": "Caractère de ce qui se produit ou s'exprime naturellement, sans préparation.",
+    "exemple_courant": "La spontanéité de sa réponse surprend.",
+    "famille": [
+      "spontané",
+      "spontanément"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "fermement-01",
+    "mot": "fermement",
+    "nature": "adverbe",
+    "sens": "Avec fermeté, sans hésitation.",
+    "definition_simple": "Avec fermeté, sans hésitation.",
+    "exemple_courant": "Le personnage refuse fermement cette proposition.",
+    "famille": [
+      "ferme",
+      "fermeté"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "prudemment-01",
+    "mot": "prudemment",
+    "nature": "adverbe",
+    "sens": "Avec prudence.",
+    "definition_simple": "Avec prudence.",
+    "exemple_courant": "Le narrateur avance prudemment une hypothèse.",
+    "famille": [
+      "prudent",
+      "prudence"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "prudent-01",
+      "prudence-01"
+    ]
+  },
+  {
+    "id": "explicitement-01",
+    "mot": "explicitement",
+    "nature": "adverbe",
+    "sens": "De manière clairement formulée.",
+    "definition_simple": "De manière clairement formulée.",
+    "exemple_courant": "Le locuteur exprime explicitement son désaccord.",
+    "famille": [
+      "explicite",
+      "expliciter"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "explicite-01",
+      "expliciter-01"
+    ]
+  },
+  {
+    "id": "implicitement-01",
+    "mot": "implicitement",
+    "nature": "adverbe",
+    "sens": "Sans formulation directe, en laissant comprendre.",
+    "definition_simple": "Sans formulation directe, en laissant comprendre.",
+    "exemple_courant": "Le personnage critique implicitement son interlocuteur.",
+    "famille": [
+      "implicite"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "implicite-01"
+    ]
+  }
+]
