@@ -1,0 +1,153 @@
+[
+  {
+    "id": "objecter-01",
+    "mot": "objecter",
+    "nature": "verbe",
+    "sens": "Opposer un argument à une affirmation ou à une proposition.",
+    "definition_simple": "Opposer un argument à une affirmation ou à une proposition.",
+    "exemple_courant": "Le personnage objecte que cette décision est injuste.",
+    "famille": [
+      "objection"
+    ],
+    "constructions": [
+      "objecter que…",
+      "objecter quelque chose à quelqu’un"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "contester-01",
+      "refuter-01"
+    ]
+  },
+  {
+    "id": "conceder-01",
+    "mot": "concéder",
+    "nature": "verbe",
+    "sens": "Admettre un point dans un débat, sans nécessairement renoncer à sa position.",
+    "definition_simple": "Admettre un point dans un débat, sans nécessairement renoncer à sa position.",
+    "exemple_courant": "L’auteur concède que cette objection est recevable avant de la nuancer.",
+    "famille": [
+      "concession"
+    ],
+    "constructions": [
+      "concéder que…",
+      "concéder un point à quelqu’un"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "nuancer-01"
+    ]
+  },
+  {
+    "id": "contester-01",
+    "mot": "contester",
+    "nature": "verbe",
+    "sens": "Mettre en cause la validité ou la légitimité de quelque chose.",
+    "definition_simple": "Mettre en cause la validité ou la légitimité de quelque chose.",
+    "exemple_courant": "Le narrateur conteste la légitimité de cette règle.",
+    "famille": [
+      "contestation",
+      "contestable"
+    ],
+    "constructions": [
+      "contester une affirmation",
+      "contester une décision"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "refuter-01",
+      "recuser-01"
+    ]
+  },
+  {
+    "id": "corroborer-01",
+    "mot": "corroborer",
+    "nature": "verbe",
+    "sens": "Renforcer la crédibilité d’une affirmation par un élément concordant.",
+    "definition_simple": "Renforcer la crédibilité d’une affirmation par un élément concordant.",
+    "exemple_courant": "Le dernier vers corrobore cette interprétation.",
+    "famille": [
+      "corroboration"
+    ],
+    "constructions": [
+      "corroborer une hypothèse",
+      "corroborer un témoignage"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "etayer-01",
+      "confirmer-01"
+    ]
+  },
+  {
+    "id": "infirmer-01",
+    "mot": "infirmer",
+    "nature": "verbe",
+    "sens": "Montrer qu’une affirmation ou une hypothèse est fausse ou en affaiblir la validité.",
+    "definition_simple": "Montrer qu’une affirmation ou une hypothèse est fausse ou en affaiblir la validité.",
+    "exemple_courant": "La suite du récit infirme cette hypothèse.",
+    "famille": [
+      "infirmation"
+    ],
+    "constructions": [
+      "infirmer une hypothèse",
+      "infirmer un résultat"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "refuter-01",
+      "corroborer-01"
+    ]
+  },
+  {
+    "id": "demontrer-01",
+    "mot": "démontrer",
+    "nature": "verbe",
+    "sens": "Établir la validité d’une proposition par un raisonnement ou des preuves.",
+    "definition_simple": "Établir la validité d’une proposition par un raisonnement ou des preuves.",
+    "exemple_courant": "L’essayiste cherche à démontrer que cette pratique est injuste.",
+    "famille": [
+      "démonstration",
+      "démonstratif"
+    ],
+    "constructions": [
+      "démontrer que…",
+      "démontrer une proposition"
+    ],
+    "categories": [
+      "verbes-analyse"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "etayer-01",
+      "convaincre-01"
+    ]
+  }
+]
