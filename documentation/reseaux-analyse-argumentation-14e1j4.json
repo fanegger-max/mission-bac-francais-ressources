@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "groups": [
+    {
+      "id": "mise-en-valeur",
+      "label": "Mettre en valeur",
+      "terms": [
+        {
+          "word": "souligner",
+          "ids": [
+            "souligner-01"
+          ]
+        },
+        {
+          "word": "accentuer",
+          "ids": [
+            "accentuer-01"
+          ]
+        },
+        {
+          "word": "mettre en relief",
+          "ids": []
+        },
+        {
+          "word": "insister",
+          "ids": []
+        },
+        {
+          "word": "amplifier",
+          "ids": []
+        },
+        {
+          "word": "exalter",
+          "ids": [
+            "exalter-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interpretation",
+      "label": "Interpréter et expliciter",
+      "terms": [
+        {
+          "word": "interpréter",
+          "ids": []
+        },
+        {
+          "word": "expliciter",
+          "ids": [
+            "expliciter-01"
+          ]
+        },
+        {
+          "word": "élucider",
+          "ids": [
+            "elucider-01"
+          ]
+        },
+        {
+          "word": "révéler",
+          "ids": [
+            "reveler-01"
+          ]
+        },
+        {
+          "word": "suggérer",
+          "ids": [
+            "suggerer-01"
+          ]
+        },
+        {
+          "word": "exprimer",
+          "ids": []
+        },
+        {
+          "word": "traduire",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "argumentation",
+      "label": "Soutenir une thèse",
+      "terms": [
+        {
+          "word": "affirmer",
+          "ids": [
+            "affirmer-01"
+          ]
+        },
+        {
+          "word": "soutenir",
+          "ids": []
+        },
+        {
+          "word": "étayer",
+          "ids": [
+            "etayer-01"
+          ]
+        },
+        {
+          "word": "justifier",
+          "ids": []
+        },
+        {
+          "word": "démontrer",
+          "ids": []
+        },
+        {
+          "word": "corroborer",
+          "ids": []
+        },
+        {
+          "word": "argumenter",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "opposition",
+      "label": "Contester une thèse",
+      "terms": [
+        {
+          "word": "objecter",
+          "ids": []
+        },
+        {
+          "word": "contester",
+          "ids": []
+        },
+        {
+          "word": "réfuter",
+          "ids": [
+            "refuter-01"
+          ]
+        },
+        {
+          "word": "récuser",
+          "ids": [
+            "recuser-01"
+          ]
+        },
+        {
+          "word": "infirmer",
+          "ids": []
+        },
+        {
+          "word": "démentir",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "nuance",
+      "label": "Nuancer et concéder",
+      "terms": [
+        {
+          "word": "concéder",
+          "ids": []
+        },
+        {
+          "word": "nuancer",
+          "ids": [
+            "nuancer-01"
+          ]
+        },
+        {
+          "word": "relativiser",
+          "ids": [
+            "relativiser-01"
+          ]
+        },
+        {
+          "word": "tempérer",
+          "ids": [
+            "temperer-01"
+          ]
+        },
+        {
+          "word": "modérer",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "critique",
+      "label": "Critiquer et dénoncer",
+      "terms": [
+        {
+          "word": "dénoncer",
+          "ids": [
+            "denoncer-01"
+          ]
+        },
+        {
+          "word": "critiquer",
+          "ids": []
+        },
+        {
+          "word": "fustiger",
+          "ids": []
+        },
+        {
+          "word": "stigmatiser",
+          "ids": []
+        },
+        {
+          "word": "vilipender",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "effets",
+      "label": "Produire un effet",
+      "terms": [
+        {
+          "word": "susciter",
+          "ids": []
+        },
+        {
+          "word": "éveiller",
+          "ids": [
+            "eveiller-01"
+          ]
+        },
+        {
+          "word": "provoquer",
+          "ids": []
+        },
+        {
+          "word": "accentuer",
+          "ids": [
+            "accentuer-01"
+          ]
+        },
+        {
+          "word": "atténuer",
+          "ids": []
+        },
+        {
+          "word": "renforcer",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "label": "Construire le raisonnement",
+      "terms": [
+        {
+          "word": "opposer",
+          "ids": []
+        },
+        {
+          "word": "rapprocher",
+          "ids": []
+        },
+        {
+          "word": "articuler",
+          "ids": []
+        },
+        {
+          "word": "illustrer",
+          "ids": [
+            "illustrer-01"
+          ]
+        },
+        {
+          "word": "exemplifier",
+          "ids": []
+        },
+        {
+          "word": "hiérarchiser",
+          "ids": [
+            "hierarchiser-01"
+          ]
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "uniqueWords": 47,
+    "existing": 18,
+    "notFound": 29
+  },
+  "drafts": [
+    {
+      "word": "objecter",
+      "definition": "Opposer un argument à une affirmation.",
+      "construction": "objecter que… ; objecter quelque chose à quelqu’un",
+      "example": "Le personnage objecte que cette décision est injuste."
+    },
+    {
+      "word": "concéder",
+      "definition": "Admettre la validité d’un point, parfois sans abandonner sa position.",
+      "construction": "concéder que… ; concéder un point à quelqu’un",
+      "example": "L’auteur concède que cette objection est recevable avant de la nuancer."
+    },
+    {
+      "word": "contester",
+      "definition": "Mettre en cause la validité ou la légitimité de quelque chose.",
+      "construction": "contester une affirmation, une décision",
+      "example": "Le narrateur conteste la légitimité de cette règle."
+    },
+    {
+      "word": "corroborer",
+      "definition": "Renforcer la crédibilité d’une affirmation par un élément concordant.",
+      "construction": "corroborer une hypothèse, un témoignage",
+      "example": "Le dernier vers corrobore cette interprétation."
+    },
+    {
+      "word": "infirmer",
+      "definition": "Montrer qu’une affirmation ou une hypothèse n’est pas confirmée, voire qu’elle est fausse.",
+      "construction": "infirmer une hypothèse, un résultat",
+      "example": "La suite du récit infirme cette hypothèse."
+    },
+    {
+      "word": "démontrer",
+      "definition": "Établir la validité d’une proposition par un raisonnement ou des preuves.",
+      "construction": "démontrer que… ; démontrer une proposition",
+      "example": "L’essayiste cherche à démontrer que cette pratique est injuste."
+    }
+  ],
+  "limitations": [
+    "Exemples construits, non citations littéraires.",
+    "Les groupes décrivent des opérations proches, pas des synonymes interchangeables.",
+    "Index seulement ; vérifier les fiches existantes avant intégration."
+  ]
+}
