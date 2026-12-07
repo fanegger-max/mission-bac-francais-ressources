@@ -298,6 +298,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-01.json"
     },
     {
+      "id": "agressif-01",
+      "mot": "agressif",
+      "cles": [
+        "agressif"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "aigreur-01",
       "mot": "aigreur",
       "cles": [
@@ -383,6 +397,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-04.json"
     },
     {
+      "id": "allegresse-01",
+      "mot": "allégresse",
+      "cles": [
+        "allegresse"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "aller-de-pair-01",
       "mot": "aller de pair",
       "cles": [
@@ -437,6 +465,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-redaction-lot-14c2.json"
+    },
+    {
+      "id": "ambigu-01",
+      "mot": "ambigu",
+      "cles": [
+        "ambigu"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "ambiguite-01",
@@ -819,6 +861,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-05.json"
     },
     {
+      "id": "apparemment-01",
+      "mot": "apparemment",
+      "cles": [
+        "apparemment"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "apparition-01",
       "mot": "apparition",
       "cles": [
@@ -1084,6 +1140,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-analyse-14e1j10e.json"
+    },
+    {
+      "id": "artificiel-01",
+      "mot": "artificiel",
+      "cles": [
+        "artificiel"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "ascendant-01",
@@ -1621,6 +1691,20 @@
       "fichier": "entrees/musset-consolidation-lot-08.json"
     },
     {
+      "id": "banal-01",
+      "mot": "banal",
+      "cles": [
+        "banal"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "bataillon-01",
       "mot": "bataillon",
       "cles": [
@@ -2120,6 +2204,20 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-03.json"
     },
     {
+      "id": "certainement-01",
+      "mot": "certainement",
+      "cles": [
+        "certainement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "certitude-01",
       "mot": "certitude",
       "cles": [
@@ -2146,6 +2244,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-04.json"
+    },
+    {
+      "id": "chagrin-01",
+      "mot": "chagrin",
+      "cles": [
+        "chagrin"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "chair-01",
@@ -2502,6 +2614,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-relations-sociales-14e1j10b5.json"
+    },
+    {
+      "id": "colere-01",
+      "mot": "colère",
+      "cles": [
+        "colere"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "comedie-01",
@@ -3122,6 +3248,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-08.json"
+    },
+    {
+      "id": "convaincant-01",
+      "mot": "convaincant",
+      "cles": [
+        "convaincant"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "convaincre-01",
@@ -3990,6 +4130,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-04.json"
+    },
+    {
+      "id": "derisoire-01",
+      "mot": "dérisoire",
+      "cles": [
+        "derisoire"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "derivation-01",
@@ -5081,6 +5235,20 @@
       "fichier": "entrees/lexique-morphologie-14e1j10c.json"
     },
     {
+      "id": "embarras-01",
+      "mot": "embarras",
+      "cles": [
+        "embarras"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "emergence-01",
       "mot": "émergence",
       "cles": [
@@ -5319,6 +5487,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-redaction-lot-14c2.json"
+    },
+    {
+      "id": "enthousiasme-01",
+      "mot": "enthousiasme",
+      "cles": [
+        "enthousiasme"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "entrainer-01",
@@ -5743,6 +5925,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
     },
     {
+      "id": "euphorie-01",
+      "mot": "euphorie",
+      "cles": [
+        "euphorie"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "evasif-01",
       "mot": "évasif",
       "cles": [
@@ -5769,6 +5965,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-05.json"
+    },
+    {
+      "id": "eventuellement-01",
+      "mot": "éventuellement",
+      "cles": [
+        "eventuellement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "evoquer-01",
@@ -5811,6 +6021,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
+      "id": "exaltation-01",
+      "mot": "exaltation",
+      "cles": [
+        "exaltation"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "exalter-01",
@@ -6604,6 +6828,20 @@
       "fichier": "entrees/musset-consolidation-lot-06.json"
     },
     {
+      "id": "fureur-01",
+      "mot": "fureur",
+      "cles": [
+        "fureur"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "furtif-01",
       "mot": "furtif",
       "cles": [
@@ -6970,6 +7208,20 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
+      "id": "hesitation-01",
+      "mot": "hésitation",
+      "cles": [
+        "hesitation"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "heterometrique-01",
       "mot": "hétérométrique",
       "cles": [
@@ -7068,6 +7320,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-06.json"
+    },
+    {
+      "id": "honte-01",
+      "mot": "honte",
+      "cles": [
+        "honte"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "horrifie-01",
@@ -7633,6 +7899,20 @@
       "fichier": "entrees/musset-consolidation-lot-03.json"
     },
     {
+      "id": "incoherent-01",
+      "mot": "incohérent",
+      "cles": [
+        "incoherent"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "inconstance-01",
       "mot": "inconstance",
       "cles": [
@@ -7646,6 +7926,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-01.json"
+    },
+    {
+      "id": "incontestablement-01",
+      "mot": "incontestablement",
+      "cles": [
+        "incontestablement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "indepassable-01",
@@ -7716,6 +8010,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/therese-raquin-consolidation-lot-08.json"
+    },
+    {
+      "id": "indubitablement-01",
+      "mot": "indubitablement",
+      "cles": [
+        "indubitablement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "inestimable-01",
@@ -7802,6 +8110,20 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-02.json"
     },
     {
+      "id": "infonde-01",
+      "mot": "infondé",
+      "cles": [
+        "infonde"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "informe-01",
       "mot": "informe",
       "cles": [
@@ -7842,6 +8164,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-08.json"
+    },
+    {
+      "id": "inquietude-01",
+      "mot": "inquiétude",
+      "cles": [
+        "inquietude"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "insaisissable-01",
@@ -8380,6 +8716,20 @@
       "fichier": "entrees/musset-consolidation-lot-03.json"
     },
     {
+      "id": "irritation-01",
+      "mot": "irritation",
+      "cles": [
+        "irritation"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "issue-01",
       "mot": "issue",
       "cles": [
@@ -8420,6 +8770,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-03.json"
+    },
+    {
+      "id": "joie-01",
+      "mot": "joie",
+      "cles": [
+        "joie"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "jouer-la-comedie-01",
@@ -9232,6 +9596,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-03.json"
+    },
+    {
+      "id": "mefiance-01",
+      "mot": "méfiance",
+      "cles": [
+        "mefiance"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "melancolie-01",
@@ -10075,6 +10453,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-argumentation-14e1j10b1.json"
+    },
+    {
+      "id": "objectif-01",
+      "mot": "objectif",
+      "cles": [
+        "objectif"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "objection-01",
@@ -11417,6 +11809,20 @@
       "fichier": "entrees/therese-raquin-consolidation-lot-04.json"
     },
     {
+      "id": "possible-01",
+      "mot": "possible",
+      "cles": [
+        "possible"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "posture-01",
       "mot": "posture",
       "cles": [
@@ -11715,6 +12121,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-03.json"
+    },
+    {
+      "id": "probablement-01",
+      "mot": "probablement",
+      "cles": [
+        "probablement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "probant-01",
@@ -12253,6 +12673,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-04.json"
     },
     {
+      "id": "rancunier-01",
+      "mot": "rancunier",
+      "cles": [
+        "rancunier"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "rapport-au-monde-01",
       "mot": "rapport au monde",
       "cles": [
@@ -12632,6 +13066,20 @@
       "fichier": "entrees/lexique-morphologie-14e1j10c.json"
     },
     {
+      "id": "remarquable-01",
+      "mot": "remarquable",
+      "cles": [
+        "remarquable"
+      ],
+      "categories": [
+        "jugement-valeurs"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "remettre-en-question-01",
       "mot": "remettre en question",
       "cles": [
@@ -12843,6 +13291,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "reserve-01",
+      "mot": "réservé",
+      "cles": [
+        "reserve"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "ressentiment-01",
@@ -13494,6 +13956,20 @@
       "fichier": "entrees/fontenelle-consolidation-lot-08.json"
     },
     {
+      "id": "scepticisme-01",
+      "mot": "scepticisme",
+      "cles": [
+        "scepticisme"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
+    },
+    {
       "id": "schako-01",
       "mot": "schako",
       "cles": [
@@ -13847,6 +14323,20 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-02.json"
+    },
+    {
+      "id": "soi-disant-01",
+      "mot": "soi-disant",
+      "cles": [
+        "soi-disant"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "solennite-01",
@@ -14344,6 +14834,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/fontenelle-consolidation-lot-01.json"
+    },
+    {
+      "id": "supposement-01",
+      "mot": "supposément",
+      "cles": [
+        "supposement"
+      ],
+      "categories": [
+        "general-abstrait"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "surestimer-01",
@@ -15176,6 +15680,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-04.json"
+    },
+    {
+      "id": "tristesse-01",
+      "mot": "tristesse",
+      "cles": [
+        "tristesse"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-jugement-14e1j10f.json"
     },
     {
       "id": "trivial-01",
