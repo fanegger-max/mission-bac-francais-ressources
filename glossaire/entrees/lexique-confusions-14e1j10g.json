@@ -1,0 +1,270 @@
+[
+  {
+    "id": "allusion-01",
+    "mot": "allusion",
+    "nature": "nom féminin",
+    "sens": "Référence indirecte à une personne, un événement ou un texte.",
+    "definition_simple": "Référence indirecte à une personne, un événement ou un texte.",
+    "exemple_courant": "Faire allusion à un mythe.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Référence indirecte / perception ou croyance trompeuse."
+    ]
+  },
+  {
+    "id": "eminent-01",
+    "mot": "éminent",
+    "nature": "adjectif",
+    "sens": "Qui se distingue par sa valeur, son mérite ou son rang.",
+    "definition_simple": "Qui se distingue par sa valeur, son mérite ou son rang.",
+    "exemple_courant": "Un éminent spécialiste.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Remarquable par sa valeur ou son rang / sur le point de se produire."
+    ]
+  },
+  {
+    "id": "imminent-01",
+    "mot": "imminent",
+    "nature": "adjectif",
+    "sens": "Qui est sur le point de se produire.",
+    "definition_simple": "Qui est sur le point de se produire.",
+    "exemple_courant": "Un danger imminent.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Remarquable par sa valeur ou son rang / sur le point de se produire."
+    ]
+  },
+  {
+    "id": "sceptique-01",
+    "mot": "sceptique",
+    "nature": "adjectif",
+    "sens": "Qui doute ou refuse d'adhérer sans preuve suffisante.",
+    "definition_simple": "Qui doute ou refuse d'adhérer sans preuve suffisante.",
+    "exemple_courant": "Le lecteur reste sceptique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Qui doute / relatif à une infection ou à des dispositifs de traitement des eaux usées."
+    ]
+  },
+  {
+    "id": "septique-01",
+    "mot": "septique",
+    "nature": "adjectif",
+    "sens": "Relatif à une infection microbienne ; dans fosse septique, relatif au traitement des eaux usées.",
+    "definition_simple": "Relatif à une infection microbienne ; dans fosse septique, relatif au traitement des eaux usées.",
+    "exemple_courant": "Une fosse septique.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Qui doute / relatif à une infection ou à des dispositifs de traitement des eaux usées."
+    ]
+  },
+  {
+    "id": "cense-01",
+    "mot": "censé",
+    "nature": "adjectif",
+    "sens": "Supposé faire ou être quelque chose.",
+    "definition_simple": "Supposé faire ou être quelque chose.",
+    "exemple_courant": "Il est censé répondre.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Supposé / qui fait preuve de bon sens."
+    ]
+  },
+  {
+    "id": "sense-01",
+    "mot": "sensé",
+    "nature": "adjectif",
+    "sens": "Qui fait preuve de bon sens.",
+    "definition_simple": "Qui fait preuve de bon sens.",
+    "exemple_courant": "Un conseil sensé.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Supposé / qui fait preuve de bon sens."
+    ]
+  },
+  {
+    "id": "empreint-01",
+    "mot": "empreint",
+    "nature": "adjectif",
+    "sens": "Profondément marqué par un sentiment ou une qualité.",
+    "definition_simple": "Profondément marqué par un sentiment ou une qualité.",
+    "exemple_courant": "Un discours empreint de nostalgie.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Marqué par / action d’emprunter ou élément emprunté."
+    ]
+  },
+  {
+    "id": "auteur-01",
+    "mot": "auteur",
+    "nature": "nom masculin",
+    "sens": "Personne qui crée une œuvre, notamment un texte.",
+    "definition_simple": "Personne qui crée une œuvre, notamment un texte.",
+    "exemple_courant": "L'auteur publie un roman.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Personne réelle qui écrit / instance qui raconte."
+    ]
+  },
+  {
+    "id": "narrateur-01",
+    "mot": "narrateur",
+    "nature": "nom masculin",
+    "sens": "Instance qui raconte les événements dans un récit, distincte de l'auteur réel.",
+    "definition_simple": "Instance qui raconte les événements dans un récit, distincte de l'auteur réel.",
+    "exemple_courant": "Le narrateur raconte son enfance.",
+    "categories": [
+      "notions-litteraires"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Personne réelle qui écrit / instance qui raconte."
+    ]
+  },
+  {
+    "id": "enonce-01",
+    "mot": "énoncé",
+    "nature": "nom masculin",
+    "sens": "Production linguistique orale ou écrite dans une situation donnée.",
+    "definition_simple": "Production linguistique orale ou écrite dans une situation donnée.",
+    "exemple_courant": "Cet énoncé est interrogatif.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Production linguistique / acte et situation de production."
+    ]
+  },
+  {
+    "id": "enonciation-01",
+    "mot": "énonciation",
+    "nature": "nom féminin",
+    "sens": "Acte de produire un énoncé dans une situation donnée.",
+    "definition_simple": "Acte de produire un énoncé dans une situation donnée.",
+    "exemple_courant": "Les pronoms renseignent sur la situation d'énonciation.",
+    "categories": [
+      "notions-grammaticales"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Production linguistique / acte et situation de production."
+    ]
+  },
+  {
+    "id": "desinteret-01",
+    "mot": "désintérêt",
+    "nature": "nom masculin",
+    "sens": "Absence ou perte d'intérêt pour quelque chose.",
+    "definition_simple": "Absence ou perte d'intérêt pour quelque chose.",
+    "exemple_courant": "Son désintérêt pour le débat.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Absence d’intérêt / absence de recherche d’avantage personnel."
+    ]
+  },
+  {
+    "id": "desinteressement-01",
+    "mot": "désintéressement",
+    "nature": "nom masculin",
+    "sens": "Attitude de qui ne recherche pas d'avantage personnel.",
+    "definition_simple": "Attitude de qui ne recherche pas d'avantage personnel.",
+    "exemple_courant": "Agir avec désintéressement.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "confusions": [
+      "Absence d’intérêt / absence de recherche d’avantage personnel."
+    ]
+  },
+  {
+    "id": "enveloppe-01",
+    "mot": "enveloppe",
+    "nature": "nom féminin",
+    "sens": "Objet ou matière qui entoure ou protège quelque chose.",
+    "definition_simple": "Objet ou matière qui entoure ou protège quelque chose.",
+    "exemple_courant": "Glisser une lettre dans une enveloppe.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "indice": "Un l et deux p."
+  },
+  {
+    "id": "developper-01",
+    "mot": "développer",
+    "nature": "verbe",
+    "sens": "Donner davantage d'ampleur ou de détail à une idée, un objet ou une activité.",
+    "definition_simple": "Donner davantage d'ampleur ou de détail à une idée, un objet ou une activité.",
+    "exemple_courant": "Développer un argument.",
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "indice": "Un l et deux p."
+  }
+]
