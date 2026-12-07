@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "groups": [
+    {
+      "id": "tristesse",
+      "terms": [
+        {
+          "word": "tristesse",
+          "ids": []
+        },
+        {
+          "word": "chagrin",
+          "ids": []
+        },
+        {
+          "word": "affliction",
+          "ids": []
+        },
+        {
+          "word": "mélancolie",
+          "ids": [
+            "melancolie-01"
+          ]
+        },
+        {
+          "word": "accablement",
+          "ids": []
+        },
+        {
+          "word": "désarroi",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "colere",
+      "terms": [
+        {
+          "word": "colère",
+          "ids": []
+        },
+        {
+          "word": "irritation",
+          "ids": []
+        },
+        {
+          "word": "indignation",
+          "ids": []
+        },
+        {
+          "word": "exaspération",
+          "ids": []
+        },
+        {
+          "word": "fureur",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "peur",
+      "terms": [
+        {
+          "word": "inquiétude",
+          "ids": []
+        },
+        {
+          "word": "appréhension",
+          "ids": []
+        },
+        {
+          "word": "angoisse",
+          "ids": [
+            "angoisse-01"
+          ]
+        },
+        {
+          "word": "effroi",
+          "ids": []
+        },
+        {
+          "word": "épouvante",
+          "ids": [
+            "epouvante-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joie",
+      "terms": [
+        {
+          "word": "joie",
+          "ids": []
+        },
+        {
+          "word": "allégresse",
+          "ids": []
+        },
+        {
+          "word": "enthousiasme",
+          "ids": []
+        },
+        {
+          "word": "euphorie",
+          "ids": []
+        },
+        {
+          "word": "exaltation",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "doute",
+      "terms": [
+        {
+          "word": "perplexité",
+          "ids": []
+        },
+        {
+          "word": "réticence",
+          "ids": []
+        },
+        {
+          "word": "scepticisme",
+          "ids": []
+        },
+        {
+          "word": "hésitation",
+          "ids": []
+        },
+        {
+          "word": "méfiance",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "retenue",
+      "terms": [
+        {
+          "word": "circonspect",
+          "ids": []
+        },
+        {
+          "word": "taciturne",
+          "ids": []
+        },
+        {
+          "word": "impassible",
+          "ids": [
+            "impassible-01"
+          ]
+        },
+        {
+          "word": "réservé",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "hostilite",
+      "terms": [
+        {
+          "word": "vindicatif",
+          "ids": []
+        },
+        {
+          "word": "rancunier",
+          "ids": []
+        },
+        {
+          "word": "hostile",
+          "ids": [
+            "hostile-01"
+          ]
+        },
+        {
+          "word": "agressif",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "attitudes",
+      "terms": [
+        {
+          "word": "désinvolte",
+          "ids": []
+        },
+        {
+          "word": "impétueux",
+          "ids": [
+            "impetueux-01"
+          ]
+        },
+        {
+          "word": "conciliant",
+          "ids": [
+            "conciliant-01"
+          ]
+        },
+        {
+          "word": "docile",
+          "ids": [
+            "docile-01"
+          ]
+        },
+        {
+          "word": "inflexible",
+          "ids": [
+            "inflexible-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honte",
+      "terms": [
+        {
+          "word": "honte",
+          "ids": []
+        },
+        {
+          "word": "culpabilité",
+          "ids": [
+            "culpabilite-01"
+          ]
+        },
+        {
+          "word": "remords",
+          "ids": [
+            "remords-01"
+          ]
+        },
+        {
+          "word": "repentir",
+          "ids": [
+            "repentir-01"
+          ]
+        },
+        {
+          "word": "embarras",
+          "ids": []
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "uniqueWords": 44,
+    "existing": 12,
+    "notFound": 32
+  },
+  "drafts": [
+    {
+      "word": "affliction",
+      "definition": "Chagrin profond causé par une épreuve.",
+      "construction": "une profonde affliction",
+      "example": "Le deuil plonge le personnage dans une profonde affliction."
+    },
+    {
+      "word": "désarroi",
+      "definition": "Trouble éprouvé lorsqu’on ne sait plus comment agir ou réagir.",
+      "construction": "être dans le désarroi",
+      "example": "Les hésitations du personnage traduisent son désarroi."
+    },
+    {
+      "word": "accablement",
+      "definition": "État d’une personne écrasée par la fatigue, la peine ou les difficultés.",
+      "construction": "être accablé de chagrin",
+      "example": "Le silence du personnage traduit son accablement."
+    },
+    {
+      "word": "indignation",
+      "definition": "Colère provoquée par ce que l’on juge injuste ou révoltant.",
+      "construction": "s’indigner de ; éprouver de l’indignation",
+      "example": "Les interrogations rhétoriques expriment l’indignation du locuteur."
+    },
+    {
+      "word": "exaspération",
+      "definition": "Irritation poussée à un degré très élevé.",
+      "construction": "être exaspéré par",
+      "example": "Les répliques de plus en plus brèves manifestent son exaspération."
+    },
+    {
+      "word": "appréhension",
+      "definition": "Crainte éprouvée à l’avance devant une situation incertaine.",
+      "construction": "appréhender une rencontre",
+      "example": "Le personnage envisage cette rencontre avec appréhension."
+    },
+    {
+      "word": "effroi",
+      "definition": "Peur très intense.",
+      "construction": "être saisi d’effroi",
+      "example": "La description de la scène suscite l’effroi."
+    },
+    {
+      "word": "circonspect",
+      "definition": "Qui agit ou parle avec prudence après avoir examiné la situation.",
+      "construction": "rester circonspect devant",
+      "example": "Le personnage reste circonspect devant cette promesse."
+    },
+    {
+      "word": "désinvolte",
+      "definition": "Qui manifeste une aisance parfois excessive, donnant une impression de manque de sérieux ou d’égards.",
+      "construction": "adopter une attitude désinvolte",
+      "example": "Le ton désinvolte du personnage contraste avec la gravité de la situation."
+    },
+    {
+      "word": "vindicatif",
+      "definition": "Qui manifeste un désir de vengeance ou une disposition à se venger.",
+      "construction": "adopter un ton vindicatif",
+      "example": "Le ton vindicatif du discours révèle son désir de revanche."
+    },
+    {
+      "word": "taciturne",
+      "definition": "Qui parle habituellement peu.",
+      "construction": "un personnage taciturne",
+      "example": "Le caractère taciturne du personnage rend ses intentions difficiles à saisir."
+    },
+    {
+      "word": "réticence",
+      "definition": "Réserve ou hésitation à accepter, dire ou faire quelque chose.",
+      "construction": "exprimer des réticences à",
+      "example": "Les hésitations du personnage révèlent sa réticence à accepter cette proposition."
+    },
+    {
+      "word": "perplexité",
+      "definition": "État d’incertitude devant une situation difficile à comprendre ou à trancher.",
+      "construction": "être plongé dans la perplexité",
+      "example": "Les questions du narrateur traduisent sa perplexité."
+    }
+  ],
+  "limitations": [
+    "Les groupes sont des réseaux de sens, non des synonymes stricts ni des échelles universelles d’intensité.",
+    "Exemples construits, non citations.",
+    "Index seulement ; aucune modification des fiches actives."
+  ]
+}
