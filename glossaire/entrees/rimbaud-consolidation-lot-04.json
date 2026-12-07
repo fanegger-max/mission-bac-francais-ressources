@@ -19,6 +19,9 @@
     "statut": "valide",
     "confusions": [
       "Le lyrisme impersonnel n'est pas une absence d'émotion ; la présence du je ne suffit pas à l'exclure."
+    ],
+    "entrees_associees": [
+      "tonalite-lyrique-01"
     ]
   },
   {
@@ -137,7 +140,11 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-tonalite-satirique/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "ironie-01",
+      "tourner-en-derision-01"
+    ]
   },
   {
     "id": "caricature-01",
@@ -219,6 +226,9 @@
     "statut": "valide",
     "antonymes": [
       "mélioratif"
+    ],
+    "entrees_associees": [
+      "devalorisant-01"
     ]
   },
   {
@@ -428,7 +438,10 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "sonnet-01"
+    ]
   },
   {
     "id": "rimes-embrassees-01",
@@ -488,7 +501,10 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "sonnet-01"
+    ]
   },
   {
     "id": "tercet-01",
@@ -508,7 +524,10 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/la-versification/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "sonnet-01"
+    ]
   },
   {
     "id": "sonnet-01",
@@ -610,6 +629,9 @@
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/",
       "https://missionbacfrancais.fr/les-figures-de-style/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "metaphore-01"
+    ]
   }
 ]
