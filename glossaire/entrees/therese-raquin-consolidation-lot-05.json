@@ -244,7 +244,8 @@
     "entrees_associees": [
       "angoisse-01",
       "panique-01",
-      "epouvante-01"
+      "epouvante-01",
+      "horrifie-01"
     ],
     "famille": [
       "terrifier",
@@ -301,6 +302,9 @@
     "confusions": [
       "La panique est souvent soudaine et incontrôlable ; l'angoisse peut être diffuse.",
       "Panique : peur soudaine avec perte possible de maîtrise ; terreur : peur extrême ; angoisse : inquiétude intense parfois sans objet précis."
+    ],
+    "entrees_associees": [
+      "terreur-01"
     ]
   },
   {
@@ -356,7 +360,9 @@
     "statut": "valide",
     "entrees_associees": [
       "perception-01",
-      "illusion-01"
+      "illusion-01",
+      "fantastique-01",
+      "perception-incertaine-01"
     ],
     "confusions": [
       "Une illusion correspond à une interprétation erronée d'un stimulus réel ; une hallucination ne repose pas sur un stimulus extérieur correspondant.",
@@ -393,7 +399,9 @@
     "statut": "valide",
     "entrees_associees": [
       "fantomatique-01",
-      "apparition-01"
+      "apparition-01",
+      "hanter-01",
+      "fantastique-01"
     ],
     "famille": [
       "spectral"
@@ -440,6 +448,9 @@
     ],
     "confusions": [
       "Fantomatique décrit une apparence évoquant un fantôme, sans prouver une présence surnaturelle."
+    ],
+    "entrees_associees": [
+      "spectre-01"
     ]
   },
   {
@@ -476,6 +487,9 @@
     ],
     "confusions": [
       "Une apparition peut relever d'une perception, d'une illusion ou d'un événement surnaturel selon l'interprétation."
+    ],
+    "entrees_associees": [
+      "spectre-01"
     ]
   },
   {
@@ -583,6 +597,9 @@
     ],
     "confusions": [
       "Surnaturel désigne ce qui dépasserait les lois de la nature ; étrange ne prouve pas qu'un fait soit surnaturel."
+    ],
+    "entrees_associees": [
+      "fantastique-01"
     ]
   },
   {
