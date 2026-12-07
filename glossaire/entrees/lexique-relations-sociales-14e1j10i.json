@@ -1,0 +1,456 @@
+[
+  {
+    "id": "oppression-01",
+    "mot": "oppression",
+    "nature": "nom féminin",
+    "sens": "Exercice d'un pouvoir injuste qui prive des personnes de libertés ou les soumet à de fortes contraintes.",
+    "definition_simple": "Exercice d'un pouvoir injuste qui prive des personnes de libertés ou les soumet à de fortes contraintes.",
+    "exemple_courant": "Le récit dénonce l'oppression des plus faibles.",
+    "famille": [
+      "opprimer",
+      "oppressif"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "domination-01",
+      "assujettissement-01"
+    ]
+  },
+  {
+    "id": "subordination-01",
+    "mot": "subordination",
+    "nature": "nom féminin",
+    "sens": "Situation de dépendance à l'égard d'une autorité ou d'un supérieur.",
+    "definition_simple": "Situation de dépendance à l'égard d'une autorité ou d'un supérieur.",
+    "exemple_courant": "Le domestique est placé dans une relation de subordination.",
+    "famille": [
+      "subordonner",
+      "subordonné"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "hierarchie-01",
+      "domination-01"
+    ]
+  },
+  {
+    "id": "alienation-01",
+    "mot": "aliénation",
+    "nature": "nom féminin",
+    "sens": "Situation dans laquelle une personne perd une part de son autonomie ou de sa maîtrise de son existence.",
+    "definition_simple": "Situation dans laquelle une personne perd une part de son autonomie ou de sa maîtrise de son existence.",
+    "exemple_courant": "Le roman dénonce l'aliénation par le travail.",
+    "famille": [
+      "aliéner",
+      "aliéné"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "assujettissement-01",
+      "emprise-01"
+    ]
+  },
+  {
+    "id": "independance-01",
+    "mot": "indépendance",
+    "nature": "nom féminin",
+    "sens": "Situation de qui ne dépend pas d'une autorité ou d'une autre personne pour agir ou décider.",
+    "definition_simple": "Situation de qui ne dépend pas d'une autorité ou d'une autre personne pour agir ou décider.",
+    "exemple_courant": "Le personnage revendique son indépendance.",
+    "famille": [
+      "indépendant",
+      "dépendance"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "autonomie-01",
+      "liberte-01"
+    ]
+  },
+  {
+    "id": "attachement-01",
+    "mot": "attachement",
+    "nature": "nom masculin",
+    "sens": "Lien affectif qui unit une personne à un être, un lieu ou une chose.",
+    "definition_simple": "Lien affectif qui unit une personne à un être, un lieu ou une chose.",
+    "exemple_courant": "Le récit révèle son attachement à sa famille.",
+    "famille": [
+      "attacher",
+      "attaché"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "tendresse-01"
+    ]
+  },
+  {
+    "id": "tendresse-01",
+    "mot": "tendresse",
+    "nature": "nom féminin",
+    "sens": "Sentiment d'affection douce et attentive.",
+    "definition_simple": "Sentiment d'affection douce et attentive.",
+    "exemple_courant": "Le personnage évoque son enfance avec tendresse.",
+    "famille": [
+      "tendre",
+      "tendrement"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "attachement-01",
+      "sollicitude-01"
+    ]
+  },
+  {
+    "id": "empathie-01",
+    "mot": "empathie",
+    "nature": "nom féminin",
+    "sens": "Capacité à comprendre ce qu'une autre personne ressent en considérant son point de vue.",
+    "definition_simple": "Capacité à comprendre ce qu'une autre personne ressent en considérant son point de vue.",
+    "exemple_courant": "Le récit favorise l'empathie du lecteur envers le personnage.",
+    "famille": [
+      "empathique"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "compassion-01",
+      "sollicitude-01"
+    ]
+  },
+  {
+    "id": "devouement-01",
+    "mot": "dévouement",
+    "nature": "nom masculin",
+    "sens": "Disposition à consacrer ses efforts ou son temps au service d'autrui ou d'une cause.",
+    "definition_simple": "Disposition à consacrer ses efforts ou son temps au service d'autrui ou d'une cause.",
+    "exemple_courant": "Elle témoigne d'un grand dévouement envers ses proches.",
+    "famille": [
+      "dévouer",
+      "dévoué"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "altruisme-01",
+      "sollicitude-01"
+    ]
+  },
+  {
+    "id": "rivalite-01",
+    "mot": "rivalité",
+    "nature": "nom féminin",
+    "sens": "Opposition entre des personnes qui cherchent à obtenir un même avantage ou à se surpasser.",
+    "definition_simple": "Opposition entre des personnes qui cherchent à obtenir un même avantage ou à se surpasser.",
+    "exemple_courant": "La rivalité entre les deux personnages nourrit l'intrigue.",
+    "famille": [
+      "rival",
+      "rivaliser"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "antagonisme-01",
+      "hostilite-01"
+    ]
+  },
+  {
+    "id": "discorde-01",
+    "mot": "discorde",
+    "nature": "nom féminin",
+    "sens": "Désaccord profond qui trouble les relations entre des personnes.",
+    "definition_simple": "Désaccord profond qui trouble les relations entre des personnes.",
+    "exemple_courant": "Cette révélation sème la discorde dans la famille.",
+    "famille": [
+      "discordant"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "antagonisme-01",
+      "conciliation-01"
+    ]
+  },
+  {
+    "id": "hostilite-01",
+    "mot": "hostilité",
+    "nature": "nom féminin",
+    "sens": "Attitude d'opposition ou d'inimitié envers quelqu'un ou quelque chose.",
+    "definition_simple": "Attitude d'opposition ou d'inimitié envers quelqu'un ou quelque chose.",
+    "exemple_courant": "Le dialogue révèle l'hostilité du personnage envers son rival.",
+    "famille": [
+      "hostile"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "rivalite-01",
+      "antagonisme-01"
+    ]
+  },
+  {
+    "id": "conciliation-01",
+    "mot": "conciliation",
+    "nature": "nom féminin",
+    "sens": "Démarche visant à rapprocher des positions opposées et à trouver un accord.",
+    "definition_simple": "Démarche visant à rapprocher des positions opposées et à trouver un accord.",
+    "exemple_courant": "Le personnage tente une conciliation entre les deux camps.",
+    "famille": [
+      "concilier",
+      "conciliant"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "discorde-01",
+      "antagonisme-01"
+    ]
+  },
+  {
+    "id": "integrite-01",
+    "mot": "intégrité",
+    "nature": "nom féminin",
+    "sens": "Qualité morale d'une personne qui respecte ses principes et refuse les pratiques malhonnêtes ; désigne aussi le caractère intact d'un ensemble.",
+    "definition_simple": "Qualité morale d'une personne qui respecte ses principes et refuse les pratiques malhonnêtes ; désigne aussi le caractère intact d'un ensemble.",
+    "exemple_courant": "Le magistrat fait preuve d'intégrité.",
+    "famille": [
+      "intègre"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "probite-01",
+      "loyaute-01"
+    ]
+  },
+  {
+    "id": "loyaute-01",
+    "mot": "loyauté",
+    "nature": "nom féminin",
+    "sens": "Qualité de qui respecte ses engagements et agit sans tromperie envers autrui.",
+    "definition_simple": "Qualité de qui respecte ses engagements et agit sans tromperie envers autrui.",
+    "exemple_courant": "Sa loyauté envers son ami est mise à l'épreuve.",
+    "famille": [
+      "loyal",
+      "déloyal",
+      "déloyauté"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "probite-01",
+      "integrite-01"
+    ]
+  },
+  {
+    "id": "exclusion-01",
+    "mot": "exclusion",
+    "nature": "nom féminin",
+    "sens": "Action ou situation consistant à écarter une personne d'un groupe, d'un lieu ou d'un droit.",
+    "definition_simple": "Action ou situation consistant à écarter une personne d'un groupe, d'un lieu ou d'un droit.",
+    "exemple_courant": "Le roman met en scène l'exclusion sociale.",
+    "famille": [
+      "exclure",
+      "exclu"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "ostracisme-01"
+    ]
+  },
+  {
+    "id": "hierarchie-01",
+    "mot": "hiérarchie",
+    "nature": "nom féminin",
+    "sens": "Organisation de personnes ou d'éléments selon des rangs ou des niveaux d'autorité.",
+    "definition_simple": "Organisation de personnes ou d'éléments selon des rangs ou des niveaux d'autorité.",
+    "exemple_courant": "La scène révèle la hiérarchie sociale de cette époque.",
+    "famille": [
+      "hiérarchique",
+      "hiérarchiser"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "subordination-01",
+      "domination-01"
+    ]
+  },
+  {
+    "id": "altruisme-01",
+    "mot": "altruisme",
+    "nature": "nom masculin",
+    "sens": "Disposition à se soucier du bien d'autrui sans privilégier systématiquement son intérêt personnel.",
+    "definition_simple": "Disposition à se soucier du bien d'autrui sans privilégier systématiquement son intérêt personnel.",
+    "exemple_courant": "Son geste témoigne d'altruisme.",
+    "famille": [
+      "altruiste"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "devouement-01",
+      "egoisme-01"
+    ]
+  },
+  {
+    "id": "egoisme-01",
+    "mot": "égoïsme",
+    "nature": "nom masculin",
+    "sens": "Tendance à privilégier ses propres intérêts au détriment de ceux d'autrui.",
+    "definition_simple": "Tendance à privilégier ses propres intérêts au détriment de ceux d'autrui.",
+    "exemple_courant": "Le moraliste critique l'égoïsme des personnages.",
+    "famille": [
+      "égoïste"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "altruisme-01",
+      "opportunisme-01"
+    ]
+  },
+  {
+    "id": "opportunisme-01",
+    "mot": "opportunisme",
+    "nature": "nom masculin",
+    "sens": "Attitude consistant à tirer parti des circonstances en adaptant ses positions à son intérêt, parfois au détriment de ses principes.",
+    "definition_simple": "Attitude consistant à tirer parti des circonstances en adaptant ses positions à son intérêt, parfois au détriment de ses principes.",
+    "exemple_courant": "Le personnage change de camp par opportunisme.",
+    "famille": [
+      "opportuniste"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "arrivisme-01",
+      "egoisme-01"
+    ]
+  },
+  {
+    "id": "intimidation-01",
+    "mot": "intimidation",
+    "nature": "nom féminin",
+    "sens": "Action de susciter la peur chez quelqu'un pour l'influencer ou le contraindre.",
+    "definition_simple": "Action de susciter la peur chez quelqu'un pour l'influencer ou le contraindre.",
+    "exemple_courant": "Le puissant recourt à l'intimidation pour imposer le silence.",
+    "famille": [
+      "intimider",
+      "intimidant"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "coercition-01",
+      "emprise-01"
+    ]
+  },
+  {
+    "id": "persuasion-01",
+    "mot": "persuasion",
+    "nature": "nom féminin",
+    "sens": "Action d'amener quelqu'un à adhérer à une idée ou à agir, notamment par la parole et les émotions.",
+    "definition_simple": "Action d'amener quelqu'un à adhérer à une idée ou à agir, notamment par la parole et les émotions.",
+    "exemple_courant": "Le discours mobilise différents procédés de persuasion.",
+    "famille": [
+      "persuader",
+      "persuasif"
+    ],
+    "categories": [
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "convaincre-01",
+      "manipulation-01"
+    ]
+  }
+]
