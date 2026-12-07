@@ -1,0 +1,332 @@
+[
+  {
+    "id": "judicieux-01",
+    "mot": "judicieux",
+    "nature": "adjectif",
+    "sens": "Qui témoigne d’un jugement juste et réfléchi.",
+    "definition_simple": "Qui témoigne d’un jugement juste et réfléchi.",
+    "exemple_courant": "Le rapprochement entre ces deux passages est judicieux.",
+    "famille": [
+      "judicieusement"
+    ],
+    "constructions": [
+      "un choix judicieux"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "pertinent-01",
+      "subtil-01"
+    ]
+  },
+  {
+    "id": "probant-01",
+    "mot": "probant",
+    "nature": "adjectif",
+    "sens": "Qui apporte une preuve convaincante.",
+    "definition_simple": "Qui apporte une preuve convaincante.",
+    "exemple_courant": "Cet exemple est probant car il confirme précisément la thèse.",
+    "famille": [
+      "probation",
+      "probatoire"
+    ],
+    "constructions": [
+      "un exemple probant"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "demontrer-01",
+      "corroborer-01"
+    ]
+  },
+  {
+    "id": "fallacieux-01",
+    "mot": "fallacieux",
+    "nature": "adjectif",
+    "sens": "Qui trompe ou risque de tromper sous une apparence de vérité.",
+    "definition_simple": "Qui trompe ou risque de tromper sous une apparence de vérité.",
+    "exemple_courant": "Le polémiste dénonce un raisonnement fallacieux.",
+    "famille": [
+      "fallacieusement"
+    ],
+    "constructions": [
+      "un raisonnement fallacieux"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "specieux-01",
+      "refuter-01"
+    ]
+  },
+  {
+    "id": "specieux-01",
+    "mot": "spécieux",
+    "nature": "adjectif",
+    "sens": "Qui paraît convaincant mais dont la validité est trompeuse.",
+    "definition_simple": "Qui paraît convaincant mais dont la validité est trompeuse.",
+    "exemple_courant": "Le personnage avance un argument spécieux pour justifier sa conduite.",
+    "famille": [],
+    "constructions": [
+      "un argument spécieux"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "fallacieux-01",
+      "contester-01"
+    ]
+  },
+  {
+    "id": "insipide-01",
+    "mot": "insipide",
+    "nature": "adjectif",
+    "sens": "Sans saveur ; au figuré, sans intérêt ni relief.",
+    "definition_simple": "Sans saveur ; au figuré, sans intérêt ni relief.",
+    "exemple_courant": "Le critique juge le dialogue insipide.",
+    "famille": [
+      "insipidité"
+    ],
+    "constructions": [
+      "un dialogue insipide"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "indigent-01"
+    ]
+  },
+  {
+    "id": "indigent-01",
+    "mot": "indigent",
+    "nature": "adjectif",
+    "sens": "Très pauvre ; au figuré, pauvre en idées ou en contenu.",
+    "definition_simple": "Très pauvre ; au figuré, pauvre en idées ou en contenu.",
+    "exemple_courant": "Le critique reproche au discours son argumentation indigente.",
+    "famille": [
+      "indigence"
+    ],
+    "constructions": [
+      "une argumentation indigente"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "insipide-01"
+    ]
+  },
+  {
+    "id": "outrancier-01",
+    "mot": "outrancier",
+    "nature": "adjectif",
+    "sens": "Qui dépasse la mesure dans ses propos ou son expression.",
+    "definition_simple": "Qui dépasse la mesure dans ses propos ou son expression.",
+    "exemple_courant": "Le vocabulaire outrancier accentue la violence de la satire.",
+    "famille": [
+      "outrance",
+      "outrancièrement"
+    ],
+    "constructions": [
+      "une critique outrancière"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "subtil-01",
+    "mot": "subtil",
+    "nature": "adjectif",
+    "sens": "Qui présente des nuances fines, parfois difficiles à percevoir.",
+    "definition_simple": "Qui présente des nuances fines, parfois difficiles à percevoir.",
+    "exemple_courant": "Le texte établit une distinction subtile entre liberté et indépendance.",
+    "famille": [
+      "subtilité",
+      "subtilement"
+    ],
+    "constructions": [
+      "une distinction subtile"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "judicieux-01"
+    ]
+  },
+  {
+    "id": "eloquent-01",
+    "mot": "éloquent",
+    "nature": "adjectif",
+    "sens": "Qui s’exprime avec force et persuasion ; qui révèle clairement quelque chose.",
+    "definition_simple": "Qui s’exprime avec force et persuasion ; qui révèle clairement quelque chose.",
+    "exemple_courant": "Le silence du personnage est éloquent dans ce contexte.",
+    "famille": [
+      "éloquence"
+    ],
+    "constructions": [
+      "un silence éloquent"
+    ],
+    "categories": [
+      "jugement-valeurs"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "persuader-01"
+    ]
+  },
+  {
+    "id": "assurement-01",
+    "mot": "assurément",
+    "nature": "adverbe",
+    "sens": "Marque une forte certitude de la personne qui s’exprime.",
+    "definition_simple": "Marque une forte certitude de la personne qui s’exprime.",
+    "exemple_courant": "Cette répétition contribue assurément à l’insistance du locuteur.",
+    "famille": [
+      "assurer",
+      "assurance"
+    ],
+    "constructions": [
+      "assurément vrai"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "modalisation-01",
+      "vraisemblablement-01"
+    ]
+  },
+  {
+    "id": "vraisemblablement-01",
+    "mot": "vraisemblablement",
+    "nature": "adverbe",
+    "sens": "Selon ce qui paraît probable.",
+    "definition_simple": "Selon ce qui paraît probable.",
+    "exemple_courant": "Cette réaction est vraisemblablement liée à la peur du personnage.",
+    "famille": [
+      "vraisemblable",
+      "vraisemblance"
+    ],
+    "constructions": [
+      "vraisemblablement lié à"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "plausible-01",
+      "assurement-01"
+    ]
+  },
+  {
+    "id": "manifestement-01",
+    "mot": "manifestement",
+    "nature": "adverbe",
+    "sens": "D’une manière qui paraît évidente.",
+    "definition_simple": "D’une manière qui paraît évidente.",
+    "exemple_courant": "Le locuteur est manifestement hostile à cette décision.",
+    "famille": [
+      "manifeste"
+    ],
+    "constructions": [
+      "manifestement hostile"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "modalisation-01"
+    ]
+  },
+  {
+    "id": "ambivalent-01",
+    "mot": "ambivalent",
+    "nature": "adjectif",
+    "sens": "Qui présente simultanément deux tendances ou sentiments opposés.",
+    "definition_simple": "Qui présente simultanément deux tendances ou sentiments opposés.",
+    "exemple_courant": "Le personnage éprouve un sentiment ambivalent envers son père.",
+    "famille": [
+      "ambivalence"
+    ],
+    "constructions": [
+      "un sentiment ambivalent"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "equivoque-01"
+    ]
+  },
+  {
+    "id": "latent-01",
+    "mot": "latent",
+    "nature": "adjectif",
+    "sens": "Qui existe sans se manifester ouvertement.",
+    "definition_simple": "Qui existe sans se manifester ouvertement.",
+    "exemple_courant": "Le dialogue laisse percevoir un conflit latent.",
+    "famille": [
+      "latence"
+    ],
+    "constructions": [
+      "un conflit latent"
+    ],
+    "categories": [
+      "general-abstrait"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "implicite-01",
+      "sous-jacent-01"
+    ]
+  }
+]
