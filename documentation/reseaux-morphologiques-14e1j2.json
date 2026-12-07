@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "groups": [
+    {
+      "id": "repetition",
+      "terms": [
+        {
+          "word": "relecture",
+          "ids": []
+        },
+        {
+          "word": "relire",
+          "ids": []
+        },
+        {
+          "word": "réécrire",
+          "ids": []
+        },
+        {
+          "word": "refaire",
+          "ids": []
+        },
+        {
+          "word": "recommencer",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "negation",
+      "terms": [
+        {
+          "word": "inflexible",
+          "ids": [
+            "inflexible-01"
+          ]
+        },
+        {
+          "word": "insalubre",
+          "ids": [
+            "insalubre-01"
+          ]
+        },
+        {
+          "word": "incertain",
+          "ids": []
+        },
+        {
+          "word": "illisible",
+          "ids": []
+        },
+        {
+          "word": "irréversible",
+          "ids": [
+            "irreversible-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inversion",
+      "terms": [
+        {
+          "word": "défaire",
+          "ids": []
+        },
+        {
+          "word": "dénouer",
+          "ids": []
+        },
+        {
+          "word": "déverrouiller",
+          "ids": []
+        },
+        {
+          "word": "désamorcer",
+          "ids": []
+        },
+        {
+          "word": "désobéir",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "qualite",
+      "terms": [
+        {
+          "word": "prudence",
+          "ids": [
+            "prudence-01"
+          ]
+        },
+        {
+          "word": "prudent",
+          "ids": [
+            "prudent-01"
+          ]
+        },
+        {
+          "word": "imprudence",
+          "ids": []
+        },
+        {
+          "word": "imprudent",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "jugement",
+      "terms": [
+        {
+          "word": "pertinent",
+          "ids": [
+            "pertinent-01"
+          ]
+        },
+        {
+          "word": "pertinence",
+          "ids": []
+        },
+        {
+          "word": "impertinent",
+          "ids": []
+        },
+        {
+          "word": "impertinence",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "analyse",
+      "terms": [
+        {
+          "word": "interpréter",
+          "ids": []
+        },
+        {
+          "word": "interprétation",
+          "ids": []
+        },
+        {
+          "word": "interprétatif",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "argumentation",
+      "terms": [
+        {
+          "word": "argument",
+          "ids": [
+            "argument-01"
+          ]
+        },
+        {
+          "word": "argumenter",
+          "ids": []
+        },
+        {
+          "word": "argumentation",
+          "ids": [
+            "argumentation-01"
+          ]
+        },
+        {
+          "word": "argumentatif",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "liberte",
+      "terms": [
+        {
+          "word": "libre",
+          "ids": []
+        },
+        {
+          "word": "liberté",
+          "ids": []
+        },
+        {
+          "word": "libérer",
+          "ids": []
+        },
+        {
+          "word": "libération",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "emancipation",
+      "terms": [
+        {
+          "word": "émanciper",
+          "ids": []
+        },
+        {
+          "word": "émancipation",
+          "ids": [
+            "emancipation-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suffixe-able",
+      "terms": [
+        {
+          "word": "contestable",
+          "ids": []
+        },
+        {
+          "word": "réfutable",
+          "ids": []
+        },
+        {
+          "word": "acceptable",
+          "ids": []
+        },
+        {
+          "word": "compréhensible",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "suffixe-ite",
+      "terms": [
+        {
+          "word": "lucidité",
+          "ids": []
+        },
+        {
+          "word": "fragilité",
+          "ids": []
+        },
+        {
+          "word": "ambiguïté",
+          "ids": [
+            "ambiguite-01"
+          ]
+        },
+        {
+          "word": "spontanéité",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "suffixe-ment",
+      "terms": [
+        {
+          "word": "fermement",
+          "ids": []
+        },
+        {
+          "word": "prudemment",
+          "ids": []
+        },
+        {
+          "word": "explicitement",
+          "ids": []
+        },
+        {
+          "word": "implicitement",
+          "ids": []
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Candidats à valider avant ajout ; les groupes en -able incluent un exemple en -ible à distinguer.",
+    "Aucune entrée modifiée ; relations morphologiques à vérifier."
+  ]
+}
