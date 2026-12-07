@@ -1,0 +1,386 @@
+[
+  {
+    "id": "decharne-01",
+    "mot": "décharné",
+    "nature": "adjectif",
+    "sens": "Qui a très peu de chair, au point de laisser deviner les os.",
+    "definition_simple": "Qui a très peu de chair, au point de laisser deviner les os.",
+    "exemple_courant": "Le portrait insiste sur la maigreur du personnage en évoquant son visage décharné.",
+    "famille": [
+      "décharner",
+      "chair"
+    ],
+    "constructions": [
+      "un visage décharné"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "emacie-01",
+      "frele-01"
+    ]
+  },
+  {
+    "id": "elance-01",
+    "mot": "élancé",
+    "nature": "adjectif",
+    "sens": "Dont la silhouette est haute et mince.",
+    "definition_simple": "Dont la silhouette est haute et mince.",
+    "exemple_courant": "La silhouette élancée du personnage se détache dans l’encadrement de la porte.",
+    "famille": [
+      "élancer"
+    ],
+    "constructions": [
+      "une silhouette élancée"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "frele-01"
+    ]
+  },
+  {
+    "id": "emacie-01",
+    "mot": "émacié",
+    "nature": "adjectif",
+    "sens": "Très amaigri, notamment à la suite d’une maladie ou de privations.",
+    "definition_simple": "Très amaigri, notamment à la suite d’une maladie ou de privations.",
+    "exemple_courant": "Les traits émaciés du personnage suggèrent les privations qu’il a subies.",
+    "famille": [
+      "émacier"
+    ],
+    "constructions": [
+      "des traits émaciés"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "decharne-01"
+    ]
+  },
+  {
+    "id": "vetuste-01",
+    "mot": "vétuste",
+    "nature": "adjectif",
+    "sens": "Qui est ancien et dégradé par l’usage ou le temps.",
+    "definition_simple": "Qui est ancien et dégradé par l’usage ou le temps.",
+    "exemple_courant": "La description du bâtiment vétuste souligne son mauvais état.",
+    "famille": [
+      "vétusté"
+    ],
+    "constructions": [
+      "un bâtiment vétuste"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "insalubre-01"
+    ]
+  },
+  {
+    "id": "exigu-01",
+    "mot": "exigu",
+    "nature": "adjectif",
+    "sens": "Qui offre très peu d’espace.",
+    "definition_simple": "Qui offre très peu d’espace.",
+    "exemple_courant": "L’exiguïté de la chambre contribue à l’impression d’enfermement.",
+    "famille": [
+      "exiguïté"
+    ],
+    "constructions": [
+      "une chambre exiguë"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "insalubre-01"
+    ]
+  },
+  {
+    "id": "luxuriant-01",
+    "mot": "luxuriant",
+    "nature": "adjectif",
+    "sens": "Qui pousse ou se développe avec une grande abondance.",
+    "definition_simple": "Qui pousse ou se développe avec une grande abondance.",
+    "exemple_courant": "La végétation luxuriante donne une impression de profusion.",
+    "famille": [
+      "luxuriance"
+    ],
+    "constructions": [
+      "une végétation luxuriante"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "aride-01"
+    ]
+  },
+  {
+    "id": "blafard-01",
+    "mot": "blafard",
+    "nature": "adjectif",
+    "sens": "D’une pâleur terne, souvent peu agréable.",
+    "definition_simple": "D’une pâleur terne, souvent peu agréable.",
+    "exemple_courant": "La lumière blafarde contribue à l’atmosphère inquiétante.",
+    "famille": [],
+    "constructions": [
+      "une lumière blafarde"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "diaphane-01"
+    ]
+  },
+  {
+    "id": "diaphane-01",
+    "mot": "diaphane",
+    "nature": "adjectif",
+    "sens": "Qui laisse passer la lumière ; par extension, très pâle ou délicat.",
+    "definition_simple": "Qui laisse passer la lumière ; par extension, très pâle ou délicat.",
+    "exemple_courant": "Le voile diaphane laisse deviner la silhouette.",
+    "famille": [],
+    "constructions": [
+      "un voile diaphane"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "blafard-01"
+    ]
+  },
+  {
+    "id": "chatoyant-01",
+    "mot": "chatoyant",
+    "nature": "adjectif",
+    "sens": "Qui présente des reflets changeants et brillants.",
+    "definition_simple": "Qui présente des reflets changeants et brillants.",
+    "exemple_courant": "Les étoffes chatoyantes suggèrent le luxe du décor.",
+    "famille": [
+      "chatoyer",
+      "chatoiement"
+    ],
+    "constructions": [
+      "des étoffes chatoyantes"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "ecarlate-01"
+    ]
+  },
+  {
+    "id": "rauque-01",
+    "mot": "rauque",
+    "nature": "adjectif",
+    "sens": "Dont le son est rude et généralement grave.",
+    "definition_simple": "Dont le son est rude et généralement grave.",
+    "exemple_courant": "La voix rauque du personnage contraste avec la douceur de ses paroles.",
+    "famille": [],
+    "constructions": [
+      "une voix rauque"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "strident-01"
+    ]
+  },
+  {
+    "id": "strident-01",
+    "mot": "strident",
+    "nature": "adjectif",
+    "sens": "Dont le son est aigu et perçant.",
+    "definition_simple": "Dont le son est aigu et perçant.",
+    "exemple_courant": "Le cri strident rompt brutalement le silence.",
+    "famille": [
+      "stridence"
+    ],
+    "constructions": [
+      "un cri strident"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "rauque-01"
+    ]
+  },
+  {
+    "id": "acre-01",
+    "mot": "âcre",
+    "nature": "adjectif",
+    "sens": "Qui irrite le goût ou l’odorat.",
+    "definition_simple": "Qui irrite le goût ou l’odorat.",
+    "exemple_courant": "L’odeur âcre de la fumée rend la scène plus concrète.",
+    "famille": [
+      "âcreté"
+    ],
+    "constructions": [
+      "une odeur âcre"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "suave-01"
+    ]
+  },
+  {
+    "id": "suave-01",
+    "mot": "suave",
+    "nature": "adjectif",
+    "sens": "D’une douceur agréable aux sens.",
+    "definition_simple": "D’une douceur agréable aux sens.",
+    "exemple_courant": "Le parfum suave participe à la sensualité de la description.",
+    "famille": [
+      "suavité"
+    ],
+    "constructions": [
+      "un parfum suave"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "acre-01"
+    ]
+  },
+  {
+    "id": "calleux-01",
+    "mot": "calleux",
+    "nature": "adjectif",
+    "sens": "Qui présente des callosités, des épaississements de la peau.",
+    "definition_simple": "Qui présente des callosités, des épaississements de la peau.",
+    "exemple_courant": "Les mains calleuses peuvent suggérer un travail manuel répété.",
+    "famille": [
+      "callosité"
+    ],
+    "constructions": [
+      "des mains calleuses"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "furtif-01",
+    "mot": "furtif",
+    "nature": "adjectif",
+    "sens": "Qui cherche à passer inaperçu ou se produit très brièvement.",
+    "definition_simple": "Qui cherche à passer inaperçu ou se produit très brièvement.",
+    "exemple_courant": "Le regard furtif du personnage suggère sa volonté de rester discret.",
+    "famille": [
+      "furtivement"
+    ],
+    "constructions": [
+      "un regard furtif"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "scruter-01",
+    "mot": "scruter",
+    "nature": "verbe",
+    "sens": "Examiner avec attention pour découvrir quelque chose.",
+    "definition_simple": "Examiner avec attention pour découvrir quelque chose.",
+    "exemple_courant": "Le personnage scrute l’horizon à la recherche d’un signe.",
+    "famille": [
+      "scrutateur"
+    ],
+    "constructions": [
+      "scruter l’horizon"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "devisager-01"
+    ]
+  },
+  {
+    "id": "devisager-01",
+    "mot": "dévisager",
+    "nature": "verbe",
+    "sens": "Regarder attentivement le visage de quelqu’un, souvent avec insistance.",
+    "definition_simple": "Regarder attentivement le visage de quelqu’un, souvent avec insistance.",
+    "exemple_courant": "Le personnage dévisage son interlocuteur, ce qui peut traduire sa surprise.",
+    "famille": [
+      "visage"
+    ],
+    "constructions": [
+      "dévisager quelqu’un"
+    ],
+    "categories": [
+      "vocabulaire-concret"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "scruter-01"
+    ]
+  }
+]
