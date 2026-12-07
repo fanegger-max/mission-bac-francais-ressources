@@ -64,7 +64,8 @@
     ],
     "statut": "valide",
     "entrees_associees": [
-      "lyrisme-impersonnel-01"
+      "lyrisme-impersonnel-01",
+      "tonalite-elegiaque-01"
     ]
   },
   {
@@ -265,6 +266,9 @@
     ],
     "famille": [
       "suggestion"
+    ],
+    "entrees_associees": [
+      "reveler-01"
     ]
   },
   {
@@ -403,7 +407,10 @@
     "ressources": [
       "https://missionbacfrancais.fr/cahiers-de-douai-cours-et-explications/"
     ],
-    "statut": "valide"
+    "statut": "valide",
+    "entrees_associees": [
+      "faire-echo-a-01"
+    ]
   },
   {
     "id": "feal-01",
