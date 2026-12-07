@@ -1,0 +1,309 @@
+[
+  {
+    "id": "affliction-01",
+    "mot": "affliction",
+    "nature": "nom féminin",
+    "sens": "Chagrin profond causé par une épreuve.",
+    "definition_simple": "Chagrin profond causé par une épreuve.",
+    "exemple_courant": "Le deuil plonge le personnage dans une profonde affliction.",
+    "famille": [
+      "affliger",
+      "affligé"
+    ],
+    "constructions": [
+      "une profonde affliction"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "melancolie-01"
+    ]
+  },
+  {
+    "id": "desarroi-01",
+    "mot": "désarroi",
+    "nature": "nom masculin",
+    "sens": "Trouble éprouvé lorsqu’on ne sait plus comment agir ou réagir.",
+    "definition_simple": "Trouble éprouvé lorsqu’on ne sait plus comment agir ou réagir.",
+    "exemple_courant": "Les hésitations du personnage traduisent son désarroi.",
+    "famille": [],
+    "constructions": [
+      "être dans le désarroi"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "perplexite-01"
+    ]
+  },
+  {
+    "id": "accablement-01",
+    "mot": "accablement",
+    "nature": "nom masculin",
+    "sens": "État d’une personne écrasée par la fatigue, la peine ou les difficultés.",
+    "definition_simple": "État d’une personne écrasée par la fatigue, la peine ou les difficultés.",
+    "exemple_courant": "Le silence du personnage traduit son accablement.",
+    "famille": [
+      "accabler",
+      "accablé"
+    ],
+    "constructions": [
+      "être accablé de chagrin"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "affliction-01"
+    ]
+  },
+  {
+    "id": "indignation-01",
+    "mot": "indignation",
+    "nature": "nom féminin",
+    "sens": "Colère provoquée par ce que l’on juge injuste ou révoltant.",
+    "definition_simple": "Colère provoquée par ce que l’on juge injuste ou révoltant.",
+    "exemple_courant": "Les interrogations rhétoriques expriment l’indignation du locuteur.",
+    "famille": [
+      "indigner",
+      "indigné"
+    ],
+    "constructions": [
+      "s’indigner de ; éprouver de l’indignation"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "revolte-01",
+      "exasperation-01"
+    ]
+  },
+  {
+    "id": "exasperation-01",
+    "mot": "exaspération",
+    "nature": "nom féminin",
+    "sens": "Irritation poussée à un degré très élevé.",
+    "definition_simple": "Irritation poussée à un degré très élevé.",
+    "exemple_courant": "Les répliques de plus en plus brèves manifestent son exaspération.",
+    "famille": [
+      "exaspérer",
+      "exaspéré"
+    ],
+    "constructions": [
+      "être exaspéré par"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "indignation-01"
+    ]
+  },
+  {
+    "id": "apprehension-01",
+    "mot": "appréhension",
+    "nature": "nom féminin",
+    "sens": "Crainte éprouvée à l’avance devant une situation incertaine.",
+    "definition_simple": "Crainte éprouvée à l’avance devant une situation incertaine.",
+    "exemple_courant": "Le personnage envisage cette rencontre avec appréhension.",
+    "famille": [
+      "appréhender"
+    ],
+    "constructions": [
+      "appréhender une rencontre"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "angoisse-01",
+      "effroi-01"
+    ]
+  },
+  {
+    "id": "effroi-01",
+    "mot": "effroi",
+    "nature": "nom masculin",
+    "sens": "Peur très intense.",
+    "definition_simple": "Peur très intense.",
+    "exemple_courant": "La description de la scène suscite l’effroi.",
+    "famille": [
+      "effrayer",
+      "effrayant"
+    ],
+    "constructions": [
+      "être saisi d’effroi"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "apprehension-01"
+    ]
+  },
+  {
+    "id": "circonspect-01",
+    "mot": "circonspect",
+    "nature": "adjectif",
+    "sens": "Qui se montre prudent et réservé dans ses paroles ou ses décisions.",
+    "definition_simple": "Qui se montre prudent et réservé dans ses paroles ou ses décisions.",
+    "exemple_courant": "Le personnage reste circonspect devant cette promesse.",
+    "famille": [
+      "circonspection"
+    ],
+    "constructions": [
+      "rester circonspect devant"
+    ],
+    "categories": [
+      "emotions-sentiments",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "prudence-01",
+      "perplexe-01"
+    ]
+  },
+  {
+    "id": "desinvolte-01",
+    "mot": "désinvolte",
+    "nature": "adjectif",
+    "sens": "Qui manifeste une aisance parfois excessive, donnant une impression de manque de sérieux ou d’égards.",
+    "definition_simple": "Qui manifeste une aisance parfois excessive, donnant une impression de manque de sérieux ou d’égards.",
+    "exemple_courant": "Le ton désinvolte du personnage contraste avec la gravité de la situation.",
+    "famille": [
+      "désinvolture"
+    ],
+    "constructions": [
+      "adopter une attitude désinvolte"
+    ],
+    "categories": [
+      "emotions-sentiments",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "circonspect-01"
+    ]
+  },
+  {
+    "id": "vindicatif-01",
+    "mot": "vindicatif",
+    "nature": "adjectif",
+    "sens": "Qui manifeste un désir de vengeance ou une disposition à se venger.",
+    "definition_simple": "Qui manifeste un désir de vengeance ou une disposition à se venger.",
+    "exemple_courant": "Le ton vindicatif du discours révèle son désir de revanche.",
+    "famille": [
+      "vindicte"
+    ],
+    "constructions": [
+      "adopter un ton vindicatif"
+    ],
+    "categories": [
+      "emotions-sentiments",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": []
+  },
+  {
+    "id": "taciturne-01",
+    "mot": "taciturne",
+    "nature": "adjectif",
+    "sens": "Qui parle habituellement peu.",
+    "definition_simple": "Qui parle habituellement peu.",
+    "exemple_courant": "Le caractère taciturne du personnage rend ses intentions difficiles à saisir.",
+    "famille": [],
+    "constructions": [
+      "un personnage taciturne"
+    ],
+    "categories": [
+      "emotions-sentiments",
+      "relations-humaines"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "impassible-01"
+    ]
+  },
+  {
+    "id": "reticence-01",
+    "mot": "réticence",
+    "nature": "nom féminin",
+    "sens": "Réserve ou hésitation à accepter, dire ou faire quelque chose.",
+    "definition_simple": "Réserve ou hésitation à accepter, dire ou faire quelque chose.",
+    "exemple_courant": "Les hésitations du personnage révèlent sa réticence à accepter cette proposition.",
+    "famille": [
+      "réticent"
+    ],
+    "constructions": [
+      "exprimer des réticences à accepter une proposition"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "perplexite-01",
+      "defiance-01"
+    ]
+  },
+  {
+    "id": "perplexite-01",
+    "mot": "perplexité",
+    "nature": "nom féminin",
+    "sens": "État d’incertitude devant une situation difficile à comprendre ou à trancher.",
+    "definition_simple": "État d’incertitude devant une situation difficile à comprendre ou à trancher.",
+    "exemple_courant": "Les questions du narrateur traduisent sa perplexité.",
+    "famille": [
+      "perplexe"
+    ],
+    "constructions": [
+      "être plongé dans la perplexité"
+    ],
+    "categories": [
+      "emotions-sentiments"
+    ],
+    "priorite": "fondamental",
+    "statut": "valide",
+    "objectif_lexical": "comprehension-et-reemploi",
+    "entrees_associees": [
+      "desarroi-01",
+      "reticence-01"
+    ]
+  }
+]
