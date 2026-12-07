@@ -19,7 +19,8 @@
     "entrees_associees": [
       "conjecture-01",
       "theorie-01",
-      "these-01"
+      "these-01",
+      "experimentation-01"
     ],
     "confusions": [
       "Les deux notions sont proches ; une conjecture insiste sur le caractère incertain d'une supposition fondée sur des indices.",
@@ -345,7 +346,8 @@
     ],
     "statut": "valide",
     "entrees_associees": [
-      "certitude-01"
+      "certitude-01",
+      "sembler-01"
     ],
     "confusions": [
       "Une certitude exclut le doute pour celui qui l'éprouve ; elle ne constitue pas nécessairement une preuve."
@@ -448,6 +450,9 @@
     ],
     "constructions": [
       "procéder à une observation"
+    ],
+    "entrees_associees": [
+      "experimentation-01"
     ]
   },
   {
@@ -705,6 +710,9 @@
     ],
     "constructions": [
       "soumettre une hypothèse à l'épreuve des faits"
+    ],
+    "entrees_associees": [
+      "experimentation-01"
     ]
   },
   {
