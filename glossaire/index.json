@@ -44,6 +44,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-06.json"
     },
     {
+      "id": "accablement-01",
+      "mot": "accablement",
+      "cles": [
+        "accablement"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
+    },
+    {
       "id": "accabler-01",
       "mot": "accabler",
       "cles": [
@@ -184,6 +198,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-redaction-lot-14c2.json"
+    },
+    {
+      "id": "affliction-01",
+      "mot": "affliction",
+      "cles": [
+        "affliction"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
     },
     {
       "id": "affrontement-01",
@@ -719,6 +747,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-04.json"
+    },
+    {
+      "id": "apprehension-01",
+      "mot": "appréhension",
+      "cles": [
+        "apprehension"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
     },
     {
       "id": "appropriation-01",
@@ -1868,6 +1910,21 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/musset-consolidation-lot-05.json"
+    },
+    {
+      "id": "circonspect-01",
+      "mot": "circonspect",
+      "cles": [
+        "circonspect"
+      ],
+      "categories": [
+        "emotions-sentiments",
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
     },
     {
       "id": "classe-sociale-01",
@@ -3346,6 +3403,20 @@
       "fichier": "entrees/lexique-technique-lot-14c1.json"
     },
     {
+      "id": "desarroi-01",
+      "mot": "désarroi",
+      "cles": [
+        "desarroi"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
+    },
+    {
       "id": "desenchantement-01",
       "mot": "désenchantement",
       "cles": [
@@ -3400,6 +3471,21 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "desinvolte-01",
+      "mot": "désinvolte",
+      "cles": [
+        "desinvolte"
+      ],
+      "categories": [
+        "emotions-sentiments",
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
     },
     {
       "id": "desinvolture-01",
@@ -4137,6 +4223,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/lexique-confusions-lot-14c3.json"
+    },
+    {
+      "id": "effroi-01",
+      "mot": "effroi",
+      "cles": [
+        "effroi"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
     },
     {
       "id": "eglantier-01",
@@ -4981,6 +5081,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-01.json"
+    },
+    {
+      "id": "exasperation-01",
+      "mot": "exaspération",
+      "cles": [
+        "exasperation"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
     },
     {
       "id": "exhalaison-01",
@@ -6564,6 +6678,20 @@
       "objectif_lexical": "comprehension-et-reemploi",
       "statut": "valide",
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
+    },
+    {
+      "id": "indignation-01",
+      "mot": "indignation",
+      "cles": [
+        "indignation"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
     },
     {
       "id": "indissociable-01",
@@ -9380,6 +9508,20 @@
       "fichier": "entrees/lexique-redaction-lot-14c2.json"
     },
     {
+      "id": "perplexite-01",
+      "mot": "perplexité",
+      "cles": [
+        "perplexite"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
+    },
+    {
       "id": "personnification-01",
       "mot": "personnification",
       "cles": [
@@ -11018,6 +11160,20 @@
       "fichier": "entrees/rimbaud-consolidation-lot-02.json"
     },
     {
+      "id": "reticence-01",
+      "mot": "réticence",
+      "cles": [
+        "reticence"
+      ],
+      "categories": [
+        "emotions-sentiments"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
+    },
+    {
       "id": "retrospectivement-01",
       "mot": "rétrospectivement",
       "cles": [
@@ -12536,6 +12692,21 @@
       "fichier": "entrees/fontenelle-consolidation-lot-02.json"
     },
     {
+      "id": "taciturne-01",
+      "mot": "taciturne",
+      "cles": [
+        "taciturne"
+      ],
+      "categories": [
+        "emotions-sentiments",
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
+    },
+    {
       "id": "tartufe-01",
       "mot": "Tartufe",
       "cles": [
@@ -13311,6 +13482,21 @@
       "objectif_lexical": "comprehension",
       "statut": "valide",
       "fichier": "entrees/entrainements-litteraires-lot-01.json"
+    },
+    {
+      "id": "vindicatif-01",
+      "mot": "vindicatif",
+      "cles": [
+        "vindicatif"
+      ],
+      "categories": [
+        "emotions-sentiments",
+        "relations-humaines"
+      ],
+      "priorite": "fondamental",
+      "objectif_lexical": "comprehension-et-reemploi",
+      "statut": "valide",
+      "fichier": "entrees/lexique-sentiments-14e1j10b2.json"
     },
     {
       "id": "viser-01",
