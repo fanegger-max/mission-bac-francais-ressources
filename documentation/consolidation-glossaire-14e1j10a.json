@@ -1,0 +1,5959 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "counts": {
+    "indexEntries": 946,
+    "occurrences": 488,
+    "unique": 362,
+    "repeatedOccurrences": 126,
+    "unparsed": 0,
+    "reuse": 88,
+    "draft-review": 63,
+    "definition-needed": 210,
+    "review-match": 1
+  },
+  "entries": [
+    {
+      "word": "affirmer",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "argumentation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "affirmer-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "objecter",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "opposition"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "objecter",
+          "definition": "Opposer un argument à une affirmation.",
+          "construction": "objecter que… ; objecter quelque chose à quelqu’un",
+          "example": "Le personnage objecte que cette décision est injuste.",
+          "source": "reseaux-analyse-argumentation-14e1j4"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "concéder",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "nuance"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "concéder",
+          "definition": "Admettre la validité d’un point, parfois sans abandonner sa position.",
+          "construction": "concéder que… ; concéder un point à quelqu’un",
+          "example": "L’auteur concède que cette objection est recevable avant de la nuancer.",
+          "source": "reseaux-analyse-argumentation-14e1j4"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "contester",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "opposition"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "contester",
+          "definition": "Mettre en cause la validité ou la légitimité de quelque chose.",
+          "construction": "contester une affirmation, une décision",
+          "example": "Le narrateur conteste la légitimité de cette règle.",
+          "source": "reseaux-analyse-argumentation-14e1j4"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "étayer",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "argumentation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "etayer-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "corroborer",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "argumentation"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "corroborer",
+          "definition": "Renforcer la crédibilité d’une affirmation par un élément concordant.",
+          "construction": "corroborer une hypothèse, un témoignage",
+          "example": "Le dernier vers corrobore cette interprétation.",
+          "source": "reseaux-analyse-argumentation-14e1j4"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "récuser",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "opposition"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "distinction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "recuser-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "infirmer",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "opposition"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "infirmer",
+          "definition": "Montrer qu’une affirmation ou une hypothèse n’est pas confirmée, voire qu’elle est fausse.",
+          "construction": "infirmer une hypothèse, un résultat",
+          "example": "La suite du récit infirme cette hypothèse.",
+          "source": "reseaux-analyse-argumentation-14e1j4"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "relativiser",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "nuance"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "relativiser-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "persuader",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "distinction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "persuader-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "convaincre",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "distinction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "convaincre-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "réfuter",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "opposition"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "distinction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "refuter-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "invoquer",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "invoquer-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "expliciter",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "interpretation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "expliciter-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "nuancer",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "nuance"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "nuancer-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "démontrer",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "analyse et argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "argumentation"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "démontrer",
+          "definition": "Établir la validité d’une proposition par un raisonnement ou des preuves.",
+          "construction": "démontrer que… ; démontrer une proposition",
+          "example": "L’essayiste cherche à démontrer que cette pratique est injuste.",
+          "source": "reseaux-analyse-argumentation-14e1j4"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "affliction",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "tristesse"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "affliction",
+          "definition": "Chagrin profond causé par une épreuve.",
+          "construction": "une profonde affliction",
+          "example": "Le deuil plonge le personnage dans une profonde affliction.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "mélancolie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "tristesse"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "melancolie-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "désarroi",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "tristesse"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "désarroi",
+          "definition": "Trouble éprouvé lorsqu’on ne sait plus comment agir ou réagir.",
+          "construction": "être dans le désarroi",
+          "example": "Les hésitations du personnage traduisent son désarroi.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "accablement",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "tristesse"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "accablement",
+          "definition": "État d’une personne écrasée par la fatigue, la peine ou les difficultés.",
+          "construction": "être accablé de chagrin",
+          "example": "Le silence du personnage traduit son accablement.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "irritation",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "colere"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "indignation",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "colere"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "indignation",
+          "definition": "Colère provoquée par ce que l’on juge injuste ou révoltant.",
+          "construction": "s’indigner de ; éprouver de l’indignation",
+          "example": "Les interrogations rhétoriques expriment l’indignation du locuteur.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "exaspération",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "colere"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "exaspération",
+          "definition": "Irritation poussée à un degré très élevé.",
+          "construction": "être exaspéré par",
+          "example": "Les répliques de plus en plus brèves manifestent son exaspération.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "fureur",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "colere"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "appréhension",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "peur"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "appréhension",
+          "definition": "Crainte éprouvée à l’avance devant une situation incertaine.",
+          "construction": "appréhender une rencontre",
+          "example": "Le personnage envisage cette rencontre avec appréhension.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "effroi",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "peur"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "effroi",
+          "definition": "Peur très intense.",
+          "construction": "être saisi d’effroi",
+          "example": "La description de la scène suscite l’effroi.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "épouvante",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "peur"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "epouvante-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "circonspect",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "retenue"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "circonspect",
+          "definition": "Qui agit ou parle avec prudence après avoir examiné la situation.",
+          "construction": "rester circonspect devant",
+          "example": "Le personnage reste circonspect devant cette promesse.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "désinvolte",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "attitudes"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "désinvolte",
+          "definition": "Qui manifeste une aisance parfois excessive, donnant une impression de manque de sérieux ou d’égards.",
+          "construction": "adopter une attitude désinvolte",
+          "example": "Le ton désinvolte du personnage contraste avec la gravité de la situation.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "vindicatif",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "hostilite"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "vindicatif",
+          "definition": "Qui manifeste un désir de vengeance ou une disposition à se venger.",
+          "construction": "adopter un ton vindicatif",
+          "example": "Le ton vindicatif du discours révèle son désir de revanche.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "impétueux",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "attitudes"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "impetueux-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "taciturne",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "retenue"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "taciturne",
+          "definition": "Qui parle habituellement peu.",
+          "construction": "un personnage taciturne",
+          "example": "Le caractère taciturne du personnage rend ses intentions difficiles à saisir.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "réticence",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "doute"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "réticence",
+          "definition": "Réserve ou hésitation à accepter, dire ou faire quelque chose.",
+          "construction": "exprimer des réticences à",
+          "example": "Les hésitations du personnage révèlent sa réticence à accepter cette proposition.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "perplexité",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "sentiments et attitudes"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "doute"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "perplexité",
+          "definition": "État d’incertitude devant une situation difficile à comprendre ou à trancher.",
+          "construction": "être plongé dans la perplexité",
+          "example": "Les questions du narrateur traduisent sa perplexité.",
+          "source": "reseaux-sentiments-attitudes-14e1j5"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "assurément",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "certitude"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "assurément",
+          "nature": "adverbe",
+          "definition": "Sans doute possible, selon celui qui parle.",
+          "construction": "assurément vrai",
+          "example": "Cette répétition contribue assurément à l’insistance du locuteur.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "vraisemblablement",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "probabilite"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "vraisemblablement",
+          "nature": "adverbe",
+          "definition": "Selon ce qui paraît probable.",
+          "construction": "vraisemblablement lié à",
+          "example": "Cette réaction est vraisemblablement liée à la peur du personnage.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "prétendument",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "distance"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "pretendument-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "manifestement",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "certitude"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "manifestement",
+          "nature": "adverbe",
+          "definition": "D’une manière qui paraît évidente.",
+          "construction": "manifestement hostile",
+          "example": "Le locuteur est manifestement hostile à cette décision.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "insipide",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-esthetique"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "insipide",
+          "nature": "adjectif",
+          "definition": "Sans saveur ; au figuré, sans intérêt ni relief.",
+          "construction": "un dialogue insipide",
+          "example": "Le critique juge le dialogue insipide.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "indigent",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-esthetique"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "indigent",
+          "nature": "adjectif",
+          "definition": "Très pauvre ; au figuré, pauvre en idées ou en contenu.",
+          "construction": "une argumentation indigente",
+          "example": "Le critique reproche au discours son argumentation indigente.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "fallacieux",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-raisonnement"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "fallacieux",
+          "nature": "adjectif",
+          "definition": "Qui trompe ou risque de tromper sous une apparence de vérité.",
+          "construction": "un raisonnement fallacieux",
+          "example": "Le polémiste dénonce un raisonnement fallacieux.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "spécieux",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-raisonnement"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "spécieux",
+          "nature": "adjectif",
+          "definition": "Qui paraît convaincant mais dont la validité est trompeuse.",
+          "construction": "un argument spécieux",
+          "example": "Le personnage avance un argument spécieux pour justifier sa conduite.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "outrancier",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-esthetique"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "outrancier",
+          "nature": "adjectif",
+          "definition": "Qui dépasse la mesure dans ses propos ou son expression.",
+          "construction": "une critique outrancière",
+          "example": "Le vocabulaire outrancier accentue la violence de la satire.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "subtil",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "appreciation"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "subtil",
+          "nature": "adjectif",
+          "definition": "Qui présente des nuances fines, parfois difficiles à percevoir.",
+          "construction": "une distinction subtile",
+          "example": "Le texte établit une distinction subtile entre liberté et indépendance.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "probant",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "appreciation"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "probant",
+          "nature": "adjectif",
+          "definition": "Qui apporte une preuve convaincante.",
+          "construction": "un exemple probant",
+          "example": "Cet exemple est probant car il confirme précisément la thèse.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "judicieux",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "appreciation"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "judicieux",
+          "nature": "adjectif",
+          "definition": "Qui témoigne d’un jugement juste et réfléchi.",
+          "construction": "un choix judicieux",
+          "example": "Le rapprochement entre ces deux passages est judicieux.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "éloquent",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "appreciation"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "éloquent",
+          "nature": "adjectif",
+          "definition": "Qui s’exprime avec force et persuasion ; qui révèle clairement quelque chose.",
+          "construction": "un silence éloquent",
+          "example": "Le silence du personnage est éloquent dans ce contexte.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "ambivalent",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "ambiguite"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "ambivalent",
+          "nature": "adjectif",
+          "definition": "Qui présente simultanément deux tendances ou sentiments opposés.",
+          "construction": "un sentiment ambivalent",
+          "example": "Le personnage éprouve un sentiment ambivalent envers son père.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "équivoque",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "ambiguite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "equivoque-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "latent",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "ambiguite"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "latent",
+          "nature": "adjectif",
+          "definition": "Qui existe sans se manifester ouvertement.",
+          "construction": "un conflit latent",
+          "example": "Le dialogue laisse percevoir un conflit latent.",
+          "source": "reseaux-jugement-modalisation-14e1j6"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "sous-jacent",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "jugement et modalisation"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "ambiguite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "sous-jacent-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "allusion",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "illusion",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "illusion-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "évoquer",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "evoquer-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "éluder",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "eluder-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "élucider",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "interpretation"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "elucider-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "empreint",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "homophonie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "emprunt",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "homophonie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "emprunt-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "oppressant",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "oppressant-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "oppressif",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "oppressif-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "éminent",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "imminent",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "sceptique",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "septique",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "censé",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "homophonie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "sensé",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "confusions"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "homophonie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "anthropologie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-1"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-4"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "anthropomorphisme",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-1"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "autoportrait",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-2"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "autobiographie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-2"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "autocritique",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-2"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "biographie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-3"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "bibliographie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-3"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "calligraphie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-3"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "idéologie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "mythologie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-4"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "psychologie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-4"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "orthographe"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "psychologie-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "démocratie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-5"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "aristocratie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-5"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "technocratie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-5"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "bibliophile",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-6"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "francophile",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-6"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "xénophobe",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-7"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "technophobe",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-7"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "polysémie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-8"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "polysemie-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "polyphonie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-8"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "polythéisme",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-8"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "monologue",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-9"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "monologue-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "monothéisme",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-9"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "monochrome",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-9"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "pseudonyme",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-10"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-12"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "pseudoscience",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-10"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "chronologie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        },
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-11"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "anachronisme",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "composition savante"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "escarpé",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "description"
+        },
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "paysage"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "escarpe-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "aride",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "description"
+        },
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "paysage"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "aride-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "insalubre",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "description"
+        },
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "negation"
+        },
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "habitat"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "insalubre-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "vétuste",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "description"
+        },
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "habitat"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "vétuste",
+          "nature": "adjectif",
+          "definition": "Dégradé par l’ancienneté et l’usure.",
+          "construction": "un bâtiment vétuste",
+          "example": "La description du bâtiment vétuste souligne son mauvais état.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "exigu",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "description"
+        },
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "habitat"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "exigu",
+          "nature": "adjectif",
+          "definition": "Qui offre très peu d’espace.",
+          "construction": "une chambre exiguë",
+          "example": "L’exiguïté de la chambre contribue à l’impression d’enfermement.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "frêle",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "description"
+        },
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "portrait"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "frele-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "décharné",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "description"
+        },
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "portrait"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "décharné",
+          "nature": "adjectif",
+          "definition": "Qui a très peu de chair, au point de laisser deviner les os.",
+          "construction": "un visage décharné",
+          "example": "Le portrait insiste sur la maigreur du personnage en évoquant son visage décharné.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "élancé",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "description"
+        },
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "portrait"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "élancé",
+          "nature": "adjectif",
+          "definition": "Dont la silhouette est haute et mince.",
+          "construction": "une silhouette élancée",
+          "example": "La silhouette élancée du personnage se détache dans l’encadrement de la porte.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "cristallin",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "description"
+        },
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "sons"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "calleux",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "description"
+        },
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "toucher"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "calleux",
+          "nature": "adjectif",
+          "definition": "Qui présente des callosités, des épaississements de la peau.",
+          "construction": "des mains calleuses",
+          "example": "Les mains calleuses peuvent suggérer un travail manuel répété.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "autonomie",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "relations sociales"
+        },
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "liberte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "autonomie-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "indépendance",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "relations sociales"
+        },
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "liberte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "émancipation",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "relations sociales"
+        },
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "emancipation"
+        },
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "liberte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "emancipation-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "assujettissement",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "relations sociales"
+        },
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "domination"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "assujettissement",
+          "nature": "nom",
+          "definition": "Action de soumettre quelqu’un à un pouvoir ou état qui en résulte.",
+          "construction": "assujettissement à une autorité",
+          "example": "Le récit dénonce l’assujettissement des individus à un pouvoir arbitraire.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "oppression",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "relations sociales"
+        },
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "domination"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "servitude",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "relations sociales"
+        },
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "domination"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "servitude-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "domination",
+      "sources": [
+        {
+          "lot": "audit-glossaire-14e1j1",
+          "group": "relations sociales"
+        },
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "domination"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "domination-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "relecture",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "repetition"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "relire",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "repetition"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "réécrire",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "repetition"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "refaire",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "repetition"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "recommencer",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "repetition"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "inflexible",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "negation"
+        },
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "attitudes"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "inflexible-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "incertain",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "negation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "illisible",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "negation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "irréversible",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "negation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "irreversible-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "défaire",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "inversion"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "dénouer",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "inversion"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "déverrouiller",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "inversion"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "désamorcer",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "inversion"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "désobéir",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "inversion"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "prudence",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "qualite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "prudence-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "prudent",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "qualite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "prudent-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "imprudence",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "qualite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "imprudent",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "qualite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "pertinent",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "jugement"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "appreciation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "pertinent-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "pertinence",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "jugement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "impertinent",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "jugement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "impertinence",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "jugement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "interpréter",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "analyse"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "interpretation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "interprétation",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "analyse"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "interprétatif",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "analyse"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "argument",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "argumentation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "argument-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "argumenter",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "argumentation"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "argumentation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "argumentation",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "argumentation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "argumentation-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "argumentatif",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "argumentation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "libre",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "liberte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "liberté",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "liberte"
+        },
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "liberte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "libérer",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "liberte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "libération",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "liberte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "émanciper",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "emancipation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "contestable",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-able"
+        },
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-raisonnement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "réfutable",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-able"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "acceptable",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-able"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "compréhensible",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-able"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "lucidité",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-ite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "fragilité",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-ite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "ambiguïté",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-ite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "ambiguite-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "spontanéité",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-ite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "fermement",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-ment"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "prudemment",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-ment"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "explicitement",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-ment"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "implicitement",
+      "sources": [
+        {
+          "lot": "reseaux-morphologiques-14e1j2",
+          "group": "suffixe-ment"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "anthropocentrisme",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-1"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "cartographie",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-3"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "sociologie",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-4"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "cinéphile",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-6"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "claustrophobe",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-7"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "pseudo-intellectuel",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-10"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "chronomètre",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-11"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "chronophotographie",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-11"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "synonyme",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-12"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "synonyme-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "antonyme",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-12"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "antonyme-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "homonyme",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-12"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "paronyme",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-12"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "paronyme-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "multicolore",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-13"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "multilingue",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-13"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "multiforme",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-13"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "omniscient",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-14"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "omniscient-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "omniprésent",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-14"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "omnipresent-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "omnipotent",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-14"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "interculturel",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-15"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "interdisciplinaire",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-15"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "intertextualité",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-15"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "transatlantique",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-16"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "transfrontalier",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-16"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "transcontinental",
+      "sources": [
+        {
+          "lot": "reseaux-composition-savante-14e1j3",
+          "group": "savant-16"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "souligner",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "mise-en-valeur"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "souligner-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "accentuer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "mise-en-valeur"
+        },
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "effets"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "accentuer-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "mettre en relief",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "mise-en-valeur"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "insister",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "mise-en-valeur"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "amplifier",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "mise-en-valeur"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "exalter",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "mise-en-valeur"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "exalter-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "révéler",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "interpretation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "reveler-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "suggérer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "interpretation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "suggerer-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "exprimer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "interpretation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "traduire",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "interpretation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "soutenir",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "argumentation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "justifier",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "argumentation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "démentir",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "opposition"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "tempérer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "nuance"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "temperer-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "modérer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "nuance"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "dénoncer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "critique"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "denoncer-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "critiquer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "critique"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "fustiger",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "critique"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "stigmatiser",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "critique"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "vilipender",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "critique"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "susciter",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "effets"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "éveiller",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "effets"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "eveiller-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "provoquer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "effets"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "atténuer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "effets"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "renforcer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "effets"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "opposer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "construction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "rapprocher",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "construction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "articuler",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "construction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "illustrer",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "construction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "illustrer-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "exemplifier",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "construction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "hiérarchiser",
+      "sources": [
+        {
+          "lot": "reseaux-analyse-argumentation-14e1j4",
+          "group": "construction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "hierarchiser-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "tristesse",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "tristesse"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "chagrin",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "tristesse"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "colère",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "colere"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "inquiétude",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "peur"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "angoisse",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "peur"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "angoisse-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "joie",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "joie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "allégresse",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "joie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "enthousiasme",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "joie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "euphorie",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "joie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "exaltation",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "joie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "scepticisme",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "doute"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "hésitation",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "doute"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "méfiance",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "doute"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "impassible",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "retenue"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "impassible-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "réservé",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "retenue"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "rancunier",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "hostilite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "hostile",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "hostilite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "hostile-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "agressif",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "hostilite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "conciliant",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "attitudes"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "conciliant-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "docile",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "attitudes"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "docile-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "honte",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "honte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "culpabilité",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "honte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "culpabilite-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "remords",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "honte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "remords-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "repentir",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "honte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "repentir-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "embarras",
+      "sources": [
+        {
+          "lot": "reseaux-sentiments-attitudes-14e1j5",
+          "group": "honte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "convaincant",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "appreciation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "remarquable",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "appreciation"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "incohérent",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-raisonnement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "infondé",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-raisonnement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "dérisoire",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-raisonnement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "banal",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-esthetique"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "artificiel",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "critique-esthetique"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "certainement",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "certitude"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "indubitablement",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "certitude"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "incontestablement",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "certitude"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "probablement",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "probabilite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "plausible",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "probabilite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "plausible-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "possible",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "probabilite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "éventuellement",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "probabilite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "soi-disant",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "distance"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "apparemment",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "distance"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "supposément",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "distance"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "ambigu",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "ambiguite"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "implicite",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "ambiguite"
+        },
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "distinction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "implicite-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "subjectif",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "jugement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "subjectif-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "objectif",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "jugement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "mélioratif",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "jugement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "melioratif-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "péjoratif",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "jugement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "pejoratif-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "modalisation",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "jugement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "modalisation-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "connotation",
+      "sources": [
+        {
+          "lot": "reseaux-jugement-modalisation-14e1j6",
+          "group": "jugement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "connotation-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "infraction",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "infraction-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "effraction",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "paronymie"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "effraction-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "auteur",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "notions"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "narrateur",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "notions"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "énoncé",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "notions"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "énonciation",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "notions"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "explicite",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "distinction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "explicite-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "désintérêt",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "distinction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "désintéressement",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "distinction"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "métaphore",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "orthographe"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "metaphore-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "enveloppe",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "orthographe"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "développer",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "orthographe"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "parallélisme",
+      "sources": [
+        {
+          "lot": "reseaux-confusions-14e1j7",
+          "group": "orthographe"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "parallelisme-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "robuste",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "portrait"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "voûté",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "portrait"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [
+        "voute-01"
+      ],
+      "status": "review-match"
+    },
+    {
+      "word": "émacié",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "portrait"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "émacié",
+          "nature": "adjectif",
+          "definition": "Très amaigri, notamment à la suite d’une maladie ou de privations.",
+          "construction": "des traits émaciés",
+          "example": "Les traits émaciés du personnage suggèrent les privations qu’il a subies.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "luxuriant",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "paysage"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "luxuriant",
+          "nature": "adjectif",
+          "definition": "Qui pousse ou se développe avec une grande abondance.",
+          "construction": "une végétation luxuriante",
+          "example": "La végétation luxuriante donne une impression de profusion.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "verdoyant",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "paysage"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "rocailleux",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "paysage"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "désolé",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "paysage"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "exposé",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "habitat"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "délabré",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "habitat"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "opulent",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "habitat"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "blafard",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "lumiere"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "blafard",
+          "nature": "adjectif",
+          "definition": "D’une pâleur terne, souvent peu agréable.",
+          "construction": "une lumière blafarde",
+          "example": "La lumière blafarde contribue à l’atmosphère inquiétante.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "tamisé",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "lumiere"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "éclatant",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "lumiere"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "lugubre",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "lumiere"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "crépusculaire",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "lumiere"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "chatoyant",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "lumiere"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "chatoyant",
+          "nature": "adjectif",
+          "definition": "Qui présente des reflets changeants et brillants.",
+          "construction": "des étoffes chatoyantes",
+          "example": "Les étoffes chatoyantes suggèrent le luxe du décor.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "terne",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "couleurs"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "diaphane",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "couleurs"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "diaphane",
+          "nature": "adjectif",
+          "definition": "Qui laisse passer la lumière ; par extension, très pâle ou délicat.",
+          "construction": "un voile diaphane",
+          "example": "Le voile diaphane laisse deviner la silhouette.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "écarlate",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "couleurs"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "ecarlate-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "livide",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "couleurs"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "irisé",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "couleurs"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "opalescent",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "couleurs"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "rauque",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "sons"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "rauque",
+          "nature": "adjectif",
+          "definition": "Dont le son est rude et généralement grave.",
+          "construction": "une voix rauque",
+          "example": "La voix rauque du personnage contraste avec la douceur de ses paroles.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "strident",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "sons"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "strident",
+          "nature": "adjectif",
+          "definition": "Dont le son est aigu et perçant.",
+          "construction": "un cri strident",
+          "example": "Le cri strident rompt brutalement le silence.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "assourdissant",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "sons"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "feutré",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "sons"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "discordant",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "sons"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "âcre",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "odeurs"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "âcre",
+          "nature": "adjectif",
+          "definition": "Qui irrite le goût ou l’odorat.",
+          "construction": "une odeur âcre",
+          "example": "L’odeur âcre de la fumée rend la scène plus concrète.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "suave",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "odeurs"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "suave",
+          "nature": "adjectif",
+          "definition": "D’une douceur agréable aux sens.",
+          "construction": "un parfum suave",
+          "example": "Le parfum suave participe à la sensualité de la description.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "nauséabond",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "odeurs"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "entêtant",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "odeurs"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "putride",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "odeurs"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "rugueux",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "toucher"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "soyeux",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "toucher"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "visqueux",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "toucher"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "abrasif",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "toucher"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "furtif",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "mouvement"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "furtif",
+          "nature": "adjectif",
+          "definition": "Qui cherche à passer inaperçu ou se produit très brièvement.",
+          "construction": "un regard furtif",
+          "example": "Le regard furtif du personnage suggère sa volonté de rester discret.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "saccadé",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "mouvement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "nonchalant",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "mouvement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "précipité",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "mouvement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "majestueux",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "mouvement"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "contempler",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "regard"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "scruter",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "regard"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "scruter",
+          "nature": "verbe",
+          "definition": "Examiner avec attention pour découvrir quelque chose.",
+          "construction": "scruter l’horizon",
+          "example": "Le personnage scrute l’horizon à la recherche d’un signe.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "observer",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "regard"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "dévisager",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "regard"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "dévisager",
+          "nature": "verbe",
+          "definition": "Regarder attentivement le visage de quelqu’un, souvent avec insistance.",
+          "construction": "dévisager quelqu’un",
+          "example": "Le personnage dévisage son interlocuteur, ce qui peut traduire sa surprise.",
+          "source": "reseaux-description-perceptions-14e1j8"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "entrevoir",
+      "sources": [
+        {
+          "lot": "reseaux-description-perceptions-14e1j8",
+          "group": "regard"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "subordination",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "domination"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "emprise",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "domination"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "emprise-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "aliénation",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "domination"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "affranchissement",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "liberte"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "affranchissement",
+          "nature": "nom",
+          "definition": "Action de libérer ou de se libérer d’une dépendance ou d’une contrainte.",
+          "construction": "affranchissement des contraintes",
+          "example": "Le récit présente son départ comme un affranchissement des conventions.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "révolte",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "liberte"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "revolte-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "attachement",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "affection"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "tendresse",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "affection"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "sollicitude",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "affection"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "sollicitude",
+          "nature": "nom",
+          "definition": "Attention bienveillante portée aux besoins d’autrui.",
+          "construction": "témoigner de la sollicitude à quelqu’un",
+          "example": "Les gestes du personnage témoignent de sa sollicitude envers son ami.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "compassion",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "affection"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "compassion-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "empathie",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "affection"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "dévouement",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "affection"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "rivalité",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "conflit"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "antagonisme",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "conflit"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "antagonisme",
+          "nature": "nom",
+          "definition": "Opposition profonde entre des intérêts, des idées ou des personnes.",
+          "construction": "antagonisme entre deux groupes",
+          "example": "Le dialogue révèle un antagonisme entre les deux personnages.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "discorde",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "conflit"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "ressentiment",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "conflit"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "ressentiment",
+          "nature": "nom",
+          "definition": "Sentiment durable d’amertume ou d’hostilité lié à un tort éprouvé.",
+          "construction": "éprouver du ressentiment envers",
+          "example": "Les reproches du personnage révèlent son ressentiment envers son frère.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "hostilité",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "conflit"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "conciliation",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "conflit"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "intégrité",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "morale"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "probité",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "morale"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "probité",
+          "nature": "nom",
+          "definition": "Honnêteté et respect des principes moraux, notamment dans ses actes.",
+          "construction": "faire preuve de probité",
+          "example": "Le récit oppose la probité du personnage aux pratiques corrompues de son entourage.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "loyauté",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "morale"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "duplicité",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "morale"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "duplicité",
+          "nature": "nom",
+          "definition": "Comportement trompeur consistant à dissimuler ses véritables intentions.",
+          "construction": "faire preuve de duplicité",
+          "example": "Le contraste entre ses paroles et ses actes révèle sa duplicité.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "hypocrisie",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "morale"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "hypocrisie-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "perfidie",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "morale"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "perfidie",
+          "nature": "nom",
+          "definition": "Déloyauté malveillante, souvent dissimulée.",
+          "construction": "agir avec perfidie",
+          "example": "Le personnage découvre la perfidie de celui qui prétendait l’aider.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "conformisme",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "societe"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "conformisme-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "convention",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "societe"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "convention-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "préjugé",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "societe"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "prejuge-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "ostracisme",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "societe"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "ostracisme",
+          "nature": "nom",
+          "definition": "Exclusion ou mise à l’écart d’une personne par un groupe.",
+          "construction": "être victime d’ostracisme",
+          "example": "Le récit met en évidence l’ostracisme dont souffre le personnage.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "exclusion",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "societe"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "hiérarchie",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "societe"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "altruisme",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "interets"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "égoïsme",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "interets"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "opportunisme",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "interets"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "arrivisme",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "interets"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "arrivisme",
+          "nature": "nom",
+          "definition": "Recherche de réussite sociale ou professionnelle au mépris des scrupules.",
+          "construction": "faire preuve d’arrivisme",
+          "example": "Le portrait souligne l’arrivisme du personnage.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "vanité",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "interets"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "vanite-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "ostentation",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "interets"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "ostentation",
+          "nature": "nom",
+          "definition": "Action de montrer avec affectation sa richesse, ses qualités ou ses avantages.",
+          "construction": "avec ostentation",
+          "example": "Le personnage exhibe ses richesses avec ostentation.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "ascendant",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "influence"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "ascendant",
+          "nature": "nom",
+          "definition": "Influence importante exercée sur une personne.",
+          "construction": "prendre de l’ascendant sur",
+          "example": "Le dialogue montre comment le personnage prend de l’ascendant sur son interlocuteur.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "manipulation",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "influence"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "manipulation-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "coercition",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "influence"
+        }
+      ],
+      "drafts": [
+        {
+          "word": "coercition",
+          "nature": "nom",
+          "definition": "Action de contraindre quelqu’un à agir par la force ou la menace.",
+          "construction": "recourir à la coercition",
+          "example": "Le discours dénonce le recours à la coercition.",
+          "source": "reseaux-relations-sociales-14e1j9"
+        }
+      ],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "draft-review"
+    },
+    {
+      "word": "intimidation",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "influence"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    },
+    {
+      "word": "séduction",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "influence"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [
+        "seduction-01"
+      ],
+      "reviewIds": [],
+      "status": "reuse"
+    },
+    {
+      "word": "persuasion",
+      "sources": [
+        {
+          "lot": "reseaux-relations-sociales-14e1j9",
+          "group": "influence"
+        }
+      ],
+      "drafts": [],
+      "existingIds": [],
+      "reviewIds": [],
+      "status": "definition-needed"
+    }
+  ],
+  "limitations": [
+    "Déduplication par graphie normalisée, pas par sens ni famille.",
+    "Correspondances approximatives à vérifier manuellement.",
+    "Brouillons non validés ; aucune activation.",
+    "Les constructions syntaxiques restent dans le lot J7."
+  ]
+}
