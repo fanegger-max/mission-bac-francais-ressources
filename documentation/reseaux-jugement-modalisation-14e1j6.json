@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "groups": [
+    {
+      "id": "appreciation",
+      "terms": [
+        {
+          "word": "pertinent",
+          "ids": [
+            "pertinent-01"
+          ]
+        },
+        {
+          "word": "judicieux",
+          "ids": []
+        },
+        {
+          "word": "probant",
+          "ids": []
+        },
+        {
+          "word": "convaincant",
+          "ids": []
+        },
+        {
+          "word": "éloquent",
+          "ids": []
+        },
+        {
+          "word": "remarquable",
+          "ids": []
+        },
+        {
+          "word": "subtil",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "critique-raisonnement",
+      "terms": [
+        {
+          "word": "contestable",
+          "ids": []
+        },
+        {
+          "word": "fallacieux",
+          "ids": []
+        },
+        {
+          "word": "spécieux",
+          "ids": []
+        },
+        {
+          "word": "incohérent",
+          "ids": []
+        },
+        {
+          "word": "infondé",
+          "ids": []
+        },
+        {
+          "word": "dérisoire",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "critique-esthetique",
+      "terms": [
+        {
+          "word": "insipide",
+          "ids": []
+        },
+        {
+          "word": "indigent",
+          "ids": []
+        },
+        {
+          "word": "banal",
+          "ids": []
+        },
+        {
+          "word": "outrancier",
+          "ids": []
+        },
+        {
+          "word": "artificiel",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "certitude",
+      "terms": [
+        {
+          "word": "assurément",
+          "ids": []
+        },
+        {
+          "word": "certainement",
+          "ids": []
+        },
+        {
+          "word": "indubitablement",
+          "ids": []
+        },
+        {
+          "word": "incontestablement",
+          "ids": []
+        },
+        {
+          "word": "manifestement",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "probabilite",
+      "terms": [
+        {
+          "word": "vraisemblablement",
+          "ids": []
+        },
+        {
+          "word": "probablement",
+          "ids": []
+        },
+        {
+          "word": "plausible",
+          "ids": [
+            "plausible-01"
+          ]
+        },
+        {
+          "word": "possible",
+          "ids": []
+        },
+        {
+          "word": "éventuellement",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "distance",
+      "terms": [
+        {
+          "word": "prétendument",
+          "ids": [
+            "pretendument-01"
+          ]
+        },
+        {
+          "word": "soi-disant",
+          "ids": []
+        },
+        {
+          "word": "apparemment",
+          "ids": []
+        },
+        {
+          "word": "supposément",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "ambiguite",
+      "terms": [
+        {
+          "word": "ambivalent",
+          "ids": []
+        },
+        {
+          "word": "équivoque",
+          "ids": [
+            "equivoque-01"
+          ]
+        },
+        {
+          "word": "ambigu",
+          "ids": []
+        },
+        {
+          "word": "latent",
+          "ids": []
+        },
+        {
+          "word": "sous-jacent",
+          "ids": [
+            "sous-jacent-01"
+          ]
+        },
+        {
+          "word": "implicite",
+          "ids": [
+            "implicite-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jugement",
+      "terms": [
+        {
+          "word": "subjectif",
+          "ids": [
+            "subjectif-01"
+          ]
+        },
+        {
+          "word": "objectif",
+          "ids": []
+        },
+        {
+          "word": "mélioratif",
+          "ids": [
+            "melioratif-01"
+          ]
+        },
+        {
+          "word": "péjoratif",
+          "ids": [
+            "pejoratif-01"
+          ]
+        },
+        {
+          "word": "modalisation",
+          "ids": [
+            "modalisation-01"
+          ]
+        },
+        {
+          "word": "connotation",
+          "ids": [
+            "connotation-01"
+          ]
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "uniqueWords": 44,
+    "existing": 11,
+    "notFound": 33,
+    "drafts": 14
+  },
+  "drafts": [
+    {
+      "word": "judicieux",
+      "nature": "adjectif",
+      "definition": "Qui témoigne d’un jugement juste et réfléchi.",
+      "construction": "un choix judicieux",
+      "example": "Le rapprochement entre ces deux passages est judicieux."
+    },
+    {
+      "word": "probant",
+      "nature": "adjectif",
+      "definition": "Qui apporte une preuve convaincante.",
+      "construction": "un exemple probant",
+      "example": "Cet exemple est probant car il confirme précisément la thèse."
+    },
+    {
+      "word": "fallacieux",
+      "nature": "adjectif",
+      "definition": "Qui trompe ou risque de tromper sous une apparence de vérité.",
+      "construction": "un raisonnement fallacieux",
+      "example": "Le polémiste dénonce un raisonnement fallacieux."
+    },
+    {
+      "word": "spécieux",
+      "nature": "adjectif",
+      "definition": "Qui paraît convaincant mais dont la validité est trompeuse.",
+      "construction": "un argument spécieux",
+      "example": "Le personnage avance un argument spécieux pour justifier sa conduite."
+    },
+    {
+      "word": "insipide",
+      "nature": "adjectif",
+      "definition": "Sans saveur ; au figuré, sans intérêt ni relief.",
+      "construction": "un dialogue insipide",
+      "example": "Le critique juge le dialogue insipide."
+    },
+    {
+      "word": "indigent",
+      "nature": "adjectif",
+      "definition": "Très pauvre ; au figuré, pauvre en idées ou en contenu.",
+      "construction": "une argumentation indigente",
+      "example": "Le critique reproche au discours son argumentation indigente."
+    },
+    {
+      "word": "outrancier",
+      "nature": "adjectif",
+      "definition": "Qui dépasse la mesure dans ses propos ou son expression.",
+      "construction": "une critique outrancière",
+      "example": "Le vocabulaire outrancier accentue la violence de la satire."
+    },
+    {
+      "word": "subtil",
+      "nature": "adjectif",
+      "definition": "Qui présente des nuances fines, parfois difficiles à percevoir.",
+      "construction": "une distinction subtile",
+      "example": "Le texte établit une distinction subtile entre liberté et indépendance."
+    },
+    {
+      "word": "éloquent",
+      "nature": "adjectif",
+      "definition": "Qui s’exprime avec force et persuasion ; qui révèle clairement quelque chose.",
+      "construction": "un silence éloquent",
+      "example": "Le silence du personnage est éloquent dans ce contexte."
+    },
+    {
+      "word": "assurément",
+      "nature": "adverbe",
+      "definition": "Sans doute possible, selon celui qui parle.",
+      "construction": "assurément vrai",
+      "example": "Cette répétition contribue assurément à l’insistance du locuteur."
+    },
+    {
+      "word": "vraisemblablement",
+      "nature": "adverbe",
+      "definition": "Selon ce qui paraît probable.",
+      "construction": "vraisemblablement lié à",
+      "example": "Cette réaction est vraisemblablement liée à la peur du personnage."
+    },
+    {
+      "word": "manifestement",
+      "nature": "adverbe",
+      "definition": "D’une manière qui paraît évidente.",
+      "construction": "manifestement hostile",
+      "example": "Le locuteur est manifestement hostile à cette décision."
+    },
+    {
+      "word": "ambivalent",
+      "nature": "adjectif",
+      "definition": "Qui présente simultanément deux tendances ou sentiments opposés.",
+      "construction": "un sentiment ambivalent",
+      "example": "Le personnage éprouve un sentiment ambivalent envers son père."
+    },
+    {
+      "word": "latent",
+      "nature": "adjectif",
+      "definition": "Qui existe sans se manifester ouvertement.",
+      "construction": "un conflit latent",
+      "example": "Le dialogue laisse percevoir un conflit latent."
+    }
+  ],
+  "limitations": [
+    "Exemples construits, non citations.",
+    "Les degrés de certitude dépendent du contexte et du locuteur ; aucune échelle absolue.",
+    "Index uniquement ; vérifier les sens et relations avant intégration."
+  ]
+}
