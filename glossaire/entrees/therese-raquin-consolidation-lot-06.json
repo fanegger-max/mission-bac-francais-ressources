@@ -19,7 +19,8 @@
     "statut": "valide",
     "entrees_associees": [
       "oisivete-01",
-      "paresseux-01"
+      "paresseux-01",
+      "profiteur-01"
     ],
     "famille": [
       "oisiveté"
@@ -152,6 +153,9 @@
     ],
     "confusions": [
       "Un personnage peut être oisif sans être paresseux : l'absence d'activité ne prouve pas un refus de l'effort."
+    ],
+    "entrees_associees": [
+      "oisif-01"
     ]
   },
   {
@@ -211,7 +215,8 @@
     "entrees_associees": [
       "domination-01",
       "dependance-01",
-      "soumission-01"
+      "soumission-01",
+      "sous-la-coupe-de-01"
     ],
     "constructions": [
       "exercer une emprise sur quelqu'un",
@@ -438,6 +443,9 @@
     ],
     "confusions": [
       "Centré sur soi décrit une attention majoritaire à soi ; égocentrique exprime un trait plus marqué, souvent péjoratif."
+    ],
+    "entrees_associees": [
+      "egocentrique-01"
     ]
   },
   {
@@ -763,6 +771,9 @@
     ],
     "confusions": [
       "Une classe sociale regroupe des personnes selon des critères sociaux ; elle ne se réduit pas à leur niveau de richesse."
+    ],
+    "entrees_associees": [
+      "ascension-sociale-01"
     ]
   },
   {
