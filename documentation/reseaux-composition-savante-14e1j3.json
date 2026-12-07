@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "status": "preparation",
+  "groups": [
+    {
+      "id": "savant-1",
+      "element": "anthropo-",
+      "origin": "grec",
+      "meaning": "être humain",
+      "terms": [
+        {
+          "word": "anthropologie",
+          "ids": []
+        },
+        {
+          "word": "anthropomorphisme",
+          "ids": []
+        },
+        {
+          "word": "anthropocentrisme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-2",
+      "element": "auto-",
+      "origin": "grec",
+      "meaning": "soi-même",
+      "terms": [
+        {
+          "word": "autobiographie",
+          "ids": []
+        },
+        {
+          "word": "autoportrait",
+          "ids": []
+        },
+        {
+          "word": "autocritique",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-3",
+      "element": "-graphie",
+      "origin": "grec",
+      "meaning": "écriture, description ou représentation",
+      "terms": [
+        {
+          "word": "biographie",
+          "ids": []
+        },
+        {
+          "word": "bibliographie",
+          "ids": []
+        },
+        {
+          "word": "calligraphie",
+          "ids": []
+        },
+        {
+          "word": "cartographie",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-4",
+      "element": "-logie",
+      "origin": "grec",
+      "meaning": "étude ou discours organisé",
+      "terms": [
+        {
+          "word": "anthropologie",
+          "ids": []
+        },
+        {
+          "word": "sociologie",
+          "ids": []
+        },
+        {
+          "word": "psychologie",
+          "ids": [
+            "psychologie-01"
+          ]
+        },
+        {
+          "word": "mythologie",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-5",
+      "element": "-cratie",
+      "origin": "grec",
+      "meaning": "pouvoir, gouvernement",
+      "terms": [
+        {
+          "word": "démocratie",
+          "ids": []
+        },
+        {
+          "word": "aristocratie",
+          "ids": []
+        },
+        {
+          "word": "technocratie",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-6",
+      "element": "-phile",
+      "origin": "grec",
+      "meaning": "qui aime",
+      "terms": [
+        {
+          "word": "bibliophile",
+          "ids": []
+        },
+        {
+          "word": "francophile",
+          "ids": []
+        },
+        {
+          "word": "cinéphile",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-7",
+      "element": "-phobe",
+      "origin": "grec",
+      "meaning": "qui éprouve une peur ou une aversion",
+      "terms": [
+        {
+          "word": "xénophobe",
+          "ids": []
+        },
+        {
+          "word": "technophobe",
+          "ids": []
+        },
+        {
+          "word": "claustrophobe",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-8",
+      "element": "poly-",
+      "origin": "grec",
+      "meaning": "plusieurs",
+      "terms": [
+        {
+          "word": "polysémie",
+          "ids": [
+            "polysemie-01"
+          ]
+        },
+        {
+          "word": "polyphonie",
+          "ids": []
+        },
+        {
+          "word": "polythéisme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-9",
+      "element": "mono-",
+      "origin": "grec",
+      "meaning": "un seul",
+      "terms": [
+        {
+          "word": "monologue",
+          "ids": [
+            "monologue-01"
+          ]
+        },
+        {
+          "word": "monothéisme",
+          "ids": []
+        },
+        {
+          "word": "monochrome",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-10",
+      "element": "pseudo-",
+      "origin": "grec",
+      "meaning": "faux, prétendu",
+      "terms": [
+        {
+          "word": "pseudoscience",
+          "ids": []
+        },
+        {
+          "word": "pseudo-intellectuel",
+          "ids": []
+        },
+        {
+          "word": "pseudonyme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-11",
+      "element": "chrono-",
+      "origin": "grec",
+      "meaning": "temps",
+      "terms": [
+        {
+          "word": "chronologie",
+          "ids": []
+        },
+        {
+          "word": "chronomètre",
+          "ids": []
+        },
+        {
+          "word": "chronophotographie",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-12",
+      "element": "-onyme",
+      "origin": "grec",
+      "meaning": "nom",
+      "terms": [
+        {
+          "word": "synonyme",
+          "ids": [
+            "synonyme-01"
+          ]
+        },
+        {
+          "word": "antonyme",
+          "ids": [
+            "antonyme-01"
+          ]
+        },
+        {
+          "word": "homonyme",
+          "ids": []
+        },
+        {
+          "word": "paronyme",
+          "ids": [
+            "paronyme-01"
+          ]
+        },
+        {
+          "word": "pseudonyme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-13",
+      "element": "multi-",
+      "origin": "latin",
+      "meaning": "nombreux",
+      "terms": [
+        {
+          "word": "multicolore",
+          "ids": []
+        },
+        {
+          "word": "multilingue",
+          "ids": []
+        },
+        {
+          "word": "multiforme",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-14",
+      "element": "omni-",
+      "origin": "latin",
+      "meaning": "tout",
+      "terms": [
+        {
+          "word": "omniscient",
+          "ids": [
+            "omniscient-01"
+          ]
+        },
+        {
+          "word": "omniprésent",
+          "ids": [
+            "omnipresent-01"
+          ]
+        },
+        {
+          "word": "omnipotent",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-15",
+      "element": "inter-",
+      "origin": "latin",
+      "meaning": "entre",
+      "terms": [
+        {
+          "word": "interculturel",
+          "ids": []
+        },
+        {
+          "word": "interdisciplinaire",
+          "ids": []
+        },
+        {
+          "word": "intertextualité",
+          "ids": []
+        }
+      ]
+    },
+    {
+      "id": "savant-16",
+      "element": "trans-",
+      "origin": "latin",
+      "meaning": "au-delà, à travers",
+      "terms": [
+        {
+          "word": "transatlantique",
+          "ids": []
+        },
+        {
+          "word": "transfrontalier",
+          "ids": []
+        },
+        {
+          "word": "transcontinental",
+          "ids": []
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "groups": 16,
+    "uniqueWords": 50,
+    "existing": 8,
+    "notFound": 42
+  },
+  "limitations": [
+    "Classement pédagogique synchronique, pas une analyse historique exhaustive.",
+    "Les éléments latins inter-, trans-, multi- sont aussi employés comme préfixes ; ne pas assimiler toutes les formations à des composés savants.",
+    "Pseudonyme signifie nom d’emprunt, pas nécessairement nom trompeur ; mythologie peut désigner un ensemble de mythes, pas seulement leur étude.",
+    "Vérification étymologique externe et rédaction des fiches à faire ; aucune entrée modifiée."
+  ]
+}
