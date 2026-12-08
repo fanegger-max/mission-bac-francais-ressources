@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "version",
+    "ressources"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "ressources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "youtube_id",
+          "titre",
+          "type_activite",
+          "statut_indexation",
+          "eligible_prototype",
+          "pages_wordpress"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "youtube_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_-]{11}$"
+          },
+          "titre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type_activite": {
+            "type": "string"
+          },
+          "statut_indexation": {
+            "type": "string"
+          },
+          "eligible_prototype": {
+            "type": "boolean"
+          },
+          "pages_wordpress": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
+          "mots_cles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "eligible_prototype": {
+                  "const": true
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "statut_indexation": {
+                  "const": "active"
+                },
+                "pages_wordpress": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
