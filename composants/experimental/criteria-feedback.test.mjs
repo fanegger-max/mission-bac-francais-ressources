@@ -1,0 +1,18 @@
+import assert from "node:assert/strict";
+import {evaluateCriteria,summarizeCriteria} from "./criteria-feedback.mjs";
+const rubric=[{id:"marker",weight:1,accepted:[[5]],correction:"qui"},{id:"target",weight:1,accepted:[[4],[3,4]],correction:"fleurs",errors:{"[2]":"Le verbe n’est pas l’antécédent."}},{id:"nature",weight:1,accepted:["relative"],correction:"relative"}];
+const good=evaluateCriteria(rubric,{marker:[5],target:[4,3],nature:"relative"});
+const bad=evaluateCriteria(rubric,{marker:[5],target:[2],nature:"relative"});
+assert.equal(good.score,3);
+assert.equal(good.correct,true);
+assert.equal(bad.score,2);
+assert.equal(bad.max,3);
+assert.equal(bad.criteria[1].error,"Le verbe n’est pas l’antécédent.");
+assert.equal(evaluateCriteria(rubric,{marker:[5]}).complete,false);
+assert.equal(evaluateCriteria(rubric,{marker:[5]}).max,3);
+assert.equal(evaluateCriteria(rubric,{marker:[5],target:[4],nature:"relative"}).score,3);
+assert.throws(()=>evaluateCriteria([rubric[0],rubric[0]],{}));
+assert.throws(()=>evaluateCriteria([{...rubric[0],weight:0}],{}));
+assert.equal(summarizeCriteria([good,bad]).byCriterion.target.correct,1);
+assert.equal(summarizeCriteria([good,bad]).score,5);
+assert.equal(summarizeCriteria([good,bad]).max,6);
