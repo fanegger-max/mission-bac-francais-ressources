@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-04D — Inventaire dynamique expérimental",
-  "prochain_lot": "NAV-04E — Raccorder inventaire et budget, validation des ressources",
+  "dernier_lot": "NAV-04E — Raccordement inventaire et allocation",
+  "prochain_lot": "NAV-04F — Validation des ressources, prérequis et continuité des séances",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -593,6 +593,17 @@
       "fallback": 349,
       "tests": "ajout, modification, retrait simulés réussis",
       "limites": "inventaire dérivé des tâches et parties du catalogue, pas des questions individuelles; estimatedMinutes convention locale expérimentale non commune; validation externe et raccordement budget non réalisés"
+    },
+    "integration": {
+      "commit": "6dad8084e21b390a66556a6418623b627c9c5362",
+      "tests": "10 contrôles isolés: six budgets, ajout/modification/retrait, progression",
+      "principes": [
+        "inventaire unique importé",
+        "ordre catalogue préservé dans chaque module",
+        "report sans perte",
+        "durées et diagnostics propagés"
+      ],
+      "limites": "non raccordé à l'interface; validation des ressources centrales non raccordée; ordre catalogue non équivalent à prérequis; mini-test reportable; tests par évaluation des fonctions, pas import ESM réel"
     }
   }
 }
