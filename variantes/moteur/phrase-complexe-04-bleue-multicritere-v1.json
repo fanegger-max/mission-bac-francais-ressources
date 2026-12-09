@@ -1,0 +1,1285 @@
+{
+  "statut": "brouillon_non_deployable",
+  "questions": [
+    {
+      "question_id": "phrase-complexe-04-bleue-01",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "La bibliothécaire range les livres qui encombrent la table.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "la bibliothécaire range les livres qui encombrent la table"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "La",
+        "bibliothécaire",
+        "range",
+        "les",
+        "livres",
+        "qui",
+        "encombrent",
+        "la",
+        "table",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "relative",
+          "start": 5,
+          "end": 9
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "relative",
+          "target": [
+            3,
+            5
+          ],
+          "marker": [
+            5,
+            6
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            5,
+            5
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            3,
+            4
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              5
+            ]
+          ],
+          "correction": "Le mot introducteur est « qui »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "nom"
+          ],
+          "correction": "La catégorie attendue est nom ou groupe nominal."
+        },
+        {
+          "id": "cible",
+          "weight": 1,
+          "accepted": [
+            [
+              3,
+              4
+            ],
+            [
+              4
+            ]
+          ],
+          "correction": "L’élément de rattachement est « les livres »."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "relative"
+          ],
+          "correction": "Le pronom relatif qui reprend les livres et est sujet du verbe encombrent."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "Cherche le nom repris par qui."
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-02",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "Le navigateur espère que la tempête s’éloignera.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "le navigateur espère que la tempête s éloignera"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "Le",
+        "navigateur",
+        "espère",
+        "que",
+        "la",
+        "tempête",
+        "s’",
+        "éloignera",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "conjonctive complétive",
+          "start": 3,
+          "end": 8
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "completive",
+          "target": [
+            2,
+            3
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            3,
+            3
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            2,
+            2
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              3
+            ]
+          ],
+          "correction": "Le mot introducteur est « que »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "verbe"
+          ],
+          "correction": "La catégorie attendue est verbe."
+        },
+        {
+          "id": "cible",
+          "weight": 1,
+          "accepted": [
+            [
+              2
+            ]
+          ],
+          "correction": "L’élément de rattachement est « espère »."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "conjonctive complétive"
+          ],
+          "correction": "La subordonnée introduite par que est COD du verbe espère."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "Qu’espère le navigateur ?"
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-03",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "Les spectateurs applaudiront lorsque le rideau se lèvera.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "les spectateurs applaudiront lorsque le rideau se lèvera"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "Les",
+        "spectateurs",
+        "applaudiront",
+        "lorsque",
+        "le",
+        "rideau",
+        "se",
+        "lèvera",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "circonstancielle",
+          "start": 3,
+          "end": 8
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "circonstancielle",
+          "target": [
+            0,
+            3
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            3,
+            3
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            0,
+            2
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              3
+            ]
+          ],
+          "correction": "Le mot introducteur est « lorsque »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "proposition"
+          ],
+          "correction": "La catégorie attendue est proposition entière."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "circonstancielle"
+          ],
+          "correction": "Lorsque introduit une circonstancielle de temps qui précise quand les spectateurs applaudiront."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "À quel moment applaudiront-ils ?"
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-04",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "Le gardien se demande si les visiteurs sont partis.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "le gardien se demande si les visiteurs sont partis"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "Le",
+        "gardien",
+        "se",
+        "demande",
+        "si",
+        "les",
+        "visiteurs",
+        "sont",
+        "partis",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "interrogative indirecte",
+          "start": 4,
+          "end": 9
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "interrogative",
+          "target": [
+            2,
+            4
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            4,
+            4
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            2,
+            3
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              4
+            ]
+          ],
+          "correction": "Le mot introducteur est « si »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "verbe"
+          ],
+          "correction": "La catégorie attendue est verbe."
+        },
+        {
+          "id": "cible",
+          "weight": 1,
+          "accepted": [
+            [
+              2,
+              3
+            ]
+          ],
+          "correction": "L’élément de rattachement est « se demande »."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "interrogative indirecte"
+          ],
+          "correction": "Si introduit une interrogation indirecte totale, COD de se demande."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "Peut-on répondre à la question directe par oui ou non ?"
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-05",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "Le tableau que tu admires appartient au musée.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "le tableau que tu admires appartient au musée"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "Le",
+        "tableau",
+        "que",
+        "tu",
+        "admires",
+        "appartient",
+        "au",
+        "musée",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "relative",
+          "start": 2,
+          "end": 5
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "relative",
+          "target": [
+            0,
+            2
+          ],
+          "marker": [
+            2,
+            3
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            2,
+            2
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            0,
+            1
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              2
+            ]
+          ],
+          "correction": "Le mot introducteur est « que »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "nom"
+          ],
+          "correction": "La catégorie attendue est nom ou groupe nominal."
+        },
+        {
+          "id": "cible",
+          "weight": 1,
+          "accepted": [
+            [
+              0,
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "correction": "L’élément de rattachement est « Le tableau »."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "relative"
+          ],
+          "correction": "Que reprend le tableau et est COD de admires."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "Quel nom que reprend-il ?"
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-06",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "Le journaliste affirme que les travaux commenceront demain.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "le journaliste affirme que les travaux commenceront demain"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "Le",
+        "journaliste",
+        "affirme",
+        "que",
+        "les",
+        "travaux",
+        "commenceront",
+        "demain",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "conjonctive complétive",
+          "start": 3,
+          "end": 8
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "completive",
+          "target": [
+            2,
+            3
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            3,
+            3
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            2,
+            2
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              3
+            ]
+          ],
+          "correction": "Le mot introducteur est « que »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "verbe"
+          ],
+          "correction": "La catégorie attendue est verbe."
+        },
+        {
+          "id": "cible",
+          "weight": 1,
+          "accepted": [
+            [
+              2
+            ]
+          ],
+          "correction": "L’élément de rattachement est « affirme »."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "conjonctive complétive"
+          ],
+          "correction": "La proposition introduite par que est COD de affirme."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "Qu’affirme le journaliste ?"
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-07",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "La cycliste ralentit parce que la chaussée est glissante.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "la cycliste ralentit parce que la chaussée est glissante"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "La",
+        "cycliste",
+        "ralentit",
+        "parce",
+        "que",
+        "la",
+        "chaussée",
+        "est",
+        "glissante",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "circonstancielle",
+          "start": 3,
+          "end": 9
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "circonstancielle",
+          "target": [
+            0,
+            3
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            3,
+            4
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            0,
+            2
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              3,
+              4
+            ]
+          ],
+          "correction": "Le mot introducteur est « parce que »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "proposition"
+          ],
+          "correction": "La catégorie attendue est proposition entière."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "circonstancielle"
+          ],
+          "correction": "Parce que introduit une circonstancielle de cause qui explique le ralentissement."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "Pourquoi ralentit-elle ?"
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-08",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "J’ignore pourquoi cette lampe clignote.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "j ignore pourquoi cette lampe clignote"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "J’",
+        "ignore",
+        "pourquoi",
+        "cette",
+        "lampe",
+        "clignote",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "interrogative indirecte",
+          "start": 2,
+          "end": 6
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "interrogative",
+          "target": [
+            1,
+            2
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            2,
+            2
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            1,
+            1
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              2
+            ]
+          ],
+          "correction": "Le mot introducteur est « pourquoi »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "verbe"
+          ],
+          "correction": "La catégorie attendue est verbe."
+        },
+        {
+          "id": "cible",
+          "weight": 1,
+          "accepted": [
+            [
+              1
+            ]
+          ],
+          "correction": "L’élément de rattachement est « ignore »."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "interrogative indirecte"
+          ],
+          "correction": "Pourquoi introduit une interrogation indirecte partielle, COD de ignore."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "Quelle question directe pourrait-on poser ?"
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-09",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "Nous visitons le village où ma grand-mère est née.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "nous visitons le village où ma grand mère est née"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "Nous",
+        "visitons",
+        "le",
+        "village",
+        "où",
+        "ma",
+        "grand-mère",
+        "est",
+        "née",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "relative",
+          "start": 4,
+          "end": 9
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "relative",
+          "target": [
+            2,
+            4
+          ],
+          "marker": [
+            4,
+            5
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            4,
+            4
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            2,
+            3
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              4
+            ]
+          ],
+          "correction": "Le mot introducteur est « où »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "nom"
+          ],
+          "correction": "La catégorie attendue est nom ou groupe nominal."
+        },
+        {
+          "id": "cible",
+          "weight": 1,
+          "accepted": [
+            [
+              2,
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "correction": "L’élément de rattachement est « le village »."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "relative"
+          ],
+          "correction": "Où reprend le village et indique le lieu de naissance."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "Où reprend-il un nom déjà exprimé ?"
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-10",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "Nous souhaitons que cette rencontre soit utile.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "nous souhaitons que cette rencontre soit utile"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "Nous",
+        "souhaitons",
+        "que",
+        "cette",
+        "rencontre",
+        "soit",
+        "utile",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "conjonctive complétive",
+          "start": 2,
+          "end": 7
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "completive",
+          "target": [
+            1,
+            2
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            2,
+            2
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            1,
+            1
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              2
+            ]
+          ],
+          "correction": "Le mot introducteur est « que »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "verbe"
+          ],
+          "correction": "La catégorie attendue est verbe."
+        },
+        {
+          "id": "cible",
+          "weight": 1,
+          "accepted": [
+            [
+              1
+            ]
+          ],
+          "correction": "L’élément de rattachement est « souhaitons »."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "conjonctive complétive"
+          ],
+          "correction": "La proposition introduite par que est COD de souhaitons."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "Que souhaitons-nous ?"
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-11",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "Si le brouillard se dissipe, nous reprendrons la route.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "si le brouillard se dissipe nous reprendrons la route"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "Si",
+        "le",
+        "brouillard",
+        "se",
+        "dissipe",
+        ",",
+        "nous",
+        "reprendrons",
+        "la",
+        "route",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "circonstancielle",
+          "start": 0,
+          "end": 5
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "circonstancielle",
+          "target": [
+            6,
+            10
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            0,
+            0
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            6,
+            9
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              0
+            ]
+          ],
+          "correction": "Le mot introducteur est « Si »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "proposition"
+          ],
+          "correction": "La catégorie attendue est proposition entière."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "circonstancielle"
+          ],
+          "correction": "Si introduit une circonstancielle de condition."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "À quelle condition reprendrons-nous la route ?"
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    },
+    {
+      "question_id": "phrase-complexe-04-bleue-12",
+      "corpus_id": null,
+      "candidat_corpus": {
+        "texte": "Le guide demande où se trouve la sortie.",
+        "origine": "phrase_construite",
+        "cle_normalisee": "le guide demande où se trouve la sortie"
+      },
+      "modele_id": "phrase-complexe-04",
+      "modele_version": 1,
+      "serie": "bleue",
+      "competence_ids": [
+        "grammaire.subordonnees.identifier_nature"
+      ],
+      "tokens": [
+        "Le",
+        "guide",
+        "demande",
+        "où",
+        "se",
+        "trouve",
+        "la",
+        "sortie",
+        "."
+      ],
+      "clauses": [
+        {
+          "id": "s1",
+          "label": "interrogative indirecte",
+          "start": 3,
+          "end": 8
+        }
+      ],
+      "relations": [
+        {
+          "id": "r1",
+          "clauseId": "s1",
+          "kind": "interrogative",
+          "target": [
+            2,
+            3
+          ]
+        }
+      ],
+      "annotations": [
+        {
+          "role": "subordonnant",
+          "range": [
+            3,
+            3
+          ]
+        },
+        {
+          "role": "cible",
+          "range": [
+            2,
+            2
+          ]
+        }
+      ],
+      "rubric": [
+        {
+          "id": "subordonnant",
+          "weight": 1,
+          "accepted": [
+            [
+              3
+            ]
+          ],
+          "correction": "Le mot introducteur est « où »."
+        },
+        {
+          "id": "categorie_cible",
+          "weight": 1,
+          "accepted": [
+            "verbe"
+          ],
+          "correction": "La catégorie attendue est verbe."
+        },
+        {
+          "id": "cible",
+          "weight": 1,
+          "accepted": [
+            [
+              2
+            ]
+          ],
+          "correction": "L’élément de rattachement est « demande »."
+        },
+        {
+          "id": "nature",
+          "weight": 1,
+          "accepted": [
+            "interrogative indirecte"
+          ],
+          "correction": "Où introduit une interrogation indirecte partielle, COD de demande."
+        }
+      ],
+      "aides": {
+        "indices": {
+          "nature": "Transforme en question directe."
+        }
+      },
+      "statut": "brouillon",
+      "audit_exact": []
+    }
+  ],
+  "bareme": 45,
+  "limites": [
+    "Corpus non réservé, corpus_id null",
+    "Tokenisation expérimentale; espaces et ponctuation à restituer",
+    "Annotations de verbes conjugués à compléter",
+    "Libellés et aides à valider",
+    "Pas de test navigateur ni de validation structurelle complète"
+  ],
+  "modification": "Question 9 : présentatif remplacé par une principale verbale."
+}
