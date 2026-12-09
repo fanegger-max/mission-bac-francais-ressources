@@ -1,0 +1,84 @@
+{
+  "modele": "MOD-GRAM-002",
+  "statut": "plan_propose",
+  "source_enseignant": "V55 nativeTypes, extraction directe des 36 questions",
+  "production": "moteur uniquement, enseignant existant",
+  "series": [
+    {
+      "id": "bleue",
+      "points": 12,
+      "distribution": {
+        "d": 4,
+        "q": 4,
+        "i": 4
+      },
+      "corpus": "construit",
+      "structures": {
+        "d": [
+          "affirmation simple",
+          "exclamative",
+          "négative",
+          "obligation déclarative"
+        ],
+        "q": [
+          "est-ce que",
+          "sans inversion",
+          "interrogation partielle",
+          "inversion complexe"
+        ],
+        "i": [
+          "impératif",
+          "subjonctif indépendant",
+          "infinitif autonome",
+          "impératif négatif"
+        ]
+      }
+    },
+    {
+      "id": "verte",
+      "points": 12,
+      "distribution": {
+        "d": 4,
+        "q": 4,
+        "i": 4
+      },
+      "corpus": "littéraire vérifié"
+    },
+    {
+      "id": "violette",
+      "points": 24,
+      "distribution": {
+        "d": 4,
+        "q": 4,
+        "i": 4
+      },
+      "indices_par_question": 6,
+      "structures": {
+        "d": [
+          "ellipse contextualisée",
+          "inversion déclarative",
+          "nécessité avec subordonnée",
+          "interrogation indirecte"
+        ],
+        "q": [
+          "pronom interrogatif sujet",
+          "question rhétorique",
+          "sans inversion avec subordonnée",
+          "inversion complexe"
+        ],
+        "i": [
+          "subjonctif indépendant",
+          "infinitif autonome",
+          "souhait au subjonctif inversé",
+          "invitation à l’impératif"
+        ]
+      }
+    }
+  ],
+  "correction": "ensemble exact des indices pertinents, point indépendant en violette",
+  "limites": [
+    "TYPE-01 non corrigé dans V55",
+    "références enseignantes non revérifiées",
+    "corpus moteur existant à inventorier avant rédaction"
+  ]
+}
