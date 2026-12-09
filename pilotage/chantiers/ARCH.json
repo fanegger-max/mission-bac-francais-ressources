@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.32B",
-  "prochain_lot": "ARCH-04R.4C.33 — prototype violet",
+  "dernier_lot": "ARCH-04R.4C.34",
+  "prochain_lot": "ARCH-04R.4C.34B — normalisation et orchestrateur commun",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -28,6 +28,12 @@
     },
     {
       "path": "variantes/moteur/gram-04-violette-litteraires-v1.json"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/gram-04-harmonisation-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-04-violette-apercu-v1.html"
     }
   ],
   "decisions": [
