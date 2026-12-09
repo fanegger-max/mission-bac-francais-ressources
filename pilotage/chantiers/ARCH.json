@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.5.8C — catalogue V3, schémas et bilans illustratifs",
-  "prochain_lot": "ARCH-04R.5.8D — raccordement effectif des modules et recette",
+  "dernier_lot": "ARCH-04R.5.8D — bilan commun V4, recette incomplète",
+  "prochain_lot": "ARCH-04R.5.8E — raccordement schémas, recette navigateur et archivage",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -130,6 +130,9 @@
     },
     {
       "path": "modeles-pedagogiques/catalogue-visuel-v3.json"
+    },
+    {
+      "path": "modeles-pedagogiques/catalogue-visuel-v4.json"
     }
   ],
   "decisions": [
