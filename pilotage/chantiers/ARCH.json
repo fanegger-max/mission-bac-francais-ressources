@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.34B",
-  "prochain_lot": "ARCH-04R.4C.34C — composant interactif unique",
+  "dernier_lot": "ARCH-04R.4C.34C",
+  "prochain_lot": "ARCH-04R.4C.34D — corrections et aides harmonisées",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -37,6 +37,9 @@
     },
     {
       "path": "variantes/moteur/gram-04-donnees-communes-v1.json"
+    },
+    {
+      "path": "composants/experimental/gram04-series-core.mjs"
     }
   ],
   "decisions": [
@@ -52,7 +55,102 @@
   ],
   "tests": {
     "cumul_historique_rapporte": 148,
-    "precision": "Contrôles logiques rapportés par lots, pas une suite globale réexécutée"
+    "precision": "Contrôles logiques rapportés par lots, pas une suite globale réexécutée",
+    "gram04_series_core": [
+      {
+        "id": "bleue",
+        "score": 45,
+        "max": 45,
+        "correct": 12,
+        "answered": 12,
+        "total": 12,
+        "byCriterion": {
+          "subordonnant": {
+            "score": 12,
+            "max": 12
+          },
+          "categorie": {
+            "score": 12,
+            "max": 12
+          },
+          "cible": {
+            "score": 9,
+            "max": 9
+          },
+          "nature": {
+            "score": 12,
+            "max": 12
+          }
+        },
+        "delimitation": {
+          "matched": 0,
+          "expected": 0,
+          "extra": 0
+        }
+      },
+      {
+        "id": "verte",
+        "score": 45,
+        "max": 45,
+        "correct": 12,
+        "answered": 12,
+        "total": 12,
+        "byCriterion": {
+          "subordonnant": {
+            "score": 12,
+            "max": 12
+          },
+          "categorie": {
+            "score": 12,
+            "max": 12
+          },
+          "cible": {
+            "score": 9,
+            "max": 9
+          },
+          "nature": {
+            "score": 12,
+            "max": 12
+          }
+        },
+        "delimitation": {
+          "matched": 0,
+          "expected": 0,
+          "extra": 0
+        }
+      },
+      {
+        "id": "violette",
+        "score": 80,
+        "max": 80,
+        "correct": 12,
+        "answered": 12,
+        "total": 12,
+        "byCriterion": {
+          "subordonnant": {
+            "score": 21,
+            "max": 21
+          },
+          "categorie": {
+            "score": 21,
+            "max": 21
+          },
+          "cible": {
+            "score": 17,
+            "max": 17
+          },
+          "nature": {
+            "score": 21,
+            "max": 21
+          }
+        },
+        "delimitation": {
+          "matched": 21,
+          "expected": 21,
+          "extra": 0
+        }
+      }
+    ]
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",
   "publication": "Aucune modification des outils actifs"
