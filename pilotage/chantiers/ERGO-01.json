@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-04E — Raccordement inventaire et allocation",
-  "prochain_lot": "NAV-04F — Validation des ressources, prérequis et continuité des séances",
+  "dernier_lot": "NAV-04F — Frontière de validation et continuité expérimentale",
+  "prochain_lot": "NAV-04G — Raccordement des garde-fous au planificateur et tests intégrés",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -604,6 +604,12 @@
         "durées et diagnostics propagés"
       ],
       "limites": "non raccordé à l'interface; validation des ressources centrales non raccordée; ordre catalogue non équivalent à prérequis; mini-test reportable; tests par évaluation des fonctions, pas import ESM réel"
+    },
+    "continuity": {
+      "commit": "c0922e66af8b64e120f6b238ffc5d8afe0cf7ac6",
+      "path": "js/experimental/navigation/session-continuity.mjs",
+      "tests": "9 assertions isolées",
+      "limites": "filtre sur sortie SOCLE supposée fiable, pas vérification autonome; prérequis explicites seulement; détection changement limitée à durée et disparition, pas version de contenu; snapshot non persisté; aucun raccordement actif"
     }
   }
 }
