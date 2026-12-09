@@ -1,0 +1,13 @@
+import assert from "node:assert/strict";
+import {layoutDependencies} from "./dependency-layout.mjs";
+const a={a:{x:10,y:0,width:20,height:20},b:{x:80,y:0,width:20,height:20},c:{x:150,y:0,width:20,height:20},d:{x:240,y:0,width:20,height:20}};
+const r=(id,from,to,labelWidth=20)=>({id,from,to,label:"reprend",labelWidth});
+assert.equal(layoutDependencies(a,[r("1","a","b")],20).edges[0].lane,0);
+assert.equal(layoutDependencies(a,[r("1","a","b"),r("2","c","d")],20).edges[1].lane,0);
+assert.equal(layoutDependencies(a,[r("1","a","c"),r("2","b","d")],20).edges[1].lane,1);
+assert.equal(layoutDependencies(a,[r("1","a","b",180),r("2","c","d",180)],20).edges[1].lane,1);
+assert.deepEqual(layoutDependencies(a,[r("1","b","a")],20).edges[0].points.at(-1),[20,20]);
+assert.throws(()=>layoutDependencies(a,[r("1","a","missing")],20));
+assert.throws(()=>layoutDependencies(a,[r("1","a","a")],20));
+assert.throws(()=>layoutDependencies(a,[r("1","a","b"),r("1","c","d")],20));
+assert.equal(layoutDependencies(a,[],20).edges.length,0);
