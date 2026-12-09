@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "statut": "regle_pedagogique_demandee",
+  "declencheur": "Toute demande de création d'un exercice de grammaire",
+  "comportement": "Proposer d'office deux variantes jumelles avant production, sauf demande explicite contraire",
+  "supports": [
+    "moteur_autonome",
+    "espace_enseignant"
+  ],
+  "series": [
+    "bleue",
+    "verte",
+    "violette"
+  ],
+  "questions_par_serie_par_defaut": 12,
+  "modele": "Réutiliser le modèle validé existant ou proposer un modèle commun à valider",
+  "identiques": [
+    "compétences",
+    "consignes",
+    "interactions",
+    "ergonomie",
+    "progression",
+    "barème",
+    "principes de correction",
+    "modèles de schémas"
+  ],
+  "equivalence": [
+    "difficulté",
+    "structure grammaticale",
+    "répartition des compétences"
+  ],
+  "distincts": [
+    "phrases",
+    "citations",
+    "corrections contextualisées"
+  ],
+  "workflow": [
+    "Consulter pilotage et modèles existants",
+    "Vérifier corpus et exclusions dans index central actualisé",
+    "Proposer les six séries",
+    "Produire les deux variantes en parallèle",
+    "Vérifier références littéraires et équivalence",
+    "Soumettre à validation",
+    "Enregistrer variantes et usages ensemble selon protocole corpus",
+    "Intégrer chaque variante dans son support après validation"
+  ],
+  "exceptions": "Respecter toute demande explicite de production sur un seul support; signaler les ressources déjà existantes pour ne produire que les séries manquantes",
+  "guide": "ARCH-10",
+  "limites": "Règle documentaire; pas de déclenchement automatique logiciel ni garantie de lecture dans une nouvelle conversation."
+}
