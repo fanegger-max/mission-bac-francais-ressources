@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.7H bis — remplacement candidat et signalement INDEX",
-  "prochain_lot": "ARCH-04R.7I — vérification sources et corpus enseignant, ordre questions, recette",
+  "dernier_lot": "ARCH-04R.7I — ordre non cyclique, scores vérifiés",
+  "prochain_lot": "ARCH-04R.7J — contrôle documentaire et aperçu navigateur",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -253,6 +253,12 @@
     },
     {
       "path": "validation/gram-002-signalement-index-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-002-trois-series-v4.html"
+    },
+    {
+      "path": "variantes/moteur/gram-002-ordre-series-v1.json"
     }
   ],
   "decisions": [
