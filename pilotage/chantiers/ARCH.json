@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6E bis — recette logique V2",
-  "prochain_lot": "ARCH-04R.6F — recette navigateur, validation corpus et intégration",
+  "dernier_lot": "ARCH-04R.6F — contrôle préintégration",
+  "prochain_lot": "ARCH-04R.6F bis — recette navigateur et levée des blocages",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -181,6 +181,9 @@
     },
     {
       "path": "validation/gram-003-recette-v2.json"
+    },
+    {
+      "path": "validation/gram-003-preintegration-v1.json"
     }
   ],
   "decisions": [
