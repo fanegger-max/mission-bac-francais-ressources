@@ -1,0 +1,408 @@
+{
+  "modele": "MOD-GRAM-002",
+  "serie": "violette",
+  "statut": "candidat_a_valider",
+  "questions": [
+    {
+      "id": "gram002-m-p-1",
+      "phrase": "Au fond du corridor se dressait une armoire dont personne ne possédait la clé.",
+      "type": "d",
+      "memo": "L’inversion est déclarative : le sujet suit le verbe sans interrogation.",
+      "opts": [
+        [
+          "Le verbe se dressait est à l’indicatif",
+          1
+        ],
+        [
+          "Le sujet est placé après le verbe",
+          2
+        ],
+        [
+          "Toute inversion marque une interrogation",
+          0
+        ],
+        [
+          "La construction présente un état de fait",
+          1
+        ],
+        [
+          "Une relative complète armoire",
+          2
+        ],
+        [
+          "Le verbe est à l’impératif",
+          0
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-2",
+      "phrase": "Qui parmi ces témoins pourrait expliquer ce qui s’est réellement passé ?",
+      "type": "q",
+      "memo": "Qui est le sujet interrogatif de pourrait.",
+      "opts": [
+        [
+          "Le point d’interrogation clôt la question",
+          1
+        ],
+        [
+          "La phrase contient une subordonnée",
+          2
+        ],
+        [
+          "La phrase est injonctive",
+          0
+        ],
+        [
+          "Le verbe pourrait est au conditionnel",
+          2
+        ],
+        [
+          "Le sujet est inversé",
+          0
+        ],
+        [
+          "Qui introduit une interrogation directe",
+          1
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-3",
+      "phrase": "Que les visiteurs qui souhaitent assister à la conférence prennent place au premier rang.",
+      "type": "i",
+      "memo": "Le subjonctif indépendant prennent exprime une consigne.",
+      "opts": [
+        [
+          "Une relative complète visiteurs",
+          2
+        ],
+        [
+          "Que introduit une interrogation",
+          0
+        ],
+        [
+          "Que introduit une proposition indépendante au subjonctif",
+          1
+        ],
+        [
+          "Au premier rang indique le lieu",
+          2
+        ],
+        [
+          "Prennent est un impératif",
+          0
+        ],
+        [
+          "Prennent exprime ici une consigne",
+          1
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-4",
+      "phrase": "Il est indispensable que vous relisiez les documents avant de signer.",
+      "type": "d",
+      "memo": "La principale est déclarative malgré la nécessité exprimée.",
+      "opts": [
+        [
+          "Avant de signer indique le temps",
+          2
+        ],
+        [
+          "Tout énoncé exprimant une obligation est injonctif",
+          0
+        ],
+        [
+          "La construction principale énonce une nécessité",
+          1
+        ],
+        [
+          "La principale est à l’impératif",
+          0
+        ],
+        [
+          "Est est à l’indicatif dans la principale",
+          1
+        ],
+        [
+          "Relisiez est au subjonctif",
+          2
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-5",
+      "phrase": "Comment aurait-elle pu deviner que le rendez-vous avait été annulé ?",
+      "type": "q",
+      "memo": "Comment et l’inversion aurait-elle marquent une interrogation directe.",
+      "opts": [
+        [
+          "Que introduit la question principale",
+          0
+        ],
+        [
+          "Comment est un adverbe interrogatif",
+          1
+        ],
+        [
+          "Avait été annulé est au passif",
+          2
+        ],
+        [
+          "La phrase est déclarative",
+          0
+        ],
+        [
+          "Le sujet elle est inversé",
+          1
+        ],
+        [
+          "Le verbe principal est au conditionnel passé",
+          2
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-6",
+      "phrase": "Ne jamais déposer les objets fragiles sur le bord de cette étagère.",
+      "type": "i",
+      "memo": "L’infinitif indépendant exprime une interdiction.",
+      "opts": [
+        [
+          "La négation impose le type déclaratif",
+          0
+        ],
+        [
+          "La construction infinitive négative exprime une interdiction",
+          1
+        ],
+        [
+          "Fragiles est un adjectif",
+          2
+        ],
+        [
+          "Déposer est un infinitif indépendant de consigne",
+          1
+        ],
+        [
+          "Jamais marque la négation",
+          2
+        ],
+        [
+          "Déposer est conjugué à l’impératif",
+          0
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-7",
+      "phrase": "Je me demande pourquoi les lumières sont encore allumées dans le bâtiment.",
+      "type": "d",
+      "memo": "La principale je me demande est déclarative ; pourquoi introduit une interrogative indirecte.",
+      "opts": [
+        [
+          "La principale je me demande est à l’indicatif",
+          1
+        ],
+        [
+          "Pourquoi est un adverbe interrogatif",
+          2
+        ],
+        [
+          "La phrase entière est interrogative directe",
+          0
+        ],
+        [
+          "La question est rapportée indirectement dans une subordonnée",
+          1
+        ],
+        [
+          "Dans le bâtiment indique le lieu",
+          2
+        ],
+        [
+          "Le sujet je est inversé",
+          0
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-8",
+      "phrase": "Vous pensez vraiment que cette passerelle résistera à la prochaine tempête ?",
+      "type": "q",
+      "memo": "La question directe est marquée sans inversion.",
+      "opts": [
+        [
+          "La construction interrogative conserve l’ordre sujet-verbe",
+          1
+        ],
+        [
+          "Que introduit une complétive",
+          2
+        ],
+        [
+          "Pensez est ici à l’impératif",
+          0
+        ],
+        [
+          "Résistera est au futur",
+          2
+        ],
+        [
+          "Une interrogation exige toujours une inversion",
+          0
+        ],
+        [
+          "Le point d’interrogation marque une question directe",
+          1
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-9",
+      "phrase": "Puissent ces découvertes ouvrir de nouvelles perspectives aux chercheurs !",
+      "type": "i",
+      "memo": "Le subjonctif indépendant puissent exprime un souhait.",
+      "opts": [
+        [
+          "Le point d’exclamation marque la forme exclamative",
+          2
+        ],
+        [
+          "Puissent est à l’indicatif",
+          0
+        ],
+        [
+          "Puissent est au subjonctif indépendant",
+          1
+        ],
+        [
+          "Le sujet suit le verbe",
+          2
+        ],
+        [
+          "Toute phrase exclamative est déclarative",
+          0
+        ],
+        [
+          "La construction au subjonctif exprime un souhait",
+          1
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-10",
+      "phrase": "Comme il est regrettable que tant de manuscrits aient disparu !",
+      "type": "d",
+      "memo": "La principale est déclarative de forme exclamative.",
+      "opts": [
+        [
+          "Il est impersonnel",
+          2
+        ],
+        [
+          "La phrase est injonctive",
+          0
+        ],
+        [
+          "Comme introduit ici une exclamation et non une question",
+          1
+        ],
+        [
+          "Comme est ici interrogatif",
+          0
+        ],
+        [
+          "Est est à l’indicatif dans la principale",
+          1
+        ],
+        [
+          "Aient disparu est au subjonctif passé",
+          2
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-11",
+      "phrase": "Les habitants accepteront-ils que l’on transforme cette ancienne gare en bibliothèque ?",
+      "type": "q",
+      "memo": "L’inversion complexe accepteront-ils marque la question directe.",
+      "opts": [
+        [
+          "Ils est un complément d’objet",
+          0
+        ],
+        [
+          "Le pronom ils reprend le sujet les habitants après le verbe",
+          1
+        ],
+        [
+          "Accepteront est au futur",
+          2
+        ],
+        [
+          "La phrase est déclarative",
+          0
+        ],
+        [
+          "Le point d’interrogation clôt une question directe",
+          1
+        ],
+        [
+          "Que introduit une complétive",
+          2
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-p-12",
+      "phrase": "Prenez le temps d’observer les détails que le peintre a dissimulés dans le paysage.",
+      "type": "i",
+      "memo": "Prenez est un impératif sans sujet exprimé.",
+      "opts": [
+        [
+          "La relative détermine le type de la phrase",
+          0
+        ],
+        [
+          "Le sujet de prenez n’est pas exprimé",
+          1
+        ],
+        [
+          "Observer est à l’infinitif",
+          2
+        ],
+        [
+          "Prenez est à l’impératif",
+          1
+        ],
+        [
+          "Une relative complète détails",
+          2
+        ],
+        [
+          "Prenez est ici à l’indicatif",
+          0
+        ]
+      ],
+      "corpus_id": null
+    }
+  ],
+  "audit": {
+    "index_sha": "4d86782e367ae162e331c303be3542f0263e1529",
+    "exact_hits": 0,
+    "limites": "Corpus construit uniquement; comparaison enseignant complète et validation pédagogique restantes."
+  }
+}
