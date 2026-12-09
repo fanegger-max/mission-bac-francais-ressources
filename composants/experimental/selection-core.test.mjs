@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import {normalizeRange,toggleWord,toggleRange,equalRanges,scoreCriteria} from "./selection-core.mjs";
+assert.deepEqual(normalizeRange(4,1,6),[1,4]);
+assert.throws(()=>normalizeRange(-1,2,6),RangeError);
+assert.deepEqual(toggleWord([1],3,6),[1,3]);
+assert.deepEqual(toggleWord([1,3],1,6),[3]);
+assert.deepEqual(toggleRange([[1,5]],2,3,6),[[1,5],[2,3]]);
+assert.deepEqual(toggleRange([[1,5],[2,3]],3,2,6),[[1,5]]);
+assert.equal(equalRanges([[2,3],[1,5]],[[1,5],[2,3]],6),true);
+assert.equal(equalRanges([[1,4]],[[1,5]],6),false);
+assert.deepEqual(scoreCriteria([{ok:true,weight:1},{ok:false,weight:1}]),{score:1,max:2});
+console.log("9 assertions passed");
