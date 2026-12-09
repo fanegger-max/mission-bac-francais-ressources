@@ -1,0 +1,55 @@
+{
+  "statut": "partiel_bloquant",
+  "source_enseignant": "CONV-03B2C-V55-lecteur-eleve(3).html, nativeTypes, JSON extrait directement",
+  "prototype_sha": "c6826e4cc971cb3cb2e5ae4de62bea450872ac39",
+  "distribution": {
+    "bleue": {
+      "enseignant": [
+        4,
+        4,
+        4
+      ],
+      "moteur": [
+        4,
+        4,
+        4
+      ]
+    },
+    "verte": {
+      "enseignant": [
+        4,
+        4,
+        4
+      ],
+      "moteur": [
+        4,
+        4,
+        4
+      ]
+    },
+    "violette": {
+      "enseignant": [
+        4,
+        4,
+        4
+      ],
+      "moteur": [
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "doublon_confirme": {
+    "phrase": "Il faut cultiver notre jardin.",
+    "enseignant": "verte Q10",
+    "moteur": "verte Q7"
+  },
+  "limites": [
+    "Comparaison visuelle des listes, pas de rapprochement automatisé exhaustif",
+    "Chromium installé mais téléchargement du HTML GitHub impossible (DNS), recette non effectuée",
+    "Sources littéraires à vérifier sur les textes originaux avant publication",
+    "Série violette enseignant mixte, moteur construit uniquement"
+  ],
+  "decision": "Remplacer le doublon moteur; conserver enseignant; ne pas déployer"
+}
