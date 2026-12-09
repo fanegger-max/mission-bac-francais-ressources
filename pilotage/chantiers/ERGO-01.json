@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "ERGO-01A — Cadrage comparatif initial des interfaces et périmètre fonctionnel proposé; aucune modification de code.",
-  "prochain_lot": "ERGO-01B — Audit visuel et fonctionnel des versions courantes du moteur et du prototype enseignant; dresser une matrice des écarts et prioriser un prototype HTML indépendant.",
+  "dernier_lot": "ERGO-01C — Maquette des trois bandeaux validée par l'utilisateur; modification HTML/CSS isolée sur branche du moteur.",
+  "prochain_lot": "ERGO-01D — Vérifier le rendu navigateur du prototype et harmoniser les contrôles de sélection après validation.",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -43,6 +43,13 @@
       "path": "CONV-03B2C-V55-lecteur-eleve(1).html",
       "version": "V55, évoquée dans les échanges; existence et actualité non vérifiées ici",
       "role": "prototype enseignant potentiel à comparer"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "path": "index.html",
+      "ref": "ergo/01c-couleurs-accueil",
+      "blob": "dab63c1076df763bf2b4850cde436c13a1f2fe7e",
+      "pr": 2
     }
   ],
   "decisions": [
@@ -51,12 +58,12 @@
     "Préserver les choix autonomes de notions et œuvres, les parcours courts/longs, la mémorisation, les bilans et la progression.",
     "Réserver la création de classes, la prescription des activités, les échéances, le suivi et les corrections enseignantes à l'espace enseignant.",
     "Préparer les changements sur prototype HTML indépendant, avec validation visuelle progressive avant toute intégration.",
-    "Ne modifier ni index partagé, ni identifiants, ni contrats pédagogiques, ni ressources, ni fiches des autres chantiers; aucun Codex mobilisé pour ce cadrage."
+    "Ne modifier ni index partagé, ni identifiants, ni contrats pédagogiques, ni ressources, ni fiches des autres chantiers; aucun Codex mobilisé pour ce cadrage.",
+    "Maquette ERGO-01C validée : accueil bleu brume, raccourci vocabulaire vert sauge, fiche oral terracotta; conserver textes, mascotte et liens."
   ],
   "blocages": [
-    "Versions exactes et actuelles du moteur autonome et du prototype enseignant non encore auditées; la référence V55 peut avoir été dépassée.",
-    "Aucun prototype ERGO-01 créé ni rendu navigateur validé.",
-    "Aucune conformité de navigation, accessibilité, sauvegarde des progrès ou intégration aux outils actifs vérifiée."
+    "Rendu navigateur de la branche non vérifié; codes exacts de la dernière version enseignant non confirmés.",
+    "Audit comparatif complet ERGO-01B encore ouvert."
   ],
   "dependances": [
     "ARCH : architecture pédagogique et composants communs; consulter ses mises à jour sans modifier ARCH.json.",
@@ -71,8 +78,9 @@
     "tests_interface": "non effectués",
     "tests_navigateur": "non effectués",
     "tests_regression": "non effectués",
-    "publication_outils": "aucune"
+    "publication_outils": "aucune",
+    "scripts_et_href_identiques": true
   },
-  "publication": "Fiche de pilotage uniquement, sur branche de travail dédiée; aucune modification des interfaces actives.",
+  "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
 }
