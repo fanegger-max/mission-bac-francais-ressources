@@ -1,0 +1,13 @@
+import assert from "node:assert/strict";
+import {startAttempt,submitAnswer,advance,summarize,retryFailed} from "./attempt-core.mjs";
+let s=startAttempt(["q1","q2"]);
+assert.throws(()=>advance(s));
+s=submitAnswer(s,[{id:"identify",ok:true,weight:1},{id:"justify",ok:false,weight:1}]);
+assert.throws(()=>submitAnswer(s,[{id:"identify",ok:true,weight:1}]));
+s=advance(s);s=advance(submitAnswer(s,[{id:"identify",ok:true,weight:1},{id:"justify",ok:true,weight:1}]));
+const b=summarize(s);
+assert.equal(b.score,3);assert.equal(b.max,4);assert.equal(b.correct,1);assert.equal(b.complete,true);
+assert.deepEqual(b.failed,["q1"]);assert.deepEqual(retryFailed(s).questions,["q1"]);
+assert.equal(b.byCriterion.justify.correct,1);
+assert.throws(()=>startAttempt(["q","q"]));
+console.log("10 assertions passed");
