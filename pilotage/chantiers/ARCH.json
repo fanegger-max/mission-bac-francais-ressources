@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.34G.17 — analyse archive enseignant, original non localisé",
-  "prochain_lot": "Rechercher et comparer le dernier prototype enseignant GRAM-04",
+  "dernier_lot": "ARCH-04R.5.2 — MOD-GRAM-002 extrait, anomalie advanced",
+  "prochain_lot": "ARCH-04R.5.3 — formes de phrase",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -79,6 +79,9 @@
     },
     {
       "path": "validation/gram-04-archive-enseignant-2026-12-09.json"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/MOD-GRAM-002.json"
     }
   ],
   "decisions": [
