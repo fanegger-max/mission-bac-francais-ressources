@@ -925,5 +925,14 @@
       ],
       "condition": "après mise à disposition et premiers tests de la version complète navigable"
     }
+  },
+  "preview_v1": {
+    "branch": "ergo/01c-couleurs-accueil",
+    "html": "5d9ebb6e56c3b6a013f2aa9b23703fa93c54162c",
+    "app": "4875c865bc4e4464252e3d15ebaa10de91b95de0",
+    "workspace": "abd7b5695d8f2c0ad4958ece75122b36c1c46018",
+    "tests": "syntaxe des deux scripts et cache nav07c",
+    "delivery": "archive GitHub de la branche à télécharger et serveur local; aucun hébergement de prévisualisation vérifié",
+    "next": "validation visuelle puis NAV-07E"
   }
 }
