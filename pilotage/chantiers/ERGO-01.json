@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-03D — Barre de sélection compacte",
-  "prochain_lot": "NAV-03E — Présentation des œuvres",
+  "dernier_lot": "NAV-03E — Cartes des sept œuvres",
+  "prochain_lot": "NAV-03F — Contrôles de navigation et cohérence de sélection",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -522,6 +522,16 @@
         "sauvegarde existante conservée"
       ],
       "limites": "syntaxe contrôlée; sticky, focus et petits écrans non testés en navigateur"
+    },
+    "oeuvres": {
+      "modules": 7,
+      "statut": "integration_experimentale",
+      "principes": [
+        "cartes sans couverture externe",
+        "auteur et genre recherchables",
+        "sélection et filtre niveau conservés"
+      ],
+      "limites": "métadonnées d'affichage ajoutées manuellement; syntaxe contrôlée; navigateur non testé; accès direct aux ressources inchangé"
     }
   }
 }
