@@ -1,0 +1,75 @@
+{
+  "id": "MOD-GRAM-006",
+  "version": 1,
+  "titre": "Délimiter les propositions subordonnées",
+  "statut": "extrait_statique_v55_a_valider",
+  "source": {
+    "fichier": "CONV-03B2C-V55-lecteur-eleve(3).html",
+    "fonctions": [
+      "renderNativeDelim",
+      "parseDelim"
+    ],
+    "donnees": "nativeDelim"
+  },
+  "series": [
+    {
+      "id": "bleue",
+      "questions": 12,
+      "points": 12
+    },
+    {
+      "id": "verte",
+      "questions": 12,
+      "points": 12
+    },
+    {
+      "id": "violette",
+      "questions": 12,
+      "points": 24
+    }
+  ],
+  "consignes": [
+    "Délimite toutes les propositions subordonnées.",
+    "Clique sur le premier puis le dernier mot de chaque subordonnée.",
+    "Justifie les limites des propositions repérées. (violette)"
+  ],
+  "interaction": {
+    "selection": "bornes inclusives, ordre des deux clics indifférent, plages imbriquées autorisées, doublons ignorés",
+    "tokenisation": "mots séparés par espaces, ponctuation isolée rattachée au mot précédent",
+    "actions": [
+      "Supprimer",
+      "Effacer les sélections",
+      "Valider mes réponses"
+    ],
+    "validation": "au moins une plage, aucune borne en attente, au moins un indice en violette",
+    "verrouillage": true
+  },
+  "correction": {
+    "delimitation": "égalité exacte des ensembles de plages, ordre indifférent",
+    "justification": "sélection exacte de tous les indices de catégorie 1 et aucun autre",
+    "points": "1 délimitation globale, 1 justification indépendante en violette",
+    "feedback": [
+      "Correction — schéma explicatif",
+      "Comment vérifier les limites ?",
+      "Pour aller plus loin — nature et fonction (non évaluées)"
+    ],
+    "diagramme": "q.diagram : crochets imbriqués et verbes en gras; couleurs cycliques lavande, terracotta, vert, bleu",
+    "bilan": "délimitation /12, justification /12 en violette, historique des tentatives"
+  },
+  "donnees_renouvelables": [
+    "diagram",
+    "info",
+    "opts",
+    "ref"
+  ],
+  "vigilance": [
+    "Impossible de valider zéro plage; différence avec GRAM-04 V6.",
+    "Les plages croisées sont autorisées à la saisie mais rejetées par comparaison exacte si incorrectes.",
+    "La liste corrigée montre les plages sélectionnées, le schéma montre toutes les plages attendues.",
+    "Pas de point partiel par subordonnée."
+  ],
+  "limites": [
+    "Extraction statique, sans recette navigateur ni vérification des sources",
+    "Aucun outil actif modifié"
+  ]
+}
