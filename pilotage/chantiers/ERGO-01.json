@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "SOCLE-NAV 04 puis reprise NAV-07E après validation",
+  "prochain_lot": "SOCLE-NAV 05 puis reprise NAV-07E après validation",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -1002,6 +1002,19 @@
       "tests": "syntaxe workspace",
       "limits": "application ne fournit pas encore trainingSource; aucune série réelle affichée; multipart sans étape exercices non couvert; DOM non testé; labels techniques et persistance à traiter",
       "next": "SOCLE-NAV 04 — raccordement modèle pilote et source validée"
+    },
+    "lot04": {
+      "commits": [
+        "ada8e01ab563ebade0f74bef841f07e982b5fead",
+        "ade8bdae8505e833c47232d43f925d418229653a",
+        "5990e0385158b0a4d81eb2ca5fd61a1e55b83d66"
+      ],
+      "source": "variantes/moteur/gram-04-trois-series-v3.html",
+      "sourceBlob": "66ae06457336554aaf20af3ed73713d6a8e237ee",
+      "scope": "copie exacte V3, iframe sandbox allow-scripts, montage uniquement localhost et recette=gram04 dans étape exercices phrase complexe",
+      "tests": "syntaxe script prototype et workspace",
+      "limits": "V3 historique, non V6 validée; aucune recette navigateur; accès local conditionnel non contrôle autorisation; fichier présent dans branche; pas de remontée résultats ni persistance; registre production non raccordé; blocages ARCH maintenus",
+      "next": "SOCLE-NAV 05 — synchronisation des séries autorisées, sans publication implicite"
     }
   }
 }
