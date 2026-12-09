@@ -1,0 +1,813 @@
+{
+  "modele": "MOD-GRAM-004",
+  "serie": "violette",
+  "statut": "candidat",
+  "questions": [
+    {
+      "id": "gram004-m-p-1",
+      "phrase": "Les restaurateurs ont soigneusement nettoyé les fresques avant de les photographier.",
+      "tokens": [
+        "Les",
+        " ",
+        "restaurateurs",
+        " ",
+        "ont",
+        " ",
+        "soigneusement",
+        " ",
+        "nettoyé",
+        " ",
+        "les",
+        " ",
+        "fresques",
+        " ",
+        "avant",
+        " ",
+        "de",
+        " ",
+        "les",
+        " ",
+        "photographier",
+        "."
+      ],
+      "verbs": [
+        4,
+        8
+      ],
+      "n": 1,
+      "exp": "ont nettoyé constitue une seule forme conjuguée. photographier est un infinitif sans sujet propre.",
+      "diagram": "[Les restaurateurs ont soigneusement nettoyé les fresques avant de les photographier.]",
+      "opts": [
+        [
+          "ont nettoyé constitue une seule forme conjuguée.",
+          1
+        ],
+        [
+          "photographier est un infinitif sans sujet propre.",
+          2
+        ],
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ],
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-2",
+      "phrase": "Le manuscrit que tu consultes appartient à une collection privée.",
+      "tokens": [
+        "Le",
+        " ",
+        "manuscrit",
+        " ",
+        "que",
+        " ",
+        "tu",
+        " ",
+        "consultes",
+        " ",
+        "appartient",
+        " ",
+        "à",
+        " ",
+        "une",
+        " ",
+        "collection",
+        " ",
+        "privée",
+        "."
+      ],
+      "verbs": [
+        8,
+        10
+      ],
+      "n": 2,
+      "exp": "La relative que tu consultes possède son propre verbe. Le groupe à une collection privée ne contient aucun verbe.",
+      "diagram": "[Le manuscrit [que tu consultes] appartient à une collection privée.]",
+      "opts": [
+        [
+          "Le groupe à une collection privée ne contient aucun verbe.",
+          2
+        ],
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ],
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ],
+        [
+          "La relative que tu consultes possède son propre verbe.",
+          1
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-3",
+      "phrase": "Quand le brouillard se dissipe, les marins aperçoivent les falaises qui dominent le port.",
+      "tokens": [
+        "Quand",
+        " ",
+        "le",
+        " ",
+        "brouillard",
+        " ",
+        "se",
+        " ",
+        "dissipe",
+        ",",
+        " ",
+        "les",
+        " ",
+        "marins",
+        " ",
+        "aperçoivent",
+        " ",
+        "les",
+        " ",
+        "falaises",
+        " ",
+        "qui",
+        " ",
+        "dominent",
+        " ",
+        "le",
+        " ",
+        "port",
+        "."
+      ],
+      "verbs": [
+        8,
+        15,
+        23
+      ],
+      "n": 3,
+      "exp": "La circonstancielle et la relative possèdent chacune un noyau verbal. Le groupe le port ne constitue pas une proposition.",
+      "diagram": "[Quand le brouillard se dissipe], [les marins aperçoivent les falaises [qui dominent le port]].",
+      "opts": [
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ],
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ],
+        [
+          "La circonstancielle et la relative possèdent chacune un noyau verbal.",
+          1
+        ],
+        [
+          "Le groupe le port ne constitue pas une proposition.",
+          2
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-4",
+      "phrase": "Je crois que la personne qui a téléphoné ignore que nous sommes absents.",
+      "tokens": [
+        "Je",
+        " ",
+        "crois",
+        " ",
+        "que",
+        " ",
+        "la",
+        " ",
+        "personne",
+        " ",
+        "qui",
+        " ",
+        "a",
+        " ",
+        "téléphoné",
+        " ",
+        "ignore",
+        " ",
+        "que",
+        " ",
+        "nous",
+        " ",
+        "sommes",
+        " ",
+        "absents",
+        "."
+      ],
+      "verbs": [
+        2,
+        12,
+        14,
+        16,
+        22
+      ],
+      "n": 4,
+      "exp": "Deux complétives et une relative s’ajoutent à la principale. a téléphoné est une seule forme conjuguée.",
+      "diagram": "[Je crois [que la personne [qui a téléphoné] ignore [que nous sommes absents]]].",
+      "opts": [
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ],
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ],
+        [
+          "Deux complétives et une relative s’ajoutent à la principale.",
+          1
+        ],
+        [
+          "a téléphoné est une seule forme conjuguée.",
+          2
+        ],
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-5",
+      "phrase": "Les dossiers récemment déposés sur cette table doivent être examinés demain.",
+      "tokens": [
+        "Les",
+        " ",
+        "dossiers",
+        " ",
+        "récemment",
+        " ",
+        "déposés",
+        " ",
+        "sur",
+        " ",
+        "cette",
+        " ",
+        "table",
+        " ",
+        "doivent",
+        " ",
+        "être",
+        " ",
+        "examinés",
+        " ",
+        "demain",
+        "."
+      ],
+      "verbs": [
+        14
+      ],
+      "n": 1,
+      "exp": "doivent est le seul verbe conjugué. déposés est un participe employé adjectivement ; être examinés est un infinitif passif.",
+      "diagram": "[Les dossiers récemment déposés sur cette table doivent être examinés demain.]",
+      "opts": [
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ],
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ],
+        [
+          "doivent est le seul verbe conjugué.",
+          1
+        ],
+        [
+          "déposés est un participe employé adjectivement ; être examinés est un infinitif passif.",
+          2
+        ],
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-6",
+      "phrase": "Le jardinier n’a jamais oublié les conseils que son père lui donnait.",
+      "tokens": [
+        "Le",
+        " ",
+        "jardinier",
+        " ",
+        "n",
+        "’",
+        "a",
+        " ",
+        "jamais",
+        " ",
+        "oublié",
+        " ",
+        "les",
+        " ",
+        "conseils",
+        " ",
+        "que",
+        " ",
+        "son",
+        " ",
+        "père",
+        " ",
+        "lui",
+        " ",
+        "donnait",
+        "."
+      ],
+      "verbs": [
+        6,
+        10,
+        24
+      ],
+      "n": 2,
+      "exp": "a oublié est un passé composé discontinu ; donnait est un autre verbe conjugué. La négation ne crée aucune proposition.",
+      "diagram": "[Le jardinier n’a jamais oublié les conseils [que son père lui donnait]].",
+      "opts": [
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ],
+        [
+          "a oublié est un passé composé discontinu ; donnait est un autre verbe conjugué.",
+          1
+        ],
+        [
+          "La négation ne crée aucune proposition.",
+          2
+        ],
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-7",
+      "phrase": "La pluie avait cessé, les passants sortaient et les commerçants ouvraient leurs boutiques.",
+      "tokens": [
+        "La",
+        " ",
+        "pluie",
+        " ",
+        "avait",
+        " ",
+        "cessé",
+        ",",
+        " ",
+        "les",
+        " ",
+        "passants",
+        " ",
+        "sortaient",
+        " ",
+        "et",
+        " ",
+        "les",
+        " ",
+        "commerçants",
+        " ",
+        "ouvraient",
+        " ",
+        "leurs",
+        " ",
+        "boutiques",
+        "."
+      ],
+      "verbs": [
+        4,
+        6,
+        13,
+        21
+      ],
+      "n": 3,
+      "exp": "Trois noyaux verbaux conjugués structurent la phrase. avait cessé constitue une seule forme conjuguée.",
+      "diagram": "[La pluie avait cessé], [les passants sortaient] et [les commerçants ouvraient leurs boutiques].",
+      "opts": [
+        [
+          "Trois noyaux verbaux conjugués structurent la phrase.",
+          1
+        ],
+        [
+          "avait cessé constitue une seule forme conjuguée.",
+          2
+        ],
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ],
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-8",
+      "phrase": "Lorsque le rideau se lève, nous découvrons que le décor que nous imaginions a disparu.",
+      "tokens": [
+        "Lorsque",
+        " ",
+        "le",
+        " ",
+        "rideau",
+        " ",
+        "se",
+        " ",
+        "lève",
+        ",",
+        " ",
+        "nous",
+        " ",
+        "découvrons",
+        " ",
+        "que",
+        " ",
+        "le",
+        " ",
+        "décor",
+        " ",
+        "que",
+        " ",
+        "nous",
+        " ",
+        "imaginions",
+        " ",
+        "a",
+        " ",
+        "disparu",
+        "."
+      ],
+      "verbs": [
+        8,
+        13,
+        25,
+        27,
+        29
+      ],
+      "n": 4,
+      "exp": "La circonstancielle, la complétive et la relative s’ajoutent à la principale. a disparu compte pour un seul verbe conjugué.",
+      "diagram": "[Lorsque le rideau se lève], [nous découvrons [que le décor [que nous imaginions] a disparu]].",
+      "opts": [
+        [
+          "a disparu compte pour un seul verbe conjugué.",
+          2
+        ],
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ],
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ],
+        [
+          "La circonstancielle, la complétive et la relative s’ajoutent à la principale.",
+          1
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-9",
+      "phrase": "Le médecin conseille de marcher régulièrement parce que cette activité favorise le sommeil.",
+      "tokens": [
+        "Le",
+        " ",
+        "médecin",
+        " ",
+        "conseille",
+        " ",
+        "de",
+        " ",
+        "marcher",
+        " ",
+        "régulièrement",
+        " ",
+        "parce",
+        " ",
+        "que",
+        " ",
+        "cette",
+        " ",
+        "activité",
+        " ",
+        "favorise",
+        " ",
+        "le",
+        " ",
+        "sommeil",
+        "."
+      ],
+      "verbs": [
+        4,
+        20
+      ],
+      "n": 2,
+      "exp": "conseille et favorise sont les deux verbes conjugués. marcher est un infinitif sans sujet propre.",
+      "diagram": "[Le médecin conseille de marcher régulièrement [parce que cette activité favorise le sommeil]].",
+      "opts": [
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ],
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ],
+        [
+          "conseille et favorise sont les deux verbes conjugués.",
+          1
+        ],
+        [
+          "marcher est un infinitif sans sujet propre.",
+          2
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-10",
+      "phrase": "Les élèves savent que le document qu’ils étudient date du siècle précédent.",
+      "tokens": [
+        "Les",
+        " ",
+        "élèves",
+        " ",
+        "savent",
+        " ",
+        "que",
+        " ",
+        "le",
+        " ",
+        "document",
+        " ",
+        "qu",
+        "’",
+        "ils",
+        " ",
+        "étudient",
+        " ",
+        "date",
+        " ",
+        "du",
+        " ",
+        "siècle",
+        " ",
+        "précédent",
+        "."
+      ],
+      "verbs": [
+        4,
+        16,
+        18
+      ],
+      "n": 3,
+      "exp": "La relative est enchâssée dans la complétive. Le groupe du siècle précédent ne contient aucun verbe.",
+      "diagram": "[Les élèves savent [que le document [qu’ils étudient] date du siècle précédent]].",
+      "opts": [
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ],
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ],
+        [
+          "La relative est enchâssée dans la complétive.",
+          1
+        ],
+        [
+          "Le groupe du siècle précédent ne contient aucun verbe.",
+          2
+        ],
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-11",
+      "phrase": "Le courrier que nous avions attendu est enfin arrivé.",
+      "tokens": [
+        "Le",
+        " ",
+        "courrier",
+        " ",
+        "que",
+        " ",
+        "nous",
+        " ",
+        "avions",
+        " ",
+        "attendu",
+        " ",
+        "est",
+        " ",
+        "enfin",
+        " ",
+        "arrivé",
+        "."
+      ],
+      "verbs": [
+        8,
+        10,
+        12,
+        16
+      ],
+      "n": 2,
+      "exp": "avions attendu et est arrivé sont deux formes conjuguées composées. enfin est un adverbe, non un noyau verbal.",
+      "diagram": "[Le courrier [que nous avions attendu] est enfin arrivé.]",
+      "opts": [
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ],
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ],
+        [
+          "avions attendu et est arrivé sont deux formes conjuguées composées.",
+          1
+        ],
+        [
+          "enfin est un adverbe, non un noyau verbal.",
+          2
+        ],
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ]
+      ],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-p-12",
+      "phrase": "Si tu observes attentivement le tableau, tu remarqueras que certains personnages détournent les yeux.",
+      "tokens": [
+        "Si",
+        " ",
+        "tu",
+        " ",
+        "observes",
+        " ",
+        "attentivement",
+        " ",
+        "le",
+        " ",
+        "tableau",
+        ",",
+        " ",
+        "tu",
+        " ",
+        "remarqueras",
+        " ",
+        "que",
+        " ",
+        "certains",
+        " ",
+        "personnages",
+        " ",
+        "détournent",
+        " ",
+        "les",
+        " ",
+        "yeux",
+        "."
+      ],
+      "verbs": [
+        4,
+        15,
+        23
+      ],
+      "n": 3,
+      "exp": "Une circonstancielle et une complétive s’ajoutent à la principale. attentivement est un adverbe.",
+      "diagram": "[Si tu observes attentivement le tableau], [tu remarqueras [que certains personnages détournent les yeux]].",
+      "opts": [
+        [
+          "Il faut identifier les noyaux verbaux conjugués avant de compter.",
+          1
+        ],
+        [
+          "Une circonstancielle et une complétive s’ajoutent à la principale.",
+          1
+        ],
+        [
+          "attentivement est un adverbe.",
+          2
+        ],
+        [
+          "Le nombre de groupes nominaux suffit à déterminer le nombre de propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Chaque mot de la forme verbale composée constitue une proposition.",
+          4
+        ]
+      ],
+      "corpus_id": null
+    }
+  ],
+  "audit": {
+    "distribution": [
+      2,
+      4,
+      4,
+      2
+    ],
+    "index_sha": "4d86782e367ae162e331c303be3542f0263e1529",
+    "exact_hits": 0
+  },
+  "limites": "Indices génériques à contextualiser davantage; corpus construit; comparaison V55 et raccordement graphique non effectués."
+}
