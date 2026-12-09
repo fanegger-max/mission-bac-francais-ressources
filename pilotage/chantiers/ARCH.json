@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6C2A — candidats verts non validés",
-  "prochain_lot": "ARCH-04R.6C2B — vérification sources et remplacement candidats ambigus",
+  "dernier_lot": "ARCH-04R.6C2E — 12 extraits verts proposés",
+  "prochain_lot": "ARCH-04R.6C3 — série violette et validation verte",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -154,6 +154,9 @@
     },
     {
       "path": "variantes/moteur/gram-003-verte-candidats-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-003-verte-v2.json"
     }
   ],
   "decisions": [
