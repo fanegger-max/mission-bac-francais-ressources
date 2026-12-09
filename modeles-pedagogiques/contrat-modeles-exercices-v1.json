@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "statut": "brouillon",
+  "priorite": "bloquante_avant_ARCH-05B",
+  "principes": [
+    "Le prototype enseignant validé constitue la référence initiale pour les interactions.",
+    "Ne pas substituer un QCM ou une autre interaction sans validation explicite.",
+    "Mutualiser le composant d’exercice, le modèle pédagogique et les conventions graphiques indépendamment du corpus.",
+    "Conserver les variantes de guidage par série et les corrections contextualisées.",
+    "Les adaptations de conteneur propres aux supports ne doivent pas changer l’activité de l’élève."
+  ],
+  "modele_exercice": {
+    "champs": [
+      "id",
+      "version",
+      "source_reference",
+      "interaction",
+      "etapes",
+      "regles_selection",
+      "guidage",
+      "validation",
+      "feedback",
+      "schema_correction",
+      "navigation",
+      "bilan",
+      "conventions_graphiques",
+      "accessibilite",
+      "tests_acceptation"
+    ]
+  },
+  "raccordement": {
+    "modele_pedagogique": "reference modele_exercice_id et version par série ou question",
+    "variante": "données contextualisées uniquement; aucune substitution implicite d’interaction"
+  },
+  "gram04": {
+    "statut": "bloque_en_attente_du_prototype_valide",
+    "variante_bleue": "variantes/moteur/phrase-complexe-04-bleue-brouillon.json",
+    "decision": "Conserver les phrases candidates; ne pas adopter la maquette QCM comme référence; extraire les interactions réelles avant reprise."
+  },
+  "limites": [
+    "Contrat conceptuel; composants non implémentés",
+    "Dernière version du prototype à récupérer et auditer"
+  ]
+}
