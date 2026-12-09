@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6H ter — deux candidats littéraires attestés",
-  "prochain_lot": "ARCH-04R.6I — arbitrage des candidats et recette finale",
+  "dernier_lot": "ARCH-04R.6I — arbitrage candidat V5, recette logique",
+  "prochain_lot": "ARCH-04R.7 — préparer modèle suivant en parallèle; recette navigateur MOD-GRAM-003 reste ouverte",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -208,6 +208,9 @@
     },
     {
       "path": "validation/gram-003-verte-reequilibrage-candidats-v1.json"
+    },
+    {
+      "path": "validation/gram-003-arbitrage-v1.json"
     }
   ],
   "decisions": [
