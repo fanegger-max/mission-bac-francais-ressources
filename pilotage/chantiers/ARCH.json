@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.28",
-  "prochain_lot": "ARCH-04R.4C.29 — validation navigateur et ergonomie de la série bleue",
+  "dernier_lot": "ARCH-04R.4C.29",
+  "prochain_lot": "ARCH-04R.4C.30 — validation visuelle puis série verte",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -22,6 +22,9 @@
     },
     {
       "path": "variantes/moteur/gram-04-bleue-apercu-v1.html"
+    },
+    {
+      "path": "variantes/moteur/gram-04-bleue-apercu-v2.html"
     }
   ],
   "decisions": [
