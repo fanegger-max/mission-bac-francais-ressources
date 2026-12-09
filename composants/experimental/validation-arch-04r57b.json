@@ -1,0 +1,149 @@
+{
+  "statut": "experimental",
+  "tests": [
+    {
+      "policy": "exacte",
+      "selected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": true,
+      "pass": true
+    },
+    {
+      "policy": "exacte",
+      "selected": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    {
+      "policy": "exacte",
+      "selected": [
+        "a",
+        "b"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    {
+      "policy": "souple",
+      "selected": [
+        "a",
+        "b",
+        "c"
+      ],
+      "expected": true,
+      "pass": true
+    },
+    {
+      "policy": "souple",
+      "selected": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ],
+      "expected": true,
+      "pass": true
+    },
+    {
+      "policy": "souple",
+      "selected": [
+        "a",
+        "b",
+        "c",
+        "e"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    {
+      "policy": "souple",
+      "selected": [
+        "a",
+        "b",
+        "c",
+        "f"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    {
+      "policy": "couverture",
+      "selected": [
+        "a",
+        "b"
+      ],
+      "expected": true,
+      "pass": true
+    },
+    {
+      "policy": "couverture",
+      "selected": [
+        "a",
+        "c",
+        "d"
+      ],
+      "expected": true,
+      "pass": true
+    },
+    {
+      "policy": "couverture",
+      "selected": [
+        "b",
+        "c"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    {
+      "policy": "couverture",
+      "selected": [
+        "a",
+        "d"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    {
+      "policy": "couverture",
+      "selected": [
+        "a",
+        "b",
+        "e"
+      ],
+      "expected": false,
+      "pass": true
+    },
+    {
+      "policy": "couverture",
+      "selected": [],
+      "expected": false,
+      "pass": true
+    },
+    {
+      "selected": [
+        "a",
+        "a"
+      ],
+      "pass": true
+    },
+    {
+      "selected": [
+        "unknown"
+      ],
+      "pass": true
+    }
+  ],
+  "limites": [
+    "Tests logiques sur données construites; adaptateurs V55 et navigateur non testés",
+    "Barème binaire conservé",
+    "Codes numériques à convertir par modèle"
+  ]
+}
