@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-07A — Audit sauvegarde et reprise",
-  "prochain_lot": "NAV-07B — Données à conserver et compatibilité",
+  "dernier_lot": "NAV-07B — Structure de sauvegarde proposée",
+  "prochain_lot": "NAV-07C — Sauvegarde automatique des reformulations",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -863,6 +863,34 @@
         "annotations et outils spécialisés non audités exhaustivement"
       ],
       "limits": "audit statique des deux scripts principaux, aucun test navigateur ni modification moteur; pas de synchronisation multi-appareils démontrée"
+    },
+    "design": {
+      "status": "proposition expérimentale, sans changement de contrat commun",
+      "scope": "moteur autonome local uniquement",
+      "legacy": "conserver les clés existantes et leurs lecteurs; aucune migration destructive",
+      "records": {
+        "progression": "résultats et complétion existants",
+        "navigation": "moduleId, stageId, questionId si disponible",
+        "draft": "moduleId, stageId, questionId ou empreinte du contenu si absence d’identifiant, version de contenu, texte, date de modification",
+        "annotations": "identifiant du texte, version, ancrage et type; adaptateur à définir après audit",
+        "deferred": "identifiant activité, motif facultatif, date; distinct de complétion"
+      },
+      "rules": [
+        "ne jamais attribuer un brouillon à une question différente sur la seule base de son rang",
+        "conserver les brouillons orphelins sans les réinjecter automatiquement",
+        "ne pas écraser une sauvegarde illisible",
+        "signaler les échecs de stockage",
+        "export et réinitialisation cohérents après validation des adaptateurs",
+        "aucune synchronisation serveur ni transfert enseignant implicite"
+      ],
+      "tests_planned": [
+        "ancienne sauvegarde",
+        "ajout et réorganisation de questions",
+        "modification et suppression de question",
+        "stockage indisponible",
+        "export et restauration"
+      ],
+      "limits": "cadrage documentaire uniquement; aucun code ni test exécuté"
     }
   }
 }
