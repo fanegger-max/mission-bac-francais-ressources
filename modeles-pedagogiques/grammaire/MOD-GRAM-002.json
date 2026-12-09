@@ -1,0 +1,88 @@
+{
+  "id": "MOD-GRAM-002",
+  "version": 1,
+  "titre": "Identifier les types de phrase",
+  "statut": "extrait_v55_a_valider",
+  "source": {
+    "fichier": "CONV-03B2C-V55-lecteur-eleve(3).html",
+    "fonction": "renderNativeTypes",
+    "donnees": "nativeTypes"
+  },
+  "series": [
+    {
+      "id": "bleue",
+      "questions": 12,
+      "points": 12
+    },
+    {
+      "id": "verte",
+      "questions": 12,
+      "points": 12
+    },
+    {
+      "id": "violette",
+      "questions": 12,
+      "points": 24
+    }
+  ],
+  "consignes": [
+    "1. Identifie le type de phrase.",
+    "2. Sélectionne uniquement les indices qui permettent de justifier ton analyse."
+  ],
+  "choix": {
+    "d": "Déclaratif",
+    "q": "Interrogatif",
+    "i": "Injonctif"
+  },
+  "interaction": {
+    "type": "radio",
+    "justification": "cases à cocher, violette uniquement",
+    "validation": "Valider mes réponses",
+    "condition": "type choisi",
+    "apres_validation": "réponses verrouillées",
+    "navigation": [
+      "Question suivante",
+      "Voir mon bilan",
+      "Recommencer"
+    ]
+  },
+  "correction": {
+    "type": "égalité exacte",
+    "justification": "ensemble exact des indices de catégorie 1",
+    "categories": {
+      "0": "✗ Incorrect",
+      "1": "✓ Indice pertinent",
+      "2": "ⓘ Exact, mais non pertinent"
+    },
+    "memo": "À retenir",
+    "points": "1 pour le type, 1 pour la justification en violette"
+  },
+  "bilan": {
+    "score": true,
+    "pourcentage": true,
+    "types_sur_12": true,
+    "justifications_sur_12": "violette",
+    "historique_tentatives": true
+  },
+  "donnees_renouvelables": [
+    "phrase",
+    "type",
+    "memo",
+    "ref",
+    "context",
+    "opts"
+  ],
+  "anomalies": [
+    {
+      "code": "TYPE-01",
+      "description": "renderNativeTypes utilise advanced dans le calcul des points sans déclaration locale; aucune déclaration globale simple retrouvée. Risque ReferenceError à la validation.",
+      "correctif_propose": "const advanced = series === 'violette';",
+      "statut": "non_applique"
+    }
+  ],
+  "limites": [
+    "Extraction statique, aucun test navigateur",
+    "Sources littéraires non revérifiées",
+    "Aucun changement V55 ni outil actif"
+  ]
+}
