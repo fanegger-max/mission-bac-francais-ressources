@@ -1,0 +1,86 @@
+{
+  "id": "MOD-GRAM-005",
+  "version": 1,
+  "titre": "Liaisons entre les propositions",
+  "statut": "extrait_statique_v55_a_valider",
+  "source": {
+    "fichier": "CONV-03B2C-V55-lecteur-eleve(3).html",
+    "fonction": "renderNativeLiaisons",
+    "donnees": "nativeLiaisons"
+  },
+  "series": [
+    {
+      "id": "bleue",
+      "questions": 12,
+      "points": 12,
+      "references": 0
+    },
+    {
+      "id": "verte",
+      "questions": 12,
+      "points": 12,
+      "references": 0
+    },
+    {
+      "id": "violette",
+      "questions": 12,
+      "points": 24,
+      "references": 3
+    }
+  ],
+  "consignes": [
+    "1. Sélectionne tous les éléments de liaison entre les propositions.",
+    "2. Indique le mode de liaison correspondant à chaque élément sélectionné.",
+    "3. Sélectionne les indices grammaticaux qui justifient ton analyse."
+  ],
+  "interaction": {
+    "selection": "tokens hors espaces, ponctuation incluse, marqueurs composés atomiques",
+    "modes": {
+      "J": "Juxtaposition",
+      "C": "Coordination",
+      "S": "Subordination"
+    },
+    "justification": "violette seulement",
+    "validation": "Valider mes réponses",
+    "condition": "au moins un élément, mode pour chaque élément sélectionné, au moins un indice en violette",
+    "verrouillage": true
+  },
+  "correction": {
+    "identification": "ensemble exact des éléments et mode exact pour chacun",
+    "justification": "tous les indices 1, aucun indice supérieur à 2, indices 2 facultatifs",
+    "categories": {
+      "1": "Indice discriminant obligatoire",
+      "2": "Indice complémentaire facultatif",
+      "4": "Indice incorrect"
+    },
+    "points": "1 identification globale, 1 justification indépendante en violette",
+    "feedback": [
+      "Correction par élément attendu et sélection superflue",
+      "Schéma de la phrase",
+      "À retenir",
+      "Dans cette phrase (violette)",
+      "Résultat par critère"
+    ],
+    "diagramme": {
+      "source": "q.diagram",
+      "notation": "crochets pour subordination, doubles astérisques pour verbes, accolades mot|J/C/S pour liaison",
+      "rendu": "segments bleus, blocs subordonnés lavande et enchâssements terracotta, connecteurs J/C entre segments, marqueurs S dans les blocs"
+    }
+  },
+  "bilan": "score, identification /12, justification /12 en violette, historique tentatives",
+  "donnees_renouvelables": [
+    "diagram",
+    "opts",
+    "ref"
+  ],
+  "limites": [
+    "Extraction statique sans recette navigateur",
+    "Sources littéraires non revérifiées",
+    "Barème sans point partiel pour identification",
+    "Aucun outil actif modifié"
+  ],
+  "vigilance": [
+    "Les marqueurs composés sont regroupés par le corpus; ne pas imposer cette tokenisation aux autres modèles.",
+    "La correction colore un élément attendu même si le mode choisi est erroné; le détail textuel signale l'erreur. À examiner lors de la recette."
+  ]
+}
