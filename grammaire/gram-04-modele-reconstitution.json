@@ -1,0 +1,125 @@
+{
+  "id": "GRAM-04",
+  "statut": "reconstitution_partielle_a_valider",
+  "version": "0.1",
+  "corpus": "corpus/index.json",
+  "limites": [
+    "Libellés exacts et barèmes vert/violet non retrouvés; ne pas considérer les formulations proposées comme validées.",
+    "Schémas: correction des chevauchements non validée.",
+    "Sources littéraires et rattachement violet 9 à contrôler; violet 10 antécédent pronominal hors choix nominal."
+  ],
+  "series": [
+    {
+      "id": "bleue",
+      "nombre": 12,
+      "corpus_prefix": "corpus-sub-04-bleue-",
+      "delimitation": "fournie",
+      "bareme": {
+        "total": 45,
+        "relative": 4,
+        "completive": 4,
+        "interrogative": 4,
+        "circonstancielle": 3
+      }
+    },
+    {
+      "id": "verte",
+      "nombre": 12,
+      "corpus_prefix": "corpus-sub-04-verte-",
+      "delimitation": "fournie",
+      "bareme": null
+    },
+    {
+      "id": "violette",
+      "nombre": 12,
+      "corpus_prefix": "corpus-sub-04-violette-",
+      "delimitation": "autonome",
+      "progression": [
+        {
+          "questions": "1–3",
+          "type": "unique"
+        },
+        {
+          "questions": "4–6",
+          "type": "multiples"
+        },
+        {
+          "questions": "7–9",
+          "type": "enchassees"
+        },
+        {
+          "questions": "10–12",
+          "type": "litteraires complexes"
+        }
+      ],
+      "bareme": null
+    }
+  ],
+  "operations": [
+    {
+      "id": "delimiter",
+      "condition": "violette",
+      "interaction": "sélection premier et dernier mot; plages imbriquées autorisées"
+    },
+    {
+      "id": "subordonnant",
+      "interaction": "sélection directe dans le texte, jaune"
+    },
+    {
+      "id": "categorie_cible",
+      "choix": [
+        "nom/GN",
+        "verbe",
+        "proposition entière"
+      ]
+    },
+    {
+      "id": "cible",
+      "interaction": "sélection directe verte pour nom/GN ou verbe",
+      "acceptation": [
+        "nom seul ou GN complet",
+        "verbe composé ou pronominal complet"
+      ]
+    },
+    {
+      "id": "nature",
+      "choix": [
+        "relative",
+        "conjonctive complétive",
+        "interrogative indirecte",
+        "circonstancielle"
+      ]
+    }
+  ],
+  "correction": {
+    "moment": "après validation",
+    "elements": [
+      "coche ou croix par opération",
+      "phrase annotée",
+      "schéma individualisé même si tout est correct",
+      "justification contextualisée",
+      "manipulation si pertinente"
+    ],
+    "graphique": {
+      "principal": "bleu",
+      "subordonnee": "lavande",
+      "enchassee": "terracotta",
+      "crochets": "rouge",
+      "subordonnant": "jaune",
+      "cible": "vert",
+      "verbes_conjugues": "gras",
+      "layout": "mesurer les textes, retour à la ligne, aucun chevauchement ni réduction de police"
+    },
+    "fleches": {
+      "relative": "pronom relatif → antécédent : reprend",
+      "completive": "subordonnée entière → verbe : complète",
+      "interrogative": "subordonnée entière → verbe : complète",
+      "circonstancielle": "subordonnée entière → proposition gouvernante entière, éventuellement subordonnée"
+    }
+  },
+  "aides": {
+    "statut": "à préciser",
+    "principe": "distinguer aide et correction"
+  },
+  "synchronisation": "document isolé; aucun contrat commun modifié; références aux identifiants existants uniquement"
+}
