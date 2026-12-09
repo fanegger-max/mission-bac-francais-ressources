@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "SOCLE-03H.2 — Raccordement local provenance et 15 assertions réussies",
-  "prochain_lot": "SOCLE-03H.3 — Publication des six fichiers consolidés sur branche expérimentale moteur",
+  "dernier_lot": "SOCLE-03H.3 — Six composants consolidés publiés sur branche moteur expérimentale",
+  "prochain_lot": "SOCLE-04A — Examiner les composants interactifs ARCH et préparer le registre de rendu",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -123,7 +123,8 @@
     "socle_03e": "10 assertions Node réussies sur catalogue ZIP et fixtures synthétiques; aucun exercice réel activé, aucun rendu navigateur.",
     "socle_03f": "10 assertions intégration + 3 assertions filtrage réussies; catalogue ZIP; données de simulation; navigateur non testé.",
     "socle_03g": "ARCH main consulté au lot 34E; filtre enregistré mais non testé ni raccordé; manifeste de confiance à définir avec ARCH/SYNC.",
-    "socle_03h2": "15 assertions Node exécutées sur catalogue ZIP et fixtures; contrôle provenance raccordé; manifeste de confiance et empreintes à fournir par processus de déploiement; archive SOCLE-03H2.zip locale."
+    "socle_03h2": "15 assertions Node exécutées sur catalogue ZIP et fixtures; contrôle provenance raccordé; manifeste de confiance et empreintes à fournir par processus de déploiement; archive SOCLE-03H2.zip locale.",
+    "socle_03h3": "15 assertions locales réexécutées avec catalogue ZIP; six fichiers publiés; pas de test navigateur ni de CI distante."
   },
   "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles.",
@@ -278,5 +279,10 @@
       "questions_prevues_par_serie": 12,
       "activation": false
     }
+  },
+  "sauvegarde_socle": {
+    "branche": "ergo/01c-couleurs-accueil",
+    "chemin": "js/experimental/socle/",
+    "commit": "7eab777df8f2060800bbc03ffa485124021fea25"
   }
 }
