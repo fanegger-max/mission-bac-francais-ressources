@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "statut": "experimental",
+  "rules": [
+    "Validation unique par question et tentative",
+    "Avancement explicite après correction",
+    "Distinguer questions entièrement réussies et points",
+    "Conserver tentative initiale séparément des reprises",
+    "Reprise ciblée facultative selon modèle",
+    "Pas de stockage de données élèves dans le dépôt public"
+  ],
+  "limitations": [
+    "Persistance et historique à raccorder au support",
+    "Tests de parité V55 non effectués",
+    "Barèmes à confirmer par modèle"
+  ]
+}
