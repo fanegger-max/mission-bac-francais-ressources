@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-05F — Entrées des parcours spécifiques",
-  "prochain_lot": "NAV-05G — Contrôles de non-régression",
+  "dernier_lot": "NAV-05G — Contrôles statiques du workspace",
+  "prochain_lot": "NAV-06A — Audit des transitions entre activités",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -739,6 +739,19 @@
       },
       "tests": "syntaxe JS et inspection statique catalogue",
       "limites": "harmonisation des entrées uniquement; pages dédiées œuvres et vocabulaire non modifiées; pas de test navigateur; parcours multipart et différenciés conservés"
+    },
+    "validation": {
+      "commit": "1e30628cbb33d30166b551f9403034fcc63ebcb9",
+      "path": "js/experimental/navigation/workspace-checks.mjs",
+      "tests": "13 contrôles statiques réussis (syntaxe et présence des marqueurs), catalogue 83 modules, 5 multipart, 39 différenciés",
+      "statut": "prévalidation statique uniquement",
+      "reste": [
+        "tests DOM/navigateur, clavier et responsive",
+        "préservation réelle des réponses lors du toggle",
+        "navigation et liens œuvres",
+        "sauvegarde des réponses de reformulation",
+        "intégration directe des cours et vidéos"
+      ]
     }
   }
 }
