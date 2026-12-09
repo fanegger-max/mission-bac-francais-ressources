@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-03E — Cartes des sept œuvres",
-  "prochain_lot": "NAV-03F — Contrôles de navigation et cohérence de sélection",
+  "dernier_lot": "NAV-03F — Corrections et contrôles statiques du catalogue",
+  "prochain_lot": "NAV-04A — Audit des parcours courts et longs",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -489,7 +489,7 @@
     }
   },
   "nav_03": {
-    "statut": "integration_partielle",
+    "statut": "integration_experimentale_controles_statiques",
     "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
     "catalogue_blob": "6d1911354926e70b07f79cdc7b1f7c5671bcc04e",
     "modules": 83,
@@ -532,6 +532,15 @@
         "sélection et filtre niveau conservés"
       ],
       "limites": "métadonnées d'affichage ajoutées manuellement; syntaxe contrôlée; navigateur non testé; accès direct aux ressources inchangé"
+    },
+    "controle": {
+      "recherche": "5 cas sur données réelles réussis (fonction isolée)",
+      "corrections": [
+        "apostrophes, ligatures, espaces",
+        "changement de catégorie efface la recherche mais pas la sélection",
+        "sélection groupée lexique limitée aux résultats visibles pendant recherche"
+      ],
+      "limites": "pas de navigateur; tests de sélection, focus et sticky à réaliser"
     }
   }
 }
