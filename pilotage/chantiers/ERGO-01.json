@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-04J — Interface de configuration raccordée en mémoire",
-  "prochain_lot": "NAV-04K — Contrôles intégrés et préparation de la validation NAV-04",
+  "dernier_lot": "NAV-04K — Contrôles combinés expérimentaux",
+  "prochain_lot": "NAV-05A — Audit ergonomique de l’espace de travail élève",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -660,6 +660,19 @@
         ],
         "limites": "état en mémoire perdu au rechargement; pas de serveur ni authentification; simulation une notion; pas de déploiement"
       }
+    },
+    "validation": {
+      "commit": "62fd720e860dcb97ff3f87839ad8e2931284354b",
+      "path": "js/experimental/navigation/navigation-checks.mjs",
+      "tests": "13 assertions combinées sur 83 modules et 349 unités; exécutées par évaluation concaténée des sources, pas chargement ESM réel",
+      "statut": "prototype non homologué",
+      "reste": [
+        "raccordement SOCLE et prérequis au planificateur",
+        "persistance et sécurité administrateur",
+        "tests navigateur et ESM",
+        "durées réelles et granularité",
+        "intégration à l’espace élève"
+      ]
     }
   }
 }
