@@ -1,0 +1,29 @@
+{
+  "version": 5,
+  "fichier": "Catalogue-MBF-V5.html",
+  "sha256": "ed78cf243b04f88d85435944a39da119419e01b293665876789c5b994906def5",
+  "octets": 16661,
+  "recette": {
+    "chromium": "390x844, set_content",
+    "scores": [
+      "2/3",
+      "1/2",
+      "0/2",
+      "0/1",
+      "0/1",
+      "0/1"
+    ],
+    "corrections_erreurs": 6,
+    "reinitialisations": 6,
+    "erreurs_js": 0,
+    "syntaxe_node": "OK"
+  },
+  "statut": "reference_experimentale_locale",
+  "limites": [
+    "HTML non transféré au dépôt",
+    "Parité V55 non établie",
+    "Rendu syntaxique local",
+    "Pas de déploiement"
+  ],
+  "decision": "Clore les itérations visuelles; poursuivre par raccordement pilote et recette de parité avant production."
+}
