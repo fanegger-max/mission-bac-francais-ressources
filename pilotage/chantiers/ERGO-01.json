@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "SOCLE-02B — Raccordement provisoire de six modèles à deux modules existants",
-  "prochain_lot": "SOCLE-03A — Examiner les étapes et emplacements existants, préparer un adaptateur non actif",
+  "dernier_lot": "SOCLE-03B — Maquette HTML locale du conteneur, six modèles répartis sur deux notions",
+  "prochain_lot": "SOCLE-03C — Raccorder le conteneur au prototype planSlots et tester les états de disponibilité",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -88,7 +88,8 @@
     "Catégories actives bleu brume, notions cochées et sélection vert sauge; aucune modification des données ou interactions.",
     "Maquette accueil ERGO-01E acceptée par utilisateur; parcours F validé; cours/vidéo bleu, exercices/test vert, rappel lavande, étapes mixtes bleu avec repère pratique vert; types inconnus neutres.",
     "Mémorisation lavande, en-têtes bilan bleu, progression vert; préserver les états de réussite, trophées et impression.",
-    "SOCLE prolonge ERGO sans modifier les contrats; correspondances provisoires non exécutables."
+    "SOCLE prolonge ERGO sans modifier les contrats; correspondances provisoires non exécutables.",
+    "Préserver les entraînements historiques; ne pas afficher de séries non validées dans le moteur public."
   ],
   "blocages": [
     "Rendu navigateur de la branche non vérifié; codes exacts de la dernière version enseignant non confirmés.",
@@ -113,7 +114,9 @@
     "ergo_01d": "Ajout CSS uniquement vérifié par comparaison textuelle; navigateur non testé.",
     "ergo_01f": "Insertion unique vérifiée; pas de test navigateur ni de non-régression automatisée.",
     "ergo_01g": "Ajout CSS écran uniquement vérifié textuellement; rendu navigateur non testé.",
-    "socle_02b": "Deux identifiants modules vérifiés dans ZIP; six références modèles vérifiées sur main; aucun test d'intégration."
+    "socle_02b": "Deux identifiants modules vérifiés dans ZIP; six références modèles vérifiées sur main; aucun test d'intégration.",
+    "socle_03a": "Six contrôles locaux rapportés au lot précédent; non réexécutés.",
+    "socle_03b": "HTML autonome créé; navigation et rendu navigateur non testés; données de maquette statiques."
   },
   "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles.",
