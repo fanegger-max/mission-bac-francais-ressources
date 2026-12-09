@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-04I — Cycle de vie des réglages",
-  "prochain_lot": "NAV-04J — Raccordement du prototype au cycle de configuration et préparation stockage sécurisé",
+  "dernier_lot": "NAV-04J — Interface de configuration raccordée en mémoire",
+  "prochain_lot": "NAV-04K — Contrôles intégrés et préparation de la validation NAV-04",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -647,6 +647,18 @@
         "commit": "dca58023ea477a72ff67d4067f65376d1d312551",
         "tests": "11 assertions isolées",
         "limites": "fonctions pures uniquement; aucun stockage serveur, authentification, contrôle transactionnel réel ni raccordement interface; historique non borné; paramètres spécifiques par ressource non inclus"
+      },
+      "interfaceIntegration": {
+        "commit": "bd2f05ed8798dccb58ec4a7611dc4e6bf62fa6ff",
+        "tests": "syntaxe du corps JS vérifiée, pas de test DOM",
+        "storagePlan": [
+          "lecture publique limitée aux paramètres publiés",
+          "écriture réservée à administrateur authentifié côté serveur",
+          "contrôle de révision atomique",
+          "historique et audit",
+          "aucune donnée élève dans configuration globale"
+        ],
+        "limites": "état en mémoire perdu au rechargement; pas de serveur ni authentification; simulation une notion; pas de déploiement"
       }
     }
   }
