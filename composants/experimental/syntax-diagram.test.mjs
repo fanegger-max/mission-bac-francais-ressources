@@ -1,0 +1,14 @@
+import assert from "node:assert/strict";
+import {buildDiagram} from "./syntax-diagram.mjs";
+const t=["A","B","C","D","E","F"];
+const c=(id,start,end)=>({id,start,end,label:id});
+assert.deepEqual(buildDiagram(t,[]),[{kind:"text",tokens:t}]);
+const nested=buildDiagram(t,[c("outer",1,6),c("inner",2,4)]);
+assert.equal(nested[1].parts[1].id,"inner");
+assert.deepEqual(nested[1].parts[2].tokens,["E","F"]);
+assert.equal(buildDiagram(t,[c("a",0,2),c("b",3,6)])[1].kind,"text");
+assert.throws(()=>buildDiagram(t,[c("a",0,4),c("b",2,6)]));
+assert.throws(()=>buildDiagram(t,[c("a",0,2),c("a",3,6)]));
+assert.throws(()=>buildDiagram(t,[c("a",0,7)]));
+assert.throws(()=>buildDiagram(t,[c("a",0,2),c("b",0,2)]));
+console.log("8 assertions passed");
