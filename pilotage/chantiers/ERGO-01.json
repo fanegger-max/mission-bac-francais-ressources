@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "NAV-07G — gestion des erreurs et réinitialisation",
+  "prochain_lot": "NAV-07H — recette et corrections",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -944,6 +944,16 @@
       "tests": "syntaxe JS",
       "limits": "pas de recette navigateur; import non transactionnel entre brouillons et progression; navigation, curseur, outils spécialisés et séries non exportés; stockage inaccessible peut bloquer export; limite 2 Mo import existante",
       "next": "NAV-07G — erreurs, cohérence transactionnelle et reset"
+    },
+    "safety": {
+      "commits": [
+        "9f75451f92dbd33468145d97d6a729318187a4c2",
+        "366585b7d7fcc55b071a00810f630e9fb5758857"
+      ],
+      "scope": "reset quatre clés explicites, confirmation, rollback auxiliaire lexique/brouillons",
+      "tests": "syntaxe et deux contrôles isolés rollback/suppression",
+      "limits": "pas de transaction globale avec état principal ni garantie rollback si stockage indisponible; navigation non exportée; remember silencieux; navigateur non testé; outils spécialisés non modifiés",
+      "next": "NAV-07H — recette et corrections"
     }
   },
   "preview_v1": {
