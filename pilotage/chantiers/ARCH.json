@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.8G — prototype HTML expérimental",
-  "prochain_lot": "ARCH-04R.8H — schémas verts, sources, ergonomie et recette navigateur",
+  "dernier_lot": "ARCH-04R.8H — 36 schémas disponibles, audit structurel",
+  "prochain_lot": "ARCH-04R.8I — corriger écarts de restitution, vérifier sources et recette navigateur",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -307,6 +307,15 @@
     },
     {
       "path": "variantes/moteur/gram-004-trois-series-v1.html"
+    },
+    {
+      "path": "variantes/moteur/gram-004-trois-series-v2.html"
+    },
+    {
+      "path": "variantes/moteur/gram-004-verte-v3.json"
+    },
+    {
+      "path": "validation/gram-004-schemas-v1.json"
     }
   ],
   "decisions": [
