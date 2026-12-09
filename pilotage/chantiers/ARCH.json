@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6E — prototype HTML unifié archivé",
-  "prochain_lot": "ARCH-04R.6E bis — recette navigateur et validation",
+  "dernier_lot": "ARCH-04R.6E bis — recette logique V2",
+  "prochain_lot": "ARCH-04R.6F — recette navigateur, validation corpus et intégration",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -175,6 +175,12 @@
     },
     {
       "path": "modeles-pedagogiques/protocole-production-jumelle-grammaire-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-003-trois-series-v2.html"
+    },
+    {
+      "path": "validation/gram-003-recette-v2.json"
     }
   ],
   "decisions": [
