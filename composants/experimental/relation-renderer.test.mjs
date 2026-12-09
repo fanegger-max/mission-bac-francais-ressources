@@ -1,0 +1,16 @@
+import assert from "node:assert/strict";
+import {describeRelations} from "./relation-renderer.mjs";
+const t=["Il","dit","que","le","livre","qui","plaît","est","rare"];
+const c=[{id:"c",start:2,end:9},{id:"r",start:5,end:7}];
+const rs=[{id:"1",clauseId:"c",kind:"completive",target:[1,2]},{id:"2",clauseId:"r",kind:"relative",marker:[5,6],target:[3,5]}];
+const a=describeRelations(t,c,rs);
+assert.equal(a[0].sourceText,"que le livre qui plaît est rare");
+assert.equal(a[0].targetText,"dit");
+assert.equal(a[1].sourceText,"qui");
+assert.equal(a[1].targetText,"le livre");
+assert.equal(a[1].label,"reprend");
+assert.equal(describeRelations(t,c,[{...rs[0],kind:"interrogative"}])[0].label,"complète");
+assert.equal(describeRelations(t,c,[{...rs[0],kind:"circonstancielle",target:[0,2]}])[0].targetText,"Il dit");
+assert.throws(()=>describeRelations(t,c,[{...rs[1],marker:[0,1]}]));
+assert.throws(()=>describeRelations(t,c,[{...rs[0],target:[1,99]}]));
+assert.throws(()=>describeRelations(t,c,[rs[0],rs[0]]));
