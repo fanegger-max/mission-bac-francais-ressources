@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "Préparation d’une version complète testable du moteur, avant reprise NAV-07E",
+  "prochain_lot": "SOCLE-NAV 02 — correspondance des identifiants et formats communs, puis raccordement workspace; reprise NAV-07E maintenue",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -978,6 +978,13 @@
       "mini-tests indépendants",
       "préserver sessions en cours et reprendre NAV-07E"
     ],
-    "index_sha": "bede32faf6c885df93f8b370c9794a99a8544ea4"
+    "index_sha": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+    "lot01": {
+      "commit": "68ad0bf9631fed99a1f0a2aca15e0cf0975e6d38",
+      "path": "js/experimental/socle/training-view.mjs",
+      "tests": "5 contrôles logiques sur données fictives",
+      "limits": "non chargé dans workspace; registre vide en production; libellés techniques; DOM non testé; routes historiques fixes et nouveaux MOD-GRAM incompatibles directement avec ancien format; aucune publication",
+      "arch": "a63b9d337004fb2dd33a51fad9a7311839dbc6ca"
+    }
   }
 }
