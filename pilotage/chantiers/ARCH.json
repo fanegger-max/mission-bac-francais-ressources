@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.7G — sources vertes contrôlées, prototype V2",
-  "prochain_lot": "ARCH-04R.7H — aperçu local et recette navigateur, parité corpus",
+  "dernier_lot": "ARCH-04R.7H — comparaison V55, doublon confirmé, recette navigateur bloquée",
+  "prochain_lot": "ARCH-04R.7H bis — remplacer doublon vert, vérifier sources et transmettre usage à INDEX",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -241,6 +241,9 @@
     },
     {
       "path": "variantes/moteur/gram-002-trois-series-v2.html"
+    },
+    {
+      "path": "validation/gram-002-parite-v55-v1.json"
     }
   ],
   "decisions": [
