@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.7B — série bleue candidate",
-  "prochain_lot": "ARCH-04R.7C — vérifier corpus moteur et citations série verte",
+  "dernier_lot": "ARCH-04R.7C — corpus vert candidat, textes consultés",
+  "prochain_lot": "ARCH-04R.7C bis — remplacer extraits non autonomes et contrôler doublons puis série violette",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -217,6 +217,9 @@
     },
     {
       "path": "variantes/moteur/gram-002-bleue-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-002-verte-candidats-v1.json"
     }
   ],
   "decisions": [
