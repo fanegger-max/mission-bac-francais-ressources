@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "NAV-08 — bilans et recommandations; recette NAV-07 ouverte",
+  "prochain_lot": "NAV-08B — recommandations ciblées; recette NAV-07 reportée par utilisatrice",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -1129,6 +1129,15 @@
       "tests": "syntaxe workspace",
       "limits": "recette locale seulement, une compétence, pas de registre réel ni budget raccordé, pas de test navigateur, pas de sauvegarde après sortie étape",
       "next": "NAV-07E; validation utilisateur recette et raccordement production en attente ARCH"
+    }
+  },
+  "nav_08": {
+    "indicators": {
+      "commit": "f1b1661549da23b8ceca730301ca0becdd551535",
+      "scope": "avancement, couverture, réussite dernière réponse, statut prudent; maîtrise durable inconnue",
+      "tests": "7 conditions isolées",
+      "limits": "non raccordé au tableau de bord; questions éligibles à fournir; historique sans dates, pas de révision espacée mesurable; seuils provisoires",
+      "next": "NAV-08B — recommandations ciblées"
     }
   }
 }
