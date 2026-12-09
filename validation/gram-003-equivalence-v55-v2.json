@@ -1,0 +1,90 @@
+{
+  "statut": "equivalence_partielle",
+  "source_enseignant": "CONV-03B2C-V55-lecteur-eleve(3).html, nativeForms, extraction directe",
+  "sources_moteur": [
+    {
+      "path": "variantes/moteur/gram-003-bleue-v1.json",
+      "sha": "ab7d279579dbb8e41ae4b9ff5124c099e79563c5"
+    },
+    {
+      "path": "variantes/moteur/gram-003-verte-v4.json",
+      "sha": "98ea340851040b2295c49a21ebc16c0351b21863"
+    },
+    {
+      "path": "variantes/moteur/gram-003-violette-v3.json",
+      "sha": "46d760247b5699494802cba6aa4f90151891b1f3"
+    }
+  ],
+  "stats": [
+    {
+      "serie": "bleue",
+      "enseignant": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        0
+      ],
+      "moteur": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        0
+      ],
+      "doubles_enseignant": 2,
+      "doubles_moteur": 2
+    },
+    {
+      "serie": "verte",
+      "enseignant": [
+        6,
+        1,
+        1,
+        2,
+        3,
+        2
+      ],
+      "moteur": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "doubles_enseignant": 3,
+      "doubles_moteur": 1
+    },
+    {
+      "serie": "violette",
+      "enseignant": [
+        3,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "moteur": [
+        4,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "doubles_enseignant": 3,
+      "doubles_moteur": 6
+    }
+  ],
+  "alertes": [
+    "Références enseignant verte Q5 Q6 Q9 Q11 explicitement à vérifier",
+    "Verte Q4 moins dans le moins ne constitue pas une négation",
+    "Violette moteur davantage de doubles formes",
+    "Téléchargement HTML impossible dans environnement local : DNS; recette navigateur non réalisée"
+  ],
+  "decision": "Ne pas déployer; harmoniser difficulté sans écraser corpus enseignant validé; vérifier sources avant validation"
+}
