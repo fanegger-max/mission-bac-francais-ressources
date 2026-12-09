@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-06B — Résolution expérimentale des ressources",
-  "prochain_lot": "NAV-06C — Consultation intégrée des cours WordPress",
+  "dernier_lot": "NAV-06C — Aperçu WordPress isolé expérimental",
+  "prochain_lot": "NAV-06D — Lecteurs vidéo",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -794,6 +794,12 @@
         "learningapps": 1
       },
       "limites": "classification par URL HTTPS et type déclaré, parseur restrictif expérimental, pas de validation HTTP/CSP/CORS, pas de lecteur ni raccordement runtime, pas de détection vidéo imbriquée; candidat ne signifie pas autorisé"
+    },
+    "course_view": {
+      "commit": "fe117926310ee309e3614a6280c4ea087c80d42a",
+      "path": "js/experimental/navigation/course-view.mjs",
+      "tests": "4 assertions isolées sur courseView; syntaxe évaluée",
+      "limites": "iframe page entière avec ancre, pas extraction de section ni suppression menus; sandbox allow-scripts sans same-origin; compatibilité CSP/X-Frame-Options et rendu non vérifiés; aucun raccordement actif; prévoir vue WordPress dédiée et audit sécurité avant publication"
     }
   }
 }
