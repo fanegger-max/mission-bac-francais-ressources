@@ -1,0 +1,27 @@
+{
+  "tests": 2376,
+  "stats": [
+    {
+      "serie": "bleue",
+      "score": 12,
+      "max": 12
+    },
+    {
+      "serie": "verte",
+      "score": 12,
+      "max": 12
+    },
+    {
+      "serie": "violette",
+      "score": 24,
+      "max": 24
+    }
+  ],
+  "statut": "logique_verifiee",
+  "limites": [
+    "Sources vertes à vérifier indépendamment",
+    "Pas de test navigateur",
+    "Pas de comparaison exhaustive V55",
+    "Aucune intégration"
+  ]
+}
