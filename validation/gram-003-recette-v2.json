@@ -1,0 +1,12 @@
+{
+  "prototype": "variantes/moteur/gram-003-trois-series-v2.html",
+  "tests": 75,
+  "statut": "recette_logique_partielle",
+  "syntax": true,
+  "points": "La propriété criteria.points existe et est numérique; aucune correction nécessaire",
+  "limites": [
+    "Pas de navigateur réel",
+    "Pas de fichier local",
+    "Références littéraires et parité corpus à consolider"
+  ]
+}
