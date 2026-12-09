@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.5.7D — préparation schémas, 11 tests",
-  "prochain_lot": "ARCH-04R.5.7E — corrections et bilans",
+  "dernier_lot": "ARCH-04R.5.7E — corrections et bilans, 15 tests",
+  "prochain_lot": "ARCH-04R.5.8 — catalogue visuel interactif",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -115,6 +115,12 @@
     },
     {
       "path": "composants/experimental/validation-arch-04r57d.json"
+    },
+    {
+      "path": "composants/experimental/exercise-report.mjs"
+    },
+    {
+      "path": "composants/experimental/validation-arch-04r57e.json"
     }
   ],
   "decisions": [
