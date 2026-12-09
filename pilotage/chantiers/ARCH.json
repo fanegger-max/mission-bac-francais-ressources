@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.34F bis — correctifs logiques",
-  "prochain_lot": "Validation navigateur et pédagogique",
+  "dernier_lot": "ARCH-04R.4C.34G.1 — audit statique ergonomie",
+  "prochain_lot": "Contrôle navigateur sur fichier exact puis validation pédagogique",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -55,6 +55,9 @@
     },
     {
       "path": "composants/experimental/gram04-series-core-v2.mjs"
+    },
+    {
+      "path": "variantes/moteur/gram-04-trois-series-v3.html"
     }
   ],
   "decisions": [
