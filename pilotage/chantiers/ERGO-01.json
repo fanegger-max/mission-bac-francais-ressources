@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-02B — Accueil expérimental modifié, reprise et accès prioritaires",
-  "prochain_lot": "NAV-02C — Vérification navigateur et affinage accueil avant NAV-03",
+  "dernier_lot": "NAV-02C — Contrôles statiques et reprise sans reconstruction",
+  "prochain_lot": "NAV-03A — Audit sélection, filtres et recherche",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -480,6 +480,12 @@
       "oral après application",
       "actions prioritaires avant statistiques",
       "reprise via renderPlan et position locale"
-    ]
+    ],
+    "controle": {
+      "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+      "syntaxe_js": "2 scripts analysés sans erreur",
+      "reprise": "openView(plan) conserve le DOM existant, renderPlan si absent",
+      "limites": "aucun test navigateur; reprise après rechargement et brouillons non vérifiés"
+    }
   }
 }
