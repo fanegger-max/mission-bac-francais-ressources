@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6I — arbitrage candidat V5, recette logique",
-  "prochain_lot": "ARCH-04R.7 — préparer modèle suivant en parallèle; recette navigateur MOD-GRAM-003 reste ouverte",
+  "dernier_lot": "ARCH-04R.7A — plan MOD-GRAM-002",
+  "prochain_lot": "ARCH-04R.7B — inventaire moteur et production bleue manquante",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -211,6 +211,9 @@
     },
     {
       "path": "validation/gram-003-arbitrage-v1.json"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/gram-002-plan-jumeau-v1.json"
     }
   ],
   "decisions": [
