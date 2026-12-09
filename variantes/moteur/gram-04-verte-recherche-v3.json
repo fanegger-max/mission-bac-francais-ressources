@@ -1,0 +1,106 @@
+{
+  "statut": "selection_candidate",
+  "precedents": [
+    "variantes/moteur/gram-04-verte-recherche-v1.json",
+    "variantes/moteur/gram-04-verte-recherche-v2.json"
+  ],
+  "candidates": [
+    {
+      "texte": "Il arrêta la carriole d’un mouvement vif dans lequel il y avait encore je ne sais quoi de fébrile et de convulsif qui ressemblait à de l’espérance.",
+      "auteur": "Hugo",
+      "oeuvre": "Les Misérables",
+      "url": "https://fr.wikisource.org/wiki/Page:Hugo_-_Les_Misérables_Tome_I_(1890).djvu/462",
+      "nature": "exclu",
+      "subordonnee": null,
+      "subordonnant": null,
+      "cible": null,
+      "justification": "Deux relatives : réserver à la série violette.",
+      "statut": "exclu",
+      "doublons": []
+    },
+    {
+      "texte": "Je sens au fond des cieux quelqu’un qui voit mon âme",
+      "auteur": "Hugo",
+      "oeuvre": "Les Quatre Vents de l’esprit, Le Livre satirique, XXXVII",
+      "url": "https://fr.wikisource.org/wiki/Les_Quatre_Vents_de_l’esprit/Le_Livre_satirique/«_Je_suis_haï._Pourquoi_?_Parce_que_je_défends_»",
+      "nature": "relative",
+      "subordonnee": "qui voit mon âme",
+      "subordonnant": "qui",
+      "cible": "quelqu’un",
+      "justification": "Antécédent pronominal : convention à valider; vers extrait avant point-virgule.",
+      "statut": "candidat_a_valider",
+      "doublons": []
+    },
+    {
+      "texte": "Il répondit machinalement quelque chose qu’il n’a jamais pu se rappeler plus tard.",
+      "auteur": "Hugo",
+      "oeuvre": "Les Misérables, I, VIII, 2",
+      "url": "https://fr.wikisource.org/wiki/Les_Misérables_(1908)/Tome_1/Livre_8/02",
+      "nature": "relative",
+      "subordonnee": "qu’il n’a jamais pu se rappeler plus tard",
+      "subordonnant": "qu’",
+      "cible": "quelque chose",
+      "justification": "Pronom relatif COD de se rappeler; antécédent indéfini.",
+      "statut": "candidat_a_valider",
+      "doublons": []
+    },
+    {
+      "texte": "Je savais que vous étiez là.",
+      "auteur": "Hugo",
+      "oeuvre": "Les Misérables, I, VIII, 2",
+      "url": "https://fr.wikisource.org/wiki/Les_Misérables_(1908)/Tome_1/Livre_8/02",
+      "nature": "conjonctive complétive",
+      "subordonnee": "que vous étiez là",
+      "subordonnant": "que",
+      "cible": "savais",
+      "justification": "COD de savais.",
+      "statut": "candidat_a_valider",
+      "doublons": []
+    },
+    {
+      "texte": "Je ne sais pas ce qu’ils ont depuis quelque temps.",
+      "auteur": "Hugo",
+      "oeuvre": "Les Misérables, tome IV, édition 1890, p. 55 environ (page numérisée 63)",
+      "url": "https://fr.wikisource.org/wiki/Page:Hugo_-_Les_Misérables_Tome_IV_(1890).djvu/63",
+      "nature": "interrogative indirecte",
+      "subordonnee": "ce qu’ils ont depuis quelque temps",
+      "subordonnant": "ce qu’",
+      "cible": "sais",
+      "justification": "Interrogation partielle; convention ce que à confirmer.",
+      "statut": "candidat_a_valider",
+      "doublons": []
+    },
+    {
+      "texte": "Si nous en avions deux, ils se mordraient sans doute.",
+      "auteur": "Voltaire",
+      "oeuvre": "Œuvres complètes, tome 10",
+      "url": "https://fr.wikisource.org/wiki/Œuvres_complètes_de_Voltaire/Tome_10/Texte_entier",
+      "nature": "circonstancielle",
+      "subordonnee": "Si nous en avions deux",
+      "subordonnant": "Si",
+      "cible": "ils se mordraient sans doute",
+      "justification": "Condition; référence du poème à préciser.",
+      "statut": "candidat_a_valider",
+      "doublons": []
+    },
+    {
+      "texte": "Si elle s’était aperçue de la substitution, qu’aurait-elle pensé ?",
+      "auteur": "Maupassant",
+      "oeuvre": "La Parure, Contes du jour et de la nuit, 1885",
+      "url": "https://fr.wikisource.org/wiki/Contes_du_jour_et_de_la_nuit/La_Parure",
+      "nature": "circonstancielle",
+      "subordonnee": "Si elle s’était aperçue de la substitution",
+      "subordonnant": "Si",
+      "cible": "qu’aurait-elle pensé",
+      "justification": "Condition; principale interrogative directe.",
+      "statut": "candidat_a_valider",
+      "doublons": []
+    }
+  ],
+  "limites": [
+    "Conventions antécédent pronominal et ce que à confirmer",
+    "Référence précise du poème de Voltaire à compléter",
+    "Les six candidats précédents restent à recontrôler",
+    "Aucune réservation"
+  ]
+}
