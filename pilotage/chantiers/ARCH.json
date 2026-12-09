@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.8F — justification contextualisée et tests logiques",
-  "prochain_lot": "ARCH-04R.8G — assemblage HTML et schémas",
+  "dernier_lot": "ARCH-04R.8G — prototype HTML expérimental",
+  "prochain_lot": "ARCH-04R.8H — schémas verts, sources, ergonomie et recette navigateur",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -304,6 +304,9 @@
     },
     {
       "path": "validation/gram-004-justification-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-004-trois-series-v1.html"
     }
   ],
   "decisions": [
