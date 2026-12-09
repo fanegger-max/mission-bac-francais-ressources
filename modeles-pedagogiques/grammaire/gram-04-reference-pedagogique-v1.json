@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "statut": "reference_partielle_non_executable",
+  "modele_id": "phrase-complexe-04",
+  "sources": [
+    "Echanges pédagogiques du 9 décembre 2026",
+    "V55 : référence des composants antérieurs, pas du GRAM-04 complet"
+  ],
+  "series": {
+    "bleue": {
+      "nombre": 12,
+      "corpus": "construit",
+      "delimitation": "fournie",
+      "validation_pedagogique": "rapportee"
+    },
+    "verte": {
+      "nombre": 12,
+      "corpus": "citations authentiques",
+      "delimitation": "fournie",
+      "validation_pedagogique": "rapportee"
+    },
+    "violette": {
+      "nombre": 12,
+      "delimitation": "autonome",
+      "complexite": "multiple et enchâssée"
+    }
+  },
+  "conventions": {
+    "crochets": "rouges",
+    "selection": "jaune",
+    "element_repere": "vert",
+    "correction": "contextualisée avec schéma"
+  },
+  "interdictions": [
+    "Remplacer par un QCM seul",
+    "Confondre avec exercice 3"
+  ],
+  "a_recuperer": [
+    "Consignes exactes",
+    "Ordre des opérations",
+    "Signification précise de la sélection jaune et de l’élément vert",
+    "Barème par série",
+    "Source HTML ou maquette complète validée"
+  ],
+  "publication": false
+}
