@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "SOCLE-03D — Prototype local de contrôle de disponibilité, refus par défaut",
-  "prochain_lot": "SOCLE-03E — Relier disponibilité et conteneur; définir la provenance des validations avec ARCH",
+  "dernier_lot": "SOCLE-03E — Assemblage local planSlots + availability + regroupement pour conteneur",
+  "prochain_lot": "SOCLE-03F — Rendu du conteneur depuis les groupes calculés et provenance des validations",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -119,7 +119,8 @@
     "socle_03a": "Six contrôles locaux rapportés au lot précédent; non réexécutés.",
     "socle_03b": "HTML autonome créé; navigation et rendu navigateur non testés; données de maquette statiques.",
     "socle_03c": "6 assertions Node réussies sur catalogue ZIP; aperçu HTML généré depuis les groupes calculés, sans chargement live ni test navigateur.",
-    "socle_03d": "10/10 tests Node sur fixtures synthétiques; GRAM-04 central consulté, non déployable; aucune intégration navigateur."
+    "socle_03d": "10/10 tests Node sur fixtures synthétiques; GRAM-04 central consulté, non déployable; aucune intégration navigateur.",
+    "socle_03e": "10 assertions Node réussies sur catalogue ZIP et fixtures synthétiques; aucun exercice réel activé, aucun rendu navigateur."
   },
   "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles.",
