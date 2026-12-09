@@ -1,0 +1,72 @@
+{
+  "statut": "recherche_partielle",
+  "precedent": "variantes/moteur/gram-04-verte-recherche-v1.json",
+  "candidates": [
+    {
+      "texte": "Je crains, malgré moi-même, un malheur que j’ignore.",
+      "auteur": "Jean Racine",
+      "oeuvre": "Iphigénie",
+      "localisation": "II, III",
+      "edition": "Didot, 1854",
+      "url": "https://fr.wikisource.org/wiki/Iphig%C3%A9nie_en_Aulide_%28Racine%29%2C_Didot%2C_1854/Acte_II",
+      "nature": "relative",
+      "subordonnee": "que j’ignore",
+      "subordonnant": "que",
+      "cible": "un malheur",
+      "verification": "texte retrouve dans transcription Wikisource",
+      "statut": "candidat_a_valider",
+      "doublons": []
+    },
+    {
+      "texte": "Je crains qu’un prompt effet n’ait suivi la menace.",
+      "auteur": "Jean Racine",
+      "oeuvre": "Phèdre",
+      "localisation": "IV, IV",
+      "edition": "Didot, 1854",
+      "url": "https://fr.wikisource.org/wiki/Ph%C3%A8dre_%28Racine%29%2C_Didot%2C_1854/Acte_IV",
+      "nature": "conjonctive complétive",
+      "subordonnee": "qu’un prompt effet n’ait suivi la menace",
+      "subordonnant": "qu’",
+      "cible": "crains",
+      "verification": "texte retrouve dans transcription Wikisource",
+      "statut": "candidat_a_valider",
+      "doublons": []
+    },
+    {
+      "texte": "Justes dieux ! vous savez pour qui je vous implore !",
+      "auteur": "Jean Racine",
+      "oeuvre": "Iphigénie",
+      "localisation": "II, III",
+      "edition": "Didot, 1854",
+      "url": "https://fr.wikisource.org/wiki/Iphig%C3%A9nie_en_Aulide_%28Racine%29%2C_Didot%2C_1854/Acte_II",
+      "nature": "interrogative indirecte",
+      "subordonnee": "pour qui je vous implore",
+      "subordonnant": "pour qui",
+      "cible": "savez",
+      "verification": "texte retrouve dans transcription Wikisource",
+      "statut": "candidat_a_valider",
+      "doublons": []
+    },
+    {
+      "texte": "Quand vous me haïriez, je ne m’en plaindrais pas, Seigneur :",
+      "auteur": "Jean Racine",
+      "oeuvre": "Phèdre",
+      "localisation": "II, V",
+      "edition": "Didot, 1854",
+      "url": "https://fr.wikisource.org/wiki/Page%3ARacine_-_%C5%92uvres%2C_Didot%2C_1854.djvu/261",
+      "nature": "circonstancielle concessive",
+      "subordonnee": "Quand vous me haïriez",
+      "subordonnant": "Quand",
+      "cible": "je ne m’en plaindrais pas",
+      "verification": "texte retrouve dans transcription Wikisource",
+      "statut": "candidat_a_valider",
+      "doublons": []
+    }
+  ],
+  "limites": [
+    "Diversification des auteurs et siècles encore nécessaire",
+    "Dernier extrait coupé au deux-points original; ponctuation de présentation à valider",
+    "Pour qui : convention de sélection à confirmer",
+    "Pas de réservation du corpus"
+  ]
+}
