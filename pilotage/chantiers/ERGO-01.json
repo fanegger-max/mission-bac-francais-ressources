@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "ERGO-01C — Maquette des trois bandeaux validée par l'utilisateur; modification HTML/CSS isolée sur branche du moteur.",
-  "prochain_lot": "ERGO-01D — Vérifier le rendu navigateur du prototype et harmoniser les contrôles de sélection après validation.",
+  "dernier_lot": "ERGO-01D — Maquette sélection validée; CSS ciblé ajouté à index.html.",
+  "prochain_lot": "ERGO-01E — Aperçu navigateur cumulatif, puis harmonisation du parcours.",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -50,6 +50,13 @@
       "ref": "ergo/01c-couleurs-accueil",
       "blob": "dab63c1076df763bf2b4850cde436c13a1f2fe7e",
       "pr": 2
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "path": "index.html",
+      "ref": "ergo/01c-couleurs-accueil",
+      "blob": "2172fdb6bb60facf62f8f4ed35fe6066bf2d7c1e",
+      "pr": 2
     }
   ],
   "decisions": [
@@ -59,11 +66,13 @@
     "Réserver la création de classes, la prescription des activités, les échéances, le suivi et les corrections enseignantes à l'espace enseignant.",
     "Préparer les changements sur prototype HTML indépendant, avec validation visuelle progressive avant toute intégration.",
     "Ne modifier ni index partagé, ni identifiants, ni contrats pédagogiques, ni ressources, ni fiches des autres chantiers; aucun Codex mobilisé pour ce cadrage.",
-    "Maquette ERGO-01C validée : accueil bleu brume, raccourci vocabulaire vert sauge, fiche oral terracotta; conserver textes, mascotte et liens."
+    "Maquette ERGO-01C validée : accueil bleu brume, raccourci vocabulaire vert sauge, fiche oral terracotta; conserver textes, mascotte et liens.",
+    "Catégories actives bleu brume, notions cochées et sélection vert sauge; aucune modification des données ou interactions."
   ],
   "blocages": [
     "Rendu navigateur de la branche non vérifié; codes exacts de la dernière version enseignant non confirmés.",
-    "Audit comparatif complet ERGO-01B encore ouvert."
+    "Audit comparatif complet ERGO-01B encore ouvert.",
+    "Aperçu fonctionnel de la branche non disponible; utilisateur consulte encore main."
   ],
   "dependances": [
     "ARCH : architecture pédagogique et composants communs; consulter ses mises à jour sans modifier ARCH.json.",
@@ -79,7 +88,8 @@
     "tests_navigateur": "non effectués",
     "tests_regression": "non effectués",
     "publication_outils": "aucune",
-    "scripts_et_href_identiques": true
+    "scripts_et_href_identiques": true,
+    "ergo_01d": "Ajout CSS uniquement vérifié par comparaison textuelle; navigateur non testé."
   },
   "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
