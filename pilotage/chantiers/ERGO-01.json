@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "SOCLE-NAV 03 puis reprise NAV-07E après raccordement et validation",
+  "prochain_lot": "SOCLE-NAV 04 puis reprise NAV-07E après validation",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -992,6 +992,16 @@
       "tests": "5 contrôles isolés; deux modules et étapes exercices vérifiés dans catalogue réel",
       "limits": "six fiches descriptives avec nombre de questions, non tableaux exécutables; alias locaux non branchés à integration; aucun modèle publié; extension future par métadonnées centrales validées",
       "next": "SOCLE-NAV 03 — raccordement interface avec absence de séries autorisées gérée"
+    },
+    "lot03": {
+      "commits": [
+        "b2b227ad1c121259ae6888c2b4ebc98de89f46ab",
+        "c9ccbf718be5c6cf79c9bf31dace83ce825e7d40"
+      ],
+      "scope": "montage optionnel dans étape exercices via options.trainingSource, import dynamique, suppression du conteneur vide ou en erreur",
+      "tests": "syntaxe workspace",
+      "limits": "application ne fournit pas encore trainingSource; aucune série réelle affichée; multipart sans étape exercices non couvert; DOM non testé; labels techniques et persistance à traiter",
+      "next": "SOCLE-NAV 04 — raccordement modèle pilote et source validée"
     }
   }
 }
