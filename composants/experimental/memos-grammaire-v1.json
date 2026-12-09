@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "statut": "provisoire",
+  "memos": [
+    {
+      "id": "grammaire-reperer-verbes",
+      "text": "Repère les verbes conjugués en faisant varier leur temps. Attention aux temps composés : auxiliaire et participe passé forment ensemble une forme verbale."
+    },
+    {
+      "id": "grammaire-delimiter-subordonnee",
+      "text": "Repère le mot introducteur lorsqu’il est présent, puis le verbe et les éléments qui en dépendent. Vérifie les enchâssements."
+    },
+    {
+      "id": "grammaire-relative-ou-completive",
+      "text": "Cherche si que reprend un antécédent et exerce une fonction dans la subordonnée. Dans une complétive conjonctive introduite par que, que est une conjonction sans fonction dans la subordonnée."
+    },
+    {
+      "id": "grammaire-si-interrogatif-conditionnel",
+      "text": "Essaie de retrouver une question directe à laquelle on répond par oui ou non. Si la proposition exprime plutôt une condition, elle est circonstancielle."
+    }
+  ],
+  "glossaire": "Identifiants à vérifier dans le glossaire central avant raccordement"
+}
