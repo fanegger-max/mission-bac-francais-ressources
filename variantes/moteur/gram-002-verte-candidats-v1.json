@@ -1,0 +1,156 @@
+{
+  "modele": "MOD-GRAM-002",
+  "serie": "verte",
+  "statut": "candidats_a_valider",
+  "questions": [
+    {
+      "id": "gram002-m-v-1",
+      "phrase": "Je ne puis demeurer loin de toi plus longtemps.",
+      "type": "d",
+      "memo": "La négation ne change pas le type déclaratif.",
+      "ref": "Hugo, Les Contemplations, IV, XIV",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain,_dès_l’aube",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-2",
+      "phrase": "Pour qui sont ces serpents qui sifflent sur vos têtes ?",
+      "type": "q",
+      "memo": "Pour qui introduit une interrogation directe.",
+      "ref": "Racine, Andromaque, V, scène finale",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_t2,_éd._Mesnard,_1865.djvu/136",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-3",
+      "phrase": "Montre-toi digne fils d’un père tel que moi.",
+      "type": "i",
+      "memo": "Montre-toi est à l’impératif.",
+      "ref": "Corneille, Le Cid, I, 5",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/Édition_Ginn/Acte_I",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-4",
+      "phrase": "Je marcherai les yeux fixés sur mes pensées",
+      "type": "d",
+      "memo": "Le futur de l’indicatif présente une action à venir. Extrait de phrase.",
+      "ref": "Hugo, Les Contemplations, IV, XIV",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain,_dès_l’aube",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-5",
+      "phrase": "Que diable alloit-il faire dans cette galère ?",
+      "type": "q",
+      "memo": "Inversion du sujet et interrogation directe. Orthographe ancienne conservée.",
+      "ref": "Molière, Les Fourberies de Scapin, II, 11",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Les_Fourberies_de_Scapin/Édition_Louandre,_1910/Acte_II",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-6",
+      "phrase": "Va, va vite requérir mon fils.",
+      "type": "i",
+      "memo": "Va est à l’impératif.",
+      "ref": "Molière, Les Fourberies de Scapin, II, 11",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Les_Fourberies_de_Scapin/Édition_Louandre,_1910/Acte_II",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-7",
+      "phrase": "Je reconnais mon sang à ce noble courroux",
+      "type": "d",
+      "memo": "Le verbe à l’indicatif présente un constat. Extrait de phrase.",
+      "ref": "Corneille, Le Cid, I, 5",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/Édition_Ginn/Acte_I",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-8",
+      "phrase": "Rodrigue, as-tu du cœur ?",
+      "type": "q",
+      "memo": "Inversion du sujet tu.",
+      "ref": "Corneille, Le Cid, I, 5",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/Édition_Ginn/Acte_I",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-9",
+      "phrase": "Ménageons les moments que ce transport nous laisse.",
+      "type": "i",
+      "memo": "Ménageons est à l’impératif.",
+      "ref": "Racine, Andromaque, V, scène finale",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_t2,_éd._Mesnard,_1865.djvu/136",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-10",
+      "phrase": "Dieux ! quels affreux regards elle jette sur moi !",
+      "type": "d",
+      "memo": "La proposition est déclarative de forme exclamative.",
+      "ref": "Racine, Andromaque, V, scène finale",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_t2,_éd._Mesnard,_1865.djvu/136",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-11",
+      "phrase": "Où est donc cet argent ?",
+      "type": "q",
+      "memo": "Où introduit une interrogation directe.",
+      "ref": "Molière, Les Fourberies de Scapin, II, 11",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Les_Fourberies_de_Scapin/Édition_Louandre,_1910/Acte_II",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-12",
+      "phrase": "Sauvons-le.",
+      "type": "i",
+      "memo": "Sauvons est à l’impératif.",
+      "ref": "Racine, Andromaque, V, scène finale",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_t2,_éd._Mesnard,_1865.djvu/136",
+        "verification": "texte_consulte"
+      },
+      "corpus_id": null
+    }
+  ],
+  "audit": {
+    "index_sha": "4d86782e367ae162e331c303be3542f0263e1529",
+    "hits": [],
+    "limites": "Deux extraits non autonomes à remplacer ou compléter; diversité limitée à quatre auteurs; comparaison corpus complet moteur et enseignant restante."
+  }
+}
