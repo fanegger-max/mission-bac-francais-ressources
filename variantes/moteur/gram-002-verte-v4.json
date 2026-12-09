@@ -1,0 +1,167 @@
+{
+  "modele": "MOD-GRAM-002",
+  "serie": "verte",
+  "statut": "candidat_a_verifier",
+  "questions": [
+    {
+      "id": "gram002-m-v-1",
+      "phrase": "Je ne puis demeurer loin de toi plus longtemps.",
+      "type": "d",
+      "memo": "La négation ne change pas le type déclaratif.",
+      "ref": "Hugo, Les Contemplations, IV, XIV",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain,_dès_l’aube",
+        "verification": "texte_retrouve",
+        "note": "Ponctuation et mots retrouvés."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-2",
+      "phrase": "Pour qui sont ces serpents qui sifflent sur vos têtes ?",
+      "type": "q",
+      "memo": "Pour qui introduit une interrogation directe.",
+      "ref": "Racine, Andromaque, V, 5, éd. Mesnard, 1865",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_t2,_éd._Mesnard,_1865.djvu/136",
+        "verification": "texte_retrouve",
+        "note": "Ponctuation et mots retrouvés."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-3",
+      "phrase": "Montre-toi digne fils d’un père tel que moi.",
+      "type": "i",
+      "memo": "Montre-toi est à l’impératif.",
+      "ref": "Corneille, Le Cid, I, 5",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/Édition_Ginn/Acte_I",
+        "verification": "texte_retrouve",
+        "note": "Vers extrait après un point-virgule; majuscule conservée."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-4",
+      "phrase": "La raison du plus fort est toujours la meilleure.",
+      "type": "d",
+      "memo": "Le verbe est à l’indicatif : la phrase énonce une affirmation.",
+      "ref": "La Fontaine, Fables, I, 10, Le Loup et l’Agneau",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Loup_et_l’Agneau",
+        "verification": "texte_retrouve",
+        "note": "Deux-points original remplacé par un point pour isoler la proposition."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-5",
+      "phrase": "Que diable alloit-il faire dans cette galère ?",
+      "type": "q",
+      "memo": "Inversion du sujet et interrogation directe. Orthographe ancienne conservée.",
+      "ref": "Molière, Les Fourberies de Scapin, II, 11",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Molière_-_Édition_Louandre,_1910,_tome_3.djvu/465",
+        "verification": "texte_retrouve",
+        "note": "Ponctuation et mots retrouvés."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-6",
+      "phrase": "Va, va vite requérir mon fils.",
+      "type": "i",
+      "memo": "Va est à l’impératif.",
+      "ref": "Molière, Les Fourberies de Scapin, II, 11",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Molière_-_Édition_Louandre,_1910,_tome_3.djvu/465",
+        "verification": "texte_retrouve",
+        "note": "Ponctuation et mots retrouvés."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-7",
+      "phrase": "Tout est dit, et l’on vient trop tard depuis plus de sept mille ans qu’il y a des hommes et qui pensent.",
+      "type": "d",
+      "memo": "La phrase énonce un constat : les verbes est et vient sont à l’indicatif.",
+      "ref": "La Bruyère, Les Caractères, Des ouvrages de l’esprit, remarque 1",
+      "source": {
+        "verification": "a_verifier",
+        "note": "Citation candidate, texte original à contrôler."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-8",
+      "phrase": "Rodrigue, as-tu du cœur ?",
+      "type": "q",
+      "memo": "Inversion du sujet tu.",
+      "ref": "Corneille, Le Cid, I, 5",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/Édition_Ginn/Acte_I",
+        "verification": "texte_retrouve",
+        "note": "Ponctuation et mots retrouvés."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-9",
+      "phrase": "Ménageons les moments que ce transport nous laisse.",
+      "type": "i",
+      "memo": "Ménageons est à l’impératif.",
+      "ref": "Racine, Andromaque, V, 5, éd. Mesnard, 1865",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_t2,_éd._Mesnard,_1865.djvu/136",
+        "verification": "texte_retrouve",
+        "note": "Ponctuation et mots retrouvés."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-10",
+      "phrase": "Dieux ! quels affreux regards elle jette sur moi !",
+      "type": "d",
+      "memo": "La proposition est déclarative de forme exclamative.",
+      "ref": "Racine, Andromaque, V, 5, éd. Mesnard, 1865",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_t2,_éd._Mesnard,_1865.djvu/136",
+        "verification": "texte_retrouve",
+        "note": "Interjection initiale distincte de la proposition exclamative."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-11",
+      "phrase": "Où est donc cet argent ?",
+      "type": "q",
+      "memo": "Où introduit une interrogation directe.",
+      "ref": "Molière, Les Fourberies de Scapin, II, 11",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Molière_-_Édition_Louandre,_1910,_tome_3.djvu/465",
+        "verification": "texte_retrouve",
+        "note": "Ponctuation et mots retrouvés."
+      },
+      "corpus_id": null
+    },
+    {
+      "id": "gram002-m-v-12",
+      "phrase": "Sauvons-le.",
+      "type": "i",
+      "memo": "Sauvons est à l’impératif.",
+      "ref": "Racine, Andromaque, V, 5, éd. Mesnard, 1865",
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_t2,_éd._Mesnard,_1865.djvu/136",
+        "verification": "texte_retrouve",
+        "note": "Ponctuation et mots retrouvés."
+      },
+      "corpus_id": null
+    }
+  ],
+  "audit": {
+    "index_sha": "4d86782e367ae162e331c303be3542f0263e1529",
+    "hits": [],
+    "limites": "Contrôle exact de la nouvelle phrase uniquement; corpus enseignant intégral non contrôlé."
+  }
+}
