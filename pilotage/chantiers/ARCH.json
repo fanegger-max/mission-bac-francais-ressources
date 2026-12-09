@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.5.8A — catalogue HTML local et index",
-  "prochain_lot": "ARCH-04R.5.8B — validation visuelle et raccordement",
+  "dernier_lot": "ARCH-04R.5.8B — catalogue V2, recette partielle Chromium",
+  "prochain_lot": "ARCH-04R.5.8C — raccordement schémas et bilans, parité",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -124,6 +124,9 @@
     },
     {
       "path": "modeles-pedagogiques/catalogue-visuel-v1.json"
+    },
+    {
+      "path": "modeles-pedagogiques/catalogue-visuel-v2.json"
     }
   ],
   "decisions": [
