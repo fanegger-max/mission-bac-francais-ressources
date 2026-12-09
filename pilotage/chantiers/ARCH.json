@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.7M — comparaison exacte 36 x 36, recette partielle",
-  "prochain_lot": "ARCH-04R.8 — modèle propositions; GRAM-002 en attente recette navigateur et validation corpus",
+  "dernier_lot": "ARCH-04R.8A — plan MOD-GRAM-004",
+  "prochain_lot": "ARCH-04R.8B — audit corpus existants et production bleue manquante",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -277,6 +277,9 @@
     },
     {
       "path": "validation/gram-002-recette-v6-v1.json"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/gram-004-plan-jumeau-v1.json"
     }
   ],
   "decisions": [
