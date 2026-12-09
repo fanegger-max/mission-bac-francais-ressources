@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6G — comparaison directe V55, équivalence partielle",
-  "prochain_lot": "ARCH-04R.6H — rééquilibrer corpus et recette finale",
+  "dernier_lot": "ARCH-04R.6H bis — sauvegarde violet V4, prototype V5, contrôle équivalence intégré au protocole",
+  "prochain_lot": "ARCH-04R.6H ter — rééquilibrage vert sur citations attestées, puis recette navigateur",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -199,6 +199,12 @@
     },
     {
       "path": "validation/gram-003-equivalence-v55-v2.json"
+    },
+    {
+      "path": "variantes/moteur/gram-003-violette-v4.json"
+    },
+    {
+      "path": "variantes/moteur/gram-003-trois-series-v5.html"
     }
   ],
   "decisions": [
