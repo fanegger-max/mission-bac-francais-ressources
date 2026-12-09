@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.5.3 — MOD-GRAM-003 extrait",
-  "prochain_lot": "ARCH-04R.5.4 — identification des propositions",
+  "dernier_lot": "ARCH-04R.5.4 — MOD-GRAM-004 extrait",
+  "prochain_lot": "ARCH-04R.5.5 — liaisons entre les propositions",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -85,6 +85,9 @@
     },
     {
       "path": "modeles-pedagogiques/grammaire/MOD-GRAM-003.json"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/MOD-GRAM-004.json"
     }
   ],
   "decisions": [
