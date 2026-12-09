@@ -54,6 +54,50 @@
           ]
         ],
         "limites": "attributions importées non vérifiées indépendamment"
+      },
+      "banque_bac": {
+        "questions": 60,
+        "repartition": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "extraits_partiels_candidats": [
+          [
+            "corpus-wp-rel-2-06",
+            "corpus-wp-bac-08"
+          ],
+          [
+            "corpus-wp-rel-7-04",
+            "corpus-wp-bac-31"
+          ],
+          [
+            "corpus-wp-rel-3-07",
+            "corpus-wp-bac-48"
+          ],
+          [
+            "corpus-wp-rel-1-04",
+            "corpus-wp-bac-51"
+          ],
+          [
+            "corpus-wp-rel-3-02",
+            "corpus-wp-bac-52"
+          ],
+          [
+            "corpus-wp-rel-2-05",
+            "corpus-wp-bac-55"
+          ],
+          [
+            "corpus-wp-rel-5-05",
+            "corpus-wp-bac-55"
+          ],
+          [
+            "corpus-wp-rel-8-02",
+            "corpus-wp-bac-56"
+          ]
+        ],
+        "limites": "attributions importées non vérifiées indépendamment; compétences catégorisées par type de sujet"
       }
     },
     "moteur": "non_importe",
@@ -4008,6 +4052,90 @@
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
           "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 46,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Cinquième Soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 46,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Cinquième Soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 46,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Cinquième Soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 46,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Cinquième Soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 46,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Cinquième Soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 46,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Cinquième Soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -4410,6 +4538,90 @@
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
           "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 36,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « parce qu’il est tiré par des cordes ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, premier soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 36,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « parce qu’il est tiré par des cordes ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, premier soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 36,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « parce qu’il est tiré par des cordes ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, premier soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 36,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « parce qu’il est tiré par des cordes ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, premier soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 36,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « parce qu’il est tiré par des cordes ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, premier soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 36,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « parce qu’il est tiré par des cordes ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, premier soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -4495,6 +4707,90 @@
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
           "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 39,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « s’ils devinaient tout cela ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir, l. 20–21",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 39,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « s’ils devinaient tout cela ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir, l. 20–21",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 39,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « s’ils devinaient tout cela ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir, l. 20–21",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 39,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « s’ils devinaient tout cela ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir, l. 20–21",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 39,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « s’ils devinaient tout cela ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir, l. 20–21",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 39,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « s’ils devinaient tout cela ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir, l. 20–21",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -5996,6 +6292,3422 @@
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
           "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-01",
+      "texte": "Tiens ! dit-il, l’escalier est chauffé ?",
+      "cle_normalisee": "tiens dit il l escalier est chauffé",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 1, l. 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 1,
+          "consigne": "Analysez l’interrogation « l’escalier est chauffé ? ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-02",
+      "texte": "Et là ? demanda Octave, en désignant la porte du grand appartement.",
+      "cle_normalisee": "et là demanda octave en désignant la porte du grand appartement",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 1, l. 28",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 2,
+          "consigne": "Analysez la construction de « Et là ? ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 28",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-03",
+      "texte": "Un gaillard qui n’a pas quarante-cinq ans",
+      "cle_normalisee": "un gaillard qui n a pas quarante cinq ans",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 1, l. 21",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 3,
+          "consigne": "Analysez la négation dans la relative.",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 21",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-04",
+      "texte": "Les dames, pâles et graves, ne quittaient plus Octave des yeux.",
+      "cle_normalisee": "les dames pâles et graves ne quittaient plus octave des yeux",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 8, l. 15",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 4,
+          "consigne": "Analysez l’expression de la négation.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 15",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-05",
+      "texte": "Il tournait la tête, comme s’il en eût sondé les murs, de son œil d’architecte.",
+      "cle_normalisee": "il tournait la tête comme s il en eût sondé les murs de son œil d architecte",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 1, l. 11",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 5,
+          "consigne": "Analysez la subordonnée introduite par « comme si ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 11",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 5,
+          "consigne": "Analysez la subordonnée introduite par « comme si ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 11",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 5,
+          "consigne": "Analysez la subordonnée introduite par « comme si ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 11",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 5,
+          "consigne": "Analysez la subordonnée introduite par « comme si ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 11",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 5,
+          "consigne": "Analysez la subordonnée introduite par « comme si ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 11",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 5,
+          "consigne": "Analysez la subordonnée introduite par « comme si ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 11",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-06",
+      "texte": "Ces filles savaient tout, sans que personne eût parlé.",
+      "cle_normalisee": "ces filles savaient tout sans que personne eût parlé",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13, l. 6",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 6,
+          "consigne": "Analysez la subordonnée circonstancielle.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 6,
+          "consigne": "Analysez la subordonnée circonstancielle.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 6,
+          "consigne": "Analysez la subordonnée circonstancielle.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 6,
+          "consigne": "Analysez la subordonnée circonstancielle.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 6,
+          "consigne": "Analysez la subordonnée circonstancielle.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 6,
+          "consigne": "Analysez la subordonnée circonstancielle.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-07",
+      "texte": "Sous la haute fenêtre de chaque palier, dont les vitres, bordées d’une grecque, éclairaient l’escalier d’un jour blanc, se trouvait une étroite banquette de velours.",
+      "cle_normalisee": "sous la haute fenêtre de chaque palier dont les vitres bordées d une grecque éclairaient l escalier d un jour blanc se trouvait une étroite banquette de velours",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 1, l. 24–25",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 7,
+          "consigne": "Analysez la relative et la fonction de « dont ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 24–25",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 7,
+          "consigne": "Analysez la relative et la fonction de « dont ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 24–25",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 7,
+          "consigne": "Analysez la relative et la fonction de « dont ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 24–25",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 7,
+          "consigne": "Analysez la relative et la fonction de « dont ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 24–25",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 7,
+          "consigne": "Analysez la relative et la fonction de « dont ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 24–25",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 7,
+          "consigne": "Analysez la relative et la fonction de « dont ».",
+          "reference": "Zola, Pot-Bouille, ch. 1, l. 24–25",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-08",
+      "texte": "Les bonnes, par méchanceté, jetaient ainsi des débris, que le concierge devait balayer.",
+      "cle_normalisee": "les bonnes par méchanceté jetaient ainsi des débris que le concierge devait balayer",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13, l. 14",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 8,
+          "consigne": "Analysez la relative et le pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 8,
+          "consigne": "Analysez la relative et le pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 8,
+          "consigne": "Analysez la relative et le pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 8,
+          "consigne": "Analysez la relative et le pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 8,
+          "consigne": "Analysez la relative et le pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 8,
+          "consigne": "Analysez la relative et le pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-09",
+      "texte": "Sais-tu que cela n’a rien de beau, Camille, de m’avoir refusé un baiser ?",
+      "cle_normalisee": "sais tu que cela n a rien de beau camille de m avoir refusé un baiser",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 9,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-10",
+      "texte": "Veux-tu mon bras pour faire un tour dans le village ?",
+      "cle_normalisee": "veux tu mon bras pour faire un tour dans le village",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 10,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-11",
+      "texte": "Comment dis-tu cela ?",
+      "cle_normalisee": "comment dis tu cela",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 11,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-12",
+      "texte": "Il la fait asseoir près de lui ?",
+      "cle_normalisee": "il la fait asseoir près de lui",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 12,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-13",
+      "texte": "Me demande-t-il un rendez-vous pour y venir causer avec une autre ?",
+      "cle_normalisee": "me demande t il un rendez vous pour y venir causer avec une autre",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 13,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-14",
+      "texte": "Qui m’a suivie ?",
+      "cle_normalisee": "qui m a suivie",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 14,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-15",
+      "texte": "Quel songe avons-nous fait, Camille ?",
+      "cle_normalisee": "quel songe avons nous fait camille",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 15,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-16",
+      "texte": "À quoi rêvez-vous ?",
+      "cle_normalisee": "à quoi rêvez vous",
+      "origine": "citation",
+      "source": {
+        "reference": "Marivaux, Les Fausses Confidences, II, 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 16,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-17",
+      "texte": "Il ne sait ce qu’il fait",
+      "cle_normalisee": "il ne sait ce qu il fait",
+      "origine": "citation",
+      "source": {
+        "reference": "Marivaux, Les Fausses Confidences, II, 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 17,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-18",
+      "texte": "voyons si cela continuera.",
+      "cle_normalisee": "voyons si cela continuera",
+      "origine": "citation",
+      "source": {
+        "reference": "Marivaux, Les Fausses Confidences, II, 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 18,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-19",
+      "texte": "est-ce qu’il ne parlera pas ?",
+      "cle_normalisee": "est ce qu il ne parlera pas",
+      "origine": "citation",
+      "source": {
+        "reference": "Marivaux, Les Fausses Confidences, II, 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 19,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-20",
+      "texte": "dites-moi bien sérieusement, si vous croyez qu’il y ait des hommes dans la lune",
+      "cle_normalisee": "dites moi bien sérieusement si vous croyez qu il y ait des hommes dans la lune",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Second Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 20,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Second Soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-21",
+      "texte": "Quelles sortes de gens seraient-ce donc ?",
+      "cle_normalisee": "quelles sortes de gens seraient ce donc",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Second Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.interrogation.analyser",
+          "question": 21,
+          "consigne": "Analysez l’interrogation dans cet extrait.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Second Soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-22",
+      "texte": "Je n’en ai nulle envie.",
+      "cle_normalisee": "je n en ai nulle envie",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 22,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-23",
+      "texte": "Je ne suis pas assez jeune pour m’amuser de mes poupées, ni assez vieille pour aimer le passé.",
+      "cle_normalisee": "je ne suis pas assez jeune pour m amuser de mes poupées ni assez vieille pour aimer le passé",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 23,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-24",
+      "texte": "Non, pas ce soir.",
+      "cle_normalisee": "non pas ce soir",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 24,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-25",
+      "texte": "Ah ! malheureuse, je ne puis plus prier !",
+      "cle_normalisee": "ah malheureuse je ne puis plus prier",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 25,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-26",
+      "texte": "Il ne vit que ses fils aînés",
+      "cle_normalisee": "il ne vit que ses fils aînés",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 26,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-27",
+      "texte": "personne ne répondit.",
+      "cle_normalisee": "personne ne répondit",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 27,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-28",
+      "texte": "Ils n’entendirent pas la voix de leur père.",
+      "cle_normalisee": "ils n entendirent pas la voix de leur père",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 28,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-29",
+      "texte": "Julien ne trouvait rien à dire.",
+      "cle_normalisee": "julien ne trouvait rien à dire",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 29,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-30",
+      "texte": "il ne pouvait se montrer, imposer silence à ces filles.",
+      "cle_normalisee": "il ne pouvait se montrer imposer silence à ces filles",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 30,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-31",
+      "texte": "des mots que la jeune femme n’avait jamais entendus",
+      "cle_normalisee": "des mots que la jeune femme n avait jamais entendus",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 31,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-32",
+      "texte": "une colère impuissante",
+      "cle_normalisee": "une colère impuissante",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 32,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-33",
+      "texte": "Madame, je ne trouve point de papier.",
+      "cle_normalisee": "madame je ne trouve point de papier",
+      "origine": "citation",
+      "source": {
+        "reference": "Marivaux, Les Fausses Confidences, II, 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 33,
+          "consigne": "Analysez l’expression de la négation dans cet extrait.",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-34",
+      "texte": "J’avoue que je crains toujours que nous n’ayons quelque désavantage.",
+      "cle_normalisee": "j avoue que je crains toujours que nous n ayons quelque désavantage",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.negation.analyser",
+          "question": 34,
+          "consigne": "Analysez l’emploi de « n’ » dans cet extrait.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-35",
+      "texte": "Vous le savez, lorsque je suis venue, j’avais juré de vous être fidèle",
+      "cle_normalisee": "vous le savez lorsque je suis venue j avais juré de vous être fidèle",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 35,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 35,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 35,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 35,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 35,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 35,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-37",
+      "texte": "quand j’ai refusé de devenir l’épouse d’un autre que vous, j’ai cru parler sincèrement devant vous et ma conscience",
+      "cle_normalisee": "quand j ai refusé de devenir l épouse d un autre que vous j ai cru parler sincèrement devant vous et ma conscience",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 37,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 37,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 37,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 37,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 37,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 37,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-38",
+      "texte": "Et, pendant que madame Josserand rassurait madame Duveyrier par de légers haussements d’épaules, seule Valérie semblait s’intéresser au mariage",
+      "cle_normalisee": "et pendant que madame josserand rassurait madame duveyrier par de légers haussements d épaules seule valérie semblait s intéresser au mariage",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 38,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 38,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 38,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 38,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 38,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 38,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 8",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-40",
+      "texte": "Berthe, les yeux sur Octave, le regardait blêmir, la face bouleversée, si changé, qu’il lui faisait peur.",
+      "cle_normalisee": "berthe les yeux sur octave le regardait blêmir la face bouleversée si changé qu il lui faisait peur",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 40,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 40,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 40,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 40,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 40,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 40,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Zola, Pot-Bouille, ch. 13",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-41",
+      "texte": "Ses regards le lendemain, quand il revit Mme de Rênal, étaient singuliers",
+      "cle_normalisee": "ses regards le lendemain quand il revit mme de rênal étaient singuliers",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 41,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 41,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 41,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 41,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 41,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 41,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-42",
+      "texte": "Neuf heures trois quarts venaient de sonner à l’horloge du château, sans qu’il eût encore rien osé.",
+      "cle_normalisee": "neuf heures trois quarts venaient de sonner à l horloge du château sans qu il eût encore rien osé",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 42,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 42,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 42,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 42,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 42,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 42,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-43",
+      "texte": "L’affreux combat que le devoir livrait à la timidité était trop pénible, pour qu’il fût en état de rien observer hors lui-même.",
+      "cle_normalisee": "l affreux combat que le devoir livrait à la timidité était trop pénible pour qu il fût en état de rien observer hors lui même",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 43,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 43,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 43,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 43,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 43,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 43,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 54,
+          "consigne": "Analysez la proposition subordonnée relative « que le devoir livrait à la timidité » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 25–26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 54,
+          "consigne": "Analysez la proposition subordonnée relative « que le devoir livrait à la timidité » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 25–26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 54,
+          "consigne": "Analysez la proposition subordonnée relative « que le devoir livrait à la timidité » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 25–26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 54,
+          "consigne": "Analysez la proposition subordonnée relative « que le devoir livrait à la timidité » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 25–26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 54,
+          "consigne": "Analysez la proposition subordonnée relative « que le devoir livrait à la timidité » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 25–26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 54,
+          "consigne": "Analysez la proposition subordonnée relative « que le devoir livrait à la timidité » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 25–26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-44",
+      "texte": "tu liras donc toujours tes maudits livres, pendant que tu es de garde à la scie ?",
+      "cle_normalisee": "tu liras donc toujours tes maudits livres pendant que tu es de garde à la scie",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 44,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 44,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 44,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 44,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 44,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 44,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-45",
+      "texte": "Il devrait y avoir un arrêt du genre humain, qui défendît qu’on parlât jamais d’éclipses, de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là.",
+      "cle_normalisee": "il devrait y avoir un arrêt du genre humain qui défendît qu on parlât jamais d éclipses de peur que l on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre là",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 45,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 45,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 45,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 45,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 45,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 45,
+          "consigne": "Analysez la proposition subordonnée circonstancielle « de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là ».",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-47",
+      "texte": "Et tu voudrais conter tes contes, et tu bruis / Quand s’ouvrent lentement tes grandes portes noires",
+      "cle_normalisee": "et tu voudrais conter tes contes et tu bruis quand s ouvrent lentement tes grandes portes noires",
+      "origine": "citation",
+      "source": {
+        "reference": "Rimbaud, Le Buffet, v. 13–14",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 47,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Rimbaud, Le Buffet, v. 13–14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 47,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Rimbaud, Le Buffet, v. 13–14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 47,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Rimbaud, Le Buffet, v. 13–14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 47,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Rimbaud, Le Buffet, v. 13–14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 47,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Rimbaud, Le Buffet, v. 13–14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 47,
+          "consigne": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+          "reference": "Rimbaud, Le Buffet, v. 13–14",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-48",
+      "texte": "Le vert sentier qui nous amenait l’un vers l’autre avait une pente si douce",
+      "cle_normalisee": "le vert sentier qui nous amenait l un vers l autre avait une pente si douce",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 19–20",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 48,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous amenait l’un vers l’autre » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 19–20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 48,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous amenait l’un vers l’autre » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 19–20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 48,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous amenait l’un vers l’autre » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 19–20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 48,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous amenait l’un vers l’autre » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 19–20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 48,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous amenait l’un vers l’autre » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 19–20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 48,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous amenait l’un vers l’autre » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 19–20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-49",
+      "texte": "Il a bien fallu que la vanité, le bavardage et la colère vinssent jeter leurs rochers informes sur cette route céleste, qui nous aurait conduits à toi dans un baiser !",
+      "cle_normalisee": "il a bien fallu que la vanité le bavardage et la colère vinssent jeter leurs rochers informes sur cette route céleste qui nous aurait conduits à toi dans un baiser",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 21–23",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 49,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous aurait conduits à toi dans un baiser » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 21–23",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 49,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous aurait conduits à toi dans un baiser » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 21–23",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 49,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous aurait conduits à toi dans un baiser » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 21–23",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 49,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous aurait conduits à toi dans un baiser » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 21–23",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 49,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous aurait conduits à toi dans un baiser » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 21–23",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 49,
+          "consigne": "Analysez la proposition subordonnée relative « qui nous aurait conduits à toi dans un baiser » et précisez la fonction du pronom relatif.",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 21–23",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-50",
+      "texte": "Mais Berthe, ayant vu la lettre, se passionnant à l’idée des gifles qu’elle espérait, n’écoutait plus, guettait par un coin de son voile.",
+      "cle_normalisee": "mais berthe ayant vu la lettre se passionnant à l idée des gifles qu elle espérait n écoutait plus guettait par un coin de son voile",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 8, l. 8–9",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 50,
+          "consigne": "Analysez la proposition subordonnée relative « qu’elle espérait » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 8–9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 50,
+          "consigne": "Analysez la proposition subordonnée relative « qu’elle espérait » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 8–9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 50,
+          "consigne": "Analysez la proposition subordonnée relative « qu’elle espérait » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 8–9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 50,
+          "consigne": "Analysez la proposition subordonnée relative « qu’elle espérait » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 8–9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 50,
+          "consigne": "Analysez la proposition subordonnée relative « qu’elle espérait » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 8–9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 50,
+          "consigne": "Analysez la proposition subordonnée relative « qu’elle espérait » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 8–9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-51",
+      "texte": "Et, tirant un calepin où il inscrivait ses dépenses, en garçon soigneux, il le montra à Théophile.",
+      "cle_normalisee": "et tirant un calepin où il inscrivait ses dépenses en garçon soigneux il le montra à théophile",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 8, l. 23–24",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 51,
+          "consigne": "Analysez la proposition subordonnée relative « où il inscrivait ses dépenses » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 23–24",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 51,
+          "consigne": "Analysez la proposition subordonnée relative « où il inscrivait ses dépenses » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 23–24",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 51,
+          "consigne": "Analysez la proposition subordonnée relative « où il inscrivait ses dépenses » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 23–24",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 51,
+          "consigne": "Analysez la proposition subordonnée relative « où il inscrivait ses dépenses » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 23–24",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 51,
+          "consigne": "Analysez la proposition subordonnée relative « où il inscrivait ses dépenses » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 23–24",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 51,
+          "consigne": "Analysez la proposition subordonnée relative « où il inscrivait ses dépenses » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 23–24",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-52",
+      "texte": "Il l’observait comme un ennemi avec lequel il va falloir se battre.",
+      "cle_normalisee": "il l observait comme un ennemi avec lequel il va falloir se battre",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 1–2",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 52,
+          "consigne": "Analysez la proposition subordonnée relative « avec lequel il va falloir se battre » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 1–2",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 52,
+          "consigne": "Analysez la proposition subordonnée relative « avec lequel il va falloir se battre » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 1–2",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 52,
+          "consigne": "Analysez la proposition subordonnée relative « avec lequel il va falloir se battre » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 1–2",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 52,
+          "consigne": "Analysez la proposition subordonnée relative « avec lequel il va falloir se battre » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 1–2",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 52,
+          "consigne": "Analysez la proposition subordonnée relative « avec lequel il va falloir se battre » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 1–2",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 52,
+          "consigne": "Analysez la proposition subordonnée relative « avec lequel il va falloir se battre » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 1–2",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-53",
+      "texte": "Au moment précis où dix heures sonneront, j’exécuterai ce que, pendant toute la journée, je me suis promis de faire ce soir",
+      "cle_normalisee": "au moment précis où dix heures sonneront j exécuterai ce que pendant toute la journée je me suis promis de faire ce soir",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 28–29",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 53,
+          "consigne": "Analysez la proposition subordonnée relative « où dix heures sonneront » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 28–29",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 53,
+          "consigne": "Analysez la proposition subordonnée relative « où dix heures sonneront » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 28–29",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 53,
+          "consigne": "Analysez la proposition subordonnée relative « où dix heures sonneront » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 28–29",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 53,
+          "consigne": "Analysez la proposition subordonnée relative « où dix heures sonneront » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 28–29",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 53,
+          "consigne": "Analysez la proposition subordonnée relative « où dix heures sonneront » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 28–29",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 53,
+          "consigne": "Analysez la proposition subordonnée relative « où dix heures sonneront » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 28–29",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-55",
+      "texte": "Tous les fonds de casserole, toutes les vidures de terrine y passèrent, pendant que Lisa s’acharnait sur Berthe et sur Octave, arrachant les mensonges dont ils couvraient la nudité malpropre de l’adultère.",
+      "cle_normalisee": "tous les fonds de casserole toutes les vidures de terrine y passèrent pendant que lisa s acharnait sur berthe et sur octave arrachant les mensonges dont ils couvraient la nudité malpropre de l adultère",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13, l. 16–18",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 55,
+          "consigne": "Analysez la proposition subordonnée relative « dont ils couvraient la nudité malpropre de l’adultère » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 16–18",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 55,
+          "consigne": "Analysez la proposition subordonnée relative « dont ils couvraient la nudité malpropre de l’adultère » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 16–18",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 55,
+          "consigne": "Analysez la proposition subordonnée relative « dont ils couvraient la nudité malpropre de l’adultère » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 16–18",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 55,
+          "consigne": "Analysez la proposition subordonnée relative « dont ils couvraient la nudité malpropre de l’adultère » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 16–18",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 55,
+          "consigne": "Analysez la proposition subordonnée relative « dont ils couvraient la nudité malpropre de l’adultère » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 16–18",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 55,
+          "consigne": "Analysez la proposition subordonnée relative « dont ils couvraient la nudité malpropre de l’adultère » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 16–18",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-56",
+      "texte": "Adèle elle-même tapait sur l’ancienne demoiselle de sa dame, dont elle étalait les indispositions, les dessous douteux, les secrets de toilette.",
+      "cle_normalisee": "adèle elle même tapait sur l ancienne demoiselle de sa dame dont elle étalait les indispositions les dessous douteux les secrets de toilette",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13, l. 8–10",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 56,
+          "consigne": "Analysez la proposition subordonnée relative « dont elle étalait les indispositions, les dessous douteux, les secrets de toilette » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 8–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 56,
+          "consigne": "Analysez la proposition subordonnée relative « dont elle étalait les indispositions, les dessous douteux, les secrets de toilette » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 8–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 56,
+          "consigne": "Analysez la proposition subordonnée relative « dont elle étalait les indispositions, les dessous douteux, les secrets de toilette » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 8–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 56,
+          "consigne": "Analysez la proposition subordonnée relative « dont elle étalait les indispositions, les dessous douteux, les secrets de toilette » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 8–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 56,
+          "consigne": "Analysez la proposition subordonnée relative « dont elle étalait les indispositions, les dessous douteux, les secrets de toilette » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 8–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 56,
+          "consigne": "Analysez la proposition subordonnée relative « dont elle étalait les indispositions, les dessous douteux, les secrets de toilette » et précisez la fonction du pronom relatif.",
+          "reference": "Zola, Pot-Bouille, ch. 13, l. 8–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-57",
+      "texte": "Rien n’est si beau à se représenter que ce nombre prodigieux de tourbillons, dont le milieu est occupé par un Soleil qui fait tourner des planètes autour de lui.",
+      "cle_normalisee": "rien n est si beau à se représenter que ce nombre prodigieux de tourbillons dont le milieu est occupé par un soleil qui fait tourner des planètes autour de lui",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens sur la pluralité des mondes, cinquième soir, l. 20–22",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 57,
+          "consigne": "Analysez la proposition subordonnée relative « dont le milieu est occupé par un Soleil qui fait tourner des planètes autour de lui » et précisez la fonction du pronom relatif.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, cinquième soir, l. 20–22",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 57,
+          "consigne": "Analysez la proposition subordonnée relative « dont le milieu est occupé par un Soleil qui fait tourner des planètes autour de lui » et précisez la fonction du pronom relatif.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, cinquième soir, l. 20–22",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 57,
+          "consigne": "Analysez la proposition subordonnée relative « dont le milieu est occupé par un Soleil qui fait tourner des planètes autour de lui » et précisez la fonction du pronom relatif.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, cinquième soir, l. 20–22",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 57,
+          "consigne": "Analysez la proposition subordonnée relative « dont le milieu est occupé par un Soleil qui fait tourner des planètes autour de lui » et précisez la fonction du pronom relatif.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, cinquième soir, l. 20–22",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 57,
+          "consigne": "Analysez la proposition subordonnée relative « dont le milieu est occupé par un Soleil qui fait tourner des planètes autour de lui » et précisez la fonction du pronom relatif.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, cinquième soir, l. 20–22",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 57,
+          "consigne": "Analysez la proposition subordonnée relative « dont le milieu est occupé par un Soleil qui fait tourner des planètes autour de lui » et précisez la fonction du pronom relatif.",
+          "reference": "Fontenelle, Entretiens sur la pluralité des mondes, cinquième soir, l. 20–22",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-58",
+      "texte": "La présence de Mme Derville permettait à Julien de moins parler et de s’occuper davantage de ce qu’il avait dans la tête.",
+      "cle_normalisee": "la présence de mme derville permettait à julien de moins parler et de s occuper davantage de ce qu il avait dans la tête",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 6–7",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 58,
+          "consigne": "Analysez la proposition subordonnée relative « qu’il avait dans la tête » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 6–7",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 58,
+          "consigne": "Analysez la proposition subordonnée relative « qu’il avait dans la tête » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 6–7",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 58,
+          "consigne": "Analysez la proposition subordonnée relative « qu’il avait dans la tête » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 6–7",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 58,
+          "consigne": "Analysez la proposition subordonnée relative « qu’il avait dans la tête » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 6–7",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 58,
+          "consigne": "Analysez la proposition subordonnée relative « qu’il avait dans la tête » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 6–7",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 58,
+          "consigne": "Analysez la proposition subordonnée relative « qu’il avait dans la tête » et précisez la fonction du pronom relatif.",
+          "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 6–7",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-59",
+      "texte": "Enfin, elle sentit qu’on l’attendait.",
+      "cle_normalisee": "enfin elle sentit qu on l attendait",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 8, l. 9–10",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 59,
+          "consigne": "Analysez la proposition « qu’on l’attendait ». S’agit-il d’une relative ?",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 9–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 59,
+          "consigne": "Analysez la proposition « qu’on l’attendait ». S’agit-il d’une relative ?",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 9–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 59,
+          "consigne": "Analysez la proposition « qu’on l’attendait ». S’agit-il d’une relative ?",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 9–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 59,
+          "consigne": "Analysez la proposition « qu’on l’attendait ». S’agit-il d’une relative ?",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 9–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 59,
+          "consigne": "Analysez la proposition « qu’on l’attendait ». S’agit-il d’une relative ?",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 9–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 59,
+          "consigne": "Analysez la proposition « qu’on l’attendait ». S’agit-il d’une relative ?",
+          "reference": "Zola, Pot-Bouille, ch. 8, l. 9–10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-bac-60",
+      "texte": "Ce Dieu qui nous regarde ne s’en offensera pas ; il veut bien que je t’aime ; il y a quinze ans qu’il le sait.",
+      "cle_normalisee": "ce dieu qui nous regarde ne s en offensera pas il veut bien que je t aime il y a quinze ans qu il le sait",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 25–27",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 60,
+          "consigne": "Analysez « qui nous regarde » et distinguez cette proposition de « que je t’aime ».",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 25–27",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 60,
+          "consigne": "Analysez « qui nous regarde » et distinguez cette proposition de « que je t’aime ».",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 25–27",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 60,
+          "consigne": "Analysez « qui nous regarde » et distinguez cette proposition de « que je t’aime ».",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 25–27",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 60,
+          "consigne": "Analysez « qui nous regarde » et distinguez cette proposition de « que je t’aime ».",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 25–27",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 60,
+          "consigne": "Analysez « qui nous regarde » et distinguez cette proposition de « que je t’aime ».",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 25–27",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-banque-grammaire-bac",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 60,
+          "consigne": "Analysez « qui nous regarde » et distinguez cette proposition de « que je t’aime ».",
+          "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 25–27",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "sujet_bac",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+          "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
         }
       ],
       "audit_doublons": "a_verifier"
