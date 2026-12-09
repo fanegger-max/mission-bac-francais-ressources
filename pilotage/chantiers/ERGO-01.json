@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-01 — Audit statique accueil, navigation et tableau de bord",
-  "prochain_lot": "NAV-02 — Maquette accueil et hiérarchie des accès, à valider avant modification",
+  "dernier_lot": "NAV-02 — Maquette HTML indépendante de l'accueil",
+  "prochain_lot": "NAV-02B — Validation utilisateur puis adaptation de l'accueil existant",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -463,5 +463,16 @@
       "clarifier activité réalisée et maîtrise"
     ],
     "limites": "audit statique, sans test navigateur; parcours court/long à examiner séparément"
+  },
+  "nav_02": {
+    "statut": "maquette_a_valider",
+    "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+    "principes": [
+      "cinq espaces conservés",
+      "reprise prioritaire",
+      "sélection et recherche",
+      "outils complémentaires en bas"
+    ],
+    "limites": "HTML local avec données fictives, sans connexion au moteur, sans test navigateur; non publié sur GitHub"
   }
 }
