@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-04F — Frontière de validation et continuité expérimentale",
-  "prochain_lot": "NAV-04G — Raccordement des garde-fous au planificateur et tests intégrés",
+  "prochain_lot": "NAV-04G — Paramétrage central des durées et raccordement au planificateur",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -610,6 +610,26 @@
       "path": "js/experimental/navigation/session-continuity.mjs",
       "tests": "9 assertions isolées",
       "limites": "filtre sur sortie SOCLE supposée fiable, pas vérification autonome; prérequis explicites seulement; détection changement limitée à durée et disparition, pas version de contenu; snapshot non persisté; aucun raccordement actif"
+    },
+    "duration_settings": {
+      "statut": "exigence_a_developper",
+      "principes": [
+        "paramétrage administrateur sans modification de code",
+        "durées spécifiques prioritaires sur estimations génériques",
+        "calcul selon granularité réelle et complexité lorsque métadonnées disponibles",
+        "réglages appliqués aux nouvelles séances sans modifier celles en cours",
+        "pas de second référentiel pédagogique"
+      ],
+      "propositions_non_validees": {
+        "cours": 5,
+        "video": 6,
+        "memorisation": 8,
+        "exercices": 10,
+        "test": 5,
+        "bilan": 5,
+        "secondes_par_question_memorisation": 45
+      },
+      "limites": "interface et stockage administrateur non implémentés; valeurs à valider et mesurer"
     }
   }
 }
