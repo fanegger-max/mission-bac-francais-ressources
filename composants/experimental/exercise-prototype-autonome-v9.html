@@ -1,0 +1,240 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Modèle commun — prototype</title><style>/* ARCH-04R.3B — experimental scoped styles; not yet V55 parity verified */
+.mbf-exercise {
+ --mbf-accent:#608abf; --mbf-tint:#e7eff9; --mbf-ink:#24364b;
+ --mbf-border:#d5deea; --mbf-surface:#fff; --mbf-radius:12px;
+ color:var(--mbf-ink); background:var(--mbf-surface); font:inherit;
+ border:1px solid var(--mbf-border); border-radius:var(--mbf-radius);
+ padding:clamp(12px,3vw,20px); line-height:1.55; overflow-wrap:anywhere;
+}
+.mbf-exercise[data-series="verte"] {--mbf-accent:#6b9b72;--mbf-tint:#e5efe5}
+.mbf-exercise[data-series="violette"] {--mbf-accent:#9474b7;--mbf-tint:#ede5f5}
+.mbf-exercise .mbf-head {border-top:5px solid var(--mbf-accent);background:var(--mbf-tint);border-radius:var(--mbf-radius);padding:12px 16px}
+.mbf-exercise .mbf-instruction {background:var(--mbf-tint);border-radius:var(--mbf-radius);padding:12px}
+.mbf-exercise .mbf-actions {display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.mbf-exercise .mbf-button,.mbf-exercise .mbf-token {font:inherit;color:inherit;background:white;border:1px solid #8797aa;border-radius:8px;padding:8px 12px;cursor:pointer}
+.mbf-exercise .mbf-button[data-primary] {background:#285c68;color:white;border-color:#285c68}
+.mbf-exercise .mbf-token[aria-pressed="true"] {background:var(--mbf-tint);outline:2px solid var(--mbf-accent);outline-offset:-2px}
+.mbf-exercise :is(.mbf-button,.mbf-token):focus-visible {outline:3px solid #285c68;outline-offset:3px}
+.mbf-exercise button:disabled {opacity:.55;cursor:not-allowed}
+.mbf-exercise .mbf-feedback {border:1px solid var(--mbf-border);border-radius:10px;padding:12px}
+.mbf-exercise .mbf-feedback[data-result="correct"] {border-left:4px solid #397448}
+.mbf-exercise .mbf-feedback[data-result="incorrect"] {border-left:4px solid #a43d3d}
+.mbf-exercise .mbf-help {background:#fff6df;border-left:3px solid #bc892e;padding:10px 12px}
+.mbf-exercise .mbf-progress {width:100%;accent-color:var(--mbf-accent)}
+
+.mbf-exercise .mbf-syntax-diagram{line-height:1.6;overflow-wrap:anywhere}
+.mbf-exercise .mbf-syntax-clause{border:1px solid #7b9cc6;background:#e7eff9;border-radius:8px;padding:8px;margin:6px 0;color:#24364b}
+.mbf-exercise .mbf-syntax-clause[data-depth='1']{background:#ede5f5;border-color:#9474b7}
+.mbf-exercise .mbf-syntax-clause[data-depth='2']{background:#e5efe5;border-color:#6b9b72}
+.mbf-exercise .mbf-syntax-clause>small{display:block;font-weight:600;margin-bottom:4px}
+
+body{font:17px/1.6 system-ui;margin:auto;max-width:780px;padding:24px;color:#24364b}button{font:inherit;margin:4px;padding:7px 12px;border:1px solid #8796a6;border-radius:8px;background:white;cursor:pointer}button:focus-visible{outline:3px solid #608abf}button[aria-pressed=true]{background:#f9e5a0}.target[aria-pressed=true]{background:#cde5cf}section{padding:18px;border:1px solid #ccd5df;border-radius:12px;margin:12px 0}h1{font-size:1.5rem} .bracket{color:#b83232;font-weight:bold}.correct{color:#28633b}.wrong{color:#a52c2c} .mbf-syntax-diagram{background:#dfe9f4;padding:14px;border-radius:12px}.mbf-exercise .mbf-syntax-clause[data-depth='0']{background:#e9e1f3;border-color:#9474b7}.mbf-exercise .mbf-syntax-clause[data-depth='1']{background:#f1dfd5;border-color:#b77e66}.mbf-exercise .mbf-syntax-clause[data-depth='2']{background:#f5e8d5;border-color:#b99a65}.word{display:inline-block;padding:3px 5px;margin:2px;border-radius:4px}.marker{background:#f9e5a0!important}.attachment{background:#cde5cf!important}.step-label{color:#41566d;font-weight:600}.primary{background:#285c68;color:white;border-color:#285c68}button:disabled{opacity:.5}.result-row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #d5deea;padding:8px 0}.mbf-exercise h2{font-size:1.15rem} @media(max-width:480px){body{padding:8px}section{padding:10px}button{padding:5px 8px}}</style><main class="mbf-exercise" data-series="bleue"><header class="mbf-head"><h1>Identifier la nature des subordonnées</h1><p>Série bleue</p></header><p>Prototype expérimental — deux phrases construites, hors banque.</p><nav aria-label="Choisir la série"><button id="blue">Série bleue</button><button id="violet">Série violette</button></nav><div id="app"></div></main><script>
+// Experimental data-driven relation descriptions; spans are half-open.
+function describeRelations(tokens,clauses,relations){
+ const valid=s=>Array.isArray(s)&&s.length===2&&s.every(Number.isInteger)&&s[0]>=0&&s[0]<s[1]&&s[1]<=tokens.length;
+ const byId=new Map(clauses.map(c=>[c.id,c]));const ids=new Set();
+ return relations.map(r=>{
+ const c=byId.get(r.clauseId);if(!c||!r.id||ids.has(r.id)||!valid([c.start,c.end])||!valid(r.target))throw Error("Invalid relation");ids.add(r.id);
+ const labels={relative:"reprend",completive:"complète",interrogative:"complète",circonstancielle:"précise les circonstances"};
+ if(!Object.hasOwn(labels,r.kind))throw Error("Unknown relation kind");
+ const source=r.kind==="relative"?r.marker:[c.start,c.end];
+ if(!valid(source)||source[0]<c.start||source[1]>c.end)throw Error("Invalid source");
+ return {id:r.id,kind:r.kind,source,target:r.target,label:labels[r.kind],sourceText:tokens.slice(...source).join(" "),targetText:tokens.slice(...r.target).join(" ")};
+ });
+}
+function renderRelations(document,relations){
+ const root=document.createElement("section");const title=document.createElement("h3");title.textContent="Relations grammaticales";root.append(title);
+ for(const r of relations){const row=document.createElement("div");row.style.cssText="display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0";
+ const span=(text,color)=>{const e=document.createElement("span");e.textContent=text;e.style.cssText="background:"+color+";padding:6px;border-radius:5px;color:#24364b";return e};
+ row.append(span(r.sourceText,r.kind==="relative"?"#f9e5a0":"#e9e1f3"));
+ const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("viewBox","0 0 170 40");svg.setAttribute("width","170");svg.setAttribute("height","40");svg.setAttribute("role","img");svg.setAttribute("aria-label",r.label);
+ const p=document.createElementNS(svg.namespaceURI,"path");p.setAttribute("d","M5 29 H165 M158 23 L165 29 L158 35");p.setAttribute("stroke","#42624d");p.setAttribute("fill","none");svg.append(p);
+ const t=document.createElementNS(svg.namespaceURI,"text");t.setAttribute("x","85");t.setAttribute("y","16");t.setAttribute("text-anchor","middle");t.setAttribute("font-size","11");t.setAttribute("fill","currentColor");t.textContent=r.label;svg.append(t);row.append(svg,span(r.targetText,r.kind==="circonstancielle"?"#dfe9f4":"#cde5cf"));root.append(row);}
+ return root;
+}
+
+// Experimental multi-clause selection. Inclusive token endpoints.
+function toggleClause(ranges,a,b,length){
+ if(!Number.isInteger(length)||length<1||![a,b].every(x=>Number.isInteger(x)&&x>=0&&x<length))throw new RangeError("Invalid endpoints");
+ const start=Math.min(a,b),end=Math.max(a,b);
+ const exists=ranges.some(r=>r[0]===start&&r[1]===end);
+ return exists?ranges.filter(r=>r[0]!==start||r[1]!==end):[...ranges,[start,end]].sort((x,y)=>x[0]-y[0]||y[1]-x[1]);
+}
+function compareClauses(actual,expected,length){
+ const key=r=>{if(!Array.isArray(r)||r.length!==2||!r.every(x=>Number.isInteger(x)&&x>=0&&x<length)||r[0]>r[1])throw new RangeError("Invalid range");return r.join(":")};
+ const a=actual.map(key),e=expected.map(key);
+ if(new Set(a).size!==a.length||new Set(e).size!==e.length)throw new Error("Duplicate range");
+ return {correct:a.length===e.length&&a.every(k=>e.includes(k)),matched:actual.filter(r=>e.includes(key(r))),missing:expected.filter(r=>!a.includes(key(r))),extra:actual.filter(r=>!e.includes(key(r)))};
+}
+function clauseMarkers(ranges,length){
+ const result=Array.from({length},()=>({open:[],close:[]}));
+ ranges.forEach(([a,b],i)=>{if(!Number.isInteger(a)||!Number.isInteger(b)||a<0||b>=length||a>b)throw new RangeError("Invalid range");result[a].open.push({id:i,end:b});result[b].close.push({id:i,start:a})});
+ for(const r of result){r.open.sort((a,b)=>b.end-a.end);r.close.sort((a,b)=>b.start-a.start)}
+ return result;
+}
+
+let violetRanges=[],violetStart=null,violetDone=false;
+const violetWords=['Le','guide','explique','que','le','château','dont','nous','apercevons','les','tours','appartient','à','la','commune'];
+const violetExpected=[[3,14],[6,10]];
+let violetAnalysis=null;
+const violetQuestions=[
+{id:'v-c',relations:[{id:'vc',clauseId:'c',kind:'completive',target:[2,3]},{id:'vr',clauseId:'r',kind:'relative',marker:[6,7],target:[4,6]}],tokens:violetWords,clauses:[{id:'c',label:'Complétive',start:3,end:15},{id:'r',label:'Relative',start:6,end:11}],annotations:[{role:'subordonnant',range:[3,3]},{role:'cible',range:[2,2]}],rubric:[{id:'subordonnant',weight:1,accepted:[[3]],correction:'« que » introduit la complétive.'},{id:'categorie',weight:1,accepted:['verbe'],correction:'Elle complète un verbe.'},{id:'cible',weight:1,accepted:[[2]],correction:'Elle complète « explique ».'},{id:'nature',weight:1,accepted:['completive'],correction:'Conjonctive complétive.'}]},
+{id:'v-r',tokens:violetWords,clauses:[{id:'c',label:'Complétive',start:3,end:15},{id:'r',label:'Relative',start:6,end:11}],annotations:[{role:'subordonnant',range:[6,6]},{role:'cible',range:[4,5]}],rubric:[{id:'subordonnant',weight:1,accepted:[[6]],correction:'« dont » introduit la relative.'},{id:'categorie',weight:1,accepted:['nom'],correction:'Elle complète un groupe nominal.'},{id:'cible',weight:1,accepted:[[5],[4,5]],correction:'« dont » reprend le château.'},{id:'nature',weight:1,accepted:['relative'],correction:'Relative enchâssée.'}]}];
+let vaSelected=[],vaChoice='';
+function startVioletAnalysis(){violetAnalysis=beginExercise(violetQuestions);vaSelected=[];vaChoice='';drawVioletAnalysis()}
+function complexDependencyView(panel){
+ const q=violetQuestions[0];
+ panel.append(renderDiagram(document,buildDiagram(q.tokens,q.clauses)));
+ panel.append(renderRelations(document,describeRelations(q.tokens,q.clauses,q.relations)));
+}
+function drawVioletAnalysis(){
+ app.replaceChildren();const s=violetAnalysis;const panel=el('section','');
+ if(s.attempt.index===violetQuestions.length){el('h2','Bilan de démonstration',panel);const d=compareClauses(violetRanges,violetExpected,violetWords.length);el('p','Délimitation : '+d.matched.length+'/2 ; sélections incorrectes : '+d.extra.length,panel);const b=exerciseSummary(s);el('p','Analyse : '+b.score+'/'+b.max+' points expérimentaux (barème non définitif).',panel);complexDependencyView(panel);btn('Recommencer la série',()=>{violetAnalysis=null;violetRanges=[];violetStart=null;violetDone=false;drawViolet()},panel);return}
+ const q=violetQuestions[s.attempt.index],r=violetExpected[s.attempt.index],c=q.rubric[s.step];el('h2','Subordonnée '+(s.attempt.index+1)+' sur 2',panel);el('p','La proposition étudiée est encadrée en violet.',panel);
+ if(s.feedback){for(const f of s.feedback.criteria)el('p',(f.ok?'✓ ':'✗ ')+(!f.ok&&f.error?f.error+' — ':'')+f.correction,panel);btn('Continuer',()=>{violetAnalysis=nextQuestion(s);drawVioletAnalysis()},panel);return}
+ const prompts={subordonnant:'Sélectionne le subordonnant.',categorie:'Quelle est la catégorie de rattachement ?',cible:'Sélectionne l’élément de rattachement.',nature:'Quelle est la nature de cette subordonnée ?'};el('h3',prompts[c.id],panel);
+ const selecting=['subordonnant','cible'].includes(c.id);
+ violetWords.forEach((w,i)=>{const b=selecting?btn(w,()=>{vaSelected=vaSelected.includes(i)?vaSelected.filter(x=>x!==i):[...vaSelected,i];drawVioletAnalysis()},panel):el('span',w+' ',panel);b.style.cssText='display:inline-block;padding:5px;margin:2px;'+(i>=r[0]&&i<=r[1]?'border-bottom:3px solid #9474b7;':'');if(selecting)b.setAttribute('aria-pressed',String(vaSelected.includes(i)));if(vaSelected.includes(i)||s.draft[c.id]?.includes?.(i))b.style.background=c.id==='cible'?'#cde5cf':'#f9e5a0';else if(s.draft.subordonnant?.includes(i))b.style.background='#f9e5a0';else if(s.draft.cible?.includes(i))b.style.background='#cde5cf'});
+ if(!selecting){const opts=c.id==='categorie'?[['nom','Nom ou GN'],['verbe','Verbe'],['proposition','Proposition entière']]:[['relative','Relative'],['completive','Conjonctive complétive'],['interrogative','Interrogative indirecte'],['circonstancielle','Circonstancielle']];for(const [v,l] of opts){const b=btn(l,()=>{vaChoice=v;drawVioletAnalysis()},panel);b.setAttribute('aria-pressed',String(vaChoice===v))}}
+ const b=btn('Valider cette étape',()=>{violetAnalysis=answerOperation(s,q,selecting?vaSelected:vaChoice);vaSelected=[];vaChoice='';drawVioletAnalysis()},panel);b.disabled=selecting?!vaSelected.length:!vaChoice;
+}
+
+function drawViolet(){
+ if(violetAnalysis){drawVioletAnalysis();return}
+ app.replaceChildren();document.querySelector('main').dataset.series='violette';document.querySelector('header p').textContent='Série violette';
+ const panel=el('section','');el('h2','Délimite toutes les propositions subordonnées.',panel);
+ el('p',violetDone?'Correction':violetStart===null?'Sélectionne le premier mot.':'Sélectionne le dernier mot.',panel);
+ const markers=clauseMarkers(violetRanges,violetWords.length);
+ violetWords.forEach((w,i)=>{for(const r of markers[i].open)el('span','[',panel).className='bracket';const b=btn(w,()=>{if(violetStart===null)violetStart=i;else{violetRanges=toggleClause(violetRanges,violetStart,i,violetWords.length);violetStart=null}drawViolet()},panel);b.disabled=violetDone;const depth=violetRanges.filter(r=>i>=r[0]&&i<=r[1]).length;b.style.background=violetStart===i?'#f9e5a0':depth>1?'#f1dfd5':depth?'#e9e1f3':'white';b.setAttribute('aria-pressed',String(depth>0||violetStart===i));for(const r of markers[i].close)el('span',']',panel).className='bracket'});el('span','.',panel);
+ violetRanges.forEach((r,i)=>{const row=el('div','',panel);el('span',violetWords.slice(r[0],r[1]+1).join(' '),row);if(!violetDone)btn('Supprimer',()=>{violetRanges=violetRanges.filter((_,j)=>j!==i);drawViolet()},row)});
+ if(!violetDone){const b=btn('Valider',()=>{violetDone=true;drawViolet()},panel);b.disabled=!violetRanges.length||violetStart!==null;const d=el('details','',panel);el('summary','Besoin d’un indice ?',d);el('p','Repère les verbes conjugués et les mots introducteurs. Vérifie les limites de chaque proposition.',d)}
+ else{const result=compareClauses(violetRanges,violetExpected,violetWords.length);el('h2',result.correct?'Toutes les délimitations sont correctes.':result.matched.length+'/2 délimitations correctes.',panel);el('p','Propositions oubliées : '+result.missing.length+' ; sélections incorrectes : '+result.extra.length,panel);el('p','Les limites de référence seront utilisées pour la suite de l’analyse.',panel);btn('Analyser les propositions',startVioletAnalysis,panel)}
+ btn('Recommencer',()=>{violetRanges=[];violetStart=null;violetDone=false;drawViolet()},panel);
+}
+
+const aidData={demo1:{subordonnant:'Repère le mot placé au début de la proposition délimitée.',categorie:'Observe les mots qui précèdent la proposition délimitée.',cible:'Relis le groupe de mots auquel renvoie le mot introducteur.',nature:'Appuie-toi sur les observations des étapes précédentes.'},demo2:{subordonnant:'Repère le mot introducteur de la proposition délimitée.',categorie:'Demande-toi sur quelle partie de la phrase porte la précision apportée.',nature:'Observe le lien de sens entre les deux propositions.'}};
+function showHint(q,c,panel){const hint=aidData[q.id]?.[c.id];if(!hint)return;const d=el('details','',panel);d.className='mbf-help';el('summary','Besoin d’un indice ?',d);el('p',hint,d)}
+function showMemo(q,panel){const d=el('details','',panel);d.className='mbf-help';el('summary','À retenir',d);el('p',q.id==='demo1'?'Une relative complète généralement un nom ou un pronom. Le pronom relatif reprend son antécédent.':'Une circonstancielle apporte une précision de temps, de cause, de condition ou d’une autre circonstance à la proposition dont elle dépend.',d);if(q.id==='demo1'){const a=el('details','',d);el('summary','Antécédent — aide lexicale',a);el('p','Mot ou groupe de mots auquel renvoie un pronom. Exemple : un roman qui me plaît. « Un roman » est l’antécédent de « qui ».',a)}}
+
+// Experimental dependency layout: measured anchor rectangles, dedicated lanes below text.
+function beginExercise(questions){
+ const attempt=startAttempt(questions.map(q=>q.id));
+ for(const q of questions){evaluateCriteria(q.rubric,{});annotateTokens(q.tokens,q.annotations);buildDiagram(q.tokens,q.clauses);}
+ return {attempt,step:0,draft:{},feedback:null};
+}
+function answerOperation(state,question,value){
+ if(state.feedback||state.attempt.questions[state.attempt.index]!==question.id)throw new Error("Invalid question state");
+ const c=question.rubric[state.step];if(!c||value===undefined||value===null||value===""||(Array.isArray(value)&&!value.length))throw new Error("Answer required");
+ const draft={...state.draft,[c.id]:value};const step=state.step+1;
+ if(step<question.rubric.length)return {...state,draft,step};
+ const feedback=evaluateCriteria(question.rubric,draft);
+ return {...state,draft,step,feedback,attempt:submitAnswer(state.attempt,feedback.criteria),correction:{tokens:annotateTokens(question.tokens,question.annotations),diagram:buildDiagram(question.tokens,question.clauses)}};
+}
+function nextQuestion(state){
+ if(!state.feedback)throw new Error("Correction required");
+ return {attempt:advance(state.attempt),step:0,draft:{},feedback:null};
+}
+function exerciseSummary(state){return summarize(state.attempt);}
+
+// Experimental criterion feedback. Rubrics are supplied by the validated model, never inferred from learner choices.
+function evaluateCriteria(rubric,answers){
+ if(!Array.isArray(rubric)||!rubric.length)throw new Error("Empty rubric");
+ const ids=new Set();
+ const criteria=rubric.map(c=>{
+ if(typeof c.id!=="string"||!c.id||ids.has(c.id)||!Number.isFinite(c.weight)||c.weight<=0||!Array.isArray(c.accepted)||!c.accepted.length||typeof c.correction!=="string")throw new Error("Invalid criterion");
+ ids.add(c.id);
+ const canonical=v=>Array.isArray(v)?JSON.stringify([...v].sort((a,b)=>a-b)):JSON.stringify(v);
+ const answered=Object.hasOwn(answers,c.id);
+ const value=answered?answers[c.id]:undefined;
+ const ok=answered&&c.accepted.some(a=>canonical(a)===canonical(value));
+ const key=canonical(value);
+ const error=!ok&&answered&&c.errors&&Object.hasOwn(c.errors,key)?c.errors[key]:null;
+ return {id:c.id,label:c.label??c.id,answered,ok,weight:c.weight,points:ok?c.weight:0,correction:c.correction,error};
+ });
+ return {criteria,score:criteria.reduce((n,c)=>n+c.points,0),max:criteria.reduce((n,c)=>n+c.weight,0),complete:criteria.every(c=>c.answered),correct:criteria.every(c=>c.ok)};
+}
+function summarizeCriteria(results){
+ const byCriterion=Object.create(null);let score=0,max=0,correct=0;
+ for(const r of results){score+=r.score;max+=r.max;correct+=Number(r.correct);for(const c of r.criteria){const a=byCriterion[c.id]??={correct:0,total:0,score:0,max:0};a.correct+=Number(c.ok);a.total++;a.score+=c.points;a.max+=c.weight;}}
+ return {score,max,correct,total:results.length,byCriterion};
+}
+
+// Experimental attempt state. Host owns persistence and identity.
+function startAttempt(questions,mode="full"){
+ if(!Array.isArray(questions)||!questions.length||questions.some(q=>typeof q!=="string"||!q)||new Set(questions).size!==questions.length)throw new Error("Invalid questions");
+ return {mode,questions:[...questions],index:0,answers:[]};
+}
+function submitAnswer(state,criteria){
+ if(state.index>=state.questions.length||state.answers.length!==state.index)throw new Error("Already answered or finished");
+ if(!Array.isArray(criteria)||!criteria.length||criteria.some(c=>typeof c.id!=="string"||!c.id||typeof c.ok!=="boolean"||!Number.isFinite(c.weight)||c.weight<=0)||new Set(criteria.map(c=>c.id)).size!==criteria.length)throw new Error("Invalid criteria");
+ return {...state,answers:[...state.answers,{questionId:state.questions[state.index],criteria:criteria.map(c=>({...c}))}]};
+}
+function advance(state){
+ if(state.index>=state.questions.length||state.answers.length!==state.index+1)throw new Error("Answer required");
+ return {...state,index:state.index+1};
+}
+function summarize(state){
+ const byCriterion=Object.create(null);let score=0,max=0,correct=0;const failed=[];
+ for(const a of state.answers){if(a.criteria.every(c=>c.ok))correct++;else failed.push(a.questionId);
+ for(const c of a.criteria){const x=byCriterion[c.id]??={correct:0,total:0,score:0,max:0};x.total++;x.correct+=Number(c.ok);x.max+=c.weight;x.score+=c.ok?c.weight:0;max+=c.weight;score+=c.ok?c.weight:0;}}
+ return {mode:state.mode,answered:state.answers.length,total:state.questions.length,complete:state.index===state.questions.length,correct,score,max,failed,byCriterion};
+}
+function retryFailed(state){
+ const s=summarize(state);if(!s.complete||!s.failed.length)throw new Error("No completed failed questions");
+ return startAttempt(s.failed,"retry");
+}
+
+// Experimental adapter: inclusive UI ranges, half-open diagram spans.
+function toSpan(range,length){
+ if(!Number.isInteger(length)||length<1||!Array.isArray(range)||range.length!==2||!range.every(n=>Number.isInteger(n)&&n>=0&&n<length))throw new RangeError("Invalid range");
+ return {start:Math.min(...range),end:Math.max(...range)+1};
+}
+function toRange(span,length){
+ if(!Number.isInteger(length)||!Number.isInteger(span.start)||!Number.isInteger(span.end)||span.start<0||span.end>length||span.start>=span.end)throw new RangeError("Invalid span");
+ return [span.start,span.end-1];
+}
+function matchesSelection(actual,alternatives,length){
+ const canonical=a=>{if(!Array.isArray(a)||!a.every(n=>Number.isInteger(n)&&n>=0&&n<length)||new Set(a).size!==a.length)throw new RangeError("Invalid selection");return [...a].sort((a,b)=>a-b).join(",");};
+ const key=canonical(actual);return alternatives.some(a=>canonical(a)===key);
+}
+function annotateTokens(tokens,annotations){
+ const roles=new Set(["subordonnant","cible","verbe","selection"]);
+ const out=tokens.map(text=>({text,roles:[]}));
+ for(const a of annotations){if(!roles.has(a.role))throw new Error("Invalid role");const {start,end}=toSpan(a.range,tokens.length);for(let i=start;i<end;i++)if(!out[i].roles.includes(a.role))out[i].roles.push(a.role);}
+ return out;
+}
+
+// Experimental structured syntax diagram; token offsets are half-open.
+function buildDiagram(tokens, clauses) {
+ if(!Array.isArray(tokens)||!tokens.every(t=>typeof t==="string")||!Array.isArray(clauses)) throw new TypeError("Invalid input");
+ const ids=new Set();
+ const nodes=clauses.map(c=>{
+ if(typeof c.id!=="string"||!c.id||ids.has(c.id)||typeof c.label!=="string"||!Number.isInteger(c.start)||!Number.isInteger(c.end)||c.start<0||c.end>tokens.length||c.start>=c.end)throw new Error("Invalid clause");
+ ids.add(c.id);return {...c,children:[]};
+ }).sort((a,b)=>a.start-b.start||b.end-a.end);
+ const root={id:"root",start:0,end:tokens.length,children:[]}, stack=[root];
+ for(const n of nodes){
+ while(stack.length>1&&n.start>=stack.at(-1).end)stack.pop();
+ const p=stack.at(-1);
+ if(n.end>p.end||(p!==root&&n.start===p.start&&n.end===p.end))throw new Error("Crossing or identical spans");
+ p.children.push(n);stack.push(n);
+ }
+ function parts(n){let cursor=n.start;const out=[];for(const child of n.children){if(cursor<child.start)out.push({kind:"text",tokens:tokens.slice(cursor,child.start)});out.push({kind:"clause",id:child.id,label:child.label,parts:parts(child)});cursor=child.end;}if(cursor<n.end)out.push({kind:"text",tokens:tokens.slice(cursor,n.end)});return out;}
+ return parts(root);
+}
+function renderDiagram(document,parts){
+ const root=document.createElement("div");root.className="mbf-syntax-diagram";
+ function append(host,items,depth){for(const p of items){if(p.kind==="text"){host.append(document.createTextNode(p.tokens.join(" ")+" "));}else{const box=document.createElement("div");box.className="mbf-syntax-clause";box.dataset.depth=String(depth%3);const label=document.createElement("small");label.textContent=p.label;box.append(label);append(box,p.parts,depth+1);host.append(box);}}}
+ append(root,parts,0);return root;
+}
+
+
+const questions=[{id:'demo1',relations:[{id:'r1',clauseId:'r',kind:'relative',marker:[5,6],target:[3,5]}],tokens:['Le','marin','observe','les','nuages','qui','s’accumulent','.'],clauses:[{id:'r',label:'Relative',start:5,end:7}],annotations:[{role:'subordonnant',range:[5,5]},{role:'cible',range:[3,4]},{role:'verbe',range:[2,2]},{role:'verbe',range:[6,6]}],rubric:[{id:'subordonnant',weight:1,accepted:[[5]],correction:'« qui » introduit la relative.'},{id:'categorie',weight:1,accepted:['nom'],correction:'La relative complète un groupe nominal.'},{id:'cible',weight:1,accepted:[[4],[3,4]],correction:'« qui » reprend les nuages.'},{id:'nature',weight:1,accepted:['relative'],correction:'Il s’agit d’une relative.'}]},{id:'demo2',relations:[{id:'r2',clauseId:'c',kind:'circonstancielle',target:[0,2]}],tokens:['Nous','partirons','lorsque','le','jour','se','lèvera','.'],clauses:[{id:'c',label:'Circonstancielle de temps',start:2,end:7}],annotations:[{role:'subordonnant',range:[2,2]},{role:'verbe',range:[1,1]},{role:'verbe',range:[5,6]}],rubric:[{id:'subordonnant',weight:1,accepted:[[2]],correction:'« lorsque » introduit la subordonnée.'},{id:'categorie',weight:1,accepted:['proposition'],correction:'Elle précise le moment du départ.'},{id:'nature',weight:1,accepted:['circonstancielle'],correction:'Il s’agit d’une circonstancielle de temps.'}]}];
+let state=beginExercise(questions),selected=[],choice='';const app=document.querySelector('#app');
+function el(tag,text,parent=app){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+function btn(text,fn,parent=app){const b=el('button',text,parent);b.onclick=fn;return b}
+function draw(){app.replaceChildren();if(state.attempt.index===questions.length){const s=exerciseSummary(state);el('h2','Bilan : '+s.score+'/'+s.max);el('p',s.correct+'/'+s.total+' questions entièrement réussies');const labels={subordonnant:'Repérer le subordonnant',categorie:'Identifier la catégorie de rattachement',cible:'Sélectionner l’élément de rattachement',nature:'Identifier la nature'};for(const [id,c] of Object.entries(s.byCriterion)){const row=el('div','');row.className='result-row';el('span',labels[id]||id,row);el('strong',c.score+'/'+c.max,row)}btn('Recommencer',()=>{state=beginExercise(questions);draw()});return}
+const q=questions[state.attempt.index],c=q.rubric[state.step];el('p','Question '+(state.attempt.index+1)+' / '+questions.length);const panel=el('section','');if(state.feedback){el('h2','Correction : '+state.feedback.score+'/'+state.feedback.max,panel);for(const f of state.feedback.criteria){const p=el('p',(f.ok?'✓ ':'✗ ')+f.correction,panel);p.className=f.ok?'correct':'wrong'}const line=el('p','',panel);for(const t of state.correction.tokens){const e=el(t.roles.includes('verbe')?'strong':'span',t.text+' ',line);if(t.roles.includes('subordonnant'))e.style.background='#f9e5a0';if(t.roles.includes('cible'))e.style.background='#cde5cf'}panel.append(renderDiagram(document,state.correction.diagram));panel.append(renderRelations(document,describeRelations(q.tokens,q.clauses,q.relations)));showMemo(q,panel);btn('Continuer',()=>{state=nextQuestion(state);draw()});return}
+const selecting=['subordonnant','cible'].includes(c.id);const prompts={subordonnant:'Sélectionne le subordonnant.',categorie:'Quelle est la catégorie de rattachement ?',cible:'Sélectionne l’élément de rattachement.',nature:'Quelle est la nature de la subordonnée ?'};const progress=el('p','Étape '+(state.step+1)+' sur '+q.rubric.length,panel);progress.className='step-label';el('h2',prompts[c.id],panel);q.tokens.forEach((t,i)=>{if(q.clauses.some(x=>x.start===i))el('span','[',panel).className='bracket';if(selecting){const b=btn(t,()=>{selected=selected.includes(i)?selected.filter(x=>x!==i):[...selected,i];draw()},panel);b.setAttribute('aria-pressed',String(selected.includes(i)));if(c.id==='cible')b.className='target';if(c.id!=='subordonnant'&&state.draft.subordonnant?.includes(i))b.classList.add('marker')}else {const w=el('span',t,panel);w.className='word';if(state.draft.subordonnant?.includes(i))w.classList.add('marker');if(state.draft.cible?.includes(i))w.classList.add('attachment');}if(q.clauses.some(x=>x.end===i+1))el('span',']',panel).className='bracket'});if(!selecting){const options=c.id==='categorie'?[['nom','Nom ou GN'],['verbe','Verbe'],['proposition','Proposition entière']]:[['relative','Relative'],['completive','Conjonctive complétive'],['interrogative','Interrogative indirecte'],['circonstancielle','Circonstancielle']];for(const [v,label] of options){const b=btn(label,()=>{choice=v;draw()},panel);b.setAttribute('aria-pressed',String(choice===v))}}showHint(q,c,panel);const b=btn('Valider cette étape',()=>{state=answerOperation(state,q,selecting?selected:choice);selected=[];choice='';draw()});b.className='primary';b.disabled=selecting?!selected.length:!choice}
+document.querySelector('#blue').onclick=()=>{document.querySelector('main').dataset.series='bleue';document.querySelector('header p').textContent='Série bleue';draw()};document.querySelector('#violet').onclick=drawViolet;draw();
+</script></html>
