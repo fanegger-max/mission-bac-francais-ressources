@@ -1,0 +1,209 @@
+{
+  "modele_id": "MOD-GRAM-003",
+  "serie": "verte",
+  "statut": "propose_a_valider",
+  "questions": [
+    {
+      "id": "gram003-m-v-1",
+      "phrase": "Je ne lui dirai rien.",
+      "forms": [
+        0
+      ],
+      "ref": "Molière, Tartuffe, III, 1",
+      "memo": "Ne et rien expriment la négation.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Molière_-_Œuvres_complètes,_CL,_1888,_tome_03.djvu/373",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-2",
+      "phrase": "Que vous êtes fâcheux !",
+      "forms": [
+        1
+      ],
+      "ref": "Molière, Tartuffe, III, 1",
+      "memo": "Que intensifie l’adjectif.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Molière_-_Œuvres_complètes,_CL,_1888,_tome_03.djvu/373",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-3",
+      "phrase": "Par de pareils objets les âmes sont blessées",
+      "forms": [
+        2
+      ],
+      "ref": "Molière, Tartuffe, III, 2",
+      "memo": "Sont blessées : passif, complément d’agent placé en tête.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l’Imposteur/Édition_Louandre,_1910/Acte_III",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-4",
+      "phrase": "Il faut qu’ils soient seuls.",
+      "forms": [
+        3
+      ],
+      "ref": "Molière, Tartuffe, III, 1",
+      "memo": "Falloir est impersonnel.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Molière_-_Œuvres_complètes,_CL,_1888,_tome_03.djvu/373",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-5",
+      "phrase": "Car le plus lourd fardeau, c’est d’exister sans vivre.",
+      "forms": [
+        4
+      ],
+      "ref": "Hugo, Les Châtiments, IV, IX",
+      "memo": "Le groupe détaché est repris par ce.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Hugo_-_Les_Châtiments_(Hetzel,_1880).djvu/233",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-6",
+      "phrase": "Je le vis, je rougis, je pâlis à sa vue",
+      "forms": [
+        5
+      ],
+      "ref": "Racine, Phèdre, I, 3",
+      "memo": "L’accumulation ne constitue pas une forme emphatique.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_Didot,_1854.djvu/257",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-7",
+      "phrase": "Comme il se radoucit !",
+      "forms": [
+        1
+      ],
+      "ref": "Molière, Tartuffe, III, 2",
+      "memo": "Comme marque l’exclamation.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l’Imposteur/Édition_Louandre,_1910/Acte_III",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-8",
+      "phrase": "Mes yeux ne voyaient plus, je ne pouvais parler",
+      "forms": [
+        0
+      ],
+      "ref": "Racine, Phèdre, I, 3",
+      "memo": "Ne… plus et ne seul avec pouvoir.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_Didot,_1854.djvu/257",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-9",
+      "phrase": "Faut-il de votre éclat voir triompher le Comte, et mourir sans vengeance, ou vivre dans la honte ?",
+      "forms": [
+        3
+      ],
+      "ref": "Corneille, Le Cid, I, 4",
+      "memo": "Falloir reste impersonnel malgré l’inversion interrogative.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/Édition_Marty-Laveaux/Acte_I",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-10",
+      "phrase": "Un trouble s’éleva dans mon âme éperdue",
+      "forms": [
+        5
+      ],
+      "ref": "Racine, Phèdre, I, 3",
+      "memo": "Aucune des cinq formes.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_Didot,_1854.djvu/257",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-11",
+      "phrase": "Vous en serez tantôt instruits plus amplement.",
+      "forms": [
+        2
+      ],
+      "ref": "Racine, Mithridate, scène précédant la scène III (édition Didot, 1854)",
+      "memo": "Serez instruits est au futur de la voix passive : on vous instruira plus amplement de cela.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_Didot,_1854.djvu/214",
+        "verification": "texte_consulte",
+        "ponctuation": "original"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-12",
+      "phrase": "Mais à convoiter, moi, je ne suis point si prompte",
+      "forms": [
+        0,
+        4
+      ],
+      "ref": "Molière, Tartuffe, III, 2",
+      "memo": "Ne… point et détachement de moi repris par je.",
+      "corpus_id": null,
+      "source": {
+        "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l’Imposteur/Édition_Louandre,_1910/Acte_III",
+        "verification": "extrait_atteste",
+        "ponctuation": "extraits isolés, retours de vers supprimés"
+      },
+      "doublons": []
+    }
+  ],
+  "audit": {
+    "index_sha": "4d86782e367ae162e331c303be3542f0263e1529",
+    "entrees": 257
+  },
+  "limites": [
+    "Références des onze autres extraits non revérifiées dans ce lot",
+    "Index partiel",
+    "Pas de recette navigateur"
+  ]
+}
