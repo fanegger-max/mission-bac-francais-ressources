@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.34D",
-  "prochain_lot": "ARCH-04R.4C.34E — prototype trois séries",
+  "dernier_lot": "ARCH-04R.4C.34E",
+  "prochain_lot": "ARCH-04R.4C.34F — tests de non-régression",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -43,6 +43,9 @@
     },
     {
       "path": "variantes/moteur/gram-04-donnees-communes-v2.json"
+    },
+    {
+      "path": "variantes/moteur/gram-04-trois-series-v1.html"
     }
   ],
   "decisions": [
