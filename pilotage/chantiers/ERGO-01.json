@@ -1014,7 +1014,12 @@
       "scope": "copie exacte V3, iframe sandbox allow-scripts, montage uniquement localhost et recette=gram04 dans étape exercices phrase complexe",
       "tests": "syntaxe script prototype et workspace",
       "limits": "V3 historique, non V6 validée; aucune recette navigateur; accès local conditionnel non contrôle autorisation; fichier présent dans branche; pas de remontée résultats ni persistance; registre production non raccordé; blocages ARCH maintenus",
-      "next": "SOCLE-NAV 05 — synchronisation des séries autorisées, sans publication implicite"
+      "next": "SOCLE-NAV 05 — synchronisation des séries autorisées, sans publication implicite",
+      "feedback": {
+        "commit": "04f2ac067f392872c49c333d40653c3714346e02",
+        "scope": "couleurs permanentes, étoiles, retour au choix, reprise en mémoire par série sans confirm",
+        "limits": "syntaxe vérifiée uniquement; pas de persistance après rechargement; autre confirm dans délimitation reste à traiter; modification de copie expérimentale seulement; généralisation à valider avec ARCH"
+      }
     }
   }
 }
