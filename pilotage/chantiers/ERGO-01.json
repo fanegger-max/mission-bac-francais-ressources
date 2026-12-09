@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "SOCLE-04A — Inventaire des 16 composants expérimentaux ARCH",
-  "prochain_lot": "SOCLE-04B — Registre expérimental de rendu, références épinglées et refus par défaut",
+  "dernier_lot": "Réorientation utilisateur — priorité architecture globale et navigation autonome",
+  "prochain_lot": "NAV-01 — Audit de l'accueil, des parcours et des transitions du moteur existant",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -426,5 +426,17 @@
         "exports": []
       }
     ]
+  },
+  "reorientation_navigation": {
+    "socle_04": "suspendu après 04A; acquis conservés",
+    "priorites": [
+      "audit de l'accueil et des entrées",
+      "organisation des espaces et parcours court/long",
+      "navigation et reprise",
+      "progression et bilans",
+      "cohérence graphique et mobile"
+    ],
+    "integration_exercices": "ultérieure, après validation ARCH",
+    "index_consulte": "bede32faf6c885df93f8b370c9794a99a8544ea4"
   }
 }
