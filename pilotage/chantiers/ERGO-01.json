@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-05D — Mode concentration",
-  "prochain_lot": "NAV-05E — Accès contextuel aux aides et ressources",
+  "dernier_lot": "NAV-05E — Aides contextuelles de consultation",
+  "prochain_lot": "NAV-05F — Parcours spécifiques",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -717,6 +717,15 @@
       ],
       "tests": "syntaxe JS vérifiée; inspection statique du toggle sans reconstruction DOM",
       "limites": "pas de test navigateur; mode limité au workspace, navigation générale et étapes visibles; état non persistant après remontage; pas de plein écran"
+    },
+    "aides": {
+      "commits": [
+        "50b9c391968ee2aeed16f10f23f690d4b505cd40",
+        "09588de658d8b03d35ba729c41e8a93e81a61a05"
+      ],
+      "tests": "syntaxe JS vérifiée; inspection statique",
+      "limites": "liens cours et vidéo en nouvel onglet explicitement annoncé; pas d'intégration lecteur ni extension glossaire; mini-tests exclus; pas de test navigateur",
+      "correctif": "renommage locationLabel pour éviter masquage de window.location dans résolution URL"
     }
   }
 }
