@@ -1,0 +1,1703 @@
+{
+  "statut": "experimental",
+  "questions": [
+    {
+      "id": "gram-04-violette-01",
+      "texte": "Le médecin rassure la patiente qui attend les résultats.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "qui attend les résultats",
+          "nature": "relative",
+          "subordonnant": "qui",
+          "cible": "la patiente"
+        }
+      ],
+      "doublons": [],
+      "tokens": [
+        "Le",
+        "médecin",
+        "rassure",
+        "la",
+        "patiente",
+        "qui",
+        "attend",
+        "les",
+        "résultats",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 5,
+          "end": 9,
+          "label": "Relative"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            5,
+            6
+          ],
+          "target": [
+            3,
+            5
+          ],
+          "kind": "relative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  5
+                ]
+              ],
+              "correction": "Subordonnant : qui"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "nom"
+              ],
+              "correction": "Rattachement : la patiente"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  3,
+                  4
+                ],
+                [
+                  4
+                ]
+              ],
+              "correction": "Élément de rattachement : la patiente"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "relative"
+              ],
+              "correction": "Relative"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-02",
+      "texte": "La directrice annonce que les inscriptions ouvriront lundi.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "que les inscriptions ouvriront lundi",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "annonce"
+        }
+      ],
+      "doublons": [],
+      "tokens": [
+        "La",
+        "directrice",
+        "annonce",
+        "que",
+        "les",
+        "inscriptions",
+        "ouvriront",
+        "lundi",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 3,
+          "end": 8,
+          "label": "Conjonctive complétive"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            3,
+            4
+          ],
+          "target": [
+            2,
+            3
+          ],
+          "kind": "completive",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  3
+                ]
+              ],
+              "correction": "Subordonnant : que"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "verbe"
+              ],
+              "correction": "Rattachement : annonce"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  2
+                ]
+              ],
+              "correction": "Élément de rattachement : annonce"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "completive"
+              ],
+              "correction": "Conjonctive complétive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-03",
+      "texte": "Même si le vent souffle fort, les pêcheurs restent au port.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "Même si le vent souffle fort",
+          "nature": "circonstancielle",
+          "subordonnant": "Même si",
+          "cible": "les pêcheurs restent au port"
+        }
+      ],
+      "doublons": [],
+      "tokens": [
+        "Même",
+        "si",
+        "le",
+        "vent",
+        "souffle",
+        "fort",
+        ",",
+        "les",
+        "pêcheurs",
+        "restent",
+        "au",
+        "port",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 0,
+          "end": 6,
+          "label": "Circonstancielle"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            0,
+            2
+          ],
+          "target": [
+            7,
+            12
+          ],
+          "kind": "circonstancielle",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  0,
+                  1
+                ]
+              ],
+              "correction": "Subordonnant : Même si"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "proposition"
+              ],
+              "correction": "Rattachement : les pêcheurs restent au port"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "circonstancielle"
+              ],
+              "correction": "Circonstancielle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-04",
+      "texte": "Quand la cloche retentit, les élèves rangent les cahiers qu’ils ont utilisés.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "Quand la cloche retentit",
+          "nature": "circonstancielle",
+          "subordonnant": "Quand",
+          "cible": "les élèves rangent les cahiers qu’ils ont utilisés"
+        },
+        {
+          "texte": "qu’ils ont utilisés",
+          "nature": "relative",
+          "subordonnant": "qu’",
+          "cible": "les cahiers"
+        }
+      ],
+      "doublons": [],
+      "tokens": [
+        "Quand",
+        "la",
+        "cloche",
+        "retentit",
+        ",",
+        "les",
+        "élèves",
+        "rangent",
+        "les",
+        "cahiers",
+        "qu’",
+        "ils",
+        "ont",
+        "utilisés",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 0,
+          "end": 4,
+          "label": "Circonstancielle"
+        },
+        {
+          "id": "s1",
+          "start": 10,
+          "end": 14,
+          "label": "Relative"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            0,
+            1
+          ],
+          "target": [
+            5,
+            14
+          ],
+          "kind": "circonstancielle",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  0
+                ]
+              ],
+              "correction": "Subordonnant : Quand"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "proposition"
+              ],
+              "correction": "Rattachement : les élèves rangent les cahiers qu’ils ont utilisés"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "circonstancielle"
+              ],
+              "correction": "Circonstancielle"
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "marker": [
+            10,
+            11
+          ],
+          "target": [
+            8,
+            10
+          ],
+          "kind": "relative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  10
+                ]
+              ],
+              "correction": "Subordonnant : qu’"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "nom"
+              ],
+              "correction": "Rattachement : les cahiers"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  8,
+                  9
+                ],
+                [
+                  9
+                ]
+              ],
+              "correction": "Élément de rattachement : les cahiers"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "relative"
+              ],
+              "correction": "Relative"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-05",
+      "texte": "Le libraire affirme que le colis est arrivé et que les livres sont disponibles.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "que le colis est arrivé",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "affirme"
+        },
+        {
+          "texte": "que les livres sont disponibles",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "affirme"
+        }
+      ],
+      "doublons": [],
+      "tokens": [
+        "Le",
+        "libraire",
+        "affirme",
+        "que",
+        "le",
+        "colis",
+        "est",
+        "arrivé",
+        "et",
+        "que",
+        "les",
+        "livres",
+        "sont",
+        "disponibles",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 3,
+          "end": 8,
+          "label": "Conjonctive complétive"
+        },
+        {
+          "id": "s1",
+          "start": 9,
+          "end": 14,
+          "label": "Conjonctive complétive"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            3,
+            4
+          ],
+          "target": [
+            2,
+            3
+          ],
+          "kind": "completive",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  3
+                ]
+              ],
+              "correction": "Subordonnant : que"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "verbe"
+              ],
+              "correction": "Rattachement : affirme"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  2
+                ]
+              ],
+              "correction": "Élément de rattachement : affirme"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "completive"
+              ],
+              "correction": "Conjonctive complétive"
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "marker": [
+            9,
+            10
+          ],
+          "target": [
+            2,
+            3
+          ],
+          "kind": "completive",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  9
+                ]
+              ],
+              "correction": "Subordonnant : que"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "verbe"
+              ],
+              "correction": "Rattachement : affirme"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  2
+                ]
+              ],
+              "correction": "Élément de rattachement : affirme"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "completive"
+              ],
+              "correction": "Conjonctive complétive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-06",
+      "texte": "La chercheuse ignore pourquoi la machine s’est arrêtée et quand elle redémarrera.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "pourquoi la machine s’est arrêtée",
+          "nature": "interrogative",
+          "subordonnant": "pourquoi",
+          "cible": "ignore"
+        },
+        {
+          "texte": "quand elle redémarrera",
+          "nature": "interrogative",
+          "subordonnant": "quand",
+          "cible": "ignore"
+        }
+      ],
+      "doublons": [],
+      "tokens": [
+        "La",
+        "chercheuse",
+        "ignore",
+        "pourquoi",
+        "la",
+        "machine",
+        "s’",
+        "est",
+        "arrêtée",
+        "et",
+        "quand",
+        "elle",
+        "redémarrera",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 3,
+          "end": 9,
+          "label": "Interrogative indirecte"
+        },
+        {
+          "id": "s1",
+          "start": 10,
+          "end": 13,
+          "label": "Interrogative indirecte"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            3,
+            4
+          ],
+          "target": [
+            2,
+            3
+          ],
+          "kind": "interrogative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  3
+                ]
+              ],
+              "correction": "Subordonnant : pourquoi"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "verbe"
+              ],
+              "correction": "Rattachement : ignore"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  2
+                ]
+              ],
+              "correction": "Élément de rattachement : ignore"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "interrogative"
+              ],
+              "correction": "Interrogative indirecte"
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "marker": [
+            10,
+            11
+          ],
+          "target": [
+            2,
+            3
+          ],
+          "kind": "interrogative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  10
+                ]
+              ],
+              "correction": "Subordonnant : quand"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "verbe"
+              ],
+              "correction": "Rattachement : ignore"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  2
+                ]
+              ],
+              "correction": "Élément de rattachement : ignore"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "interrogative"
+              ],
+              "correction": "Interrogative indirecte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-07",
+      "texte": "Le capitaine pense que le bateau qui longe la côte rejoindra le port.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "que le bateau qui longe la côte rejoindra le port",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "pense"
+        },
+        {
+          "texte": "qui longe la côte",
+          "nature": "relative",
+          "subordonnant": "qui",
+          "cible": "le bateau"
+        }
+      ],
+      "doublons": [],
+      "tokens": [
+        "Le",
+        "capitaine",
+        "pense",
+        "que",
+        "le",
+        "bateau",
+        "qui",
+        "longe",
+        "la",
+        "côte",
+        "rejoindra",
+        "le",
+        "port",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 3,
+          "end": 13,
+          "label": "Conjonctive complétive"
+        },
+        {
+          "id": "s1",
+          "start": 6,
+          "end": 10,
+          "label": "Relative"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            3,
+            4
+          ],
+          "target": [
+            2,
+            3
+          ],
+          "kind": "completive",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  3
+                ]
+              ],
+              "correction": "Subordonnant : que"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "verbe"
+              ],
+              "correction": "Rattachement : pense"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  2
+                ]
+              ],
+              "correction": "Élément de rattachement : pense"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "completive"
+              ],
+              "correction": "Conjonctive complétive"
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "marker": [
+            6,
+            7
+          ],
+          "target": [
+            4,
+            6
+          ],
+          "kind": "relative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  6
+                ]
+              ],
+              "correction": "Subordonnant : qui"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "nom"
+              ],
+              "correction": "Rattachement : le bateau"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  4,
+                  5
+                ],
+                [
+                  5
+                ]
+              ],
+              "correction": "Élément de rattachement : le bateau"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "relative"
+              ],
+              "correction": "Relative"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-08",
+      "texte": "Le musicien qui souhaite que le concert commence tôt vérifie son instrument.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "qui souhaite que le concert commence tôt",
+          "nature": "relative",
+          "subordonnant": "qui",
+          "cible": "Le musicien"
+        },
+        {
+          "texte": "que le concert commence tôt",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "souhaite"
+        }
+      ],
+      "doublons": [],
+      "tokens": [
+        "Le",
+        "musicien",
+        "qui",
+        "souhaite",
+        "que",
+        "le",
+        "concert",
+        "commence",
+        "tôt",
+        "vérifie",
+        "son",
+        "instrument",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 2,
+          "end": 9,
+          "label": "Relative"
+        },
+        {
+          "id": "s1",
+          "start": 4,
+          "end": 9,
+          "label": "Conjonctive complétive"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            2,
+            3
+          ],
+          "target": [
+            0,
+            2
+          ],
+          "kind": "relative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  2
+                ]
+              ],
+              "correction": "Subordonnant : qui"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "nom"
+              ],
+              "correction": "Rattachement : Le musicien"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1
+                ]
+              ],
+              "correction": "Élément de rattachement : Le musicien"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "relative"
+              ],
+              "correction": "Relative"
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "marker": [
+            4,
+            5
+          ],
+          "target": [
+            3,
+            4
+          ],
+          "kind": "completive",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  4
+                ]
+              ],
+              "correction": "Subordonnant : que"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "verbe"
+              ],
+              "correction": "Rattachement : souhaite"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  3
+                ]
+              ],
+              "correction": "Élément de rattachement : souhaite"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "completive"
+              ],
+              "correction": "Conjonctive complétive"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-09",
+      "texte": "La responsable explique que les portes resteront fermées tant que les travaux dureront.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "que les portes resteront fermées tant que les travaux dureront",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "explique"
+        },
+        {
+          "texte": "tant que les travaux dureront",
+          "nature": "circonstancielle",
+          "subordonnant": "tant que",
+          "cible": "les portes resteront fermées"
+        }
+      ],
+      "doublons": [],
+      "tokens": [
+        "La",
+        "responsable",
+        "explique",
+        "que",
+        "les",
+        "portes",
+        "resteront",
+        "fermées",
+        "tant",
+        "que",
+        "les",
+        "travaux",
+        "dureront",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 3,
+          "end": 13,
+          "label": "Conjonctive complétive"
+        },
+        {
+          "id": "s1",
+          "start": 8,
+          "end": 13,
+          "label": "Circonstancielle"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            3,
+            4
+          ],
+          "target": [
+            2,
+            3
+          ],
+          "kind": "completive",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  3
+                ]
+              ],
+              "correction": "Subordonnant : que"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "verbe"
+              ],
+              "correction": "Rattachement : explique"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  2
+                ]
+              ],
+              "correction": "Élément de rattachement : explique"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "completive"
+              ],
+              "correction": "Conjonctive complétive"
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "marker": [
+            8,
+            10
+          ],
+          "target": [
+            4,
+            8
+          ],
+          "kind": "circonstancielle",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  8,
+                  9
+                ]
+              ],
+              "correction": "Subordonnant : tant que"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "proposition"
+              ],
+              "correction": "Rattachement : les portes resteront fermées"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "circonstancielle"
+              ],
+              "correction": "Circonstancielle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-10",
+      "texte": "On vient de débiter, madame, une nouvelle\nQue je ne savois pas, et qui sans doute est belle.",
+      "auteur": "Molière",
+      "oeuvre": "Tartuffe, II, IV, Chasles 1888",
+      "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l%E2%80%99Imposteur/%C3%89dition_Chasles%2C_1888",
+      "origine": "citation",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "Que je ne savois pas",
+          "nature": "relative",
+          "subordonnant": "Que",
+          "cible": "une nouvelle"
+        },
+        {
+          "texte": "qui sans doute est belle",
+          "nature": "relative",
+          "subordonnant": "qui",
+          "cible": "une nouvelle"
+        }
+      ],
+      "doublons": [],
+      "statut": "candidat_a_valider",
+      "tokens": [
+        "On",
+        "vient",
+        "de",
+        "débiter",
+        ",",
+        "madame",
+        ",",
+        "une",
+        "nouvelle",
+        "Que",
+        "je",
+        "ne",
+        "savois",
+        "pas",
+        ",",
+        "et",
+        "qui",
+        "sans",
+        "doute",
+        "est",
+        "belle",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 9,
+          "end": 14,
+          "label": "Relative"
+        },
+        {
+          "id": "s1",
+          "start": 16,
+          "end": 21,
+          "label": "Relative"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            9,
+            10
+          ],
+          "target": [
+            7,
+            9
+          ],
+          "kind": "relative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  9
+                ]
+              ],
+              "correction": "Subordonnant : Que"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "nom"
+              ],
+              "correction": "Rattachement : une nouvelle"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  7,
+                  8
+                ],
+                [
+                  8
+                ]
+              ],
+              "correction": "Élément de rattachement : une nouvelle"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "relative"
+              ],
+              "correction": "Relative"
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "marker": [
+            16,
+            17
+          ],
+          "target": [
+            7,
+            9
+          ],
+          "kind": "relative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  16
+                ]
+              ],
+              "correction": "Subordonnant : qui"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "nom"
+              ],
+              "correction": "Rattachement : une nouvelle"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  7,
+                  8
+                ],
+                [
+                  8
+                ]
+              ],
+              "correction": "Élément de rattachement : une nouvelle"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "relative"
+              ],
+              "correction": "Relative"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-11",
+      "texte": "Si l’on vient pour me voir, je vais aux prisonniers\nDes aumônes que j’ai, partager les deniers.",
+      "auteur": "Molière",
+      "oeuvre": "Tartuffe, III, 2, Louandre 1910",
+      "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l%E2%80%99Imposteur/%C3%89dition_Louandre%2C_1910/Acte_III",
+      "origine": "citation",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "Si l’on vient pour me voir",
+          "nature": "circonstancielle",
+          "subordonnant": "Si",
+          "cible": "je vais aux prisonniers Des aumônes que j’ai, partager les deniers"
+        },
+        {
+          "texte": "que j’ai",
+          "nature": "relative",
+          "subordonnant": "que",
+          "cible": "Des aumônes"
+        }
+      ],
+      "doublons": [],
+      "statut": "candidat_a_valider",
+      "tokens": [
+        "Si",
+        "l’",
+        "on",
+        "vient",
+        "pour",
+        "me",
+        "voir",
+        ",",
+        "je",
+        "vais",
+        "aux",
+        "prisonniers",
+        "Des",
+        "aumônes",
+        "que",
+        "j’",
+        "ai",
+        ",",
+        "partager",
+        "les",
+        "deniers",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 0,
+          "end": 7,
+          "label": "Circonstancielle"
+        },
+        {
+          "id": "s1",
+          "start": 14,
+          "end": 17,
+          "label": "Relative"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            0,
+            1
+          ],
+          "target": [
+            8,
+            21
+          ],
+          "kind": "circonstancielle",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  0
+                ]
+              ],
+              "correction": "Subordonnant : Si"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "proposition"
+              ],
+              "correction": "Rattachement : je vais aux prisonniers Des aumônes que j’ai, partager les deniers"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "circonstancielle"
+              ],
+              "correction": "Circonstancielle"
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "marker": [
+            14,
+            15
+          ],
+          "target": [
+            12,
+            14
+          ],
+          "kind": "relative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  14
+                ]
+              ],
+              "correction": "Subordonnant : que"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "nom"
+              ],
+              "correction": "Rattachement : Des aumônes"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  12,
+                  13
+                ],
+                [
+                  13
+                ]
+              ],
+              "correction": "Élément de rattachement : Des aumônes"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "relative"
+              ],
+              "correction": "Relative"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gram-04-violette-12",
+      "texte": "Vraiment, je ne sais pas si c’est un bruit qui part\nDe quelque conjecture ou d’un coup de hasard ;\nMais de ce mariage on m’a dit la nouvelle,\nEt j’ai traité cela de pure bagatelle.",
+      "auteur": "Molière",
+      "oeuvre": "Tartuffe, II, 2, Louandre 1910",
+      "url": "https://fr.wikisource.org/wiki/Page:Moli%C3%A8re_-_%C3%89dition_Louandre%2C_1910%2C_tome_2.djvu/402",
+      "origine": "citation",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "si c’est un bruit qui part\nDe quelque conjecture ou d’un coup de hasard",
+          "nature": "interrogative",
+          "subordonnant": "si",
+          "cible": "sais"
+        },
+        {
+          "texte": "qui part\nDe quelque conjecture ou d’un coup de hasard",
+          "nature": "relative",
+          "subordonnant": "qui",
+          "cible": "un bruit"
+        }
+      ],
+      "doublons": [],
+      "statut": "candidat_a_valider",
+      "tokens": [
+        "Vraiment",
+        ",",
+        "je",
+        "ne",
+        "sais",
+        "pas",
+        "si",
+        "c’",
+        "est",
+        "un",
+        "bruit",
+        "qui",
+        "part",
+        "De",
+        "quelque",
+        "conjecture",
+        "ou",
+        "d’",
+        "un",
+        "coup",
+        "de",
+        "hasard",
+        ";",
+        "Mais",
+        "de",
+        "ce",
+        "mariage",
+        "on",
+        "m’",
+        "a",
+        "dit",
+        "la",
+        "nouvelle",
+        ",",
+        "Et",
+        "j’",
+        "ai",
+        "traité",
+        "cela",
+        "de",
+        "pure",
+        "bagatelle",
+        "."
+      ],
+      "spans": [
+        {
+          "id": "s0",
+          "start": 6,
+          "end": 22,
+          "label": "Interrogative indirecte"
+        },
+        {
+          "id": "s1",
+          "start": 11,
+          "end": 22,
+          "label": "Relative"
+        }
+      ],
+      "analyses": [
+        {
+          "id": "s0",
+          "marker": [
+            6,
+            7
+          ],
+          "target": [
+            4,
+            5
+          ],
+          "kind": "interrogative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  6
+                ]
+              ],
+              "correction": "Subordonnant : si"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "verbe"
+              ],
+              "correction": "Rattachement : sais"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  4
+                ]
+              ],
+              "correction": "Élément de rattachement : sais"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "interrogative"
+              ],
+              "correction": "Interrogative indirecte"
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "marker": [
+            11,
+            12
+          ],
+          "target": [
+            9,
+            11
+          ],
+          "kind": "relative",
+          "rubric": [
+            {
+              "id": "subordonnant",
+              "weight": 1,
+              "accepted": [
+                [
+                  11
+                ]
+              ],
+              "correction": "Subordonnant : qui"
+            },
+            {
+              "id": "categorie",
+              "weight": 1,
+              "accepted": [
+                "nom"
+              ],
+              "correction": "Rattachement : un bruit"
+            },
+            {
+              "id": "cible",
+              "weight": 1,
+              "accepted": [
+                [
+                  9,
+                  10
+                ],
+                [
+                  10
+                ]
+              ],
+              "correction": "Élément de rattachement : un bruit"
+            },
+            {
+              "id": "nature",
+              "weight": 1,
+              "accepted": [
+                "relative"
+              ],
+              "correction": "Relative"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "limites": [
+    "Barème non validé",
+    "Sélection du nom seul à vérifier individuellement",
+    "Rattachement circonstanciel enchâssé à confirmer",
+    "Pas de test navigateur"
+  ]
+}
