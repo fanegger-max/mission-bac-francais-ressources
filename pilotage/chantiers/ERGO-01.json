@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "ERGO-01D — Maquette sélection validée; CSS ciblé ajouté à index.html.",
-  "prochain_lot": "ERGO-01E — Aperçu navigateur cumulatif, puis harmonisation du parcours.",
+  "dernier_lot": "ERGO-01F — Maquette parcours validée; repères de type ajoutés aux étapes et CSS associé.",
+  "prochain_lot": "ERGO-01G — Aperçu cumulatif et harmonisation mémorisation/bilan.",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -57,6 +57,18 @@
       "ref": "ergo/01c-couleurs-accueil",
       "blob": "2172fdb6bb60facf62f8f4ed35fe6066bf2d7c1e",
       "pr": 2
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "ref": "ergo/01c-couleurs-accueil",
+      "path": "js/parcours-workspace.js",
+      "blob": "6b9d06693e8dd32c3d681063bf8a13c9373695b3"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "ref": "ergo/01c-couleurs-accueil",
+      "path": "index.html",
+      "blob": "0ae2329ebee6e67d63763d617e5a95f58766bc76"
     }
   ],
   "decisions": [
@@ -67,7 +79,8 @@
     "Préparer les changements sur prototype HTML indépendant, avec validation visuelle progressive avant toute intégration.",
     "Ne modifier ni index partagé, ni identifiants, ni contrats pédagogiques, ni ressources, ni fiches des autres chantiers; aucun Codex mobilisé pour ce cadrage.",
     "Maquette ERGO-01C validée : accueil bleu brume, raccourci vocabulaire vert sauge, fiche oral terracotta; conserver textes, mascotte et liens.",
-    "Catégories actives bleu brume, notions cochées et sélection vert sauge; aucune modification des données ou interactions."
+    "Catégories actives bleu brume, notions cochées et sélection vert sauge; aucune modification des données ou interactions.",
+    "Maquette accueil ERGO-01E acceptée par utilisateur; parcours F validé; cours/vidéo bleu, exercices/test vert, rappel lavande, étapes mixtes bleu avec repère pratique vert; types inconnus neutres."
   ],
   "blocages": [
     "Rendu navigateur de la branche non vérifié; codes exacts de la dernière version enseignant non confirmés.",
@@ -89,7 +102,8 @@
     "tests_regression": "non effectués",
     "publication_outils": "aucune",
     "scripts_et_href_identiques": true,
-    "ergo_01d": "Ajout CSS uniquement vérifié par comparaison textuelle; navigateur non testé."
+    "ergo_01d": "Ajout CSS uniquement vérifié par comparaison textuelle; navigateur non testé.",
+    "ergo_01f": "Insertion unique vérifiée; pas de test navigateur ni de non-régression automatisée."
   },
   "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
