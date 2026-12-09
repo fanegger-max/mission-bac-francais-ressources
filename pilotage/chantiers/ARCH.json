@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.34G.15 — recette V6 et fiche candidate",
-  "prochain_lot": "Validation pédagogique et parité enseignant",
+  "dernier_lot": "ARCH-04R.4C.34G.16 — parité partielle",
+  "prochain_lot": "Récupérer référence enseignant définitive et résoudre écarts",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -73,6 +73,9 @@
     },
     {
       "path": "modeles-pedagogiques/grammaire/MOD-GRAM-001.json"
+    },
+    {
+      "path": "validation/gram-04-parite-enseignant-v1.json"
     }
   ],
   "decisions": [
