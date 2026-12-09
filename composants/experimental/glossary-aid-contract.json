@@ -1,0 +1,26 @@
+{
+  "statut": "experimental",
+  "source": "glossaire/index.json",
+  "audit": {
+    "count": 1218,
+    "grammaire": "Aucune entrée trouvée par recherche des termes ciblés dans mot et categories; variantes non auditées"
+  },
+  "regles": [
+    "Identifiant explicite et validé",
+    "Disponibilité avant/après définie par question",
+    "Aucune définition inventée si absente",
+    "Aide à la demande dans le même espace"
+  ],
+  "lacunes": [
+    "antécédent",
+    "subordonnant",
+    "pronom relatif",
+    "conjonction de subordination",
+    "enchâssement",
+    "proposition subordonnée",
+    "complétive",
+    "circonstancielle",
+    "interrogation indirecte"
+  ],
+  "integration": "Chargement des fichiers, interface et validation pédagogique à réaliser"
+}
