@@ -1,0 +1,17 @@
+import assert from "node:assert/strict";
+import {toggleClause,compareClauses,clauseMarkers} from "./multi-clause.mjs";
+let r=toggleClause([],3,11,12);
+r=toggleClause(r,6,9,12);
+assert.equal(r.length,2);
+assert.equal(compareClauses(r,[[3,11],[6,9]],12).correct,true);
+assert.equal(compareClauses(r,[[6,9],[3,11]],12).correct,true);
+assert.equal(compareClauses([[3,11]],r,12).missing.length,1);
+assert.equal(compareClauses([[3,10],[6,9]],r,12).extra.length,1);
+assert.equal(toggleClause(r,9,6,12).length,1);
+assert.equal(toggleClause(r,0,2,12).length,3);
+assert.equal(clauseMarkers(r,12)[6].open.length,1);
+assert.equal(clauseMarkers([[3,11],[3,9]],12)[3].open[0].end,11);
+assert.equal(clauseMarkers([[3,11],[6,11]],12)[11].close[0].start,6);
+assert.equal(compareClauses([[3,8],[6,11]],r,12).correct,false);
+assert.throws(()=>toggleClause([],0,12,12));
+assert.throws(()=>compareClauses([[3,11],[3,11]],r,12));
