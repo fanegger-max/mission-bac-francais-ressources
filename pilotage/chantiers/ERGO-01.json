@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-04A — Audit durée et guidage",
-  "prochain_lot": "NAV-04B — Définir les règles de composition des parcours",
+  "dernier_lot": "NAV-04B — Politique expérimentale de recommandation",
+  "prochain_lot": "NAV-04C — Affiner les priorités, durées et parcours multiparties",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -561,6 +561,12 @@
       "complète 15–25 min",
       "approfondie 30 min et plus"
     ],
-    "limites": "durées non mesurées; aucun changement moteur; scripts examinés ne montrent pas de durée globale"
+    "limites": "durées non mesurées; aucun changement moteur; scripts examinés ne montrent pas de durée globale",
+    "policy": {
+      "path": "js/experimental/navigation/path-policy.mjs",
+      "commit": "46d2873c99ec9d742ad54282b653deace8c1ade0",
+      "tests": "83 modules, priorité module faible, mini-tests conservés",
+      "limites": "non raccordé; priorités au niveau module uniquement; aucun budget temporel; tâches multiparties non détaillées; guidage non disponible pour tous; statut mini-test non renseigné"
+    }
   }
 }
