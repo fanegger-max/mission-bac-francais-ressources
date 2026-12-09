@@ -1,0 +1,668 @@
+{
+  "id": "phrase-complexe-04",
+  "version": 1,
+  "notion_id": "grammaire.subordonnees",
+  "statut": "brouillon_reconstitution",
+  "source": "corpus/index.json",
+  "series": [
+    {
+      "id": "bleue",
+      "niveau": "bleue",
+      "questions": [
+        {
+          "id": "phrase-complexe-04-bleue-01",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "relative:qui sujet",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-02",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "completive:espoir",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-03",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "circonstancielle:temps",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-04",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "interrogative indirecte:totale si",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-05",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "relative:que COD",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-06",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "completive:declaration",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-07",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "circonstancielle:cause",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-08",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "interrogative indirecte:pourquoi",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-09",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "relative:où lieu",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-10",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "completive:subjonctif",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-11",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "circonstancielle:condition",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-bleue-12",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "interrogative indirecte:où",
+            "origine": "phrase_construite"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        }
+      ]
+    },
+    {
+      "id": "verte",
+      "niveau": "verte",
+      "questions": [
+        {
+          "id": "phrase-complexe-04-verte-01",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "relative:que COD",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-02",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "completive:que",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-03",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "interrogative indirecte:comment",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-04",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "circonstancielle:condition",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-05",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "completive:subjonctif",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-06",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "completive:que",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-07",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "relative:où",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-08",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "interrogative indirecte:pourquoi",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-09",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "circonstancielle:temps",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-10",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "relative:dont",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-11",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "interrogative indirecte:si",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-verte-12",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "identification_guidee_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "circonstancielle:cause",
+            "origine": "citation_litteraire_verifiee"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        }
+      ]
+    },
+    {
+      "id": "violette",
+      "niveau": "violette",
+      "questions": [
+        {
+          "id": "phrase-complexe-04-violette-01",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "relative:qui",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-02",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "completive:que",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-03",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "circonstancielle:concession",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-04",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "circonstancielle temps + relative",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-05",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "circonstancielle cause + completive",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-06",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "deux interrogatives indirectes coordonnées",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-07",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "relative enchâssée dans complétive",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-08",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "complétive enchâssée dans relative",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-09",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "circonstancielle enchâssée dans interrogative indirecte (rattachement à confirmer)",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-10",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "deux relatives coordonnées",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-11",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "deux relatives coordonnées",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        },
+        {
+          "id": "phrase-complexe-04-violette-12",
+          "competence_ids": [
+            "grammaire.subordonnees.identifier_nature"
+          ],
+          "consigne": "Identifier la nature de la ou des subordonnées (formulation exacte à confirmer)",
+          "interaction": "delimitation_autonome_a_confirmer",
+          "contraintes_corpus": {
+            "profil": "relative enchâssée dans interrogative indirecte",
+            "origine": "mixte"
+          },
+          "principes_correction": "Justifier la nature par les indices syntaxiques pertinents; contextualiser la correction."
+        }
+      ]
+    }
+  ],
+  "limites": [
+    "Reconstitution depuis le corpus proposé, non depuis le prototype validé",
+    "Consignes, interactions et analyses à confirmer",
+    "Références littéraires non validées",
+    "Ne pas publier"
+  ],
+  "correspondances_provisoires": {
+    "modele_id": "phrase-complexe-04",
+    "modele_version": 1,
+    "support": "espace_enseignant",
+    "statut": "inventaire_non_executable",
+    "series": [
+      {
+        "serie_id": "bleue",
+        "questions": [
+          {
+            "question_id": "phrase-complexe-04-bleue-01",
+            "corpus_id": "corpus-sub-04-bleue-01"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-02",
+            "corpus_id": "corpus-sub-04-bleue-02"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-03",
+            "corpus_id": "corpus-sub-04-bleue-03"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-04",
+            "corpus_id": "corpus-sub-04-bleue-04"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-05",
+            "corpus_id": "corpus-sub-04-bleue-05"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-06",
+            "corpus_id": "corpus-sub-04-bleue-06"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-07",
+            "corpus_id": "corpus-sub-04-bleue-07"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-08",
+            "corpus_id": "corpus-sub-04-bleue-08"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-09",
+            "corpus_id": "corpus-sub-04-bleue-09"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-10",
+            "corpus_id": "corpus-sub-04-bleue-10"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-11",
+            "corpus_id": "corpus-sub-04-bleue-11"
+          },
+          {
+            "question_id": "phrase-complexe-04-bleue-12",
+            "corpus_id": "corpus-sub-04-bleue-12"
+          }
+        ]
+      },
+      {
+        "serie_id": "verte",
+        "questions": [
+          {
+            "question_id": "phrase-complexe-04-verte-01",
+            "corpus_id": "corpus-sub-04-verte-01"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-02",
+            "corpus_id": "corpus-sub-04-verte-02"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-03",
+            "corpus_id": "corpus-sub-04-verte-03"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-04",
+            "corpus_id": "corpus-sub-04-verte-04"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-05",
+            "corpus_id": "corpus-sub-04-verte-05"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-06",
+            "corpus_id": "corpus-sub-04-verte-06"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-07",
+            "corpus_id": "corpus-sub-04-verte-07"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-08",
+            "corpus_id": "corpus-sub-04-verte-08"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-09",
+            "corpus_id": "corpus-sub-04-verte-09"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-10",
+            "corpus_id": "corpus-sub-04-verte-10"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-11",
+            "corpus_id": "corpus-sub-04-verte-11"
+          },
+          {
+            "question_id": "phrase-complexe-04-verte-12",
+            "corpus_id": "corpus-sub-04-verte-12"
+          }
+        ]
+      },
+      {
+        "serie_id": "violette",
+        "questions": [
+          {
+            "question_id": "phrase-complexe-04-violette-01",
+            "corpus_id": "corpus-sub-04-violette-01"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-02",
+            "corpus_id": "corpus-sub-04-violette-02"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-03",
+            "corpus_id": "corpus-sub-04-violette-03"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-04",
+            "corpus_id": "corpus-sub-04-violette-04"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-05",
+            "corpus_id": "corpus-sub-04-violette-05"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-06",
+            "corpus_id": "corpus-sub-04-violette-06"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-07",
+            "corpus_id": "corpus-sub-04-violette-07"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-08",
+            "corpus_id": "corpus-sub-04-violette-08"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-09",
+            "corpus_id": "corpus-sub-04-violette-09"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-10",
+            "corpus_id": "corpus-sub-04-violette-10"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-11",
+            "corpus_id": "corpus-sub-04-violette-11"
+          },
+          {
+            "question_id": "phrase-complexe-04-violette-12",
+            "corpus_id": "corpus-sub-04-violette-12"
+          }
+        ]
+      }
+    ]
+  }
+}
