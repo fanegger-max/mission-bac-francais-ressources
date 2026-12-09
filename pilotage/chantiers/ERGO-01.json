@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-06E — Panneau de cours adaptatif expérimental",
-  "prochain_lot": "NAV-06F — Transitions vers la mémorisation",
+  "dernier_lot": "NAV-06F — Repères de restitution de mémoire",
+  "prochain_lot": "NAV-06G — Ressources incompatibles et secours",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -814,6 +814,11 @@
       ],
       "tests": "syntaxe JS après retrait import/export",
       "limites": "non raccordé, pas de test DOM/navigateur; double action pour ouvrir iframe; seuil viewport 1000px, pas largeur conteneur; iframe conservée masquée et peut continuer à jouer; politique d'aide à appliquer par appelant, exclure mini-tests; compatibilité WordPress non vérifiée"
+    },
+    "memory_transition": {
+      "commit": "9a0872d3212478fd831cad53347538d062d6614a",
+      "tests": "syntaxe JS vérifiée",
+      "limites": "compteur de champs non vides, pas évaluation ni sauvegarde; pas de test DOM; consigne suppose notion déjà travaillée même si accès direct; aides et durées inchangées; cache script à actualiser avant validation"
     }
   }
 }
