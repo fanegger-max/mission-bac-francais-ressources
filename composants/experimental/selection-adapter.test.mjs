@@ -1,0 +1,13 @@
+import assert from "node:assert/strict";
+import {toSpan,toRange,matchesSelection,annotateTokens} from "./selection-adapter.mjs";
+assert.deepEqual(toSpan([3,1],5),{start:1,end:4});
+assert.deepEqual(toSpan([4,4],5),{start:4,end:5});
+assert.deepEqual(toRange({start:0,end:5},5),[0,4]);
+assert.throws(()=>toSpan([0,5],5));
+assert.throws(()=>toRange({start:2,end:2},5));
+assert.equal(matchesSelection([3],[[2,3],[3]],5),true);
+assert.equal(matchesSelection([3,2],[[2,3]],5),true);
+assert.equal(matchesSelection([1,3],[[2,3],[3]],5),false);
+assert.throws(()=>matchesSelection([3,3],[[3]],5));
+assert.deepEqual(annotateTokens(["a","b"],[{role:"cible",range:[0,1]},{role:"verbe",range:[1,1]}])[1].roles,["cible","verbe"]);
+assert.throws(()=>annotateTokens(["a"],[{role:"unknown",range:[0,0]}]));
