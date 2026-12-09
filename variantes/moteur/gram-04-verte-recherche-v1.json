@@ -1,0 +1,74 @@
+{
+  "statut": "recherche_partielle",
+  "candidates": [
+    {
+      "texte": "Si le terme est impropre, ou le tour vicieux : Mon esprit n’admet point un pompeux barbarisme, Ni d’un vers ampoulé l’orgueilleux solécisme.",
+      "auteur": "Boileau",
+      "oeuvre": "L’Art poétique, chant I",
+      "url": "https://fr.wikisource.org/wiki/Page:Boileau_-_Œuvres_poétiques,_édition_1872.djvu/219",
+      "nature": "circonstancielle",
+      "subordonnee": "Si le terme est impropre, ou le tour vicieux",
+      "subordonnant": "Si",
+      "cible": "Mon esprit n’admet point un pompeux barbarisme, Ni d’un vers ampoulé l’orgueilleux solécisme",
+      "justification": "condition",
+      "statut": "a_revoir",
+      "doublons": []
+    },
+    {
+      "texte": "Je demande si l’on est prêt à écrire sous ma dictée.",
+      "auteur": "Mémoires d’un père pour servir à l’instruction de ses enfants",
+      "oeuvre": "II, édition LDB 1891",
+      "url": "https://fr.wikisource.org/wiki/Mémoires_d%27un_père_pour_servir_à_l%27instruction_de_ses_enfants_(LDB,_1891)/II",
+      "nature": "interrogative indirecte",
+      "subordonnee": "si l’on est prêt à écrire sous ma dictée",
+      "subordonnant": "si",
+      "cible": "demande",
+      "justification": "COD du verbe demande",
+      "statut": "a_revoir",
+      "doublons": []
+    },
+    {
+      "texte": "On ne m’a pas su dire S’il traita l’autre point, car il est délicat ;",
+      "auteur": "La Fontaine",
+      "oeuvre": "Les Fables, livre XI, V",
+      "url": "https://fr.wikisource.org/wiki/Page:La_Fontaine_-_Fables,_Bernardin-Bechet,_1874.djvu/395",
+      "nature": "interrogative indirecte",
+      "subordonnee": "S’il traita l’autre point",
+      "subordonnant": "S’",
+      "cible": "dire",
+      "justification": "COD de dire",
+      "statut": "a_revoir",
+      "doublons": []
+    },
+    {
+      "texte": "Je crois qu’il en sait plus",
+      "auteur": "La Fontaine",
+      "oeuvre": "Le Loup et le Renard",
+      "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Loup,_et_le_Renard",
+      "nature": "conjonctive complétive",
+      "subordonnee": "qu’il en sait plus",
+      "subordonnant": "qu’",
+      "cible": "crois",
+      "justification": "COD de crois",
+      "statut": "a_revoir",
+      "doublons": []
+    },
+    {
+      "texte": "Je te rebats ce mot ; car il vaut tout un livre.",
+      "auteur": "La Fontaine",
+      "oeuvre": "Le Loup et le Chasseur",
+      "url": "https://fr.wikisource.org/wiki/Page:La_Fontaine_-_Fables,_Bernardin-Bechet,_1874.djvu/311",
+      "nature": "exclu",
+      "subordonnee": null,
+      "subordonnant": null,
+      "cible": null,
+      "justification": "car est une coordination",
+      "statut": "exclu",
+      "doublons": []
+    }
+  ],
+  "limites": [
+    "Corpus incomplet; extraits et ponctuation à vérifier en contexte; auteur des Mémoires à identifier; pas de réservation ni publication",
+    "Les extraits comportant plusieurs propositions ou une coordination elliptique doivent être écartés ou revus"
+  ]
+}
