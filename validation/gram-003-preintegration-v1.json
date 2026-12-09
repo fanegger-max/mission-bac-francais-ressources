@@ -1,0 +1,56 @@
+{
+  "statut": "bloque_avant_deploiement",
+  "modele": "MOD-GRAM-003",
+  "sources": [
+    {
+      "path": "variantes/moteur/gram-003-trois-series-v2.html",
+      "sha": "e61fa6ca3508b4af4320c04a5c828756e38f175c"
+    },
+    {
+      "path": "variantes/moteur/gram-003-bleue-v1.json",
+      "sha": "ab7d279579dbb8e41ae4b9ff5124c099e79563c5"
+    },
+    {
+      "path": "variantes/moteur/gram-003-verte-v3.json",
+      "sha": "8d9b5e13c8c4c9bffdcbb1d0801c0459cf828d2e"
+    },
+    {
+      "path": "variantes/moteur/gram-003-violette-v2.json",
+      "sha": "93bde12ebea50c842fba4bf1cbe3a4c7cf0641b4"
+    },
+    {
+      "path": "modeles-pedagogiques/protocole-production-jumelle-grammaire-v1.json",
+      "sha": "1da2f52e9d2ae6c37a9e26dc926fd9462965a71c"
+    }
+  ],
+  "parite_html_donnees": [
+    true,
+    true,
+    true
+  ],
+  "contrat_integration": {
+    "modele_unique": true,
+    "corpus_distincts": true,
+    "adaptateurs_supports": true,
+    "barèmes": [
+      12,
+      12,
+      24
+    ],
+    "historique": "propre à chaque support",
+    "publication": "après validation"
+  },
+  "blocages": [
+    "Recette navigateur non réalisée",
+    "Références littéraires à vérifier directement",
+    "Comparaison avec corpus enseignant intégral non réalisée",
+    "Identifiants corpus et usages non enregistrés"
+  ],
+  "ordre": [
+    "Lever les blocages",
+    "Valider les deux variantes",
+    "Enregistrer corpus et usages avec index actualisé",
+    "Préparer branche d'intégration et tests de non-régression",
+    "Soumettre à validation avant fusion"
+  ]
+}
