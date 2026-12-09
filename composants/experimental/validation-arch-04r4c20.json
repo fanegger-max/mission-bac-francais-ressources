@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "statut": "tests_logiques_experimentaux",
+  "date": "2026-12-09",
+  "results": [
+    {
+      "name": "verbe composé complet",
+      "ok": true
+    },
+    {
+      "name": "auxiliaire seul refusé",
+      "ok": true
+    },
+    {
+      "name": "participe seul refusé",
+      "ok": true
+    },
+    {
+      "name": "verbe pronominal complet",
+      "ok": true
+    },
+    {
+      "name": "pronom réfléchi omis",
+      "ok": true
+    },
+    {
+      "name": "nom seul accepté",
+      "ok": true
+    },
+    {
+      "name": "GN complet accepté",
+      "ok": true
+    },
+    {
+      "name": "antécédent pronominal sélectionnable",
+      "ok": true
+    },
+    {
+      "name": "deux complétives coordonnées",
+      "ok": true
+    },
+    {
+      "name": "circonstancielle enchâssée",
+      "ok": true
+    },
+    {
+      "name": "réponse partiellement correcte",
+      "ok": true
+    },
+    {
+      "name": "délimitation supplémentaire détectée",
+      "ok": true
+    }
+  ],
+  "limites": [
+    "Pas de navigateur",
+    "Antécédent pronominal : catégorie de rattachement à valider",
+    "Les exemples sont des fixtures techniques non indexées",
+    "Cible circonstancielle : convention de représentation de la proposition gouvernante à préciser"
+  ],
+  "source": [
+    "composants/experimental/criteria-feedback.mjs",
+    "composants/experimental/syntax-diagram.mjs",
+    "composants/experimental/relation-renderer.mjs",
+    "composants/experimental/multi-clause.mjs"
+  ]
+}
