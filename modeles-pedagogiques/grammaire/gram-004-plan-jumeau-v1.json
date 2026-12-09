@@ -1,0 +1,76 @@
+{
+  "modele": "MOD-GRAM-004",
+  "statut": "plan_candidat",
+  "protocole": "protocole-production-jumelle-grammaire-v1",
+  "supports": [
+    "espace_enseignant",
+    "moteur_autonome"
+  ],
+  "strategie": "Conserver les séries enseignant existantes après audit; produire uniquement les séries manquantes.",
+  "series": [
+    {
+      "id": "bleue",
+      "points": 12,
+      "structures": [
+        "simple avec infinitif",
+        "deux propositions juxtaposées",
+        "simple au passé composé",
+        "deux coordonnées",
+        "simple avec groupe nominal développé",
+        "principale et relative",
+        "simple avec auxiliaire séparé du participe",
+        "principale et complétive",
+        "simple avec verbe pronominal",
+        "principale et circonstancielle",
+        "trois propositions coordonnées ou juxtaposées",
+        "trois propositions dont une subordonnée"
+      ]
+    },
+    {
+      "id": "verte",
+      "points": 12,
+      "structures": "12 citations attestées; équilibre et complexité à aligner sur corpus enseignant réel"
+    },
+    {
+      "id": "violette",
+      "points": 24,
+      "structures": "12 phrases élaborées, dont enchâssements, temps composés discontinus, infinitifs non propositionnels et coordination; 2 à 5 propositions selon corpus de référence; indices discriminants et leurres"
+    }
+  ],
+  "correction": {
+    "identification": "ensemble exact des tokens verbaux ET nombre exact ET type exact",
+    "justification": "tous les indices 1, aucun indice 3 ou 4, indices 2 facultatifs",
+    "categories": {
+      "1": "Indice discriminant obligatoire",
+      "2": "Indice complémentaire facultatif",
+      "3": "Exact mais non pertinent",
+      "4": "Incorrect"
+    },
+    "points": "1 identification globale, 1 justification indépendante en violette",
+    "feedback": [
+      "Correction — nombre de propositions",
+      "Verbes / Nombre / Type : Correct ou À revoir",
+      "explication contextualisée",
+      "Délimitation et enchâssement : diagramme à crochets imbriqués",
+      "À retenir",
+      "résultat par critère"
+    ],
+    "bilan": "score, identification /12, justification /12 en violette, historique des tentatives"
+  },
+  "consignes": [
+    "1. Clique sur tous les verbes conjugués.",
+    "Sélectionne aussi le participe passé des formes composées, même séparé de son auxiliaire.",
+    "2. Combien de propositions ?",
+    "3. Phrase simple ou complexe ?",
+    "4. Sélectionne les indices qui justifient ton analyse."
+  ],
+  "controles": [
+    "Comparer corpus enseignant réel et moteur existant avant rédaction",
+    "Index et exclusions",
+    "Sources originales",
+    "Ordre non cyclique",
+    "Diagrammes cohérents avec limites et enchâssement",
+    "Ne pas assimiler systématiquement tout infinitif à une proposition"
+  ],
+  "limites": "Distribution proposée, non extraite des questions V55; pas de création de corpus ni de déploiement."
+}
