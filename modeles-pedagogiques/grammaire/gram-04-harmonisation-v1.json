@@ -1,0 +1,67 @@
+{
+  "statut": "audit_partiel",
+  "reference": "grammaire/gram-04-modele-reconstitution.json",
+  "comparaison": {
+    "bleue": {
+      "correction_verbes": true,
+      "aide": true,
+      "memo": true,
+      "diagramme": true,
+      "bilan": true
+    },
+    "violette": {
+      "correction_verbes": false,
+      "aide": false,
+      "memo": false,
+      "diagramme": true,
+      "bilan": true
+    },
+    "verte": {
+      "statut": "HTML local, comparaison GitHub non disponible"
+    }
+  },
+  "cible": {
+    "composant_unique": true,
+    "configuration_series": {
+      "bleue": {
+        "delimitation": "fournie"
+      },
+      "verte": {
+        "delimitation": "fournie",
+        "source": true
+      },
+      "violette": {
+        "delimitation": "autonome",
+        "analyse": "successive",
+        "correction": "globale"
+      }
+    },
+    "commun": [
+      "selection directe",
+      "consignes",
+      "annotations",
+      "correction multicritere",
+      "diagramme",
+      "relations",
+      "aides contextuelles",
+      "bilan"
+    ],
+    "aide_lexicale": [
+      "antécédent",
+      "enchâssement"
+    ]
+  },
+  "priorites": [
+    "Normaliser données des trois séries",
+    "Annoter les verbes conjugués violet",
+    "Contextualiser corrections violet",
+    "Vérifier rattachements et alternatives",
+    "Extraire orchestrateur commun",
+    "Tester navigateur et accessibilité"
+  ],
+  "blocages": [
+    "Barèmes vert/violet non validés",
+    "Référence enseignant partielle",
+    "Aucune validation visuelle"
+  ]
+}
