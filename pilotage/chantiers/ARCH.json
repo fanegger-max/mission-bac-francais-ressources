@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6C2E — 12 extraits verts proposés",
-  "prochain_lot": "ARCH-04R.6C3 — série violette et validation verte",
+  "dernier_lot": "ARCH-04R.6C3 — série violette 12 questions",
+  "prochain_lot": "ARCH-04R.6D — contrôle corpus et équivalence pédagogique",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -157,6 +157,9 @@
     },
     {
       "path": "variantes/moteur/gram-003-verte-v2.json"
+    },
+    {
+      "path": "variantes/moteur/gram-003-violette-v1.json"
     }
   ],
   "decisions": [
