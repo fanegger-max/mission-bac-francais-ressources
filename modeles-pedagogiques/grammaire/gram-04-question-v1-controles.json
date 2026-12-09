@@ -1,0 +1,23 @@
+{
+  "statut": "brouillon_non_deployable",
+  "schema": "gram-04-question-v1.schema.json",
+  "checks": [
+    "corpus_id existant et texte reconstruit conforme au corpus",
+    "source littéraire vérifiée",
+    "compétences existantes",
+    "bornes valides et clauses non croisées",
+    "relations et annotations cohérentes",
+    "réponses alternatives vérifiées",
+    "identifiants de critères uniques dans chaque session",
+    "barème conforme à la série",
+    "aides sans divulgation",
+    "contrôle des doublons par compétence"
+  ],
+  "limites": [
+    "JSON Schema ne vérifie pas les références ni la cohérence grammaticale",
+    "rubrique de délimitation multiple et orchestration par proposition à compléter",
+    "tokenisation des apostrophes et ponctuation à stabiliser",
+    "aucune validation par moteur JSON Schema exécutée",
+    "aucune modification des contrats communs existants"
+  ]
+}
