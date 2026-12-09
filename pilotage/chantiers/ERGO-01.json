@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-02C — Contrôles statiques et reprise sans reconstruction",
-  "prochain_lot": "NAV-03A — Audit sélection, filtres et recherche",
+  "dernier_lot": "NAV-03A — Audit catalogue et proposition de navigation par groupes",
+  "prochain_lot": "NAV-03B — Implémentation après validation de la sélection",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -487,5 +487,18 @@
       "reprise": "openView(plan) conserve le DOM existant, renderPlan si absent",
       "limites": "aucun test navigateur; reprise après rechargement et brouillons non vérifiés"
     }
+  },
+  "nav_03": {
+    "statut": "proposition_a_valider",
+    "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+    "catalogue_blob": "6d1911354926e70b07f79cdc7b1f7c5671bcc04e",
+    "modules": 83,
+    "principes": [
+      "lexique distinct visuellement sans modifier catégorie technique",
+      "groupes repliables",
+      "recherche transversale proposée",
+      "sélection conservée entre domaines"
+    ],
+    "limites": "maquette échantillon, aucun changement moteur ni test navigateur"
   }
 }
