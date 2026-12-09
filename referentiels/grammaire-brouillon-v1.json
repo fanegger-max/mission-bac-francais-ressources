@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "statut": "brouillon",
+  "source": "corpus/index.json",
+  "date": "2026-12-09",
+  "regles": [
+    "Conserver les identifiants existants.",
+    "Ne pas confondre compétence, difficulté et guidage.",
+    "Ne pas fusionner les compétences proches sans audit des usages.",
+    "Les compétences composites restent compatibles avec les usages historiques."
+  ],
+  "competences": [
+    {
+      "id": "grammaire.propositions.compter",
+      "libelle_provisoire": "Compter les propositions",
+      "notion": "propositions",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.propositions.modes_liaison",
+      "libelle_provisoire": "Identifier les modes de liaison des propositions",
+      "notion": "propositions",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.subordonnees.identifier_nature",
+      "libelle_provisoire": "Identifier la nature des subordonnées",
+      "notion": "subordonnees",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.subordonnees.delimiter",
+      "libelle_provisoire": "Délimiter les subordonnées",
+      "notion": "subordonnees",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.relatives.identifier",
+      "libelle_provisoire": "Identifier une relative",
+      "notion": "relatives",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.relatives.fonction_pronom",
+      "libelle_provisoire": "Identifier la fonction du pronom relatif",
+      "notion": "relatives",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.relatives.substantives",
+      "libelle_provisoire": "Analyser les relatives substantives",
+      "notion": "relatives",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.relatives.antecedent",
+      "libelle_provisoire": "Identifier l’antécédent",
+      "notion": "relatives",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.relatives.reperer_pronom",
+      "libelle_provisoire": "Repérer le pronom relatif",
+      "notion": "relatives",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.relatives.fonction",
+      "libelle_provisoire": "Identifier la fonction de la relative",
+      "notion": "relatives",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.circonstancielles.valeur",
+      "libelle_provisoire": "Identifier la valeur circonstancielle",
+      "notion": "circonstancielles",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.circonstancielles.manipulations",
+      "libelle_provisoire": "Effectuer des manipulations grammaticales",
+      "notion": "circonstancielles",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.circonstancielles.mode",
+      "libelle_provisoire": "Identifier le mode verbal",
+      "notion": "circonstancielles",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.circonstancielles.justifier_mode",
+      "libelle_provisoire": "Justifier le mode verbal",
+      "notion": "circonstancielles",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.circonstancielles.groupes",
+      "libelle_provisoire": "Identifier les groupes circonstanciels",
+      "notion": "circonstancielles",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.circonstancielles.reperer_subordonnant",
+      "libelle_provisoire": "Repérer le subordonnant",
+      "notion": "circonstancielles",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.circonstancielles.reperer_verbe",
+      "libelle_provisoire": "Repérer le verbe de la circonstancielle",
+      "notion": "circonstancielles",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.interrogation.analyser",
+      "libelle_provisoire": "Analyser l’interrogation",
+      "notion": "interrogation",
+      "statut": "identifiant_existant_libelle_a_valider"
+    },
+    {
+      "id": "grammaire.negation.analyser",
+      "libelle_provisoire": "Analyser la négation",
+      "notion": "negation",
+      "statut": "identifiant_existant_libelle_a_valider"
+    }
+  ],
+  "points_a_controler": [
+    "Portée de circonstancielles.groupes et manipulations",
+    "Décomposition de interrogation.analyser et negation.analyser",
+    "Correspondance avec les compétences du moteur et du prototype enseignant"
+  ]
+}
