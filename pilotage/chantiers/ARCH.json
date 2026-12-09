@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.34G.1 — audit statique ergonomie",
-  "prochain_lot": "Contrôle navigateur sur fichier exact puis validation pédagogique",
+  "dernier_lot": "ARCH-04R.4C.34G.3 — protocole de recette",
+  "prochain_lot": "Recette navigateur V3 après réception du fichier",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -58,6 +58,9 @@
     },
     {
       "path": "variantes/moteur/gram-04-trois-series-v3.html"
+    },
+    {
+      "path": "validation/protocole-recette-modeles-v1.json"
     }
   ],
   "decisions": [
