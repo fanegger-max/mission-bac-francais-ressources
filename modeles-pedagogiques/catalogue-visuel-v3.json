@@ -1,0 +1,19 @@
+{
+  "version": 3,
+  "statut": "prototype_local",
+  "fichier": "Catalogue-MBF-V3.html",
+  "ajouts": [
+    "bilan par critère sur six démonstrations",
+    "distinction question entièrement réussie et critères réussis",
+    "schémas illustratifs modèles 001,004,005,006"
+  ],
+  "tests": [
+    "node --check réussi"
+  ],
+  "limites": [
+    "Rendu et bilan locaux, pas encore raccordés aux modules syntax-view et exercise-report",
+    "Barèmes illustratifs",
+    "Pas de recette navigateur V3",
+    "HTML non archivé sur GitHub"
+  ]
+}
