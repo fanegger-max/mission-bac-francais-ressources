@@ -1,0 +1,14 @@
+import assert from "node:assert/strict";
+import {resolveAid} from "./glossary-aid.mjs";
+const index={entrees:[{id:"las-01",statut:"valide"}]};
+const entries=[{id:"las-01",mot:"las",statut:"valide",definition_simple:"Fatigué."}];
+const req={id:"las-01",availability:"both"};
+assert.equal(resolveAid(index,entries,req,"before").status,"available");
+assert.equal(resolveAid(index,entries,{...req,availability:"after"},"before").status,"deferred");
+assert.equal(resolveAid(index,entries,{...req,availability:"after"},"after").definition,"Fatigué.");
+assert.equal(resolveAid(index,entries,{...req,id:"absent"},"after").status,"missing");
+assert.equal(resolveAid(index,[],req,"after").status,"missing");
+assert.equal(resolveAid(index,[...entries,...entries],req,"after").status,"ambiguous");
+assert.equal(resolveAid(index,[{...entries[0],statut:"brouillon"}],req,"after").status,"unvalidated");
+assert.equal(resolveAid(index,[{...entries[0],definition_simple:" "}],req,"after").status,"unvalidated");
+assert.throws(()=>resolveAid(index,entries,req,"unknown"));
