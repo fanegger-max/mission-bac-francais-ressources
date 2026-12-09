@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-05B — Repère courant et retour étape",
-  "prochain_lot": "NAV-05C — Hiérarchie et organisation de la zone de travail",
+  "dernier_lot": "NAV-05C — Compacité de la zone de travail",
+  "prochain_lot": "NAV-05D — Mode concentration",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -702,6 +702,13 @@
       ],
       "tests": "syntaxe JS et unicité des points de remplacement",
       "limites": "pas de navigateur; bouton précédent ajouté en fin de panneau, suivant existant conservé; repère non sticky; œuvres spécifiques sans étapes locales; sauvegarde des réponses non traitée"
+    },
+    "layout": {
+      "commit": "def85c6c3b2b254aa61c7efd2c066c2a958dfaa0",
+      "path": "index.html",
+      "style": "nav-05c",
+      "tests": "inspection des sélecteurs existants et ajout CSS ciblé; aucun test navigateur",
+      "limites": "gains théoriques; pas de modification DOM, pas de suppression de cadres internes, pas de modification impression"
     }
   }
 }
