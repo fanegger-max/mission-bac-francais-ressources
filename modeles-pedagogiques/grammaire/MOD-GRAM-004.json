@@ -1,0 +1,89 @@
+{
+  "id": "MOD-GRAM-004",
+  "version": 1,
+  "titre": "Qu’est-ce qu’une proposition ?",
+  "statut": "extrait_statique_v55_a_valider",
+  "source": {
+    "fichier": "CONV-03B2C-V55-lecteur-eleve(3).html",
+    "fonction": "renderNativePropositions",
+    "donnees": "nativePropositions"
+  },
+  "series": [
+    {
+      "id": "bleue",
+      "questions": 12,
+      "points": 12
+    },
+    {
+      "id": "verte",
+      "questions": 12,
+      "points": 12
+    },
+    {
+      "id": "violette",
+      "questions": 12,
+      "points": 24
+    }
+  ],
+  "consignes": [
+    "1. Clique sur tous les verbes conjugués.",
+    "Sélectionne aussi le participe passé des formes composées, même séparé de son auxiliaire.",
+    "2. Combien de propositions ?",
+    "3. Phrase simple ou complexe ?",
+    "4. Sélectionne les indices qui justifient ton analyse."
+  ],
+  "interaction": {
+    "verbes": "sélection multiple de tokens contenant une lettre; espaces et ponctuation non sélectionnables",
+    "nombre": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "type": [
+      "simple",
+      "complexe"
+    ],
+    "justification": "violette, cases à cocher",
+    "validation": "Valider mes réponses",
+    "condition": "au moins un verbe, nombre et type choisis, au moins un indice en violette",
+    "verrouillage": true
+  },
+  "correction": {
+    "identification": "ensemble exact des tokens verbaux ET nombre exact ET type exact",
+    "justification": "tous les indices 1, aucun indice 3 ou 4, indices 2 facultatifs",
+    "categories": {
+      "1": "Indice discriminant obligatoire",
+      "2": "Indice complémentaire facultatif",
+      "3": "Exact mais non pertinent",
+      "4": "Incorrect"
+    },
+    "points": "1 identification globale, 1 justification indépendante en violette",
+    "feedback": [
+      "Correction — nombre de propositions",
+      "Verbes / Nombre / Type : Correct ou À revoir",
+      "explication contextualisée",
+      "Délimitation et enchâssement : diagramme à crochets imbriqués",
+      "À retenir",
+      "résultat par critère"
+    ],
+    "bilan": "score, identification /12, justification /12 en violette, historique des tentatives"
+  },
+  "donnees_renouvelables": [
+    "phrase",
+    "tokens",
+    "verbs",
+    "n",
+    "exp",
+    "diagram",
+    "opts"
+  ],
+  "limites": [
+    "Lecture statique du code et comptage des données, pas de test navigateur",
+    "Le barème global ne donne aucun point partiel pour les trois opérations d'identification; conservé tel quel",
+    "Convention de comptage fondée sur le corpus, ne pas généraliser à toutes les propositions infinitives ou participiales",
+    "Explication q.exp répétée dans correction et mémo; amélioration éventuelle à valider"
+  ],
+  "anomalies_advanced": "aucune déclaration manquante ici : advanced=color==='violette' est présent"
+}
