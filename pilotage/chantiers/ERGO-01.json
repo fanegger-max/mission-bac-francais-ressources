@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-05E — Aides contextuelles de consultation",
-  "prochain_lot": "NAV-05F — Parcours spécifiques",
+  "dernier_lot": "NAV-05F — Entrées des parcours spécifiques",
+  "prochain_lot": "NAV-05G — Contrôles de non-régression",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -726,6 +726,19 @@
       "tests": "syntaxe JS vérifiée; inspection statique",
       "limites": "liens cours et vidéo en nouvel onglet explicitement annoncé; pas d'intégration lecteur ni extension glossaire; mini-tests exclus; pas de test navigateur",
       "correctif": "renommage locationLabel pour éviter masquage de window.location dans résolution URL"
+    },
+    "parcours_specifiques": {
+      "commits": [
+        "828f2ac3d641487400859b869a921e50c9cdabbf",
+        "ba96c03006f78008e4c7722ffabebf12280cf35b"
+      ],
+      "inventaire": {
+        "oeuvres": 7,
+        "multipart": 5,
+        "differencies": 39
+      },
+      "tests": "syntaxe JS et inspection statique catalogue",
+      "limites": "harmonisation des entrées uniquement; pages dédiées œuvres et vocabulaire non modifiées; pas de test navigateur; parcours multipart et différenciés conservés"
     }
   }
 }
