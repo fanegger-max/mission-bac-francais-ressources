@@ -1,0 +1,71 @@
+{
+  "tests": [
+    [
+      "score partiel",
+      true
+    ],
+    [
+      "question partielle non réussie",
+      true
+    ],
+    [
+      "réponse conservée",
+      true
+    ],
+    [
+      "erreur contextualisée",
+      true
+    ],
+    [
+      "barème fixe incomplet",
+      true
+    ],
+    [
+      "bilan score",
+      true
+    ],
+    [
+      "nombre de bonnes réponses",
+      true
+    ],
+    [
+      "pourcentage",
+      true
+    ],
+    [
+      "compétences",
+      true
+    ],
+    [
+      "reprise",
+      true
+    ],
+    [
+      "bilan provisoire",
+      true
+    ],
+    [
+      "bilan vide",
+      true
+    ],
+    [
+      "doublon",
+      true
+    ],
+    [
+      "incomplet",
+      true
+    ],
+    [
+      "critère inconnu",
+      true
+    ]
+  ],
+  "statut": "experimental",
+  "limites": [
+    "Données construites, résultats des évaluateurs fournis par adaptateurs à réaliser",
+    "Pourcentage provisoire calculé sur questions répondues",
+    "Compétences : comptage des critères, pas estimation de maîtrise",
+    "Persistance et navigateur non testés"
+  ]
+}
