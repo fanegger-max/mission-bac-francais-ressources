@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "NAV-07E — reprise sauvegarde; recette SOCLE à valider et publication bloquée",
+  "prochain_lot": "NAV-07F — cohérence export et restauration des sauvegardes",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -924,6 +924,16 @@
         "NAV-07H"
       ],
       "condition": "après mise à disposition et premiers tests de la version complète navigable"
+    },
+    "resume": {
+      "commits": [
+        "691bba278c75be6266b3c90e1b9555055e057e02",
+        "5edea0a17e649183d26d9ba8278a7569f9c3df91"
+      ],
+      "scope": "curseur mémorisation par identité exacte dans clé navigation existante; retour première question si référence absente ou ambiguë",
+      "tests": "syntaxe workspace",
+      "limits": "pas de test navigateur; remember silencieux; doublon sélectionné ne remplace pas ancien curseur; GRAM04 iframe et export/reset non raccordés",
+      "feedback": "utilisatrice indique que dernier essai SOCLE est bon, sans détail des six contrôles"
     }
   },
   "preview_v1": {
