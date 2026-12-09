@@ -32,6 +32,17 @@
         ],
         "exemples": 57,
         "limites": "exemples principaux et manipulations sélectionnés; vidéos et exercices externes relatifs/circonstanciels non importés"
+      },
+      "relatives": {
+        "exercices": 8,
+        "questions": 51,
+        "extraits_partiels_candidats": [
+          [
+            "corpus-wp-rel-3-03",
+            "corpus-wp-rel-4-06"
+          ]
+        ],
+        "limites": "attributions importées non vérifiées indépendamment"
       }
     },
     "moteur": "non_importe",
@@ -2089,6 +2100,18 @@
           ],
           "statut": "publie",
           "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        },
+        {
+          "activite_id": "wp-relative-6",
+          "competence_id": "grammaire.relatives.substantives",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "application_exemple_cours",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice6.html",
+          "source_sha": "26e517c52ddb9a9ee8f8f07e388d80c9fc6f4b84"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -2110,6 +2133,18 @@
           ],
           "statut": "publie",
           "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        },
+        {
+          "activite_id": "wp-relative-6",
+          "competence_id": "grammaire.relatives.substantives",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "application_exemple_cours",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice6.html",
+          "source_sha": "26e517c52ddb9a9ee8f8f07e388d80c9fc6f4b84"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -2131,6 +2166,18 @@
           ],
           "statut": "publie",
           "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        },
+        {
+          "activite_id": "wp-relative-6",
+          "competence_id": "grammaire.relatives.substantives",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "application_exemple_cours",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice6.html",
+          "source_sha": "26e517c52ddb9a9ee8f8f07e388d80c9fc6f4b84"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -2152,6 +2199,18 @@
           ],
           "statut": "publie",
           "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        },
+        {
+          "activite_id": "wp-relative-6",
+          "competence_id": "grammaire.relatives.substantives",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "application_exemple_cours",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice6.html",
+          "source_sha": "26e517c52ddb9a9ee8f8f07e388d80c9fc6f4b84"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -2173,6 +2232,18 @@
           ],
           "statut": "publie",
           "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        },
+        {
+          "activite_id": "wp-relative-6",
+          "competence_id": "grammaire.relatives.substantives",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "application_exemple_cours",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice6.html",
+          "source_sha": "26e517c52ddb9a9ee8f8f07e388d80c9fc6f4b84"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -2583,6 +2654,1593 @@
           ],
           "statut": "publie",
           "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-1-01",
+      "texte": "une amphore, d’où sortaient trois becs de gaz",
+      "cle_normalisee": "une amphore d où sortaient trois becs de gaz",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 1",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-3",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice3.html",
+          "source_sha": "85f0edcb363beb78ef5d3711fd59b74f78ca9765"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-1-02",
+      "texte": "une haleine tiède qu’une bouche lui soufflait au visage",
+      "cle_normalisee": "une haleine tiède qu une bouche lui soufflait au visage",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 1",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-1-03",
+      "texte": "les propriétaires qui se respectent",
+      "cle_normalisee": "les propriétaires qui se respectent",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 1",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-2",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice2.html",
+          "source_sha": "8f2cdca0b10c5c0efd14a451e1cf0e09815c4d53"
+        },
+        {
+          "activite_id": "wp-relative-4",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice4.html",
+          "source_sha": "536bf5a5295db326244b548d353c69b637d04e2f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-1-04",
+      "texte": "un calepin où il inscrivait ses dépenses",
+      "cle_normalisee": "un calepin où il inscrivait ses dépenses",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-2",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice2.html",
+          "source_sha": "8f2cdca0b10c5c0efd14a451e1cf0e09815c4d53"
+        },
+        {
+          "activite_id": "wp-relative-4",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice4.html",
+          "source_sha": "536bf5a5295db326244b548d353c69b637d04e2f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-1-05",
+      "texte": "les gifles qu’elle espérait",
+      "cle_normalisee": "les gifles qu elle espérait",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-4",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice4.html",
+          "source_sha": "536bf5a5295db326244b548d353c69b637d04e2f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-1-06",
+      "texte": "la poutre transversale qui soutenait le toit",
+      "cle_normalisee": "la poutre transversale qui soutenait le toit",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-1-07",
+      "texte": "la petite fontaine où je l’ai fait venir hier",
+      "cle_normalisee": "la petite fontaine où je l ai fait venir hier",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-1-08",
+      "texte": "les machines que la nature présente à nos yeux",
+      "cle_normalisee": "les machines que la nature présente à nos yeux",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Premier Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-relative-1",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+          "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-2-02",
+      "texte": "un ancien notaire de Versailles, qui logeait du reste chez son gendre",
+      "cle_normalisee": "un ancien notaire de versailles qui logeait du reste chez son gendre",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 1",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-2",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice2.html",
+          "source_sha": "8f2cdca0b10c5c0efd14a451e1cf0e09815c4d53"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-2-04",
+      "texte": "Octave, qui affectait une profonde surprise",
+      "cle_normalisee": "octave qui affectait une profonde surprise",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-2",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice2.html",
+          "source_sha": "8f2cdca0b10c5c0efd14a451e1cf0e09815c4d53"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-2-05",
+      "texte": "les mensonges dont ils couvraient la nudité malpropre de l’adultère",
+      "cle_normalisee": "les mensonges dont ils couvraient la nudité malpropre de l adultère",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-2",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice2.html",
+          "source_sha": "8f2cdca0b10c5c0efd14a451e1cf0e09815c4d53"
+        },
+        {
+          "activite_id": "wp-relative-4",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice4.html",
+          "source_sha": "536bf5a5295db326244b548d353c69b637d04e2f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-2-06",
+      "texte": "des débris, que le concierge devait balayer",
+      "cle_normalisee": "des débris que le concierge devait balayer",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-2",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice2.html",
+          "source_sha": "8f2cdca0b10c5c0efd14a451e1cf0e09815c4d53"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-2-07",
+      "texte": "c’était une bague que m’avait donnée Camille",
+      "cle_normalisee": "c était une bague que m avait donnée camille",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-2",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice2.html",
+          "source_sha": "8f2cdca0b10c5c0efd14a451e1cf0e09815c4d53"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-3-01",
+      "texte": "le sentier par où nous allions à la ferme",
+      "cle_normalisee": "le sentier par où nous allions à la ferme",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-3",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice3.html",
+          "source_sha": "85f0edcb363beb78ef5d3711fd59b74f78ca9765"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-3-02",
+      "texte": "un ennemi avec lequel il va falloir se battre",
+      "cle_normalisee": "un ennemi avec lequel il va falloir se battre",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-3",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice3.html",
+          "source_sha": "85f0edcb363beb78ef5d3711fd59b74f78ca9765"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-3-03",
+      "texte": "tous ces gens dont le nom fait aujourd’hui tant de bruit à nos oreilles",
+      "cle_normalisee": "tous ces gens dont le nom fait aujourd hui tant de bruit à nos oreilles",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Premier Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-3",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice3.html",
+          "source_sha": "85f0edcb363beb78ef5d3711fd59b74f78ca9765"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-3-04",
+      "texte": "le livre que tenait Julien",
+      "cle_normalisee": "le livre que tenait julien",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-3",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice3.html",
+          "source_sha": "85f0edcb363beb78ef5d3711fd59b74f78ca9765"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-3-06",
+      "texte": "les portraits, les fleurs sèches Dont le parfum se mêle à des parfums de fruits.",
+      "cle_normalisee": "les portraits les fleurs sèches dont le parfum se mêle à des parfums de fruits",
+      "origine": "citation",
+      "source": {
+        "reference": "Rimbaud, Cahiers de Douai, Le Buffet",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-3",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice3.html",
+          "source_sha": "85f0edcb363beb78ef5d3711fd59b74f78ca9765"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-3-07",
+      "texte": "le vert sentier qui nous amenait l’un vers l’autre",
+      "cle_normalisee": "le vert sentier qui nous amenait l un vers l autre",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-3",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice3.html",
+          "source_sha": "85f0edcb363beb78ef5d3711fd59b74f78ca9765"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-4-04",
+      "texte": "deux appartements, l’un sur la rue, l’autre sur la cour, et dont les portes d’acajou verni se faisaient face",
+      "cle_normalisee": "deux appartements l un sur la rue l autre sur la cour et dont les portes d acajou verni se faisaient face",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 1",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-4",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice4.html",
+          "source_sha": "536bf5a5295db326244b548d353c69b637d04e2f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-4-06",
+      "texte": "ces gens dont le nom fait aujourd’hui tant de bruit à nos oreilles",
+      "cle_normalisee": "ces gens dont le nom fait aujourd hui tant de bruit à nos oreilles",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Premier Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-4",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice4.html",
+          "source_sha": "536bf5a5295db326244b548d353c69b637d04e2f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-4-07",
+      "texte": "Ces bons soirs de septembre où je sentais des gouttes De rosée à mon front",
+      "cle_normalisee": "ces bons soirs de septembre où je sentais des gouttes de rosée à mon front",
+      "origine": "citation",
+      "source": {
+        "reference": "Rimbaud, Cahiers de Douai, Ma bohème",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-4",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice4.html",
+          "source_sha": "536bf5a5295db326244b548d353c69b637d04e2f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-5-01",
+      "texte": "Je dis que les souvenirs d’enfance ne sont pas de mon goût.",
+      "cle_normalisee": "je dis que les souvenirs d enfance ne sont pas de mon goût",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-5",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice5.html",
+          "source_sha": "8591ddb9d3b6e8416daa14b1bfb184b99dc30073"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-5-02",
+      "texte": "les paroles que tu répètes",
+      "cle_normalisee": "les paroles que tu répètes",
+      "origine": "citation",
+      "source": {
+        "reference": "Musset, On ne badine pas avec l’amour, III, 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-5",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice5.html",
+          "source_sha": "8591ddb9d3b6e8416daa14b1bfb184b99dc30073"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-5-03",
+      "texte": "il devina qu’une scène inusitée se passait dans un des bas-côtés",
+      "cle_normalisee": "il devina qu une scène inusitée se passait dans un des bas côtés",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-5",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice5.html",
+          "source_sha": "8591ddb9d3b6e8416daa14b1bfb184b99dc30073"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-5-04",
+      "texte": "Lisa racontait comment Saturnin tenait la chandelle",
+      "cle_normalisee": "lisa racontait comment saturnin tenait la chandelle",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-5",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice5.html",
+          "source_sha": "8591ddb9d3b6e8416daa14b1bfb184b99dc30073"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-5-05",
+      "texte": "pendant que Lisa s’acharnait sur Berthe et sur Octave",
+      "cle_normalisee": "pendant que lisa s acharnait sur berthe et sur octave",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-5",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice5.html",
+          "source_sha": "8591ddb9d3b6e8416daa14b1bfb184b99dc30073"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-5-06",
+      "texte": "la place qu’il aurait dû occuper",
+      "cle_normalisee": "la place qu il aurait dû occuper",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-5",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice5.html",
+          "source_sha": "8591ddb9d3b6e8416daa14b1bfb184b99dc30073"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-6-01",
+      "texte": "et qui verrait la nature telle qu’elle est, ne verrait que le derrière du théâtre de l’opéra.",
+      "cle_normalisee": "et qui verrait la nature telle qu elle est ne verrait que le derrière du théâtre de l opéra",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Premier Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-6",
+          "competence_id": "grammaire.relatives.substantives",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice6.html",
+          "source_sha": "26e517c52ddb9a9ee8f8f07e388d80c9fc6f4b84"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-7-01",
+      "texte": "C’est un petit val qui mousse de rayons.",
+      "cle_normalisee": "c est un petit val qui mousse de rayons",
+      "origine": "citation",
+      "source": {
+        "reference": "Rimbaud, Le Dormeur du val, v. 4",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-7-02",
+      "texte": "Pâle dans son lit vert où la lumière pleut.",
+      "cle_normalisee": "pâle dans son lit vert où la lumière pleut",
+      "origine": "citation",
+      "source": {
+        "reference": "Rimbaud, Le Dormeur du val, v. 8",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-7-03",
+      "texte": "Au rose, églantier qui t’embête Aimablement",
+      "cle_normalisee": "au rose églantier qui t embête aimablement",
+      "origine": "citation",
+      "source": {
+        "reference": "Rimbaud, Les Réparties de Nina, v. 29–30",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-7-04",
+      "texte": "les mots ignobles continuaient, des mots que la jeune femme n’avait jamais entendus",
+      "cle_normalisee": "les mots ignobles continuaient des mots que la jeune femme n avait jamais entendus",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13, l. 2–3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-7-05",
+      "texte": "un tourbillon qui tourne autour de lui",
+      "cle_normalisee": "un tourbillon qui tourne autour de lui",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens, Cinquième Soir, l. 2–3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-7-06",
+      "texte": "Quand le ciel n’était que cette voûte bleue, où les étoiles étaient clouées, l’univers me paraissait petit et étroit",
+      "cle_normalisee": "quand le ciel n était que cette voûte bleue où les étoiles étaient clouées l univers me paraissait petit et étroit",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens, Cinquième Soir, l. 14–15",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.reperer_pronom",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        },
+        {
+          "activite_id": "wp-relative-7",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+          "source_sha": "3fe8fb6d3798121c30affbe71eedf372fb840b3c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-8-01",
+      "texte": "des carottes d’hier qui m’empoisonnent",
+      "cle_normalisee": "des carottes d hier qui m empoisonnent",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13, l. 12–13",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-8-02",
+      "texte": "l’ancienne demoiselle de sa dame, dont elle étalait les indispositions, les dessous douteux, les secrets de toilette",
+      "cle_normalisee": "l ancienne demoiselle de sa dame dont elle étalait les indispositions les dessous douteux les secrets de toilette",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille, ch. 13, l. 9–10",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-8-03",
+      "texte": "un tourbillon qui aura un mouvement autour d’elle",
+      "cle_normalisee": "un tourbillon qui aura un mouvement autour d elle",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Entretiens, Cinquième Soir, l. 4",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-8-04",
+      "texte": "le moindre public auquel raconter mes histoires",
+      "cle_normalisee": "le moindre public auquel raconter mes histoires",
+      "origine": "citation",
+      "source": {
+        "reference": "Jean-Baptiste Andrea, Cent millions d’années et un jour, extrait fourni, l. 22–23",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
         }
       ],
       "audit_doublons": "a_verifier"
