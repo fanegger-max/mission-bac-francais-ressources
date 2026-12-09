@@ -1,0 +1,23 @@
+{
+  "statut": "parite_partielle",
+  "references": [
+    "grammaire/gram-04-modele-reconstitution.json",
+    "modeles-pedagogiques/grammaire/MOD-GRAM-001.json"
+  ],
+  "concordances": [
+    "3 séries de 12",
+    "délimitation fournie bleue et verte, autonome violette",
+    "ordre général des opérations",
+    "barème bleu 45"
+  ],
+  "a_confirmer": [
+    "consignes exactes",
+    "barèmes vert et violet",
+    "moment et présentation des corrections",
+    "rattachement circonstancielle enchâssée",
+    "acceptation des variantes de sélection",
+    "aides",
+    "parité visuelle et interactive"
+  ],
+  "decision": "Ne pas déclarer le modèle validé ni modifier les outils actifs avant réception de la référence enseignant définitive."
+}
