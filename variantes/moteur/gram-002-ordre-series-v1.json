@@ -1,0 +1,66 @@
+{
+  "statut": "candidat",
+  "series": [
+    {
+      "serie": "bleue",
+      "before": "dqidqidqidqi",
+      "after": "dqiidqqdidqi",
+      "ids": [
+        "gram002-m-b-1",
+        "gram002-m-b-2",
+        "gram002-m-b-3",
+        "gram002-m-b-6",
+        "gram002-m-b-4",
+        "gram002-m-b-5",
+        "gram002-m-b-8",
+        "gram002-m-b-7",
+        "gram002-m-b-9",
+        "gram002-m-b-10",
+        "gram002-m-b-11",
+        "gram002-m-b-12"
+      ],
+      "score": 12
+    },
+    {
+      "serie": "verte",
+      "before": "dqidqidqidqi",
+      "after": "qidddiqiiqdq",
+      "ids": [
+        "gram002-m-v-2",
+        "gram002-m-v-3",
+        "gram002-m-v-1",
+        "gram002-m-v-4",
+        "gram002-m-v-7",
+        "gram002-m-v-6",
+        "gram002-m-v-5",
+        "gram002-m-v-9",
+        "gram002-m-v-12",
+        "gram002-m-v-8",
+        "gram002-m-v-10",
+        "gram002-m-v-11"
+      ],
+      "score": 12
+    },
+    {
+      "serie": "violette",
+      "before": "dqidqidqidqi",
+      "after": "idqqdiidqdqi",
+      "ids": [
+        "gram002-m-p-3",
+        "gram002-m-p-1",
+        "gram002-m-p-2",
+        "gram002-m-p-5",
+        "gram002-m-p-4",
+        "gram002-m-p-6",
+        "gram002-m-p-9",
+        "gram002-m-p-7",
+        "gram002-m-p-8",
+        "gram002-m-p-10",
+        "gram002-m-p-11",
+        "gram002-m-p-12"
+      ],
+      "score": 24
+    }
+  ],
+  "limites": "Sources et parité intégrale non vérifiées dans ce lot; ordre fixe distinct par série."
+}
