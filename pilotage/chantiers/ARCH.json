@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.7D — série violette candidate",
-  "prochain_lot": "ARCH-04R.7E — contrôle des sources vertes et composant commun types",
+  "dernier_lot": "ARCH-04R.7E — composant types et recette logique",
+  "prochain_lot": "ARCH-04R.7F — vérification littéraire verte et prototype unifié",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -226,6 +226,12 @@
     },
     {
       "path": "variantes/moteur/gram-002-violette-v1.json"
+    },
+    {
+      "path": "composants/experimental/types-pilot.mjs"
+    },
+    {
+      "path": "validation/gram-002-recette-logique-v1.json"
     }
   ],
   "decisions": [
