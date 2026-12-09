@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.5.7A — cartographie mutualisation",
-  "prochain_lot": "ARCH-04R.5.7B — évaluateur commun des justifications",
+  "dernier_lot": "ARCH-04R.5.7B — évaluateur justifications, 15 tests logiques",
+  "prochain_lot": "ARCH-04R.5.7C — adaptateurs sélection",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -97,6 +97,12 @@
     },
     {
       "path": "composants/experimental/cartographie-mutualisation-v1.json"
+    },
+    {
+      "path": "composants/experimental/justification-core.mjs"
+    },
+    {
+      "path": "composants/experimental/validation-arch-04r57b.json"
     }
   ],
   "decisions": [
