@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "NAV-07E — Reprise précise de la mémorisation",
+  "prochain_lot": "Préparation d’une version complète testable du moteur, avant reprise NAV-07E",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -913,6 +913,17 @@
       },
       "decision": "préserver lecteurs et formats spécialisés; prévoir adaptateurs export/import après audit des clés historiques et validation; ne pas écraser les fiches par une réinitialisation de parcours",
       "limits": "audit statique partiel, aucune modification des outils ni test navigateur; conservation exacte des annotations et compatibilité avec branche import DOCX non vérifiées; lecture guidée ne vérifie pas version du contenu"
+    },
+    "pause": {
+      "status": "suspendu temporairement à la demande de l’utilisatrice",
+      "resume": "NAV-07E — Reprise précise d’une activité interrompue",
+      "remaining": [
+        "NAV-07E",
+        "NAV-07F",
+        "NAV-07G",
+        "NAV-07H"
+      ],
+      "condition": "après mise à disposition et premiers tests de la version complète navigable"
     }
   }
 }
