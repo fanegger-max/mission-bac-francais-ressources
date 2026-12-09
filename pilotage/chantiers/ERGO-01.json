@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-04C — Budget indicatif et report des activités",
-  "prochain_lot": "NAV-04D — Priorités pédagogiques, mini-test et raccordement des étapes",
+  "prochain_lot": "NAV-04D — Composition dynamique depuis les ressources validées, priorités et contrôles de synchronisation",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -573,6 +573,18 @@
       "commit": "4a5f26bf9cb437aaf146df02ff43ba601e651916",
       "tests": "7 contrôles réussis: six budgets sur 83 modules et sept parties versification",
       "limites": "durées forfaitaires non mesurées; allocation gloutonne; mini-test reportable; correspondance étapes réelles et dépendances à vérifier; non raccordé"
+    },
+    "synchronisation": {
+      "statut": "exigence_architecturale_a_mettre_en_oeuvre",
+      "principes": [
+        "composer depuis le catalogue réel et les ressources validées à chaque nouvelle séance",
+        "réutiliser les métadonnées et identifiants du référentiel commun, sans second index",
+        "prévoir durée estimée, compétence, guidage, prérequis, granularité et statut",
+        "durées absentes: estimation explicite et signalement, pas d'exclusion silencieuse",
+        "préserver les séances en cours et recalculer les prochaines sans perdre la progression",
+        "test de non-régression avec ajout, retrait et mise à jour de ressources"
+      ],
+      "limites": "composants actuels expérimentaux à durées forfaitaires; synchronisation automatique non implémentée; contrat commun non modifié"
     }
   }
 }
