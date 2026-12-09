@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.34",
-  "prochain_lot": "ARCH-04R.4C.34B — normalisation et orchestrateur commun",
+  "dernier_lot": "ARCH-04R.4C.34B",
+  "prochain_lot": "ARCH-04R.4C.34C — composant interactif unique",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -34,6 +34,9 @@
     },
     {
       "path": "variantes/moteur/gram-04-violette-apercu-v1.html"
+    },
+    {
+      "path": "variantes/moteur/gram-04-donnees-communes-v1.json"
     }
   ],
   "decisions": [
