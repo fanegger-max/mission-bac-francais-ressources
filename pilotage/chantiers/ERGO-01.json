@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-05G — Contrôles statiques du workspace",
-  "prochain_lot": "NAV-06A — Audit des transitions entre activités",
+  "dernier_lot": "NAV-06A — Audit des transitions et liens",
+  "prochain_lot": "NAV-06B — Résolution des ressources et stratégie d’affichage",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -752,6 +752,36 @@
         "sauvegarde des réponses de reformulation",
         "intégration directe des cours et vidéos"
       ]
+    }
+  },
+  "nav_06": {
+    "audit": {
+      "catalogue": "6d1911354926e70b07f79cdc7b1f7c5671bcc04e",
+      "workspace": "53bbc3a2dcab5f877cee66a519522b440b2c4c89",
+      "liens": 182,
+      "urls_uniques": 135,
+      "ancres": 170,
+      "domaines": {
+        "missionbacfrancais.fr": 180,
+        "youtu.be": 1,
+        "learningapps.org": 1
+      },
+      "types": {
+        "cours": 81,
+        "video": 2,
+        "exercices": 47,
+        "partie": 16,
+        "synthese": 23,
+        "autres": 13
+      },
+      "principes": [
+        "préserver ancres et URL source",
+        "pas de copie de cours ni second index",
+        "intégration selon capacité et autorisation du fournisseur",
+        "lien externe de secours",
+        "pas de marquage automatique de complétion"
+      ],
+      "limites": "inventaire statique du catalogue, pas de contrôle HTTP/CSP/CORS, pas d’inventaire des vidéos imbriquées dans WordPress, aucune modification du moteur"
     }
   }
 }
