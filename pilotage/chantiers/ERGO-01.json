@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "NAV-07H — recette et corrections",
+  "prochain_lot": "NAV-08 — bilans et recommandations; recette NAV-07 ouverte",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -954,6 +954,16 @@
       "tests": "syntaxe et deux contrôles isolés rollback/suppression",
       "limits": "pas de transaction globale avec état principal ni garantie rollback si stockage indisponible; navigation non exportée; remember silencieux; navigateur non testé; outils spécialisés non modifiés",
       "next": "NAV-07H — recette et corrections"
+    },
+    "recipe": {
+      "commits": [
+        "edd434f8904ca2a5deca993a98ad521ee5e00006",
+        "a1189dddbfbee681a195f82b38a2fed054267f7c"
+      ],
+      "tests": "syntaxe deux scripts et six assertions isolées sur validation brouillons, rollback et suppression ciblée",
+      "scope": "avertissement navigation et protection données illisibles",
+      "limits": "recette navigateur en attente, export navigation non réalisé, transaction globale non garantie, séries expérimentales non persistantes",
+      "next": "NAV-08 en parallèle de recette utilisateur NAV-07"
     }
   },
   "preview_v1": {
