@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6H bis — sauvegarde violet V4, prototype V5, contrôle équivalence intégré au protocole",
-  "prochain_lot": "ARCH-04R.6H ter — rééquilibrage vert sur citations attestées, puis recette navigateur",
+  "dernier_lot": "ARCH-04R.6H ter — deux candidats littéraires attestés",
+  "prochain_lot": "ARCH-04R.6I — arbitrage des candidats et recette finale",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -205,6 +205,9 @@
     },
     {
       "path": "variantes/moteur/gram-003-trois-series-v5.html"
+    },
+    {
+      "path": "validation/gram-003-verte-reequilibrage-candidats-v1.json"
     }
   ],
   "decisions": [
