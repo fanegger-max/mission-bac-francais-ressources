@@ -1,0 +1,59 @@
+{
+  "id": "MOD-GRAM-001",
+  "version": 1,
+  "statut": "candidat_validation_pedagogique",
+  "titre": "Délimitation et analyse des subordonnées",
+  "reference_locale": "GRAM-04-trois-series-V6.html",
+  "donnees": "variantes/moteur/gram-04-donnees-communes-v4.json",
+  "series": [
+    {
+      "id": "bleue",
+      "delimitation": "fournie",
+      "questions": 12,
+      "score_analyse": 45
+    },
+    {
+      "id": "verte",
+      "delimitation": "fournie",
+      "questions": 12,
+      "score_analyse": 45
+    },
+    {
+      "id": "violette",
+      "delimitation": "autonome",
+      "questions": 12,
+      "score_analyse": 80,
+      "delimitations": 21
+    }
+  ],
+  "operations": [
+    "delimitation si autonome",
+    "subordonnant",
+    "categorie",
+    "cible si prévue par le barème",
+    "nature"
+  ],
+  "feedback": "après toutes les analyses de la phrase, détails corrects dépliables, schéma et relations",
+  "aides_lexicales": [
+    "antécédent",
+    "enchâssement"
+  ],
+  "tests": {
+    "navigateur": "Chromium, clics Playwright, 390x844",
+    "questions": 36,
+    "score": 170,
+    "max": 170,
+    "delimitations": 21,
+    "erreurs_js": 0,
+    "corrections_debordantes": 0
+  },
+  "limites": [
+    "Parité avec modèle enseignant à confirmer",
+    "Barèmes provisoires",
+    "Sources à consolider",
+    "V6 HTML locale",
+    "Tests réponses attendues uniquement",
+    "Accessibilité exhaustive non testée",
+    "Index non modifié"
+  ]
+}
