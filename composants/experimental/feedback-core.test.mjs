@@ -1,0 +1,10 @@
+import assert from "node:assert/strict";
+import {buildFeedback} from "./feedback-core.mjs";
+const base={expected:"relative",correction:"Le pronom reprend un antécédent.",errors:{completive:"Cherche le nom repris."}};
+assert.equal(buildFeedback({...base,answer:"relative"}).correct,true);
+assert.equal(buildFeedback({...base,answer:"relative"}).error,null);
+assert.equal(buildFeedback({...base,answer:"completive"}).error,"Cherche le nom repris.");
+assert.equal(buildFeedback({...base,answer:"autre"}).error,null);
+assert.equal(buildFeedback({...base,answer:"toString"}).error,null);
+assert.throws(()=>buildFeedback({...base,answer:"relative",correction:""}));
+console.log("6 assertions passed");
