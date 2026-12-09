@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-04H — Prototype HTML de réglage des durées",
-  "prochain_lot": "NAV-04I — Validation intégrée, persistance et architecture administration",
+  "dernier_lot": "NAV-04I — Cycle de vie des réglages",
+  "prochain_lot": "NAV-04J — Raccordement du prototype au cycle de configuration et préparation stockage sécurisé",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -641,6 +641,12 @@
         "commit": "2065e0668c1a08e6d435747911a330d824ffdce7",
         "tests": "syntaxe du corps JS vérifiée après retrait imports",
         "limites": "serveur HTTP requis; pas de test navigateur; simulation une notion; export JSON uniquement, pas de publication, authentification ou stockage; bilan non raccordé"
+      },
+      "lifecycle": {
+        "path": "js/experimental/navigation/duration-config.mjs",
+        "commit": "dca58023ea477a72ff67d4067f65376d1d312551",
+        "tests": "11 assertions isolées",
+        "limites": "fonctions pures uniquement; aucun stockage serveur, authentification, contrôle transactionnel réel ni raccordement interface; historique non borné; paramètres spécifiques par ressource non inclus"
       }
     }
   }
