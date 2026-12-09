@@ -1,0 +1,84 @@
+{
+  "id": "MOD-GRAM-003",
+  "version": 1,
+  "titre": "Identifier les formes de phrase",
+  "statut": "extrait_statique_v55_a_valider",
+  "source": {
+    "fichier": "CONV-03B2C-V55-lecteur-eleve(3).html",
+    "fonction": "renderNativeForms",
+    "donnees": "nativeForms"
+  },
+  "series": [
+    {
+      "id": "bleue",
+      "questions": 12,
+      "points": 12
+    },
+    {
+      "id": "verte",
+      "questions": 12,
+      "points": 12
+    },
+    {
+      "id": "violette",
+      "questions": 12,
+      "points": 24
+    }
+  ],
+  "consignes": [
+    "Identifie la ou les formes particulières.",
+    "Sélectionne le ou les indices qui justifient ta réponse."
+  ],
+  "choix": [
+    "Négative",
+    "Exclamative",
+    "Passive",
+    "Impersonnelle",
+    "Emphatique",
+    "Aucune de ces formes particulières"
+  ],
+  "interaction": {
+    "type": "selection_multiple",
+    "aucune": "exclusive, absente en bleue",
+    "validation": "Valider mes réponses",
+    "condition": "au moins une forme et, si opts existe, au moins un indice",
+    "verrouillage": true
+  },
+  "correction": {
+    "identification": "égalité exacte des ensembles",
+    "indices": {
+      "1": "Indice discriminant",
+      "2": "Indice complémentaire facultatif",
+      "3": "Exact mais non pertinent",
+      "4": "Incorrect"
+    },
+    "justification": "au moins un indice discriminant par forme attendue, aucun indice de catégorie 3 ou 4, catégorie 2 facultative",
+    "memo": "À retenir",
+    "points": "1 identification, 1 justification en violette (intention du code)"
+  },
+  "bilan": {
+    "score": true,
+    "identification_sur_12": true,
+    "justification_sur_12": "violette",
+    "historique_tentatives": true
+  },
+  "donnees_renouvelables": [
+    "phrase",
+    "ref",
+    "forms",
+    "opts",
+    "memo"
+  ],
+  "anomalies": [
+    {
+      "description": "advanced utilisé sans déclaration locale dans renderNativeForms",
+      "correctif_propose": "const advanced = color === 'violette';",
+      "statut": "non_applique"
+    }
+  ],
+  "limites": [
+    "Lecture statique de la fonction, corpus non audité",
+    "Aucun test navigateur",
+    "Aucun outil actif modifié"
+  ]
+}
