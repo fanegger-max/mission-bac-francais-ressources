@@ -1,0 +1,54 @@
+{
+  "tests": [
+    [
+      "profondeur principale",
+      true
+    ],
+    [
+      "subordonnée",
+      true
+    ],
+    [
+      "enchâssement",
+      true
+    ],
+    [
+      "verbes",
+      true
+    ],
+    [
+      "rattachement",
+      true
+    ],
+    [
+      "coordination",
+      true
+    ],
+    [
+      "juxtaposition",
+      true
+    ],
+    [
+      "phrase simple",
+      true
+    ],
+    [
+      "croisement",
+      true
+    ],
+    [
+      "verbe hors limites",
+      true
+    ],
+    [
+      "liaison inconnue",
+      true
+    ]
+  ],
+  "statut": "experimental",
+  "limites": [
+    "Préparation des données uniquement, pas de nouveau rendu DOM",
+    "Adaptation des notations V55 à réaliser",
+    "Aucun test visuel ou de collision des flèches"
+  ]
+}
