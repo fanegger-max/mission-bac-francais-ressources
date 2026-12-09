@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-06C — Aperçu WordPress isolé expérimental",
-  "prochain_lot": "NAV-06D — Lecteurs vidéo",
+  "dernier_lot": "NAV-06D — Lecteurs vidéo expérimentaux",
+  "prochain_lot": "NAV-06E — Retour au cours pendant un exercice",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -800,6 +800,12 @@
       "path": "js/experimental/navigation/course-view.mjs",
       "tests": "4 assertions isolées sur courseView; syntaxe évaluée",
       "limites": "iframe page entière avec ancre, pas extraction de section ni suppression menus; sandbox allow-scripts sans same-origin; compatibilité CSP/X-Frame-Options et rendu non vérifiés; aucun raccordement actif; prévoir vue WordPress dédiée et audit sécurité avant publication"
+    },
+    "video_view": {
+      "commit": "311544cf9aa59b4f48e74e2ae8f2b5e3f14184c7",
+      "path": "js/experimental/navigation/video-view.mjs",
+      "tests": "6 assertions isolées sur la classification",
+      "limites": "pas de test navigateur ni raccordement; URL média native directe uniquement; ancres WordPress restent liens externes; pas de découverte automatique ni synchronisation effective de l’index enseignant; fermeture détruit lecteur et position; consentement et compatibilité à vérifier"
     }
   }
 }
