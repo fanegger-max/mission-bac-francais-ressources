@@ -1,0 +1,86 @@
+{
+  "questions": [
+    {
+      "id": "gram-04-violette-10",
+      "texte": "On vient de débiter, madame, une nouvelle\nQue je ne savois pas, et qui sans doute est belle.",
+      "auteur": "Molière",
+      "oeuvre": "Tartuffe, II, IV, Chasles 1888",
+      "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l%E2%80%99Imposteur/%C3%89dition_Chasles%2C_1888",
+      "origine": "citation",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "Que je ne savois pas",
+          "nature": "relative",
+          "subordonnant": "Que",
+          "cible": "une nouvelle"
+        },
+        {
+          "texte": "qui sans doute est belle",
+          "nature": "relative",
+          "subordonnant": "qui",
+          "cible": "une nouvelle"
+        }
+      ],
+      "doublons": [],
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "gram-04-violette-11",
+      "texte": "Si l’on vient pour me voir, je vais aux prisonniers\nDes aumônes que j’ai, partager les deniers.",
+      "auteur": "Molière",
+      "oeuvre": "Tartuffe, III, 2, Louandre 1910",
+      "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l%E2%80%99Imposteur/%C3%89dition_Louandre%2C_1910/Acte_III",
+      "origine": "citation",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "Si l’on vient pour me voir",
+          "nature": "circonstancielle",
+          "subordonnant": "Si",
+          "cible": "je vais aux prisonniers Des aumônes que j’ai, partager les deniers"
+        },
+        {
+          "texte": "que j’ai",
+          "nature": "relative",
+          "subordonnant": "que",
+          "cible": "Des aumônes"
+        }
+      ],
+      "doublons": [],
+      "statut": "candidat_a_valider"
+    },
+    {
+      "id": "gram-04-violette-12",
+      "texte": "Vraiment, je ne sais pas si c’est un bruit qui part\nDe quelque conjecture ou d’un coup de hasard ;\nMais de ce mariage on m’a dit la nouvelle,\nEt j’ai traité cela de pure bagatelle.",
+      "auteur": "Molière",
+      "oeuvre": "Tartuffe, II, 2, Louandre 1910",
+      "url": "https://fr.wikisource.org/wiki/Page:Moli%C3%A8re_-_%C3%89dition_Louandre%2C_1910%2C_tome_2.djvu/402",
+      "origine": "citation",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "si c’est un bruit qui part\nDe quelque conjecture ou d’un coup de hasard",
+          "nature": "interrogative",
+          "subordonnant": "si",
+          "cible": "sais"
+        },
+        {
+          "texte": "qui part\nDe quelque conjecture ou d’un coup de hasard",
+          "nature": "relative",
+          "subordonnant": "qui",
+          "cible": "un bruit"
+        }
+      ],
+      "doublons": [],
+      "statut": "candidat_a_valider"
+    }
+  ],
+  "statut": "brouillon",
+  "limites": [
+    "Même auteur pour les trois extraits",
+    "Orthographe savois conservée",
+    "Question 11 inversion poétique à valider",
+    "Contrôle exact seulement"
+  ]
+}
