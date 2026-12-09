@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.5.8F — recette erreurs V5 et empreinte locale",
-  "prochain_lot": "ARCH-04R.6 — raccordement pilote et parité, archivage HTML restant",
+  "dernier_lot": "ARCH-04R.6A — pilote formes, 11 tests",
+  "prochain_lot": "ARCH-04R.6B — parité V55 et corpus réel",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -139,6 +139,12 @@
     },
     {
       "path": "modeles-pedagogiques/catalogue-visuel-recette-v5.json"
+    },
+    {
+      "path": "composants/experimental/forms-pilot.mjs"
+    },
+    {
+      "path": "composants/experimental/validation-arch-04r6a.json"
     }
   ],
   "decisions": [
