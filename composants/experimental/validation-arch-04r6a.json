@@ -1,0 +1,56 @@
+{
+  "tests": [
+    [
+      "exact",
+      true
+    ],
+    [
+      "facultatif",
+      true
+    ],
+    [
+      "oubli indice",
+      true
+    ],
+    [
+      "leurre",
+      true
+    ],
+    [
+      "incorrect",
+      true
+    ],
+    [
+      "forme oubliée",
+      true
+    ],
+    [
+      "tout faux",
+      true
+    ],
+    [
+      "bleue barème",
+      true
+    ],
+    [
+      "aucune exclusive",
+      true
+    ],
+    [
+      "indices vides",
+      true
+    ],
+    [
+      "doublon",
+      true
+    ]
+  ],
+  "statut": "experimental",
+  "source": "MOD-GRAM-003.json",
+  "limites": [
+    "Données construites, pas de corpus réel",
+    "Aucune interface ni persistance",
+    "Cas aucune forme avec justification à vérifier sur V55",
+    "Parité originale non testée"
+  ]
+}
