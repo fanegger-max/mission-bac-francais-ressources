@@ -1,0 +1,11 @@
+{
+  "statut": "a_reconcilier",
+  "phrase": "Il faut cultiver notre jardin.",
+  "usage_signale": {
+    "support": "espace_enseignant",
+    "serie": "verte",
+    "question": 10
+  },
+  "verification": "Signalement du lot précédent; confirmer sur source V55 avant inscription.",
+  "action": "Vérifier et enregistrer usage dans INDEX-01, sans créer de doublon d'identifiant."
+}
