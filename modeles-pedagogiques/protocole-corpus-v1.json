@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "statut": "brouillon",
+  "index": "corpus/index.json",
+  "contrat": "modeles-pedagogiques/contrat-commun-v1.json",
+  "regles": {
+    "identifiants": "Réutiliser les identifiants existants; ne jamais renommer.",
+    "normalisation": "Appliquer la normalisation définie par l’index, sans en créer une concurrente.",
+    "meme_competence": "Bloquer la publication d’une variante miroir réutilisant la même phrase pour la même compétence; examiner les autres répétitions.",
+    "competence_distincte": "Autoriser après contrôle des compétences composites et de l’historique.",
+    "mutualisation": "Conserver les exceptions historiques documentées; ne pas confondre mutualisation d’une activité et variantes à corpus distincts.",
+    "extraits_proches": "Signaler pour revue humaine.",
+    "exclusions": "Contrôler les exclusions existantes.",
+    "sources": "Bloquer les citations non vérifiées."
+  },
+  "concurrence": [
+    "Lire la dernière révision de l’index avant sélection.",
+    "Préparer les ajouts sans écraser l’index.",
+    "Relire la tête de branche et contrôler les doublons avant fusion.",
+    "Utiliser une mise à jour conditionnelle par SHA; en cas de conflit relire et recalculer.",
+    "Publier ensemble les références de variantes et les usages correspondants dans une transaction Git ou une fusion contrôlée.",
+    "Ne pas déployer les exports tant que les contrôles ne sont pas passés."
+  ],
+  "responsabilites": {
+    "index": "Chantier INDEX-01",
+    "contrat": "Chantier ARCH",
+    "publication": "Intégration contrôlée"
+  },
+  "limites": [
+    "Protocole non exécutable",
+    "Couverture de l’index partielle",
+    "Aucune réservation atomique ni validation CI implémentée"
+  ]
+}
