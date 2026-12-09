@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "statut": "raccordement_bloque_avant_validation",
+  "modele_id": "phrase-complexe-04",
+  "modele_version": 1,
+  "modele_exercice_id": null,
+  "source_requise": "Dernier prototype enseignant contenant GRAM-04, interaction exacte et barème par série",
+  "series": [
+    {
+      "id": "bleue",
+      "questions": 12,
+      "modele_exercice_id": null,
+      "modele_exercice_version": null,
+      "statut": "a_confirmer"
+    },
+    {
+      "id": "verte",
+      "questions": 12,
+      "modele_exercice_id": null,
+      "modele_exercice_version": null,
+      "statut": "a_confirmer"
+    },
+    {
+      "id": "violette",
+      "questions": 12,
+      "modele_exercice_id": null,
+      "modele_exercice_version": null,
+      "statut": "a_confirmer"
+    }
+  ],
+  "composants_candidats": [
+    "selection-core.mjs",
+    "exercise-ui.css",
+    "syntax-diagram.mjs",
+    "feedback-core.mjs",
+    "attempt-core.mjs"
+  ],
+  "regles": [
+    "Ne pas substituer QCM ou autre interaction",
+    "Conserver les identifiants de question",
+    "Ne pas assimiler le modèle de délimitation au modèle de nature sans preuve",
+    "Adapter les corrections au corpus",
+    "Vérifier index à jour avant publication"
+  ],
+  "blocages": [
+    "Source GRAM-04 complète non récupérée",
+    "Convention de plages inclusive/semi-ouverte à harmoniser",
+    "Tests navigateur et parité non réalisés"
+  ],
+  "guide_final": {
+    "lot": "ARCH-10",
+    "livrables": [
+      "Guide Word",
+      "Guide PDF",
+      "Mémo deux pages"
+    ],
+    "condition": "Après stabilisation des modèles et procédures"
+  }
+}
