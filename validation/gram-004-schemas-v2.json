@@ -1,0 +1,199 @@
+{
+  "checks": [
+    {
+      "id": "gram004-m-b-1",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-2",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-3",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-4",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-5",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-6",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-7",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-8",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-9",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-10",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-11",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-b-12",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c1",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c2",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c3",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c5",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c6",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c7",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c8",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c9",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c10",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c11",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c12",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-v-c13",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-1",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-2",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-3",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-4",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-5",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-6",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-7",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-8",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-9",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-10",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-11",
+      "exact": true,
+      "structure": true
+    },
+    {
+      "id": "gram004-m-p-12",
+      "exact": true,
+      "structure": true
+    }
+  ],
+  "scores": [
+    {
+      "serie": "bleue",
+      "score": 12
+    },
+    {
+      "serie": "verte",
+      "score": 12
+    },
+    {
+      "serie": "violette",
+      "score": 24
+    }
+  ],
+  "limites": "Contrôle exact et structurel, non validation grammaticale exhaustive. Sources vertes et navigateur non vérifiés."
+}
