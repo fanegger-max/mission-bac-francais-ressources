@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "statut": "demonstration_locale_non_validee",
+  "fichier_local": "Catalogue-MBF-V1.html",
+  "modeles": [
+    {
+      "id": "MOD-GRAM-001",
+      "reference": "modeles-pedagogiques/grammaire/MOD-GRAM-001.json"
+    },
+    {
+      "id": "MOD-GRAM-002",
+      "reference": "modeles-pedagogiques/grammaire/MOD-GRAM-002.json"
+    },
+    {
+      "id": "MOD-GRAM-003",
+      "reference": "modeles-pedagogiques/grammaire/MOD-GRAM-003.json"
+    },
+    {
+      "id": "MOD-GRAM-004",
+      "reference": "modeles-pedagogiques/grammaire/MOD-GRAM-004.json"
+    },
+    {
+      "id": "MOD-GRAM-005",
+      "reference": "modeles-pedagogiques/grammaire/MOD-GRAM-005.json"
+    },
+    {
+      "id": "MOD-GRAM-006",
+      "reference": "modeles-pedagogiques/grammaire/MOD-GRAM-006.json"
+    }
+  ],
+  "fonctionnalites": [
+    "navigation",
+    "démonstrations construites",
+    "correction illustrative",
+    "demande réutilisable",
+    "liens références"
+  ],
+  "limites": [
+    "HTML autonome livré dans la conversation, non archivé dans GitHub",
+    "Démonstrations simplifiées, pas de parité complète ni de barèmes de série",
+    "Contrôle syntaxique Node effectué, recette navigateur non effectuée",
+    "Aucun raccordement aux composants communs ou outils actifs"
+  ],
+  "prochain_lot": "5.8B — validation visuelle et raccordement des démonstrations"
+}
