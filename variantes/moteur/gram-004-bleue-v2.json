@@ -1,0 +1,377 @@
+{
+  "modele": "MOD-GRAM-004",
+  "serie": "bleue",
+  "statut": "candidat",
+  "questions": [
+    {
+      "id": "gram004-m-b-1",
+      "phrase": "Les pêcheurs regagnent le port.",
+      "tokens": [
+        "Les",
+        " ",
+        "pêcheurs",
+        " ",
+        "regagnent",
+        " ",
+        "le",
+        " ",
+        "port",
+        "."
+      ],
+      "verbs": [
+        4
+      ],
+      "n": 1,
+      "exp": "Formes à repérer : regagnent. La phrase est simple : un seul noyau verbal conjugué.",
+      "diagram": "[Les pêcheurs regagnent le port.]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-2",
+      "phrase": "La porte grince et le gardien sursaute.",
+      "tokens": [
+        "La",
+        " ",
+        "porte",
+        " ",
+        "grince",
+        " ",
+        "et",
+        " ",
+        "le",
+        " ",
+        "gardien",
+        " ",
+        "sursaute",
+        "."
+      ],
+      "verbs": [
+        4,
+        12
+      ],
+      "n": 2,
+      "exp": "Formes à repérer : grince, sursaute. La phrase est complexe : 2 noyaux verbaux conjugués.",
+      "diagram": "[La porte grince] et [le gardien sursaute.]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-3",
+      "phrase": "Une épaisse brume recouvre la vallée.",
+      "tokens": [
+        "Une",
+        " ",
+        "épaisse",
+        " ",
+        "brume",
+        " ",
+        "recouvre",
+        " ",
+        "la",
+        " ",
+        "vallée",
+        "."
+      ],
+      "verbs": [
+        6
+      ],
+      "n": 1,
+      "exp": "Formes à repérer : recouvre. La phrase est simple : un seul noyau verbal conjugué.",
+      "diagram": "[Une épaisse brume recouvre la vallée.]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-4",
+      "phrase": "Le jeune écureuil grimpe au sommet du chêne.",
+      "tokens": [
+        "Le",
+        " ",
+        "jeune",
+        " ",
+        "écureuil",
+        " ",
+        "grimpe",
+        " ",
+        "au",
+        " ",
+        "sommet",
+        " ",
+        "du",
+        " ",
+        "chêne",
+        "."
+      ],
+      "verbs": [
+        6
+      ],
+      "n": 1,
+      "exp": "Formes à repérer : grimpe. La phrase est simple : un seul noyau verbal conjugué.",
+      "diagram": "[Le jeune écureuil grimpe au sommet du chêne.]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-5",
+      "phrase": "La sirène retentit, les ouvriers quittent l’atelier.",
+      "tokens": [
+        "La",
+        " ",
+        "sirène",
+        " ",
+        "retentit",
+        ",",
+        " ",
+        "les",
+        " ",
+        "ouvriers",
+        " ",
+        "quittent",
+        " ",
+        "l",
+        "’",
+        "atelier",
+        "."
+      ],
+      "verbs": [
+        4,
+        11
+      ],
+      "n": 2,
+      "exp": "Formes à repérer : retentit, quittent. La phrase est complexe : 2 noyaux verbaux conjugués.",
+      "diagram": "[La sirène retentit], [les ouvriers quittent l’atelier.]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-6",
+      "phrase": "Lorsque la nuit tombe, les étoiles apparaissent.",
+      "tokens": [
+        "Lorsque",
+        " ",
+        "la",
+        " ",
+        "nuit",
+        " ",
+        "tombe",
+        ",",
+        " ",
+        "les",
+        " ",
+        "étoiles",
+        " ",
+        "apparaissent",
+        "."
+      ],
+      "verbs": [
+        6,
+        13
+      ],
+      "n": 2,
+      "exp": "Formes à repérer : tombe, apparaissent. La phrase est complexe : 2 noyaux verbaux conjugués.",
+      "diagram": "[Lorsque la nuit tombe], [les étoiles apparaissent.]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-7",
+      "phrase": "Les spectateurs occupent les premiers rangs.",
+      "tokens": [
+        "Les",
+        " ",
+        "spectateurs",
+        " ",
+        "occupent",
+        " ",
+        "les",
+        " ",
+        "premiers",
+        " ",
+        "rangs",
+        "."
+      ],
+      "verbs": [
+        4
+      ],
+      "n": 1,
+      "exp": "Formes à repérer : occupent. La phrase est simple : un seul noyau verbal conjugué.",
+      "diagram": "[Les spectateurs occupent les premiers rangs.]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-8",
+      "phrase": "Le guide annonce que la visite commence.",
+      "tokens": [
+        "Le",
+        " ",
+        "guide",
+        " ",
+        "annonce",
+        " ",
+        "que",
+        " ",
+        "la",
+        " ",
+        "visite",
+        " ",
+        "commence",
+        "."
+      ],
+      "verbs": [
+        4,
+        12
+      ],
+      "n": 2,
+      "exp": "Formes à repérer : annonce, commence. La phrase est complexe : 2 noyaux verbaux conjugués.",
+      "diagram": "[Le guide annonce [que la visite commence.]]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-9",
+      "phrase": "Un petit ruisseau traverse le village.",
+      "tokens": [
+        "Un",
+        " ",
+        "petit",
+        " ",
+        "ruisseau",
+        " ",
+        "traverse",
+        " ",
+        "le",
+        " ",
+        "village",
+        "."
+      ],
+      "verbs": [
+        6
+      ],
+      "n": 1,
+      "exp": "Formes à repérer : traverse. La phrase est simple : un seul noyau verbal conjugué.",
+      "diagram": "[Un petit ruisseau traverse le village.]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-10",
+      "phrase": "Le soleil décline, les ombres grandissent, la fraîcheur revient.",
+      "tokens": [
+        "Le",
+        " ",
+        "soleil",
+        " ",
+        "décline",
+        ",",
+        " ",
+        "les",
+        " ",
+        "ombres",
+        " ",
+        "grandissent",
+        ",",
+        " ",
+        "la",
+        " ",
+        "fraîcheur",
+        " ",
+        "revient",
+        "."
+      ],
+      "verbs": [
+        4,
+        11,
+        18
+      ],
+      "n": 3,
+      "exp": "Formes à repérer : décline, grandissent, revient. La phrase est complexe : 3 noyaux verbaux conjugués.",
+      "diagram": "[Le soleil décline], [les ombres grandissent], [la fraîcheur revient.]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-11",
+      "phrase": "La mer demeure calme mais le ciel s’assombrit.",
+      "tokens": [
+        "La",
+        " ",
+        "mer",
+        " ",
+        "demeure",
+        " ",
+        "calme",
+        " ",
+        "mais",
+        " ",
+        "le",
+        " ",
+        "ciel",
+        " ",
+        "s",
+        "’",
+        "assombrit",
+        "."
+      ],
+      "verbs": [
+        4,
+        16
+      ],
+      "n": 2,
+      "exp": "Formes à repérer : demeure, assombrit. La phrase est complexe : 2 noyaux verbaux conjugués.",
+      "diagram": "[La mer demeure calme] mais [le ciel s’assombrit.]",
+      "opts": [],
+      "corpus_id": null
+    },
+    {
+      "id": "gram004-m-b-12",
+      "phrase": "Les hirondelles survolent les champs.",
+      "tokens": [
+        "Les",
+        " ",
+        "hirondelles",
+        " ",
+        "survolent",
+        " ",
+        "les",
+        " ",
+        "champs",
+        "."
+      ],
+      "verbs": [
+        4
+      ],
+      "n": 1,
+      "exp": "Formes à repérer : survolent. La phrase est simple : un seul noyau verbal conjugué.",
+      "diagram": "[Les hirondelles survolent les champs.]",
+      "opts": [],
+      "corpus_id": null
+    }
+  ],
+  "audit": {
+    "index_sha": "4d86782e367ae162e331c303be3542f0263e1529",
+    "exact_hits": 0,
+    "enseignant_distribution": {
+      "bleue": [
+        6,
+        5,
+        1,
+        0
+      ],
+      "verte": [
+        4,
+        7,
+        1,
+        0
+      ],
+      "violette": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    "limites": "Comparaison manuelle avec les phrases V55; inventaire moteur actif non exhaustif; diagrammes textuels provisoires."
+  }
+}
