@@ -1,0 +1,87 @@
+{
+  "statut": "recette_logique_reussie_validation_pedagogique_en_attente",
+  "sources": [
+    {
+      "path": "variantes/moteur/gram-003-bleue-v1.json",
+      "sha": "ab7d279579dbb8e41ae4b9ff5124c099e79563c5"
+    },
+    {
+      "path": "variantes/moteur/gram-003-verte-v2.json",
+      "sha": "65e57a56c2de83de8f42fd0742dfa7b988919f90"
+    },
+    {
+      "path": "variantes/moteur/gram-003-violette-v1.json",
+      "sha": "cf230f7b50da12a8ff832a2e5486d2aa235bb592"
+    },
+    {
+      "path": "corpus/index.json",
+      "sha": "4d86782e367ae162e331c303be3542f0263e1529"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/MOD-GRAM-003.json",
+      "sha": "65fce5aba6769934b21bdb4991500a6d0093854f"
+    }
+  ],
+  "stats": [
+    {
+      "serie": "bleue",
+      "questions": 12,
+      "counts": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        0
+      ],
+      "score": 12,
+      "tests": 372,
+      "errors": 0
+    },
+    {
+      "serie": "verte",
+      "questions": 12,
+      "counts": [
+        3,
+        3,
+        1,
+        2,
+        3,
+        2
+      ],
+      "score": 12,
+      "tests": 384,
+      "errors": 0
+    },
+    {
+      "serie": "violette",
+      "questions": 12,
+      "counts": [
+        4,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "score": 24,
+      "tests": 9344,
+      "errors": 0
+    }
+  ],
+  "hits": [],
+  "internal": [],
+  "exclusions": [],
+  "blocages": [
+    "Verte Q11 : exclamation ambiguë, remplacer ou valider",
+    "Vérification directe des citations et références non réalisée dans ce lot",
+    "Corpus enseignant et moteur incomplets dans index; comparaison intégrale nécessaire",
+    "Violette Q2 : sujet personne seul n'est pas un indice complémentaire fiable de négation; revoir",
+    "Violette Q8 : pourquoi seul ne justifie pas absence de formes; revoir catégorie facultative"
+  ],
+  "limites": [
+    "Pas de test DOM",
+    "Équivalence de difficulté non démontrée",
+    "Aucun déploiement"
+  ]
+}
