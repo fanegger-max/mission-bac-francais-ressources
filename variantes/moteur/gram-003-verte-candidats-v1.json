@@ -1,0 +1,221 @@
+{
+  "modele_id": "MOD-GRAM-003",
+  "serie": "verte",
+  "statut": "brouillon_non_validable",
+  "questions": [
+    {
+      "id": "gram003-m-v-1",
+      "phrase": "Il ne songeoit pas à ce qui est arrivé.",
+      "forms": [
+        0
+      ],
+      "memo": "Ne… pas marque la négation.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": "Les Fourberies de Scapin",
+        "passage": "II",
+        "url": "https://fr.wikisource.org/wiki/Les_Fourberies_de_Scapin/%C3%89dition_Louandre%2C_1910/Acte_II",
+        "verification": "texte_retrouve"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-2",
+      "phrase": "Une méchante destinée conduit quelquefois les personnes.",
+      "forms": [
+        5
+      ],
+      "memo": "Aucune des cinq formes particulières.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": "Les Fourberies de Scapin",
+        "passage": "II",
+        "url": "https://fr.wikisource.org/wiki/Les_Fourberies_de_Scapin/%C3%89dition_Louandre%2C_1910/Acte_II",
+        "verification": "texte_retrouve"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-3",
+      "phrase": "Ah ! c’est la douleur qui me trouble l’esprit.",
+      "forms": [
+        1,
+        4
+      ],
+      "memo": "C’est… qui met la douleur en relief ; Ah ! marque l’exclamation (analyse à valider).",
+      "corpus_id": null,
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": "Les Fourberies de Scapin",
+        "passage": "II",
+        "url": "https://fr.wikisource.org/wiki/Les_Fourberies_de_Scapin/%C3%89dition_Louandre%2C_1910/Acte_II",
+        "verification": "texte_retrouve"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-4",
+      "phrase": "Rien ne sert de courir ; il faut partir à point.",
+      "forms": [
+        0,
+        3
+      ],
+      "memo": "Rien… ne marque la négation ; il faut est impersonnel.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "La Fontaine",
+        "oeuvre": "Le Lièvre et la Tortue",
+        "passage": "VI, 10",
+        "url": null,
+        "verification": "a_verifier"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-5",
+      "phrase": "La raison du plus fort est toujours la meilleure.",
+      "forms": [
+        5
+      ],
+      "memo": "Est est attributif, non passif.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "La Fontaine",
+        "oeuvre": "Le Loup et l’Agneau",
+        "passage": "I, 10",
+        "url": null,
+        "verification": "a_verifier"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-6",
+      "phrase": "Tel est pris qui croyait prendre.",
+      "forms": [
+        2
+      ],
+      "memo": "Est pris est passif.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "La Fontaine",
+        "oeuvre": "Le Rat et l’Huître",
+        "passage": "VIII, 9",
+        "url": null,
+        "verification": "a_verifier"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-7",
+      "phrase": "C’est Vénus tout entière à sa proie attachée.",
+      "forms": [
+        4
+      ],
+      "memo": "Analyse emphatique à vérifier : présentatif sans extraction.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "Racine",
+        "oeuvre": "Phèdre",
+        "passage": "I, 3",
+        "url": null,
+        "verification": "a_verifier"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-8",
+      "phrase": "Je le vis, je rougis, je pâlis à sa vue.",
+      "forms": [
+        5
+      ],
+      "memo": "Aucune forme particulière.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "Racine",
+        "oeuvre": "Phèdre",
+        "passage": "I, 3",
+        "url": null,
+        "verification": "a_verifier"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-9",
+      "phrase": "Ô rage ! ô désespoir ! ô vieillesse ennemie !",
+      "forms": [
+        1
+      ],
+      "memo": "Exclamations nominales.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "Corneille",
+        "oeuvre": "Le Cid",
+        "passage": "I, 4",
+        "url": null,
+        "verification": "a_verifier"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-10",
+      "phrase": "Il faut manger pour vivre, et non pas vivre pour manger.",
+      "forms": [
+        0,
+        3
+      ],
+      "memo": "Il faut impersonnel ; non pas négation de constituant, analyse à valider.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": "L’Avare",
+        "passage": "III, 1",
+        "url": null,
+        "verification": "a_verifier"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-11",
+      "phrase": "Ceux qui vivent, ce sont ceux qui luttent.",
+      "forms": [
+        4
+      ],
+      "memo": "Détachement et reprise par ce.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "Victor Hugo",
+        "oeuvre": "Les Châtiments",
+        "passage": "IV, 9",
+        "url": null,
+        "verification": "a_verifier"
+      },
+      "doublons": []
+    },
+    {
+      "id": "gram003-m-v-12",
+      "phrase": "Je ne suis pas de ceux qui disent : ce n’est rien.",
+      "forms": [
+        0
+      ],
+      "memo": "Ne… pas et ne… rien.",
+      "corpus_id": null,
+      "source": {
+        "auteur": "Victor Hugo",
+        "oeuvre": "Les Contemplations",
+        "passage": "À vérifier",
+        "url": null,
+        "verification": "a_verifier"
+      },
+      "doublons": []
+    }
+  ],
+  "audit": {
+    "index_sha": "4d86782e367ae162e331c303be3542f0263e1529",
+    "entrees": 257
+  },
+  "limites": [
+    "Citations non toutes vérifiées; Q3,7,10,12 à revoir ou remplacer; ne pas intégrer"
+  ]
+}
