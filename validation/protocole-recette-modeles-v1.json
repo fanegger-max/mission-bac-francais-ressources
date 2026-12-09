@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "statut": "propose",
+  "modele_pilote": "phrase-complexe-04",
+  "reference": "variantes/moteur/gram-04-trois-series-v3.html",
+  "controles": [
+    {
+      "id": "PED",
+      "items": [
+        "Consignes conformes au modèle enseignant",
+        "Exactitude grammaticale des réponses et alternatives",
+        "Sources littéraires vérifiées",
+        "Corrections contextualisées",
+        "Barèmes approuvés",
+        "Aides sans divulgation prématurée"
+      ]
+    },
+    {
+      "id": "UI",
+      "items": [
+        "Couleurs des séries",
+        "Surlignages et crochets",
+        "Verbes conjugués en gras",
+        "Schémas et flèches sans chevauchement",
+        "Lisibilité mobile et ordinateur",
+        "Navigation clavier et conservation du focus"
+      ]
+    },
+    {
+      "id": "TECH",
+      "items": [
+        "Parcours complet de chaque série",
+        "Réponses erronées et délimitations manquantes",
+        "Enchâssements",
+        "Changement de série et confirmation",
+        "Bilan exact",
+        "Absence d'erreur navigateur"
+      ]
+    },
+    {
+      "id": "SYNC",
+      "items": [
+        "Identifiants stables",
+        "Corpus et usages contrôlés",
+        "Aucune modification des outils actifs avant approbation"
+      ]
+    }
+  ],
+  "resultats_autorises": [
+    "non_teste",
+    "reussi",
+    "echec",
+    "non_applicable"
+  ],
+  "regle": "Aucune validation définitive sans preuves de tests et approbation pédagogique explicite",
+  "blocage": "Téléchargement local V3 impossible : résolution DNS raw.githubusercontent.com"
+}
