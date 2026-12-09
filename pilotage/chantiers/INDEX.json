@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "en_cours_couverture_partielle",
   "objectif": "Construire et maintenir un index unique des phrases et citations pédagogiques, de leurs références, compétences et historiques d'usage, sans duplication d'index, afin d'éviter les répétitions non souhaitées et de permettre les déclinaisons pédagogiques du moteur de révision et de l'espace enseignant.",
-  "dernier_lot": "INDEX-01B.2d — importation de la banque des 60 sujets de grammaire du bac ; puis dépôt de deux ressources GRAM-04 de reconstitution partielle sans modification des outils actifs.",
-  "prochain_lot": "INDEX-01B.3a — recensement et indexation des exemples et exercices sur l'interrogation ; puis INDEX-01B.3b négation, INDEX-01C moteur, INDEX-01D espace enseignant, dédoublonnage et contrôles.",
+  "dernier_lot": "GRAM-05 — prise en compte du protocole ARCH-10 de production jumelle ; audit documentaire des modèles et ressources existants ; aucune variante publiée.",
+  "prochain_lot": "GRAM-05.1 — contrôler et corriger le modèle des expansions du nom, puis construire en parallèle les séries bleue, verte et violette pour le moteur et l'espace enseignant avec corpus distincts, sources vérifiées et vérification de l'index central.",
   "references": [
     {
       "path": "corpus/index.json",
@@ -58,6 +58,10 @@
     {
       "id": "GRAM-04-ARCHIVAGE-PARTIEL",
       "resultat": "Conservation isolée d'un modèle JSON et d'un aperçu HTML de reconstitution, non homologués. Pas de modification des contrats ni des outils actifs."
+    },
+    {
+      "id": "GRAM-05-REGLE-JUMELLE",
+      "resultat": "Règle ARCH-10 prise en compte pour la suite du chantier GRAM-05; contrôle documentaire, sans création d'un second index ni modification d'outils actifs."
     }
   ],
   "decisions": [
@@ -68,14 +72,16 @@
     "Comparer aussi les sous-extraits et les formulations proches ; ne jamais déduire une attribution littéraire non vérifiée.",
     "Distinguer structure pédagogique, compétence, texte/référence, réponse/correction, aide/schéma et historique d'utilisation.",
     "GRAM-04 : séries bleue, verte et violette de 12 ; corpus distinct possible pour chaque outil ; conserver la progression, les couleurs de repérage, la sélection dans le texte, les corrections contextualisées et les schémas avec flèches exactes.",
-    "Ne pas assimiler le modèle de reconstitution GRAM-04 à une référence définitive : consignes exactes, schémas finaux et barèmes vert/violet restent à retrouver et vérifier."
+    "Ne pas assimiler le modèle de reconstitution GRAM-04 à une référence définitive : consignes exactes, schémas finaux et barèmes vert/violet restent à retrouver et vérifier.",
+    "Règle ARCH-10 : proposer par défaut deux exercices jumeaux (moteur autonome et espace enseignant) pour chaque nouvelle activité de grammaire; mêmes compétences, consignes, interactions, progression, barèmes et schémas, corpus et corrections contextualisées distincts; exception uniquement sur demande explicite ou ressource existante à compléter."
   ],
   "blocages": [
     "Couverture incomplète du site WordPress, du moteur autonome et de l'espace enseignant ; index ne constitue pas un inventaire exhaustif.",
     "Attributions et citations importées des exercices à vérifier indépendamment.",
     "Détection des similitudes sémantiques et des doublons de même compétence non automatisée ; seuls les rapprochements exacts ou inclusions détectés lors des imports sont recensés.",
     "Modèle GRAM-04 reconstitué partiellement ; barèmes vert/violet, consignes exactes et tests de rendu navigateur non validés.",
-    "Contrats pédagogiques communs et mécanisme de synchronisation sont pilotés par ARCH et SYNC ; ne pas les modifier ici."
+    "Contrats pédagogiques communs et mécanisme de synchronisation sont pilotés par ARCH et SYNC ; ne pas les modifier ici.",
+    "GRAM-05 : maquettes de conversation non intégrées et non homologuées ; séries verte/violette demandent contrôle des citations, délimitations et fonctions, validation du modèle commun, puis production de deux corpus distincts."
   ],
   "dependances": [
     "ARCH : conserver les structures pédagogiques réutilisables et harmoniser les identifiants sans écraser ses contrats.",
@@ -90,7 +96,8 @@
     "schema_gram04": "Fichiers JSON et HTML déposés et relus sur main ; conformité au modèle validé non démontrée.",
     "tests_navigateur": "non_effectues",
     "tests_automatiques_ci": "non_effectues",
-    "test_doublons_semantiques": "non_effectue"
+    "test_doublons_semantiques": "non_effectue",
+    "protocole_jumeau": "Consultation directe de protocole-production-jumelle-grammaire-v1.json et protocole-corpus-v1.json; inventaire existant et index central consultés (257 entrées); pas de test de parité ou d'intégration GRAM-05."
   },
   "publication": "Fiche de pilotage uniquement ; aucun déploiement WordPress, moteur, espace enseignant, aucune modification des contrats communs et aucun appel Codex.",
   "regle": "Renseigner uniquement des faits vérifiés ; conserver les décisions et identifiants existants ; ne pas inclure de données personnelles ; actualiser cette fiche après chaque lot significatif, après relecture de main et avec le SHA courant."
