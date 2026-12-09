@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "statut": "provisoire",
+  "source": "modeles-pedagogiques/inventaire-exercices-v55.json",
+  "regle": "Une fiche provisoire ne constitue pas un modèle validé; aucune substitution implicite.",
+  "fiches": [
+    {
+      "id": "types-phrase",
+      "version": 1,
+      "statut": "fiche_provisoire",
+      "source": {
+        "fichier": "CONV-03B2C-V55-lecteur-eleve(2).html",
+        "prefixe": "nativeTypes",
+        "fonction": null
+      },
+      "invariants": [
+        "Ne pas substituer une interaction sans validation",
+        "Conserver la correction contextualisée et la navigation de référence"
+      ],
+      "observations": [],
+      "parametres": {
+        "corpus": "variable",
+        "reponses": "variables",
+        "series": [
+          "bleue",
+          "verte",
+          "violette"
+        ],
+        "bareme": "à extraire du code par série"
+      },
+      "a_documenter": [
+        "interaction exacte",
+        "consignes",
+        "états de sélection",
+        "validation",
+        "feedback",
+        "accessibilité",
+        "capture de référence",
+        "tests de parité"
+      ],
+      "tests_acceptation": [
+        "Comparer actions et états avec le prototype",
+        "Comparer correction et barème",
+        "Vérifier navigation et reprise",
+        "Vérifier absence de régression sur les trois séries"
+      ]
+    },
+    {
+      "id": "formes-phrase",
+      "version": 1,
+      "statut": "fiche_provisoire",
+      "source": {
+        "fichier": "CONV-03B2C-V55-lecteur-eleve(2).html",
+        "prefixe": "formes-",
+        "fonction": "renderNativeForms"
+      },
+      "invariants": [
+        "Ne pas substituer une interaction sans validation",
+        "Conserver la correction contextualisée et la navigation de référence"
+      ],
+      "observations": [
+        "12 questions",
+        "identification et justification en violette",
+        "bilan et recommencer"
+      ],
+      "parametres": {
+        "corpus": "variable",
+        "reponses": "variables",
+        "series": [
+          "bleue",
+          "verte",
+          "violette"
+        ],
+        "bareme": "à extraire du code par série"
+      },
+      "a_documenter": [
+        "interaction exacte",
+        "consignes",
+        "états de sélection",
+        "validation",
+        "feedback",
+        "accessibilité",
+        "capture de référence",
+        "tests de parité"
+      ],
+      "tests_acceptation": [
+        "Comparer actions et états avec le prototype",
+        "Comparer correction et barème",
+        "Vérifier navigation et reprise",
+        "Vérifier absence de régression sur les trois séries"
+      ]
+    },
+    {
+      "id": "propositions",
+      "version": 1,
+      "statut": "fiche_provisoire",
+      "source": {
+        "fichier": "CONV-03B2C-V55-lecteur-eleve(2).html",
+        "prefixe": "proposition-",
+        "fonction": null
+      },
+      "invariants": [
+        "Ne pas substituer une interaction sans validation",
+        "Conserver la correction contextualisée et la navigation de référence"
+      ],
+      "observations": [],
+      "parametres": {
+        "corpus": "variable",
+        "reponses": "variables",
+        "series": [
+          "bleue",
+          "verte",
+          "violette"
+        ],
+        "bareme": "à extraire du code par série"
+      },
+      "a_documenter": [
+        "interaction exacte",
+        "consignes",
+        "états de sélection",
+        "validation",
+        "feedback",
+        "accessibilité",
+        "capture de référence",
+        "tests de parité"
+      ],
+      "tests_acceptation": [
+        "Comparer actions et états avec le prototype",
+        "Comparer correction et barème",
+        "Vérifier navigation et reprise",
+        "Vérifier absence de régression sur les trois séries"
+      ]
+    },
+    {
+      "id": "liaisons",
+      "version": 1,
+      "statut": "fiche_provisoire",
+      "source": {
+        "fichier": "CONV-03B2C-V55-lecteur-eleve(2).html",
+        "prefixe": "liaisons-",
+        "fonction": null
+      },
+      "invariants": [
+        "Ne pas substituer une interaction sans validation",
+        "Conserver la correction contextualisée et la navigation de référence"
+      ],
+      "observations": [],
+      "parametres": {
+        "corpus": "variable",
+        "reponses": "variables",
+        "series": [
+          "bleue",
+          "verte",
+          "violette"
+        ],
+        "bareme": "à extraire du code par série"
+      },
+      "a_documenter": [
+        "interaction exacte",
+        "consignes",
+        "états de sélection",
+        "validation",
+        "feedback",
+        "accessibilité",
+        "capture de référence",
+        "tests de parité"
+      ],
+      "tests_acceptation": [
+        "Comparer actions et états avec le prototype",
+        "Comparer correction et barème",
+        "Vérifier navigation et reprise",
+        "Vérifier absence de régression sur les trois séries"
+      ]
+    },
+    {
+      "id": "delimitation-subordonnees",
+      "version": 1,
+      "statut": "fiche_provisoire",
+      "source": {
+        "fichier": "CONV-03B2C-V55-lecteur-eleve(2).html",
+        "prefixe": "delim-",
+        "fonction": null
+      },
+      "invariants": [
+        "Ne pas substituer une interaction sans validation",
+        "Conserver la correction contextualisée et la navigation de référence"
+      ],
+      "observations": [
+        "sélection de plages",
+        "justification avancée",
+        "schéma imbriqué",
+        "mémo",
+        "complément nature et fonction non évalué",
+        "bilan et historique des tentatives"
+      ],
+      "parametres": {
+        "corpus": "variable",
+        "reponses": "variables",
+        "series": [
+          "bleue",
+          "verte",
+          "violette"
+        ],
+        "bareme": "à extraire du code par série"
+      },
+      "a_documenter": [
+        "interaction exacte",
+        "consignes",
+        "états de sélection",
+        "validation",
+        "feedback",
+        "accessibilité",
+        "capture de référence",
+        "tests de parité"
+      ],
+      "tests_acceptation": [
+        "Comparer actions et états avec le prototype",
+        "Comparer correction et barème",
+        "Vérifier navigation et reprise",
+        "Vérifier absence de régression sur les trois séries"
+      ]
+    }
+  ],
+  "priorite": "delimitation-subordonnees",
+  "blocage": "GRAM-04 nature : source récente à récupérer",
+  "limites": "Extraits V55 uniquement; aucune capture ni test exécuté"
+}
