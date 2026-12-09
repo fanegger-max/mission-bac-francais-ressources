@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.34G.3 — protocole de recette",
-  "prochain_lot": "Recette navigateur V3 après réception du fichier",
+  "dernier_lot": "ARCH-04R.4C.34G.8 — recette V5 clics DOM",
+  "prochain_lot": "Validation pédagogique et vérification des sources avant publication",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -61,6 +61,9 @@
     },
     {
       "path": "validation/protocole-recette-modeles-v1.json"
+    },
+    {
+      "path": "validation/gram-04-recette-v5.json"
     }
   ],
   "decisions": [
