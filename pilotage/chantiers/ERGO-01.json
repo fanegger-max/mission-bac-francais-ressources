@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-05C — Compacité de la zone de travail",
-  "prochain_lot": "NAV-05D — Mode concentration",
+  "dernier_lot": "NAV-05D — Mode concentration",
+  "prochain_lot": "NAV-05E — Accès contextuel aux aides et ressources",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -709,6 +709,14 @@
       "style": "nav-05c",
       "tests": "inspection des sélecteurs existants et ajout CSS ciblé; aucun test navigateur",
       "limites": "gains théoriques; pas de modification DOM, pas de suppression de cadres internes, pas de modification impression"
+    },
+    "concentration": {
+      "commits": [
+        "5ecab123d53cac176f02f84e7700d5c225fcffe1",
+        "cba53ff6467eb6ed1e304d2f0d39096534e815cd"
+      ],
+      "tests": "syntaxe JS vérifiée; inspection statique du toggle sans reconstruction DOM",
+      "limites": "pas de test navigateur; mode limité au workspace, navigation générale et étapes visibles; état non persistant après remontage; pas de plein écran"
     }
   }
 }
