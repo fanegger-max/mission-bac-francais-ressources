@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.5.6 — MOD-GRAM-006 extrait",
-  "prochain_lot": "ARCH-04R.5.7 — mutualisation des composants",
+  "dernier_lot": "ARCH-04R.5.7A — cartographie mutualisation",
+  "prochain_lot": "ARCH-04R.5.7B — évaluateur commun des justifications",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -94,6 +94,9 @@
     },
     {
       "path": "modeles-pedagogiques/grammaire/MOD-GRAM-006.json"
+    },
+    {
+      "path": "composants/experimental/cartographie-mutualisation-v1.json"
     }
   ],
   "decisions": [
