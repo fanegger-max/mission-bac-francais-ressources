@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "SOCLE-03F — Conteneur HTML autonome recalculé à chaque changement de mode",
-  "prochain_lot": "SOCLE-03G — Provenance des validations et sauvegarde des composants",
+  "dernier_lot": "SOCLE-03G — Filtre expérimental de provenance enregistré sur branche moteur",
+  "prochain_lot": "SOCLE-03H — Sauvegarder les composants locaux restants et tester le filtre de provenance",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -121,7 +121,8 @@
     "socle_03c": "6 assertions Node réussies sur catalogue ZIP; aperçu HTML généré depuis les groupes calculés, sans chargement live ni test navigateur.",
     "socle_03d": "10/10 tests Node sur fixtures synthétiques; GRAM-04 central consulté, non déployable; aucune intégration navigateur.",
     "socle_03e": "10 assertions Node réussies sur catalogue ZIP et fixtures synthétiques; aucun exercice réel activé, aucun rendu navigateur.",
-    "socle_03f": "10 assertions intégration + 3 assertions filtrage réussies; catalogue ZIP; données de simulation; navigateur non testé."
+    "socle_03f": "10 assertions intégration + 3 assertions filtrage réussies; catalogue ZIP; données de simulation; navigateur non testé.",
+    "socle_03g": "ARCH main consulté au lot 34E; filtre enregistré mais non testé ni raccordé; manifeste de confiance à définir avec ARCH/SYNC."
   },
   "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles.",
