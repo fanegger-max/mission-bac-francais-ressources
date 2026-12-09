@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-07B — Structure de sauvegarde proposée",
-  "prochain_lot": "NAV-07C — Sauvegarde automatique des reformulations",
+  "dernier_lot": "NAV-07C — Sauvegarde locale des reformulations",
+  "prochain_lot": "NAV-07D — Annotations et brouillons",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -891,6 +891,16 @@
         "export et restauration"
       ],
       "limits": "cadrage documentaire uniquement; aucun code ni test exécuté"
+    },
+    "recall": {
+      "commits": [
+        "6da46f41357eedcaba675d1cfbad668600b4508e",
+        "44f9a413bb298dcecd4de21fdc1b2bb679e401a3"
+      ],
+      "key": "mission-bac-francais-recall-v1",
+      "identity": "module, tâche, id éventuel, consigne et correction exactes",
+      "tests": "syntaxe JS et remplacement cache contrôlés",
+      "limits": "pas de test navigateur; clé supplémentaire provisoire à intégrer export/reset; question courante non sauvegardée; doublons exacts non sauvegardés; anciennes versions conservées sans interface de récupération; écritures synchrones et concurrence multi-onglets non garanties"
     }
   }
 }
