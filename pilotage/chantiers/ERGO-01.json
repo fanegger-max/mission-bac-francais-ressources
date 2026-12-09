@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-03F — Corrections et contrôles statiques du catalogue",
-  "prochain_lot": "NAV-04A — Audit des parcours courts et longs",
+  "dernier_lot": "NAV-04A — Audit durée et guidage",
+  "prochain_lot": "NAV-04B — Définir les règles de composition des parcours",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -542,5 +542,25 @@
       ],
       "limites": "pas de navigateur; tests de sélection, focus et sticky à réaliser"
     }
+  },
+  "nav_04": {
+    "statut": "proposition_a_valider",
+    "sources": {
+      "index": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+      "workspace": "6b9d06693e8dd32c3d681063bf8a13c9373695b3",
+      "application": "4875c865bc4e4464252e3d15ebaa10de91b95de0"
+    },
+    "principes": [
+      "durée indépendante du guidage",
+      "réutiliser mécanismes existants",
+      "ne pas modifier les banques",
+      "ne pas confondre séance courte et maîtrise"
+    ],
+    "proposition": [
+      "express 5–10 min",
+      "complète 15–25 min",
+      "approfondie 30 min et plus"
+    ],
+    "limites": "durées non mesurées; aucun changement moteur; scripts examinés ne montrent pas de durée globale"
   }
 }
