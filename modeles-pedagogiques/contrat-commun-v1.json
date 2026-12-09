@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "statut": "brouillon",
+  "principes": [
+    "Identifiants corpus et compétences existants conservés",
+    "Modèle indépendant du support",
+    "Une variante par support et version du modèle",
+    "Aucune publication sans validation pédagogique et contrôle des références"
+  ],
+  "modele": {
+    "champs_requis": [
+      "id",
+      "version",
+      "notion_id",
+      "series",
+      "statut"
+    ],
+    "serie": {
+      "champs_requis": [
+        "id",
+        "niveau",
+        "questions"
+      ],
+      "question": {
+        "champs_requis": [
+          "id",
+          "competence_ids",
+          "consigne",
+          "interaction",
+          "contraintes_corpus",
+          "principes_correction"
+        ],
+        "champs_optionnels": [
+          "aide_modele",
+          "schema_modele",
+          "prerequis"
+        ]
+      }
+    }
+  },
+  "variante": {
+    "champs_requis": [
+      "id",
+      "modele_id",
+      "modele_version",
+      "support",
+      "serie_id",
+      "questions",
+      "statut"
+    ],
+    "supports": [
+      "espace_enseignant",
+      "moteur_autonome"
+    ],
+    "question": {
+      "champs_requis": [
+        "question_id",
+        "corpus_id",
+        "reponse",
+        "correction"
+      ],
+      "champs_optionnels": [
+        "choix",
+        "aides",
+        "schema",
+        "annotations",
+        "criteres_reponse",
+        "consigne_contextualisee"
+      ]
+    }
+  },
+  "validation": [
+    "Résolution des identifiants corpus et compétences",
+    "Correspondance exacte des questions avec le modèle",
+    "Équivalence des contraintes grammaticales et du guidage",
+    "Absence de doublons non autorisés dans le corpus et les variantes concurrentes",
+    "Références littéraires vérifiées",
+    "Réponses, aides et schémas contextualisés",
+    "Compatibilité des exports et non-régression"
+  ],
+  "limites": [
+    "Contrat conceptuel non exécutable",
+    "Formats d’interaction et de schéma à confirmer sur le prototype enseignant",
+    "Adaptateurs non implémentés",
+    "Pas de modification du corpus ni des outils actifs"
+  ]
+}
