@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "SOCLE-NAV 07 puis reprise NAV-07E",
+  "prochain_lot": "NAV-07E — reprise sauvegarde; recette SOCLE à valider et publication bloquée",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -1079,6 +1079,16 @@
       "tests": "5 assertions isolées",
       "limits": "non raccordé à allocateSession ni interface, durée fallback par série non mesurée, aucune sélection partielle ni historique réel, pas de séries publiées",
       "next": "SOCLE-NAV 07 — recette et raccordement effectif, puis NAV-07E"
+    },
+    "lot07": {
+      "commits": [
+        "773a0d667b57b28634866e18b5d327f6af77255e",
+        "1eaf700248c4aed26604e5aafd1ca1b49849df8d"
+      ],
+      "scope": "recette locale: choix compétence puis iframe GRAM04 conservée au retour; cache actualisé",
+      "tests": "syntaxe workspace",
+      "limits": "recette locale seulement, une compétence, pas de registre réel ni budget raccordé, pas de test navigateur, pas de sauvegarde après sortie étape",
+      "next": "NAV-07E; validation utilisateur recette et raccordement production en attente ARCH"
     }
   }
 }
