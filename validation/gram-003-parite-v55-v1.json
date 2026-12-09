@@ -1,0 +1,23 @@
+{
+  "statut": "parite_logique_structurelle",
+  "source": "CONV-03B2C-V55-lecteur-eleve(3).html",
+  "questions": 36,
+  "counts": {
+    "bleue": 372,
+    "verte": 384,
+    "violette": 6784
+  },
+  "total": 7540,
+  "divergences": 0,
+  "methode": "Structures forms et catégories/groupes opts relevés dans le fichier original; textes et mémos remplacés par valeurs de test; comparaison exhaustive des sélections autorisées avec expressions typeOK et justOK originales, advanced interprété selon couleur.",
+  "anomalies": [
+    "advanced non déclaré localement dans original",
+    "4 références explicitement à vérifier dans verte (Q5,6,9,11)"
+  ],
+  "limites": [
+    "Pas de recette DOM ni historique",
+    "Pas de vérification des citations",
+    "Pas de correction V55",
+    "Pas de comparaison textuelle des feedbacks"
+  ]
+}
