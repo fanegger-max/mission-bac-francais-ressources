@@ -933,6 +933,22 @@
     "workspace": "abd7b5695d8f2c0ad4958ece75122b36c1c46018",
     "tests": "syntaxe des deux scripts et cache nav07c",
     "delivery": "archive GitHub de la branche à télécharger et serveur local; aucun hébergement de prévisualisation vérifié",
-    "next": "validation visuelle puis NAV-07E"
+    "next": "validation visuelle puis NAV-07E",
+    "feedback": {
+      "search": {
+        "commits": [
+          "046c429ea468e9bd849129621f2774fdc843e750",
+          "ee81903b3325e85dc7a844b2463c3ffd11b77e46"
+        ]
+      },
+      "inline": {
+        "commits": [
+          "b50d6e9ac9059fb24ffbf051b290982fbf61d4e5",
+          "846e3b04eedbae22d3e37495d403f634eee134b4",
+          "a8c86e69542091766953cc3152583604e2af554b"
+        ],
+        "limits": "raccordement direct expérimental, iframe WordPress page entière avec ancre, pas extraction vidéo WP, compatibilité sandbox/CSP et DOM non testée, seuil viewport 1050px, fermeture étape détruit lecteur, mini-tests exclus"
+      }
+    }
   }
 }
