@@ -13,7 +13,18 @@
     "identifiants": "stables après attribution, indépendants des usages futurs"
   },
   "couverture": {
-    "wordpress": "non_importe",
+    "wordpress": {
+      "statut": "partiel",
+      "page": 1215,
+      "exercices": [
+        "phrase-complexe-fiche1.html",
+        "phrase-complexe-fiche2.html",
+        "phrase-complexe-fiche3-corrigee.html",
+        "phrase-complexe-fiche4.html"
+      ],
+      "questions": 27,
+      "limites": "cours, exemples de démonstration et autres pages non importés; sources littéraires non attribuées"
+    },
     "moteur": "non_importe",
     "espace_enseignant": "36 propositions non intégrées"
   },
@@ -809,6 +820,573 @@
             "espace_enseignant"
           ],
           "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-1-01",
+      "texte": "Toute leur vie était organisée non selon des lois, statuts ou règles, mais selon leur volonté et libre arbitre.",
+      "cle_normalisee": "toute leur vie était organisée non selon des lois statuts ou règles mais selon leur volonté et libre arbitre",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-1",
+          "competence_id": "grammaire.propositions.compter",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche1.html",
+          "source_sha": "03648cc4426e4bca9c32c936d3439f455a2c8f8f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-1-02",
+      "texte": "Elle essuya ses pieds à l’herbe de la rive; Elle me regarda pour la seconde fois, Et la belle folâtre alors devint pensive.",
+      "cle_normalisee": "elle essuya ses pieds à l herbe de la rive elle me regarda pour la seconde fois et la belle folâtre alors devint pensive",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-1",
+          "competence_id": "grammaire.propositions.compter",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche1.html",
+          "source_sha": "03648cc4426e4bca9c32c936d3439f455a2c8f8f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-1-03",
+      "texte": "Que tu es sotte, Toinette, de t’affliger de cette mort!",
+      "cle_normalisee": "que tu es sotte toinette de t affliger de cette mort",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-1",
+          "competence_id": "grammaire.propositions.compter",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche1.html",
+          "source_sha": "03648cc4426e4bca9c32c936d3439f455a2c8f8f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-1-04",
+      "texte": "Et sur l’Académie, aïeule et douairière, Cachant sous ses jupons les tropes effarés, Et sur les bataillons d’alexandrins carrés, Je fis souffler un vent révolutionnaire.",
+      "cle_normalisee": "et sur l académie aïeule et douairière cachant sous ses jupons les tropes effarés et sur les bataillons d alexandrins carrés je fis souffler un vent révolutionnaire",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-1",
+          "competence_id": "grammaire.propositions.compter",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche1.html",
+          "source_sha": "03648cc4426e4bca9c32c936d3439f455a2c8f8f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-1-05",
+      "texte": "Je croyais ma chère maîtresse endormie, et je n’osais pousser le moindre souffle, dans la crainte de troubler son sommeil.",
+      "cle_normalisee": "je croyais ma chère maîtresse endormie et je n osais pousser le moindre souffle dans la crainte de troubler son sommeil",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-1",
+          "competence_id": "grammaire.propositions.compter",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche1.html",
+          "source_sha": "03648cc4426e4bca9c32c936d3439f455a2c8f8f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-1-06",
+      "texte": "Je vis venir à moi, dans les grands roseaux verts, La belle fille heureuse, effarée et sauvage, Ses cheveux dans ses yeux, et riant au travers.",
+      "cle_normalisee": "je vis venir à moi dans les grands roseaux verts la belle fille heureuse effarée et sauvage ses cheveux dans ses yeux et riant au travers",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-1",
+          "competence_id": "grammaire.propositions.compter",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche1.html",
+          "source_sha": "03648cc4426e4bca9c32c936d3439f455a2c8f8f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-1-07",
+      "texte": "Il en sortit quelques femmes qui se retirèrent aussitôt; mais il en resta une, fort jeune, qui s’arrêta seule dans la cour, pendant qu’un homme d’un âge avancé, qui paraissait lui servir de conducteur, s’empressait de faire tirer son équipage des paniers.",
+      "cle_normalisee": "il en sortit quelques femmes qui se retirèrent aussitôt mais il en resta une fort jeune qui s arrêta seule dans la cour pendant qu un homme d un âge avancé qui paraissait lui servir de conducteur s empressait de faire tirer son équipage des paniers",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-1",
+          "competence_id": "grammaire.propositions.compter",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche1.html",
+          "source_sha": "03648cc4426e4bca9c32c936d3439f455a2c8f8f"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-2-01",
+      "texte": "Je bondis hors du cercle et brisai le compas.",
+      "cle_normalisee": "je bondis hors du cercle et brisai le compas",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-2",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche2.html",
+          "source_sha": "98ba9a4717888245df2147ebb6e0f40823487b0b"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-2-02",
+      "texte": "Le ciel ne me trouva sans doute point assez rigoureusement puni; il a voulu que j’aie traîné depuis une vie languissante et misérable.",
+      "cle_normalisee": "le ciel ne me trouva sans doute point assez rigoureusement puni il a voulu que j aie traîné depuis une vie languissante et misérable",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-2",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche2.html",
+          "source_sha": "98ba9a4717888245df2147ebb6e0f40823487b0b"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-2-03",
+      "texte": "Quoiqu’elle fût encore moins âgée que moi, elle reçut mes politesses sans paraître embarrassée.",
+      "cle_normalisee": "quoiqu elle fût encore moins âgée que moi elle reçut mes politesses sans paraître embarrassée",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-2",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche2.html",
+          "source_sha": "98ba9a4717888245df2147ebb6e0f40823487b0b"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-2-04",
+      "texte": "Il faut, Toinette, que tu m’aides à exécuter mon dessein, et tu peux croire qu’en me servant ta récompense est sûre.",
+      "cle_normalisee": "il faut toinette que tu m aides à exécuter mon dessein et tu peux croire qu en me servant ta récompense est sûre",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-2",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche2.html",
+          "source_sha": "98ba9a4717888245df2147ebb6e0f40823487b0b"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-2-05",
+      "texte": "Puisque par un bonheur personne n’est encore averti de la chose, portons-le dans son lit et tenons cette mort cachée, jusqu’à ce que j’aie fait mon affaire.",
+      "cle_normalisee": "puisque par un bonheur personne n est encore averti de la chose portons le dans son lit et tenons cette mort cachée jusqu à ce que j aie fait mon affaire",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-2",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche2.html",
+          "source_sha": "98ba9a4717888245df2147ebb6e0f40823487b0b"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-2-06",
+      "texte": "Il y a des papiers, il y a de l’argent, dont je veux me saisir, et il n’est pas juste que j’aie passé sans fruit auprès de lui mes plus belles années.",
+      "cle_normalisee": "il y a des papiers il y a de l argent dont je veux me saisir et il n est pas juste que j aie passé sans fruit auprès de lui mes plus belles années",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-2",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche2.html",
+          "source_sha": "98ba9a4717888245df2147ebb6e0f40823487b0b"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-3-01",
+      "texte": "Elle me regarda de ce regard suprême qui reste à la beauté quand nous en triomphons.",
+      "cle_normalisee": "elle me regarda de ce regard suprême qui reste à la beauté quand nous en triomphons",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-3",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche3-corrigee.html",
+          "source_sha": "686903281d25c18e75807cebeae88908b4b0fe2e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-3-02",
+      "texte": "Pères, mères dont l’âme a souffert ma souffrance, tout ce que j’éprouvais l’avez-vous éprouvé?",
+      "cle_normalisee": "pères mères dont l âme a souffert ma souffrance tout ce que j éprouvais l avez vous éprouvé",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-3",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche3-corrigee.html",
+          "source_sha": "686903281d25c18e75807cebeae88908b4b0fe2e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-3-03",
+      "texte": "Buveurs très illustres, et vous vérolés très précieux (car c’est à vous, à personne d’autre que sont dédiés mes écrits), Alcibiade, dans le dialogue de Platon intitulé le Banquet, au moment de faire l’éloge de son précepteur Socrate, lequel était unanimement reconnu comme le prince des philosophes, dit entre autres compliments qu’il était semblable aux silènes.",
+      "cle_normalisee": "buveurs très illustres et vous vérolés très précieux car c est à vous à personne d autre que sont dédiés mes écrits alcibiade dans le dialogue de platon intitulé le banquet au moment de faire l éloge de son précepteur socrate lequel était unanimement reconnu comme le prince des philosophes dit entre autres compliments qu il était semblable aux silènes",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-3",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche3-corrigee.html",
+          "source_sha": "686903281d25c18e75807cebeae88908b4b0fe2e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-3-04",
+      "texte": "Vous saurez alors que la substance qu’il contient est d’une bien autre valeur que ce qu’en promettait la boîte.",
+      "cle_normalisee": "vous saurez alors que la substance qu il contient est d une bien autre valeur que ce qu en promettait la boîte",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-3",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche3-corrigee.html",
+          "source_sha": "686903281d25c18e75807cebeae88908b4b0fe2e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-4-01",
+      "texte": "Il faut, Toinette, que tu m’aides à exécuter mon dessein.",
+      "cle_normalisee": "il faut toinette que tu m aides à exécuter mon dessein",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-4",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+          "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-4-02",
+      "texte": "Si vous querellez, je pleurerai.",
+      "cle_normalisee": "si vous querellez je pleurerai",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-4",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+          "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-4-03",
+      "texte": "Pendant qu’on le frictionnait, on lui lisait quelques pages des Saintes Écritures, à voix haute et claire, avec la bonne prononciation.",
+      "cle_normalisee": "pendant qu on le frictionnait on lui lisait quelques pages des saintes écritures à voix haute et claire avec la bonne prononciation",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-4",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+          "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-4-04",
+      "texte": "Moi qui passais par là, je crus voir une fée.",
+      "cle_normalisee": "moi qui passais par là je crus voir une fée",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-4",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+          "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-4-05",
+      "texte": "Est-ce que Dieu permet de ces malheurs sans nom qui font que dans le cœur le désespoir se lève?",
+      "cle_normalisee": "est ce que dieu permet de ces malheurs sans nom qui font que dans le cœur le désespoir se lève",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-4",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+          "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-4-06",
+      "texte": "Elle me répondit ingénument qu’elle y était envoyée par ses parents pour être religieuse.",
+      "cle_normalisee": "elle me répondit ingénument qu elle y était envoyée par ses parents pour être religieuse",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-4",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+          "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-4-07",
+      "texte": "Mais ses soupirs fréquents, son silence à mes interrogations, le serrement de ses mains, dans lesquelles elle continuait de tenir les miennes, me firent connaître que la fin de ses malheurs approchait.",
+      "cle_normalisee": "mais ses soupirs fréquents son silence à mes interrogations le serrement de ses mains dans lesquelles elle continuait de tenir les miennes me firent connaître que la fin de ses malheurs approchait",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-4",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+          "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-4-08",
+      "texte": "Le rire libère le vilain de la peur du diable, parce que, à la fête des fols, le diable même apparaît comme pauvre et fol, donc contrôlable.",
+      "cle_normalisee": "le rire libère le vilain de la peur du diable parce que à la fête des fols le diable même apparaît comme pauvre et fol donc contrôlable",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-4",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+          "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-4-09",
+      "texte": "Alors, si on le jugeait nécessaire, on continuait la lecture.",
+      "cle_normalisee": "alors si on le jugeait nécessaire on continuait la lecture",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-4",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 9,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+          "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-pc-4-10",
+      "texte": "Entrée dans le monde dans le temps où, fille encore, j’étais vouée par état au silence et à l’inaction, j’ai su en profiter pour observer et réfléchir.",
+      "cle_normalisee": "entrée dans le monde dans le temps où fille encore j étais vouée par état au silence et à l inaction j ai su en profiter pour observer et réfléchir",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-phrase-complexe-4",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "question": 10,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+          "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
         }
       ],
       "audit_doublons": "a_verifier"
