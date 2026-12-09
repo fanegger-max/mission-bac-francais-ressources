@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "SOCLE-NAV 05F puis durées, recette et NAV-07E",
+  "prochain_lot": "SOCLE-NAV 06 puis recette et NAV-07E; synchronisation réelle en attente des approbations",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -1066,6 +1066,12 @@
       "tests": "syntaxe du corps uniquement",
       "limits": "entrées et approbations de confiance encore externes, aucun clone central exécuté, aucune publication ni découverte automatique; suite 05D à exécuter",
       "next": "SOCLE-NAV 05F — exécution intégrale et raccordement source centrale"
+    },
+    "lot05f": {
+      "archBlob": "0c19b17683bd958cff0d136494ea5f2ccd777621",
+      "tests": "6 assertions exécutées sur code distant de six modules assemblés en mémoire; lecteur injecté fictif; acceptation valide, refus sans approbation, brouillon, question divergente, registre vide, simulation",
+      "limits": "pas de lecture Git réelle dans ce test, pas de publication, approbations centrales et registre réel manquants, suite Node 05D non exécutée intégralement",
+      "next": "SOCLE-NAV 06 — durées sur séries autorisées; publication réelle bloquée par ARCH"
     }
   }
 }
