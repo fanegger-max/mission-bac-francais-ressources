@@ -43,6 +43,17 @@
           ]
         ],
         "limites": "attributions importées non vérifiées indépendamment"
+      },
+      "circonstancielles": {
+        "exercices": 7,
+        "questions": 61,
+        "extraits_partiels_candidats": [
+          [
+            "corpus-wp-rel-7-06",
+            "corpus-wp-circ-1-04"
+          ]
+        ],
+        "limites": "attributions importées non vérifiées indépendamment"
       }
     },
     "moteur": "non_importe",
@@ -4241,6 +4252,1750 @@
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
           "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-1-01",
+      "texte": "Il n’est point à son aise quand il n’y est pas.",
+      "cle_normalisee": "il n est point à son aise quand il n y est pas",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Premier Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        },
+        {
+          "activite_id": "wp-circonstancielle-3",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice3.html",
+          "source_sha": "10f5e37895158797c2912e48e699c5e3c27a84ce"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-1-02",
+      "texte": "Phaéton monte, parce qu’il est tiré par des cordes, et qu’un poids plus pesant que lui descend.",
+      "cle_normalisee": "phaéton monte parce qu il est tiré par des cordes et qu un poids plus pesant que lui descend",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Premier Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        },
+        {
+          "activite_id": "wp-circonstancielle-3",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice3.html",
+          "source_sha": "10f5e37895158797c2912e48e699c5e3c27a84ce"
+        },
+        {
+          "activite_id": "wp-circonstancielle-5",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+          "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-1-03",
+      "texte": "Il faudrait que les gens de la lune eussent bien de l’esprit, s’ils devinaient tout cela.",
+      "cle_normalisee": "il faudrait que les gens de la lune eussent bien de l esprit s ils devinaient tout cela",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Second Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        },
+        {
+          "activite_id": "wp-circonstancielle-3",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice3.html",
+          "source_sha": "10f5e37895158797c2912e48e699c5e3c27a84ce"
+        },
+        {
+          "activite_id": "wp-circonstancielle-5",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+          "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-1-04",
+      "texte": "Quand le ciel n’était que cette voûte bleue, où les étoiles étaient clouées, l’univers me paraissait petit et étroit, je m’y sentais comme oppressé.",
+      "cle_normalisee": "quand le ciel n était que cette voûte bleue où les étoiles étaient clouées l univers me paraissait petit et étroit je m y sentais comme oppressé",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Cinquième Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-1-05",
+      "texte": "Voilà l’univers si grand que je m’y perds, je ne sais plus où je suis, je ne suis plus rien.",
+      "cle_normalisee": "voilà l univers si grand que je m y perds je ne sais plus où je suis je ne suis plus rien",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Cinquième Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        },
+        {
+          "activite_id": "wp-circonstancielle-3",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice3.html",
+          "source_sha": "10f5e37895158797c2912e48e699c5e3c27a84ce"
+        },
+        {
+          "activite_id": "wp-circonstancielle-5",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+          "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-1-06",
+      "texte": "On a été réduit à dire que les dieux étaient ivres de nectar lorsqu’ils firent les hommes, et que, quand ils vinrent à regarder leur ouvrage de sang-froid, ils ne purent s’empêcher d’en rire.",
+      "cle_normalisee": "on a été réduit à dire que les dieux étaient ivres de nectar lorsqu ils firent les hommes et que quand ils vinrent à regarder leur ouvrage de sang froid ils ne purent s empêcher d en rire",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Second Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-1-07",
+      "texte": "S’il se pouvait faire que nous eussions de la raison, et que nous ne fussions pourtant pas hommes, et si d’ailleurs nous habitions la lune, nous imaginerions-nous bien qu’il y eût ici-bas cette espèce bizarre de créatures qu’on appelle le genre humain?",
+      "cle_normalisee": "s il se pouvait faire que nous eussions de la raison et que nous ne fussions pourtant pas hommes et si d ailleurs nous habitions la lune nous imaginerions nous bien qu il y eût ici bas cette espèce bizarre de créatures qu on appelle le genre humain",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Second Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-1-08",
+      "texte": "Ainsi on ne croit plus qu’un corps se remue, s’il n’est tiré, ou plutôt poussé par un autre corps;",
+      "cle_normalisee": "ainsi on ne croit plus qu un corps se remue s il n est tiré ou plutôt poussé par un autre corps",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Premier Soir",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        },
+        {
+          "activite_id": "wp-circonstancielle-1",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+          "source_sha": "e7225dea255e73936eaa4b648594174a4a5a9cd6"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-2-02",
+      "texte": "Le philosophe observe le ciel afin qu’il puisse mieux comprendre l’univers.",
+      "cle_normalisee": "le philosophe observe le ciel afin qu il puisse mieux comprendre l univers",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-2-04",
+      "texte": "Bien que l’univers soit immense, le philosophe ne s’en effraie pas.",
+      "cle_normalisee": "bien que l univers soit immense le philosophe ne s en effraie pas",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        },
+        {
+          "activite_id": "wp-circonstancielle-3",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice3.html",
+          "source_sha": "10f5e37895158797c2912e48e699c5e3c27a84ce"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-2-06",
+      "texte": "Du lieu où vous êtes à l’opéra, vous ne voyez pas le théâtre tout-à-fait comme il est; on a disposé les décorations et les machines, pour faire de loin un effet agréable.",
+      "cle_normalisee": "du lieu où vous êtes à l opéra vous ne voyez pas le théâtre tout à fait comme il est on a disposé les décorations et les machines pour faire de loin un effet agréable",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Premier Soir (extrait)",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-2-09",
+      "texte": "Le philosophe multiplie les exemples pour que la Marquise comprenne son raisonnement.",
+      "cle_normalisee": "le philosophe multiplie les exemples pour que la marquise comprenne son raisonnement",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 9,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        },
+        {
+          "activite_id": "wp-circonstancielle-3",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice3.html",
+          "source_sha": "10f5e37895158797c2912e48e699c5e3c27a84ce"
+        },
+        {
+          "activite_id": "wp-circonstancielle-5",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+          "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-2-10",
+      "texte": "La Marquise s’étonne parce qu’elle découvre l’immensité de l’univers.",
+      "cle_normalisee": "la marquise s étonne parce qu elle découvre l immensité de l univers",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 10,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-2-11",
+      "texte": "La Marquise s’épouvante alors que le philosophe se réjouit.",
+      "cle_normalisee": "la marquise s épouvante alors que le philosophe se réjouit",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 11,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-2-12",
+      "texte": "Si les étoiles fixes sont autant de soleils, elles peuvent éclairer d’autres planètes.",
+      "cle_normalisee": "si les étoiles fixes sont autant de soleils elles peuvent éclairer d autres planètes",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 12,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-2-13",
+      "texte": "Le philosophe examine la nature comme un machiniste examine les ressorts du théâtre.",
+      "cle_normalisee": "le philosophe examine la nature comme un machiniste examine les ressorts du théâtre",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 13,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        },
+        {
+          "activite_id": "wp-circonstancielle-4",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html",
+          "source_sha": "29b7c9c62e074d0f26b08379e0c1bed5411e9fe7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-2-14",
+      "texte": "Les cordes sont parfaitement bien cachées, et elles le sont si bien qu’on a été longtemps à deviner ce qui causait les mouvements de l’univers.",
+      "cle_normalisee": "les cordes sont parfaitement bien cachées et elles le sont si bien qu on a été longtemps à deviner ce qui causait les mouvements de l univers",
+      "origine": "citation",
+      "source": {
+        "reference": "Fontenelle, Premier Soir (extrait)",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-2",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 14,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+          "source_sha": "b5a60ebced43b7ab88ebb26bbb811c40c21eed29"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-3-06",
+      "texte": "La Marquise découvre l’immensité de l’univers, si bien qu’elle s’en effraie.",
+      "cle_normalisee": "la marquise découvre l immensité de l univers si bien qu elle s en effraie",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-3",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice3.html",
+          "source_sha": "10f5e37895158797c2912e48e699c5e3c27a84ce"
+        },
+        {
+          "activite_id": "wp-circonstancielle-4",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html",
+          "source_sha": "29b7c9c62e074d0f26b08379e0c1bed5411e9fe7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-4-01",
+      "texte": "Le philosophe observe les étoiles pour que la Marquise comprenne son raisonnement.",
+      "cle_normalisee": "le philosophe observe les étoiles pour que la marquise comprenne son raisonnement",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-4",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html",
+          "source_sha": "29b7c9c62e074d0f26b08379e0c1bed5411e9fe7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-4-02",
+      "texte": "La nuit était si sombre que la Marquise distinguait à peine les arbres.",
+      "cle_normalisee": "la nuit était si sombre que la marquise distinguait à peine les arbres",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-4",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html",
+          "source_sha": "29b7c9c62e074d0f26b08379e0c1bed5411e9fe7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-4-04",
+      "texte": "Quand les étoiles apparaissent, la Marquise interroge le philosophe.",
+      "cle_normalisee": "quand les étoiles apparaissent la marquise interroge le philosophe",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-4",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html",
+          "source_sha": "29b7c9c62e074d0f26b08379e0c1bed5411e9fe7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-4-06",
+      "texte": "Le ciel est tellement vaste que la Marquise ne peut compter les étoiles.",
+      "cle_normalisee": "le ciel est tellement vaste que la marquise ne peut compter les étoiles",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-4",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html",
+          "source_sha": "29b7c9c62e074d0f26b08379e0c1bed5411e9fe7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-4-07",
+      "texte": "Bien que le ciel soit couvert, le philosophe poursuit ses explications.",
+      "cle_normalisee": "bien que le ciel soit couvert le philosophe poursuit ses explications",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-4",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html",
+          "source_sha": "29b7c9c62e074d0f26b08379e0c1bed5411e9fe7"
+        },
+        {
+          "activite_id": "wp-circonstancielle-5",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+          "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-4-08",
+      "texte": "Le philosophe parle des planètes comme un voyageur raconte ses découvertes.",
+      "cle_normalisee": "le philosophe parle des planètes comme un voyageur raconte ses découvertes",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-4",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html",
+          "source_sha": "29b7c9c62e074d0f26b08379e0c1bed5411e9fe7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-4-09",
+      "texte": "Le philosophe donne tant d’exemples que la Marquise finit par comprendre.",
+      "cle_normalisee": "le philosophe donne tant d exemples que la marquise finit par comprendre",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-4",
+          "competence_id": "grammaire.circonstancielles.groupes",
+          "question": 9,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html",
+          "source_sha": "29b7c9c62e074d0f26b08379e0c1bed5411e9fe7"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-5-03",
+      "texte": "Quand les étoiles apparaîtront, nous observerons le ciel.",
+      "cle_normalisee": "quand les étoiles apparaîtront nous observerons le ciel",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-5",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+          "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-5-05",
+      "texte": "La Marquise veut poursuivre la conversation avant que la nuit finisse.",
+      "cle_normalisee": "la marquise veut poursuivre la conversation avant que la nuit finisse",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-5",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+          "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-5-07",
+      "texte": "Le philosophe attend jusqu’à ce que les nuages aient disparu.",
+      "cle_normalisee": "le philosophe attend jusqu à ce que les nuages aient disparu",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-5",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+          "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-5-09",
+      "texte": "La Marquise emporte une carte du ciel afin qu’elle puisse reconnaître les constellations.",
+      "cle_normalisee": "la marquise emporte une carte du ciel afin qu elle puisse reconnaître les constellations",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-5",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 9,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+          "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-5-10",
+      "texte": "La Marquise reprit ses questions après que le philosophe eut terminé son explication.",
+      "cle_normalisee": "la marquise reprit ses questions après que le philosophe eut terminé son explication",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-5",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 10,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+          "source_sha": "77b40317c3018b5a2120522efa658a52589d3cbc"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-6-01",
+      "texte": "Puisque la Terre tourne sur elle-même, le mouvement quotidien des astres n’est qu’apparent.",
+      "cle_normalisee": "puisque la terre tourne sur elle même le mouvement quotidien des astres n est qu apparent",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-6",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice6.html",
+          "source_sha": "ccbe8fa32ece413667ed04478dd5315d2e0329cb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-6-02",
+      "texte": "Le savant dessine plusieurs orbites de peur que son interlocutrice ne confonde les mouvements des planètes.",
+      "cle_normalisee": "le savant dessine plusieurs orbites de peur que son interlocutrice ne confonde les mouvements des planètes",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-6",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice6.html",
+          "source_sha": "ccbe8fa32ece413667ed04478dd5315d2e0329cb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-6-03",
+      "texte": "Le jour commençait à poindre; ils discutèrent encore jusqu’à ce que les premiers oiseaux se missent à chanter.",
+      "cle_normalisee": "le jour commençait à poindre ils discutèrent encore jusqu à ce que les premiers oiseaux se missent à chanter",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-6",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice6.html",
+          "source_sha": "ccbe8fa32ece413667ed04478dd5315d2e0329cb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-6-04",
+      "texte": "Tandis que la Marquise contemplait Saturne, le philosophe lui décrivait ses anneaux.",
+      "cle_normalisee": "tandis que la marquise contemplait saturne le philosophe lui décrivait ses anneaux",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-6",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice6.html",
+          "source_sha": "ccbe8fa32ece413667ed04478dd5315d2e0329cb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-6-05",
+      "texte": "Quoique cette théorie semble étrange, elle mérite notre attention.",
+      "cle_normalisee": "quoique cette théorie semble étrange elle mérite notre attention",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-6",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice6.html",
+          "source_sha": "ccbe8fa32ece413667ed04478dd5315d2e0329cb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-6-06",
+      "texte": "Nous distinguerons mieux les cratères lunaires dès que nous disposerons d’une lunette plus puissante.",
+      "cle_normalisee": "nous distinguerons mieux les cratères lunaires dès que nous disposerons d une lunette plus puissante",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-6",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice6.html",
+          "source_sha": "ccbe8fa32ece413667ed04478dd5315d2e0329cb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-6-07",
+      "texte": "Pourvu que les générations futures découvrent de nouveaux mondes, nos efforts n’auront pas été vains.",
+      "cle_normalisee": "pourvu que les générations futures découvrent de nouveaux mondes nos efforts n auront pas été vains",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-6",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice6.html",
+          "source_sha": "ccbe8fa32ece413667ed04478dd5315d2e0329cb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-6-08",
+      "texte": "La lumière du Soleil nous paraît éclatante du fait que cet astre est beaucoup plus proche de nous que les autres étoiles.",
+      "cle_normalisee": "la lumière du soleil nous paraît éclatante du fait que cet astre est beaucoup plus proche de nous que les autres étoiles",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-6",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice6.html",
+          "source_sha": "ccbe8fa32ece413667ed04478dd5315d2e0329cb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-7-01",
+      "texte": "Les astronomes perfectionnent leurs instruments parce que les observations anciennes manquent de précision.",
+      "cle_normalisee": "les astronomes perfectionnent leurs instruments parce que les observations anciennes manquent de précision",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-7-02",
+      "texte": "Le philosophe ferma son livre lorsque les premières lueurs de l’aube éclairèrent le jardin.",
+      "cle_normalisee": "le philosophe ferma son livre lorsque les premières lueurs de l aube éclairèrent le jardin",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-7-03",
+      "texte": "La Marquise note ses observations de manière à ce que ses amis puissent les examiner.",
+      "cle_normalisee": "la marquise note ses observations de manière à ce que ses amis puissent les examiner",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-7-04",
+      "texte": "Quoique le voyage paraisse impossible, la Marquise rêve de visiter les planètes.",
+      "cle_normalisee": "quoique le voyage paraisse impossible la marquise rêve de visiter les planètes",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-circ-7-05",
+      "texte": "La comète brillait d’un tel éclat que tous les promeneurs levèrent les yeux.",
+      "cle_normalisee": "la comète brillait d un tel éclat que tous les promeneurs levèrent les yeux",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.subordonnees.delimiter",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.reperer_verbe",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
+        },
+        {
+          "activite_id": "wp-circonstancielle-7",
+          "competence_id": "grammaire.circonstancielles.justifier_mode",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+          "source_sha": "2a4298ad731a60c2319db99fe7b089c56d528006"
         }
       ],
       "audit_doublons": "a_verifier"
