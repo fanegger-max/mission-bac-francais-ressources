@@ -58,5 +58,9 @@
       "diversité et authenticité du corpus"
     ],
     "regle": "Justifier les écarts entre variantes; ne pas imposer de correspondance mot à mot."
+  },
+  "ordre_questions": {
+    "regle": "Équilibrer les réponses sans succession prévisible; préserver progression et identifiants.",
+    "controle": "Vérifier absence de cycle systématique et de position constante des bonnes réponses."
   }
 }
