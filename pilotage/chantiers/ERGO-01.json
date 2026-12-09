@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-04B — Politique expérimentale de recommandation",
-  "prochain_lot": "NAV-04C — Affiner les priorités, durées et parcours multiparties",
+  "dernier_lot": "NAV-04C — Budget indicatif et report des activités",
+  "prochain_lot": "NAV-04D — Priorités pédagogiques, mini-test et raccordement des étapes",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -567,6 +567,12 @@
       "commit": "46d2873c99ec9d742ad54282b653deace8c1ade0",
       "tests": "83 modules, priorité module faible, mini-tests conservés",
       "limites": "non raccordé; priorités au niveau module uniquement; aucun budget temporel; tâches multiparties non détaillées; guidage non disponible pour tous; statut mini-test non renseigné"
+    },
+    "budget": {
+      "path": "js/experimental/navigation/session-budget.mjs",
+      "commit": "4a5f26bf9cb437aaf146df02ff43ba601e651916",
+      "tests": "7 contrôles réussis: six budgets sur 83 modules et sept parties versification",
+      "limites": "durées forfaitaires non mesurées; allocation gloutonne; mini-test reportable; correspondance étapes réelles et dépendances à vérifier; non raccordé"
     }
   }
 }
