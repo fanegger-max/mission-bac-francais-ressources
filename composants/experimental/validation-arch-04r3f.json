@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-09",
+  "status": "validation_logique_partielle",
+  "method": "Sources main récupérées via GitHub, exécution V8 isolée avec adaptateur des assertions; imports retirés; pas de Node ni DOM",
+  "initial": {
+    "selection": 9,
+    "diagram": 8,
+    "feedback": 6,
+    "attempt": 10,
+    "passed": 33
+  },
+  "additional": [
+    {
+      "module": "selection-core",
+      "expression": "normalizeRange(0,0,1).join(',')==='0,0'",
+      "passed": true
+    },
+    {
+      "module": "selection-core",
+      "expression": "toggleRange([[0,4]],1,3,5).length===2",
+      "passed": true
+    },
+    {
+      "module": "selection-core",
+      "expression": "equalRanges([[0,2],[0,2]],[[0,2]],3)===false",
+      "passed": true
+    },
+    {
+      "module": "syntax-diagram",
+      "expression": "buildDiagram(['a','b','c','d'],[{id:'x',label:'X',start:0,end:4},{id:'y',label:'Y',start:0,end:2}])[0].parts[0].id==='y'",
+      "passed": true
+    },
+    {
+      "module": "feedback-core",
+      "expression": "buildFeedback({answer:'a',expected:'b',correction:'c',errors:{a:'d'}}).error==='d'",
+      "passed": true
+    },
+    {
+      "module": "attempt-core",
+      "expression": "(()=>{let s=startAttempt(['q']);s=advance(submitAnswer(s,[{id:'x',ok:true,weight:1}]));try{retryFailed(s);return false}catch{return true}})()",
+      "passed": true
+    },
+    {
+      "module": "attempt-core",
+      "expression": "(()=>{let s=startAttempt(['q']);s=advance(submitAnswer(s,[{id:'x',ok:false,weight:1}]));let r=retryFailed(s);return r.answers.length===0&&s.answers.length===1&&r.mode==='retry'})()",
+      "passed": true
+    }
+  ],
+  "blockers": [
+    "Parité V55 non vérifiée sur source complète",
+    "Tests DOM, CSS, clavier et persistance non exécutés",
+    "Plages sélection inclusives versus diagrammes semi-ouvertes: adaptateur requis",
+    "Connecteurs de coordination et juxtaposition non implémentés",
+    "Feedback complexe et glossaire non raccordés",
+    "Barèmes et historique à valider par modèle"
+  ],
+  "deployment": "interdit avant validation intégration"
+}
