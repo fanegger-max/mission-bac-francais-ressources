@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "statut": "initialisation_partielle",
+  "regle": "Chaque chantier actualise sa propre fiche après vérification de main; les états externes restent à confirmer par leurs responsables.",
+  "protocole": "pilotage/protocole-synchronisation-v1.json",
+  "chantiers": [
+    {
+      "id": "ARCH",
+      "titre": "Architecture pédagogique commune",
+      "fiche": "pilotage/chantiers/ARCH.json"
+    },
+    {
+      "id": "INDEX",
+      "titre": "Corpus et indexation",
+      "statut": "a_confirmer"
+    },
+    {
+      "id": "GLOSSAIRE",
+      "titre": "Glossaire central",
+      "statut": "a_confirmer"
+    },
+    {
+      "id": "ENSEIGNANT",
+      "titre": "Espace enseignant",
+      "statut": "a_confirmer"
+    },
+    {
+      "id": "MOTEUR",
+      "titre": "Moteur de révision",
+      "statut": "a_confirmer"
+    },
+    {
+      "id": "WP",
+      "titre": "Site WordPress",
+      "statut": "a_confirmer"
+    },
+    {
+      "id": "SYNC",
+      "titre": "Synchronisation des outils avec Codex",
+      "statut": "a_confirmer"
+    }
+  ]
+}
