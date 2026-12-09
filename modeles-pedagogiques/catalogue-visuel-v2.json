@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "statut": "prototype_local_recette_partielle",
+  "fichier": "Catalogue-MBF-V2.html",
+  "integration": [
+    "extraits locaux normalizeRange et toggleWord de selection-core.mjs",
+    "evaluateJustification de justification-core.mjs pour modèles 002 et 003"
+  ],
+  "tests": {
+    "chromium": "HTML chargé via set_content, accès file bloqué par environnement",
+    "viewport": "390x844",
+    "modeles": 6,
+    "reponses_correctes": 6,
+    "reponses_vides_rejetees": 6,
+    "sans_debordement": 6,
+    "erreurs_js": 0
+  },
+  "limites": [
+    "Pas de parité complète V55",
+    "Pas de raccordement des schémas ou bilans",
+    "Pas de test ouverture locale directe",
+    "HTML non archivé GitHub",
+    "Pas de modification outils actifs"
+  ]
+}
