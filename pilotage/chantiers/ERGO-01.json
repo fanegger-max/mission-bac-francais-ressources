@@ -948,6 +948,14 @@
           "a8c86e69542091766953cc3152583604e2af554b"
         ],
         "limits": "raccordement direct expérimental, iframe WordPress page entière avec ancre, pas extraction vidéo WP, compatibilité sandbox/CSP et DOM non testée, seuil viewport 1050px, fermeture étape détruit lecteur, mini-tests exclus"
+      },
+      "multipart": {
+        "commits": [
+          "475f6f2f50e587f2b142c5f92c9c2129bd8a2415",
+          "a35ba6a5e1ad9a64c73fd3020dba2a6e0a6b09c1"
+        ],
+        "scope": "13 parties de 3 modules multipart; accès visible à la ressource existante, titres cours et entraînement; identifiants inchangés",
+        "limits": "syntaxe vérifiée, DOM non testé; ancre exercices de la satire à distinguer du cours; couleurs spécifiques et cohérence des deux modules integratedPractice à vérifier"
       }
     }
   }
