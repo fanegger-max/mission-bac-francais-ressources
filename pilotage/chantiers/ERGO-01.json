@@ -956,7 +956,28 @@
         ],
         "scope": "13 parties de 3 modules multipart; accès visible à la ressource existante, titres cours et entraînement; identifiants inchangés",
         "limits": "syntaxe vérifiée, DOM non testé; ancre exercices de la satire à distinguer du cours; couleurs spécifiques et cohérence des deux modules integratedPractice à vérifier"
+      },
+      "concentration": {
+        "commits": [
+          "addbb72bdaf3628eb2bbfbb5cfc9bf14c6f75b03",
+          "c8bc9e7c0154ef15190e8ad5e1fcaff28c755b03"
+        ],
+        "limits": "syntaxe vérifiée, navigateur non testé"
       }
     }
+  },
+  "training_integration": {
+    "status": "cadrage à raccorder après validation",
+    "source": "Catalogue-MBF-V5(1).html, six démonstrations MOD-GRAM-001 à 006, non publiables telles quelles",
+    "principles": [
+      "réutiliser SOCLE et contrats communs existants",
+      "découverte depuis catalogue central validé, sans second index",
+      "rattachement par identifiants stables de notion et compétence",
+      "variantes moteur distinctes et approuvées, contrôle doublons",
+      "conserver interactions, aides, schémas, barèmes, séries et exercices existants",
+      "mini-tests indépendants",
+      "préserver sessions en cours et reprendre NAV-07E"
+    ],
+    "index_sha": "bede32faf6c885df93f8b370c9794a99a8544ea4"
   }
 }
