@@ -1,0 +1,31 @@
+{
+  "statut": "candidat_validation",
+  "prototype_sha": "378ff08f9d83c0ba9c3cd5fb3f1730182892d324",
+  "stats": [
+    {
+      "serie": "bleue",
+      "score": 12,
+      "questions": 12,
+      "doubles": 2
+    },
+    {
+      "serie": "verte",
+      "score": 12,
+      "questions": 12,
+      "doubles": 1
+    },
+    {
+      "serie": "violette",
+      "score": 24,
+      "questions": 12,
+      "doubles": 3
+    }
+  ],
+  "decision": "Conserver verte V4 plutôt que les deux candidats à syntaxe ancienne; écart de doubles formes accepté provisoirement pour validation humaine. Violette V4 conservée.",
+  "blocages": [
+    "Recette navigateur non réalisée",
+    "Validation pédagogique utilisateur",
+    "Corpus enseignant et index intégral à rapprocher avant publication"
+  ],
+  "deploiement": false
+}
