@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.7A — plan MOD-GRAM-002",
-  "prochain_lot": "ARCH-04R.7B — inventaire moteur et production bleue manquante",
+  "dernier_lot": "ARCH-04R.7B — série bleue candidate",
+  "prochain_lot": "ARCH-04R.7C — vérifier corpus moteur et citations série verte",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -214,6 +214,9 @@
     },
     {
       "path": "modeles-pedagogiques/grammaire/gram-002-plan-jumeau-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-002-bleue-v1.json"
     }
   ],
   "decisions": [
