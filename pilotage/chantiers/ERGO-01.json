@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-03C — Six sous-groupes grammaticaux",
-  "prochain_lot": "NAV-03D — Sélection persistante et ergonomie de validation",
+  "dernier_lot": "NAV-03D — Barre de sélection compacte",
+  "prochain_lot": "NAV-03E — Présentation des œuvres",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -512,6 +512,16 @@
       "couverture": "13/13 sans doublon",
       "recherche": "inclut intitulés de groupes",
       "limites": "syntaxe et couverture vérifiées, navigateur non testé; ordre réel dépend du catalogue"
+    },
+    "selection": {
+      "statut": "integration_experimentale",
+      "principes": [
+        "compteur et lancement visibles via sticky",
+        "détail repliable",
+        "confirmation avant vidage",
+        "sauvegarde existante conservée"
+      ],
+      "limites": "syntaxe contrôlée; sticky, focus et petits écrans non testés en navigateur"
     }
   }
 }
