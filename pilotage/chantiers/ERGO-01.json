@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-06G — Secours des liens de ressources",
-  "prochain_lot": "NAV-06H — Tests de continuité pédagogique",
+  "dernier_lot": "NAV-06H — Prévalidation statique des transitions",
+  "prochain_lot": "NAV-07A — Audit sauvegarde et reprise",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -827,6 +827,22 @@
       ],
       "tests": "syntaxe JS vérifiée, remplacement cache contrôlé",
       "limites": "aide manuelle sur liens génériques uniquement; pas de détection HTTP ou iframe, pas de statut indisponible persistant, pas de signalement serveur; checkbox existante reste manuelle; pas de test navigateur"
+    },
+    "validation": {
+      "commits": [
+        "220adc3e39aa278616f53d4984d585f2fe6af270",
+        "6757bc8ed1e71361ccf5d5ff428ab85a28354225"
+      ],
+      "tests": "11 contrôles transitions évalués en isolate (imports retirés), 13 contrôles workspace après adaptation version, 182 références conservées, 83 modules",
+      "statut": "prévalidation statique, non homologué",
+      "reste": [
+        "raccordement runtime des quatre composants expérimentaux",
+        "tests ESM et DOM/navigateur",
+        "vue WordPress dédiée et autorisations",
+        "index vidéo commun",
+        "sauvegarde des réponses et états reportés",
+        "tests responsive et accessibilité"
+      ]
     }
   }
 }
