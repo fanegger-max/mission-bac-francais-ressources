@@ -23,7 +23,16 @@
         "phrase-complexe-fiche4.html"
       ],
       "questions": 27,
-      "limites": "cours, exemples de démonstration et autres pages non importés; sources littéraires non attribuées"
+      "limites": "cours, exemples de démonstration et autres pages non importés; sources littéraires non attribuées",
+      "cours": {
+        "pages": [
+          1192,
+          303,
+          119
+        ],
+        "exemples": 57,
+        "limites": "exemples principaux et manipulations sélectionnés; vidéos et exercices externes relatifs/circonstanciels non importés"
+      }
     },
     "moteur": "non_importe",
     "espace_enseignant": "36 propositions non intégrées"
@@ -1387,6 +1396,1193 @@
           "statut": "publie",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
           "source_sha": "88c591e01da18eb4526bd19dec0a322e15283a48"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-001",
+      "texte": "Le vent souffle.",
+      "cle_normalisee": "le vent souffle",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.propositions.compter",
+          "competence_id": "grammaire.propositions.compter",
+          "role": "exemple_cours",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-002",
+      "texte": "Le vent souffle, les branches tremblent.",
+      "cle_normalisee": "le vent souffle les branches tremblent",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.propositions.compter",
+          "competence_id": "grammaire.propositions.compter",
+          "role": "exemple_cours",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-003",
+      "texte": "La nuit tombe : les rues se vident.",
+      "cle_normalisee": "la nuit tombe les rues se vident",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.propositions.modes_liaison",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "role": "exemple_cours",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-004",
+      "texte": "La nuit tombe et les rues se vident.",
+      "cle_normalisee": "la nuit tombe et les rues se vident",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.propositions.modes_liaison",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "role": "exemple_cours",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-005",
+      "texte": "La nuit tombe, alors les rues se vident.",
+      "cle_normalisee": "la nuit tombe alors les rues se vident",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.propositions.modes_liaison",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "role": "exemple_cours",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-006",
+      "texte": "Les rues se vident parce que la nuit tombe.",
+      "cle_normalisee": "les rues se vident parce que la nuit tombe",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.propositions.modes_liaison",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "role": "exemple_cours",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-007",
+      "texte": "Elle rentre : il pleut.",
+      "cle_normalisee": "elle rentre il pleut",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.propositions.modes_liaison",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "role": "exemple_cours",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-008",
+      "texte": "Elle rentre car il pleut.",
+      "cle_normalisee": "elle rentre car il pleut",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.propositions.modes_liaison",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "role": "exemple_cours",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-009",
+      "texte": "Elle rentre parce qu’il pleut.",
+      "cle_normalisee": "elle rentre parce qu il pleut",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.propositions.modes_liaison",
+          "competence_id": "grammaire.propositions.modes_liaison",
+          "role": "exemple_cours",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-010",
+      "texte": "Le livre que tu m’as prêté est passionnant.",
+      "cle_normalisee": "le livre que tu m as prêté est passionnant",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-011",
+      "texte": "Le jardin, qui était désert, semblait immense.",
+      "cle_normalisee": "le jardin qui était désert semblait immense",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-012",
+      "texte": "Je pense que le train arrivera à l’heure.",
+      "cle_normalisee": "je pense que le train arrivera à l heure",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-013",
+      "texte": "Elle ignore pourquoi la lumière s’est éteinte.",
+      "cle_normalisee": "elle ignore pourquoi la lumière s est éteinte",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-014",
+      "texte": "Que tu sois présent me réjouit.",
+      "cle_normalisee": "que tu sois présent me réjouit",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-015",
+      "texte": "Quand le soleil se lèvera, nous partirons.",
+      "cle_normalisee": "quand le soleil se lèvera nous partirons",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-016",
+      "texte": "Il reste chez lui parce qu’il est malade.",
+      "cle_normalisee": "il reste chez lui parce qu il est malade",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-017",
+      "texte": "Bien que le chemin soit difficile, elle poursuit sa route.",
+      "cle_normalisee": "bien que le chemin soit difficile elle poursuit sa route",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-018",
+      "texte": "Si tu viens, nous dînerons ensemble.",
+      "cle_normalisee": "si tu viens nous dînerons ensemble",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 9,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-019",
+      "texte": "Le tableau que tu observes est ancien.",
+      "cle_normalisee": "le tableau que tu observes est ancien",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 10,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-1192-020",
+      "texte": "Je crois que ce tableau est ancien.",
+      "cle_normalisee": "je crois que ce tableau est ancien",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-1192-grammaire.subordonnees.identifier_nature",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "role": "exemple_cours",
+          "question": 11,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-021",
+      "texte": "Nous admirons des paysages qui nous émerveillent.",
+      "cle_normalisee": "nous admirons des paysages qui nous émerveillent",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.identifier",
+          "competence_id": "grammaire.relatives.identifier",
+          "role": "exemple_cours",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-022",
+      "texte": "Nous admirons des paysages magnifiques.",
+      "cle_normalisee": "nous admirons des paysages magnifiques",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.identifier",
+          "competence_id": "grammaire.relatives.identifier",
+          "role": "exemple_cours",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-023",
+      "texte": "Nous admirons des paysages de montagne.",
+      "cle_normalisee": "nous admirons des paysages de montagne",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.identifier",
+          "competence_id": "grammaire.relatives.identifier",
+          "role": "exemple_cours",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-024",
+      "texte": "Les élèves qui ont terminé peuvent sortir.",
+      "cle_normalisee": "les élèves qui ont terminé peuvent sortir",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.identifier",
+          "competence_id": "grammaire.relatives.identifier",
+          "role": "exemple_cours",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-025",
+      "texte": "Mon frère, qui habite à Lyon, viendra demain.",
+      "cle_normalisee": "mon frère qui habite à lyon viendra demain",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.identifier",
+          "competence_id": "grammaire.relatives.identifier",
+          "role": "exemple_cours",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-026",
+      "texte": "La lampe qui éclaire le bureau est neuve.",
+      "cle_normalisee": "la lampe qui éclaire le bureau est neuve",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.fonction_pronom",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "role": "exemple_cours",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-027",
+      "texte": "Le film que nous regardons est drôle.",
+      "cle_normalisee": "le film que nous regardons est drôle",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.fonction_pronom",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "role": "exemple_cours",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-028",
+      "texte": "Le projet dont elle rêve avance.",
+      "cle_normalisee": "le projet dont elle rêve avance",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.fonction_pronom",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "role": "exemple_cours",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-029",
+      "texte": "Le club auquel il adhère est récent.",
+      "cle_normalisee": "le club auquel il adhère est récent",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.fonction_pronom",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "role": "exemple_cours",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-030",
+      "texte": "Le château dont la tour s’effondre est fermé.",
+      "cle_normalisee": "le château dont la tour s effondre est fermé",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.fonction_pronom",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "role": "exemple_cours",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-031",
+      "texte": "La ville où nous séjournons est animée.",
+      "cle_normalisee": "la ville où nous séjournons est animée",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.fonction_pronom",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "role": "exemple_cours",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-032",
+      "texte": "Le pont sous lequel ils passent est ancien.",
+      "cle_normalisee": "le pont sous lequel ils passent est ancien",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.fonction_pronom",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "role": "exemple_cours",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-033",
+      "texte": "Qui persévère réussira.",
+      "cle_normalisee": "qui persévère réussira",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.substantives",
+          "competence_id": "grammaire.relatives.substantives",
+          "role": "exemple_cours",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-034",
+      "texte": "Invite qui tu souhaites.",
+      "cle_normalisee": "invite qui tu souhaites",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.substantives",
+          "competence_id": "grammaire.relatives.substantives",
+          "role": "exemple_cours",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-035",
+      "texte": "Adresse-toi à qui tu fais confiance.",
+      "cle_normalisee": "adresse toi à qui tu fais confiance",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.substantives",
+          "competence_id": "grammaire.relatives.substantives",
+          "role": "exemple_cours",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-036",
+      "texte": "Il n’est pas qui tu imagines.",
+      "cle_normalisee": "il n est pas qui tu imagines",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.substantives",
+          "competence_id": "grammaire.relatives.substantives",
+          "role": "exemple_cours",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-303-037",
+      "texte": "Installe-toi où tu préfères.",
+      "cle_normalisee": "installe toi où tu préfères",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-303-grammaire.relatives.substantives",
+          "competence_id": "grammaire.relatives.substantives",
+          "role": "exemple_cours",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/la-subordonnee-relative/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-038",
+      "texte": "Nous sommes rentrés parce que la nuit tombait.",
+      "cle_normalisee": "nous sommes rentrés parce que la nuit tombait",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.valeur",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "role": "exemple_cours",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        },
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.manipulations",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "role": "exemple_cours",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-039",
+      "texte": "Elle chuchote pour que le bébé ne se réveille pas.",
+      "cle_normalisee": "elle chuchote pour que le bébé ne se réveille pas",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.valeur",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "role": "exemple_cours",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-040",
+      "texte": "Lorsque le soleil se lève, les oiseaux chantent.",
+      "cle_normalisee": "lorsque le soleil se lève les oiseaux chantent",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.valeur",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "role": "exemple_cours",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-041",
+      "texte": "Il préfère lire alors que sa sœur aime dessiner.",
+      "cle_normalisee": "il préfère lire alors que sa sœur aime dessiner",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.valeur",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "role": "exemple_cours",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-042",
+      "texte": "Bien qu’il soit fatigué, il poursuit sa route.",
+      "cle_normalisee": "bien qu il soit fatigué il poursuit sa route",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.valeur",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "role": "exemple_cours",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-043",
+      "texte": "Si tu viens demain, nous visiterons le musée.",
+      "cle_normalisee": "si tu viens demain nous visiterons le musée",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.valeur",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "role": "exemple_cours",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-044",
+      "texte": "Elle danse comme sa mère dansait autrefois.",
+      "cle_normalisee": "elle danse comme sa mère dansait autrefois",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.valeur",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "role": "exemple_cours",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-045",
+      "texte": "Il a beaucoup neigé, si bien que la route est fermée.",
+      "cle_normalisee": "il a beaucoup neigé si bien que la route est fermée",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.valeur",
+          "competence_id": "grammaire.circonstancielles.valeur",
+          "role": "exemple_cours",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-046",
+      "texte": "Parce que la nuit tombait, nous sommes rentrés.",
+      "cle_normalisee": "parce que la nuit tombait nous sommes rentrés",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.manipulations",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "role": "exemple_cours",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-047",
+      "texte": "Nous sommes rentrés.",
+      "cle_normalisee": "nous sommes rentrés",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.manipulations",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "role": "exemple_cours",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-048",
+      "texte": "Nous sommes rentrés à cause de la tombée de la nuit.",
+      "cle_normalisee": "nous sommes rentrés à cause de la tombée de la nuit",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.manipulations",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "role": "exemple_cours",
+          "question": 4,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-049",
+      "texte": "Il court comme son frère [court].",
+      "cle_normalisee": "il court comme son frère court",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.manipulations",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "role": "exemple_cours",
+          "question": 5,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-050",
+      "texte": "Le vent s’est levé, si bien que les voiliers sont rentrés.",
+      "cle_normalisee": "le vent s est levé si bien que les voiliers sont rentrés",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.manipulations",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "role": "exemple_cours",
+          "question": 6,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-051",
+      "texte": "Le sac est si lourd que je ne peux pas le soulever.",
+      "cle_normalisee": "le sac est si lourd que je ne peux pas le soulever",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.manipulations",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "role": "exemple_cours",
+          "question": 7,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-052",
+      "texte": "Le sac est si lourd !",
+      "cle_normalisee": "le sac est si lourd",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.manipulations",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "role": "exemple_cours",
+          "question": 8,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-053",
+      "texte": "Le sac est lourd.",
+      "cle_normalisee": "le sac est lourd",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.manipulations",
+          "competence_id": "grammaire.circonstancielles.manipulations",
+          "role": "exemple_cours",
+          "question": 9,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-054",
+      "texte": "Nous sortirons quand la pluie cessera.",
+      "cle_normalisee": "nous sortirons quand la pluie cessera",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.mode",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "role": "exemple_cours",
+          "question": 1,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-055",
+      "texte": "Nous rentrerons avant que la nuit tombe.",
+      "cle_normalisee": "nous rentrerons avant que la nuit tombe",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.mode",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "role": "exemple_cours",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-cours-119-056",
+      "texte": "Bien qu’il pleuve, nous sortirons.",
+      "cle_normalisee": "bien qu il pleuve nous sortirons",
+      "origine": "non_classee",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "wp-cours-119-grammaire.circonstancielles.mode",
+          "competence_id": "grammaire.circonstancielles.mode",
+          "role": "exemple_cours",
+          "question": 3,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "url": "https://missionbacfrancais.fr/parcours-la-subordonnee-circonstancielle/"
         }
       ],
       "audit_doublons": "a_verifier"
