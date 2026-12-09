@@ -172,6 +172,9 @@
     },
     {
       "path": "variantes/moteur/gram-003-trois-series-v1.html"
+    },
+    {
+      "path": "modeles-pedagogiques/protocole-production-jumelle-grammaire-v1.json"
     }
   ],
   "decisions": [
@@ -295,5 +298,6 @@
     }
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",
-  "publication": "Aucune modification des outils actifs"
+  "publication": "Aucune modification des outils actifs",
+  "regle_production_grammaire": "modeles-pedagogiques/protocole-production-jumelle-grammaire-v1.json"
 }
