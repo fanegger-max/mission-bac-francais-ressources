@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "statut": "experimental",
+  "scope": ".mbf-exercise",
+  "series": [
+    "bleue",
+    "verte",
+    "violette"
+  ],
+  "activity_palette": {
+    "cours": "#DFE9F4",
+    "entrainement": "#DFEADF",
+    "memorisation": "#E9E1F3",
+    "analyse": "#F1DFD5"
+  },
+  "rules": [
+    "Pas de labels de difficulté",
+    "Couleurs de série distinctes des activités",
+    "Retour correct/incorrect avec texte et non couleur seule",
+    "Boutons natifs et aria-pressed pour sélection",
+    "Styles isolés du site hôte"
+  ],
+  "classes": [
+    "mbf-head",
+    "mbf-instruction",
+    "mbf-actions",
+    "mbf-button",
+    "mbf-token",
+    "mbf-feedback",
+    "mbf-help",
+    "mbf-progress"
+  ],
+  "limitations": [
+    "Palette proposée, parité V55 non vérifiée",
+    "Pas de raccordement aux outils",
+    "Tests navigateur et accessibilité à effectuer"
+  ]
+}
