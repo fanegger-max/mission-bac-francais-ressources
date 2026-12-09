@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "SOCLE-02A — Inventaire 83 modules et correspondances provisoires des 19 compétences grammaticales",
-  "prochain_lot": "SOCLE-02B — Vérifier les notion_id des modèles et les emplacements internes",
+  "dernier_lot": "SOCLE-02B — Raccordement provisoire de six modèles à deux modules existants",
+  "prochain_lot": "SOCLE-03A — Examiner les étapes et emplacements existants, préparer un adaptateur non actif",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -112,7 +112,8 @@
     "scripts_et_href_identiques": true,
     "ergo_01d": "Ajout CSS uniquement vérifié par comparaison textuelle; navigateur non testé.",
     "ergo_01f": "Insertion unique vérifiée; pas de test navigateur ni de non-régression automatisée.",
-    "ergo_01g": "Ajout CSS écran uniquement vérifié textuellement; rendu navigateur non testé."
+    "ergo_01g": "Ajout CSS écran uniquement vérifié textuellement; rendu navigateur non testé.",
+    "socle_02b": "Deux identifiants modules vérifiés dans ZIP; six références modèles vérifiées sur main; aucun test d'intégration."
   },
   "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles.",
@@ -222,5 +223,50 @@
       }
     ],
     "regle": "Correspondances de compétences, non affectation automatique des exercices; notion_id du modèle et statut de publication à contrôler."
+  },
+  "raccordement_socle_02b": {
+    "statut": "provisoire_non_executable",
+    "sources": [
+      {
+        "path": "modeles-pedagogiques/catalogue-modeles-exercices-v1.json",
+        "blob": "3e302e9c0c6f9e146f5548ed2d4353f135d2a916"
+      },
+      {
+        "path": "modeles-pedagogiques/grammaire/phrase-complexe-04-brouillon.json",
+        "blob": "e0ed31f55183773e9f6960fc3b801e50c478e4f3"
+      },
+      {
+        "path": "modeles-pedagogiques/grammaire/phrase-complexe-04-raccordement-v1.json",
+        "blob": "42a797b4aea9b6d6d42b55b2a2c8a6e4ed231537"
+      }
+    ],
+    "groupes": [
+      {
+        "module_id": "les-types-et-formes-de-phrase",
+        "modeles": [
+          "types-phrase",
+          "formes-phrase"
+        ]
+      },
+      {
+        "module_id": "la-phrase-complexe",
+        "modeles": [
+          "propositions",
+          "liaisons",
+          "delimitation-subordonnees",
+          "phrase-complexe-04"
+        ]
+      }
+    ],
+    "gram04": {
+      "notion_id": "grammaire.subordonnees",
+      "series": [
+        "bleue",
+        "verte",
+        "violette"
+      ],
+      "questions_prevues_par_serie": 12,
+      "activation": false
+    }
   }
 }
