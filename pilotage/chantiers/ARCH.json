@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.29",
-  "prochain_lot": "ARCH-04R.4C.30 — validation visuelle puis série verte",
+  "dernier_lot": "ARCH-04R.4C.32B",
+  "prochain_lot": "ARCH-04R.4C.33 — prototype violet",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -25,6 +25,9 @@
     },
     {
       "path": "variantes/moteur/gram-04-bleue-apercu-v2.html"
+    },
+    {
+      "path": "variantes/moteur/gram-04-violette-litteraires-v1.json"
     }
   ],
   "decisions": [
