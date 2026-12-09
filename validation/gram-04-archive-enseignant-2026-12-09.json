@@ -1,0 +1,29 @@
+{
+  "chantier": "ARCH-04R",
+  "date": "2026-12-09",
+  "statut": "archives_moteur_confirmees_original_enseignant_absent",
+  "source": {
+    "depot": "fanegger-max/mission-bac-francais-espace-prof",
+    "branche": "archive/gram-04-2026-12-09",
+    "fichiers": [
+      "documentation/grammaire/archives/GRAM-04-trois-series-V6-moteur.html",
+      "documentation/grammaire/archives/GRAM-04-donnees-moteur-V4.json",
+      "documentation/grammaire/GRAM-04-reference-et-ecarts-2026-12-09.json",
+      "documentation/pilotage/GRAM-04-ARCH-2026-12-09.md"
+    ]
+  },
+  "constats": [
+    "L'archive conserve la V6 du moteur et ses données, sans constituer la référence enseignante.",
+    "Le relevé d'écarts signale verte Q11 Molière et Q12 Corneille côté enseignant (rapporté), contre Hugo et Voltaire dans V6 moteur.",
+    "La branche archive et la branche main ont été explorées à travers leur arbre Git; aucune version GRAM-04 originale enseignante distincte n'a été identifiée.",
+    "espace-prof-prototype.html sur branche archive ne contient pas le nom GRAM-04 ni les extraits Molière/Corneille.",
+    "L'archive elle-même n'a pas réexécuté de recette navigateur."
+  ],
+  "conclusion": "Conserver deux états distincts et ne pas homologuer la parité tant que l'original enseignant n'est pas retrouvé.",
+  "actions_suivantes": [
+    "Rechercher prototype enseignant dans les versions de conversation ou fichiers antérieurs, notamment HTML V55 ou archives externes.",
+    "Comparer les 36 questions et les consignes exactes, schémas, barèmes et corrections à l'original.",
+    "Ne pas substituer Molière/Corneille par Hugo/Voltaire côté enseignant sans validation."
+  ],
+  "modifications_outils_actifs": false
+}
