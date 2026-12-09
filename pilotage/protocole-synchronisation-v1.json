@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "statut": "protocole_propose_non_enforce",
+  "date": "2026-12-09",
+  "source": "main",
+  "etapes": [
+    "Lire main et relever les SHA des fichiers concernés",
+    "Créer une branche dédiée au lot depuis main",
+    "Préparer uniquement les ajouts et modifications ciblés",
+    "Relire index et référentiels avant validation",
+    "En cas de changement concurrent, réconcilier par identifiant stable et relancer les contrôles",
+    "Regrouper variante et usages corpus dans une même PR; ne pas publier partiellement",
+    "Vérifier le diff, les tests et les validations pédagogiques",
+    "Fusion contrôlée après validation; vérifier à nouveau la base et le head",
+    "Relire main après fusion et enregistrer le bilan"
+  ],
+  "regles": [
+    "Ne jamais écraser un fichier partagé avec une copie ancienne",
+    "Utiliser le SHA courant pour chaque update_file",
+    "Ne pas modifier en parallèle un même fichier",
+    "Ne pas assimiler un SHA de fichier ou de head PR à un verrou global de main",
+    "Ne pas fusionner automatiquement en cas de conflit",
+    "Ne pas stocker de données élèves ou enseignants privées dans les dépôts publics"
+  ],
+  "limites": [
+    "Pas de verrou global ni de CI installée",
+    "Une PR ne garantit pas seule l'absence de doublons sémantiques entre deux branches",
+    "Les protections de branche et contrôles obligatoires restent à configurer et tester"
+  ],
+  "guide": "ARCH-10"
+}
