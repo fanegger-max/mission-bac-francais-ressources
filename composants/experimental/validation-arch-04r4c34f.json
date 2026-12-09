@@ -1,0 +1,71 @@
+{
+  "tests": [
+    {
+      "name": "bleue parcours correct",
+      "ok": true
+    },
+    {
+      "name": "bleue barème stable malgré erreurs",
+      "ok": true
+    },
+    {
+      "name": "bleue nouveau départ",
+      "ok": true
+    },
+    {
+      "name": "verte parcours correct",
+      "ok": true
+    },
+    {
+      "name": "verte barème stable malgré erreurs",
+      "ok": true
+    },
+    {
+      "name": "verte nouveau départ",
+      "ok": true
+    },
+    {
+      "name": "violette parcours correct",
+      "ok": true
+    },
+    {
+      "name": "violette barème stable malgré erreurs",
+      "ok": true
+    },
+    {
+      "name": "violette nouveau départ",
+      "ok": true
+    },
+    {
+      "name": "délimitations oubliées sans pénalité en cascade",
+      "ok": true
+    },
+    {
+      "name": "plages imbriquées en ordre inverse",
+      "ok": true
+    },
+    {
+      "name": "plage supplémentaire détectée",
+      "ok": true
+    },
+    {
+      "name": "doublon rejeté",
+      "ok": true
+    },
+    {
+      "name": "avance prématurée rejetée",
+      "ok": true
+    },
+    {
+      "name": "syntaxe HTML JavaScript",
+      "ok": true
+    }
+  ],
+  "issues": [
+    "Interface interdit de valider zéro délimitation, contrairement au moteur",
+    "Options de nature et catégorie non contrôlées par le moteur",
+    "Pas de test navigateur ni de changement de série via interface",
+    "Annotations et sources non validées pédagogiquement"
+  ],
+  "statut": "validation_logique_partielle"
+}
