@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-02 — Maquette HTML indépendante de l'accueil",
-  "prochain_lot": "NAV-02B — Validation utilisateur puis adaptation de l'accueil existant",
+  "dernier_lot": "NAV-02B — Accueil expérimental modifié, reprise et accès prioritaires",
+  "prochain_lot": "NAV-02C — Vérification navigateur et affinage accueil avant NAV-03",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -465,7 +465,7 @@
     "limites": "audit statique, sans test navigateur; parcours court/long à examiner séparément"
   },
   "nav_02": {
-    "statut": "maquette_a_valider",
+    "statut": "integration_experimentale_non_testee",
     "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
     "principes": [
       "cinq espaces conservés",
@@ -474,6 +474,12 @@
       "outils complémentaires en bas"
     ],
     "limites": "HTML local avec données fictives, sans connexion au moteur, sans test navigateur; non publié sur GitHub",
-    "vocabulaire_rimbaud": "Décision utilisateur : retirer le raccourci de l'accueil général et intégrer le vocabulaire existant dans la révision des Cahiers de Douai, préserver contenu et progression. Généralisation aux ressources spécifiques aux œuvres proposée."
+    "vocabulaire_rimbaud": "Décision utilisateur : retirer le raccourci de l'accueil général et intégrer le vocabulaire existant dans la révision des Cahiers de Douai, préserver contenu et progression. Généralisation aux ressources spécifiques aux œuvres proposée.",
+    "modifications": [
+      "raccourci Rimbaud supprimé de l'accueil; lien oeuvre existant conservé",
+      "oral après application",
+      "actions prioritaires avant statistiques",
+      "reprise via renderPlan et position locale"
+    ]
   }
 }
