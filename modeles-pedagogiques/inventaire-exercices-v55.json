@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "statut": "inventaire_partiel",
+  "source": "CONV-03B2C-V55-lecteur-eleve(2).html",
+  "modeles": [
+    {
+      "id": "types-phrase",
+      "prefixe": "nativeTypes",
+      "statut": "recense"
+    },
+    {
+      "id": "formes-phrase",
+      "prefixe": "formes-",
+      "fonction": "renderNativeForms",
+      "statut": "recense",
+      "caracteristiques": [
+        "12 questions",
+        "identification et justification en violette",
+        "bilan et recommencer"
+      ]
+    },
+    {
+      "id": "propositions",
+      "prefixe": "proposition-",
+      "statut": "recense"
+    },
+    {
+      "id": "liaisons",
+      "prefixe": "liaisons-",
+      "statut": "recense"
+    },
+    {
+      "id": "delimitation-subordonnees",
+      "prefixe": "delim-",
+      "statut": "recense",
+      "caracteristiques": [
+        "sélection de plages",
+        "justification avancée",
+        "schéma imbriqué",
+        "mémo",
+        "complément nature et fonction non évalué",
+        "bilan et historique des tentatives"
+      ]
+    }
+  ],
+  "commun": [
+    "séries bleue verte violette",
+    "12 questions",
+    "barème annoncé /12 ou /24 en violette"
+  ],
+  "limites": [
+    "Inventaire à partir des extraits de code accessibles, non audit intégral",
+    "GRAM-04 nature non retrouvé dans les extraits; récupérer sa version récente",
+    "Aucun composant extrait ni testé",
+    "Identifiants de catalogue provisoires"
+  ]
+}
