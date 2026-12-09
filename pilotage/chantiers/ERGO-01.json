@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "SOCLE-NAV 05B puis durées, recette et reprise NAV-07E",
+  "prochain_lot": "SOCLE-NAV 05C puis durées, recette et NAV-07E",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -1036,6 +1036,14 @@
       "tests": "4 contrôles isolés rattachements; syntaxe integration",
       "limits": "pas de producteur snapshot ni chargement application, confiance et vérification des octets à établir, pas de test bout en bout, multipart non couvert, aucune publication",
       "next": "SOCLE-NAV 05B — producteur de snapshot depuis références centrales et validation"
+    },
+    "lot05b": {
+      "commit": "107049a9f2fb515557b6a3a6ef8380bc1d5422aa",
+      "archBlob": "004354882d7c81a6d0d9d9f75f347aa6084a7785",
+      "scope": "constructeur snapshot à partir de références épinglées et approbations explicites",
+      "tests": "4 tests simulés constructeur",
+      "limits": "entrées et approbations à fournir par processus de confiance, readVerified injecté non implémenté, manifeste dérivé des approbations et non preuve indépendante, validation finale par integrate nécessaire, aucun snapshot réel publié",
+      "next": "SOCLE-NAV 05C — lecteur vérifié et découverte des références centrales"
     }
   }
 }
