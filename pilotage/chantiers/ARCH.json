@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.7I — ordre non cyclique, scores vérifiés",
-  "prochain_lot": "ARCH-04R.7J — contrôle documentaire et aperçu navigateur",
+  "dernier_lot": "ARCH-04R.7J — huit sources vérifiées et règle ordre inscrite",
+  "prochain_lot": "ARCH-04R.7K — quatre sources restantes, aperçu et parité",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -259,6 +259,12 @@
     },
     {
       "path": "variantes/moteur/gram-002-ordre-series-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-002-verte-v5.json"
+    },
+    {
+      "path": "variantes/moteur/gram-002-trois-series-v5.html"
     }
   ],
   "decisions": [
