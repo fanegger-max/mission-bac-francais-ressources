@@ -1,0 +1,44 @@
+{
+  "statut": "partiel",
+  "prototype_sha": "990e3a1e875fed68e7eb08c52bdbcd255e3c2e73",
+  "comparaison": {
+    "source": "nativeTypes V55 extrait localement",
+    "enseignant": 36,
+    "moteur": 36,
+    "doublons_exacts": [],
+    "enseignant_verte_sans_ref": 6,
+    "enseignant_violette_avec_ref": 7
+  },
+  "scores": [
+    {
+      "serie": "bleue",
+      "score": 12,
+      "max": 12
+    },
+    {
+      "serie": "verte",
+      "score": 12,
+      "max": 12
+    },
+    {
+      "serie": "violette",
+      "score": 24,
+      "max": 24
+    }
+  ],
+  "sources_reconfirmees": [
+    2,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+  ],
+  "limites": [
+    "Téléchargement DNS bloqué; pas de recette navigateur ni fichier local",
+    "Autres cinq sources non reconfirmées dans ce lot",
+    "Corpus violet non équivalent en diversité",
+    "Pas de déploiement"
+  ]
+}
