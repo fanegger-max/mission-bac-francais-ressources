@@ -46,5 +46,17 @@
   ],
   "exceptions": "Respecter toute demande explicite de production sur un seul support; signaler les ressources déjà existantes pour ne produire que les séries manquantes",
   "guide": "ARCH-10",
-  "limites": "Règle documentaire; pas de déclenchement automatique logiciel ni garantie de lecture dans une nouvelle conversation."
+  "limites": "Règle documentaire; pas de déclenchement automatique logiciel ni garantie de lecture dans une nouvelle conversation.",
+  "controle_equivalence": {
+    "moment": "avant rédaction puis avant validation",
+    "criteres": [
+      "distribution des compétences",
+      "difficultés simultanées",
+      "complexité syntaxique",
+      "indices discriminants et leurres",
+      "barème",
+      "diversité et authenticité du corpus"
+    ],
+    "regle": "Justifier les écarts entre variantes; ne pas imposer de correspondance mot à mot."
+  }
 }
