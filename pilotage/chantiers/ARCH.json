@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.8I — correction des schémas et recette logique",
-  "prochain_lot": "ARCH-04R.8J — vérification effective des citations et recette navigateur",
+  "dernier_lot": "ARCH-04R.8J — douze citations vérifiées, recette logique V4",
+  "prochain_lot": "ARCH-04R.9 — MOD-GRAM-005, liaison des propositions; recette navigateur GRAM-004 en attente",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -325,6 +325,15 @@
     },
     {
       "path": "validation/gram-004-schemas-v2.json"
+    },
+    {
+      "path": "variantes/moteur/gram-004-trois-series-v4.html"
+    },
+    {
+      "path": "variantes/moteur/gram-004-verte-v4.json"
+    },
+    {
+      "path": "validation/gram-004-recette-v4.json"
     }
   ],
   "decisions": [
