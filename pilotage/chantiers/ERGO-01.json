@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-06F — Repères de restitution de mémoire",
-  "prochain_lot": "NAV-06G — Ressources incompatibles et secours",
+  "dernier_lot": "NAV-06G — Secours des liens de ressources",
+  "prochain_lot": "NAV-06H — Tests de continuité pédagogique",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -819,6 +819,14 @@
       "commit": "9a0872d3212478fd831cad53347538d062d6614a",
       "tests": "syntaxe JS vérifiée",
       "limites": "compteur de champs non vides, pas évaluation ni sauvegarde; pas de test DOM; consigne suppose notion déjà travaillée même si accès direct; aides et durées inchangées; cache script à actualiser avant validation"
+    },
+    "fallback": {
+      "commits": [
+        "62a1d5c4025af2a6f9f02fd16055d035fd60cdd7",
+        "0faab8b9f837c0c745107d8f4a4f496be5e426a4"
+      ],
+      "tests": "syntaxe JS vérifiée, remplacement cache contrôlé",
+      "limites": "aide manuelle sur liens génériques uniquement; pas de détection HTTP ou iframe, pas de statut indisponible persistant, pas de signalement serveur; checkbox existante reste manuelle; pas de test navigateur"
     }
   }
 }
