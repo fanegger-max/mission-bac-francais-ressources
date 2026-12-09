@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "INDEX",
+  "date": "2026-12-09",
+  "statut": "en_cours_couverture_partielle",
+  "objectif": "Construire et maintenir un index unique des phrases et citations pédagogiques, de leurs références, compétences et historiques d'usage, sans duplication d'index, afin d'éviter les répétitions non souhaitées et de permettre les déclinaisons pédagogiques du moteur de révision et de l'espace enseignant.",
+  "dernier_lot": "INDEX-01B.2d — importation de la banque des 60 sujets de grammaire du bac ; puis dépôt de deux ressources GRAM-04 de reconstitution partielle sans modification des outils actifs.",
+  "prochain_lot": "INDEX-01B.3a — recensement et indexation des exemples et exercices sur l'interrogation ; puis INDEX-01B.3b négation, INDEX-01C moteur, INDEX-01D espace enseignant, dédoublonnage et contrôles.",
+  "references": [
+    {
+      "path": "corpus/index.json",
+      "blob": "4d86782e367ae162e331c303be3542f0263e1529",
+      "version": 1,
+      "entrees_uniques": 257,
+      "statut": "index_central_unique_couverture_partielle"
+    },
+    {
+      "path": "grammaire/gram-04-modele-reconstitution.json",
+      "blob": "b814a219eb9af0e00878382e0c0bc18758eac19d",
+      "version": "0.1",
+      "statut": "reconstitution_partielle_non_homologuee"
+    },
+    {
+      "path": "grammaire/gram-04-apercu-reconstitution.html",
+      "blob": "db46d4696cbac4326076b2599f4ce1dff5a8d4d8",
+      "statut": "demonstration_isolee_non_deployeee"
+    },
+    {
+      "path": "pilotage/modele-fiche-chantier-v1.json",
+      "version": 1
+    }
+  ],
+  "lots_realises": [
+    {
+      "id": "INDEX-01A",
+      "resultat": "Création de l'index central et référencement de 36 propositions GRAM-04 ; identifiants stables, 21 phrases construites et 15 citations à vérifier."
+    },
+    {
+      "id": "INDEX-01B.1",
+      "resultat": "Indexation de 27 phrases des quatre exercices WordPress sur la phrase complexe ; 63 entrées cumulées."
+    },
+    {
+      "id": "INDEX-01B.2a",
+      "resultat": "Extraction de 57 occurrences de cours provenant de trois pages, dont 56 textes uniques ; 119 entrées cumulées."
+    },
+    {
+      "id": "INDEX-01B.2b",
+      "resultat": "51 questions de huit exercices sur les relatives, 39 nouvelles entrées, 12 réutilisations ; 158 entrées cumulées."
+    },
+    {
+      "id": "INDEX-01B.2c",
+      "resultat": "61 questions de sept exercices sur les circonstancielles, 43 nouvelles entrées, 18 réutilisations ; 201 entrées cumulées."
+    },
+    {
+      "id": "INDEX-01B.2d",
+      "resultat": "60 sujets de bac (15 interrogation, 15 négation, 15 circonstancielles, 15 relatives), 56 nouvelles entrées et quatre réutilisations exactes ; 257 entrées cumulées."
+    },
+    {
+      "id": "GRAM-04-ARCHIVAGE-PARTIEL",
+      "resultat": "Conservation isolée d'un modèle JSON et d'un aperçu HTML de reconstitution, non homologués. Pas de modification des contrats ni des outils actifs."
+    }
+  ],
+  "decisions": [
+    "Un seul index central corpus/index.json et un identifiant stable par texte ; chaque emploi est attaché aux compétences et aux supports.",
+    "Une même citation peut servir plusieurs compétences différentes sans constituer un doublon interdit.",
+    "Même phrase pour une même compétence dans des activités distinctes : signalement ; mutualisation volontaire d'une même activité sur plusieurs supports : autorisée.",
+    "Exemples de cours et questions évaluatives : différencier le rôle pédagogique et signaler la réutilisation potentiellement inappropriée.",
+    "Comparer aussi les sous-extraits et les formulations proches ; ne jamais déduire une attribution littéraire non vérifiée.",
+    "Distinguer structure pédagogique, compétence, texte/référence, réponse/correction, aide/schéma et historique d'utilisation.",
+    "GRAM-04 : séries bleue, verte et violette de 12 ; corpus distinct possible pour chaque outil ; conserver la progression, les couleurs de repérage, la sélection dans le texte, les corrections contextualisées et les schémas avec flèches exactes.",
+    "Ne pas assimiler le modèle de reconstitution GRAM-04 à une référence définitive : consignes exactes, schémas finaux et barèmes vert/violet restent à retrouver et vérifier."
+  ],
+  "blocages": [
+    "Couverture incomplète du site WordPress, du moteur autonome et de l'espace enseignant ; index ne constitue pas un inventaire exhaustif.",
+    "Attributions et citations importées des exercices à vérifier indépendamment.",
+    "Détection des similitudes sémantiques et des doublons de même compétence non automatisée ; seuls les rapprochements exacts ou inclusions détectés lors des imports sont recensés.",
+    "Modèle GRAM-04 reconstitué partiellement ; barèmes vert/violet, consignes exactes et tests de rendu navigateur non validés.",
+    "Contrats pédagogiques communs et mécanisme de synchronisation sont pilotés par ARCH et SYNC ; ne pas les modifier ici."
+  ],
+  "dependances": [
+    "ARCH : conserver les structures pédagogiques réutilisables et harmoniser les identifiants sans écraser ses contrats.",
+    "MOTEUR : importer le corpus réel lorsqu'il sera audité.",
+    "ENSEIGNANT : vérifier l'intégration effective de GRAM-04 et les utilisations existantes.",
+    "WP : compléter les contenus d'interrogation, négation et autres notions.",
+    "SYNC : mise à jour coordonnée avec contrôle des SHA, revue du diff et validation avant fusion."
+  ],
+  "tests": {
+    "index_json": "Relecture et analyse JSON directes depuis main au 2026-12-09 : 257 entrées présentes.",
+    "imports": "Comptages par lot, rapprochements exacts par clé normalisée et contrôle de sous-chaînes lors des imports ; 0 doublon exact signalé avec les 36 propositions GRAM-04 dans les lots traités.",
+    "schema_gram04": "Fichiers JSON et HTML déposés et relus sur main ; conformité au modèle validé non démontrée.",
+    "tests_navigateur": "non_effectues",
+    "tests_automatiques_ci": "non_effectues",
+    "test_doublons_semantiques": "non_effectue"
+  },
+  "publication": "Fiche de pilotage uniquement ; aucun déploiement WordPress, moteur, espace enseignant, aucune modification des contrats communs et aucun appel Codex.",
+  "regle": "Renseigner uniquement des faits vérifiés ; conserver les décisions et identifiants existants ; ne pas inclure de données personnelles ; actualiser cette fiche après chaque lot significatif, après relecture de main et avec le SHA courant."
+}
