@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.7J — huit sources vérifiées et règle ordre inscrite",
-  "prochain_lot": "ARCH-04R.7K — quatre sources restantes, aperçu et parité",
+  "dernier_lot": "ARCH-04R.7K — trois citations attestées, Hugo non retrouvé",
+  "prochain_lot": "ARCH-04R.7L — remplacement Hugo et vérification effective des huit autres sources",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -265,6 +265,9 @@
     },
     {
       "path": "variantes/moteur/gram-002-trois-series-v5.html"
+    },
+    {
+      "path": "variantes/moteur/gram-002-verte-v6.json"
     }
   ],
   "decisions": [
