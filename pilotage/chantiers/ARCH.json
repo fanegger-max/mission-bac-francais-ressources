@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.7E — composant types et recette logique",
-  "prochain_lot": "ARCH-04R.7F — vérification littéraire verte et prototype unifié",
+  "dernier_lot": "ARCH-04R.7F bis — prototype V1 enregistré, syntaxe et scores vérifiés",
+  "prochain_lot": "ARCH-04R.7G — sources vertes et recette navigateur",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -232,6 +232,9 @@
     },
     {
       "path": "validation/gram-002-recette-logique-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-002-trois-series-v1.html"
     }
   ],
   "decisions": [
