@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "statut": "proposition_non_integree",
+  "references": [
+    "modeles-pedagogiques/grammaire/MOD-GRAM-001.json",
+    "modeles-pedagogiques/grammaire/MOD-GRAM-002.json",
+    "modeles-pedagogiques/grammaire/MOD-GRAM-003.json",
+    "modeles-pedagogiques/grammaire/MOD-GRAM-004.json",
+    "modeles-pedagogiques/grammaire/MOD-GRAM-005.json",
+    "modeles-pedagogiques/grammaire/MOD-GRAM-006.json"
+  ],
+  "composants": [
+    {
+      "id": "choix-unique",
+      "modeles": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "action": "adaptateur UI"
+    },
+    {
+      "id": "choix-multiple",
+      "modeles": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "action": "adaptateur UI, exclusivité configurable"
+    },
+    {
+      "id": "selection-mots",
+      "modeles": [
+        1,
+        4,
+        5
+      ],
+      "existants": [
+        "selection-core.mjs",
+        "selection-adapter.mjs"
+      ],
+      "options": [
+        "ponctuation",
+        "marqueurs composés",
+        "sélections discontinues"
+      ]
+    },
+    {
+      "id": "selection-segments",
+      "modeles": [
+        1,
+        6
+      ],
+      "existants": [
+        "multi-clause.mjs"
+      ],
+      "options": [
+        "validation vide",
+        "bornes",
+        "plages croisées"
+      ]
+    },
+    {
+      "id": "justification",
+      "modeles": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "action": "nouveau évaluateur configurable",
+      "politiques": {
+        "exacte": [
+          2,
+          6
+        ],
+        "obligatoires_et_facultatifs": [
+          4,
+          5
+        ],
+        "couverture_par_forme": [
+          3
+        ]
+      }
+    },
+    {
+      "id": "diagrammes",
+      "modeles": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "existants": [
+        "syntax-diagram.mjs",
+        "dependency-layout.mjs",
+        "relation-renderer.mjs"
+      ],
+      "action": "adaptateurs notation V55"
+    },
+    {
+      "id": "correction",
+      "modeles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "existants": [
+        "criteria-feedback.mjs",
+        "feedback-core.mjs"
+      ]
+    },
+    {
+      "id": "bilan",
+      "modeles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "existants": [
+        "attempt-core.mjs",
+        "exercise-session.mjs"
+      ],
+      "action": "préserver barèmes globaux et multicritères"
+    }
+  ],
+  "regles": [
+    "Ne pas changer consignes, corpus, barèmes ou politiques sans validation",
+    "Ne pas assimiler les codes numériques d'indices entre modèles",
+    "Préserver tokenisation par modèle",
+    "Tester adaptateurs et parité avant intégration"
+  ],
+  "prochains_lots": [
+    "5.7B évaluateur justification",
+    "5.7C adaptateurs sélection",
+    "5.7D schémas",
+    "5.7E bilans et recette",
+    "5.8 catalogue visuel"
+  ],
+  "limites": [
+    "Cartographie des fiches candidates, pas audit exhaustif du code",
+    "Aucun composant modifié ni test exécuté"
+  ]
+}
