@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "SOCLE-NAV 05D puis durées, recette et NAV-07E",
+  "prochain_lot": "SOCLE-NAV 05E puis durées, recette et NAV-07E",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -1051,6 +1051,13 @@
       "scope": "lecteur Node build-time git cat-file, révision épinglée, empreinte blob calculée sur octets, JSON UTF8, chemins restreints",
       "limits": "non exécuté; clone local de confiance requis; découverte et approbations indépendantes non raccordées; aucun snapshot publié",
       "next": "SOCLE-NAV 05D — tests lecteur et raccordement aux références de publication"
+    },
+    "lot05d": {
+      "commit": "93f37a38c1f585d4349f28a1c10dc9285dd98c1f",
+      "archBlob": "3275007df44c409025bd019e16094a4d73346bf7",
+      "tests": "6 assertions exécutées sur reproduction locale du lecteur avec vrai dépôt Git temporaire; suite distante de 9 assertions écrite mais non exécutée intégralement",
+      "limits": "pas de clone central ni approbations réelles raccordées, pas de publication, découverte automatique à traiter",
+      "next": "SOCLE-NAV 05E — raccordement du processus de publication et diagnostic des références"
     }
   }
 }
