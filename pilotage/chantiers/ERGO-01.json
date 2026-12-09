@@ -5,7 +5,7 @@
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
   "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
-  "prochain_lot": "SOCLE-NAV 05 puis reprise NAV-07E après validation",
+  "prochain_lot": "SOCLE-NAV 05 — synchronisation progressive, puis NAV-07E après validation",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -1020,6 +1020,12 @@
         "scope": "couleurs permanentes, étoiles, retour au choix, reprise en mémoire par série sans confirm",
         "limits": "syntaxe vérifiée uniquement; pas de persistance après rechargement; autre confirm dans délimitation reste à traiter; modification de copie expérimentale seulement; généralisation à valider avec ARCH"
       }
+    },
+    "lot04b": {
+      "commit": "aaba7f4439c83ebc14d362112f7d3368540221b6",
+      "scope": "navigation compétences puis séries puis exercice unique visible; panneaux conservés en mémoire; couleurs et étoiles",
+      "limits": "syntaxe uniquement; source production non raccordée; prototype local GRAM04 séparé inchangé; libellés six modèles locaux, anciens identifiants non harmonisés; pas de persistance ni test DOM",
+      "next": "SOCLE-NAV 05"
     }
   }
 }
