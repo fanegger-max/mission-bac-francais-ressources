@@ -1,0 +1,5 @@
+.mbf-exercise .mbf-syntax-diagram{line-height:1.6;overflow-wrap:anywhere}
+.mbf-exercise .mbf-syntax-clause{border:1px solid #7b9cc6;background:#e7eff9;border-radius:8px;padding:8px;margin:6px 0;color:#24364b}
+.mbf-exercise .mbf-syntax-clause[data-depth='1']{background:#ede5f5;border-color:#9474b7}
+.mbf-exercise .mbf-syntax-clause[data-depth='2']{background:#e5efe5;border-color:#6b9b72}
+.mbf-exercise .mbf-syntax-clause>small{display:block;font-weight:600;margin-bottom:4px}
