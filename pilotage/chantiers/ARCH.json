@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6D bis — trois corrections appliquées",
-  "prochain_lot": "ARCH-04R.6E — prototype unique et vérifications restantes",
+  "dernier_lot": "ARCH-04R.6E — prototype HTML unifié archivé",
+  "prochain_lot": "ARCH-04R.6E bis — recette navigateur et validation",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -169,6 +169,9 @@
     },
     {
       "path": "variantes/moteur/gram-003-violette-v2.json"
+    },
+    {
+      "path": "variantes/moteur/gram-003-trois-series-v1.html"
     }
   ],
   "decisions": [
