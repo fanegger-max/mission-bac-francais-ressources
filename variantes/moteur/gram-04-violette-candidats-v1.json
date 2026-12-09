@@ -1,0 +1,183 @@
+{
+  "statut": "brouillon",
+  "questions": [
+    {
+      "id": "gram-04-violette-01",
+      "texte": "Le médecin rassure la patiente qui attend les résultats.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "qui attend les résultats",
+          "nature": "relative",
+          "subordonnant": "qui",
+          "cible": "la patiente"
+        }
+      ],
+      "doublons": []
+    },
+    {
+      "id": "gram-04-violette-02",
+      "texte": "La directrice annonce que les inscriptions ouvriront lundi.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "que les inscriptions ouvriront lundi",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "annonce"
+        }
+      ],
+      "doublons": []
+    },
+    {
+      "id": "gram-04-violette-03",
+      "texte": "Même si le vent souffle fort, les pêcheurs restent au port.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "Même si le vent souffle fort",
+          "nature": "circonstancielle",
+          "subordonnant": "Même si",
+          "cible": "les pêcheurs restent au port"
+        }
+      ],
+      "doublons": []
+    },
+    {
+      "id": "gram-04-violette-04",
+      "texte": "Quand la cloche retentit, les élèves rangent les cahiers qu’ils ont utilisés.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "Quand la cloche retentit",
+          "nature": "circonstancielle",
+          "subordonnant": "Quand",
+          "cible": "les élèves rangent les cahiers qu’ils ont utilisés"
+        },
+        {
+          "texte": "qu’ils ont utilisés",
+          "nature": "relative",
+          "subordonnant": "qu’",
+          "cible": "les cahiers"
+        }
+      ],
+      "doublons": []
+    },
+    {
+      "id": "gram-04-violette-05",
+      "texte": "Le libraire affirme que le colis est arrivé et que les livres sont disponibles.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "que le colis est arrivé",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "affirme"
+        },
+        {
+          "texte": "que les livres sont disponibles",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "affirme"
+        }
+      ],
+      "doublons": []
+    },
+    {
+      "id": "gram-04-violette-06",
+      "texte": "La chercheuse ignore pourquoi la machine s’est arrêtée et quand elle redémarrera.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "pourquoi la machine s’est arrêtée",
+          "nature": "interrogative",
+          "subordonnant": "pourquoi",
+          "cible": "ignore"
+        },
+        {
+          "texte": "quand elle redémarrera",
+          "nature": "interrogative",
+          "subordonnant": "quand",
+          "cible": "ignore"
+        }
+      ],
+      "doublons": []
+    },
+    {
+      "id": "gram-04-violette-07",
+      "texte": "Le capitaine pense que le bateau qui longe la côte rejoindra le port.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "que le bateau qui longe la côte rejoindra le port",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "pense"
+        },
+        {
+          "texte": "qui longe la côte",
+          "nature": "relative",
+          "subordonnant": "qui",
+          "cible": "le bateau"
+        }
+      ],
+      "doublons": []
+    },
+    {
+      "id": "gram-04-violette-08",
+      "texte": "Le musicien qui souhaite que le concert commence tôt vérifie son instrument.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "qui souhaite que le concert commence tôt",
+          "nature": "relative",
+          "subordonnant": "qui",
+          "cible": "Le musicien"
+        },
+        {
+          "texte": "que le concert commence tôt",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "souhaite"
+        }
+      ],
+      "doublons": []
+    },
+    {
+      "id": "gram-04-violette-09",
+      "texte": "La responsable explique que les portes resteront fermées tant que les travaux dureront.",
+      "origine": "phrase_construite",
+      "corpus_id": null,
+      "clauses": [
+        {
+          "texte": "que les portes resteront fermées tant que les travaux dureront",
+          "nature": "completive",
+          "subordonnant": "que",
+          "cible": "explique"
+        },
+        {
+          "texte": "tant que les travaux dureront",
+          "nature": "circonstancielle",
+          "subordonnant": "tant que",
+          "cible": "les portes resteront fermées"
+        }
+      ],
+      "doublons": []
+    }
+  ],
+  "restant": "Questions 10–12 littéraires à sourcer",
+  "bareme": null,
+  "limites": [
+    "Rattachement circonstancielle enchâssée à préciser dans le schéma",
+    "Contrôle exact uniquement",
+    "Pas de réservation"
+  ]
+}
