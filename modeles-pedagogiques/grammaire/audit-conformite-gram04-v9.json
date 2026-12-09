@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "statut": "conformite_partielle_non_validee",
+  "reference": {
+    "path": "grammaire/gram-04-modele-reconstitution.json",
+    "blob": "b814a219eb9af0e00878382e0c0bc18758eac19d",
+    "version": "0.1"
+  },
+  "prototype": "composants/experimental/exercise-prototype-autonome-v9.html",
+  "corpus": {
+    "entrees": 257,
+    "gram04": 36
+  },
+  "acquis": [
+    "selection directe",
+    "delimitation multiple",
+    "rubrique fixe",
+    "relations structurees",
+    "correction multicritere"
+  ],
+  "bloquants": [
+    "reference enseignant definitive absente",
+    "serie verte absente",
+    "barèmes vert et violet inconnus",
+    "tests navigateur et accessibilite non executes",
+    "aides encore locales",
+    "cible pronominale a clarifier",
+    "verbes composes et pronominaux a tester",
+    "corpus et sources a valider"
+  ],
+  "decision": "Ne pas publier ni déclarer le modèle définitif. Préparer les tests de conformité et attendre la référence actualisée sans modifier l'index.",
+  "guide_final": "ARCH-10"
+}
