@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-03A — Audit catalogue et proposition de navigation par groupes",
-  "prochain_lot": "NAV-03B — Implémentation après validation de la sélection",
+  "dernier_lot": "NAV-03B — Première intégration catalogue",
+  "prochain_lot": "NAV-03C — Affiner sous-groupes grammaticaux, sélection et tests",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -489,7 +489,7 @@
     }
   },
   "nav_03": {
-    "statut": "proposition_a_valider",
+    "statut": "integration_partielle",
     "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
     "catalogue_blob": "6d1911354926e70b07f79cdc7b1f7c5671bcc04e",
     "modules": 83,
@@ -499,6 +499,12 @@
       "recherche transversale proposée",
       "sélection conservée entre domaines"
     ],
-    "limites": "maquette échantillon, aucun changement moteur ni test navigateur"
+    "limites": "syntaxe JS contrôlée; navigateur non testé; sous-groupes grammaticaux à créer; catalogue inchangé",
+    "modifications": [
+      "lexique distinct visuellement",
+      "recherche transversale avec filtre niveau",
+      "groupes existants repliables",
+      "compteurs"
+    ]
   }
 }
