@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.34G.14 — V6 locale et référence Marivaux rectifiée",
-  "prochain_lot": "Recette V6 et validation pédagogique",
+  "dernier_lot": "ARCH-04R.4C.34G.15 — recette V6 et fiche candidate",
+  "prochain_lot": "Validation pédagogique et parité enseignant",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -70,6 +70,9 @@
     },
     {
       "path": "variantes/moteur/gram-04-donnees-communes-v4.json"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/MOD-GRAM-001.json"
     }
   ],
   "decisions": [
