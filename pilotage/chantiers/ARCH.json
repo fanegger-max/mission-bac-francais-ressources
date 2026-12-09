@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.5.7B — évaluateur justifications, 15 tests logiques",
-  "prochain_lot": "ARCH-04R.5.7C — adaptateurs sélection",
+  "dernier_lot": "ARCH-04R.5.7C — sélection configurable, 17 tests",
+  "prochain_lot": "ARCH-04R.5.7D — harmonisation des schémas",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -103,6 +103,12 @@
     },
     {
       "path": "composants/experimental/validation-arch-04r57b.json"
+    },
+    {
+      "path": "composants/experimental/selection-session.mjs"
+    },
+    {
+      "path": "composants/experimental/validation-arch-04r57c.json"
     }
   ],
   "decisions": [
