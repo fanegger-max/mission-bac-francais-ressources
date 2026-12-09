@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "id": "ERGO-01",
+  "date": "2026-12-09",
+  "statut": "cadrage_auditer",
+  "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
+  "dernier_lot": "ERGO-01A — Cadrage comparatif initial des interfaces et périmètre fonctionnel proposé; aucune modification de code.",
+  "prochain_lot": "ERGO-01B — Audit visuel et fonctionnel des versions courantes du moteur et du prototype enseignant; dresser une matrice des écarts et prioriser un prototype HTML indépendant.",
+  "references": [
+    {
+      "depot": "fanegger-max/mission-bac-francais-ressources",
+      "path": "pilotage/index-chantiers-v1.json",
+      "role": "index de pilotage central v1, consultation seulement"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-ressources",
+      "path": "pilotage/modele-fiche-chantier-v1.json",
+      "role": "modèle de la présente fiche"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-ressources",
+      "path": "pilotage/protocole-synchronisation-v1.json",
+      "role": "protocole proposé de protection des modifications parallèles"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-ressources",
+      "path": "pilotage/chantiers/ARCH.json",
+      "role": "état du chantier d'architecture commune consulté, sans modification"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-ressources",
+      "path": "composants/experimental/exercise-prototype-autonome-v9.html",
+      "role": "référence expérimentale citée par ARCH; non inspectée ici"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "path": null,
+      "version": "non vérifiée",
+      "role": "moteur autonome actif à auditer"
+    },
+    {
+      "depot": null,
+      "path": "CONV-03B2C-V55-lecteur-eleve(1).html",
+      "version": "V55, évoquée dans les échanges; existence et actualité non vérifiées ici",
+      "role": "prototype enseignant potentiel à comparer"
+    }
+  ],
+  "decisions": [
+    "Deux espaces distincts : moteur librement accessible aux élèves, espace classe/enseignant avec accès encadré.",
+    "Harmoniser conventions de couleur (bleu brume cours, vert sauge entraînement, lavande mémorisation, terracotta analyse), boutons, lisibilité, exercices, aides et corrections sans imposer l'identité des interfaces.",
+    "Préserver les choix autonomes de notions et œuvres, les parcours courts/longs, la mémorisation, les bilans et la progression.",
+    "Réserver la création de classes, la prescription des activités, les échéances, le suivi et les corrections enseignantes à l'espace enseignant.",
+    "Préparer les changements sur prototype HTML indépendant, avec validation visuelle progressive avant toute intégration.",
+    "Ne modifier ni index partagé, ni identifiants, ni contrats pédagogiques, ni ressources, ni fiches des autres chantiers; aucun Codex mobilisé pour ce cadrage."
+  ],
+  "blocages": [
+    "Versions exactes et actuelles du moteur autonome et du prototype enseignant non encore auditées; la référence V55 peut avoir été dépassée.",
+    "Aucun prototype ERGO-01 créé ni rendu navigateur validé.",
+    "Aucune conformité de navigation, accessibilité, sauvegarde des progrès ou intégration aux outils actifs vérifiée."
+  ],
+  "dependances": [
+    "ARCH : architecture pédagogique et composants communs; consulter ses mises à jour sans modifier ARCH.json.",
+    "MOTEUR : version active, révisions et conservation des acquis; coordination nécessaire avant déploiement.",
+    "ENSEIGNANT : modèles ergonomiques et pédagogiques validés; accès des élèves inchangé.",
+    "SYNC : intégration contrôlée ultérieure, sans intervention dans ce lot."
+  ],
+  "tests": {
+    "index_modele_protocole_lus": true,
+    "absence_fiche_ERGO_01_sur_main_verifiee": true,
+    "validation_schema": "structure alignée sur le modèle v1, extension des champs détaillés",
+    "tests_interface": "non effectués",
+    "tests_navigateur": "non effectués",
+    "tests_regression": "non effectués",
+    "publication_outils": "aucune"
+  },
+  "publication": "Fiche de pilotage uniquement, sur branche de travail dédiée; aucune modification des interfaces actives.",
+  "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
+}
