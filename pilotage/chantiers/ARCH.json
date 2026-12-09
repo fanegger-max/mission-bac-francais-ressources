@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.8A — plan MOD-GRAM-004",
-  "prochain_lot": "ARCH-04R.8B — audit corpus existants et production bleue manquante",
+  "dernier_lot": "ARCH-04R.8B — audit V55 et série bleue candidate",
+  "prochain_lot": "ARCH-04R.8C — série verte et composant propositions",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -280,6 +280,9 @@
     },
     {
       "path": "modeles-pedagogiques/grammaire/gram-004-plan-jumeau-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-004-bleue-v1.json"
     }
   ],
   "decisions": [
