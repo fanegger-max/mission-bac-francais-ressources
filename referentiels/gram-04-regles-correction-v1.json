@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "statut": "proposition_a_valider_et_harmoniser",
+  "date": "2026-12-09",
+  "perimetre": "GRAM-04, constructions étudiées uniquement",
+  "reference": "grammaire/gram-04-modele-reconstitution.json",
+  "categories": [
+    {
+      "id": "nom",
+      "libelle_propose": "Nom, groupe nominal ou pronom",
+      "compatibilite": "Conserver la clé technique nom; changement de libellé soumis à validation"
+    },
+    {
+      "id": "verbe",
+      "libelle": "Verbe"
+    },
+    {
+      "id": "proposition",
+      "libelle": "Proposition entière"
+    }
+  ],
+  "acceptation": {
+    "nom": [
+      "nom noyau",
+      "GN complet"
+    ],
+    "pronom": [
+      "pronom antécédent"
+    ],
+    "verbe_simple": [
+      "forme attendue"
+    ],
+    "verbe_compose": [
+      "auxiliaire et participe passé"
+    ],
+    "verbe_pronominal": [
+      "pronom réfléchi et forme verbale complète"
+    ],
+    "subordonnant_compose": [
+      "ensemble des mots introducteurs"
+    ],
+    "delimitation_multiple": "Comparer les plages exactes indépendamment de leur ordre"
+  },
+  "regles": [
+    "Alternatives explicites par question, pas de déduction automatique",
+    "Barème fixé par la question, indépendamment des erreurs précédentes",
+    "Ne pas confondre catégorie de rattachement et nature de la subordonnée",
+    "Préserver les identifiants existants",
+    "Exclure ou traiter séparément les constructions hors périmètre",
+    "Ne pas appliquer le nouveau libellé avant validation et synchronisation"
+  ],
+  "limites": [
+    "Relatives sans antécédent, complétives nominales ou adjectivales hors périmètre actuel",
+    "Cas discontinus et négation à documenter",
+    "Convention de représentation de la proposition gouvernante à préciser"
+  ],
+  "guide_final": "ARCH-10"
+}
