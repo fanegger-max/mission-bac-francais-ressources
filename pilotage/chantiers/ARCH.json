@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.4C.34E",
-  "prochain_lot": "ARCH-04R.4C.34F — tests de non-régression",
+  "dernier_lot": "ARCH-04R.4C.34F",
+  "prochain_lot": "ARCH-04R.4C.34F bis — correctifs interface et validation navigateur",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -46,6 +46,9 @@
     },
     {
       "path": "variantes/moteur/gram-04-trois-series-v1.html"
+    },
+    {
+      "path": "composants/experimental/validation-arch-04r4c34f.json"
     }
   ],
   "decisions": [
@@ -156,7 +159,17 @@
           "extra": 0
         }
       }
-    ]
+    ],
+    "gram04_non_regression": {
+      "passed": 15,
+      "total": 15,
+      "issues": [
+        "Interface interdit de valider zéro délimitation, contrairement au moteur",
+        "Options de nature et catégorie non contrôlées par le moteur",
+        "Pas de test navigateur ni de changement de série via interface",
+        "Annotations et sources non validées pédagogiquement"
+      ]
+    }
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",
   "publication": "Aucune modification des outils actifs"
