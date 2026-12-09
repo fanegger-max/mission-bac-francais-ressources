@@ -1,0 +1,33 @@
+{
+  "statut": "candidats_a_valider",
+  "questions": [
+    {
+      "question": 4,
+      "phrase": "Il faut que du perfide il soit désabusé.",
+      "forms": [
+        3,
+        2
+      ],
+      "source": "https://fr.wikisource.org/wiki/Tartuffe_ou_l’Imposteur/Édition_Louandre,_1910/Acte_III",
+      "ref": "III, 4, v. 1043",
+      "hits": []
+    },
+    {
+      "question": 7,
+      "phrase": "Ce n’est pas vous à qui j’en veux rendre raison.",
+      "forms": [
+        0,
+        4
+      ],
+      "source": "https://fr.wikisource.org/wiki/Page:Molière_-_Édition_Louandre,_1910,_tome_2.djvu/461",
+      "ref": "Acte V",
+      "hits": []
+    }
+  ],
+  "index_sha": "4d86782e367ae162e331c303be3542f0263e1529",
+  "limites": [
+    "Surreprésentation de Molière",
+    "Complexité de la syntaxe ancienne",
+    "Comparaison avec corpus enseignant intégral non effectuée dans ce lot"
+  ]
+}
