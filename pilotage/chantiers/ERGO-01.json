@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-05A — Audit statique espace de travail",
-  "prochain_lot": "NAV-05B — Prototype de navigation des étapes et repères persistants",
+  "dernier_lot": "NAV-05B — Repère courant et retour étape",
+  "prochain_lot": "NAV-05C — Hiérarchie et organisation de la zone de travail",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -694,6 +694,14 @@
         "préserver étapes réelles et parcours spécifiques"
       ],
       "limites": "audit statique, pas de test navigateur ni modification du moteur"
+    },
+    "navigation": {
+      "commits": [
+        "997db3ddd9ceff72d686913b4314b3a951383bfd",
+        "b931879c642937d784fa12b8615a02c0047cd431"
+      ],
+      "tests": "syntaxe JS et unicité des points de remplacement",
+      "limites": "pas de navigateur; bouton précédent ajouté en fin de panneau, suivant existant conservé; repère non sticky; œuvres spécifiques sans étapes locales; sauvegarde des réponses non traitée"
     }
   }
 }
