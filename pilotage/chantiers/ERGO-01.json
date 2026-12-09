@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "SOCLE-03H.3 — Six composants consolidés publiés sur branche moteur expérimentale",
-  "prochain_lot": "SOCLE-04A — Examiner les composants interactifs ARCH et préparer le registre de rendu",
+  "dernier_lot": "SOCLE-04A — Inventaire des 16 composants expérimentaux ARCH",
+  "prochain_lot": "SOCLE-04B — Registre expérimental de rendu, références épinglées et refus par défaut",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -124,7 +124,8 @@
     "socle_03f": "10 assertions intégration + 3 assertions filtrage réussies; catalogue ZIP; données de simulation; navigateur non testé.",
     "socle_03g": "ARCH main consulté au lot 34E; filtre enregistré mais non testé ni raccordé; manifeste de confiance à définir avec ARCH/SYNC.",
     "socle_03h2": "15 assertions Node exécutées sur catalogue ZIP et fixtures; contrôle provenance raccordé; manifeste de confiance et empreintes à fournir par processus de déploiement; archive SOCLE-03H2.zip locale.",
-    "socle_03h3": "15 assertions locales réexécutées avec catalogue ZIP; six fichiers publiés; pas de test navigateur ni de CI distante."
+    "socle_03h3": "15 assertions locales réexécutées avec catalogue ZIP; six fichiers publiés; pas de test navigateur ni de CI distante.",
+    "socle_04a": "16 fichiers lus sur main, exports recensés statiquement; aucun test exécuté ni compatibilité démontrée."
   },
   "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles.",
@@ -284,5 +285,146 @@
     "branche": "ergo/01c-couleurs-accueil",
     "chemin": "js/experimental/socle/",
     "commit": "7eab777df8f2060800bbc03ffa485124021fea25"
+  },
+  "inventaire_socle_04a": {
+    "statut": "candidats_non_autorises",
+    "arch_blob": "fd7d4680a6cd8f4176d0a42e4c8d131d66ae7e29",
+    "composants": [
+      {
+        "path": "composants/experimental/selection-core.mjs",
+        "blob": "d03bd6f48330d0a49821eafffe65adb1a095183b",
+        "exports": [
+          "normalizeRange",
+          "toggleWord",
+          "toggleRange",
+          "equalRanges",
+          "scoreCriteria"
+        ]
+      },
+      {
+        "path": "composants/experimental/selection-adapter.mjs",
+        "blob": "62f58027bf21a5b97206892a9a0eba693ecbc277",
+        "exports": [
+          "toSpan",
+          "toRange",
+          "matchesSelection",
+          "annotateTokens"
+        ]
+      },
+      {
+        "path": "composants/experimental/syntax-diagram.mjs",
+        "blob": "5f75ec813e76e3123246b94ae5c5579a87eb77c6",
+        "exports": [
+          "buildDiagram",
+          "renderDiagram"
+        ]
+      },
+      {
+        "path": "composants/experimental/dependency-layout.mjs",
+        "blob": "9524cc92851b914b2f835ef02abe703b545d44f5",
+        "exports": [
+          "layoutDependencies"
+        ]
+      },
+      {
+        "path": "composants/experimental/relation-renderer.mjs",
+        "blob": "bfb126dc3241711f69dcecbfb51c3196240dd318",
+        "exports": [
+          "describeRelations",
+          "renderRelations"
+        ]
+      },
+      {
+        "path": "composants/experimental/feedback-core.mjs",
+        "blob": "6c7004c99d7d87707366b260761e8636c2fd2c77",
+        "exports": [
+          "buildFeedback",
+          "renderFeedback"
+        ]
+      },
+      {
+        "path": "composants/experimental/criteria-feedback.mjs",
+        "blob": "93965485b53b84a7eef9abedcd64d14cbdecdee2",
+        "exports": [
+          "evaluateCriteria",
+          "summarizeCriteria"
+        ]
+      },
+      {
+        "path": "composants/experimental/attempt-core.mjs",
+        "blob": "f672fb270f1dae7eacd65a369db892ca9f17d1a9",
+        "exports": [
+          "startAttempt",
+          "submitAnswer",
+          "advance",
+          "summarize",
+          "retryFailed"
+        ]
+      },
+      {
+        "path": "composants/experimental/exercise-session.mjs",
+        "blob": "6391d3f445cb0bb15afb297f9d8e3e79a6334448",
+        "exports": [
+          "beginExercise",
+          "answerOperation",
+          "nextQuestion",
+          "exerciseSummary"
+        ]
+      },
+      {
+        "path": "composants/experimental/glossary-aid.mjs",
+        "blob": "7e9aa276823ab2629708a07592418146dfdcda9b",
+        "exports": [
+          "resolveAid"
+        ]
+      },
+      {
+        "path": "composants/experimental/multi-clause.mjs",
+        "blob": "516ea0ca98130aadcb0c4a58d42939357ff8d90d",
+        "exports": [
+          "toggleClause",
+          "compareClauses",
+          "clauseMarkers"
+        ]
+      },
+      {
+        "path": "composants/experimental/question-validator.mjs",
+        "blob": "ebcb37c381601157eb8f559c84399e4ba323a102",
+        "exports": [
+          "validateQuestion"
+        ]
+      },
+      {
+        "path": "composants/experimental/reference-validator.mjs",
+        "blob": "03bca9790353bb61e64beb65b62e2bf2df8ad8bf",
+        "exports": [
+          "normalizeCorpus",
+          "auditCorpusUsage",
+          "validateAgainstReferences"
+        ]
+      },
+      {
+        "path": "composants/experimental/gram04-series-core-v2.mjs",
+        "blob": "4da0a1ded7aceb2ee77d0bd46936a500b0fbf3e8",
+        "exports": [
+          "beginSeries",
+          "submitLimits",
+          "currentOperation",
+          "submitOperation",
+          "advanceSeries",
+          "seriesSummary"
+        ]
+      },
+      {
+        "path": "composants/experimental/exercise-ui.css",
+        "blob": "aeda359c36df05319488f3f77cde49297cde1a92",
+        "exports": []
+      },
+      {
+        "path": "composants/experimental/syntax-diagram.css",
+        "blob": "79a67b69d13572a9198c56c6dfa14e87ea7bed93",
+        "exports": []
+      }
+    ]
   }
 }
