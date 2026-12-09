@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-07C — Sauvegarde locale des reformulations",
-  "prochain_lot": "NAV-07D — Annotations et brouillons",
+  "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
+  "prochain_lot": "NAV-07E — Reprise précise de la mémorisation",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -901,6 +901,18 @@
       "identity": "module, tâche, id éventuel, consigne et correction exactes",
       "tests": "syntaxe JS et remplacement cache contrôlés",
       "limits": "pas de test navigateur; clé supplémentaire provisoire à intégrer export/reset; question courante non sauvegardée; doublons exacts non sauvegardés; anciennes versions conservées sans interface de récupération; écritures synchrones et concurrence multi-onglets non garanties"
+    },
+    "specialized": {
+      "sources": {
+        "js/fiche.js": "38cbb11655e178b62743a437a39e0918108134aa",
+        "js/lecture-guidee-oeuvre.js": "301f6527b4d386d92e3f6b0c53fd88de2aeb99c3"
+      },
+      "keys": {
+        "mbf-fiche-library-v1": "bibliothèque de fiches, état HTML des champs, genre et numérotation; restauration via clean",
+        "mbf-lecture-{id}-{themeId}-v1": "réponses par identifiant de question"
+      },
+      "decision": "préserver lecteurs et formats spécialisés; prévoir adaptateurs export/import après audit des clés historiques et validation; ne pas écraser les fiches par une réinitialisation de parcours",
+      "limits": "audit statique partiel, aucune modification des outils ni test navigateur; conservation exacte des annotations et compatibilité avec branche import DOCX non vérifiées; lecture guidée ne vérifie pas version du contenu"
     }
   }
 }
