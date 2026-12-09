@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6F ter — 12 citations retrouvées",
-  "prochain_lot": "ARCH-04R.6G — recette navigateur et validation corpus enseignant",
+  "dernier_lot": "ARCH-04R.6G — comparaison directe V55, équivalence partielle",
+  "prochain_lot": "ARCH-04R.6H — rééquilibrer corpus et recette finale",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -196,6 +196,9 @@
     },
     {
       "path": "variantes/moteur/gram-003-trois-series-v4.html"
+    },
+    {
+      "path": "validation/gram-003-equivalence-v55-v2.json"
     }
   ],
   "decisions": [
