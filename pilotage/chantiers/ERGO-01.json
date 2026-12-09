@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "Réorientation utilisateur — priorité architecture globale et navigation autonome",
-  "prochain_lot": "NAV-01 — Audit de l'accueil, des parcours et des transitions du moteur existant",
+  "dernier_lot": "NAV-01 — Audit statique accueil, navigation et tableau de bord",
+  "prochain_lot": "NAV-02 — Maquette accueil et hiérarchie des accès, à valider avant modification",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -438,5 +438,30 @@
     ],
     "integration_exercices": "ultérieure, après validation ARCH",
     "index_consulte": "bede32faf6c885df93f8b370c9794a99a8544ea4"
+  },
+  "audit_nav_01": {
+    "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+    "sources": [
+      {
+        "path": "index.html",
+        "blob": "7ca31d7b2db7cca04762f59ab4ec4921a2da6b48"
+      },
+      {
+        "path": "js/parcours-workspace.js",
+        "blob": "6b9d06693e8dd32c3d681063bf8a13c9373695b3"
+      },
+      {
+        "path": "js/application-memorisation-20261201.js",
+        "blob": "56aee303e8bd17fb7f9e93edc52e652cb2d4c362"
+      }
+    ],
+    "constats": [
+      "raccourcis vocabulaire et oral avant application",
+      "cinq vues existantes à préserver",
+      "reprise et position locale existantes",
+      "tableau de bord ouvert par défaut hors lien entrant",
+      "clarifier activité réalisée et maîtrise"
+    ],
+    "limites": "audit statique, sans test navigateur; parcours court/long à examiner séparément"
   }
 }
