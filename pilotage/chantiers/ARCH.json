@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.6B — parité logique formes V55",
-  "prochain_lot": "ARCH-04R.6C — corpus distinct moteur formes",
+  "dernier_lot": "ARCH-04R.6C1 — 12 phrases bleues proposées",
+  "prochain_lot": "ARCH-04R.6C2 — citations série verte",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -148,6 +148,9 @@
     },
     {
       "path": "validation/gram-003-parite-v55-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-003-bleue-v1.json"
     }
   ],
   "decisions": [
