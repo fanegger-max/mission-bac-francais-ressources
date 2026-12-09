@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "ERGO-01G — Palette mémorisation et bilan validée; CSS écran ajouté.",
-  "prochain_lot": "ERGO-01H — Aperçu cumulatif fonctionnel et tests navigateur avant publication.",
+  "dernier_lot": "SOCLE-02A — Inventaire 83 modules et correspondances provisoires des 19 compétences grammaticales",
+  "prochain_lot": "SOCLE-02B — Vérifier les notion_id des modèles et les emplacements internes",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -87,7 +87,8 @@
     "Maquette ERGO-01C validée : accueil bleu brume, raccourci vocabulaire vert sauge, fiche oral terracotta; conserver textes, mascotte et liens.",
     "Catégories actives bleu brume, notions cochées et sélection vert sauge; aucune modification des données ou interactions.",
     "Maquette accueil ERGO-01E acceptée par utilisateur; parcours F validé; cours/vidéo bleu, exercices/test vert, rappel lavande, étapes mixtes bleu avec repère pratique vert; types inconnus neutres.",
-    "Mémorisation lavande, en-têtes bilan bleu, progression vert; préserver les états de réussite, trophées et impression."
+    "Mémorisation lavande, en-têtes bilan bleu, progression vert; préserver les états de réussite, trophées et impression.",
+    "SOCLE prolonge ERGO sans modifier les contrats; correspondances provisoires non exécutables."
   ],
   "blocages": [
     "Rendu navigateur de la branche non vérifié; codes exacts de la dernière version enseignant non confirmés.",
@@ -114,5 +115,112 @@
     "ergo_01g": "Ajout CSS écran uniquement vérifié textuellement; rendu navigateur non testé."
   },
   "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
-  "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
+  "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles.",
+  "cartographie_socle_02a": {
+    "version": 1,
+    "statut": "proposition_non_active",
+    "source": {
+      "path": "referentiels/grammaire-brouillon-v1.json",
+      "blob": "ecba66482cf5e8e066e5f80360739aad9cc37ed8"
+    },
+    "catalogue": "ZIP ergo-01c-couleurs-accueil, 83 modules",
+    "correspondances": [
+      {
+        "competence_id": "grammaire.propositions.compter",
+        "module_id": "la-phrase-complexe",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.propositions.modes_liaison",
+        "module_id": "la-phrase-complexe",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.subordonnees.identifier_nature",
+        "module_id": "la-phrase-complexe",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.subordonnees.delimiter",
+        "module_id": "la-phrase-complexe",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.identifier",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.fonction_pronom",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.substantives",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.antecedent",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.reperer_pronom",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.fonction",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.valeur",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.manipulations",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.mode",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.justifier_mode",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.groupes",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.reperer_verbe",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.interrogation.analyser",
+        "module_id": "l-interrogation",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.negation.analyser",
+        "module_id": "la-negation",
+        "statut": "a_valider"
+      }
+    ],
+    "regle": "Correspondances de compétences, non affectation automatique des exercices; notion_id du modèle et statut de publication à contrôler."
+  }
 }
