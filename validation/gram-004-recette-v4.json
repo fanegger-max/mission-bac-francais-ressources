@@ -1,0 +1,41 @@
+{
+  "sources_attestees": 12,
+  "sources": [
+    {
+      "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine/édition_1874/Le_Chêne_et_le_Roseau",
+      "reference": "La Fontaine, Fables, I, XXII, Bernardin-Béchet, 1874, p. 58-59"
+    },
+    {
+      "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain,_dès_l’aube",
+      "reference": "Hugo, Les Contemplations, IV, XIV, Nelson, 1911, p. 253"
+    },
+    {
+      "url": "https://fr.wikisource.org/wiki/Sagesse_(1893)/Le_ciel_est_par-dessus_le_toit",
+      "reference": "Verlaine, Sagesse, III, VI, Vanier, 1893, p. 101-102"
+    },
+    {
+      "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_Didot,_1854.djvu/257",
+      "reference": "Racine, Phèdre, I, 3, Didot, 1854"
+    }
+  ],
+  "scores": [
+    {
+      "serie": "bleue",
+      "score": 12
+    },
+    {
+      "serie": "verte",
+      "score": 12
+    },
+    {
+      "serie": "violette",
+      "score": 24
+    }
+  ],
+  "limites": [
+    "Pas de test navigateur dans ce lot",
+    "Comparaison exhaustive des corpus enseignant et moteur à faire",
+    "Corpus IDs non attribués",
+    "Validation pédagogique requise"
+  ]
+}
