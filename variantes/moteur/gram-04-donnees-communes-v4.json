@@ -1,0 +1,4356 @@
+{
+  "version": 4,
+  "modele_id": "phrase-complexe-04",
+  "statut": "experimental_non_valide",
+  "sources": [
+    "variantes/moteur/phrase-complexe-04-bleue-multicritere-v1.json",
+    "variantes/moteur/gram-04-verte-selection-v1.json",
+    "variantes/moteur/gram-04-violette-structure-v1.json"
+  ],
+  "series": [
+    {
+      "id": "bleue",
+      "delimitation": "fournie",
+      "questions": [
+        {
+          "id": "phrase-complexe-04-bleue-01",
+          "texte": "La bibliothécaire range les livres qui encombrent la table.",
+          "tokens": [
+            "La",
+            "bibliothécaire",
+            "range",
+            "les",
+            "livres",
+            "qui",
+            "encombrent",
+            "la",
+            "table",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "relative",
+              "start": 5,
+              "end": 9
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "relative",
+              "marker": [
+                5,
+                6
+              ],
+              "target": [
+                3,
+                5
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      5
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « qui »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "La catégorie attendue est nom ou groupe nominal."
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3,
+                      4
+                    ],
+                    [
+                      4
+                    ]
+                  ],
+                  "correction": "L’élément de rattachement est « les livres »."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "Le pronom relatif qui reprend les livres et est sujet du verbe encombrent."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "Cherche le nom repris par qui.",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-02",
+          "texte": "Le navigateur espère que la tempête s’éloignera.",
+          "tokens": [
+            "Le",
+            "navigateur",
+            "espère",
+            "que",
+            "la",
+            "tempête",
+            "s’",
+            "éloignera",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "conjonctive complétive",
+              "start": 3,
+              "end": 8
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "completive",
+              "marker": [
+                3,
+                4
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « que »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "La catégorie attendue est verbe."
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "L’élément de rattachement est « espère »."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La subordonnée introduite par que est COD du verbe espère."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "Qu’espère le navigateur ?",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-03",
+          "texte": "Les spectateurs applaudiront lorsque le rideau se lèvera.",
+          "tokens": [
+            "Les",
+            "spectateurs",
+            "applaudiront",
+            "lorsque",
+            "le",
+            "rideau",
+            "se",
+            "lèvera",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "circonstancielle",
+              "start": 3,
+              "end": 8
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "circonstancielle",
+              "marker": [
+                3,
+                4
+              ],
+              "target": [
+                0,
+                3
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « lorsque »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "proposition"
+                  ],
+                  "correction": "La catégorie attendue est proposition entière."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "circonstancielle"
+                  ],
+                  "correction": "Lorsque introduit une circonstancielle de temps qui précise quand les spectateurs applaudiront."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "À quel moment applaudiront-ils ?",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-04",
+          "texte": "Le gardien se demande si les visiteurs sont partis.",
+          "tokens": [
+            "Le",
+            "gardien",
+            "se",
+            "demande",
+            "si",
+            "les",
+            "visiteurs",
+            "sont",
+            "partis",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "interrogative indirecte",
+              "start": 4,
+              "end": 9
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "interrogative",
+              "marker": [
+                4,
+                5
+              ],
+              "target": [
+                2,
+                4
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      4
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « si »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "La catégorie attendue est verbe."
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2,
+                      3
+                    ]
+                  ],
+                  "correction": "L’élément de rattachement est « se demande »."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "interrogative"
+                  ],
+                  "correction": "Si introduit une interrogation indirecte totale, COD de se demande."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "Peut-on répondre à la question directe par oui ou non ?",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              3
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-05",
+          "texte": "Le tableau que tu admires appartient au musée.",
+          "tokens": [
+            "Le",
+            "tableau",
+            "que",
+            "tu",
+            "admires",
+            "appartient",
+            "au",
+            "musée",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "relative",
+              "start": 2,
+              "end": 5
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "relative",
+              "marker": [
+                2,
+                3
+              ],
+              "target": [
+                0,
+                2
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « que »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "La catégorie attendue est nom ou groupe nominal."
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "correction": "L’élément de rattachement est « Le tableau »."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "Que reprend le tableau et est COD de admires."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "Quel nom que reprend-il ?",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-06",
+          "texte": "Le journaliste affirme que les travaux commenceront demain.",
+          "tokens": [
+            "Le",
+            "journaliste",
+            "affirme",
+            "que",
+            "les",
+            "travaux",
+            "commenceront",
+            "demain",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "conjonctive complétive",
+              "start": 3,
+              "end": 8
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "completive",
+              "marker": [
+                3,
+                4
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « que »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "La catégorie attendue est verbe."
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "L’élément de rattachement est « affirme »."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La proposition introduite par que est COD de affirme."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "Qu’affirme le journaliste ?",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-07",
+          "texte": "La cycliste ralentit parce que la chaussée est glissante.",
+          "tokens": [
+            "La",
+            "cycliste",
+            "ralentit",
+            "parce",
+            "que",
+            "la",
+            "chaussée",
+            "est",
+            "glissante",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "circonstancielle",
+              "start": 3,
+              "end": 9
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "circonstancielle",
+              "marker": [
+                3,
+                5
+              ],
+              "target": [
+                0,
+                3
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3,
+                      4
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « parce que »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "proposition"
+                  ],
+                  "correction": "La catégorie attendue est proposition entière."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "circonstancielle"
+                  ],
+                  "correction": "Parce que introduit une circonstancielle de cause qui explique le ralentissement."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "Pourquoi ralentit-elle ?",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-08",
+          "texte": "J’ignore pourquoi cette lampe clignote.",
+          "tokens": [
+            "J’",
+            "ignore",
+            "pourquoi",
+            "cette",
+            "lampe",
+            "clignote",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "interrogative indirecte",
+              "start": 2,
+              "end": 6
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "interrogative",
+              "marker": [
+                2,
+                3
+              ],
+              "target": [
+                1,
+                2
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « pourquoi »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "La catégorie attendue est verbe."
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      1
+                    ]
+                  ],
+                  "correction": "L’élément de rattachement est « ignore »."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "interrogative"
+                  ],
+                  "correction": "Pourquoi introduit une interrogation indirecte partielle, COD de ignore."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "Quelle question directe pourrait-on poser ?",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-09",
+          "texte": "Nous visitons le village où ma grand-mère est née.",
+          "tokens": [
+            "Nous",
+            "visitons",
+            "le",
+            "village",
+            "où",
+            "ma",
+            "grand-mère",
+            "est",
+            "née",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "relative",
+              "start": 4,
+              "end": 9
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "relative",
+              "marker": [
+                4,
+                5
+              ],
+              "target": [
+                2,
+                4
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      4
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « où »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "La catégorie attendue est nom ou groupe nominal."
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2,
+                      3
+                    ],
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "L’élément de rattachement est « le village »."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "Où reprend le village et indique le lieu de naissance."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "Où reprend-il un nom déjà exprimé ?",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-10",
+          "texte": "Nous souhaitons que cette rencontre soit utile.",
+          "tokens": [
+            "Nous",
+            "souhaitons",
+            "que",
+            "cette",
+            "rencontre",
+            "soit",
+            "utile",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "conjonctive complétive",
+              "start": 2,
+              "end": 7
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "completive",
+              "marker": [
+                2,
+                3
+              ],
+              "target": [
+                1,
+                2
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « que »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "La catégorie attendue est verbe."
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      1
+                    ]
+                  ],
+                  "correction": "L’élément de rattachement est « souhaitons »."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La proposition introduite par que est COD de souhaitons."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "Que souhaitons-nous ?",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-11",
+          "texte": "Si le brouillard se dissipe, nous reprendrons la route.",
+          "tokens": [
+            "Si",
+            "le",
+            "brouillard",
+            "se",
+            "dissipe",
+            ",",
+            "nous",
+            "reprendrons",
+            "la",
+            "route",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "circonstancielle",
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "circonstancielle",
+              "marker": [
+                0,
+                1
+              ],
+              "target": [
+                6,
+                10
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      0
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « Si »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "proposition"
+                  ],
+                  "correction": "La catégorie attendue est proposition entière."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "circonstancielle"
+                  ],
+                  "correction": "Si introduit une circonstancielle de condition."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "À quelle condition reprendrons-nous la route ?",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              3,
+              4
+            ],
+            [
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "id": "phrase-complexe-04-bleue-12",
+          "texte": "Le guide demande où se trouve la sortie.",
+          "tokens": [
+            "Le",
+            "guide",
+            "demande",
+            "où",
+            "se",
+            "trouve",
+            "la",
+            "sortie",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "label": "interrogative indirecte",
+              "start": 3,
+              "end": 8
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "interrogative",
+              "marker": [
+                3,
+                4
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Le mot introducteur est « où »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "La catégorie attendue est verbe."
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "L’élément de rattachement est « demande »."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "interrogative"
+                  ],
+                  "correction": "Où introduit une interrogation indirecte partielle, COD de demande."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "nature": "Transforme en question directe.",
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verte",
+      "delimitation": "fournie",
+      "questions": [
+        {
+          "id": "gram-04-verte-01",
+          "texte": "Je crains, malgré moi-même, un malheur que j’ignore.",
+          "tokens": [
+            "Je",
+            "crains",
+            ",",
+            "malgré",
+            "moi-même",
+            ",",
+            "un",
+            "malheur",
+            "que",
+            "j’",
+            "ignore",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 8,
+              "end": 11,
+              "label": "Relative"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "relative",
+              "marker": [
+                8,
+                9
+              ],
+              "target": [
+                6,
+                8
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      8
+                    ]
+                  ],
+                  "correction": "Subordonnant : que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : un malheur"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      6,
+                      7
+                    ],
+                    [
+                      7
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : un malheur"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "Que reprend un malheur et est COD du verbe ignore."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Racine",
+            "oeuvre": "Iphigénie, II, III",
+            "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_Didot,_1854.djvu/237",
+            "verification": "recontrole_texte"
+          },
+          "annotations_verbes": [
+            [
+              1,
+              1
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-02",
+          "texte": "Je savais que vous étiez là.",
+          "tokens": [
+            "Je",
+            "savais",
+            "que",
+            "vous",
+            "étiez",
+            "là",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 2,
+              "end": 6,
+              "label": "Conjonctive complétive"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "completive",
+              "marker": [
+                2,
+                3
+              ],
+              "target": [
+                1,
+                2
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Subordonnant : que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : savais"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      1
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : savais"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La complétive est COD de savais."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Hugo",
+            "oeuvre": "Les Misérables, I, VIII, 2",
+            "url": "https://fr.wikisource.org/wiki/Les_Misérables_(1908)/Tome_1/Livre_8/02",
+            "verification": "recontrole_texte"
+          },
+          "annotations_verbes": [
+            [
+              1,
+              1
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-03",
+          "texte": "Justes dieux ! vous savez pour qui je vous implore !",
+          "tokens": [
+            "Justes",
+            "dieux",
+            "!",
+            "vous",
+            "savez",
+            "pour",
+            "qui",
+            "je",
+            "vous",
+            "implore",
+            "!"
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 5,
+              "end": 10,
+              "label": "Interrogative indirecte"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "interrogative",
+              "marker": [
+                5,
+                7
+              ],
+              "target": [
+                4,
+                5
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      5,
+                      6
+                    ]
+                  ],
+                  "correction": "Subordonnant : pour qui"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : savez"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      4
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : savez"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "interrogative"
+                  ],
+                  "correction": "L’interrogation indirecte partielle est COD de savez."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Racine",
+            "oeuvre": "Iphigénie, II, III",
+            "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_Didot,_1854.djvu/237",
+            "verification": "recontrole_texte"
+          },
+          "annotations_verbes": [
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-04",
+          "texte": "Si elle s’était aperçue de la substitution, qu’aurait-elle pensé ?",
+          "tokens": [
+            "Si",
+            "elle",
+            "s’",
+            "était",
+            "aperçue",
+            "de",
+            "la",
+            "substitution",
+            ",",
+            "qu’",
+            "aurait-elle",
+            "pensé",
+            "?"
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 0,
+              "end": 8,
+              "label": "Circonstancielle"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "circonstancielle",
+              "marker": [
+                0,
+                1
+              ],
+              "target": [
+                9,
+                12
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      0
+                    ]
+                  ],
+                  "correction": "Subordonnant : Si"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "proposition"
+                  ],
+                  "correction": "Rattachement : qu’aurait-elle pensé"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "circonstancielle"
+                  ],
+                  "correction": "La subordonnée exprime la condition."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Maupassant",
+            "oeuvre": "La Parure, 1885",
+            "url": "https://fr.wikisource.org/wiki/Contes_du_jour_et_de_la_nuit/La_Parure",
+            "verification": "recontrole_texte"
+          },
+          "annotations_verbes": [
+            [
+              2,
+              4
+            ],
+            [
+              10,
+              11
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-05",
+          "texte": "Loisel possédait dix-huit mille francs que lui avait laissés son père.",
+          "tokens": [
+            "Loisel",
+            "possédait",
+            "dix-huit",
+            "mille",
+            "francs",
+            "que",
+            "lui",
+            "avait",
+            "laissés",
+            "son",
+            "père",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 5,
+              "end": 11,
+              "label": "Relative"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "relative",
+              "marker": [
+                5,
+                6
+              ],
+              "target": [
+                2,
+                5
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      5
+                    ]
+                  ],
+                  "correction": "Subordonnant : que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : dix-huit mille francs"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2,
+                      3,
+                      4
+                    ],
+                    [
+                      4
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : dix-huit mille francs"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "Que reprend dix-huit mille francs et est COD de avait laissés."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Maupassant",
+            "oeuvre": "La Parure, 1885",
+            "url": "https://fr.wikisource.org/wiki/Contes_du_jour_et_de_la_nuit/La_Parure",
+            "verification": "recontrole_texte"
+          },
+          "annotations_verbes": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-06",
+          "texte": "Je crains qu’un prompt effet n’ait suivi la menace.",
+          "tokens": [
+            "Je",
+            "crains",
+            "qu’",
+            "un",
+            "prompt",
+            "effet",
+            "n’",
+            "ait",
+            "suivi",
+            "la",
+            "menace",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 2,
+              "end": 11,
+              "label": "Conjonctive complétive"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "completive",
+              "marker": [
+                2,
+                3
+              ],
+              "target": [
+                1,
+                2
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Subordonnant : qu’"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : crains"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      1
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : crains"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La complétive est COD de crains ; ne est explétif."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Racine",
+            "oeuvre": "Phèdre, IV, IV",
+            "url": "https://fr.wikisource.org/wiki/Phèdre_(Racine),_Didot,_1854/Acte_IV",
+            "verification": "a_recontroler"
+          },
+          "annotations_verbes": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-07",
+          "texte": "Je ne sais si je dois me présenter devant vous.",
+          "tokens": [
+            "Je",
+            "ne",
+            "sais",
+            "si",
+            "je",
+            "dois",
+            "me",
+            "présenter",
+            "devant",
+            "vous",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 3,
+              "end": 10,
+              "label": "Interrogative indirecte"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "interrogative",
+              "marker": [
+                3,
+                4
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Le subordonnant est « si »."
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "La subordonnée complète un verbe."
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Elle complète le verbe « sais »."
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "interrogative"
+                  ],
+                  "correction": "La question directe « Dois-je me présenter devant vous ? » appelle oui ou non : c’est une interrogative indirecte totale, COD de « sais »."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Marivaux",
+            "oeuvre": "Les Sincères, scène XVIII, édition 1878, p. 588",
+            "url": "https://fr.wikisource.org/wiki/Page:Œuvres_de_Marivaux_-_théâtre_complet,_1878.djvu/654",
+            "verification": "transcription retrouvée, page non corrigée"
+          },
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-08",
+          "texte": "Quand vous me haïriez, je ne m’en plaindrais pas, Seigneur :",
+          "tokens": [
+            "Quand",
+            "vous",
+            "me",
+            "haïriez",
+            ",",
+            "je",
+            "ne",
+            "m’",
+            "en",
+            "plaindrais",
+            "pas",
+            ",",
+            "Seigneur",
+            ":"
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 0,
+              "end": 4,
+              "label": "Circonstancielle"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "circonstancielle",
+              "marker": [
+                0,
+                1
+              ],
+              "target": [
+                5,
+                11
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      0
+                    ]
+                  ],
+                  "correction": "Subordonnant : Quand"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "proposition"
+                  ],
+                  "correction": "Rattachement : je ne m’en plaindrais pas"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "circonstancielle"
+                  ],
+                  "correction": "Quand exprime ici la concession."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Racine",
+            "oeuvre": "Phèdre, II, V",
+            "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_Didot,_1854.djvu/261",
+            "verification": "a_recontroler"
+          },
+          "annotations_verbes": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-09",
+          "texte": "Elle déchira vivement le papier et en tira une carte qui portait ces mots :",
+          "tokens": [
+            "Elle",
+            "déchira",
+            "vivement",
+            "le",
+            "papier",
+            "et",
+            "en",
+            "tira",
+            "une",
+            "carte",
+            "qui",
+            "portait",
+            "ces",
+            "mots",
+            ":"
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 10,
+              "end": 14,
+              "label": "Relative"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "relative",
+              "marker": [
+                10,
+                11
+              ],
+              "target": [
+                8,
+                10
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      10
+                    ]
+                  ],
+                  "correction": "Subordonnant : qui"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : une carte"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      8,
+                      9
+                    ],
+                    [
+                      9
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : une carte"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "Qui reprend une carte et est sujet de portait."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Maupassant",
+            "oeuvre": "La Parure, 1885",
+            "url": "https://fr.wikisource.org/wiki/Contes_du_jour_et_de_la_nuit/La_Parure",
+            "verification": "recontrole_texte"
+          },
+          "annotations_verbes": [
+            [
+              1,
+              1
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              11,
+              11
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-10",
+          "texte": "Je crois qu’il en sait plus",
+          "tokens": [
+            "Je",
+            "crois",
+            "qu’",
+            "il",
+            "en",
+            "sait",
+            "plus"
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 2,
+              "end": 7,
+              "label": "Conjonctive complétive"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "completive",
+              "marker": [
+                2,
+                3
+              ],
+              "target": [
+                1,
+                2
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Subordonnant : qu’"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : crois"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      1
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : crois"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La complétive est COD de crois."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "La Fontaine",
+            "oeuvre": "Le Loup et le Renard",
+            "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Loup,_et_le_Renard",
+            "verification": "a_recontroler"
+          },
+          "annotations_verbes": [
+            [
+              1,
+              1
+            ],
+            [
+              5,
+              5
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-11",
+          "texte": "Je ne sais pas ce qu’ils ont depuis quelque temps.",
+          "tokens": [
+            "Je",
+            "ne",
+            "sais",
+            "pas",
+            "ce",
+            "qu’",
+            "ils",
+            "ont",
+            "depuis",
+            "quelque",
+            "temps",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 4,
+              "end": 11,
+              "label": "Interrogative indirecte"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "interrogative",
+              "marker": [
+                4,
+                6
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      4,
+                      5
+                    ]
+                  ],
+                  "correction": "Subordonnant : ce qu’"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : sais"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : sais"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "interrogative"
+                  ],
+                  "correction": "Interrogation indirecte partielle."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Hugo",
+            "oeuvre": "Les Misérables, IV",
+            "url": "https://fr.wikisource.org/wiki/Page:Hugo_-_Les_Misérables_Tome_IV_(1890).djvu/63",
+            "verification": "a_recontroler"
+          },
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              7
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-verte-12",
+          "texte": "Si nous en avions deux, ils se mordraient sans doute.",
+          "tokens": [
+            "Si",
+            "nous",
+            "en",
+            "avions",
+            "deux",
+            ",",
+            "ils",
+            "se",
+            "mordraient",
+            "sans",
+            "doute",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s1",
+              "start": 0,
+              "end": 5,
+              "label": "Circonstancielle"
+            }
+          ],
+          "analyses": [
+            {
+              "clauseId": "s1",
+              "kind": "circonstancielle",
+              "marker": [
+                0,
+                1
+              ],
+              "target": [
+                6,
+                11
+              ],
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      0
+                    ]
+                  ],
+                  "correction": "Subordonnant : Si"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "proposition"
+                  ],
+                  "correction": "Rattachement : ils se mordraient sans doute"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "circonstancielle"
+                  ],
+                  "correction": "La subordonnée exprime la condition."
+                }
+              ],
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Voltaire",
+            "oeuvre": "Œuvres complètes, tome X",
+            "url": "https://fr.wikisource.org/wiki/Œuvres_complètes_de_Voltaire/Tome_10/Texte_entier",
+            "verification": "a_recontroler"
+          },
+          "annotations_verbes": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "violette",
+      "delimitation": "autonome",
+      "questions": [
+        {
+          "id": "gram-04-violette-01",
+          "texte": "Le médecin rassure la patiente qui attend les résultats.",
+          "tokens": [
+            "Le",
+            "médecin",
+            "rassure",
+            "la",
+            "patiente",
+            "qui",
+            "attend",
+            "les",
+            "résultats",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 5,
+              "end": 9,
+              "label": "Relative"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                5,
+                6
+              ],
+              "target": [
+                3,
+                5
+              ],
+              "kind": "relative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      5
+                    ]
+                  ],
+                  "correction": "Subordonnant : qui"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : la patiente"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3,
+                      4
+                    ],
+                    [
+                      4
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : la patiente"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "« qui » reprend « la patiente », son antécédent : la proposition est une relative."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-02",
+          "texte": "La directrice annonce que les inscriptions ouvriront lundi.",
+          "tokens": [
+            "La",
+            "directrice",
+            "annonce",
+            "que",
+            "les",
+            "inscriptions",
+            "ouvriront",
+            "lundi",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 3,
+              "end": 8,
+              "label": "Conjonctive complétive"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                3,
+                4
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "kind": "completive",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Subordonnant : que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : annonce"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : annonce"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La proposition introduite par « que » complète le verbe « annonce » : c’est une conjonctive complétive."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              6
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-03",
+          "texte": "Même si le vent souffle fort, les pêcheurs restent au port.",
+          "tokens": [
+            "Même",
+            "si",
+            "le",
+            "vent",
+            "souffle",
+            "fort",
+            ",",
+            "les",
+            "pêcheurs",
+            "restent",
+            "au",
+            "port",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 0,
+              "end": 6,
+              "label": "Circonstancielle"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                0,
+                2
+              ],
+              "target": [
+                7,
+                12
+              ],
+              "kind": "circonstancielle",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      0,
+                      1
+                    ]
+                  ],
+                  "correction": "Subordonnant : Même si"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "proposition"
+                  ],
+                  "correction": "Rattachement : les pêcheurs restent au port"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "circonstancielle"
+                  ],
+                  "correction": "La proposition introduite par « Même si » apporte une précision de concession à « les pêcheurs restent au port » : c’est une circonstancielle."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              4,
+              4
+            ],
+            [
+              9,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-04",
+          "texte": "Quand la cloche retentit, les élèves rangent les cahiers qu’ils ont utilisés.",
+          "tokens": [
+            "Quand",
+            "la",
+            "cloche",
+            "retentit",
+            ",",
+            "les",
+            "élèves",
+            "rangent",
+            "les",
+            "cahiers",
+            "qu’",
+            "ils",
+            "ont",
+            "utilisés",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 0,
+              "end": 4,
+              "label": "Circonstancielle"
+            },
+            {
+              "id": "s1",
+              "start": 10,
+              "end": 14,
+              "label": "Relative"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                0,
+                1
+              ],
+              "target": [
+                5,
+                14
+              ],
+              "kind": "circonstancielle",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      0
+                    ]
+                  ],
+                  "correction": "Subordonnant : Quand"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "proposition"
+                  ],
+                  "correction": "Rattachement : les élèves rangent les cahiers qu’ils ont utilisés"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "circonstancielle"
+                  ],
+                  "correction": "La proposition introduite par « Quand » apporte une précision de temps à « les élèves rangent les cahiers qu’ils ont utilisés » : c’est une circonstancielle."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            },
+            {
+              "id": "s1",
+              "marker": [
+                10,
+                11
+              ],
+              "target": [
+                8,
+                10
+              ],
+              "kind": "relative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      10
+                    ]
+                  ],
+                  "correction": "Subordonnant : qu’"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : les cahiers"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      8,
+                      9
+                    ],
+                    [
+                      9
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : les cahiers"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "« qu’ » reprend « les cahiers », son antécédent : la proposition est une relative."
+                }
+              ],
+              "clauseId": "s1",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              12,
+              13
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-05",
+          "texte": "Le libraire affirme que le colis est arrivé et que les livres sont disponibles.",
+          "tokens": [
+            "Le",
+            "libraire",
+            "affirme",
+            "que",
+            "le",
+            "colis",
+            "est",
+            "arrivé",
+            "et",
+            "que",
+            "les",
+            "livres",
+            "sont",
+            "disponibles",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 3,
+              "end": 8,
+              "label": "Conjonctive complétive"
+            },
+            {
+              "id": "s1",
+              "start": 9,
+              "end": 14,
+              "label": "Conjonctive complétive"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                3,
+                4
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "kind": "completive",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Subordonnant : que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : affirme"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : affirme"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La proposition introduite par « que » complète le verbe « affirme » : c’est une conjonctive complétive."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            },
+            {
+              "id": "s1",
+              "marker": [
+                9,
+                10
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "kind": "completive",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      9
+                    ]
+                  ],
+                  "correction": "Subordonnant : que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : affirme"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : affirme"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La proposition introduite par « que » complète le verbe « affirme » : c’est une conjonctive complétive."
+                }
+              ],
+              "clauseId": "s1",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-06",
+          "texte": "La chercheuse ignore pourquoi la machine s’est arrêtée et quand elle redémarrera.",
+          "tokens": [
+            "La",
+            "chercheuse",
+            "ignore",
+            "pourquoi",
+            "la",
+            "machine",
+            "s’",
+            "est",
+            "arrêtée",
+            "et",
+            "quand",
+            "elle",
+            "redémarrera",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 3,
+              "end": 9,
+              "label": "Interrogative indirecte"
+            },
+            {
+              "id": "s1",
+              "start": 10,
+              "end": 13,
+              "label": "Interrogative indirecte"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                3,
+                4
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "kind": "interrogative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Subordonnant : pourquoi"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : ignore"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : ignore"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "interrogative"
+                  ],
+                  "correction": "La proposition introduite par « pourquoi » exprime une question indirecte et complète « ignore »."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            },
+            {
+              "id": "s1",
+              "marker": [
+                10,
+                11
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "kind": "interrogative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      10
+                    ]
+                  ],
+                  "correction": "Subordonnant : quand"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : ignore"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : ignore"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "interrogative"
+                  ],
+                  "correction": "La proposition introduite par « quand » exprime une question indirecte et complète « ignore »."
+                }
+              ],
+              "clauseId": "s1",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              12,
+              12
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-07",
+          "texte": "Le capitaine pense que le bateau qui longe la côte rejoindra le port.",
+          "tokens": [
+            "Le",
+            "capitaine",
+            "pense",
+            "que",
+            "le",
+            "bateau",
+            "qui",
+            "longe",
+            "la",
+            "côte",
+            "rejoindra",
+            "le",
+            "port",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 3,
+              "end": 13,
+              "label": "Conjonctive complétive"
+            },
+            {
+              "id": "s1",
+              "start": 6,
+              "end": 10,
+              "label": "Relative"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                3,
+                4
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "kind": "completive",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Subordonnant : que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : pense"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : pense"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La proposition introduite par « que » complète le verbe « pense » : c’est une conjonctive complétive."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "enchâssement"
+                ]
+              }
+            },
+            {
+              "id": "s1",
+              "marker": [
+                6,
+                7
+              ],
+              "target": [
+                4,
+                6
+              ],
+              "kind": "relative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      6
+                    ]
+                  ],
+                  "correction": "Subordonnant : qui"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : le bateau"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      4,
+                      5
+                    ],
+                    [
+                      5
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : le bateau"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "« qui » reprend « le bateau », son antécédent : la proposition est une relative."
+                }
+              ],
+              "clauseId": "s1",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent",
+                  "enchâssement"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              10,
+              10
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-08",
+          "texte": "Le musicien qui souhaite que le concert commence tôt vérifie son instrument.",
+          "tokens": [
+            "Le",
+            "musicien",
+            "qui",
+            "souhaite",
+            "que",
+            "le",
+            "concert",
+            "commence",
+            "tôt",
+            "vérifie",
+            "son",
+            "instrument",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 2,
+              "end": 9,
+              "label": "Relative"
+            },
+            {
+              "id": "s1",
+              "start": 4,
+              "end": 9,
+              "label": "Conjonctive complétive"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                2,
+                3
+              ],
+              "target": [
+                0,
+                2
+              ],
+              "kind": "relative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Subordonnant : qui"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : Le musicien"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      1
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : Le musicien"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "« qui » reprend « Le musicien », son antécédent : la proposition est une relative."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent",
+                  "enchâssement"
+                ]
+              }
+            },
+            {
+              "id": "s1",
+              "marker": [
+                4,
+                5
+              ],
+              "target": [
+                3,
+                4
+              ],
+              "kind": "completive",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      4
+                    ]
+                  ],
+                  "correction": "Subordonnant : que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : souhaite"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : souhaite"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La proposition introduite par « que » complète le verbe « souhaite » : c’est une conjonctive complétive."
+                }
+              ],
+              "clauseId": "s1",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "enchâssement"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              3,
+              3
+            ],
+            [
+              7,
+              7
+            ],
+            [
+              9,
+              9
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-09",
+          "texte": "La responsable explique que les portes resteront fermées tant que les travaux dureront.",
+          "tokens": [
+            "La",
+            "responsable",
+            "explique",
+            "que",
+            "les",
+            "portes",
+            "resteront",
+            "fermées",
+            "tant",
+            "que",
+            "les",
+            "travaux",
+            "dureront",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 3,
+              "end": 13,
+              "label": "Conjonctive complétive"
+            },
+            {
+              "id": "s1",
+              "start": 8,
+              "end": 13,
+              "label": "Circonstancielle"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                3,
+                4
+              ],
+              "target": [
+                2,
+                3
+              ],
+              "kind": "completive",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      3
+                    ]
+                  ],
+                  "correction": "Subordonnant : que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : explique"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      2
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : explique"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "completive"
+                  ],
+                  "correction": "La proposition introduite par « que » complète le verbe « explique » : c’est une conjonctive complétive."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "enchâssement"
+                ]
+              }
+            },
+            {
+              "id": "s1",
+              "marker": [
+                8,
+                10
+              ],
+              "target": [
+                4,
+                8
+              ],
+              "kind": "circonstancielle",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      8,
+                      9
+                    ]
+                  ],
+                  "correction": "Subordonnant : tant que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "proposition"
+                  ],
+                  "correction": "Rattachement : les portes resteront fermées"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "circonstancielle"
+                  ],
+                  "correction": "La proposition introduite par « tant que » apporte une précision de durée à « les portes resteront fermées » : c’est une circonstancielle."
+                }
+              ],
+              "clauseId": "s1",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "enchâssement"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": null,
+          "annotations_verbes": [
+            [
+              2,
+              2
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              11,
+              11
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-10",
+          "texte": "On vient de débiter, madame, une nouvelle\nQue je ne savois pas, et qui sans doute est belle.",
+          "tokens": [
+            "On",
+            "vient",
+            "de",
+            "débiter",
+            ",",
+            "madame",
+            ",",
+            "une",
+            "nouvelle",
+            "Que",
+            "je",
+            "ne",
+            "savois",
+            "pas",
+            ",",
+            "et",
+            "qui",
+            "sans",
+            "doute",
+            "est",
+            "belle",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 9,
+              "end": 14,
+              "label": "Relative"
+            },
+            {
+              "id": "s1",
+              "start": 16,
+              "end": 21,
+              "label": "Relative"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                9,
+                10
+              ],
+              "target": [
+                7,
+                9
+              ],
+              "kind": "relative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      9
+                    ]
+                  ],
+                  "correction": "Subordonnant : Que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : une nouvelle"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      7,
+                      8
+                    ],
+                    [
+                      8
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : une nouvelle"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "« Que » reprend « une nouvelle », son antécédent : la proposition est une relative."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            },
+            {
+              "id": "s1",
+              "marker": [
+                16,
+                17
+              ],
+              "target": [
+                7,
+                9
+              ],
+              "kind": "relative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      16
+                    ]
+                  ],
+                  "correction": "Subordonnant : qui"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : une nouvelle"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      7,
+                      8
+                    ],
+                    [
+                      8
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : une nouvelle"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "« qui » reprend « une nouvelle », son antécédent : la proposition est une relative."
+                }
+              ],
+              "clauseId": "s1",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Molière",
+            "oeuvre": "Tartuffe, II, IV, Chasles 1888",
+            "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l%E2%80%99Imposteur/%C3%89dition_Chasles%2C_1888",
+            "verification": "a_confirmer"
+          },
+          "annotations_verbes": [
+            [
+              1,
+              1
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              19,
+              19
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-11",
+          "texte": "Si l’on vient pour me voir, je vais aux prisonniers\nDes aumônes que j’ai, partager les deniers.",
+          "tokens": [
+            "Si",
+            "l’",
+            "on",
+            "vient",
+            "pour",
+            "me",
+            "voir",
+            ",",
+            "je",
+            "vais",
+            "aux",
+            "prisonniers",
+            "Des",
+            "aumônes",
+            "que",
+            "j’",
+            "ai",
+            ",",
+            "partager",
+            "les",
+            "deniers",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 0,
+              "end": 7,
+              "label": "Circonstancielle"
+            },
+            {
+              "id": "s1",
+              "start": 14,
+              "end": 17,
+              "label": "Relative"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                0,
+                1
+              ],
+              "target": [
+                8,
+                21
+              ],
+              "kind": "circonstancielle",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      0
+                    ]
+                  ],
+                  "correction": "Subordonnant : Si"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "proposition"
+                  ],
+                  "correction": "Rattachement : je vais aux prisonniers Des aumônes que j’ai, partager les deniers"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "circonstancielle"
+                  ],
+                  "correction": "La proposition introduite par « Si » apporte une précision de condition à « je vais aux prisonniers Des aumônes que j’ai, partager les deniers » : c’est une circonstancielle."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": []
+              }
+            },
+            {
+              "id": "s1",
+              "marker": [
+                14,
+                15
+              ],
+              "target": [
+                12,
+                14
+              ],
+              "kind": "relative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      14
+                    ]
+                  ],
+                  "correction": "Subordonnant : que"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : Des aumônes"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      13
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : Des aumônes"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "« que » reprend « Des aumônes », son antécédent : la proposition est une relative."
+                }
+              ],
+              "clauseId": "s1",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Molière",
+            "oeuvre": "Tartuffe, III, 2, Louandre 1910",
+            "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l%E2%80%99Imposteur/%C3%89dition_Louandre%2C_1910/Acte_III",
+            "verification": "a_confirmer"
+          },
+          "annotations_verbes": [
+            [
+              3,
+              3
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              16,
+              16
+            ]
+          ]
+        },
+        {
+          "id": "gram-04-violette-12",
+          "texte": "Vraiment, je ne sais pas si c’est un bruit qui part\nDe quelque conjecture ou d’un coup de hasard ;\nMais de ce mariage on m’a dit la nouvelle,\nEt j’ai traité cela de pure bagatelle.",
+          "tokens": [
+            "Vraiment",
+            ",",
+            "je",
+            "ne",
+            "sais",
+            "pas",
+            "si",
+            "c’",
+            "est",
+            "un",
+            "bruit",
+            "qui",
+            "part",
+            "De",
+            "quelque",
+            "conjecture",
+            "ou",
+            "d’",
+            "un",
+            "coup",
+            "de",
+            "hasard",
+            ";",
+            "Mais",
+            "de",
+            "ce",
+            "mariage",
+            "on",
+            "m’",
+            "a",
+            "dit",
+            "la",
+            "nouvelle",
+            ",",
+            "Et",
+            "j’",
+            "ai",
+            "traité",
+            "cela",
+            "de",
+            "pure",
+            "bagatelle",
+            "."
+          ],
+          "clauses": [
+            {
+              "id": "s0",
+              "start": 6,
+              "end": 22,
+              "label": "Interrogative indirecte"
+            },
+            {
+              "id": "s1",
+              "start": 11,
+              "end": 22,
+              "label": "Relative"
+            }
+          ],
+          "analyses": [
+            {
+              "id": "s0",
+              "marker": [
+                6,
+                7
+              ],
+              "target": [
+                4,
+                5
+              ],
+              "kind": "interrogative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      6
+                    ]
+                  ],
+                  "correction": "Subordonnant : si"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "verbe"
+                  ],
+                  "correction": "Rattachement : sais"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      4
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : sais"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "interrogative"
+                  ],
+                  "correction": "La proposition introduite par « si » exprime une question indirecte et complète « sais »."
+                }
+              ],
+              "clauseId": "s0",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "enchâssement"
+                ]
+              }
+            },
+            {
+              "id": "s1",
+              "marker": [
+                11,
+                12
+              ],
+              "target": [
+                9,
+                11
+              ],
+              "kind": "relative",
+              "rubric": [
+                {
+                  "id": "subordonnant",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      11
+                    ]
+                  ],
+                  "correction": "Subordonnant : qui"
+                },
+                {
+                  "id": "categorie",
+                  "weight": 1,
+                  "accepted": [
+                    "nom"
+                  ],
+                  "correction": "Rattachement : un bruit"
+                },
+                {
+                  "id": "cible",
+                  "weight": 1,
+                  "accepted": [
+                    [
+                      9,
+                      10
+                    ],
+                    [
+                      10
+                    ]
+                  ],
+                  "correction": "Élément de rattachement : un bruit"
+                },
+                {
+                  "id": "nature",
+                  "weight": 1,
+                  "accepted": [
+                    "relative"
+                  ],
+                  "correction": "« qui » reprend « un bruit », son antécédent : la proposition est une relative."
+                }
+              ],
+              "clauseId": "s1",
+              "aides": {
+                "indices": {
+                  "subordonnant": "Observe le début de la proposition étudiée.",
+                  "categorie": "Cherche sur quel élément porte la proposition étudiée.",
+                  "cible": "Relis les mots auxquels se rattache la proposition.",
+                  "nature": "Appuie-toi sur le mot introducteur et le rattachement repéré."
+                },
+                "lexique": [
+                  "antécédent",
+                  "enchâssement"
+                ]
+              }
+            }
+          ],
+          "corpus_id": null,
+          "source": {
+            "auteur": "Molière",
+            "oeuvre": "Tartuffe, II, 2, Louandre 1910",
+            "url": "https://fr.wikisource.org/wiki/Page:Moli%C3%A8re_-_%C3%89dition_Louandre%2C_1910%2C_tome_2.djvu/402",
+            "verification": "a_confirmer"
+          },
+          "annotations_verbes": [
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              28,
+              29
+            ],
+            [
+              35,
+              36
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "limites": [
+    "Annotations verbales manuelles à relire, notamment inversion et formes pronominales",
+    "Corrections et sources à valider",
+    "Barèmes vert/violet provisoires",
+    "Corpus non réservé",
+    "Aides lexicales locales, non reliées au glossaire",
+    "Verte 7 remplacée ; contrôle exact et inclusion sur index 4d86782e367ae162e331c303be3542f0263e1529 ; référence d’acte à confirmer."
+  ]
+}
