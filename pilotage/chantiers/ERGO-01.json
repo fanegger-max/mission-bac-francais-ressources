@@ -4,8 +4,8 @@
   "date": "2026-12-09",
   "statut": "cadrage_auditer",
   "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
-  "dernier_lot": "NAV-06H — Prévalidation statique des transitions",
-  "prochain_lot": "NAV-07A — Audit sauvegarde et reprise",
+  "dernier_lot": "NAV-07A — Audit sauvegarde et reprise",
+  "prochain_lot": "NAV-07B — Données à conserver et compatibilité",
   "references": [
     {
       "depot": "fanegger-max/mission-bac-francais-ressources",
@@ -843,6 +843,26 @@
         "sauvegarde des réponses et états reportés",
         "tests responsive et accessibilité"
       ]
+    }
+  },
+  "nav_07": {
+    "audit": {
+      "app": "4875c865bc4e4464252e3d15ebaa10de91b95de0",
+      "workspace": "afe1efaad861ed30a4992d4637f3d394b91fa2ad",
+      "storage": {
+        "mission-bac-francais-revisions-v1": "sélection, complétion, évaluations, historique, trophées, parcours et lexique",
+        "mission-bac-francais-navigation-v1": "module, étapes, entraînement par partie, sessions différenciées et brouillons associés",
+        "mbf-lexique-12d-v1": "progression lexique",
+        "mbf-rimbaud-v1": "progression spécifique lue par tableau de bord"
+      },
+      "gaps": [
+        "reformulations perdues au rechargement et index question réinitialisé",
+        "navigation absente du snapshot exporté",
+        "erreurs remember silencieuses",
+        "reset principal ne supprime pas clé navigation",
+        "annotations et outils spécialisés non audités exhaustivement"
+      ],
+      "limits": "audit statique des deux scripts principaux, aucun test navigateur ni modification moteur; pas de synchronisation multi-appareils démontrée"
     }
   }
 }
