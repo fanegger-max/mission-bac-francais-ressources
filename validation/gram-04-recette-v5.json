@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "statut": "validation_technique_partielle",
+  "fichier": "GRAM-04-trois-series-V5.html",
+  "sha256": "82eb64f338bb6f2bb1348ed14cc1da42e21f048067314f861873eda022dad65c",
+  "test": "Chromium Playwright, clics DOM, viewport 390x844",
+  "series": [
+    {
+      "id": "bleue",
+      "questions": 12,
+      "score": 45,
+      "max": 45
+    },
+    {
+      "id": "verte",
+      "questions": 12,
+      "score": 45,
+      "max": 45
+    },
+    {
+      "id": "violette",
+      "questions": 12,
+      "score": 80,
+      "max": 80
+    }
+  ],
+  "erreurs_js": 0,
+  "corrections_debordantes": 0,
+  "limites": [
+    "Réponses attendues uniquement",
+    "Sources et barèmes non validés",
+    "Accessibilité exhaustive non testée",
+    "HTML V5 local, non publié"
+  ]
+}
