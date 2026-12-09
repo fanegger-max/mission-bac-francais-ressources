@@ -1,0 +1,19 @@
+{
+  "statut": "partiel",
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "corpus_count": 257,
+  "normalization_matches": 257,
+  "limites": [
+    "Usages historiques sans question_id : rapprochement manuel nécessaire",
+    "Pas de chargement automatique ni verrou de publication",
+    "Normalisation à comparer avec l'indexeur officiel",
+    "Pas de détection des citations proches"
+  ]
+}
