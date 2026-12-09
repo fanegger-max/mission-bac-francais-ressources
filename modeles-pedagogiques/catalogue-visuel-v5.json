@@ -1,0 +1,24 @@
+{
+  "version": 5,
+  "statut": "prototype_recette_partielle",
+  "fichier": "Catalogue-MBF-V5.html",
+  "ajouts": [
+    "rendu syntaxique local commun piloté par données",
+    "mention explicite aperçu simplifié"
+  ],
+  "tests": {
+    "chromium": "set_content",
+    "viewport": "390x844",
+    "correctes": 6,
+    "vides_rejetees": 6,
+    "sans_debordement": 6,
+    "erreurs_js": 0
+  },
+  "limites": [
+    "Accès file bloqué",
+    "Rendu local distinct de syntax-view.mjs",
+    "Réponses partielles et incorrectes non testées dans cette recette",
+    "Parité V55 non établie",
+    "HTML non archivé dans dépôt"
+  ]
+}
