@@ -1,0 +1,78 @@
+{
+  "tests": [
+    [
+      "ponctuation interdite",
+      true
+    ],
+    [
+      "ponctuation autorisée",
+      true
+    ],
+    [
+      "verbe discontinu",
+      true
+    ],
+    [
+      "désélection",
+      true
+    ],
+    [
+      "segment inversé",
+      true
+    ],
+    [
+      "imbriqué",
+      true
+    ],
+    [
+      "doublon ignoré",
+      true
+    ],
+    [
+      "doublon bascule",
+      true
+    ],
+    [
+      "croisement interdit",
+      true
+    ],
+    [
+      "croisement permis",
+      true
+    ],
+    [
+      "vide autorisé",
+      true
+    ],
+    [
+      "vide interdit",
+      true
+    ],
+    [
+      "borne en attente",
+      true
+    ],
+    [
+      "annulation borne",
+      true
+    ],
+    [
+      "suppression",
+      true
+    ],
+    [
+      "effacement",
+      true
+    ],
+    [
+      "marqueur composé",
+      true
+    ]
+  ],
+  "statut": "experimental",
+  "limites": [
+    "Tests logiques sur données construites",
+    "Tokenisation fournie par modèle, pas de segmentation automatique",
+    "Pas de test DOM ni raccordement V55"
+  ]
+}
