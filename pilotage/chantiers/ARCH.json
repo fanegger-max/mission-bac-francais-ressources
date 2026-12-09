@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.8D — 12 candidats verts, quatre sources contrôlées",
-  "prochain_lot": "ARCH-04R.8E — série violette, contrôles sources et schémas",
+  "dernier_lot": "ARCH-04R.8E — série violette candidate",
+  "prochain_lot": "ARCH-04R.8F — contextualisation indices, correction et prototype commun",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -292,6 +292,9 @@
     },
     {
       "path": "variantes/moteur/gram-004-verte-candidats-v2.json"
+    },
+    {
+      "path": "variantes/moteur/gram-004-violette-v1.json"
     }
   ],
   "decisions": [
