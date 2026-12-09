@@ -1,0 +1,826 @@
+{
+  "version": 1,
+  "statut": "initialisation_partielle",
+  "date": "2026-12-09",
+  "regles": {
+    "identite": "un texte, plusieurs usages",
+    "normalisation": "NFKC, minuscules, ponctuation et espaces normalisés; accents conservés",
+    "meme_competence": "signaler les répétitions entre activités distinctes",
+    "competence_distincte": "autoriser",
+    "mutualisation": "autoriser la même activité sur plusieurs supports",
+    "memorisation": "exception volontaire documentée",
+    "visibilite": "interne",
+    "identifiants": "stables après attribution, indépendants des usages futurs"
+  },
+  "couverture": {
+    "wordpress": "non_importe",
+    "moteur": "non_importe",
+    "espace_enseignant": "36 propositions non intégrées"
+  },
+  "entrees": [
+    {
+      "id": "corpus-sub-04-bleue-01",
+      "texte": "Le jardinier observe les fleurs qui viennent d’éclore.",
+      "cle_normalisee": "le jardinier observe les fleurs qui viennent d éclore",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 1,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-02",
+      "texte": "L’enfant espère que la pluie cessera bientôt.",
+      "cle_normalisee": "l enfant espère que la pluie cessera bientôt",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 2,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-03",
+      "texte": "Nous rentrerons lorsque le soleil se couchera.",
+      "cle_normalisee": "nous rentrerons lorsque le soleil se couchera",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 3,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-04",
+      "texte": "Elle se demande si la bibliothèque est ouverte.",
+      "cle_normalisee": "elle se demande si la bibliothèque est ouverte",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 4,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-05",
+      "texte": "Le manteau que tu portes semble chaud.",
+      "cle_normalisee": "le manteau que tu portes semble chaud",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 5,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-06",
+      "texte": "Le médecin affirme que la blessure est sans gravité.",
+      "cle_normalisee": "le médecin affirme que la blessure est sans gravité",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 6,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-07",
+      "texte": "Il ferme la fenêtre parce que le vent souffle.",
+      "cle_normalisee": "il ferme la fenêtre parce que le vent souffle",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 7,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-08",
+      "texte": "J’ignore pourquoi ce magasin est fermé.",
+      "cle_normalisee": "j ignore pourquoi ce magasin est fermé",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 8,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-09",
+      "texte": "Voici la maison où mon père a grandi.",
+      "cle_normalisee": "voici la maison où mon père a grandi",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 9,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-10",
+      "texte": "Nous souhaitons que chacun participe.",
+      "cle_normalisee": "nous souhaitons que chacun participe",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 10,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-11",
+      "texte": "Si tu termines ton travail, nous sortirons.",
+      "cle_normalisee": "si tu termines ton travail nous sortirons",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 11,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-bleue-12",
+      "texte": "Le professeur demande où se trouve le document.",
+      "cle_normalisee": "le professeur demande où se trouve le document",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "bleue",
+          "question": 12,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-01",
+      "texte": "Le cœur a ses raisons que la raison ne connaît point.",
+      "cle_normalisee": "le cœur a ses raisons que la raison ne connaît point",
+      "origine": "citation",
+      "source": {
+        "auteur": "Pascal",
+        "oeuvre": "Pensées",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 1,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-02",
+      "texte": "Je sais que tu m’attends",
+      "cle_normalisee": "je sais que tu m attends",
+      "origine": "citation",
+      "source": {
+        "auteur": "Hugo",
+        "oeuvre": "Demain, dès l’aube",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 2,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-03",
+      "texte": "Je vous demande comment vous la nommez",
+      "cle_normalisee": "je vous demande comment vous la nommez",
+      "origine": "citation",
+      "source": {
+        "auteur": "Copeau",
+        "oeuvre": "Impromptu du Vieux-Colombier",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 3,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-04",
+      "texte": "Si Peau-d’âne m’était conté, J’y prendrais un plaisir extrême.",
+      "cle_normalisee": "si peau d âne m était conté j y prendrais un plaisir extrême",
+      "origine": "citation",
+      "source": {
+        "auteur": "La Fontaine",
+        "oeuvre": "Le Pouvoir des fables",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 4,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-05",
+      "texte": "Je veux qu’on soit sincère.",
+      "cle_normalisee": "je veux qu on soit sincère",
+      "origine": "citation",
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": "Le Misanthrope",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 5,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-06",
+      "texte": "Je ne vois pas, pour moi, que le cas soit pendable.",
+      "cle_normalisee": "je ne vois pas pour moi que le cas soit pendable",
+      "origine": "citation",
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": null,
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 6,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-07",
+      "texte": "L’honnête servitude où mon devoir me lie, M’a fait passer les monts de France en Italie.",
+      "cle_normalisee": "l honnête servitude où mon devoir me lie m a fait passer les monts de france en italie",
+      "origine": "citation",
+      "source": {
+        "auteur": "Du Bellay",
+        "oeuvre": "Les Regrets",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 7,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-08",
+      "texte": "Je ne sais pourquoi votre âme ainsi s’emporte, Madame, à me pousser de cette étrange sorte.",
+      "cle_normalisee": "je ne sais pourquoi votre âme ainsi s emporte madame à me pousser de cette étrange sorte",
+      "origine": "citation",
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": null,
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 8,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-09",
+      "texte": "La cigale ayant chanté Tout l’été, Se trouva fort dépourvue Quand la bise fut venue.",
+      "cle_normalisee": "la cigale ayant chanté tout l été se trouva fort dépourvue quand la bise fut venue",
+      "origine": "citation",
+      "source": {
+        "auteur": "La Fontaine",
+        "oeuvre": "La Cigale et la Fourmi",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 9,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-10",
+      "texte": "Les palmes dont je vois ta tête si couverte Semblent porter écrit le destin de ma perte.",
+      "cle_normalisee": "les palmes dont je vois ta tête si couverte semblent porter écrit le destin de ma perte",
+      "origine": "citation",
+      "source": {
+        "auteur": "Corneille",
+        "oeuvre": null,
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 10,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-11",
+      "texte": "Je ne sais si j’aurai la force de lui faire cette confidence.",
+      "cle_normalisee": "je ne sais si j aurai la force de lui faire cette confidence",
+      "origine": "citation",
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": "L’Avare",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 11,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-verte-12",
+      "texte": "Mais puisque c’en est fait, le coup est sans remède.",
+      "cle_normalisee": "mais puisque c en est fait le coup est sans remède",
+      "origine": "citation",
+      "source": {
+        "auteur": "Corneille",
+        "oeuvre": "Le Cid",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "verte",
+          "question": 12,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-01",
+      "texte": "Les voyageurs contemplaient le paysage qui s’étendait au-delà des collines.",
+      "cle_normalisee": "les voyageurs contemplaient le paysage qui s étendait au delà des collines",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 1,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-02",
+      "texte": "Le témoin prétendait que personne ne connaissait la vérité.",
+      "cle_normalisee": "le témoin prétendait que personne ne connaissait la vérité",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 2,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-03",
+      "texte": "Bien que la nuit soit tombée, les randonneurs poursuivent leur chemin.",
+      "cle_normalisee": "bien que la nuit soit tombée les randonneurs poursuivent leur chemin",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 3,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-04",
+      "texte": "Lorsque le chantier reprend, les archéologues examinent les fragments qu’ils ont découverts.",
+      "cle_normalisee": "lorsque le chantier reprend les archéologues examinent les fragments qu ils ont découverts",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 4,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-05",
+      "texte": "Puisque les réservations sont closes, le régisseur annonce que le spectacle affiche complet.",
+      "cle_normalisee": "puisque les réservations sont closes le régisseur annonce que le spectacle affiche complet",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 5,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-06",
+      "texte": "La restauratrice ignore où le tableau a été conservé et comment il a été endommagé.",
+      "cle_normalisee": "la restauratrice ignore où le tableau a été conservé et comment il a été endommagé",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 6,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-07",
+      "texte": "Le conservateur affirme que le manuscrit dont nous admirons les enluminures date du Moyen Âge.",
+      "cle_normalisee": "le conservateur affirme que le manuscrit dont nous admirons les enluminures date du moyen âge",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 7,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-08",
+      "texte": "La comédienne qui espérait que le public applaudirait s’avança sur la scène.",
+      "cle_normalisee": "la comédienne qui espérait que le public applaudirait s avança sur la scène",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 8,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-09",
+      "texte": "Le journaliste se demande pourquoi le maire a démissionné alors que son mandat venait de commencer.",
+      "cle_normalisee": "le journaliste se demande pourquoi le maire a démissionné alors que son mandat venait de commencer",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 9,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-10",
+      "texte": "Combien vivent encore dont on ne parle point et dont on ne parlera jamais !",
+      "cle_normalisee": "combien vivent encore dont on ne parle point et dont on ne parlera jamais",
+      "origine": "citation",
+      "source": {
+        "auteur": "La Bruyère",
+        "oeuvre": "Les Caractères",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 10,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-11",
+      "texte": "Je forme une entreprise qui n’eut jamais d’exemple, et dont l’exécution n’aura point d’imitateur.",
+      "cle_normalisee": "je forme une entreprise qui n eut jamais d exemple et dont l exécution n aura point d imitateur",
+      "origine": "citation",
+      "source": {
+        "auteur": "Rousseau",
+        "oeuvre": "Les Confessions",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 11,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-sub-04-violette-12",
+      "texte": "Mignonne, allons voir si la rose\nQui ce matin avait déclose\nSa robe de pourpre au Soleil,\nA point perdu cette vesprée\nLes plis de sa robe pourprée,\nEt son teint au vôtre pareil.",
+      "cle_normalisee": "mignonne allons voir si la rose qui ce matin avait déclose sa robe de pourpre au soleil a point perdu cette vesprée les plis de sa robe pourprée et son teint au vôtre pareil",
+      "origine": "citation",
+      "source": {
+        "auteur": "Ronsard",
+        "oeuvre": "Les Odes",
+        "verification": "a_verifier",
+        "url": null
+      },
+      "usages": [
+        {
+          "activite_id": "phrase-complexe-04",
+          "competence_id": "grammaire.subordonnees.identifier_nature",
+          "serie": "violette",
+          "question": 12,
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "propose"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    }
+  ],
+  "exclusions": [
+    {
+      "texte": "Un loup survint à jeun, qui cherchait aventure, Et que la faim en ces lieux attirait.",
+      "cle_normalisee": "un loup survint à jeun qui cherchait aventure et que la faim en ces lieux attirait",
+      "motif": "réutilisation signalée par enseignante",
+      "competence_id": "grammaire.subordonnees.identifier_nature",
+      "usage_historique": "non_localise"
+    }
+  ]
+}
