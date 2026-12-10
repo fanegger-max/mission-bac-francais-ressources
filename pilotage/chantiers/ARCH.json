@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.8J — douze citations vérifiées, recette logique V4",
-  "prochain_lot": "ARCH-04R.9 — MOD-GRAM-005, liaison des propositions; recette navigateur GRAM-004 en attente",
+  "dernier_lot": "ARCH-04R.9A — corpus bleu MOD-GRAM-005",
+  "prochain_lot": "ARCH-04R.9B — corpus vert et violet, équivalence et schémas",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -334,6 +334,9 @@
     },
     {
       "path": "validation/gram-004-recette-v4.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-bleue-v1.json"
     }
   ],
   "decisions": [
