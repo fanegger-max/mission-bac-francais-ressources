@@ -1,0 +1,535 @@
+{
+  "modele": "MOD-GRAM-005",
+  "statut": "preselection_non_validee",
+  "questions": [
+    {
+      "id": "gram005-m-v-1",
+      "phrase": "Le vent se lève et les pêcheurs rentrent parce que la mer devient dangereuse.",
+      "liaisons": [
+        {
+          "start": 16,
+          "end": 18,
+          "texte": "et",
+          "mode": "C"
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "texte": "parce que",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[Le vent se lève] {et|C} [les pêcheurs rentrent [{parce que|S} la mer devient dangereuse]].",
+      "exp": "« et » relie deux propositions indépendantes sur le plan de la coordination. « parce que » introduit la cause du retour.",
+      "opts": [
+        [
+          "« et » relie deux propositions indépendantes sur le plan de la coordination.",
+          1
+        ],
+        [
+          "« parce que » introduit la cause du retour.",
+          1
+        ],
+        [
+          "« parce que » juxtapose deux propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-2",
+      "phrase": "La porte claque ; le chien aboie mais personne ne bouge.",
+      "liaisons": [
+        {
+          "start": 16,
+          "end": 17,
+          "texte": ";",
+          "mode": "J"
+        },
+        {
+          "start": 33,
+          "end": 37,
+          "texte": "mais",
+          "mode": "C"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[La porte claque] {;|J} [le chien aboie] {mais|C} [personne ne bouge].",
+      "exp": "Le point-virgule sépare deux propositions sans conjonction. « mais » coordonne deux propositions.",
+      "opts": [
+        [
+          "« mais » coordonne deux propositions.",
+          1
+        ],
+        [
+          "Le point-virgule introduit une subordonnée.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Le point-virgule sépare deux propositions sans conjonction.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-3",
+      "phrase": "Le guide explique que le tableau que nous observons date du siècle dernier.",
+      "liaisons": [
+        {
+          "start": 18,
+          "end": 21,
+          "texte": "que",
+          "mode": "S"
+        },
+        {
+          "start": 33,
+          "end": 36,
+          "texte": "que",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[Le guide explique [{que|S} le tableau [{que|S} nous observons] date du siècle dernier]].",
+      "exp": "Le premier « que » introduit une complétive. Le second « que » introduit une relative.",
+      "opts": [
+        [
+          "Les deux « que » sont des conjonctions de coordination.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Le premier « que » introduit une complétive.",
+          1
+        ],
+        [
+          "Le second « que » introduit une relative.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-4",
+      "phrase": "La pluie cesse, les enfants sortent et les adultes rangent les parapluies.",
+      "liaisons": [
+        {
+          "start": 14,
+          "end": 15,
+          "texte": ",",
+          "mode": "J"
+        },
+        {
+          "start": 36,
+          "end": 38,
+          "texte": "et",
+          "mode": "C"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[La pluie cesse]{,|J} [les enfants sortent] {et|C} [les adultes rangent les parapluies].",
+      "exp": "La virgule juxtapose deux propositions. « et » coordonne deux propositions.",
+      "opts": [
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "La virgule juxtapose deux propositions.",
+          1
+        ],
+        [
+          "« et » coordonne deux propositions.",
+          1
+        ],
+        [
+          "« et » relie seulement deux noms.",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-5",
+      "phrase": "Nous resterons ici parce que le chemin est glissant et que la nuit approche.",
+      "liaisons": [
+        {
+          "start": 19,
+          "end": 28,
+          "texte": "parce que",
+          "mode": "S"
+        },
+        {
+          "start": 52,
+          "end": 54,
+          "texte": "et",
+          "mode": "C"
+        },
+        {
+          "start": 55,
+          "end": 58,
+          "texte": "que",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[Nous resterons ici [{parce que|S} le chemin est glissant] {et|C} [{que|S} la nuit approche]].",
+      "exp": "« parce que » et le second subordonnant « que » introduisent deux circonstancielles. « et » coordonne les deux subordonnées.",
+      "opts": [
+        [
+          "« parce que » et le second subordonnant « que » introduisent deux circonstancielles.",
+          1
+        ],
+        [
+          "« et » coordonne les deux subordonnées.",
+          1
+        ],
+        [
+          "« et » relie deux groupes nominaux.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-6",
+      "phrase": "Le jardinier taille les rosiers et les arbustes ; son voisin ramasse les feuilles.",
+      "liaisons": [
+        {
+          "start": 48,
+          "end": 49,
+          "texte": ";",
+          "mode": "J"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[Le jardinier taille les rosiers et les arbustes] {;|J} [son voisin ramasse les feuilles].",
+      "exp": "Le point-virgule juxtapose deux propositions. « et » coordonne les groupes nominaux les rosiers et les arbustes.",
+      "opts": [
+        [
+          "« et » coordonne les groupes nominaux les rosiers et les arbustes.",
+          1
+        ],
+        [
+          "« et » coordonne ici deux propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Le point-virgule juxtapose deux propositions.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-7",
+      "phrase": "Je sais que tu hésites mais je crois que tu réussiras.",
+      "liaisons": [
+        {
+          "start": 8,
+          "end": 11,
+          "texte": "que",
+          "mode": "S"
+        },
+        {
+          "start": 23,
+          "end": 27,
+          "texte": "mais",
+          "mode": "C"
+        },
+        {
+          "start": 37,
+          "end": 40,
+          "texte": "que",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[Je sais [{que|S} tu hésites]] {mais|C} [je crois [{que|S} tu réussiras]].",
+      "exp": "Les deux « que » introduisent des complétives. « mais » coordonne les deux ensembles propositionnels.",
+      "opts": [
+        [
+          "« mais » introduit une relative.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Les deux « que » introduisent des complétives.",
+          1
+        ],
+        [
+          "« mais » coordonne les deux ensembles propositionnels.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-8",
+      "phrase": "Le moteur s’arrête : le conducteur descend et examine la roue.",
+      "liaisons": [
+        {
+          "start": 19,
+          "end": 20,
+          "texte": ":",
+          "mode": "J"
+        },
+        {
+          "start": 43,
+          "end": 45,
+          "texte": "et",
+          "mode": "C"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[Le moteur s’arrête] {:|J} [le conducteur descend] {et|C} [examine la roue].",
+      "exp": "Les deux-points juxtaposent deux propositions. « et » coordonne deux propositions dont le sujet est exprimé une seule fois.",
+      "opts": [
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Les deux-points juxtaposent deux propositions.",
+          1
+        ],
+        [
+          "« et » coordonne deux propositions dont le sujet est exprimé une seule fois.",
+          1
+        ],
+        [
+          "« et » relie deux noms.",
+          4
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-9",
+      "phrase": "Les élèves lisent le passage qui les intrigue et ils discutent de son sens.",
+      "liaisons": [
+        {
+          "start": 29,
+          "end": 32,
+          "texte": "qui",
+          "mode": "S"
+        },
+        {
+          "start": 46,
+          "end": 48,
+          "texte": "et",
+          "mode": "C"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[Les élèves lisent le passage [{qui|S} les intrigue]] {et|C} [ils discutent de son sens].",
+      "exp": "« qui » introduit une relative. « et » coordonne deux propositions.",
+      "opts": [
+        [
+          "« qui » introduit une relative.",
+          1
+        ],
+        [
+          "« et » coordonne deux propositions.",
+          1
+        ],
+        [
+          "« qui » est une conjonction de coordination.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-10",
+      "phrase": "Le ciel s’éclaircit ; nous partirons lorsque la route sera dégagée.",
+      "liaisons": [
+        {
+          "start": 20,
+          "end": 21,
+          "texte": ";",
+          "mode": "J"
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "texte": "lorsque",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[Le ciel s’éclaircit] {;|J} [nous partirons [{lorsque|S} la route sera dégagée]].",
+      "exp": "Le point-virgule juxtapose deux propositions. « lorsque » introduit une circonstancielle de temps.",
+      "opts": [
+        [
+          "« lorsque » introduit une circonstancielle de temps.",
+          1
+        ],
+        [
+          "« lorsque » coordonne deux propositions.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "Le point-virgule juxtapose deux propositions.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-11",
+      "phrase": "Le musée ferme car il est tard, les visiteurs regagnent la sortie.",
+      "liaisons": [
+        {
+          "start": 15,
+          "end": 18,
+          "texte": "car",
+          "mode": "C"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[Le musée ferme] {car|C} [il est tard]{,|J} [les visiteurs regagnent la sortie].",
+      "exp": "« car » coordonne deux propositions. La virgule juxtapose les propositions.",
+      "opts": [
+        [
+          "« car » introduit une subordonnée.",
+          4
+        ],
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "« car » coordonne deux propositions.",
+          1
+        ],
+        [
+          "La virgule juxtapose les propositions.",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "gram005-m-v-12",
+      "phrase": "Elle affirme que le livre est passionnant et son frère répond qu’il préfère le film.",
+      "liaisons": [
+        {
+          "start": 13,
+          "end": 16,
+          "texte": "que",
+          "mode": "S"
+        },
+        {
+          "start": 42,
+          "end": 44,
+          "texte": "et",
+          "mode": "C"
+        },
+        {
+          "start": 62,
+          "end": 65,
+          "texte": "qu’",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": [],
+      "diagram": "[Elle affirme [{que|S} le livre est passionnant]] {et|C} [son frère répond [{qu’|S}il préfère le film]].",
+      "exp": "« que » et « qu’ » introduisent deux complétives. « et » coordonne deux ensembles propositionnels.",
+      "opts": [
+        [
+          "La phrase commence par une majuscule.",
+          3
+        ],
+        [
+          "« que » et « qu’ » introduisent deux complétives.",
+          1
+        ],
+        [
+          "« et » coordonne deux ensembles propositionnels.",
+          1
+        ],
+        [
+          "« qu’ » est une marque de juxtaposition.",
+          4
+        ]
+      ]
+    }
+  ],
+  "limites": "Sources non vérifiées, offsets et modes à relire, justifications et schémas à produire; comparer également aux corpus candidats GRAM-004 et enseignant."
+}
