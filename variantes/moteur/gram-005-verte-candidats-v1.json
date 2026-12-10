@@ -1,0 +1,203 @@
+{
+  "modele": "MOD-GRAM-005",
+  "statut": "preselection_non_validee",
+  "questions": [
+    {
+      "id": "gram005-m-v-1",
+      "phrase": "Je le vis, je rougis, je pâlis à sa vue.",
+      "liaisons": [
+        {
+          "start": 9,
+          "end": 10,
+          "texte": ",",
+          "mode": "J"
+        },
+        {
+          "start": 20,
+          "end": 21,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "ref": "Racine, Phèdre, I, 3",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-2",
+      "phrase": "L’arbre tient bon ; le roseau plie.",
+      "liaisons": [
+        {
+          "start": 18,
+          "end": 19,
+          "texte": ";",
+          "mode": "J"
+        }
+      ],
+      "ref": "La Fontaine, Le Chêne et le Roseau",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-3",
+      "phrase": "Tout vous est aquilon, tout me semble zéphyr.",
+      "liaisons": [
+        {
+          "start": 21,
+          "end": 22,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "ref": "La Fontaine, Le Chêne et le Roseau",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-4",
+      "phrase": "J’irai par la forêt, j’irai par la montagne.",
+      "liaisons": [
+        {
+          "start": 19,
+          "end": 20,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "ref": "Hugo, Demain, dès l’aube",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-5",
+      "phrase": "Je pense, donc je suis.",
+      "liaisons": [
+        {
+          "start": 10,
+          "end": 14,
+          "texte": "donc",
+          "mode": "C"
+        }
+      ],
+      "ref": "Descartes, Discours de la méthode, IV",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-6",
+      "phrase": "La raison du plus fort est toujours la meilleure : nous l’allons montrer tout à l’heure.",
+      "liaisons": [
+        {
+          "start": 49,
+          "end": 50,
+          "texte": ":",
+          "mode": "J"
+        }
+      ],
+      "ref": "La Fontaine, Le Loup et l’Agneau",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-7",
+      "phrase": "Je ne regarderai ni l’or du soir qui tombe, ni les voiles au loin descendant vers Harfleur.",
+      "liaisons": [
+        {
+          "start": 33,
+          "end": 36,
+          "texte": "qui",
+          "mode": "S"
+        }
+      ],
+      "ref": "Hugo, Demain, dès l’aube",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-8",
+      "phrase": "La cloche dans le ciel qu’on voit doucement tinte.",
+      "liaisons": [
+        {
+          "start": 23,
+          "end": 26,
+          "texte": "qu’",
+          "mode": "S"
+        }
+      ],
+      "ref": "Verlaine, Sagesse, III, VI",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-9",
+      "phrase": "Mes yeux ne voyaient plus, je ne pouvais parler.",
+      "liaisons": [
+        {
+          "start": 25,
+          "end": 26,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "ref": "Racine, Phèdre, I, 3",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-10",
+      "phrase": "Il faut manger pour vivre, et non pas vivre pour manger.",
+      "liaisons": [],
+      "ref": "Molière, L’Avare, III, 1",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "a_remplacer",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-11",
+      "phrase": "On a souvent besoin d’un plus petit que soi.",
+      "liaisons": [],
+      "ref": "La Fontaine, Le Lion et le Rat",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "a_remplacer",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-12",
+      "phrase": "Le temps s’en va, le temps s’en va, ma dame.",
+      "liaisons": [
+        {
+          "start": 16,
+          "end": 17,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "ref": "Ronsard, Continuation des Amours",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    }
+  ],
+  "limites": "Sources non vérifiées, offsets et modes à relire, justifications et schémas à produire; comparer également aux corpus candidats GRAM-004 et enseignant."
+}
