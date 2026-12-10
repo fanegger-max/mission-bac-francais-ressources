@@ -1,0 +1,176 @@
+{
+  "modele": "MOD-GRAM-005",
+  "serie": "bleue",
+  "statut": "candidat",
+  "questions": [
+    {
+      "id": "gram005-m-b-1",
+      "phrase": "Le vent fraîchit ; les voiliers rentrent.",
+      "liaisons": [
+        {
+          "start": 17,
+          "end": 18,
+          "texte": ";",
+          "mode": "J"
+        }
+      ],
+      "exp": "Le signe « ; » sépare deux propositions sans mot de liaison.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-2",
+      "phrase": "Le chien aboie mais le facteur poursuit sa tournée.",
+      "liaisons": [
+        {
+          "start": 15,
+          "end": 19,
+          "texte": "mais",
+          "mode": "C"
+        }
+      ],
+      "exp": "« mais » relie deux propositions par coordination.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-3",
+      "phrase": "Nous attendons parce que le magasin est fermé.",
+      "liaisons": [
+        {
+          "start": 15,
+          "end": 24,
+          "texte": "parce que",
+          "mode": "S"
+        }
+      ],
+      "exp": "« parce que » introduit une proposition subordonnée.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-4",
+      "phrase": "La lampe vacille, la pièce s’assombrit.",
+      "liaisons": [
+        {
+          "start": 16,
+          "end": 17,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "exp": "Le signe « , » sépare deux propositions sans mot de liaison.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-5",
+      "phrase": "Le train ralentit car il approche de la gare.",
+      "liaisons": [
+        {
+          "start": 18,
+          "end": 21,
+          "texte": "car",
+          "mode": "C"
+        }
+      ],
+      "exp": "« car » relie deux propositions par coordination.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-6",
+      "phrase": "Le village s’anime lorsque le marché ouvre.",
+      "liaisons": [
+        {
+          "start": 19,
+          "end": 26,
+          "texte": "lorsque",
+          "mode": "S"
+        }
+      ],
+      "exp": "« lorsque » introduit une proposition subordonnée.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-7",
+      "phrase": "Le chat bondit : la souris disparaît.",
+      "liaisons": [
+        {
+          "start": 15,
+          "end": 16,
+          "texte": ":",
+          "mode": "J"
+        }
+      ],
+      "exp": "Le signe « : » sépare deux propositions sans mot de liaison.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-8",
+      "phrase": "La neige fond et les chemins réapparaissent.",
+      "liaisons": [
+        {
+          "start": 14,
+          "end": 16,
+          "texte": "et",
+          "mode": "C"
+        }
+      ],
+      "exp": "« et » relie deux propositions par coordination.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-9",
+      "phrase": "Le public applaudit bien que le spectacle soit terminé.",
+      "liaisons": [
+        {
+          "start": 20,
+          "end": 28,
+          "texte": "bien que",
+          "mode": "S"
+        }
+      ],
+      "exp": "« bien que » introduit une proposition subordonnée.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-10",
+      "phrase": "Le portail s’ouvre ; les visiteurs entrent.",
+      "liaisons": [
+        {
+          "start": 19,
+          "end": 20,
+          "texte": ";",
+          "mode": "J"
+        }
+      ],
+      "exp": "Le signe « ; » sépare deux propositions sans mot de liaison.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-11",
+      "phrase": "Le ciel se couvre donc nous rentrons.",
+      "liaisons": [
+        {
+          "start": 18,
+          "end": 22,
+          "texte": "donc",
+          "mode": "C"
+        }
+      ],
+      "exp": "« donc » relie deux propositions par coordination.",
+      "corpus_id": null
+    },
+    {
+      "id": "gram005-m-b-12",
+      "phrase": "Le mécanicien vérifie que le moteur fonctionne.",
+      "liaisons": [
+        {
+          "start": 22,
+          "end": 25,
+          "texte": "que",
+          "mode": "S"
+        }
+      ],
+      "exp": "« que » introduit une proposition subordonnée.",
+      "corpus_id": null
+    }
+  ],
+  "limites": "Distribution 4/4/4 proposée, équivalence V55 à vérifier; donc à arbitrer selon terminologie retenue."
+}
