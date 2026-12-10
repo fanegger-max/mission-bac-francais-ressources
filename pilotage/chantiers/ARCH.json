@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.9C — corpus bleu corrigé et violet annoté",
-  "prochain_lot": "ARCH-04R.9D — renouvellement et vérification série verte, arbitrage sujet partagé",
+  "dernier_lot": "ARCH-04R.9D — renouvellement partiel, 8 pistes",
+  "prochain_lot": "ARCH-04R.9E — compléter et vérifier les 12 citations",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -352,6 +352,9 @@
     },
     {
       "path": "validation/gram-005-corpus-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-verte-renouvellement-v2.json"
     }
   ],
   "decisions": [
