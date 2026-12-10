@@ -1,0 +1,104 @@
+{
+  "statut": "selection_partielle_non_verifiee",
+  "nouveaux": [
+    {
+      "id": "gram005-m-v-r1",
+      "phrase": "Je suis maître de moi comme de l’univers ; je le suis, je veux l’être.",
+      "ref": "Corneille, Cinna, V, 3",
+      "markers": [
+        ";",
+        ","
+      ],
+      "source_statut": "a_verifier",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-r2",
+      "phrase": "Le monde est plein de gens qui ne sont pas plus sages.",
+      "ref": "La Fontaine, La Grenouille qui se veut faire aussi grosse que le Bœuf",
+      "markers": [
+        "qui"
+      ],
+      "source_statut": "a_verifier",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-r3",
+      "phrase": "Tout bourgeois veut bâtir comme les grands seigneurs, tout petit prince a des ambassadeurs.",
+      "ref": "La Fontaine, La Grenouille qui se veut faire aussi grosse que le Bœuf",
+      "markers": [
+        ","
+      ],
+      "source_statut": "a_verifier",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-r4",
+      "phrase": "Je chante les héros dont Ésope est le père.",
+      "ref": "La Fontaine, Fables, À Monseigneur le Dauphin",
+      "markers": [
+        "dont"
+      ],
+      "source_statut": "a_verifier",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-r5",
+      "phrase": "La cigale, ayant chanté tout l’été, se trouva fort dépourvue quand la bise fut venue.",
+      "ref": "La Fontaine, La Cigale et la Fourmi",
+      "markers": [
+        "quand"
+      ],
+      "source_statut": "a_verifier",
+      "index_hits": 1
+    },
+    {
+      "id": "gram005-m-v-r6",
+      "phrase": "Selon que vous serez puissant ou misérable, les jugements de cour vous rendront blanc ou noir.",
+      "ref": "La Fontaine, Les Animaux malades de la peste",
+      "markers": [
+        "Selon que"
+      ],
+      "source_statut": "a_verifier",
+      "index_hits": 0
+    }
+  ],
+  "conserves": [
+    {
+      "id": "gram005-m-v-6",
+      "phrase": "La raison du plus fort est toujours la meilleure : nous l’allons montrer tout à l’heure.",
+      "liaisons": [
+        {
+          "start": 49,
+          "end": 50,
+          "texte": ":",
+          "mode": "J"
+        }
+      ],
+      "ref": "La Fontaine, Le Loup et l’Agneau",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-12",
+      "phrase": "Le temps s’en va, le temps s’en va, ma dame.",
+      "liaisons": [
+        {
+          "start": 16,
+          "end": 17,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "ref": "Ronsard, Continuation des Amours",
+      "source_statut": "a_verifier",
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    }
+  ],
+  "objectif": 12,
+  "limites": "Six nouvelles pistes et deux anciennes; quatre à trouver. Vérification documentaire indispensable. Écarter sujet partagé et donc."
+}
