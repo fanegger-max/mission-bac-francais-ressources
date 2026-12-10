@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.9A — corpus bleu MOD-GRAM-005",
-  "prochain_lot": "ARCH-04R.9B — corpus vert et violet, équivalence et schémas",
+  "dernier_lot": "ARCH-04R.9B — présélection verte et violette",
+  "prochain_lot": "ARCH-04R.9C — renouveler citations réutilisées, arbitrer marqueurs, produire corrections et schémas",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -337,6 +337,12 @@
     },
     {
       "path": "variantes/moteur/gram-005-bleue-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-verte-candidats-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-violette-candidats-v1.json"
     }
   ],
   "decisions": [
