@@ -1,0 +1,289 @@
+{
+  "modele": "MOD-GRAM-005",
+  "statut": "preselection_non_validee",
+  "questions": [
+    {
+      "id": "gram005-m-v-1",
+      "phrase": "Le vent se lève et les pêcheurs rentrent parce que la mer devient dangereuse.",
+      "liaisons": [
+        {
+          "start": 16,
+          "end": 18,
+          "texte": "et",
+          "mode": "C"
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "texte": "parce que",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-2",
+      "phrase": "La porte claque ; le chien aboie mais personne ne bouge.",
+      "liaisons": [
+        {
+          "start": 16,
+          "end": 17,
+          "texte": ";",
+          "mode": "J"
+        },
+        {
+          "start": 33,
+          "end": 37,
+          "texte": "mais",
+          "mode": "C"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-3",
+      "phrase": "Le guide explique que le tableau que nous observons date du siècle dernier.",
+      "liaisons": [
+        {
+          "start": 14,
+          "end": 17,
+          "texte": "que",
+          "mode": "S"
+        },
+        {
+          "start": 18,
+          "end": 21,
+          "texte": "que",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-4",
+      "phrase": "La pluie cesse, les enfants sortent et les adultes rangent les parapluies.",
+      "liaisons": [
+        {
+          "start": 14,
+          "end": 15,
+          "texte": ",",
+          "mode": "J"
+        },
+        {
+          "start": 36,
+          "end": 38,
+          "texte": "et",
+          "mode": "C"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-5",
+      "phrase": "Nous resterons ici parce que le chemin est glissant et que la nuit approche.",
+      "liaisons": [
+        {
+          "start": 19,
+          "end": 28,
+          "texte": "parce que",
+          "mode": "S"
+        },
+        {
+          "start": 52,
+          "end": 54,
+          "texte": "et",
+          "mode": "C"
+        },
+        {
+          "start": 55,
+          "end": 58,
+          "texte": "que",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-6",
+      "phrase": "Le jardinier taille les rosiers et les arbustes ; son voisin ramasse les feuilles.",
+      "liaisons": [
+        {
+          "start": 48,
+          "end": 49,
+          "texte": ";",
+          "mode": "J"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-7",
+      "phrase": "Je sais que tu hésites mais je crois que tu réussiras.",
+      "liaisons": [
+        {
+          "start": 8,
+          "end": 11,
+          "texte": "que",
+          "mode": "S"
+        },
+        {
+          "start": 23,
+          "end": 27,
+          "texte": "mais",
+          "mode": "C"
+        },
+        {
+          "start": 37,
+          "end": 40,
+          "texte": "que",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-8",
+      "phrase": "Le moteur s’arrête : le conducteur descend et examine la roue.",
+      "liaisons": [
+        {
+          "start": 19,
+          "end": 20,
+          "texte": ":",
+          "mode": "J"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-9",
+      "phrase": "Les élèves lisent le passage qui les intrigue puis ils discutent de son sens.",
+      "liaisons": [
+        {
+          "start": 29,
+          "end": 32,
+          "texte": "qui",
+          "mode": "S"
+        },
+        {
+          "start": 46,
+          "end": 50,
+          "texte": "puis",
+          "mode": "C"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-10",
+      "phrase": "Le ciel s’éclaircit ; nous partirons lorsque la route sera dégagée.",
+      "liaisons": [
+        {
+          "start": 20,
+          "end": 21,
+          "texte": ";",
+          "mode": "J"
+        },
+        {
+          "start": 37,
+          "end": 44,
+          "texte": "lorsque",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-11",
+      "phrase": "Le musée ferme car il est tard, les visiteurs regagnent la sortie.",
+      "liaisons": [
+        {
+          "start": 15,
+          "end": 18,
+          "texte": "car",
+          "mode": "C"
+        },
+        {
+          "start": 30,
+          "end": 31,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    },
+    {
+      "id": "gram005-m-v-12",
+      "phrase": "Elle affirme que le livre est passionnant et son frère répond qu’il préfère le film.",
+      "liaisons": [
+        {
+          "start": 13,
+          "end": 16,
+          "texte": "que",
+          "mode": "S"
+        },
+        {
+          "start": 42,
+          "end": 44,
+          "texte": "et",
+          "mode": "C"
+        },
+        {
+          "start": 62,
+          "end": 65,
+          "texte": "qu’",
+          "mode": "S"
+        }
+      ],
+      "ref": null,
+      "source_statut": null,
+      "corpus_id": null,
+      "statut": "candidat_a_relire",
+      "index_hits": []
+    }
+  ],
+  "limites": "Sources non vérifiées, offsets et modes à relire, justifications et schémas à produire; comparer également aux corpus candidats GRAM-004 et enseignant."
+}
