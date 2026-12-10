@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.9B — présélection verte et violette",
-  "prochain_lot": "ARCH-04R.9C — renouveler citations réutilisées, arbitrer marqueurs, produire corrections et schémas",
+  "dernier_lot": "ARCH-04R.9C — corpus bleu corrigé et violet annoté",
+  "prochain_lot": "ARCH-04R.9D — renouvellement et vérification série verte, arbitrage sujet partagé",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -343,6 +343,15 @@
     },
     {
       "path": "variantes/moteur/gram-005-violette-candidats-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-bleue-v2.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-violette-candidats-v2.json"
+    },
+    {
+      "path": "validation/gram-005-corpus-v1.json"
     }
   ],
   "decisions": [
