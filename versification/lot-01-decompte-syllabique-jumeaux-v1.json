@@ -1,0 +1,283 @@
+{
+  "id": "VERS-01",
+  "version": 1,
+  "lot": "VERS-01-L01",
+  "statut": "proposition_validation_pedagogique",
+  "date": "2026-12-11",
+  "objectif": "Découper des vers en syllabes, appliquer les règles du e caduc et déterminer le mètre.",
+  "reference_cours": "https://missionbacfrancais.fr/la-versification/ (page non accessible pendant cette session); complément contrôlé https://missionbacfrancais.fr/lire-a-haute-voix/",
+  "existant": "bilan-versification/index.html : 21 QCM, sans découpage manipulable; audit autres outils partiel",
+  "groupe_jumeau": "VERS-01-J01",
+  "consigne": "Clique après chaque syllabe pour matérialiser son découpage, puis indique le nombre de syllabes. Consulte l'indice à la demande.",
+  "interaction": "sélection par clic des frontières de syllabes entre fragments préséparés; contrôle du total; correction visuelle après validation",
+  "evaluation": {
+    "points_par_vers": 3,
+    "repartition": {
+      "decoupage_exact": 2,
+      "metre_correct": 1
+    },
+    "total_par_exercice": 9,
+    "aides": "sans penalite; a relever pour l'enseignant"
+  },
+  "questions_par_support": 3,
+  "supports": [
+    {
+      "id": "VERS-01-MOT-01",
+      "support": "moteur_autonome",
+      "jumelage": "VERS-01-ENS-01",
+      "questions": [
+        {
+          "id": "M1",
+          "texte": "Par les soirs bleus d’été, j’irai dans les sentiers,",
+          "auteur": "Arthur Rimbaud",
+          "oeuvre": "Sensation",
+          "date_oeuvre": "1870",
+          "source": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+          "segments": [
+            "Par",
+            "les",
+            "soirs",
+            "bleus",
+            "d’é",
+            "té",
+            "j’i",
+            "rai",
+            "dans",
+            "les",
+            "sen",
+            "tiers"
+          ],
+          "groupes_attendus": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "total": 12,
+          "correction": "Par(1) / les(2) / soirs(3) / bleus(4) / d’é(5) / té(6) // j’i(7) / rai(8) / dans(9) / les(10) / sen(11) / tiers(12).",
+          "indice": "Repère les deux groupes de six syllabes autour de la virgule."
+        },
+        {
+          "id": "M2",
+          "texte": "Je partirai. Vois-tu, je sais que tu m’attends.",
+          "auteur": "Victor Hugo",
+          "oeuvre": "Les Contemplations, IV, XIV, Demain, dès l’aube",
+          "date_oeuvre": "1856",
+          "source": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain%2C_d%C3%A8s_l%E2%80%99aube",
+          "segments": [
+            "Je",
+            "par",
+            "ti",
+            "rai",
+            "Vois",
+            "tu",
+            "je",
+            "sais",
+            "que",
+            "tu",
+            "m’at",
+            "tends"
+          ],
+          "groupes_attendus": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "total": 12,
+          "correction": "Je(1) / par(2) / ti(3) / rai(4) / Vois(5) / tu(6) // je(7) / sais(8) / que(9) / tu(10) / m’at(11) / tends(12).",
+          "indice": "Le e de « je » et de « que » se compte devant consonne."
+        },
+        {
+          "id": "M3",
+          "texte": "Je ne parlerai pas, je ne penserai rien :",
+          "auteur": "Arthur Rimbaud",
+          "oeuvre": "Sensation",
+          "date_oeuvre": "1870",
+          "source": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+          "segments": [
+            "Je",
+            "ne",
+            "par",
+            "le",
+            "rai",
+            "pas",
+            "je",
+            "ne",
+            "pen",
+            "se",
+            "rai",
+            "rien"
+          ],
+          "groupes_attendus": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "total": 12,
+          "correction": "Je(1) / ne(2) / par(3) / le(4) / rai(5) / pas(6) // je(7) / ne(8) / pen(9) / se(10) / rai(11) / rien(12).",
+          "indice": "Les e de je et ne comptent devant consonne."
+        }
+      ]
+    },
+    {
+      "id": "VERS-01-ENS-01",
+      "support": "espace_enseignant",
+      "jumelage": "VERS-01-MOT-01",
+      "questions": [
+        {
+          "id": "E1",
+          "texte": "Demain, dès l’aube, à l’heure où blanchit la campagne,",
+          "auteur": "Victor Hugo",
+          "oeuvre": "Les Contemplations, IV, XIV, Demain, dès l’aube",
+          "date_oeuvre": "1856",
+          "source": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain%2C_d%C3%A8s_l%E2%80%99aube",
+          "segments": [
+            "De",
+            "main",
+            "dès",
+            "l’aube",
+            "à",
+            "l’heure",
+            "où",
+            "blan",
+            "chit",
+            "la",
+            "cam",
+            "pagne"
+          ],
+          "groupes_attendus": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "total": 12,
+          "correction": "De(1) / main(2) / dès(3) / l’aube(4) / à(5) / l’heure(6) // où(7) / blan(8) / chit(9) / la(10) / cam(11) / pagne(12). Les e finaux de l’aube et l’heure s’élident devant voyelle ; le e final de campagne ne compte pas.",
+          "indice": "Le e final de « campagne » ne compte pas en fin de vers."
+        },
+        {
+          "id": "E2",
+          "texte": "Je marcherai les yeux fixés sur mes pensées,",
+          "auteur": "Victor Hugo",
+          "oeuvre": "Les Contemplations, IV, XIV, Demain, dès l’aube",
+          "date_oeuvre": "1856",
+          "source": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain%2C_d%C3%A8s_l%E2%80%99aube",
+          "segments": [
+            "Je",
+            "mar",
+            "che",
+            "rai",
+            "les",
+            "yeux",
+            "fi",
+            "xés",
+            "sur",
+            "mes",
+            "pen",
+            "sées"
+          ],
+          "groupes_attendus": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "total": 12,
+          "correction": "Je(1) / mar(2) / che(3) / rai(4) / les(5) / yeux(6) // fi(7) / xés(8) / sur(9) / mes(10) / pen(11) / sées(12).",
+          "indice": "« marcherai » se découpe en trois syllabes métriques."
+        },
+        {
+          "id": "E3",
+          "texte": "Picoté par les blés, fouler l’herbe menue :",
+          "auteur": "Arthur Rimbaud",
+          "oeuvre": "Sensation",
+          "date_oeuvre": "1870",
+          "source": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+          "segments": [
+            "Pi",
+            "co",
+            "té",
+            "par",
+            "les",
+            "blés",
+            "fou",
+            "ler",
+            "l’her",
+            "be",
+            "me",
+            "nue"
+          ],
+          "groupes_attendus": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "total": 12,
+          "correction": "Pi(1) / co(2) / té(3) / par(4) / les(5) / blés(6) // fou(7) / ler(8) / l’her(9) / be(10) / me(11) / nue(12). Le e de « herbe » compte devant m ; le e de « menue » ne compte pas en fin de vers.",
+          "indice": "Le e de « herbe » compte devant une consonne."
+        }
+      ]
+    }
+  ],
+  "limites": [
+    "L'interface de validation peut utiliser une segmentation guidée avec frontières actives; vérifier compatibilité des composants natifs avant intégration.",
+    "Une portion commune (Hugo/Rimbaud) peut être réutilisée par l'ancien QCM : chevauchement de citation avec activité de nature différente; surveiller l'index.",
+    "Source WordPress dédiée momentanément inaccessible; alignement précis du vocabulaire du cours à reconfirmer.",
+    "Vérification technique des interactions non exécutée."
+  ],
+  "validation_pedagogique": "en_attente",
+  "integration_moteur": "non",
+  "integration_enseignant": "non",
+  "publication": "aucune"
+}
