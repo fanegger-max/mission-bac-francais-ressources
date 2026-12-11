@@ -28,6 +28,12 @@
     {
       "path": "pilotage/modele-fiche-chantier-v1.json",
       "version": 1
+    },
+    {
+      "path": "corpus/notions/figures-construction-lot-01.json",
+      "version": 1,
+      "statut": "prepare_non_valide",
+      "branche": "pedago-figures-construction-lot01-20261211"
     }
   ],
   "lots_realises": [
@@ -70,6 +76,21 @@
     {
       "id": "ARCH-04R.21",
       "resultat": "46 questions V55 retrouvées, 46 nouveaux textes, 46 usages, 338 entrées; extraction partielle, prototypes non homologués."
+    },
+    {
+      "id": "LOT-LIT-FCONST-01",
+      "date": "2026-12-11",
+      "resultat": "5 nouvelles questions figures de construction identifiées et interprétées, citations authentiques référencées. Aperçu autonome isolé. Lot préparé non validé, sans intégration technique.",
+      "fichiers": [
+        "corpus/notions/figures-construction-lot-01.json",
+        "corpus/notions/figures-construction-lot-01-apercu.html",
+        "corpus/index.json"
+      ],
+      "index": "338 à 343 entrées sur branche pédagogique; couverture partielle",
+      "tests_techniques": "non exécutés",
+      "validation_pedagogique": "en attente",
+      "integration": "non effectuée",
+      "comparaison": "bilan figures-construction site : 10 questions examinées; aucun des cinq extraits identiques; autres supports non exhaustifs"
     }
   ],
   "decisions": [
@@ -108,5 +129,7 @@
     "protocole_jumeau": "Consultation directe de protocole-production-jumelle-grammaire-v1.json et protocole-corpus-v1.json; inventaire existant et index central consultés (257 entrées); pas de test de parité ou d'intégration GRAM-05."
   },
   "publication": "Fiche de pilotage uniquement ; aucun déploiement WordPress, moteur, espace enseignant, aucune modification des contrats communs et aucun appel Codex.",
-  "regle": "Renseigner uniquement des faits vérifiés ; conserver les décisions et identifiants existants ; ne pas inclure de données personnelles ; actualiser cette fiche après chaque lot significatif, après relecture de main et avec le SHA courant."
+  "regle": "Renseigner uniquement des faits vérifiés ; conserver les décisions et identifiants existants ; ne pas inclure de données personnelles ; actualiser cette fiche après chaque lot significatif, après relecture de main et avec le SHA courant.",
+  "dernier_lot_litterature": "LOT-LIT-FCONST-01 — questions 011 à 015, cinq citations et usages indexés en préparation (branche isolée), sans validation pédagogique",
+  "limites_litterature": "Bilan site vérifié directement; autres corpus littéraires moteur et enseignant non importés et risque de répétition résiduel. Aucun test navigateur ni intégration."
 }
