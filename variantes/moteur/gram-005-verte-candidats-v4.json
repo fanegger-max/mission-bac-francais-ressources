@@ -1,0 +1,196 @@
+{
+  "statut": "12_pistes_non_validees",
+  "questions": [
+    {
+      "id": "gram005-m-v-1",
+      "phrase": "Quittez les bois, vous ferez bien.",
+      "liaisons": [
+        {
+          "start": 16,
+          "end": 17,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "ref": "La Fontaine, Le Loup et le Chien",
+      "source": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Loup_et_le_Chien",
+      "source_statut": "verification_documentaire_a_reprendre",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-2",
+      "phrase": "Suivez-moi, vous aurez un bien meilleur destin.",
+      "liaisons": [
+        {
+          "start": 10,
+          "end": 11,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "ref": "La Fontaine, Le Loup et le Chien",
+      "source": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Loup_et_le_Chien",
+      "source_statut": "verification_documentaire_a_reprendre",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-3",
+      "phrase": "Le loup déjà se forge une félicité qui le fait pleurer de tendresse.",
+      "liaisons": [
+        {
+          "start": 35,
+          "end": 38,
+          "texte": "qui",
+          "mode": "S"
+        }
+      ],
+      "ref": "La Fontaine, Le Loup et le Chien",
+      "source": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Loup_et_le_Chien",
+      "source_statut": "verification_documentaire_a_reprendre",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-4",
+      "phrase": "Descendez dans un seau que j’ai là mis exprès.",
+      "liaisons": [
+        {
+          "start": 23,
+          "end": 26,
+          "texte": "que",
+          "mode": "S"
+        }
+      ],
+      "ref": "La Fontaine, Le Loup et le Renard",
+      "source": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Loup,_et_le_Renard",
+      "source_statut": "verification_documentaire_a_reprendre",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-5",
+      "phrase": "Ne nous en moquons point : nous nous laissons séduire sur aussi peu de fondement.",
+      "liaisons": [
+        {
+          "start": 25,
+          "end": 26,
+          "texte": ":",
+          "mode": "J"
+        }
+      ],
+      "ref": "La Fontaine, Le Loup et le Renard",
+      "source": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Loup,_et_le_Renard",
+      "source_statut": "verification_documentaire_a_reprendre",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-6",
+      "phrase": "J’en ai mangé cette échancrure ; le reste vous sera suffisante pâture.",
+      "liaisons": [
+        {
+          "start": 31,
+          "end": 32,
+          "texte": ";",
+          "mode": "J"
+        }
+      ],
+      "ref": "La Fontaine, Le Loup et le Renard",
+      "source": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Loup,_et_le_Renard",
+      "source_statut": "verification_documentaire_a_reprendre",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-7",
+      "phrase": "Je ne sais pas l’endroit ; mais un peu de courage vous le fera trouver.",
+      "liaisons": [
+        {
+          "start": 27,
+          "end": 31,
+          "texte": "mais",
+          "mode": "C"
+        }
+      ],
+      "ref": "La Fontaine, Le Laboureur et ses enfants",
+      "source": null,
+      "source_statut": "verification_documentaire_a_reprendre",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-8",
+      "phrase": "Remuez votre champ dès qu’on aura fait l’oût.",
+      "liaisons": [
+        {
+          "start": 19,
+          "end": 26,
+          "texte": "dès qu’",
+          "mode": "S"
+        }
+      ],
+      "ref": "La Fontaine, Le Laboureur et ses enfants",
+      "source": null,
+      "source_statut": "verification_documentaire_a_reprendre",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-9",
+      "phrase": "Le monde est plein de gens qui ne sont pas plus sages.",
+      "liaisons": [
+        {
+          "start": 27,
+          "end": 30,
+          "texte": "qui",
+          "mode": "S"
+        }
+      ],
+      "ref": "La Fontaine, La Grenouille qui se veut faire aussi grosse que le Bœuf",
+      "source": null,
+      "source_statut": "verification_documentaire_a_reprendre",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-10",
+      "phrase": "Je le sais, mais je veux que vous me le disiez.",
+      "ref": "Molière, attribution à établir",
+      "liaisons": [
+        {
+          "start": 12,
+          "end": 16,
+          "texte": "mais",
+          "mode": "C"
+        }
+      ],
+      "source_statut": "a_verifier_et_arbitrer",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-11",
+      "phrase": "Je suis jeune, il est vrai ; mais aux âmes bien nées, la valeur n’attend point le nombre des années.",
+      "ref": "Corneille, Le Cid, II, 2",
+      "liaisons": [
+        {
+          "start": 29,
+          "end": 33,
+          "texte": "mais",
+          "mode": "C"
+        }
+      ],
+      "source_statut": "a_verifier_et_arbitrer",
+      "index_hits": 0
+    },
+    {
+      "id": "gram005-m-v-12",
+      "phrase": "Je crains Dieu, cher Abner, et n’ai point d’autre crainte.",
+      "ref": "Racine, Athalie, I, 1",
+      "liaisons": [
+        {
+          "start": 28,
+          "end": 30,
+          "texte": "et",
+          "mode": "C"
+        }
+      ],
+      "source_statut": "a_verifier_et_arbitrer",
+      "index_hits": 0
+    }
+  ],
+  "objectif": 12,
+  "limites": "Les trois nouvelles pistes ne sont pas validées : attribution de la première inconnue et subordination supplémentaire, incise dans la deuxième, sujet partagé dans la troisième. Remplacement nécessaire si ambiguïté. Les vérifications antérieures ne sont pas documentées par des preuves accessibles."
+}
