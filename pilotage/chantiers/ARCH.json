@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.9D — renouvellement partiel, 8 pistes",
-  "prochain_lot": "ARCH-04R.9E — compléter et vérifier les 12 citations",
+  "dernier_lot": "ARCH-04R.9H — neuf candidats verts dont six passages consultés",
+  "prochain_lot": "ARCH-04R.9I — trois coordinations littéraires, vérification restante et prototype",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -355,6 +355,9 @@
     },
     {
       "path": "variantes/moteur/gram-005-verte-renouvellement-v2.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-verte-v3.json"
     }
   ],
   "decisions": [
