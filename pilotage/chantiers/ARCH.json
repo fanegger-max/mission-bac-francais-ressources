@@ -1,9 +1,9 @@
 {
   "id": "ARCH",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.9P — deux passages verts documentés, recette navigateur non réalisée",
-  "prochain_lot": "ARCH-04R.10 — MOD-GRAM-006; validation verte GRAM-005 reportée à recette transversale",
+  "dernier_lot": "ARCH-04R.14 — pilotage ARCH réconcilié avec les lots documentaires R.11 à R.13 (sans recette exécutée)",
+  "prochain_lot": "ARCH-04R.15 — vérifier les preuves de sources et statuts, préparer la reprise pédagogique sans duplication, puis recette isolée R.13 selon priorités et autorisations",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -394,6 +394,22 @@
     },
     {
       "path": "variantes/moteur/gram-005-verte-candidats-v5.json"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/ARCH-04R-11-bilan-transversal.md",
+      "statut": "bilan documentaire terminé"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/ARCH-04R-12-matrice-tests.md",
+      "statut": "matrice de tests préparée, non exécutée"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/ARCH-04R-13-dossier-recette-codex.md",
+      "statut": "instructions de recette préparées, non exécutées"
+    },
+    {
+      "path": "pilotage/DEMARRER-ICI.md",
+      "statut": "guide commun lu"
     }
   ],
   "decisions": [
@@ -405,7 +421,9 @@
   "blocages": [
     "Référence GRAM-04 définitive et barèmes vert/violet manquants",
     "Tests navigateur et conformité non terminés",
-    "Synchronisation automatique non installée"
+    "Synchronisation automatique non installée",
+    "ARCH-04R.13 : T01 à T12 non exécutés; parité moteur / espace enseignant non établie",
+    "Mutualisation logicielle non autorisée avant recette et arbitrage; aucune modification des outils actifs dans R.11 à R.14"
   ],
   "tests": {
     "cumul_historique_rapporte": 148,
@@ -514,9 +532,43 @@
         "Pas de test navigateur ni de changement de série via interface",
         "Annotations et sources non validées pédagogiquement"
       ]
+    },
+    "arch04r11_13": {
+      "etat": "documents enregistres; tests T01–T12 non executes",
+      "integration": "aucune",
+      "validation_pedagogique": "non etablie"
+    },
+    "arch04r14": {
+      "etat": "reconciliation documentaire uniquement",
+      "tests_techniques": "non executes",
+      "integration": "aucune"
     }
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",
-  "publication": "Aucune modification des outils actifs",
-  "regle_production_grammaire": "modeles-pedagogiques/protocole-production-jumelle-grammaire-v1.json"
+  "publication": "Mise à jour de la fiche de pilotage ARCH uniquement; aucun outil actif ni contrat pédagogique modifié.",
+  "regle_production_grammaire": "modeles-pedagogiques/protocole-production-jumelle-grammaire-v1.json",
+  "objectif": "Conserver les modèles grammaticaux, harmoniser les composants et orchestrer la production jumelle et les recettes sans modifier les outils actifs avant validation.",
+  "dependances": [
+    "PILOTAGE-01 : file technique, ARCH-04R.13 en attente, priorité INFRA proposée",
+    "PILOTAGE-04 : recette autonome ARCH possible indépendamment d'INFRA si sources disponibles",
+    "INDEX : corpus/index.json unique et couverture partielle; contrôler les doublons avant toute production jumelle"
+  ],
+  "lots_recents": [
+    {
+      "id": "ARCH-04R.11",
+      "resultat": "six modèles archivés examinés, bilan documentaire déposé, pas de validation globale"
+    },
+    {
+      "id": "ARCH-04R.12",
+      "resultat": "matrice T01–T12 documentée, aucun test exécuté"
+    },
+    {
+      "id": "ARCH-04R.13",
+      "resultat": "instructions de recette isolée pour Codex déposées, mission non lancée"
+    },
+    {
+      "id": "ARCH-04R.14",
+      "resultat": "fiche ARCH remise à jour à partir des sources, sans modifier l'historique"
+    }
+  ]
 }
