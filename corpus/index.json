@@ -1,7 +1,7 @@
 {
   "version": 1,
   "statut": "initialisation_partielle",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "regles": {
     "identite": "un texte, plusieurs usages",
     "normalisation": "NFKC, minuscules, ponctuation et espaces normalisés; accents conservés",
@@ -98,6 +98,56 @@
           ]
         ],
         "limites": "attributions importées non vérifiées indépendamment; compétences catégorisées par type de sujet"
+      },
+      "expansions_nom": {
+        "exercices": 7,
+        "occurrences": 50,
+        "textes_distincts": 40,
+        "nouvelles_entrees": 35,
+        "reutilisations": 15,
+        "rapprochements_inclusion": [
+          {
+            "texte": "une étroite banquette de velours",
+            "id": "corpus-wp-bac-07"
+          },
+          {
+            "texte": "un calepin où il inscrivait ses dépenses",
+            "id": "corpus-wp-bac-51"
+          },
+          {
+            "texte": "les secrets de toilette",
+            "id": "corpus-wp-rel-8-02"
+          },
+          {
+            "texte": "les secrets de toilette",
+            "id": "corpus-wp-bac-56"
+          },
+          {
+            "texte": "les fonds de casserole",
+            "id": "corpus-wp-bac-55"
+          },
+          {
+            "texte": "l horloge du château",
+            "id": "corpus-wp-bac-42"
+          },
+          {
+            "texte": "la nudité malpropre de l adultère",
+            "id": "corpus-wp-rel-2-05"
+          },
+          {
+            "texte": "la nudité malpropre de l adultère",
+            "id": "corpus-wp-bac-55"
+          },
+          {
+            "texte": "en approchant de son usine le père sorel appela julien de sa voix de stentor personne ne répondit il ne vit que ses fils aînés espèce de géants qui armés de lourdes haches équarrissaient les troncs de sapin qu ils allaient porter à la scie",
+            "id": "corpus-wp-bac-26"
+          },
+          {
+            "texte": "en approchant de son usine le père sorel appela julien de sa voix de stentor personne ne répondit il ne vit que ses fils aînés espèce de géants qui armés de lourdes haches équarrissaient les troncs de sapin qu ils allaient porter à la scie",
+            "id": "corpus-wp-bac-27"
+          }
+        ],
+        "limites": "Attributions importées non vérifiées; rapprochements par inclusion conservés pour revue, non fusionnés; compétences catégorisées lors de l'import."
       }
     },
     "moteur": "non_importe",
@@ -2917,6 +2967,58 @@
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice4.html",
           "source_sha": "536bf5a5295db326244b548d353c69b637d04e2f"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 12,
+          "reference": "Zola, Pot-Bouille VIII, l. 23",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 12,
+          "reference": "Zola, Pot-Bouille VIII, l. 23",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_nature",
+          "question": 7,
+          "reference": "Zola, Pot-Bouille VIII, l. 23",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 7,
+          "reference": "Zola, Pot-Bouille VIII, l. 23",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -3003,6 +3105,58 @@
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
           "source_sha": "a444ac14c3c3ec01da58de2097806c63b8c45cf7"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 11,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 16",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 11,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 16",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_nature",
+          "question": 3,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 16",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 3,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 16",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -3314,6 +3468,19 @@
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice3.html",
           "source_sha": "85f0edcb363beb78ef5d3711fd59b74f78ca9765"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice4",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 4,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 17",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice4.html",
+          "source_sha": "02f5e023eaaae339dd9259852e4be9cfe770cea5"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -6400,6 +6567,58 @@
           "role": "sujet_bac",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
           "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 5,
+          "reference": "Zola, Pot-Bouille VIII, l. 15",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 5,
+          "reference": "Zola, Pot-Bouille VIII, l. 15",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_nature",
+          "question": 8,
+          "reference": "Zola, Pot-Bouille VIII, l. 15",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 8,
+          "reference": "Zola, Pot-Bouille VIII, l. 15",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -7436,6 +7655,19 @@
           "role": "sujet_bac",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
           "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice4",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 1,
+          "reference": "Zola, Pot-Bouille XIII, l. 1",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice4.html",
+          "source_sha": "02f5e023eaaae339dd9259852e4be9cfe770cea5"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -9708,6 +9940,1527 @@
           "role": "sujet_bac",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
           "source_sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-1-01",
+      "texte": "les panneaux de faux marbre",
+      "cle_normalisee": "les panneaux de faux marbre",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille I, l. 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 1,
+          "reference": "Zola, Pot-Bouille I, l. 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 1,
+          "reference": "Zola, Pot-Bouille I, l. 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 1,
+          "reference": "Zola, Pot-Bouille I, l. 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 1,
+          "reference": "Zola, Pot-Bouille I, l. 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-1-02",
+      "texte": "Un tapis rouge",
+      "cle_normalisee": "un tapis rouge",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille I, l. 5",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 2,
+          "reference": "Zola, Pot-Bouille I, l. 5",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 2,
+          "reference": "Zola, Pot-Bouille I, l. 5",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-1-03",
+      "texte": "une étroite banquette de velours",
+      "cle_normalisee": "une étroite banquette de velours",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille I, l. 25",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 3,
+          "reference": "Zola, Pot-Bouille I, l. 25",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 3,
+          "reference": "Zola, Pot-Bouille I, l. 25",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 2,
+          "reference": "Zola, Pot-Bouille I, l. 25",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 2,
+          "reference": "Zola, Pot-Bouille I, l. 25",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-1-04",
+      "texte": "un silence embarrassé",
+      "cle_normalisee": "un silence embarrassé",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille VIII, l. 9",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 4,
+          "reference": "Zola, Pot-Bouille VIII, l. 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 4,
+          "reference": "Zola, Pot-Bouille VIII, l. 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-1-05",
+      "texte": "les eaux grasses",
+      "cle_normalisee": "les eaux grasses",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille XIII, l. 6",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 5,
+          "reference": "Zola, Pot-Bouille XIII, l. 6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 5,
+          "reference": "Zola, Pot-Bouille XIII, l. 6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-1-06",
+      "texte": "une blague ordurière",
+      "cle_normalisee": "une blague ordurière",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille XIII, l. 10",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 6,
+          "reference": "Zola, Pot-Bouille XIII, l. 10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 6,
+          "reference": "Zola, Pot-Bouille XIII, l. 10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-1-07",
+      "texte": "de lourdes haches",
+      "cle_normalisee": "de lourdes haches",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 7,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 7,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-1-08",
+      "texte": "des copeaux énormes",
+      "cle_normalisee": "des copeaux énormes",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 5",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 8,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 5",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 8,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 5",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-1-09",
+      "texte": "sa mortelle angoisse",
+      "cle_normalisee": "sa mortelle angoisse",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 20",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 9,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 9,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-1-10",
+      "texte": "le moment décisif",
+      "cle_normalisee": "le moment décisif",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 12",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 10,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 12",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice1",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 10,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 12",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+          "source_sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-2-03",
+      "texte": "le commandement de Dieu",
+      "cle_normalisee": "le commandement de dieu",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille VIII, l. 7",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 3,
+          "reference": "Zola, Pot-Bouille VIII, l. 7",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 3,
+          "reference": "Zola, Pot-Bouille VIII, l. 7",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-2-04",
+      "texte": "la direction de son regard",
+      "cle_normalisee": "la direction de son regard",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille VIII, l. 12",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 4,
+          "reference": "Zola, Pot-Bouille VIII, l. 12",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 4,
+          "reference": "Zola, Pot-Bouille VIII, l. 12",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-2-05",
+      "texte": "les secrets de toilette",
+      "cle_normalisee": "les secrets de toilette",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille XIII, l. 10",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 5,
+          "reference": "Zola, Pot-Bouille XIII, l. 10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 5,
+          "reference": "Zola, Pot-Bouille XIII, l. 10",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-2-06",
+      "texte": "les fonds de casserole",
+      "cle_normalisee": "les fonds de casserole",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille XIII, l. 16",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 6,
+          "reference": "Zola, Pot-Bouille XIII, l. 16",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 6,
+          "reference": "Zola, Pot-Bouille XIII, l. 16",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-2-07",
+      "texte": "les troncs de sapin",
+      "cle_normalisee": "les troncs de sapin",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 7,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 7,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_nature",
+          "question": 2,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 2,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-2-08",
+      "texte": "cette manie de lecture",
+      "cle_normalisee": "cette manie de lecture",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 11",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 8,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 11",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 8,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 11",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-2-09",
+      "texte": "les leçons des enfants",
+      "cle_normalisee": "les leçons des enfants",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 9",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 9,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 9,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 9",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-2-10",
+      "texte": "l’horloge du château",
+      "cle_normalisee": "l horloge du château",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 27",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 10,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 27",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 10,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 27",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-2-11",
+      "texte": "son air d’aimer les femmes",
+      "cle_normalisee": "son air d aimer les femmes",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille XIII, l. 25–26",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 11,
+          "reference": "Zola, Pot-Bouille XIII, l. 25–26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice2",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 11,
+          "reference": "Zola, Pot-Bouille XIII, l. 25–26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+          "source_sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_nature",
+          "question": 6,
+          "reference": "Zola, Pot-Bouille XIII, l. 25–26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 6,
+          "reference": "Zola, Pot-Bouille XIII, l. 25–26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-3-01",
+      "texte": "une figure de femme, une sorte de Napolitaine toute dorée",
+      "cle_normalisee": "une figure de femme une sorte de napolitaine toute dorée",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille I, l. 1–2",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 1,
+          "reference": "Zola, Pot-Bouille I, l. 1–2",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 1,
+          "reference": "Zola, Pot-Bouille I, l. 1–2",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-3-02",
+      "texte": "le propriétaire lui-même, un ancien notaire de Versailles",
+      "cle_normalisee": "le propriétaire lui même un ancien notaire de versailles",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille I, l. 19–20",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 2,
+          "reference": "Zola, Pot-Bouille I, l. 19–20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 2,
+          "reference": "Zola, Pot-Bouille I, l. 19–20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_nature",
+          "question": 5,
+          "reference": "Zola, Pot-Bouille I, l. 19–20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 5,
+          "reference": "Zola, Pot-Bouille I, l. 19–20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-3-03",
+      "texte": "son gendre, M. Duveyrier",
+      "cle_normalisee": "son gendre m duveyrier",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille I, l. 20",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 3,
+          "reference": "Zola, Pot-Bouille I, l. 20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 3,
+          "reference": "Zola, Pot-Bouille I, l. 20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-3-04",
+      "texte": "L’abbé Mauduit, étonné, avait suivi la direction de son regard",
+      "cle_normalisee": "l abbé mauduit étonné avait suivi la direction de son regard",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille VIII, l. 12",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 4,
+          "reference": "Zola, Pot-Bouille VIII, l. 12",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 4,
+          "reference": "Zola, Pot-Bouille VIII, l. 12",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_nature",
+          "question": 4,
+          "reference": "Zola, Pot-Bouille VIII, l. 12",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 4,
+          "reference": "Zola, Pot-Bouille VIII, l. 12",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-3-06",
+      "texte": "Un tapis rouge, retenu par des tringles de cuivre, couvrait les marches.",
+      "cle_normalisee": "un tapis rouge retenu par des tringles de cuivre couvrait les marches",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille I, l. 5–6",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 6,
+          "reference": "Zola, Pot-Bouille I, l. 5–6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 6,
+          "reference": "Zola, Pot-Bouille I, l. 5–6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-3-07",
+      "texte": "leurs amours, si soigneusement cachées, traînaient au milieu des épluchures",
+      "cle_normalisee": "leurs amours si soigneusement cachées traînaient au milieu des épluchures",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille XIII, l. 5–6",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 7,
+          "reference": "Zola, Pot-Bouille XIII, l. 5–6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 7,
+          "reference": "Zola, Pot-Bouille XIII, l. 5–6",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-3-08",
+      "texte": "Ces regards, si différents de ceux de la veille, firent perdre la tête à Mme de Rênal",
+      "cle_normalisee": "ces regards si différents de ceux de la veille firent perdre la tête à mme de rênal",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 2–3",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 8,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 2–3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice3",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 8,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 2–3",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+          "source_sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-4-02",
+      "texte": "la main gauche de Berthe",
+      "cle_normalisee": "la main gauche de berthe",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille VIII, fin de l’extrait",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice4",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 2,
+          "reference": "Zola, Pot-Bouille VIII, fin de l’extrait",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice4.html",
+          "source_sha": "02f5e023eaaae339dd9259852e4be9cfe770cea5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-4-03",
+      "texte": "Julien, indigné de sa lâcheté, se dit",
+      "cle_normalisee": "julien indigné de sa lâcheté se dit",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 28",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice4",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 3,
+          "reference": "Stendhal, Le Rouge et le Noir I, 9, l. 28",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice4.html",
+          "source_sha": "02f5e023eaaae339dd9259852e4be9cfe770cea5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-4-05",
+      "texte": "la haine de la domesticité",
+      "cle_normalisee": "la haine de la domesticité",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille XIII, l. 20",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice4",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 5,
+          "reference": "Zola, Pot-Bouille XIII, l. 20",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice4.html",
+          "source_sha": "02f5e023eaaae339dd9259852e4be9cfe770cea5"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-5-01",
+      "texte": "Un coup violent",
+      "cle_normalisee": "un coup violent",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 16–17",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_nature",
+          "question": 1,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 16–17",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 1,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 16–17",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+          "source_sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-6-01",
+      "texte": "la nudité malpropre de l’adultère",
+      "cle_normalisee": "la nudité malpropre de l adultère",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille XIII, l. 18",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice6",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 1,
+          "reference": "Zola, Pot-Bouille XIII, l. 18",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+          "source_sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice6",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 1,
+          "reference": "Zola, Pot-Bouille XIII, l. 18",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+          "source_sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-6-02",
+      "texte": "la perte de son livre qu’il adorait",
+      "cle_normalisee": "la perte de son livre qu il adorait",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 26",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice6",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 2,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+          "source_sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice6",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 2,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 26",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+          "source_sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-6-03",
+      "texte": "une pluie battante de viande gâtée et de légumes aigres",
+      "cle_normalisee": "une pluie battante de viande gâtée et de légumes aigres",
+      "origine": "citation",
+      "source": {
+        "reference": "Zola, Pot-Bouille XIII, l. 21–22",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice6",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 3,
+          "reference": "Zola, Pot-Bouille XIII, l. 21–22",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+          "source_sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice6",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 3,
+          "reference": "Zola, Pot-Bouille XIII, l. 21–22",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+          "source_sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice6",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 4,
+          "reference": "Zola, Pot-Bouille XIII, l. 21–22",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+          "source_sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice6",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 4,
+          "reference": "Zola, Pot-Bouille XIII, l. 21–22",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+          "source_sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-6-05",
+      "texte": "la terrible voix de son père",
+      "cle_normalisee": "la terrible voix de son père",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 14–15",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice6",
+          "competence_id": "grammaire.expansions.identifier_nom_complete",
+          "question": 5,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 14–15",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+          "source_sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice6",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 5,
+          "reference": "Stendhal, Le Rouge et le Noir I, 4, l. 14–15",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+          "source_sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-exp-7-01",
+      "texte": "En approchant de son usine, le père Sorel appela Julien de sa voix de stentor ; personne ne répondit. Il ne vit que ses fils aînés, espèce de géants qui, armés de lourdes haches, équarrissaient les troncs de sapin, qu’ils allaient porter à la scie.",
+      "cle_normalisee": "en approchant de son usine le père sorel appela julien de sa voix de stentor personne ne répondit il ne vit que ses fils aînés espèce de géants qui armés de lourdes haches équarrissaient les troncs de sapin qu ils allaient porter à la scie",
+      "origine": "citation",
+      "source": {
+        "reference": "Stendhal, Le Rouge et le Noir, I, 4 (attribution du site)",
+        "verification": "attribution_importee_non_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-fonctions-nom-exercice7",
+          "competence_id": "grammaire.expansions.reperer_expansion",
+          "question": 1,
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4 (attribution du site)",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice7.html",
+          "source_sha": "5e9d5bff1c9b46c6f351d2c25dab33da79ea887a"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice7",
+          "competence_id": "grammaire.expansions.identifier_nature",
+          "question": 1,
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4 (attribution du site)",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice7.html",
+          "source_sha": "5e9d5bff1c9b46c6f351d2c25dab33da79ea887a"
+        },
+        {
+          "activite_id": "wp-fonctions-nom-exercice7",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "question": 1,
+          "reference": "Stendhal, Le Rouge et le Noir, I, 4 (attribution du site)",
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice7.html",
+          "source_sha": "5e9d5bff1c9b46c6f351d2c25dab33da79ea887a"
         }
       ],
       "audit_doublons": "a_verifier"
