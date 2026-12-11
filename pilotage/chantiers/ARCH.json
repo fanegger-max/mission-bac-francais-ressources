@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-11",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.18 — extraction des sept exercices WP et contrôle index",
-  "prochain_lot": "ARCH-04R.19 — réconciliation des usages extraits avec INDEX, puis récupération des corpus jumeaux",
+  "dernier_lot": "ARCH-04R.19 — index central enrichi",
+  "prochain_lot": "ARCH-04R.20 — retrouver les corpus jumeaux GRAM-05.1 et comparer à l'index actualisé",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -560,6 +560,10 @@
       "tests_techniques": "non reexecutes",
       "validation_pedagogique": "inchangée",
       "integration": "aucune"
+    },
+    "arch04r19": {
+      "etat": "contrôles structurels réussis avant écriture",
+      "integration": "index documentaire uniquement"
     }
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",
@@ -603,6 +607,10 @@
     {
       "id": "ARCH-04R.18",
       "resultat": "50 occurrences, 40 textes distincts; 5 rapprochements exacts, 10 inclusions; index non modifié"
+    },
+    {
+      "id": "ARCH-04R.19",
+      "resultat": "35 nouveaux textes, 15 réutilisations, 96 usages ajoutés; 292 entrées; 10 inclusions à revoir, aucune fusion; sources non vérifiées indépendamment."
     }
   ]
 }
