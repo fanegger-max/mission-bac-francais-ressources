@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.9J — prototype HTML bleu violet, syntaxe JS contrôlée",
-  "prochain_lot": "ARCH-04R.9K — tokenisation sans indice visuel, schémas graphiques, recette navigateur et corpus vert",
+  "dernier_lot": "ARCH-04R.9K — prototype V2, schémas graphiques et mémo",
+  "prochain_lot": "ARCH-04R.9L — tokenisation indépendante des réponses, schémas bleus, historique et recette",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -370,6 +370,9 @@
     },
     {
       "path": "variantes/moteur/gram-005-prototype-v1.html"
+    },
+    {
+      "path": "variantes/moteur/gram-005-prototype-v2.html"
     }
   ],
   "decisions": [
