@@ -12776,6 +12776,102 @@
           "statut": "prepare_non_valide"
         }
       ]
+    },
+    {
+      "id": "corpus-lit-fimg-014",
+      "texte": "La rue assourdissante autour de moi hurlait.",
+      "cle_normalisee": "la rue assourdissante autour de moi hurlait",
+      "origine": "citation",
+      "source": {
+        "auteur": "Charles Baudelaire",
+        "oeuvre": "Les Fleurs du mal",
+        "localisation": "À une passante",
+        "verification": "edition_a_controler"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FIMG-06",
+          "question_id": "LIT-FIMG-014",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ]
+    },
+    {
+      "id": "corpus-lit-fimg-015",
+      "texte": "Il y a des animaux farouches, mâles et femelles, répandus par la campagne",
+      "cle_normalisee": "il y a des animaux farouches mâles et femelles répandus par la campagne",
+      "origine": "citation",
+      "source": {
+        "auteur": "Jean de La Bruyère",
+        "oeuvre": "Les Caractères",
+        "localisation": "De l’homme, remarque 128",
+        "verification": "edition_a_controler"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FIMG-06",
+          "question_id": "LIT-FIMG-015",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ]
+    },
+    {
+      "id": "corpus-lit-fimg-016",
+      "texte": "Je vis cette faucheuse. Elle était dans son champ.",
+      "cle_normalisee": "je vis cette faucheuse elle était dans son champ",
+      "origine": "citation",
+      "source": {
+        "auteur": "Victor Hugo",
+        "oeuvre": "Les Contemplations",
+        "localisation": "Mors",
+        "verification": "edition_a_controler"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FIMG-06",
+          "question_id": "LIT-FIMG-016",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ]
+    },
+    {
+      "id": "corpus-lit-fimg-017",
+      "texte": "La Lune s’attristait.",
+      "cle_normalisee": "la lune s attristait",
+      "origine": "citation",
+      "source": {
+        "auteur": "Stéphane Mallarmé",
+        "oeuvre": "Poésies",
+        "localisation": "Apparition",
+        "verification": "edition_a_controler"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FIMG-06",
+          "question_id": "LIT-FIMG-017",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ]
     }
   ],
   "exclusions": [
