@@ -1,0 +1,369 @@
+{
+  "id": "LOT-LIT-BILAN-15",
+  "statut": "brouillon_archive_non_homologue",
+  "familles": [
+    "Construction",
+    "Mots",
+    "Images",
+    "Atténuation"
+  ],
+  "consigne": "Identifier une famille, une figure recevable et son effet.",
+  "questions": [
+    {
+      "id": "LIT-BILAN-001",
+      "texte": "Je vis, je meurs ; je me brûle et me noie.",
+      "origine": "citation_candidate",
+      "source": {
+        "auteur": "Louise Labé",
+        "oeuvre": "Sonnets",
+        "localisation": "VIII",
+        "verification": "edition_a_controler"
+      },
+      "famille_principale": 0,
+      "reponses": [
+        {
+          "famille": 0,
+          "figure": "Antithèse"
+        },
+        {
+          "famille": 0,
+          "figure": "Parallélisme"
+        }
+      ],
+      "effet": "Exprimer les contradictions de la passion.",
+      "correction": "Les verbes opposés et les structures répétées traduisent les tensions amoureuses.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": null,
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-002",
+      "texte": "L’odeur et la saveur restent encore longtemps, comme des âmes",
+      "origine": "citation_candidate",
+      "source": {
+        "auteur": "Marcel Proust",
+        "oeuvre": "Du côté de chez Swann",
+        "localisation": "Combray",
+        "verification": "edition_a_controler"
+      },
+      "famille_principale": 2,
+      "reponses": [
+        {
+          "famille": 2,
+          "figure": "Comparaison"
+        }
+      ],
+      "effet": "Suggérer la persistance des sensations.",
+      "correction": "Comme rapproche les sensations des âmes.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": null,
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-003",
+      "texte": "La chose la plus étonnante, la plus surprenante, la plus merveilleuse",
+      "origine": "citation_candidate",
+      "source": {
+        "auteur": "Madame de Sévigné",
+        "oeuvre": "Correspondance",
+        "localisation": "15 décembre 1670",
+        "verification": "edition_a_controler"
+      },
+      "famille_principale": 1,
+      "reponses": [
+        {
+          "famille": 1,
+          "figure": "Hyperbole"
+        },
+        {
+          "famille": 0,
+          "figure": "Gradation"
+        },
+        {
+          "famille": 0,
+          "figure": "Énumération"
+        },
+        {
+          "famille": 0,
+          "figure": "Parallélisme"
+        }
+      ],
+      "effet": "Susciter la curiosité.",
+      "correction": "Les superlatifs amplifient la nouvelle; la répétition syntaxique et l'accumulation sont nettes; une progression est recevable.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": null,
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-004",
+      "texte": "Non, monsieur, je ne vous hais pas.",
+      "origine": "citation_candidate",
+      "source": {
+        "auteur": "Marivaux",
+        "oeuvre": "La Vie de Marianne",
+        "localisation": "passage à retrouver",
+        "verification": "edition_a_controler"
+      },
+      "famille_principale": 3,
+      "reponses": [
+        {
+          "famille": 3,
+          "figure": "Litote"
+        }
+      ],
+      "effet": "Suggérer une inclination amoureuse.",
+      "correction": "La négation de la haine peut suggérer l'amour si le contexte le confirme.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": "Contexte amoureux à vérifier",
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-005",
+      "texte": "Rien n’était si beau, si leste, si brillant, si bien ordonné que les deux armées.",
+      "origine": "citation_candidate",
+      "source": {
+        "auteur": "Voltaire",
+        "oeuvre": "Candide",
+        "localisation": "III",
+        "verification": "edition_a_controler"
+      },
+      "famille_principale": 0,
+      "reponses": [
+        {
+          "famille": 0,
+          "figure": "Énumération"
+        },
+        {
+          "famille": 0,
+          "figure": "Parallélisme"
+        },
+        {
+          "famille": 1,
+          "figure": "Hyperbole"
+        }
+      ],
+      "effet": "Construire une représentation séduisante de la guerre.",
+      "correction": "Accumulation et répétition de si; amplification ironique.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": null,
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-006",
+      "texte": "Bergère ô tour Eiffel le troupeau des ponts bêle ce matin",
+      "origine": "citation_candidate",
+      "source": {
+        "auteur": "Guillaume Apollinaire",
+        "oeuvre": "Alcools",
+        "localisation": "Zone",
+        "verification": "edition_a_controler"
+      },
+      "famille_principale": 2,
+      "reponses": [
+        {
+          "famille": 2,
+          "figure": "Métaphore"
+        }
+      ],
+      "effet": "Transformer la ville en paysage pastoral.",
+      "correction": "La tour et les ponts sont assimilés à une bergère et un troupeau.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": null,
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-007",
+      "texte": "De tes pavots la douce violence",
+      "origine": "citation_candidate",
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": "attribution à contrôler",
+        "localisation": "passage à retrouver",
+        "verification": "edition_a_controler"
+      },
+      "famille_principale": 1,
+      "reponses": [
+        {
+          "famille": 1,
+          "figure": "Oxymore"
+        }
+      ],
+      "effet": "Associer douceur et puissance du sommeil.",
+      "correction": "Douce et violence associent des notions opposées.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": null,
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-008",
+      "texte": "Elle n'est plus.",
+      "origine": "exemple_construit",
+      "source": null,
+      "famille_principale": 3,
+      "reponses": [
+        {
+          "famille": 3,
+          "figure": "Euphémisme"
+        }
+      ],
+      "effet": "Adoucir l'annonce de la mort.",
+      "correction": "Dans un contexte de décès, la mort est évoquée indirectement.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": "Annonce d'un décès",
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-009",
+      "texte": "L’homme est né libre, et partout il est dans les fers.",
+      "origine": "citation_candidate",
+      "source": {
+        "auteur": "Jean-Jacques Rousseau",
+        "oeuvre": "Du contrat social",
+        "localisation": "I, 1",
+        "verification": "edition_a_controler"
+      },
+      "famille_principale": 0,
+      "reponses": [
+        {
+          "famille": 0,
+          "figure": "Antithèse"
+        },
+        {
+          "famille": 2,
+          "figure": "Métaphore"
+        }
+      ],
+      "effet": "Opposer la liberté naturelle à l'asservissement social.",
+      "correction": "Libre s'oppose à dans les fers, image de la servitude.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": null,
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-010",
+      "texte": "La vérité est en marche et rien ne l’arrêtera.",
+      "origine": "citation_candidate",
+      "source": {
+        "auteur": "Émile Zola",
+        "oeuvre": "J'accuse… !",
+        "localisation": "fin de la lettre",
+        "verification": "edition_a_controler"
+      },
+      "famille_principale": 2,
+      "reponses": [
+        {
+          "famille": 2,
+          "figure": "Personnification"
+        },
+        {
+          "famille": 2,
+          "figure": "Métaphore"
+        }
+      ],
+      "effet": "Présenter le triomphe de la vérité comme inéluctable.",
+      "correction": "La vérité abstraite est présentée comme une force en mouvement.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": null,
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-011",
+      "texte": "Tous les hommes sont menteurs, inconstants, faux, bavards, hypocrites, orgueilleux et lâches",
+      "origine": "citation_candidate",
+      "source": {
+        "auteur": "Alfred de Musset",
+        "oeuvre": "On ne badine pas avec l'amour",
+        "localisation": "II, 5",
+        "verification": "edition_a_controler"
+      },
+      "famille_principale": 1,
+      "reponses": [
+        {
+          "famille": 1,
+          "figure": "Hyperbole"
+        },
+        {
+          "famille": 0,
+          "figure": "Énumération"
+        }
+      ],
+      "effet": "Exprimer une vision excessivement négative des hommes.",
+      "correction": "Tous généralise abusivement; la liste accumule les défauts.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": null,
+      "rapprochements": []
+    },
+    {
+      "id": "LIT-BILAN-012",
+      "texte": "Il nous a quittés.",
+      "origine": "exemple_construit",
+      "source": null,
+      "famille_principale": 3,
+      "reponses": [
+        {
+          "famille": 3,
+          "figure": "Euphémisme"
+        }
+      ],
+      "effet": "Éviter de nommer directement la mort.",
+      "correction": "Dans un contexte de deuil, quitter désigne indirectement le décès.",
+      "bareme": [
+        1,
+        1,
+        1
+      ],
+      "contexte": "Annonce d'un décès",
+      "rapprochements": []
+    }
+  ],
+  "score_max": 36,
+  "limites": [
+    "Références non vérifiées indépendamment; deux exemples construits provisoires; attribution Molière et contexte Marivaux à confirmer.",
+    "Choix d'effets et aperçu HTML non archivés; index non modifié pour les citations candidates; couverture partielle.",
+    "Aucune intégration ni test navigateur."
+  ]
+}
