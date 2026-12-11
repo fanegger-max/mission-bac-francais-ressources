@@ -109,6 +109,15 @@
         "corpus/index.json"
       ],
       "limites": "Lots 02 et 04 non archivés; aperçu conversation; tests non exécutés"
+    },
+    {
+      "id": "LOT-LIT-FIMG-06",
+      "resultat": "4 questions préparées, 355 entrées indexées sur branche",
+      "fichiers": [
+        "corpus/notions/figures-images-lot-06.json",
+        "corpus/index.json"
+      ],
+      "limites": "Sources exactes à contrôler avant validation; couverture index partielle; aperçu conversation; lots 02 et 04 non archivés."
     }
   ],
   "decisions": [
@@ -148,6 +157,6 @@
   },
   "publication": "Fiche de pilotage uniquement ; aucun déploiement WordPress, moteur, espace enseignant, aucune modification des contrats communs et aucun appel Codex.",
   "regle": "Renseigner uniquement des faits vérifiés ; conserver les décisions et identifiants existants ; ne pas inclure de données personnelles ; actualiser cette fiche après chaque lot significatif, après relecture de main et avec le SHA courant.",
-  "dernier_lot_litterature": "LOT-LIT-FIMG-05 — préparé non validé",
+  "dernier_lot_litterature": "LOT-LIT-FIMG-06 — préparé non validé",
   "limites_litterature": "Bilan site vérifié directement; autres corpus littéraires moteur et enseignant non importés et risque de répétition résiduel. Aucun test navigateur ni intégration."
 }
