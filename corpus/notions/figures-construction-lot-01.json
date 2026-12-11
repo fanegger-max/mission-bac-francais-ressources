@@ -1,0 +1,236 @@
+{
+  "id": "LOT-LIT-FCONST-01",
+  "version": 1,
+  "domaine": "litterature",
+  "notion": "figures_de_construction",
+  "modele": {
+    "source": "mission-bac-exercices/figures-construction/index.html",
+    "interaction": "choix_unique_figure_puis_choix_unique_effet",
+    "charte": "même esprit graphique que le bilan existant, aperçu isolé; pas de modification de composants communs"
+  },
+  "supports_cibles": [
+    "moteur_autonome",
+    "espace_enseignant"
+  ],
+  "support_site": "bilan_site_existant_conserve",
+  "etat": {
+    "prepare": true,
+    "validation_pedagogique": false,
+    "test_technique": "non_execute",
+    "integration_effective": false,
+    "publication": false
+  },
+  "controle": {
+    "deja_presents_site_construction": 10,
+    "figures_couvertes_site": [
+      "gradation",
+      "antithèse",
+      "chiasme",
+      "anaphore",
+      "répétition",
+      "énumération",
+      "parallélisme"
+    ],
+    "index_central": "338_entrees_couverture_partielle",
+    "doublons_exacts_avec_index": "aucun_pour_ces_citations",
+    "doublons_avec_bilan_construction": "aucun_extrait_identique",
+    "verification_autres_supports": "non_exhaustive"
+  },
+  "regles": {
+    "bareme": "1 point identification et 1 point interprétation, soit 10 points",
+    "statut_question": "à valider par enseignante",
+    "pas_de_deploiement": true
+  },
+  "questions": [
+    {
+      "id": "LIT-FCONST-011",
+      "corpus_id": "corpus-lit-fconst-011",
+      "citation": "Tel qui rit vendredi, dimanche pleurera.",
+      "auteur": "Jean Racine",
+      "oeuvre": "Les Plaideurs",
+      "localisation": "acte I, scène 1",
+      "source_url": "https://fr.wikisource.org/wiki/Page:Racine_%C5%92uvres_compl%C3%A8tes_1827_tome_2.djvu/17",
+      "figure": "Chiasme",
+      "choix": [
+        "Chiasme",
+        "Parallélisme",
+        "Anaphore",
+        "Gradation"
+      ],
+      "aide": "Compare la place des verbes et des indications temporelles.",
+      "correction": "Disposition croisée : « rit » (verbe), « vendredi » (temps), « dimanche » (temps), « pleurera » (verbe), soit ABBA. L’opposition entre rire et pleurer constitue également une antithèse.",
+      "effets": [
+        "Souligner le renversement possible du bonheur en malheur.",
+        "Exprimer une augmentation progressive de la joie.",
+        "Décrire la longueur de la semaine."
+      ],
+      "effet_attendu": 0,
+      "interpretation": "La symétrie inversée rend sensible l’instabilité des situations humaines. On accepte aussi « antithèse » si l’élève justifie ce procédé dans une réponse ouverte.",
+      "points": 2,
+      "competences": [
+        "litterature.figures.identifier",
+        "litterature.figures.interpreter"
+      ],
+      "consignes": [
+        "Identifie la figure de style dans cet extrait.",
+        "Quel effet produit-elle dans cet extrait ?"
+      ],
+      "correction_aide": "L’élève peut demander l’indice avant de répondre ; la correction donne le procédé et son effet.",
+      "statut": "prepare_non_valide",
+      "verification_citation": "source_edition_en_ligne_verifiee",
+      "difficulté": "intermédiaire"
+    },
+    {
+      "id": "LIT-FCONST-012",
+      "corpus_id": "corpus-lit-fconst-012",
+      "citation": "Il pleure dans mon cœur\nComme il pleut sur la ville ;",
+      "auteur": "Paul Verlaine",
+      "oeuvre": "Romances sans paroles",
+      "localisation": "« Ariettes oubliées », III",
+      "source_url": "https://fr.wikisource.org/wiki/Romances_sans_paroles_%281891%29/Il_pleure_dans_mon_c%C5%93ur",
+      "figure": "Parallélisme",
+      "choix": [
+        "Parallélisme",
+        "Chiasme",
+        "Gradation",
+        "Énumération"
+      ],
+      "aide": "Compare « il pleure dans mon cœur » et « il pleut sur la ville ».",
+      "correction": "Les deux propositions reprennent le schéma « il + verbe + complément de lieu ». La ressemblance phonique entre « pleure » et « pleut » renforce ce rapprochement. L’extrait comporte aussi une comparaison introduite par « comme ».",
+      "effets": [
+        "Associer la pluie extérieure à la tristesse intérieure.",
+        "Opposer les deux paysages.",
+        "Accélérer le rythme d’une action."
+      ],
+      "effet_attendu": 0,
+      "interpretation": "La similitude des structures rapproche le paysage pluvieux de l’émotion du sujet lyrique.",
+      "points": 2,
+      "competences": [
+        "litterature.figures.identifier",
+        "litterature.figures.interpreter"
+      ],
+      "consignes": [
+        "Identifie la figure de style dans cet extrait.",
+        "Quel effet produit-elle dans cet extrait ?"
+      ],
+      "correction_aide": "L’élève peut demander l’indice avant de répondre ; la correction donne le procédé et son effet.",
+      "statut": "prepare_non_valide",
+      "verification_citation": "source_edition_en_ligne_verifiee",
+      "difficulté": "intermédiaire"
+    },
+    {
+      "id": "LIT-FCONST-013",
+      "corpus_id": "corpus-lit-fconst-013",
+      "citation": "Rome, l’unique objet de mon ressentiment !\nRome, à qui vient ton bras d’immoler mon amant !\nRome qui t’a vu naître, et que ton cœur adore !\nRome enfin que je hais parce qu’elle t’honore !",
+      "auteur": "Pierre Corneille",
+      "oeuvre": "Horace",
+      "localisation": "acte IV, scène 5",
+      "source_url": "https://fr.wikisource.org/wiki/Corneille%2C_Pierre_-_%C5%92uvres%2C_Marty-Laveaux%2C_1862%2C_tome_3/Horace/Acte_IV",
+      "figure": "Anaphore",
+      "choix": [
+        "Anaphore",
+        "Chiasme",
+        "Parallélisme",
+        "Gradation"
+      ],
+      "aide": "Quel mot revient à l’ouverture de chacun des quatre vers ?",
+      "correction": "La répétition de « Rome » en tête de quatre vers constitue une anaphore.",
+      "effets": [
+        "Concentrer et intensifier l’accusation de Camille contre Rome.",
+        "Exprimer une admiration pour la cité.",
+        "Atténuer la colère de Camille."
+      ],
+      "effet_attendu": 0,
+      "interpretation": "Camille désigne Rome comme la cause de la mort de son amant et comme la cible de sa haine.",
+      "points": 2,
+      "competences": [
+        "litterature.figures.identifier",
+        "litterature.figures.interpreter"
+      ],
+      "consignes": [
+        "Identifie la figure de style dans cet extrait.",
+        "Quel effet produit-elle dans cet extrait ?"
+      ],
+      "correction_aide": "L’élève peut demander l’indice avant de répondre ; la correction donne le procédé et son effet.",
+      "statut": "prepare_non_valide",
+      "verification_citation": "source_edition_en_ligne_verifiee",
+      "difficulté": "intermédiaire"
+    },
+    {
+      "id": "LIT-FCONST-014",
+      "corpus_id": "corpus-lit-fconst-014",
+      "citation": "Va, cours, vole, et nous venge.",
+      "auteur": "Pierre Corneille",
+      "oeuvre": "Le Cid",
+      "localisation": "acte I, scène 5",
+      "source_url": "https://fr.wikisource.org/wiki/Le_Cid/%C3%89dition_Marty-Laveaux/Acte_I",
+      "figure": "Gradation",
+      "choix": [
+        "Gradation",
+        "Anaphore",
+        "Parallélisme",
+        "Chiasme"
+      ],
+      "aide": "Les trois premiers verbes expriment-ils une intensité croissante ?",
+      "correction": "« Va », « cours », « vole » forment une gradation ascendante, qui accélère imaginairement le déplacement demandé à Rodrigue.",
+      "effets": [
+        "Exprimer l’urgence et la pression de l’appel à la vengeance.",
+        "Montrer l’hésitation du père.",
+        "Évoquer un voyage paisible."
+      ],
+      "effet_attendu": 0,
+      "interpretation": "L’enchaînement des impératifs traduit l’urgence de l’action attendue et l’emportement du père.",
+      "points": 2,
+      "competences": [
+        "litterature.figures.identifier",
+        "litterature.figures.interpreter"
+      ],
+      "consignes": [
+        "Identifie la figure de style dans cet extrait.",
+        "Quel effet produit-elle dans cet extrait ?"
+      ],
+      "correction_aide": "L’élève peut demander l’indice avant de répondre ; la correction donne le procédé et son effet.",
+      "statut": "prepare_non_valide",
+      "verification_citation": "source_edition_en_ligne_verifiee",
+      "difficulté": "intermédiaire"
+    },
+    {
+      "id": "LIT-FCONST-015",
+      "corpus_id": "corpus-lit-fconst-015",
+      "citation": "Le lait tombe ; adieu veau, vache, cochon, couvée ;",
+      "auteur": "Jean de La Fontaine",
+      "oeuvre": "Fables",
+      "localisation": "livre VII, « La Laitière et le Pot au lait »",
+      "source_url": "https://fr.wikisource.org/wiki/La_Laiti%C3%A8re_et_le_Pot_au_lait",
+      "figure": "Énumération",
+      "choix": [
+        "Énumération",
+        "Anaphore",
+        "Chiasme",
+        "Antithèse"
+      ],
+      "aide": "Observe la succession des noms d’animaux.",
+      "correction": "Les quatre noms « veau, vache, cochon, couvée » forment une énumération des biens imaginés par Perrette.",
+      "effets": [
+        "Faire sentir la disparition soudaine de tous les projets de Perrette.",
+        "Montrer une richesse déjà acquise.",
+        "Décrire méthodiquement un élevage existant."
+      ],
+      "effet_attendu": 0,
+      "interpretation": "L’accumulation rend saisissante l’annulation de ses rêves de fortune lorsque le pot se brise.",
+      "points": 2,
+      "competences": [
+        "litterature.figures.identifier",
+        "litterature.figures.interpreter"
+      ],
+      "consignes": [
+        "Identifie la figure de style dans cet extrait.",
+        "Quel effet produit-elle dans cet extrait ?"
+      ],
+      "correction_aide": "L’élève peut demander l’indice avant de répondre ; la correction donne le procédé et son effet.",
+      "statut": "prepare_non_valide",
+      "verification_citation": "source_edition_en_ligne_verifiee",
+      "difficulté": "intermédiaire"
+    }
+  ]
+}
