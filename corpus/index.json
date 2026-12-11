@@ -155,6 +155,13 @@
     "espace_enseignant_expansions_v55": {
       "occurrences": 46,
       "limites": "Extraction des textes visibles dans les extraits de recherche V55; pas de confirmation de déploiement, ni inventaire exhaustif. Questions comparatives conservées ensemble."
+    },
+    "litterature_figures_construction": {
+      "lot": "LOT-LIT-FCONST-01",
+      "questions_ajoutees": 5,
+      "statut": "prepare_non_valide",
+      "site_bilan_reference": "mission-bac-exercices/figures-construction/index.html",
+      "limites": "Couverture du moteur et de l'espace enseignant non exhaustive; ressources non déployées."
     }
   },
   "entrees": [
@@ -12434,6 +12441,136 @@
         }
       ],
       "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-lit-fconst-011",
+      "texte": "Tel qui rit vendredi, dimanche pleurera.",
+      "cle_normalisee": "tel qui rit vendredi dimanche pleurera",
+      "origine": "citation",
+      "source": {
+        "auteur": "Jean Racine",
+        "oeuvre": "Les Plaideurs",
+        "localisation": "acte I, scène 1",
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_%C5%92uvres_compl%C3%A8tes_1827_tome_2.djvu/17",
+        "verification": "edition_en_ligne_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FCONST-01",
+          "question_id": "LIT-FCONST-011",
+          "competence_id": "litterature.figures.identifier_et_interpreter",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ],
+      "audit_doublons": "bilan_site_verifie_index_partiel_autres_supports_a_confirmer"
+    },
+    {
+      "id": "corpus-lit-fconst-012",
+      "texte": "Il pleure dans mon cœur\nComme il pleut sur la ville ;",
+      "cle_normalisee": "il pleure dans mon cœur comme il pleut sur la ville",
+      "origine": "citation",
+      "source": {
+        "auteur": "Paul Verlaine",
+        "oeuvre": "Romances sans paroles",
+        "localisation": "« Ariettes oubliées », III",
+        "url": "https://fr.wikisource.org/wiki/Romances_sans_paroles_%281891%29/Il_pleure_dans_mon_c%C5%93ur",
+        "verification": "edition_en_ligne_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FCONST-01",
+          "question_id": "LIT-FCONST-012",
+          "competence_id": "litterature.figures.identifier_et_interpreter",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ],
+      "audit_doublons": "bilan_site_verifie_index_partiel_autres_supports_a_confirmer"
+    },
+    {
+      "id": "corpus-lit-fconst-013",
+      "texte": "Rome, l’unique objet de mon ressentiment !\nRome, à qui vient ton bras d’immoler mon amant !\nRome qui t’a vu naître, et que ton cœur adore !\nRome enfin que je hais parce qu’elle t’honore !",
+      "cle_normalisee": "rome l unique objet de mon ressentiment rome à qui vient ton bras d immoler mon amant rome qui t a vu naître et que ton cœur adore rome enfin que je hais parce qu elle t honore",
+      "origine": "citation",
+      "source": {
+        "auteur": "Pierre Corneille",
+        "oeuvre": "Horace",
+        "localisation": "acte IV, scène 5",
+        "url": "https://fr.wikisource.org/wiki/Corneille%2C_Pierre_-_%C5%92uvres%2C_Marty-Laveaux%2C_1862%2C_tome_3/Horace/Acte_IV",
+        "verification": "edition_en_ligne_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FCONST-01",
+          "question_id": "LIT-FCONST-013",
+          "competence_id": "litterature.figures.identifier_et_interpreter",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ],
+      "audit_doublons": "bilan_site_verifie_index_partiel_autres_supports_a_confirmer"
+    },
+    {
+      "id": "corpus-lit-fconst-014",
+      "texte": "Va, cours, vole, et nous venge.",
+      "cle_normalisee": "va cours vole et nous venge",
+      "origine": "citation",
+      "source": {
+        "auteur": "Pierre Corneille",
+        "oeuvre": "Le Cid",
+        "localisation": "acte I, scène 5",
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/%C3%89dition_Marty-Laveaux/Acte_I",
+        "verification": "edition_en_ligne_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FCONST-01",
+          "question_id": "LIT-FCONST-014",
+          "competence_id": "litterature.figures.identifier_et_interpreter",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ],
+      "audit_doublons": "bilan_site_verifie_index_partiel_autres_supports_a_confirmer"
+    },
+    {
+      "id": "corpus-lit-fconst-015",
+      "texte": "Le lait tombe ; adieu veau, vache, cochon, couvée ;",
+      "cle_normalisee": "le lait tombe adieu veau vache cochon couvée",
+      "origine": "citation",
+      "source": {
+        "auteur": "Jean de La Fontaine",
+        "oeuvre": "Fables",
+        "localisation": "livre VII, « La Laitière et le Pot au lait »",
+        "url": "https://fr.wikisource.org/wiki/La_Laiti%C3%A8re_et_le_Pot_au_lait",
+        "verification": "edition_en_ligne_verifiee"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FCONST-01",
+          "question_id": "LIT-FCONST-015",
+          "competence_id": "litterature.figures.identifier_et_interpreter",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ],
+      "audit_doublons": "bilan_site_verifie_index_partiel_autres_supports_a_confirmer"
     }
   ],
   "exclusions": [
