@@ -1,0 +1,1029 @@
+{
+  "statut": "extraction_source_a_reconcilier_avec_index_unique",
+  "sources": [
+    {
+      "path": "fonctions-nom-exercice1.html",
+      "sha": "baae4d750cf662680218a2d53e47d6ea81da9b4c",
+      "n": 12
+    },
+    {
+      "path": "fonctions-nom-exercice2.html",
+      "sha": "22e2e5e5672c81a04dc34c02c94e8b7bfcc9525e",
+      "n": 11
+    },
+    {
+      "path": "fonctions-nom-exercice3.html",
+      "sha": "3f5714899a671c2cda596c4e5bf03b0aa689b3bb",
+      "n": 8
+    },
+    {
+      "path": "fonctions-nom-exercice4.html",
+      "sha": "02f5e023eaaae339dd9259852e4be9cfe770cea5",
+      "n": 5
+    },
+    {
+      "path": "fonctions-nom-exercice5.html",
+      "sha": "1170ab79f0915f2c03e46399ed322cddb24cfb6e",
+      "n": 8
+    },
+    {
+      "path": "fonctions-nom-exercice6.html",
+      "sha": "51896f6f612229a196e0f6bcebde1e9679b3ff37",
+      "n": 5
+    },
+    {
+      "path": "fonctions-nom-exercice7.html",
+      "sha": "5e9d5bff1c9b46c6f351d2c25dab33da79ea887a",
+      "n": 1
+    }
+  ],
+  "total": 50,
+  "uniques_normalises": 40,
+  "occurrences": [
+    {
+      "question": 1,
+      "texte": "les panneaux de faux marbre",
+      "reference": "1. Zola, Pot-Bouille I, l. 3",
+      "correction": {
+        "k": [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 2,
+      "texte": "Un tapis rouge",
+      "reference": "2. Zola, Pot-Bouille I, l. 5",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 3,
+      "texte": "une étroite banquette de velours",
+      "reference": "3. Zola, Pot-Bouille I, l. 25",
+      "correction": {
+        "k": [
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 4,
+      "texte": "un silence embarrassé",
+      "reference": "4. Zola, Pot-Bouille VIII, l. 9",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 5,
+      "texte": "les eaux grasses",
+      "reference": "5. Zola, Pot-Bouille XIII, l. 6",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 6,
+      "texte": "une blague ordurière",
+      "reference": "6. Zola, Pot-Bouille XIII, l. 10",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 7,
+      "texte": "de lourdes haches",
+      "reference": "7. Stendhal, Le Rouge et le Noir I, 4, l. 3",
+      "correction": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 8,
+      "texte": "des copeaux énormes",
+      "reference": "8. Stendhal, Le Rouge et le Noir I, 4, l. 5",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 9,
+      "texte": "sa mortelle angoisse",
+      "reference": "9. Stendhal, Le Rouge et le Noir I, 9, l. 20",
+      "correction": {
+        "k": [
+          0,
+          1,
+          2
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 10,
+      "texte": "le moment décisif",
+      "reference": "10. Stendhal, Le Rouge et le Noir I, 9, l. 12",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 11,
+      "texte": "la poutre transversale qui soutenait le toit",
+      "reference": "11. Stendhal, Le Rouge et le Noir I, 4, l. 16",
+      "correction": {
+        "k": [
+          0,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": "Proposition subordonnée relative",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 12,
+      "texte": "un calepin où il inscrivait ses dépenses",
+      "reference": "12. Zola, Pot-Bouille VIII, l. 23",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": "Proposition subordonnée relative",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice1.html"
+    },
+    {
+      "question": 1,
+      "texte": "les panneaux de faux marbre",
+      "reference": "1. Zola, Pot-Bouille I, l. 3",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 2,
+      "texte": "une étroite banquette de velours",
+      "reference": "2. Zola, Pot-Bouille I, l. 25",
+      "correction": {
+        "k": [
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 3,
+      "texte": "le commandement de Dieu",
+      "reference": "3. Zola, Pot-Bouille VIII, l. 7",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 4,
+      "texte": "la direction de son regard",
+      "reference": "4. Zola, Pot-Bouille VIII, l. 12",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 5,
+      "texte": "les secrets de toilette",
+      "reference": "5. Zola, Pot-Bouille XIII, l. 10",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 6,
+      "texte": "les fonds de casserole",
+      "reference": "6. Zola, Pot-Bouille XIII, l. 16",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 7,
+      "texte": "les troncs de sapin",
+      "reference": "7. Stendhal, Le Rouge et le Noir I, 4, l. 3",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 8,
+      "texte": "cette manie de lecture",
+      "reference": "8. Stendhal, Le Rouge et le Noir I, 4, l. 11",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 9,
+      "texte": "les leçons des enfants",
+      "reference": "9. Stendhal, Le Rouge et le Noir I, 9, l. 9",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 10,
+      "texte": "l’horloge du château",
+      "reference": "10. Stendhal, Le Rouge et le Noir I, 9, l. 27",
+      "correction": {
+        "k": [
+          2,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 11,
+      "texte": "son air d’aimer les femmes",
+      "reference": "11. Zola, Pot-Bouille XIII, l. 25–26",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel infinitif",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice2.html"
+    },
+    {
+      "question": 1,
+      "texte": "une figure de femme, une sorte de Napolitaine toute dorée",
+      "reference": "1. Zola, Pot-Bouille I, l. 1–2",
+      "correction": {
+        "k": [
+          0,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": "Groupe nominal",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice3.html"
+    },
+    {
+      "question": 2,
+      "texte": "le propriétaire lui-même, un ancien notaire de Versailles",
+      "reference": "2. Zola, Pot-Bouille I, l. 19–20",
+      "correction": {
+        "k": [
+          0,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": "Groupe nominal",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice3.html"
+    },
+    {
+      "question": 3,
+      "texte": "son gendre, M. Duveyrier",
+      "reference": "3. Zola, Pot-Bouille I, l. 20",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "t": "Groupe nominal",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice3.html"
+    },
+    {
+      "question": 4,
+      "texte": "L’abbé Mauduit, étonné, avait suivi la direction de son regard",
+      "reference": "4. Zola, Pot-Bouille VIII, l. 12",
+      "correction": {
+        "k": [
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "t": "Participe passé employé comme adjectif",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice3.html"
+    },
+    {
+      "question": 5,
+      "texte": "Les dames, pâles et graves, ne quittaient plus Octave des yeux.",
+      "reference": "5. Zola, Pot-Bouille VIII, l. 15",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "t": "Adjectifs coordonnés",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice3.html"
+    },
+    {
+      "question": 6,
+      "texte": "Un tapis rouge, retenu par des tringles de cuivre, couvrait les marches.",
+      "reference": "6. Zola, Pot-Bouille I, l. 5–6",
+      "correction": {
+        "k": [
+          0,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "t": "Groupe participial",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice3.html"
+    },
+    {
+      "question": 7,
+      "texte": "leurs amours, si soigneusement cachées, traînaient au milieu des épluchures",
+      "reference": "7. Zola, Pot-Bouille XIII, l. 5–6",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "t": "Groupe participial",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice3.html"
+    },
+    {
+      "question": 8,
+      "texte": "Ces regards, si différents de ceux de la veille, firent perdre la tête à Mme de Rênal",
+      "reference": "8. Stendhal, Le Rouge et le Noir I, 9, l. 2–3",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "t": "Groupe adjectival",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice3.html"
+    },
+    {
+      "question": 1,
+      "texte": "une colère impuissante",
+      "reference": "1. Zola, Pot-Bouille XIII, l. 1",
+      "correction": {
+        "k": [
+          0,
+          4,
+          1
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice4.html"
+    },
+    {
+      "question": 2,
+      "texte": "la main gauche de Berthe",
+      "reference": "2. Zola, Pot-Bouille VIII, fin de l’extrait",
+      "correction": {
+        "k": [
+          0,
+          4,
+          0,
+          2,
+          2
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice4.html"
+    },
+    {
+      "question": 3,
+      "texte": "Julien, indigné de sa lâcheté, se dit",
+      "reference": "3. Stendhal, Le Rouge et le Noir I, 9, l. 28",
+      "correction": {
+        "k": [
+          4,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0
+        ],
+        "t": "Groupe participial",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice4.html"
+    },
+    {
+      "question": 4,
+      "texte": "le livre que tenait Julien",
+      "reference": "4. Stendhal, Le Rouge et le Noir I, 4, l. 17",
+      "correction": {
+        "k": [
+          0,
+          4,
+          1,
+          1,
+          1
+        ],
+        "t": "Proposition subordonnée relative",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice4.html"
+    },
+    {
+      "question": 5,
+      "texte": "la haine de la domesticité",
+      "reference": "5. Zola, Pot-Bouille XIII, l. 20",
+      "correction": {
+        "k": [
+          0,
+          4,
+          2,
+          2,
+          2
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice4.html"
+    },
+    {
+      "question": 1,
+      "texte": "Un coup violent",
+      "reference": "1. Stendhal, Le Rouge et le Noir I, 4, l. 16–17",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice5.html"
+    },
+    {
+      "question": 2,
+      "texte": "les troncs de sapin",
+      "reference": "2. Stendhal, Le Rouge et le Noir I, 4, l. 3",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice5.html"
+    },
+    {
+      "question": 3,
+      "texte": "la poutre transversale qui soutenait le toit",
+      "reference": "3. Stendhal, Le Rouge et le Noir I, 4, l. 16",
+      "correction": {
+        "k": [
+          0,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": "Proposition subordonnée relative",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice5.html"
+    },
+    {
+      "question": 4,
+      "texte": "L’abbé Mauduit, étonné, avait suivi la direction de son regard",
+      "reference": "4. Zola, Pot-Bouille VIII, l. 12",
+      "correction": {
+        "k": [
+          2,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "t": "Participe passé employé comme adjectif",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice5.html"
+    },
+    {
+      "question": 5,
+      "texte": "le propriétaire lui-même, un ancien notaire de Versailles",
+      "reference": "5. Zola, Pot-Bouille I, l. 19–20",
+      "correction": {
+        "k": [
+          0,
+          2,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": "Groupe nominal",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice5.html"
+    },
+    {
+      "question": 6,
+      "texte": "son air d’aimer les femmes",
+      "reference": "6. Zola, Pot-Bouille XIII, l. 25–26",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1,
+          1
+        ],
+        "t": "Groupe prépositionnel infinitif",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice5.html"
+    },
+    {
+      "question": 7,
+      "texte": "un calepin où il inscrivait ses dépenses",
+      "reference": "7. Zola, Pot-Bouille VIII, l. 23",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": "Proposition subordonnée relative",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice5.html"
+    },
+    {
+      "question": 8,
+      "texte": "Les dames, pâles et graves, ne quittaient plus Octave des yeux.",
+      "reference": "8. Zola, Pot-Bouille VIII, l. 15",
+      "correction": {
+        "k": [
+          0,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "t": "Adjectifs coordonnés",
+        "f": "Apposition"
+      },
+      "source": "fonctions-nom-exercice5.html"
+    },
+    {
+      "question": 1,
+      "texte": "la nudité malpropre de l’adultère",
+      "reference": "1. Zola, Pot-Bouille XIII, l. 18",
+      "correction": {
+        "k": [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice6.html"
+    },
+    {
+      "question": 2,
+      "texte": "la perte de son livre qu’il adorait",
+      "reference": "2. Stendhal, Le Rouge et le Noir I, 4, l. 26",
+      "correction": {
+        "k": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        "t": "Proposition subordonnée relative",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice6.html"
+    },
+    {
+      "question": 3,
+      "texte": "une pluie battante de viande gâtée et de légumes aigres",
+      "reference": "3. Zola, Pot-Bouille XIII, l. 21–22",
+      "correction": {
+        "k": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice6.html"
+    },
+    {
+      "question": 4,
+      "texte": "une pluie battante de viande gâtée et de légumes aigres",
+      "reference": "4. Zola, Pot-Bouille XIII, l. 21–22",
+      "correction": {
+        "k": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "t": "Adjectif",
+        "f": "Épithète"
+      },
+      "source": "fonctions-nom-exercice6.html"
+    },
+    {
+      "question": 5,
+      "texte": "la terrible voix de son père",
+      "reference": "5. Stendhal, Le Rouge et le Noir I, 4, l. 14–15",
+      "correction": {
+        "k": [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        "t": "Groupe prépositionnel nominal",
+        "f": "Complément du nom"
+      },
+      "source": "fonctions-nom-exercice6.html"
+    },
+    {
+      "question": 1,
+      "texte": "En approchant de son usine, le père Sorel appela Julien de sa voix de stentor ; personne ne répondit. Il ne vit que ses fils aînés, espèce de géants qui, armés de lourdes haches, équarrissaient les troncs de sapin, qu’ils allaient porter à la scie.",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 4 (attribution du site)",
+      "analyses": [
+        [
+          12,
+          [
+            [
+              13,
+              14,
+              2,
+              1
+            ]
+          ]
+        ],
+        [
+          24,
+          [
+            [
+              25,
+              25,
+              0,
+              0
+            ],
+            [
+              26,
+              28,
+              1,
+              2
+            ]
+          ]
+        ],
+        [
+          26,
+          [
+            [
+              27,
+              28,
+              2,
+              1
+            ]
+          ]
+        ],
+        [
+          28,
+          [
+            [
+              29,
+              44,
+              3,
+              0
+            ]
+          ]
+        ],
+        [
+          29,
+          [
+            [
+              30,
+              33,
+              4,
+              2
+            ]
+          ]
+        ],
+        [
+          33,
+          [
+            [
+              32,
+              32,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          36,
+          [
+            [
+              37,
+              38,
+              2,
+              1
+            ],
+            [
+              39,
+              44,
+              3,
+              2
+            ]
+          ]
+        ]
+      ],
+      "source": "fonctions-nom-exercice7.html"
+    }
+  ],
+  "limites": [
+    "Attributions du site non vérifiées indépendamment",
+    "Extraction de provenance, pas un second index ni des corpus jumeaux",
+    "Exercice 7 : un texte, neuf analyses"
+  ]
+}
