@@ -1,0 +1,68 @@
+{
+  "id": "LOT-LIT-FATT-07",
+  "version": 1,
+  "domaine": "litterature",
+  "modele_source": "mission-bac-exercices/figures-attenuation/index.html",
+  "supports": [
+    "moteur_autonome",
+    "espace_enseignant"
+  ],
+  "statut": "prepare_non_valide",
+  "tests": "non executes",
+  "integration": false,
+  "consignes": [
+    "Identifie la figure.",
+    "Explicite le sens implicite."
+  ],
+  "bareme": 6,
+  "questions": [
+    {
+      "id": "LIT-FATT-006",
+      "corpus_id": "corpus-lit-fatt-006",
+      "texte": "Va, je ne te hais point.",
+      "origine": "citation",
+      "source": {
+        "auteur": "Pierre Corneille",
+        "oeuvre": "Le Cid",
+        "localisation": "III, 4",
+        "verification": "edition_a_controler"
+      },
+      "reponse": {
+        "figure": "Litote",
+        "sens": "Chimène éprouve toujours de l'amour pour Rodrigue."
+      },
+      "aide": "Que suggère l'absence de haine dans cette scène ?",
+      "correction": "En niant la haine, Chimène laisse entendre son amour.",
+      "points": 2
+    },
+    {
+      "id": "LIT-FATT-007",
+      "corpus_id": "corpus-lit-fatt-007",
+      "texte": "Elle a quitté la vie.",
+      "origine": "exemple_construit",
+      "source": null,
+      "reponse": {
+        "figure": "Euphémisme",
+        "sens": "Elle est morte."
+      },
+      "aide": "Quelle réalité douloureuse cherche-t-on à adoucir ?",
+      "correction": "L'expression atténue la brutalité de l'annonce.",
+      "points": 2
+    },
+    {
+      "id": "LIT-FATT-008",
+      "corpus_id": "corpus-lit-fatt-008",
+      "texte": "Je ne suis pas fâché de vous voir.",
+      "origine": "exemple_construit",
+      "source": null,
+      "reponse": {
+        "figure": "Litote",
+        "sens": "Je suis très heureux de vous voir."
+      },
+      "aide": "Contexte : retrouvailles heureuses.",
+      "correction": "La négation d'un sentiment négatif suggère ici un sentiment positif plus intense.",
+      "points": 2
+    }
+  ],
+  "limites": "Question Shakespeare écartée du corpus archivé : traduction et effet ambigus. Edition Corneille à contrôler. Aperçu conversation uniquement; lots 02 et 04 à archiver."
+}
