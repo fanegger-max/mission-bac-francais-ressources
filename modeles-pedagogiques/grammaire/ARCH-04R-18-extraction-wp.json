@@ -1025,5 +1025,59 @@
     "Attributions du site non vérifiées indépendamment",
     "Extraction de provenance, pas un second index ni des corpus jumeaux",
     "Exercice 7 : un texte, neuf analyses"
-  ]
+  ],
+  "controle_index": {
+    "entrees": 257,
+    "exact": [
+      "la poutre transversale qui soutenait le toit",
+      "un calepin où il inscrivait ses dépenses",
+      "les dames pâles et graves ne quittaient plus octave des yeux",
+      "une colère impuissante",
+      "le livre que tenait julien"
+    ],
+    "inclusions": [
+      {
+        "texte": "une étroite banquette de velours",
+        "id": "corpus-wp-bac-07"
+      },
+      {
+        "texte": "un calepin où il inscrivait ses dépenses",
+        "id": "corpus-wp-bac-51"
+      },
+      {
+        "texte": "les secrets de toilette",
+        "id": "corpus-wp-rel-8-02"
+      },
+      {
+        "texte": "les secrets de toilette",
+        "id": "corpus-wp-bac-56"
+      },
+      {
+        "texte": "les fonds de casserole",
+        "id": "corpus-wp-bac-55"
+      },
+      {
+        "texte": "l horloge du château",
+        "id": "corpus-wp-bac-42"
+      },
+      {
+        "texte": "la nudité malpropre de l adultère",
+        "id": "corpus-wp-rel-2-05"
+      },
+      {
+        "texte": "la nudité malpropre de l adultère",
+        "id": "corpus-wp-bac-55"
+      },
+      {
+        "texte": "en approchant de son usine le père sorel appela julien de sa voix de stentor personne ne répondit il ne vit que ses fils aînés espèce de géants qui armés de lourdes haches équarrissaient les troncs de sapin qu ils allaient porter à la scie",
+        "id": "corpus-wp-bac-26"
+      },
+      {
+        "texte": "en approchant de son usine le père sorel appela julien de sa voix de stentor personne ne répondit il ne vit que ses fils aînés espèce de géants qui armés de lourdes haches équarrissaient les troncs de sapin qu ils allaient porter à la scie",
+        "id": "corpus-wp-bac-27"
+      }
+    ],
+    "normalisation": "NFC, minuscules, ponctuation remplacée par espaces",
+    "limite": "pas de comparaison sémantique"
+  }
 }
