@@ -9,13 +9,13 @@ Avant toute demande Codex, consulter ce registre et la fiche du chantier concern
 |---|---|---|---|
 | C01 | INFRA-04.A | Tests isolés sous PHP 8.2.29, sans installation | **TERMINÉ** : 6/6 lints, 13/13 scénarios, 4/4 accès directs et Node réussis ; intégration WordPress non testée |
 | C02 | INFRA-04.A | Copie inactive et refus par défaut | **Protections réussies ; écart WP-Cron expliqué** par les reprogrammations natives ; copie toujours retirée, attendre validation de la suite |
-| C03 | INFRA-04.A | Consentement local puis activation | Accord distinct après C02 |
-| C04 | INFRA-04.A | Diagnostic, permissions, REST, désactivation, retour arrière, HTTPS | Autorisations distinctes selon plan ; aucun outil actif |
+| C03 | INFRA-04.A | Consentement local puis activation | **TERMINÉE** : activation locale native, menu et diagnostic réussis ; affichage confirmé manuellement ; rapport publié, attendre validation avant C04 |
+| C04 | INFRA-04.A | Diagnostic, permissions, REST, désactivation, retour arrière, HTTPS | **NON COMMENCÉE** ; attendre autorisation distincte après C03 ; aucun outil actif |
 | C05 | ARCH-04R.13 | Recette T01–T12 des six modèles sur les deux supports | En attente ; environnement isolé ; aucune refactorisation |
 | C06 | ARCH | Mutualisation des composants | Après recette et arbitrage, non autorisée à ce stade |
 
 ## Constats
-- MBF Laboratoire accessible. C02 : copie inactive testée puis retirée par précaution ; socle absent à la fin, jamais actif. PR INFRA nº 1 brouillon, branches divergentes : synchronisation à traiter séparément sans écraser les décisions.
+- MBF Laboratoire accessible. Après le retour arrière C02, C03 a été explicitement autorisée et réalisée : MBF Core actif uniquement dans le laboratoire ; configuration initiale sauvegardée hors GitHub. PR INFRA nº 1 brouillon, branches divergentes : synchronisation à traiter séparément sans écraser les décisions.
 - 11 décembre : utilisatrice confirme export ZIP du laboratoire et réimportation dans MBF Restauration Test, affichage et administration avec mêmes réglages. Vérification manuelle rapportée, pas de contrôle automatisé ni d'intégrité exhaustive. ZIP hors Git. Arrêt de la copie recommandé, non confirmé.
 - PHP 8.4.24 isolé : 17 tests et lint 6/6 consignés. PHP 8.2.29 isolé : C01 terminé et réussi (6/6 lints, 13/13 scénarios, 4/4 accès directs, Node) ; **intégration réelle WordPress non validée**.
 - ARCH : six modèles, 18 séries, 216 questions décrites selon bilan R.11 ; parité non établie.
@@ -45,3 +45,6 @@ Mission explicitement autorisée dans le seul laboratoire. Extension reconnue in
 
 ## C02 — Écart WP-Cron expliqué (11 décembre 2026)
 Vérification ciblée terminée, sans répétition des tests positifs. L'écart historique correspond exactement à la reprogrammation normale de quatre événements du cœur WordPress ; aucune tâche MBF ajoutée. Les mêmes types de requêtes HTTP, sur le laboratoire sans MBF, ne changent pas le calendrier lorsqu'aucun événement n'est échu. Les preuves historiques et résultats positifs sont conservés dans le [rapport privé](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/infra-04a-socle/documentation/INFRA-04A-resultats.md), commit [24a8e97](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/24a8e977404356ee64b84a2511d839c0ab10f967). Le motif technique lié à cet écart est levé ; le retrait précédent du plugin reste appliqué. Attendre validation sur la suite, aucune nouvelle copie/activation ni C03. Aucun changement de configuration ni restauration.
+
+## C03 — Activation locale et finalisation après interruption (11 décembre 2026)
+Activation native de MBF Core 0.1.0 réussie uniquement dans le laboratoire, consentement local strict, persistance confirmée. Menu et diagnostic minimal avec connexion base réussis ; accès anonyme refusé, réponse privée no-store ; aucune ressource MBF créée. Affichage de la page et connexion base également confirmés manuellement par l'utilisatrice. La reprise n'a fait que récupérer les preuves et vérifier l'état : sources et environnement inchangés, aucune réinstallation, réactivation ni répétition des tests. [Rapport privé](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/infra-04a-socle/documentation/INFRA-04A-resultats.md), commit [3296340](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/32963402059311d85d363a1c493722d802562694). C03 terminée ; validation attendue avant C04, non commencée. Aucun outil actif modifié, aucun secret ou sauvegarde publié, aucune fusion, aucun déploiement public ni GitHub Actions.
