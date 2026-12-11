@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-11",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.15 — preuves historiques réconciliées et reprise pédagogique préparée",
-  "prochain_lot": "ARCH-04R.16 — audit des références GRAM-05 (expansions du nom) et préparation de transmission GRAM/INDEX",
+  "dernier_lot": "ARCH-04R.16 — audit partiel GRAM-05 et transmission documentée",
+  "prochain_lot": "ARCH-04R.17 — récupération des maquettes GRAM-05.1 et contrôle du modèle",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -414,6 +414,10 @@
     {
       "path": "modeles-pedagogiques/grammaire/ARCH-04R-15-reprise-pedagogique.md",
       "statut": "audit documentaire"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/ARCH-04R-16-audit-gram-05.md",
+      "statut": "audit partiel"
     }
   ],
   "decisions": [
@@ -583,6 +587,10 @@
     {
       "id": "ARCH-04R.15",
       "resultat": "preuves historiques et composants existants recensés; aucune recette nouvelle, aucune production de corpus"
+    },
+    {
+      "id": "ARCH-04R.16",
+      "resultat": "six séries rapportées dans historique, fichiers non localisés; index 257 entrées vérifié; aucune nouvelle production"
     }
   ]
 }
