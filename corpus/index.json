@@ -12571,6 +12571,136 @@
         }
       ],
       "audit_doublons": "bilan_site_verifie_index_partiel_autres_supports_a_confirmer"
+    },
+    {
+      "id": "corpus-lit-fmots-07",
+      "texte": "J’ai plus de souvenirs que si j’avais mille ans.",
+      "cle_normalisee": "j ai plus de souvenirs que si j avais mille ans",
+      "origine": "citation",
+      "source": {
+        "auteur": "Charles Baudelaire",
+        "oeuvre": "Les Fleurs du mal",
+        "localisation": "Spleen, 1857",
+        "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(éd._1857)/Spleen_(«_J’ai_plus_de_souvenirs_que_si_j’avais_mille_ans_»)",
+        "verification": "texte_consulte"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FMOTS-03",
+          "question_id": "LIT-FMOTS-07",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ],
+      "audit_doublons": "exact_index_et_bilan_site_controles_couverture_partielle"
+    },
+    {
+      "id": "corpus-lit-fmots-08",
+      "texte": "Cette obscure clarté qui tombe des étoiles",
+      "cle_normalisee": "cette obscure clarté qui tombe des étoiles",
+      "origine": "citation",
+      "source": {
+        "auteur": "Pierre Corneille",
+        "oeuvre": "Le Cid",
+        "localisation": "IV, 3",
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/Édition_Marty-Laveaux/Le_Cid",
+        "verification": "texte_consulte"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FMOTS-03",
+          "question_id": "LIT-FMOTS-08",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ],
+      "audit_doublons": "exact_index_et_bilan_site_controles_couverture_partielle"
+    },
+    {
+      "id": "corpus-lit-fmots-09",
+      "texte": "Je veux faire pendre tout le monde",
+      "cle_normalisee": "je veux faire pendre tout le monde",
+      "origine": "citation",
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": "L’Avare",
+        "localisation": "IV, 7",
+        "url": "https://fr.wikisource.org/wiki/L’Avare_(Molière)/Édition_Louandre,_1910/Acte_IV",
+        "verification": "texte_consulte"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FMOTS-03",
+          "question_id": "LIT-FMOTS-09",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ],
+      "audit_doublons": "exact_index_et_bilan_site_controles_couverture_partielle"
+    },
+    {
+      "id": "corpus-lit-fmots-010",
+      "texte": "Poussons jusques au ciel mille cris éclatants.",
+      "cle_normalisee": "poussons jusques au ciel mille cris éclatants",
+      "origine": "citation",
+      "source": {
+        "auteur": "Pierre Corneille",
+        "oeuvre": "Le Cid",
+        "localisation": "IV, 3",
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/Édition_Marty-Laveaux/Le_Cid",
+        "verification": "texte_consulte"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FMOTS-03",
+          "question_id": "LIT-FMOTS-010",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ],
+      "audit_doublons": "exact_index_et_bilan_site_controles_couverture_partielle"
+    },
+    {
+      "id": "corpus-lit-fmots-011",
+      "texte": "L’Ennui […] prend les proportions de l’immortalité.",
+      "cle_normalisee": "l ennui prend les proportions de l immortalité",
+      "origine": "citation",
+      "source": {
+        "auteur": "Charles Baudelaire",
+        "oeuvre": "Les Fleurs du mal",
+        "localisation": "Spleen, 1868",
+        "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1868)/Spleen_(«_J’ai_plus_de_souvenirs_que_si_j’avais_mille_ans_»)",
+        "verification": "texte_consulte"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FMOTS-03",
+          "question_id": "LIT-FMOTS-011",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ],
+      "audit_doublons": "exact_index_et_bilan_site_controles_couverture_partielle"
     }
   ],
   "exclusions": [
