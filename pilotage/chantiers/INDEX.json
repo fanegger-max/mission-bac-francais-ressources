@@ -4,14 +4,14 @@
   "date": "2026-12-11",
   "statut": "en_cours_couverture_partielle",
   "objectif": "Construire et maintenir un index unique des phrases et citations pédagogiques, de leurs références, compétences et historiques d'usage, sans duplication d'index, afin d'éviter les répétitions non souhaitées et de permettre les déclinaisons pédagogiques du moteur de révision et de l'espace enseignant.",
-  "dernier_lot": "ARCH-04R.19 — import expansions du nom",
+  "dernier_lot": "ARCH-04R.21 — 46 questions V55 retrouvées, 46 nouveaux textes, 46 usages, 338 entrées; extraction partielle, prototypes non homologués.",
   "prochain_lot": "GRAM-05.1 — contrôler et corriger le modèle des expansions du nom, puis construire en parallèle les séries bleue, verte et violette pour le moteur et l'espace enseignant avec corpus distincts, sources vérifiées et vérification de l'index central.",
   "references": [
     {
       "path": "corpus/index.json",
-      "blob": "72cca48da91b56263596f40537c0b6ae52e04869",
+      "blob": "b05d621a2d85b28b3615a100e2cb7222f616f738",
       "version": 1,
-      "entrees_uniques": 292,
+      "entrees_uniques": 338,
       "statut": "index_central_unique_couverture_partielle"
     },
     {
@@ -66,6 +66,10 @@
     {
       "id": "ARCH-04R.19",
       "resultat": "35 nouveaux textes, 15 réutilisations, 96 usages ajoutés; 292 entrées; 10 inclusions à revoir, aucune fusion; sources non vérifiées indépendamment."
+    },
+    {
+      "id": "ARCH-04R.21",
+      "resultat": "46 questions V55 retrouvées, 46 nouveaux textes, 46 usages, 338 entrées; extraction partielle, prototypes non homologués."
     }
   ],
   "decisions": [
