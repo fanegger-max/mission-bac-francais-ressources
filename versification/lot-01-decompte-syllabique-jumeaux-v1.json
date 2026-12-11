@@ -4,11 +4,11 @@
   "lot": "VERS-01-L01",
   "statut": "proposition_validation_pedagogique",
   "date": "2026-12-11",
-  "objectif": "Découper des vers en syllabes, appliquer les règles du e caduc et déterminer le mètre.",
+  "objectif": "Repérer le e caduc compté ou non, compter 8, 10 ou 12 syllabes et identifier octosyllabe, décasyllabe et alexandrin.",
   "reference_cours": "https://missionbacfrancais.fr/la-versification/ (page non accessible pendant cette session); complément contrôlé https://missionbacfrancais.fr/lire-a-haute-voix/",
   "existant": "bilan-versification/index.html : 21 QCM, sans découpage manipulable; audit autres outils partiel",
   "groupe_jumeau": "VERS-01-J01",
-  "consigne": "Lis le vers, indique le nombre de syllabes et clique sur les e caducs qui doivent être comptés. Valide pour découvrir la scansion numérotée, les e non comptés et le mètre.",
+  "consigne": "Sélectionne les e caducs qui comptent dans le vers et choisis le mètre ; puis découvre la scansion numérotée. Les e qui ne comptent pas restent visibles en correction.",
   "interaction": "sélection directe des e caducs à compter + réponse numérique sur le mètre ; correction visuelle avec scansion numérotée ; segmentation manuelle complète à étudier après réutilisation des composants existants",
   "evaluation": {
     "points_par_vers": 3,
@@ -28,64 +28,59 @@
       "questions": [
         {
           "id": "M1",
-          "texte": "Par les soirs bleus d’été, j’irai dans les sentiers,",
+          "texte": "Noirs dans la neige et dans la brume,",
           "auteur": "Arthur Rimbaud",
-          "oeuvre": "Sensation",
+          "oeuvre": "Les Effarés",
           "date_oeuvre": "1870",
-          "source": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+          "source": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Les_Effar%C3%A9s",
           "segments": [
-            "Par",
-            "les",
-            "soirs",
-            "bleus",
-            "d’é",
-            "té",
-            "j’i",
-            "rai",
+            "Noirs",
             "dans",
-            "les",
-            "sen",
-            "tiers"
+            "la",
+            "neige",
+            "et",
+            "dans",
+            "la",
+            "brume"
           ],
-          "total": 12,
-          "correction": "Par(1) / les(2) / soirs(3) / bleus(4) / d’é(5) / té(6) // j’i(7) / rai(8) / dans(9) / les(10) / sen(11) / tiers(12).",
-          "indice": "Repère les deux groupes de six syllabes autour de la virgule.",
-          "e_candidates": [],
+          "total": 8,
+          "correction": "Noirs(1) / dans(2) / la(3) / neig(e)(4) / et(5) / dans(6) / la(7) / brum(e)(8). Le e de neige s'élide devant et ; le e de brume ne compte pas en fin de vers.",
+          "indice": "Regarde ce qui suit « neige » et ce qui suit le dernier mot du vers.",
+          "e_candidates": [
+            "e final de neige",
+            "e final de brume"
+          ],
           "e_counted": []
         },
         {
           "id": "M2",
-          "texte": "Je partirai. Vois-tu, je sais que tu m’attends.",
-          "auteur": "Victor Hugo",
-          "oeuvre": "Les Contemplations, IV, XIV, Demain, dès l’aube",
-          "date_oeuvre": "1856",
-          "source": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain%2C_d%C3%A8s_l%E2%80%99aube",
+          "texte": "Maître corbeau, sur un arbre perché,",
+          "auteur": "Jean de La Fontaine",
+          "oeuvre": "Fables, I, 2, Le Corbeau et le Renard",
+          "date_oeuvre": "1668",
+          "source": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_%28%C3%A9d._1874%29/Le_Corbeau_et_le_Renard",
           "segments": [
-            "Je",
-            "par",
-            "ti",
-            "rai",
-            "Vois",
-            "tu",
-            "je",
-            "sais",
-            "que",
-            "tu",
-            "m’at",
-            "tends"
+            "Maî",
+            "tre",
+            "cor",
+            "beau",
+            "sur",
+            "un",
+            "ar",
+            "bre",
+            "per",
+            "ché"
           ],
-          "total": 12,
-          "correction": "Je(1) / par(2) / ti(3) / rai(4) / Vois(5) / tu(6) // je(7) / sais(8) / que(9) / tu(10) / m’at(11) / tends(12).",
-          "indice": "Le e de « je » et de « que » se compte devant consonne.",
+          "total": 10,
+          "correction": "Maî(1) / tre(2) / cor(3) / beau(4) / sur(5) / un(6) / ar(7) / bre(8) / per(9) / ché(10). Les e finaux de maître et arbre comptent devant consonne.",
+          "indice": "Après maître et arbre, le mot suivant commence par une consonne.",
           "e_candidates": [
-            "Je (début)",
-            "je (après Vois-tu)",
-            "que"
+            "e final de maître",
+            "e final de arbre"
           ],
           "e_counted": [
             0,
-            1,
-            2
+            1
           ]
         },
         {
@@ -110,7 +105,7 @@
             "nue"
           ],
           "total": 12,
-          "correction": "Pi(1) / co(2) / té(3) / par(4) / les(5) / blés(6) // fou(7) / ler(8) / l’her(9) / be(10) / me(11) / nue(12). Le e de « herbe » compte devant m ; le e de « menue » ne compte pas en fin de vers.",
+          "correction": "Pi(1) / co(2) / té(3) / par(4) / les(5) / blés(6) // fou(7) / ler(8) / l’her(9) / be(10) / me(11) / nu(e)(12). Le e final de herbe compte devant m ; le e final de menue ne compte pas en fin de vers.",
           "indice": "Le e de « herbe » est suivi de m ; celui de « menue » termine le vers.",
           "e_candidates": [
             "e final de herbe",
@@ -129,6 +124,60 @@
       "questions": [
         {
           "id": "E1",
+          "texte": "Au grand soupirail qui s’allume,",
+          "auteur": "Arthur Rimbaud",
+          "oeuvre": "Les Effarés",
+          "date_oeuvre": "1870",
+          "source": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Les_Effar%C3%A9s",
+          "segments": [
+            "Au",
+            "grand",
+            "sou",
+            "pi",
+            "rail",
+            "qui",
+            "s’al",
+            "lume"
+          ],
+          "total": 8,
+          "correction": "Au(1) / grand(2) / sou(3) / pi(4) / rail(5) / qui(6) / s’al(7) / lum(e)(8). Le e final de allume ne compte pas en fin de vers.",
+          "indice": "En fin de vers, le e muet ne compte pas.",
+          "e_candidates": [
+            "e final de allume"
+          ],
+          "e_counted": []
+        },
+        {
+          "id": "E2",
+          "texte": "Maître renard, par l’odeur alléché,",
+          "auteur": "Jean de La Fontaine",
+          "oeuvre": "Fables, I, 2, Le Corbeau et le Renard",
+          "date_oeuvre": "1668",
+          "source": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_%28%C3%A9d._1874%29/Le_Corbeau_et_le_Renard",
+          "segments": [
+            "Maî",
+            "tre",
+            "Re",
+            "nard",
+            "par",
+            "l’o",
+            "deur",
+            "al",
+            "lé",
+            "ché"
+          ],
+          "total": 10,
+          "correction": "Maî(1) / tre(2) / Re(3) / nard(4) / par(5) / l’o(6) / deur(7) / al(8) / lé(9) / ché(10). Le e final de maître compte devant Renard.",
+          "indice": "Le e final de maître est suivi du R de Renard.",
+          "e_candidates": [
+            "e final de maître"
+          ],
+          "e_counted": [
+            0
+          ]
+        },
+        {
+          "id": "E3",
           "texte": "Demain, dès l’aube, à l’heure où blanchit la campagne,",
           "auteur": "Victor Hugo",
           "oeuvre": "Les Contemplations, IV, XIV, Demain, dès l’aube",
@@ -149,95 +198,27 @@
             "pagne"
           ],
           "total": 12,
-          "correction": "De(1) / main(2) / dès(3) / l’aube(4) / à(5) / l’heure(6) // où(7) / blan(8) / chit(9) / la(10) / cam(11) / pagne(12). Les e finaux de l’aube et l’heure s’élident devant voyelle ; le e final de campagne ne compte pas.",
-          "indice": "Le e final de « campagne » ne compte pas en fin de vers.",
+          "correction": "De(1) / main(2) / dès(3) / l’aub(e)(4) / à(5) / l’heur(e)(6) // où(7) / blan(8) / chit(9) / la(10) / cam(11) / pagn(e)(12). Les e de aube et heure s'élident devant voyelle ; le e de campagne ne compte pas en fin de vers.",
+          "indice": "Les e de aube et heure sont suivis d’une voyelle ; campagne termine le vers.",
           "e_candidates": [
             "e final de aube",
             "e final de heure",
             "e final de campagne"
           ],
           "e_counted": []
-        },
-        {
-          "id": "E2",
-          "texte": "Je marcherai les yeux fixés sur mes pensées,",
-          "auteur": "Victor Hugo",
-          "oeuvre": "Les Contemplations, IV, XIV, Demain, dès l’aube",
-          "date_oeuvre": "1856",
-          "source": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain%2C_d%C3%A8s_l%E2%80%99aube",
-          "segments": [
-            "Je",
-            "mar",
-            "che",
-            "rai",
-            "les",
-            "yeux",
-            "fi",
-            "xés",
-            "sur",
-            "mes",
-            "pen",
-            "sées"
-          ],
-          "total": 12,
-          "correction": "Je(1) / mar(2) / che(3) / rai(4) / les(5) / yeux(6) // fi(7) / xés(8) / sur(9) / mes(10) / pen(11) / sées(12).",
-          "indice": "« marcherai » se découpe en trois syllabes métriques.",
-          "e_candidates": [
-            "e de Je",
-            "e de marcherai"
-          ],
-          "e_counted": [
-            0,
-            1
-          ]
-        },
-        {
-          "id": "E3",
-          "texte": "Je ne regarderai ni l’or du soir qui tombe,",
-          "auteur": "Victor Hugo",
-          "oeuvre": "Les Contemplations, IV, XIV, Demain, dès l’aube",
-          "date_oeuvre": "1856",
-          "source": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain%2C_d%C3%A8s_l%E2%80%99aube",
-          "segments": [
-            "Je",
-            "ne",
-            "re",
-            "gar",
-            "de",
-            "rai",
-            "ni",
-            "l’or",
-            "du",
-            "soir",
-            "qui",
-            "tombe"
-          ],
-          "total": 12,
-          "correction": "Je(1) / ne(2) / re(3) / gar(4) / de(5) / rai(6) // ni(7) / l’or(8) / du(9) / soir(10) / qui(11) / tomb(e)(12). Le e final de tombe ne se compte pas.",
-          "indice": "Le e final de « tombe » ne compte pas ; ceux de « Je », « ne » et « regarderai » se comptent.",
-          "e_candidates": [
-            "e de Je",
-            "e de ne",
-            "e dans regarderai",
-            "e final de tombe"
-          ],
-          "e_counted": [
-            0,
-            1,
-            2
-          ]
         }
       ]
     }
   ],
   "limites": [
-    "Maquette autonome de validation conçue pour la sélection des e et le mètre ; découpage libre non encore éprouvé dans les composants existants.",
-    "Une portion commune (Hugo/Rimbaud) peut être réutilisée par l'ancien QCM : chevauchement de citation avec activité de nature différente; surveiller l'index.",
-    "Source WordPress dédiée momentanément inaccessible; alignement précis du vocabulaire du cours à reconfirmer.",
-    "Vérification technique des interactions non exécutée."
+    "Maquette de validation : sélection des e et choix du mètre; découpage libre complet à étudier en réutilisant les composants existants.",
+    "Index central partiel; aucune revendication de non-doublon exhaustif.",
+    "Cours spécifique https://missionbacfrancais.fr/la-versification/ momentanément inaccessible depuis les outils ; contrôles croisés avec le cours de lecture et les textes originaux.",
+    "Aucun test d'intégration moteur/enseignant; branche de brouillon uniquement."
   ],
   "validation_pedagogique": "en_attente",
   "integration_moteur": "non",
   "integration_enseignant": "non",
-  "publication": "aucune"
+  "publication": "aucune",
+  "difficulte": "★"
 }
