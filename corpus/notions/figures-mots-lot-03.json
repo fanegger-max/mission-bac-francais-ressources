@@ -1,0 +1,131 @@
+{
+  "id": "LOT-LIT-FMOTS-03",
+  "version": 1,
+  "domaine": "litterature",
+  "modele_source": "mission-bac-exercices/figures-mots/index.html",
+  "competences": [
+    "litterature.figures.identifier",
+    "litterature.figures.interpreter"
+  ],
+  "supports": [
+    "moteur_autonome",
+    "espace_enseignant"
+  ],
+  "bareme": 5,
+  "statut": "prepare_non_valide",
+  "tests": "non executes",
+  "integration": false,
+  "limites": "Index partiel, autres supports non exhaustifs; lot 02 non archive; effet fourni en correction.",
+  "questions": [
+    {
+      "id": "LIT-FMOTS-07",
+      "corpus_id": "corpus-lit-fmots-07",
+      "citation": "J’ai plus de souvenirs que si j’avais mille ans.",
+      "source": {
+        "auteur": "Charles Baudelaire",
+        "oeuvre": "Les Fleurs du mal",
+        "localisation": "Spleen, 1857",
+        "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(éd._1857)/Spleen_(«_J’ai_plus_de_souvenirs_que_si_j’avais_mille_ans_»)",
+        "verification": "texte_consulte"
+      },
+      "consigne": "Identifie la figure de style dans cet extrait.",
+      "choix": [
+        "Hyperbole",
+        "Oxymore"
+      ],
+      "reponse": "Hyperbole",
+      "aide": "Observe l’âge évoqué.",
+      "correction": "Mille ans : durée de vie démesurée.",
+      "effet": "Exprimer le poids écrasant des souvenirs.",
+      "points": 1
+    },
+    {
+      "id": "LIT-FMOTS-08",
+      "corpus_id": "corpus-lit-fmots-08",
+      "citation": "Cette obscure clarté qui tombe des étoiles",
+      "source": {
+        "auteur": "Pierre Corneille",
+        "oeuvre": "Le Cid",
+        "localisation": "IV, 3",
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/Édition_Marty-Laveaux/Le_Cid",
+        "verification": "texte_consulte"
+      },
+      "consigne": "Identifie la figure de style dans cet extrait.",
+      "choix": [
+        "Hyperbole",
+        "Oxymore"
+      ],
+      "reponse": "Oxymore",
+      "aide": "Compare adjectif et nom.",
+      "correction": "Obscure et clarté associent deux idées opposées.",
+      "effet": "Évoquer la faible luminosité nocturne.",
+      "points": 1
+    },
+    {
+      "id": "LIT-FMOTS-09",
+      "corpus_id": "corpus-lit-fmots-09",
+      "citation": "Je veux faire pendre tout le monde",
+      "source": {
+        "auteur": "Molière",
+        "oeuvre": "L’Avare",
+        "localisation": "IV, 7",
+        "url": "https://fr.wikisource.org/wiki/L’Avare_(Molière)/Édition_Louandre,_1910/Acte_IV",
+        "verification": "texte_consulte"
+      },
+      "consigne": "Identifie la figure de style dans cet extrait.",
+      "choix": [
+        "Hyperbole",
+        "Oxymore"
+      ],
+      "reponse": "Hyperbole",
+      "aide": "La menace est-elle proportionnée ?",
+      "correction": "La menace est étendue démesurément.",
+      "effet": "Souligner comiquement la colère et l’obsession de l’argent.",
+      "points": 1
+    },
+    {
+      "id": "LIT-FMOTS-010",
+      "corpus_id": "corpus-lit-fmots-010",
+      "citation": "Poussons jusques au ciel mille cris éclatants.",
+      "source": {
+        "auteur": "Pierre Corneille",
+        "oeuvre": "Le Cid",
+        "localisation": "IV, 3",
+        "url": "https://fr.wikisource.org/wiki/Le_Cid/Édition_Marty-Laveaux/Le_Cid",
+        "verification": "texte_consulte"
+      },
+      "consigne": "Identifie la figure de style dans cet extrait.",
+      "choix": [
+        "Hyperbole",
+        "Oxymore"
+      ],
+      "reponse": "Hyperbole",
+      "aide": "Observe le nombre et la portée des cris.",
+      "correction": "Le nombre et la portée amplifient la réalité.",
+      "effet": "Donner une dimension épique à l’attaque.",
+      "points": 1
+    },
+    {
+      "id": "LIT-FMOTS-011",
+      "corpus_id": "corpus-lit-fmots-011",
+      "citation": "L’Ennui […] prend les proportions de l’immortalité.",
+      "source": {
+        "auteur": "Charles Baudelaire",
+        "oeuvre": "Les Fleurs du mal",
+        "localisation": "Spleen, 1868",
+        "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1868)/Spleen_(«_J’ai_plus_de_souvenirs_que_si_j’avais_mille_ans_»)",
+        "verification": "texte_consulte"
+      },
+      "consigne": "Identifie la figure de style dans cet extrait.",
+      "choix": [
+        "Hyperbole",
+        "Oxymore"
+      ],
+      "reponse": "Hyperbole",
+      "aide": "L’ennui peut-il durer éternellement ?",
+      "correction": "L’immortalité donne une durée démesurée à l’ennui.",
+      "effet": "Traduire une souffrance interminable.",
+      "points": 1
+    }
+  ]
+}
