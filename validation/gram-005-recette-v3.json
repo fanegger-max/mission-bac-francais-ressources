@@ -1,0 +1,17 @@
+{
+  "prototype": "gram-005-prototype-v3.html",
+  "questions": 24,
+  "tests": 96,
+  "perfect": 36,
+  "max": 36,
+  "issues": [],
+  "statut": "recette_statique_et_logique",
+  "limites": [
+    "Navigateur non exécuté",
+    "Historique en mémoire uniquement",
+    "Corpus vert non validé",
+    "Équivalence enseignant non démontrée",
+    "Schémas sans balisage des verbes conjugués",
+    "Question violette 8 : sujet partagé à arbitrer"
+  ]
+}
