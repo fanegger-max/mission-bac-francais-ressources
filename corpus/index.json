@@ -12872,6 +12872,68 @@
           "statut": "prepare_non_valide"
         }
       ]
+    },
+    {
+      "id": "corpus-lit-fatt-006",
+      "texte": "Va, je ne te hais point.",
+      "cle_normalisee": "va je ne te hais point",
+      "origine": "citation",
+      "source": {
+        "auteur": "Pierre Corneille",
+        "oeuvre": "Le Cid",
+        "localisation": "III, 4",
+        "verification": "edition_a_controler"
+      },
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FATT-07",
+          "question_id": "LIT-FATT-006",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ]
+    },
+    {
+      "id": "corpus-lit-fatt-007",
+      "texte": "Elle a quitté la vie.",
+      "cle_normalisee": "elle a quitté la vie",
+      "origine": "exemple_construit",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FATT-07",
+          "question_id": "LIT-FATT-007",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ]
+    },
+    {
+      "id": "corpus-lit-fatt-008",
+      "texte": "Je ne suis pas fâché de vous voir.",
+      "cle_normalisee": "je ne suis pas fâché de vous voir",
+      "origine": "exemple_construit",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "LOT-LIT-FATT-07",
+          "question_id": "LIT-FATT-008",
+          "competence_id": "litterature.figures.identifier",
+          "supports": [
+            "moteur_autonome",
+            "espace_enseignant"
+          ],
+          "statut": "prepare_non_valide"
+        }
+      ]
     }
   ],
   "exclusions": [
