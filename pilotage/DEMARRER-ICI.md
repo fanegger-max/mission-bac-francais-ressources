@@ -9,6 +9,7 @@ Identifier le chantier demandé. Lire les références actuelles ci-dessous et s
 - [Inventaire des dépôts](PILOTAGE-02-inventaire.md)
 - [Regroupement des tâches](PILOTAGE-03-deduplication.md)
 - [Dépendances et validations](PILOTAGE-04-dependances.md)
+- [Organisation des missions Codex](PILOTAGE-06-missions-codex.md)
 - [Modèle de fiche de chantier](modele-fiche-chantier-v1.json)
 - [ARCH](chantiers/ARCH.json) ; [INDEX](chantiers/INDEX.json)
 - [Recette grammaticale](../modeles-pedagogiques/grammaire/ARCH-04R-13-dossier-recette-codex.md)
