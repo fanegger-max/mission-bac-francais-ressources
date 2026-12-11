@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-11",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.19 — index central enrichi",
-  "prochain_lot": "ARCH-04R.20 — retrouver les corpus jumeaux GRAM-05.1 et comparer à l'index actualisé",
+  "dernier_lot": "ARCH-04R.21 — 46 questions V55 retrouvées, 46 nouveaux textes, 46 usages, 338 entrées; extraction partielle, prototypes non homologués.",
+  "prochain_lot": "ARCH-04R.22 — préparer modèle GRAM-05.1 et reprise pédagogique sous réserve des maquettes manquantes",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -611,6 +611,14 @@
     {
       "id": "ARCH-04R.19",
       "resultat": "35 nouveaux textes, 15 réutilisations, 96 usages ajoutés; 292 entrées; 10 inclusions à revoir, aucune fusion; sources non vérifiées indépendamment."
+    },
+    {
+      "id": "ARCH-04R.20",
+      "resultat": "maquettes récentes non retrouvées"
+    },
+    {
+      "id": "ARCH-04R.21",
+      "resultat": "46 questions V55 retrouvées, 46 nouveaux textes, 46 usages, 338 entrées; extraction partielle, prototypes non homologués."
     }
   ]
 }
