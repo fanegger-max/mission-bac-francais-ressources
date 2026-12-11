@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.9M — recette logique V3, 24 questions",
-  "prochain_lot": "ARCH-04R.9N — lever ambiguïtés pédagogiques et compléter corpus vert; navigateur en attente",
+  "dernier_lot": "ARCH-04R.9N — V4, verbes annotés et question violette 8 révisée",
+  "prochain_lot": "ARCH-04R.9O — corpus vert vérifié et recette finale",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -379,6 +379,9 @@
     },
     {
       "path": "validation/gram-005-recette-v3.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-prototype-v4.html"
     }
   ],
   "decisions": [
