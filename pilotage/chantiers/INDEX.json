@@ -150,6 +150,18 @@
         "Choix d'effets et aperçu HTML non archivés; index non modifié pour les citations candidates; couverture partielle.",
         "Aucune intégration ni test navigateur."
       ]
+    },
+    {
+      "id": "LOT-LIT-JUMEAUX-18-AUDIT",
+      "date": "2026-12-11",
+      "resultat": "Règle générale jumelle DEMARRER-ICI v2 consultée. Catalogue moteur main: 25 questions figures de style. Catalogue enseignant main: 15; enseignant develop: 30, dont 25 identiques au moteur et 5 nouvelles de construction. Deux propositions de jumeaux figures de mots avec sources vérifiées, en attente de validation.",
+      "fichiers": [
+        "pilotage/chantiers/INDEX.json"
+      ],
+      "validation_pedagogique": "en attente pour les nouveaux jumeaux",
+      "tests_techniques": "non exécutés",
+      "integration": "aucune nouvelle intégration; enseignant develop existant non modifié",
+      "limites": "Comparaison des catalogues seulement; le moteur de mini-tests valide une seule réponse exacte; cas d'analyses alternatives à cibler dans les consignes sans modifier l'architecture."
     }
   ],
   "decisions": [
@@ -189,6 +201,6 @@
   },
   "publication": "Fiche de pilotage uniquement ; aucun déploiement WordPress, moteur, espace enseignant, aucune modification des contrats communs et aucun appel Codex.",
   "regle": "Renseigner uniquement des faits vérifiés ; conserver les décisions et identifiants existants ; ne pas inclure de données personnelles ; actualiser cette fiche après chaque lot significatif, après relecture de main et avec le SHA courant.",
-  "dernier_lot_litterature": "LOT-LIT-BILAN-15 — brouillon archivé, non homologué",
+  "dernier_lot_litterature": "LOT-LIT-JUMEAUX-18-AUDIT — audit archivé, candidats en attente",
   "limites_litterature": "Bilan site vérifié directement; autres corpus littéraires moteur et enseignant non importés et risque de répétition résiduel. Aucun test navigateur ni intégration."
 }
