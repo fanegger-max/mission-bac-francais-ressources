@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-11",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.16 — audit partiel GRAM-05 et transmission documentée",
-  "prochain_lot": "ARCH-04R.17 — récupération des maquettes GRAM-05.1 et contrôle du modèle",
+  "dernier_lot": "ARCH-04R.18 — extraction des sept exercices WP et contrôle index",
+  "prochain_lot": "ARCH-04R.19 — réconciliation des usages extraits avec INDEX, puis récupération des corpus jumeaux",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -418,6 +418,10 @@
     {
       "path": "modeles-pedagogiques/grammaire/ARCH-04R-16-audit-gram-05.md",
       "statut": "audit partiel"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/ARCH-04R-18-extraction-wp.json",
+      "statut": "extraction source contrôlée, non intégrée à index"
     }
   ],
   "decisions": [
@@ -591,6 +595,14 @@
     {
       "id": "ARCH-04R.16",
       "resultat": "six séries rapportées dans historique, fichiers non localisés; index 257 entrées vérifié; aucune nouvelle production"
+    },
+    {
+      "id": "ARCH-04R.17",
+      "resultat": "catalogue V55 retrouvé en bibliothèque; maquettes non récupérées"
+    },
+    {
+      "id": "ARCH-04R.18",
+      "resultat": "50 occurrences, 40 textes distincts; 5 rapprochements exacts, 10 inclusions; index non modifié"
     }
   ]
 }
