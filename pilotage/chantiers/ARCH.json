@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.9O — synchronisation des 24 questions V4",
-  "prochain_lot": "ARCH-04R.9P — validation documentaire verte et recette navigateur",
+  "dernier_lot": "ARCH-04R.9P — deux passages verts documentés, recette navigateur non réalisée",
+  "prochain_lot": "ARCH-04R.10 — MOD-GRAM-006; validation verte GRAM-005 reportée à recette transversale",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -391,6 +391,9 @@
     },
     {
       "path": "validation/gram-005-synchronisation-v1.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-verte-candidats-v5.json"
     }
   ],
   "decisions": [
