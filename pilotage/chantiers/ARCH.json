@@ -1,9 +1,9 @@
 {
   "id": "ARCH",
   "date": "2026-12-11",
-  "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.21 — 46 questions V55 retrouvées, 46 nouveaux textes, 46 usages, 338 entrées; extraction partielle, prototypes non homologués.",
-  "prochain_lot": "ARCH-04R.22 — préparer modèle GRAM-05.1 et reprise pédagogique sous réserve des maquettes manquantes",
+  "statut": "pause_provisoire",
+  "dernier_lot": "ARCH-04R.22 — clôture provisoire documentaire",
+  "prochain_lot": "C05 / ARCH-04R.13 — recette isolée T01–T12, après arbitrage de priorité INFRA et disponibilité des sources; C06 seulement après recette et accord",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -619,6 +619,25 @@
     {
       "id": "ARCH-04R.21",
       "resultat": "46 questions V55 retrouvées, 46 nouveaux textes, 46 usages, 338 entrées; extraction partielle, prototypes non homologués."
+    },
+    {
+      "id": "ARCH-04R.22",
+      "resultat": "Pause provisoire; abandon de la reconstruction GRAM-05.1 dans ARCH; C05 et C06 conservés; aucun test ni changement actif."
     }
-  ]
+  ],
+  "cloture_provisoire": {
+    "acquis": [
+      "Six modèles documentés, sans homologation globale",
+      "Protocole jumelle et dossier recette existants",
+      "Index central 338 entrées au lot R21"
+    ],
+    "reste": [
+      "Identifier les versions exactes des deux supports",
+      "Exécuter T01–T12 et établir la parité",
+      "Arbitrer les écarts et autoriser séparément la mutualisation"
+    ],
+    "gram05": "Reprendre dans le chantier pédagogique d'origine; six maquettes signalées mais non récupérées ici. Ne pas reconstruire par défaut.",
+    "condition": "INFRA prioritaire selon registre; recette autonome possible indépendamment si sources disponibles et accord. Aucun lancement automatique.",
+    "limites": "Fiche INFRA privée non consultée dans ce lot; état technique repris du registre transversal, non revérifié."
+  }
 }
