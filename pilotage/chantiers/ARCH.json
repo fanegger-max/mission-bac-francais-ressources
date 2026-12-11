@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.9N — V4, verbes annotés et question violette 8 révisée",
-  "prochain_lot": "ARCH-04R.9O — corpus vert vérifié et recette finale",
+  "dernier_lot": "ARCH-04R.9O — synchronisation des 24 questions V4",
+  "prochain_lot": "ARCH-04R.9P — validation documentaire verte et recette navigateur",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -382,6 +382,15 @@
     },
     {
       "path": "variantes/moteur/gram-005-prototype-v4.html"
+    },
+    {
+      "path": "variantes/moteur/gram-005-bleue-v3.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-violette-v3.json"
+    },
+    {
+      "path": "validation/gram-005-synchronisation-v1.json"
     }
   ],
   "decisions": [
