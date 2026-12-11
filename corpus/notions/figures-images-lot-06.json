@@ -1,0 +1,114 @@
+{
+  "id": "LOT-LIT-FIMG-06",
+  "version": 1,
+  "domaine": "litterature",
+  "modele_source": "mission-bac-exercices/figures-images/index.html",
+  "supports": [
+    "moteur_autonome",
+    "espace_enseignant"
+  ],
+  "statut": "prepare_non_valide",
+  "tests": "non executes",
+  "integration": false,
+  "consigne": "Identifie la figure de style.",
+  "bareme": 4,
+  "limites": "Sources exactes à contrôler avant validation; couverture index partielle; aperçu conversation; lots 02 et 04 non archivés.",
+  "questions": [
+    {
+      "id": "LIT-FIMG-014",
+      "corpus_id": "corpus-lit-fimg-014",
+      "citation": "La rue assourdissante autour de moi hurlait.",
+      "source": {
+        "auteur": "Charles Baudelaire",
+        "oeuvre": "Les Fleurs du mal",
+        "localisation": "À une passante",
+        "verification": "edition_a_controler"
+      },
+      "choix": [
+        "Animalisation",
+        "Personnification",
+        "Allégorie"
+      ],
+      "reponse": "Personnification",
+      "schema": {
+        "realite": "La rue",
+        "representation": "Un être qui hurle"
+      },
+      "aide": "Observe le sujet du verbe « hurlait ».",
+      "correction": "Le verbe prête à la rue une manifestation d'un être animé; il traduit le vacarme urbain.",
+      "points": 1
+    },
+    {
+      "id": "LIT-FIMG-015",
+      "corpus_id": "corpus-lit-fimg-015",
+      "citation": "Il y a des animaux farouches, mâles et femelles, répandus par la campagne",
+      "source": {
+        "auteur": "Jean de La Bruyère",
+        "oeuvre": "Les Caractères",
+        "localisation": "De l’homme, remarque 128",
+        "verification": "edition_a_controler"
+      },
+      "choix": [
+        "Animalisation",
+        "Allégorie",
+        "Personnification"
+      ],
+      "reponse": "Animalisation",
+      "schema": {
+        "realite": "Les paysans",
+        "representation": "Des animaux farouches"
+      },
+      "aide": "La suite révèle qu'il s'agit des paysans.",
+      "correction": "La présentation des paysans comme des animaux dénonce leurs conditions de vie déshumanisantes.",
+      "points": 1
+    },
+    {
+      "id": "LIT-FIMG-016",
+      "corpus_id": "corpus-lit-fimg-016",
+      "citation": "Je vis cette faucheuse. Elle était dans son champ.",
+      "source": {
+        "auteur": "Victor Hugo",
+        "oeuvre": "Les Contemplations",
+        "localisation": "Mors",
+        "verification": "edition_a_controler"
+      },
+      "choix": [
+        "Animalisation",
+        "Personnification uniquement",
+        "Allégorie et personnification"
+      ],
+      "reponse": "Allégorie et personnification",
+      "schema": {
+        "realite": "La mort",
+        "representation": "Une faucheuse"
+      },
+      "aide": "Mors signifie mort.",
+      "correction": "La mort abstraite est représentée sous les traits d'une faucheuse; allégorie personnifiée.",
+      "points": 1
+    },
+    {
+      "id": "LIT-FIMG-017",
+      "corpus_id": "corpus-lit-fimg-017",
+      "citation": "La Lune s’attristait.",
+      "source": {
+        "auteur": "Stéphane Mallarmé",
+        "oeuvre": "Poésies",
+        "localisation": "Apparition",
+        "verification": "edition_a_controler"
+      },
+      "choix": [
+        "Allégorie",
+        "Animalisation",
+        "Personnification"
+      ],
+      "reponse": "Personnification",
+      "schema": {
+        "realite": "La Lune",
+        "representation": "Un être éprouvant de la tristesse"
+      },
+      "aide": "Quel sentiment est attribué à un élément naturel ?",
+      "correction": "Le sentiment humain attribué à la Lune contribue à l'atmosphère mélancolique.",
+      "points": 1
+    }
+  ]
+}
