@@ -138,6 +138,18 @@
         "Corpus complet du bilan non archivé; références à vérifier.",
         "Aucun changement des contrats communs ou outils actifs; tests navigateur non exécutés."
       ]
+    },
+    {
+      "id": "LOT-LIT-BILAN-15",
+      "resultat": "12 questions du bilan archivées en brouillon avec couples famille/figure recevables et corrections.",
+      "fichiers": [
+        "corpus/notions/figures-bilan-lot-15.json"
+      ],
+      "limites": [
+        "Références non vérifiées indépendamment; deux exemples construits provisoires; attribution Molière et contexte Marivaux à confirmer.",
+        "Choix d'effets et aperçu HTML non archivés; index non modifié pour les citations candidates; couverture partielle.",
+        "Aucune intégration ni test navigateur."
+      ]
     }
   ],
   "decisions": [
@@ -177,6 +189,6 @@
   },
   "publication": "Fiche de pilotage uniquement ; aucun déploiement WordPress, moteur, espace enseignant, aucune modification des contrats communs et aucun appel Codex.",
   "regle": "Renseigner uniquement des faits vérifiés ; conserver les décisions et identifiants existants ; ne pas inclure de données personnelles ; actualiser cette fiche après chaque lot significatif, après relecture de main et avec le SHA courant.",
-  "dernier_lot_litterature": "LOT-LIT-BILAN-13 — règle validée, bilan incomplet",
+  "dernier_lot_litterature": "LOT-LIT-BILAN-15 — brouillon archivé, non homologué",
   "limites_litterature": "Bilan site vérifié directement; autres corpus littéraires moteur et enseignant non importés et risque de répétition résiduel. Aucun test navigateur ni intégration."
 }
