@@ -1,17 +1,17 @@
 {
   "version": 1,
   "id": "INDEX",
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "statut": "en_cours_couverture_partielle",
   "objectif": "Construire et maintenir un index unique des phrases et citations pédagogiques, de leurs références, compétences et historiques d'usage, sans duplication d'index, afin d'éviter les répétitions non souhaitées et de permettre les déclinaisons pédagogiques du moteur de révision et de l'espace enseignant.",
-  "dernier_lot": "GRAM-05 — prise en compte du protocole ARCH-10 de production jumelle ; audit documentaire des modèles et ressources existants ; aucune variante publiée.",
+  "dernier_lot": "ARCH-04R.19 — import expansions du nom",
   "prochain_lot": "GRAM-05.1 — contrôler et corriger le modèle des expansions du nom, puis construire en parallèle les séries bleue, verte et violette pour le moteur et l'espace enseignant avec corpus distincts, sources vérifiées et vérification de l'index central.",
   "references": [
     {
       "path": "corpus/index.json",
-      "blob": "4d86782e367ae162e331c303be3542f0263e1529",
+      "blob": "72cca48da91b56263596f40537c0b6ae52e04869",
       "version": 1,
-      "entrees_uniques": 257,
+      "entrees_uniques": 292,
       "statut": "index_central_unique_couverture_partielle"
     },
     {
@@ -62,6 +62,10 @@
     {
       "id": "GRAM-05-REGLE-JUMELLE",
       "resultat": "Règle ARCH-10 prise en compte pour la suite du chantier GRAM-05; contrôle documentaire, sans création d'un second index ni modification d'outils actifs."
+    },
+    {
+      "id": "ARCH-04R.19",
+      "resultat": "35 nouveaux textes, 15 réutilisations, 96 usages ajoutés; 292 entrées; 10 inclusions à revoir, aucune fusion; sources non vérifiées indépendamment."
     }
   ],
   "decisions": [
@@ -91,7 +95,7 @@
     "SYNC : mise à jour coordonnée avec contrôle des SHA, revue du diff et validation avant fusion."
   ],
   "tests": {
-    "index_json": "Relecture et analyse JSON directes depuis main au 2026-12-09 : 257 entrées présentes.",
+    "index_json": "292 entrées; identifiants antérieurs conservés, unicité des IDs et clés recalculées contrôlée lors de l'import.",
     "imports": "Comptages par lot, rapprochements exacts par clé normalisée et contrôle de sous-chaînes lors des imports ; 0 doublon exact signalé avec les 36 propositions GRAM-04 dans les lots traités.",
     "schema_gram04": "Fichiers JSON et HTML déposés et relus sur main ; conformité au modèle validé non démontrée.",
     "tests_navigateur": "non_effectues",
