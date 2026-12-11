@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-09",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.9H — neuf candidats verts dont six passages consultés",
-  "prochain_lot": "ARCH-04R.9I — trois coordinations littéraires, vérification restante et prototype",
+  "dernier_lot": "ARCH-04R.9I — correcteur testé, corpus vert non validé",
+  "prochain_lot": "ARCH-04R.9J — prototype interactif bleu/violet et remplacement des citations ambiguës",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -358,6 +358,15 @@
     },
     {
       "path": "variantes/moteur/gram-005-verte-v3.json"
+    },
+    {
+      "path": "variantes/moteur/gram-005-verte-candidats-v4.json"
+    },
+    {
+      "path": "composants/experimental/liaisons-pilot.mjs"
+    },
+    {
+      "path": "validation/gram-005-correction-v1.json"
     }
   ],
   "decisions": [
