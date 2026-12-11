@@ -151,7 +151,11 @@
       }
     },
     "moteur": "non_importe",
-    "espace_enseignant": "36 propositions non intégrées"
+    "espace_enseignant": "36 propositions non intégrées",
+    "espace_enseignant_expansions_v55": {
+      "occurrences": 46,
+      "limites": "Extraction des textes visibles dans les extraits de recherche V55; pas de confirmation de déploiement, ni inventaire exhaustif. Questions comparatives conservées ensemble."
+    }
   },
   "entrees": [
     {
@@ -11461,6 +11465,972 @@
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice7.html",
           "source_sha": "5e9d5bff1c9b46c6f351d2c25dab33da79ea887a"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng8",
+      "texte": "Les cyclistes, qui avaient soif, firent halte.",
+      "cle_normalisee": "les cyclistes qui avaient soif firent halte",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG8",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng9",
+      "texte": "Un garçon apprenti observait le menuisier.",
+      "cle_normalisee": "un garçon apprenti observait le menuisier",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG9",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng10",
+      "texte": "La porte du grenier grinçait.",
+      "cle_normalisee": "la porte du grenier grinçait",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG10",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng11",
+      "texte": "La candidate, satisfaite de son résultat, partit.",
+      "cle_normalisee": "la candidate satisfaite de son résultat partit",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG11",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng12",
+      "texte": "Le projet de restaurer le moulin enthousiasme les habitants.",
+      "cle_normalisee": "le projet de restaurer le moulin enthousiasme les habitants",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG12",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng13",
+      "texte": "Une faible lueur éclairait le quai.",
+      "cle_normalisee": "une faible lueur éclairait le quai",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG13",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng14",
+      "texte": "Le capitaine, marin, connaissait les courants.",
+      "cle_normalisee": "le capitaine marin connaissait les courants",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG14",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni15",
+      "texte": "Le souhait de partir semblait raisonnable.",
+      "cle_normalisee": "le souhait de partir semblait raisonnable",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI15",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-na1",
+      "texte": "Le vieux phare de granit, abandonné depuis longtemps, résistait aux tempêtes.",
+      "cle_normalisee": "le vieux phare de granit abandonné depuis longtemps résistait aux tempêtes",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NA1",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-na2",
+      "texte": "Le garçon qui portait un bonnet attendait. Le garçon, qui portait un bonnet, attendait.",
+      "cle_normalisee": "le garçon qui portait un bonnet attendait le garçon qui portait un bonnet attendait",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NA2",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-na3",
+      "texte": "Le désir de réussir animait Zoé, une élève persévérante.",
+      "cle_normalisee": "le désir de réussir animait zoé une élève persévérante",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NA3",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-na4",
+      "texte": "Il rêve de vacances. Les souvenirs de vacances le réjouissent.",
+      "cle_normalisee": "il rêve de vacances les souvenirs de vacances le réjouissent",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NA4",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-na5",
+      "texte": "Les roses parfumées embellissent le jardin. Les roses semblent parfumées.",
+      "cle_normalisee": "les roses parfumées embellissent le jardin les roses semblent parfumées",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NA5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-na6",
+      "texte": "Le train, bondé, quitta la gare de province.",
+      "cle_normalisee": "le train bondé quitta la gare de province",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NA6",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni8",
+      "texte": "Les arbres, qui perdaient leurs feuilles, bordaient la route.",
+      "cle_normalisee": "les arbres qui perdaient leurs feuilles bordaient la route",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI8",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni9",
+      "texte": "Le sac en toile est lourd.",
+      "cle_normalisee": "le sac en toile est lourd",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI9",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni10",
+      "texte": "Elle parle de son voyage. Le récit de son voyage captive ses amis.",
+      "cle_normalisee": "elle parle de son voyage le récit de son voyage captive ses amis",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI10",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni11",
+      "texte": "Un manteau épais protégeait le pêcheur.",
+      "cle_normalisee": "un manteau épais protégeait le pêcheur",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI11",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni12",
+      "texte": "Le musicien fatigué rangea son instrument.",
+      "cle_normalisee": "le musicien fatigué rangea son instrument",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI12",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni13",
+      "texte": "La statue de marbre, imposante, dominait la place.",
+      "cle_normalisee": "la statue de marbre imposante dominait la place",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI13",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni14",
+      "texte": "Une femme ingénieure dirigeait le chantier.",
+      "cle_normalisee": "une femme ingénieure dirigeait le chantier",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI14",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng15",
+      "texte": "Les rideaux à rayures masquaient la fenêtre.",
+      "cle_normalisee": "les rideaux à rayures masquaient la fenêtre",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG15",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni1",
+      "texte": "Une brise fraîche agitait les branches.",
+      "cle_normalisee": "une brise fraîche agitait les branches",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI1",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni2",
+      "texte": "La cabane de mon oncle domine le lac.",
+      "cle_normalisee": "la cabane de mon oncle domine le lac",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI2",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni3",
+      "texte": "Le chat, immobile, guettait une souris.",
+      "cle_normalisee": "le chat immobile guettait une souris",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI3",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni4",
+      "texte": "Un homme soucieux de son avenir consulta une conseillère.",
+      "cle_normalisee": "un homme soucieux de son avenir consulta une conseillère",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI4",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni5",
+      "texte": "La crainte de perdre son emploi le préoccupait.",
+      "cle_normalisee": "la crainte de perdre son emploi le préoccupait",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni6",
+      "texte": "Mina, architecte, dessina les plans.",
+      "cle_normalisee": "mina architecte dessina les plans",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI6",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ni7",
+      "texte": "Le chien qui aboie appartient à notre voisin.",
+      "cle_normalisee": "le chien qui aboie appartient à notre voisin",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NI7",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng1",
+      "texte": "Un sentier sinueux traversait la lande.",
+      "cle_normalisee": "un sentier sinueux traversait la lande",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG1",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng2",
+      "texte": "La boîte en cuivre brillait.",
+      "cle_normalisee": "la boîte en cuivre brillait",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG2",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng3",
+      "texte": "Le gardien, inquiet, ferma la grille.",
+      "cle_normalisee": "le gardien inquiet ferma la grille",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG3",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng4",
+      "texte": "Une enfant fière de sa réussite souriait.",
+      "cle_normalisee": "une enfant fière de sa réussite souriait",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG4",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng5",
+      "texte": "Le besoin de comprendre grandissait.",
+      "cle_normalisee": "le besoin de comprendre grandissait",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng6",
+      "texte": "Léa, une violoniste talentueuse, entra.",
+      "cle_normalisee": "léa une violoniste talentueuse entra",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG6",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-ng7",
+      "texte": "Le village qui surplombe la rivière attire les visiteurs.",
+      "cle_normalisee": "le village qui surplombe la rivière attire les visiteurs",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NG7",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-na7",
+      "texte": "Un homme fier de ses enfants, ancien instituteur, habitait ici.",
+      "cle_normalisee": "un homme fier de ses enfants ancien instituteur habitait ici",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NA7",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-na8",
+      "texte": "La promesse de revenir rassura les enfants qui attendaient.",
+      "cle_normalisee": "la promesse de revenir rassura les enfants qui attendaient",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NA8",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-na9",
+      "texte": "Une boîte en bois précieux reposait sur la table.",
+      "cle_normalisee": "une boîte en bois précieux reposait sur la table",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NA9",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-na10",
+      "texte": "Le jardinier, heureux de sa récolte, offrit des tomates mûres à sa voisine.",
+      "cle_normalisee": "le jardinier heureux de sa récolte offrit des tomates mûres à sa voisine",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "NA10",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-nom-test-0",
+      "texte": "Un ciel limpide nous accueillit",
+      "cle_normalisee": "un ciel limpide nous accueillit",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "nom-test-0",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-nom-test-1",
+      "texte": "La clé du coffre a disparu",
+      "cle_normalisee": "la clé du coffre a disparu",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "nom-test-1",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-nom-test-2",
+      "texte": "Paul, impatient, attend",
+      "cle_normalisee": "paul impatient attend",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "nom-test-2",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-nom-test-3",
+      "texte": "L’envie de lire revient",
+      "cle_normalisee": "l envie de lire revient",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "nom-test-3",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-nom-test-4",
+      "texte": "Les passants qui courent sont pressés",
+      "cle_normalisee": "les passants qui courent sont pressés",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "nom-test-4",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
+        }
+      ],
+      "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-ens-v55-nom-test-5",
+      "texte": "La guide, une historienne, explique le tableau",
+      "cle_normalisee": "la guide une historienne explique le tableau",
+      "origine": "phrase_construite",
+      "source": null,
+      "usages": [
+        {
+          "activite_id": "ens-v55-fonctions-nom",
+          "question_id": "nom-test-5",
+          "competence_id": "grammaire.expansions.identifier_fonction",
+          "supports": [
+            "espace_enseignant"
+          ],
+          "statut": "archive_prototype",
+          "role": "exercice",
+          "reference": "CONV-03B2C-V55-lecteur-eleve.html"
         }
       ],
       "audit_doublons": "a_verifier"
