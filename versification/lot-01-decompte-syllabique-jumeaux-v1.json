@@ -1,0 +1,224 @@
+{
+  "id": "VERS-01",
+  "version": 1,
+  "lot": "VERS-01-L01",
+  "statut": "proposition_validation_pedagogique",
+  "date": "2026-12-11",
+  "objectif": "Repérer le e caduc compté ou non, compter 8, 10 ou 12 syllabes et identifier octosyllabe, décasyllabe et alexandrin.",
+  "reference_cours": "https://missionbacfrancais.fr/la-versification/ (page non accessible pendant cette session); complément contrôlé https://missionbacfrancais.fr/lire-a-haute-voix/",
+  "existant": "bilan-versification/index.html : 21 QCM, sans découpage manipulable; audit autres outils partiel",
+  "groupe_jumeau": "VERS-01-J01",
+  "consigne": "Sélectionne les e caducs qui comptent dans le vers et choisis le mètre ; puis découvre la scansion numérotée. Les e qui ne comptent pas restent visibles en correction.",
+  "interaction": "sélection directe des e caducs à compter + réponse numérique sur le mètre ; correction visuelle avec scansion numérotée ; segmentation manuelle complète à étudier après réutilisation des composants existants",
+  "evaluation": {
+    "points_par_vers": 3,
+    "repartition": {
+      "selection_correcte_des_e_caducs": 2,
+      "metre_correct": 1
+    },
+    "total_par_exercice": 9,
+    "aides": "sans pénalité dans la maquette ; usage à relever à l'intégration"
+  },
+  "questions_par_support": 3,
+  "supports": [
+    {
+      "id": "VERS-01-MOT-01",
+      "support": "moteur_autonome",
+      "jumelage": "VERS-01-ENS-01",
+      "questions": [
+        {
+          "id": "M1",
+          "texte": "Noirs dans la neige et dans la brume,",
+          "auteur": "Arthur Rimbaud",
+          "oeuvre": "Les Effarés",
+          "date_oeuvre": "1870",
+          "source": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Les_Effar%C3%A9s",
+          "segments": [
+            "Noirs",
+            "dans",
+            "la",
+            "neige",
+            "et",
+            "dans",
+            "la",
+            "brume"
+          ],
+          "total": 8,
+          "correction": "Noirs(1) / dans(2) / la(3) / neig(e)(4) / et(5) / dans(6) / la(7) / brum(e)(8). Le e de neige s'élide devant et ; le e de brume ne compte pas en fin de vers.",
+          "indice": "Regarde ce qui suit « neige » et ce qui suit le dernier mot du vers.",
+          "e_candidates": [
+            "e final de neige",
+            "e final de brume"
+          ],
+          "e_counted": []
+        },
+        {
+          "id": "M2",
+          "texte": "Maître corbeau, sur un arbre perché,",
+          "auteur": "Jean de La Fontaine",
+          "oeuvre": "Fables, I, 2, Le Corbeau et le Renard",
+          "date_oeuvre": "1668",
+          "source": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_%28%C3%A9d._1874%29/Le_Corbeau_et_le_Renard",
+          "segments": [
+            "Maî",
+            "tre",
+            "cor",
+            "beau",
+            "sur",
+            "un",
+            "ar",
+            "bre",
+            "per",
+            "ché"
+          ],
+          "total": 10,
+          "correction": "Maî(1) / tre(2) / cor(3) / beau(4) / sur(5) / un(6) / ar(7) / bre(8) / per(9) / ché(10). Les e finaux de maître et arbre comptent devant consonne.",
+          "indice": "Après maître et arbre, le mot suivant commence par une consonne.",
+          "e_candidates": [
+            "e final de maître",
+            "e final de arbre"
+          ],
+          "e_counted": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "M3",
+          "texte": "Picoté par les blés, fouler l’herbe menue :",
+          "auteur": "Arthur Rimbaud",
+          "oeuvre": "Sensation",
+          "date_oeuvre": "1870",
+          "source": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Sensation",
+          "segments": [
+            "Pi",
+            "co",
+            "té",
+            "par",
+            "les",
+            "blés",
+            "fou",
+            "ler",
+            "l’her",
+            "be",
+            "me",
+            "nue"
+          ],
+          "total": 12,
+          "correction": "Pi(1) / co(2) / té(3) / par(4) / les(5) / blés(6) // fou(7) / ler(8) / l’her(9) / be(10) / me(11) / nu(e)(12). Le e final de herbe compte devant m ; le e final de menue ne compte pas en fin de vers.",
+          "indice": "Le e de « herbe » est suivi de m ; celui de « menue » termine le vers.",
+          "e_candidates": [
+            "e final de herbe",
+            "e final de menue"
+          ],
+          "e_counted": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "VERS-01-ENS-01",
+      "support": "espace_enseignant",
+      "jumelage": "VERS-01-MOT-01",
+      "questions": [
+        {
+          "id": "E1",
+          "texte": "Au grand soupirail qui s’allume,",
+          "auteur": "Arthur Rimbaud",
+          "oeuvre": "Les Effarés",
+          "date_oeuvre": "1870",
+          "source": "https://fr.wikisource.org/wiki/%C5%92uvres_%28Rimbaud%29/Po%C3%A9sies/Les_Effar%C3%A9s",
+          "segments": [
+            "Au",
+            "grand",
+            "sou",
+            "pi",
+            "rail",
+            "qui",
+            "s’al",
+            "lume"
+          ],
+          "total": 8,
+          "correction": "Au(1) / grand(2) / sou(3) / pi(4) / rail(5) / qui(6) / s’al(7) / lum(e)(8). Le e final de allume ne compte pas en fin de vers.",
+          "indice": "En fin de vers, le e muet ne compte pas.",
+          "e_candidates": [
+            "e final de allume"
+          ],
+          "e_counted": []
+        },
+        {
+          "id": "E2",
+          "texte": "Maître renard, par l’odeur alléché,",
+          "auteur": "Jean de La Fontaine",
+          "oeuvre": "Fables, I, 2, Le Corbeau et le Renard",
+          "date_oeuvre": "1668",
+          "source": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_%28%C3%A9d._1874%29/Le_Corbeau_et_le_Renard",
+          "segments": [
+            "Maî",
+            "tre",
+            "Re",
+            "nard",
+            "par",
+            "l’o",
+            "deur",
+            "al",
+            "lé",
+            "ché"
+          ],
+          "total": 10,
+          "correction": "Maî(1) / tre(2) / Re(3) / nard(4) / par(5) / l’o(6) / deur(7) / al(8) / lé(9) / ché(10). Le e final de maître compte devant Renard.",
+          "indice": "Le e final de maître est suivi du R de Renard.",
+          "e_candidates": [
+            "e final de maître"
+          ],
+          "e_counted": [
+            0
+          ]
+        },
+        {
+          "id": "E3",
+          "texte": "Demain, dès l’aube, à l’heure où blanchit la campagne,",
+          "auteur": "Victor Hugo",
+          "oeuvre": "Les Contemplations, IV, XIV, Demain, dès l’aube",
+          "date_oeuvre": "1856",
+          "source": "https://fr.wikisource.org/wiki/Les_Contemplations/Demain%2C_d%C3%A8s_l%E2%80%99aube",
+          "segments": [
+            "De",
+            "main",
+            "dès",
+            "l’aube",
+            "à",
+            "l’heure",
+            "où",
+            "blan",
+            "chit",
+            "la",
+            "cam",
+            "pagne"
+          ],
+          "total": 12,
+          "correction": "De(1) / main(2) / dès(3) / l’aub(e)(4) / à(5) / l’heur(e)(6) // où(7) / blan(8) / chit(9) / la(10) / cam(11) / pagn(e)(12). Les e de aube et heure s'élident devant voyelle ; le e de campagne ne compte pas en fin de vers.",
+          "indice": "Les e de aube et heure sont suivis d’une voyelle ; campagne termine le vers.",
+          "e_candidates": [
+            "e final de aube",
+            "e final de heure",
+            "e final de campagne"
+          ],
+          "e_counted": []
+        }
+      ]
+    }
+  ],
+  "limites": [
+    "Maquette de validation : sélection des e et choix du mètre; découpage libre complet à étudier en réutilisant les composants existants.",
+    "Index central partiel; aucune revendication de non-doublon exhaustif.",
+    "Cours spécifique https://missionbacfrancais.fr/la-versification/ momentanément inaccessible depuis les outils ; contrôles croisés avec le cours de lecture et les textes originaux.",
+    "Aucun test d'intégration moteur/enseignant; branche de brouillon uniquement."
+  ],
+  "validation_pedagogique": "en_attente",
+  "integration_moteur": "non",
+  "integration_enseignant": "non",
+  "publication": "aucune",
+  "difficulte": "★"
+}
