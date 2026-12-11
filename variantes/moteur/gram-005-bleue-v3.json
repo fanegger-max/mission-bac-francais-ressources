@@ -1,0 +1,188 @@
+{
+  "modele": "MOD-GRAM-005",
+  "serie": "bleue",
+  "statut": "candidat",
+  "questions": [
+    {
+      "id": "gram005-m-b-1",
+      "phrase": "Le vent fraîchit ; les voiliers rentrent.",
+      "liaisons": [
+        {
+          "start": 17,
+          "end": 18,
+          "texte": ";",
+          "mode": "J"
+        }
+      ],
+      "exp": "Le signe « ; » sépare deux propositions sans mot de liaison.",
+      "corpus_id": null,
+      "diagram": "[Le vent **fraîchit**] {;|J} [les voiliers **rentrent**.]"
+    },
+    {
+      "id": "gram005-m-b-2",
+      "phrase": "Le chien aboie mais le facteur poursuit sa tournée.",
+      "liaisons": [
+        {
+          "start": 15,
+          "end": 19,
+          "texte": "mais",
+          "mode": "C"
+        }
+      ],
+      "exp": "« mais » relie deux propositions par coordination.",
+      "corpus_id": null,
+      "diagram": "[Le chien **aboie**] {mais|C} [le facteur **poursuit** sa tournée.]"
+    },
+    {
+      "id": "gram005-m-b-3",
+      "phrase": "Nous attendons parce que le magasin est fermé.",
+      "liaisons": [
+        {
+          "start": 15,
+          "end": 24,
+          "texte": "parce que",
+          "mode": "S"
+        }
+      ],
+      "exp": "« parce que » introduit une proposition subordonnée.",
+      "corpus_id": null,
+      "diagram": "[Nous **attendons** [{parce que|S} le magasin **est** fermé.]]"
+    },
+    {
+      "id": "gram005-m-b-4",
+      "phrase": "La lampe vacille, la pièce s’assombrit.",
+      "liaisons": [
+        {
+          "start": 16,
+          "end": 17,
+          "texte": ",",
+          "mode": "J"
+        }
+      ],
+      "exp": "Le signe « , » sépare deux propositions sans mot de liaison.",
+      "corpus_id": null,
+      "diagram": "[La lampe **vacille**]{,|J} [la pièce s’**assombrit**.]"
+    },
+    {
+      "id": "gram005-m-b-5",
+      "phrase": "Le train ralentit car il approche de la gare.",
+      "liaisons": [
+        {
+          "start": 18,
+          "end": 21,
+          "texte": "car",
+          "mode": "C"
+        }
+      ],
+      "exp": "« car » relie deux propositions par coordination.",
+      "corpus_id": null,
+      "diagram": "[Le train **ralentit**] {car|C} [il **approche** de la gare.]"
+    },
+    {
+      "id": "gram005-m-b-6",
+      "phrase": "Le village s’anime lorsque le marché ouvre.",
+      "liaisons": [
+        {
+          "start": 19,
+          "end": 26,
+          "texte": "lorsque",
+          "mode": "S"
+        }
+      ],
+      "exp": "« lorsque » introduit une proposition subordonnée.",
+      "corpus_id": null,
+      "diagram": "[Le village s’**anime** [{lorsque|S} le marché **ouvre**.]]"
+    },
+    {
+      "id": "gram005-m-b-7",
+      "phrase": "Le chat bondit : la souris disparaît.",
+      "liaisons": [
+        {
+          "start": 15,
+          "end": 16,
+          "texte": ":",
+          "mode": "J"
+        }
+      ],
+      "exp": "Le signe « : » sépare deux propositions sans mot de liaison.",
+      "corpus_id": null,
+      "diagram": "[Le chat **bondit**] {:|J} [la souris **disparaît**.]"
+    },
+    {
+      "id": "gram005-m-b-8",
+      "phrase": "La neige fond et les chemins réapparaissent.",
+      "liaisons": [
+        {
+          "start": 14,
+          "end": 16,
+          "texte": "et",
+          "mode": "C"
+        }
+      ],
+      "exp": "« et » relie deux propositions par coordination.",
+      "corpus_id": null,
+      "diagram": "[La neige **fond**] {et|C} [les chemins **réapparaissent**.]"
+    },
+    {
+      "id": "gram005-m-b-9",
+      "phrase": "Le public applaudit bien que le spectacle soit terminé.",
+      "liaisons": [
+        {
+          "start": 20,
+          "end": 28,
+          "texte": "bien que",
+          "mode": "S"
+        }
+      ],
+      "exp": "« bien que » introduit une proposition subordonnée.",
+      "corpus_id": null,
+      "diagram": "[Le public **applaudit** [{bien que|S} le spectacle **soit** terminé.]]"
+    },
+    {
+      "id": "gram005-m-b-10",
+      "phrase": "Le portail s’ouvre ; les visiteurs entrent.",
+      "liaisons": [
+        {
+          "start": 19,
+          "end": 20,
+          "texte": ";",
+          "mode": "J"
+        }
+      ],
+      "exp": "Le signe « ; » sépare deux propositions sans mot de liaison.",
+      "corpus_id": null,
+      "diagram": "[Le portail s’**ouvre**] {;|J} [les visiteurs **entrent**.]"
+    },
+    {
+      "id": "gram005-m-b-11",
+      "phrase": "Le ciel se couvre or nous devons encore traverser la vallée.",
+      "liaisons": [
+        {
+          "start": 18,
+          "end": 20,
+          "texte": "or",
+          "mode": "C"
+        }
+      ],
+      "exp": "« Or » coordonne deux propositions.",
+      "corpus_id": null,
+      "diagram": "[Le ciel se **couvre**] {or|C} [nous **devons** encore traverser la vallée.]"
+    },
+    {
+      "id": "gram005-m-b-12",
+      "phrase": "Le mécanicien vérifie que le moteur fonctionne.",
+      "liaisons": [
+        {
+          "start": 22,
+          "end": 25,
+          "texte": "que",
+          "mode": "S"
+        }
+      ],
+      "exp": "« que » introduit une proposition subordonnée.",
+      "corpus_id": null,
+      "diagram": "[Le mécanicien **vérifie** [{que|S} le moteur **fonctionne**.]]"
+    }
+  ],
+  "source": "prototype-v4"
+}
