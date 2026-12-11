@@ -1,0 +1,45 @@
+{
+  "id": "LOT-LIT-BILAN-13",
+  "statut": "principe_pedagogique_valide_prototype_partiel",
+  "regles": [
+    "Accepter les couples famille/figure pertinents, pas seulement la réponse principale.",
+    "Attribuer les points par compétence; une réponse alternative pertinente obtient les mêmes points.",
+    "Distinguer une figure possible d'une figure explicitement ciblée.",
+    "Présenter les autres analyses recevables dans la correction.",
+    "Diversifier auteurs, siècles, genres et œuvres; corpus distinct pour évaluation; contrôler doublons exacts et partiels dans index central."
+  ],
+  "cas_test": {
+    "texte": "La chose la plus étonnante, la plus surprenante, la plus merveilleuse",
+    "auteur": "Madame de Sévigné",
+    "source": "Correspondance, édition à contrôler",
+    "reponses": [
+      {
+        "famille": "Construction",
+        "figure": "Gradation",
+        "justification": "Lecture possible d'une progression vers le merveilleux."
+      },
+      {
+        "famille": "Construction",
+        "figure": "Énumération"
+      },
+      {
+        "famille": "Construction",
+        "figure": "Parallélisme"
+      },
+      {
+        "famille": "Mots",
+        "figure": "Hyperbole"
+      }
+    ],
+    "effet": "Susciter la curiosité.",
+    "bareme": [
+      1,
+      1,
+      1
+    ]
+  },
+  "limites": [
+    "Corpus complet du bilan non archivé; références à vérifier.",
+    "Aucun changement des contrats communs ou outils actifs; tests navigateur non exécutés."
+  ]
+}
