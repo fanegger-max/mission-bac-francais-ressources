@@ -1,0 +1,83 @@
+{
+  "id": "LOT-LIT-FIMG-05",
+  "version": 1,
+  "domaine": "litterature",
+  "modele_source": "mission-bac-exercices/figures-images/index.html",
+  "supports": [
+    "moteur_autonome",
+    "espace_enseignant"
+  ],
+  "statut": "prepare_non_valide",
+  "tests": "non executes",
+  "integration": false,
+  "consignes": [
+    "Identifie la figure.",
+    "Identifie le comparé, le comparant et l’outil."
+  ],
+  "bareme": 12,
+  "questions": [
+    {
+      "id": "LIT-FIMG-011",
+      "corpus_id": "corpus-lit-fimg-011",
+      "citation": "La Nature est un temple où de vivants piliers",
+      "source": {
+        "auteur": "Charles Baudelaire",
+        "oeuvre": "Les Fleurs du mal",
+        "localisation": "Correspondances",
+        "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(éd._1857)/Correspondances",
+        "verification": "texte_consulte"
+      },
+      "reponse": {
+        "figure": "Métaphore",
+        "compare": "La Nature",
+        "comparant": "un temple",
+        "outil": "Aucun outil de comparaison"
+      },
+      "correction": "La nature acquiert une dimension sacrée et mystérieuse.",
+      "aide": "Repère les deux réalités rapprochées et cherche un outil grammatical.",
+      "points": 4
+    },
+    {
+      "id": "LIT-FIMG-012",
+      "corpus_id": "corpus-lit-fimg-012",
+      "citation": "Il est des parfums frais comme des chairs d’enfants,",
+      "source": {
+        "auteur": "Charles Baudelaire",
+        "oeuvre": "Les Fleurs du mal",
+        "localisation": "Correspondances",
+        "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(éd._1857)/Correspondances",
+        "verification": "texte_consulte"
+      },
+      "reponse": {
+        "figure": "Comparaison",
+        "compare": "des parfums",
+        "comparant": "des chairs d’enfants",
+        "outil": "comme"
+      },
+      "correction": "Le rapprochement sensoriel suggère fraîcheur et délicatesse.",
+      "aide": "Repère les deux réalités rapprochées et cherche un outil grammatical.",
+      "points": 4
+    },
+    {
+      "id": "LIT-FIMG-013",
+      "corpus_id": "corpus-lit-fimg-013",
+      "citation": "Le jour n’est pas plus pur que le fond de mon cœur.",
+      "source": {
+        "auteur": "Jean Racine",
+        "oeuvre": "Phèdre",
+        "localisation": "IV, 2",
+        "url": "https://fr.wikisource.org/wiki/Page:Racine_-_Œuvres,_Didot,_1854.djvu/267",
+        "verification": "texte_consulte"
+      },
+      "reponse": {
+        "figure": "Comparaison",
+        "compare": "Le jour",
+        "comparant": "le fond de mon cœur",
+        "outil": "pas plus… que"
+      },
+      "correction": "Hippolyte affirme son innocence; le jour est grammaticalement comparé au cœur.",
+      "aide": "Repère les deux réalités rapprochées et cherche un outil grammatical.",
+      "points": 4
+    }
+  ]
+}
