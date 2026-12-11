@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-11",
   "statut": "en_cours",
-  "dernier_lot": "ARCH-04R.14 — pilotage ARCH réconcilié avec les lots documentaires R.11 à R.13 (sans recette exécutée)",
-  "prochain_lot": "ARCH-04R.15 — vérifier les preuves de sources et statuts, préparer la reprise pédagogique sans duplication, puis recette isolée R.13 selon priorités et autorisations",
+  "dernier_lot": "ARCH-04R.15 — preuves historiques réconciliées et reprise pédagogique préparée",
+  "prochain_lot": "ARCH-04R.16 — audit des références GRAM-05 (expansions du nom) et préparation de transmission GRAM/INDEX",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -410,6 +410,10 @@
     {
       "path": "pilotage/DEMARRER-ICI.md",
       "statut": "guide commun lu"
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/ARCH-04R-15-reprise-pedagogique.md",
+      "statut": "audit documentaire"
     }
   ],
   "decisions": [
@@ -542,6 +546,12 @@
       "etat": "reconciliation documentaire uniquement",
       "tests_techniques": "non executes",
       "integration": "aucune"
+    },
+    "arch04r15": {
+      "etat": "audit documentaire",
+      "tests_techniques": "non reexecutes",
+      "validation_pedagogique": "inchangée",
+      "integration": "aucune"
     }
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",
@@ -569,6 +579,10 @@
     {
       "id": "ARCH-04R.14",
       "resultat": "fiche ARCH remise à jour à partir des sources, sans modifier l'historique"
+    },
+    {
+      "id": "ARCH-04R.15",
+      "resultat": "preuves historiques et composants existants recensés; aucune recette nouvelle, aucune production de corpus"
     }
   ]
 }
