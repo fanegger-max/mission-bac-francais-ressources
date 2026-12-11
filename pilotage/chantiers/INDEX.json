@@ -127,6 +127,17 @@
         "corpus/index.json"
       ],
       "limites": "Question Shakespeare écartée du corpus archivé : traduction et effet ambigus. Edition Corneille à contrôler. Aperçu conversation uniquement; lots 02 et 04 à archiver."
+    },
+    {
+      "id": "LOT-LIT-BILAN-13",
+      "resultat": "Règles de validation des réponses alternatives et diversification documentées; cas Sévigné.",
+      "fichiers": [
+        "corpus/notions/figures-bilan-regles-validation-lot-13.json"
+      ],
+      "limites": [
+        "Corpus complet du bilan non archivé; références à vérifier.",
+        "Aucun changement des contrats communs ou outils actifs; tests navigateur non exécutés."
+      ]
     }
   ],
   "decisions": [
@@ -166,6 +177,6 @@
   },
   "publication": "Fiche de pilotage uniquement ; aucun déploiement WordPress, moteur, espace enseignant, aucune modification des contrats communs et aucun appel Codex.",
   "regle": "Renseigner uniquement des faits vérifiés ; conserver les décisions et identifiants existants ; ne pas inclure de données personnelles ; actualiser cette fiche après chaque lot significatif, après relecture de main et avec le SHA courant.",
-  "dernier_lot_litterature": "LOT-LIT-FATT-07 — préparé non validé",
+  "dernier_lot_litterature": "LOT-LIT-BILAN-13 — règle validée, bilan incomplet",
   "limites_litterature": "Bilan site vérifié directement; autres corpus littéraires moteur et enseignant non importés et risque de répétition résiduel. Aucun test navigateur ni intégration."
 }
