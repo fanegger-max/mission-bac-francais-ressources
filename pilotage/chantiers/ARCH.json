@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-12",
   "statut": "recette_isolee_executee_anomalies_et_blocages",
-  "dernier_lot": "Correctif advanced isolé : deux déclarations locales, 12 cas et 12 non-régressions réussis ; outils actifs inchangés",
-  "prochain_lot": "Attendre validation de la copie V55 corrigée ; aucune intégration active ni mutualisation C06 autorisée",
+  "dernier_lot": "C06.2 : deux copies MOD-GRAM-001 corrigées (étoiles V6, focus ergo), 36 contrôles ciblés réussis",
+  "prochain_lot": "Attendre validation des deux aperçus C06.2 ; aucune intégration active ni mutualisation générale autorisée",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -595,6 +595,36 @@
       "integration": "not_performed",
       "remaining_C05_issues": "unchanged_not_retested",
       "proof": "modeles-pedagogiques/grammaire/ARCH-04R-12-matrice-tests.md#correctif-minimal-advanced--12-décembre-2026"
+    },
+    "c06_2": {
+      "date": "2026-12-12",
+      "scope": "two_separate_isolated_copies",
+      "passed": 36,
+      "failed": 0,
+      "previous_T03_failures_replayed": 4,
+      "direct_regressions": 32,
+      "javascript_errors": 0,
+      "full_280_repeated": false,
+      "originals_preserved": true,
+      "corpora_rubrics_corrections_unchanged": true,
+      "proof": "modeles-pedagogiques/grammaire/ARCH-04R-12-matrice-tests.md#c062--étoiles-et-focus-copies-isolées--12-décembre-2026",
+      "copies": [
+        {
+          "version": "V6",
+          "file": "exports/C05/sources/moteur-GRAM04-V6-etoiles-C06-2.html",
+          "sha256": "dccf674bfe624ab8fd342742d6842c7a7173ccee7198116176017a283fc7d32d",
+          "original_sha256": "96cc826183c2d1a6ba2b4c23ac70814b1722308a056c33c5c2f38cd6d614fa7c"
+        },
+        {
+          "version": "ergo",
+          "file": "exports/C05/sources/ergo-gram04-focus-C06-2.html",
+          "sha256": "aaf1787520bbf5f5fc7e08c7b1b3833d402adea6716eaeb26b6c19727079f6c0",
+          "original_sha256": "ab37c3e5c927e16cc6303a22fafbe23ee5239990ff85f893e050845e0377e3c3"
+        }
+      ],
+      "active_integration": false,
+      "general_mutualisation": false,
+      "stop": "after_C06_2_waiting_validation"
     }
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",

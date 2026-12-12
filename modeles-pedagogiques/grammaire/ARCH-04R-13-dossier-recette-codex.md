@@ -123,3 +123,32 @@ Les conditions et barèmes existants ne sont pas changés : un point d'identific
 Harnais C05 réutilisé, limité aux 12 cas advanced initialement échoués : 002/003 × bleue/verte/violette × Q1 correcte/incorrecte. **12 réussites**, score conforme et contrôles verrouillés. **12 contrôles de non-régression T02** directement liés : répétition de validation sans double comptage, tous réussis. Chrome isolé, zéro erreur JavaScript. Aucune relance des 280 cas, aucune nouvelle exploration générale ; résultats progressifs locaux dans `advanced-change.json` et `advanced-results.json`, preuves publiées dans la [matrice R.12](ARCH-04R-12-matrice-tests.md#correctif-minimal-advanced--12-décembre-2026).
 
 Le livrable fonctionnel est la copie HTML locale corrigée ; son code complet n'est pas publié, la source V55 autonome n'étant pas une source intégrée attestée dans develop et l'autorisation documentaire restant limitée aux quatre fichiers existants. Cette correction n'est donc **pas une correction déployée ou intégrée dans les outils actifs**. Les autres échecs et blocages C05 sont conservés sans répétition ni correction, notamment étoiles/focus/références et parité intégrée. Pas de mutualisation C06, fusion, déploiement, Actions, changement d'INFRA ou de MBF Laboratoire. Arrêt après cette correction ciblée, validation attendue avant intégration ou suite.
+
+
+## C06.2 — Deux aperçus MOD-GRAM-001 avec étoiles et focus — 12 décembre 2026
+
+Reprise ciblée de C05 et du correctif advanced C06.1 consigné au commit `010dbf0ebe4aeaded24fcdd980679ab8673dc23b`. DEMARRER-ICI relu ; aucune recherche de nouvelle version. **Deux copies séparées corrigées, 36/36 vérifications ciblées réussies**, dont les quatre échecs T03 concernés ; zéro erreur JavaScript applicative observée. [Matrice et preuves](ARCH-04R-12-matrice-tests.md#c062--étoiles-et-focus-copies-isolées--12-décembre-2026). Les 280 cas et les séries complètes n'ont pas été relancés.
+
+### Livrables locaux
+
+- V6 : `exports/C05/sources/moteur-GRAM04-V6-etoiles-C06-2.html`. Seuls les libellés de la navigation gagnent une, deux ou trois étoiles ; couleurs, handlers, focus et pédagogie V6 restent inchangés.
+- Ergo : `exports/C05/sources/ergo-gram04-focus-C06-2.html`. Clés de focus stables ajoutées aux tokens, choix et boutons ; restauration dans une microtâche après rendu, ou transfert au titre en cas de changement de phase. Le mécanisme V6 déjà éprouvé est réutilisé localement, sans remplacer le moteur ergo, sa navigation, sa pause/reprise, ses étoiles ou ses corrections.
+
+Les originaux `moteur-GRAM04-V6.html` (blob `baea2669513b6395c46934a9c46bb4fdd8f8815d`) et `ergo-gram04-preview-v3.html` (copie C05 blob `21f8b68285e69956f729729e375b085115790e3e`, texte amont `3f45449f07da6116341f560ce5c487daa42cc874`) sont conservés sans écrasement. Aucun HTML complet ni profil navigateur n'est publié dans GitHub.
+
+### Empreintes SHA256
+
+| Version | Original conservé | Copie corrigée |
+|---|---|---|
+| V6 | `96cc826183c2d1a6ba2b4c23ac70814b1722308a056c33c5c2f38cd6d614fa7c` | `dccf674bfe624ab8fd342742d6842c7a7173ccee7198116176017a283fc7d32d` |
+| ergo | `ab37c3e5c927e16cc6303a22fafbe23ee5239990ff85f893e050845e0377e3c3` | `aaf1787520bbf5f5fc7e08c7b1b3833d402adea6716eaeb26b6c19727079f6c0` |
+
+Contrôle de périmètre : l'inversion exacte des remplacements autorisés reconstitue les octets originaux pour les deux copies. Les empreintes originales et corrigées sont à nouveau vérifiées après les tests. Les données des trois séries, les fonctions de correction et les barèmes 45/45/80 sont inchangés ; aucune harmonisation des corpus ou autres composants. Les aides pédagogiques et les différences antérieures entre V6 et ergo restent conservées.
+
+### Validation ciblée et reprise
+
+Harnais Chrome/serveur 127.0.0.1 de C05 réutilisé, profil isolé, réseau extérieur bloqué. Pour les deux copies et les trois séries : étoiles 1/2/3 et couleurs, lisibilité mobile 390×844 ; sélection et second appui Espace avec maintien du focus ; validation Espace et focus au nouveau titre ; choix grammatical au clavier ; titre, correction de Q1 et aides. Quatre cas historiques repris et 32 non-régressions directement affectées, sans nouvelle suite générale. Les 4/4 observés sur Q1 ne sont pas présentés comme une nouvelle mesure du total 170/170.
+
+Incidents de harnais et reprises limitées décrits dans R.12 ; aucun défaut applicatif supplémentaire confirmé par ces incidents. Preuves progressives locales : `c062-changes.json`, `c062-results.json`, essais initiaux conservés, captures `c062-V6-mobile.png` et `c062-ergo-mobile.png`, scripts ciblés réutilisant `probe.cjs`. Avant reprise, comparer ces empreintes ; ne pas rejouer les contrôles concluants si sources/environnement inchangés. Pour annuler, cesser d'utiliser les nouvelles copies : aucun original ni état actif à restaurer.
+
+Les autres échecs/blocages C05 ne sont pas corrigés ou retestés ici. La présence d'un aperçu fonctionnel ne vaut pas intégration aux outils actifs ni homologation pédagogique globale. Publication limitée aux quatre documents ARCH existants ; aucune modification d'un outil actif, contrat ou corpus, aucune fusion, aucun déploiement, GitHub Actions ou intervention INFRA. **Arrêt après C06.2 ; attendre validation avant la suite et toute mutualisation générale.**
