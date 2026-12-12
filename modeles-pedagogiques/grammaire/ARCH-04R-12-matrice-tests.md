@@ -356,3 +356,37 @@ Chaque ligne ci-dessous est un résultat réellement consigné, avec attendu/obs
 | C05-278 | T11 | 004 | V55/V6, prototypes et branches main/develop/ergo distingués | toutes | parité complète des deux supports intégrés | contrat, barème, difficulté et intégration comparables sur des références homologuées | {"blocker":"barèmes compatibles et suites positives réussies ; conventions de corpus et citations à valider, aucun raccordement intégré homologué"} | BLOQUE |
 | C05-279 | T11 | 005 | V55/V6, prototypes et branches main/develop/ergo distingués | toutes | parité complète des deux supports intégrés | contrat, barème, difficulté et intégration comparables sur des références homologuées | {"blocker":"série verte moteur absente du prototype ; références vertes enseignant absentes"} | BLOQUE |
 | C05-280 | T11 | 006 | V55/V6, prototypes et branches main/develop/ergo distingués | toutes | parité complète des deux supports intégrés | contrat, barème, difficulté et intégration comparables sur des références homologuées | {"blocker":"variante moteur autonome non retrouvée ; ne pas la reconstruire"} | BLOQUE |
+
+
+## Correctif minimal advanced — 12 décembre 2026
+
+Autorisation utilisateur après C05 : quota limité, uniquement les 12 échecs advanced et les non-régressions directement nécessaires. **12/12 cas T04 réussis, 12/12 contrôles T02 réussis, aucune erreur JavaScript.** Les 280 cas de C05 n'ont pas été relancés. Source corrigée distincte, jamais substituée à une interface active ; les totaux historiques 255 PASS / 17 FAIL / 8 BLOQUE restent conservés pour la source originale. Les 12 échecs advanced sont levés **sur la copie corrigée seulement** ; parité et intégration non homologuées.
+
+Fichier local livré : `exports/C05/sources/enseignant-V55-advanced-corrige.html`. SHA256 : `4897a41d324459efa2b98b217c8e9de9c8e5b4a1b31f27975f14bc11e0ec04fb`. Source originale intacte : `db22a07dd33be9b2095ff416fd6c3d2b78c6745a68318e8d54dce72c1377a94a`. L'inversion des deux seules insertions restitue exactement les octets originaux. Les corpus, barèmes et autres fonctions sont inchangés. Harnais C05 réutilisé et limité à 002/003, Q1 correcte/incorrecte × trois séries ; parcours des séries complètes, tests de mise en page et anciens tests d'exclusivité désactivés dans cette reprise. Verrouillage des contrôles confirmé dans les 12 cas ; aucun double comptage après répétition.
+
+| Cas | Test | Modèle | Série | Scénario | Attendu | Observé | Statut |
+|---|---|---|---|---|---|---|---|
+| ADV-01 | T04 | 002 | bleue | réponse attendue Q1 | aucune ReferenceError ; score conforme | {"answer":{"type":"d","selected":[],"typeOK":true,"justOK":false,"points":1},"disabled_controls":true} | PASS |
+| ADV-02 | T02 | 002 | bleue | validation répétée | pas de double comptage | {"answers":1,"points":1} | PASS |
+| ADV-03 | T04 | 002 | bleue | réponse incorrecte Q1 | aucune ReferenceError ; score conforme | {"answer":{"type":"q","selected":[],"typeOK":false,"justOK":false,"points":0},"disabled_controls":true} | PASS |
+| ADV-04 | T02 | 002 | bleue | validation répétée | pas de double comptage | {"answers":1,"points":0} | PASS |
+| ADV-05 | T04 | 002 | verte | réponse attendue Q1 | aucune ReferenceError ; score conforme | {"answer":{"type":"d","selected":[],"typeOK":true,"justOK":false,"points":1},"disabled_controls":true} | PASS |
+| ADV-06 | T02 | 002 | verte | validation répétée | pas de double comptage | {"answers":1,"points":1} | PASS |
+| ADV-07 | T04 | 002 | verte | réponse incorrecte Q1 | aucune ReferenceError ; score conforme | {"answer":{"type":"q","selected":[],"typeOK":false,"justOK":false,"points":0},"disabled_controls":true} | PASS |
+| ADV-08 | T02 | 002 | verte | validation répétée | pas de double comptage | {"answers":1,"points":0} | PASS |
+| ADV-09 | T04 | 002 | violette | réponse attendue Q1 | aucune ReferenceError ; score conforme | {"answer":{"type":"d","selected":[1,3],"typeOK":true,"justOK":true,"points":2},"disabled_controls":true} | PASS |
+| ADV-10 | T02 | 002 | violette | validation répétée | pas de double comptage | {"answers":1,"points":2} | PASS |
+| ADV-11 | T04 | 002 | violette | réponse incorrecte Q1 | aucune ReferenceError ; score conforme | {"answer":{"type":"q","selected":[0],"typeOK":false,"justOK":false,"points":0},"disabled_controls":true} | PASS |
+| ADV-12 | T02 | 002 | violette | validation répétée | pas de double comptage | {"answers":1,"points":0} | PASS |
+| ADV-13 | T04 | 003 | bleue | réponse attendue Q1 | aucune ReferenceError ; score conforme | {"answer":{"forms":[0],"selected":[],"typeOK":true,"justOK":false,"points":1},"disabled_controls":true} | PASS |
+| ADV-14 | T02 | 003 | bleue | validation répétée | pas de double comptage | {"answers":1,"points":1} | PASS |
+| ADV-15 | T04 | 003 | bleue | réponse incorrecte Q1 | aucune ReferenceError ; score conforme | {"answer":{"forms":[1],"selected":[],"typeOK":false,"justOK":false,"points":0},"disabled_controls":true} | PASS |
+| ADV-16 | T02 | 003 | bleue | validation répétée | pas de double comptage | {"answers":1,"points":0} | PASS |
+| ADV-17 | T04 | 003 | verte | réponse attendue Q1 | aucune ReferenceError ; score conforme | {"answer":{"forms":[0],"selected":[],"typeOK":true,"justOK":false,"points":1},"disabled_controls":true} | PASS |
+| ADV-18 | T02 | 003 | verte | validation répétée | pas de double comptage | {"answers":1,"points":1} | PASS |
+| ADV-19 | T04 | 003 | verte | réponse incorrecte Q1 | aucune ReferenceError ; score conforme | {"answer":{"forms":[1],"selected":[],"typeOK":false,"justOK":false,"points":0},"disabled_controls":true} | PASS |
+| ADV-20 | T02 | 003 | verte | validation répétée | pas de double comptage | {"answers":1,"points":0} | PASS |
+| ADV-21 | T04 | 003 | violette | réponse attendue Q1 | aucune ReferenceError ; score conforme | {"answer":{"forms":[5],"selected":[0],"typeOK":true,"justOK":true,"points":2},"disabled_controls":true} | PASS |
+| ADV-22 | T02 | 003 | violette | validation répétée | pas de double comptage | {"answers":1,"points":2} | PASS |
+| ADV-23 | T04 | 003 | violette | réponse incorrecte Q1 | aucune ReferenceError ; score conforme | {"answer":{"forms":[1],"selected":[2,3],"typeOK":false,"justOK":false,"points":0},"disabled_controls":true} | PASS |
+| ADV-24 | T02 | 003 | violette | validation répétée | pas de double comptage | {"answers":1,"points":0} | PASS |

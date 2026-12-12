@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-12",
   "statut": "recette_isolee_executee_anomalies_et_blocages",
-  "dernier_lot": "C05 / ARCH-04R.13 — recette isolée T01–T12, 255 PASS, 17 FAIL, 8 BLOQUE",
-  "prochain_lot": "Attendre validation de C05 ; aucune correction ni mutualisation C06 autorisée",
+  "dernier_lot": "Correctif advanced isolé : deux déclarations locales, 12 cas et 12 non-régressions réussis ; outils actifs inchangés",
+  "prochain_lot": "Attendre validation de la copie V55 corrigée ; aucune intégration active ni mutualisation C06 autorisée",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -581,6 +581,20 @@
       "corrections_applied": false,
       "mutualisation": false,
       "stop": "before_C06_waiting_validation"
+    },
+    "correctif_advanced": {
+      "date": "2026-12-12",
+      "scope": "isolated_copy_only",
+      "declarations_added": 2,
+      "targeted_passed": 12,
+      "direct_regression_passed": 12,
+      "javascript_errors": 0,
+      "full_280_repeated": false,
+      "original_preserved": true,
+      "corrected_sha256": "4897a41d324459efa2b98b217c8e9de9c8e5b4a1b31f27975f14bc11e0ec04fb",
+      "integration": "not_performed",
+      "remaining_C05_issues": "unchanged_not_retested",
+      "proof": "modeles-pedagogiques/grammaire/ARCH-04R-12-matrice-tests.md#correctif-minimal-advanced--12-décembre-2026"
     }
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",

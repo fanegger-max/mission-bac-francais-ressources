@@ -109,3 +109,17 @@ Incidents de harnais distingués des défauts : premier essai clavier V6 focalis
 Pour reprendre : comparer la provenance, les empreintes des sources et le runtime aux références, lire les ID C05 de la matrice et les checkpoints ; ne réexécuter que les cas bloqués/affectés par un changement. Les lignes T11 restent bloquées tant que les références intégrées et les validations pédagogiques nécessaires ne sont pas disponibles.
 
 Aucune fusion, aucun déploiement ni GitHub Actions. Aucun compte créé ; données et records fictifs. Aucun contrat, corpus, barème ou outil actif modifié. Publication limitée à ARCH.json, registre transversal, R.12 et R.13. **Arrêt après C05 ; attendre validation avant toute correction ou mutualisation C06.**
+
+
+## Correctif minimal advanced — 12 décembre 2026
+
+Suite à l'autorisation ciblée de l'utilisatrice, seules les deux déclarations manquantes ont été ajoutées dans une **nouvelle copie isolée** de S1, sans écraser la V55 originale ni toucher aux outils actifs : `exports/C05/sources/enseignant-V55-advanced-corrige.html`.
+
+- `renderNativeTypes` : déclaration locale `advanced = series === 'violette'`, dans la déclaration const qui précède qs.
+- `renderNativeForms` : déclaration locale `advanced = color === 'violette'`, après le calcul de color et avant max.
+
+Les conditions et barèmes existants ne sont pas changés : un point d'identification, plus un point de justification uniquement en violette. Les clauses des autres modèles et les corpus sont préservés. SHA256 original : `db22a07dd33be9b2095ff416fd6c3d2b78c6745a68318e8d54dce72c1377a94a` ; SHA256 corrigé : `4897a41d324459efa2b98b217c8e9de9c8e5b4a1b31f27975f14bc11e0ec04fb`. Contrôle inverse : retirer exactement ces deux déclarations restitue le fichier original à l'octet près.
+
+Harnais C05 réutilisé, limité aux 12 cas advanced initialement échoués : 002/003 × bleue/verte/violette × Q1 correcte/incorrecte. **12 réussites**, score conforme et contrôles verrouillés. **12 contrôles de non-régression T02** directement liés : répétition de validation sans double comptage, tous réussis. Chrome isolé, zéro erreur JavaScript. Aucune relance des 280 cas, aucune nouvelle exploration générale ; résultats progressifs locaux dans `advanced-change.json` et `advanced-results.json`, preuves publiées dans la [matrice R.12](ARCH-04R-12-matrice-tests.md#correctif-minimal-advanced--12-décembre-2026).
+
+Le livrable fonctionnel est la copie HTML locale corrigée ; son code complet n'est pas publié, la source V55 autonome n'étant pas une source intégrée attestée dans develop et l'autorisation documentaire restant limitée aux quatre fichiers existants. Cette correction n'est donc **pas une correction déployée ou intégrée dans les outils actifs**. Les autres échecs et blocages C05 sont conservés sans répétition ni correction, notamment étoiles/focus/références et parité intégrée. Pas de mutualisation C06, fusion, déploiement, Actions, changement d'INFRA ou de MBF Laboratoire. Arrêt après cette correction ciblée, validation attendue avant intégration ou suite.
