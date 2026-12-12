@@ -18,3 +18,94 @@ Pour chaque test : ID, modèle, support, série, SHA, scénario, attendu, observ
 Tous les cas applicables exécutés ou blocages explicités; aucun changement actif; rapport vérifiable. Les corrections et la mutualisation logicielle constituent des lots ultérieurs, après arbitrage. Ce dossier ne prouve pas que les tests ont été exécutés.
 
 Prochain lot proposé : ARCH-04R.14 — consolidation du pilotage et reprise de la production pédagogique à partir des modèles existants.
+
+
+
+## C05 — Recette exécutée le 12 décembre 2026
+
+Mission autorisée après ARCH-04R.22, limitée aux copies isolées. Les instructions et critères historiques ci-dessus sont conservés. Résultat : **280 cas ciblés, 255 réussis, 17 échoués, 8 bloqués** ; détails attendus/observés et preuves dans la [matrice R.12](ARCH-04R-12-matrice-tests.md#c05--résultats-de-recette-isolée-du-12-décembre-2026). **C05 ne valide ni une intégration complète des six modèles dans les deux outils, ni leur homologation pédagogique.**
+
+### Provenance et niveau de validation
+
+Relevé Git du 12 décembre 2026 ; ces références ne prouvent pas le déploiement d'une branche. Aucun site actif n'a été ouvert ou modifié pour cette recette.
+
+| Source | Référence exacte | État retenu |
+|---|---|---|
+| Révisions main | `bb2f581a0c5bbd4833386023c20ee52ea02aa65f` | Référence Git principale ; ne constitue pas à elle seule la dernière version pédagogique |
+| Révisions ergo/01c-couleurs-accueil | `7d58232dd591fbe92b0ae628e32738c15a3109bd` | Développement distinct ; GRAM04 preview v3 testé, étoiles et règles de disponibilité conservées |
+| Espace-prof main | `71386794ab47ec8c1632a66a51e03fc2a927b3a5` | Prototype principal ancien ; déploiement actif non attesté par cette recette |
+| Espace-prof develop | `5bc7295321d4d11582218ebdbca931e1bf3e11eb` | Développement ; js/prof-parcours.js blob `deffdb5bead7882076a86518303e1ed663eee2f9` ne contient pas les renderNative* V55 |
+| Espace-prof integration/sync-v55 | `f851034fb1f97fc20412f5689350486480fe079b` | SYNC-V55.md indique import/comparaison non effectués ; aucune assimilation de la V55 locale à develop |
+| Espace-prof archive/gram-04-2026-12-09 | `992dda9a3f560456414417ce2694b7912005ce57` | Archive V6 moteur, pas original enseignant de 001 |
+| Ressources, sources de recette | `8aa3c07895e69a35aaee6406a81a635ff0812187` | Contrats v1 et variantes candidates ; aucun corpus ou barème modifié |
+
+Le poste comporte aussi des copies de travail main Révisions (`b5d34e9aba70bc434b3d14b94896822b44aa3647`) et develop Espace-prof (`4cfe19b7d99458b7c9dff130abf2866fe9e03636`), divergentes des têtes distantes. Elles n'ont été ni mises à jour ni écrasées. Les tests utilisent uniquement exports/C05/sources et un profil Chrome dédié ; aucun profil utilisateur, aucune donnée réelle.
+
+| Repère | Modèle / fichier testé | Blob amont ou local |
+|---|---|---|
+| S1 | V55 locale : CONV-03B2C-V55-lecteur-eleve.html ; modèles 002–006 | blob local `5a63a832e61f2e756a569792ed1ef9697f2160c2` ; SHA256 `DB22A07DD33BE9B2095FF416FD6C3D2B78C6745A68318E8D54DCE72C1377A94A` ; suffixe différent de « (3) » dans les anciennes fiches, identité intégrale de cette ancienne pièce non prouvée |
+| S2 | GRAM-04-trois-series-V6.html local / archive moteur | `baea2669513b6395c46934a9c46bb4fdd8f8815d`, copie locale **exactement identique** au blob d'archive |
+| S3 | Révisions ergo : js/experimental/socle/gram04-preview-v3.html | `3f45449f07da6116341f560ce5c487daa42cc874` |
+| S4 | Ressources : variantes/moteur/gram-002-trois-series-v6.html | `990e3a1e875fed68e7eb08c52bdbcd255e3c2e73` |
+| S5 | Ressources : variantes/moteur/gram-003-trois-series-v5.html | `378ff08f9d83c0ba9c3cd5fb3f1730182892d324` |
+| S6 | Ressources : variantes/moteur/gram-004-trois-series-v4.html | `15a5382f2fd0f0d4405f3f64707ee0b6638fd580` |
+| S7 | Ressources : variantes/moteur/gram-005-prototype-v4.html | `7f24578d6b50b8ed121c1296d01a48efc8cb024b` ; bleue/violette seulement |
+
+Pour S3–S7 et l'index, la matérialisation locale a normalisé les fins de ligne et ajouté une fin de fichier. Ce ne sont pas des copies binaires identiques au blob amont. L'égalité du texte hors fins de ligne et de **tous les scripts** a été contrôlée ; les blobs du texte amont récupéré correspondent aux SHA Git annoncés. Les empreintes des copies réellement exécutées sont consignées ci-dessous. Aucun changement fonctionnel ni reconstitution de version.
+
+| Fichier de copie | Blob réellement exécuté |
+|---|---|
+| gram-002-trois-series-v6.html | `1ea0e452125a9f470975936e379c2e94b0f1e725` |
+| gram-003-trois-series-v5.html | `953ebc0d8dad3a15782ce3964b1522301325b68f` |
+| gram-004-trois-series-v4.html | `9f9dcaaa2541988d8ba380e5a0bc3cb385028b08` |
+| gram-005-prototype-v4.html | `182d94b6975c929cfa7234f9b43ec6f0b4701259` |
+| ergo-gram04-preview-v3.html | `21f8b68285e69956f729729e375b085115790e3e` |
+| index.json | `b6433054dc9daee65abf499f9b0ee53a8cade486` |
+
+### Versions les plus récentes localisées et acquis conservés
+
+Une validation technique partielle ne vaut pas homologation pédagogique. Les pièces consultées ne permettent pas d'attester une version globalement homologuée et intégrée sur les deux supports pour un des six modèles ; les validations partielles antérieures ne sont pas annulées.
+
+| Modèle | Référence avec acquis documentés | Version examinée et conclusion C05 |
+|---|---|---|
+| 001 | MOD-GRAM-001 v1 : V6, 36 réponses attendues, 170/170 historiques ; barèmes provisoires | S2 conservée sans répétition des 36 réponses ; cas négatifs/clavier nouveaux. S3 distincte : 170/170 au moteur de correction, étoiles présentes mais focus perdu ; ne pas remplacer S2 par S3 ni inversement |
+| 002 | recette-v6-v1 : moteur v6, scores logiques 12/12/24, statut partiel | S4 réussit maintenant la recette DOM des trois séries ; S1 échoue à la validation advanced. Sources et diversité violette restent à valider |
+| 003 | recette-v2 : logique partielle ; équivalence-v55-v2 : réserves sur les distributions et les citations | S5 est la variante plus récente localisée, réussit les trois séries au navigateur et la justification par forme ; S1 reste bloquée par advanced. S5 n'est pas déclarée validée pédagogiquement du fait de son numéro |
+| 004 | recette-v4 : scores 12/12/24 et 12 sources moteur attestées dans l'archive, validation pédagogique requise | S6 et S1 réussissent leurs trois séries ; tokens composés et participe séparé contrôlés. Références de l'archive conservées, non réauditées ; parité pédagogique/intégration non homologuées |
+| 005 | recette-v3 : 24 questions, 96 contrôles logiques, 36/36 ; verte non validée | S7 v4 plus récente testée sur ses 24 questions ; S1 sur 36 questions. La verte manquante n'est pas reconstruite ; références vertes S1 absentes |
+| 006 | MOD-GRAM-006 v1 : extraction statique V55, aucune recette navigateur antérieure attestée | S1 réussit désormais les 36 réponses, cas négatifs et délimitations particulières ; variante moteur distincte non retrouvée |
+
+### Résultats concrets et limites
+
+Les risques advanced de 002/003 sont devenus des défauts reproduits dans S1, au premier calcul de points des trois séries ; aucune correction appliquée. Les variantes S4/S5 fonctionnent sur leurs trois séries. Les modèles 004/005/006 de S1 obtiennent 12/12, 12/12, 24/24 en parcourant les questions avec les interactions DOM. Les S4/S5/S6 obtiennent les mêmes maxima sur 36 questions chacune ; S7 obtient 12/12 et 24/24 sur 24 questions. S3 obtient 45/45, 45/45, 80/80 au moteur de correction ; ce contrôle de fonctions n'est pas présenté comme 36 parcours manuels de l'interface.
+
+Réponses fausses/incomplètes, verrouillage, validation répétée et nouvelles tentatives ont été contrôlés selon les lignes de la matrice. L'historique testé est celui du prototype ou du record fictif ; aucune preuve de remontée persistante dans les applications intégrées. Les tests de clic répété portent sur le bouton désactivé/retiré, pas sur l'invocation malveillante de callbacks détachés ou la concurrence.
+
+Cas spécifiques : choix « aucune » exclusif dans les deux sens ; deux formes identifiées mais indice ne couvrant qu'une forme refusé ; auxiliaire et participe séparés testés (violette Q10 V55 : « m’as si vivement recommandé », omission de recommandé refusée) ; marqueurs composés atomiques, élément sans mode refusé ; bornes inversées normalisées, doublons ignorés, plages croisées acceptées à la saisie mais comptées incorrectes ; zéro plage bloqué dans 006 et accepté sous confirmation dans V6 001 ; borne en attente bloque la validation. Schémas et mémos restent présents dans les corrections testées, sans débordement constaté dans ces cas à 390×844.
+
+Écarts à préserver : S2 conserve le focus clavier mais a perdu les étoiles ; S3 conserve les étoiles mais perd le focus après sélection. Les corpus jumeaux comparés sont distincts exactement dans les 11 paires disponibles, mais les distributions de formes et de références diffèrent : ce constat ne suffit pas à valider l'équivalence. Le corpus vert 005 moteur manque, et le vert 005 enseignant n'a aucune référence. L'original enseignant 001 et le moteur 006 restent manquants ; aucune version n'a été reconstruite.
+
+### Composants candidats à C06 — aucune mutualisation effectuée
+
+| Famille existante | Acquis utilisables | Différences à conserver / préalables |
+|---|---|---|
+| Choix unique/multiples, contrôle de validation | S4/S5 verrouillent et corrigent ; exclusivité « aucune » testée | 002 : ensemble exact des indices ; 003 : un discriminant par forme, compléments facultatifs ; ne pas les confondre |
+| Sélection de mots, bornes et tokenisation | 004 temps composés, 005 ponctuation/marqueurs atomiques, 006 plages inclusives, 001 étapes multicritères | Pas de tokenizer universel imposé ; 005 marqueurs composés atomiques, 006 mots/ponctuation rattachée ; conversions bornes inclusives/exclusives à expliciter |
+| Correction, indices et barèmes | Fonctions criteria/justification, evaluateTypes/evaluateForms/evaluatePropositions/evaluateLiaisons ; 004–006 scores globaux | 001 garde 45/45/80 ; autres 12/12/24. Aucun crédit partiel ajouté arbitrairement. 006 exactitude des indices différente de 004/005 |
+| Schémas, relations et aides | buildDiagram/renderDiagram/renderRelations V6 ; schémas natifs 004–006 ; mémos testés | Conserver enchâssement, verbes et informations contextualisées ; aucune réduction pédagogique pour harmoniser |
+| Navigation, progression, bilan/historique | Recommencer/compteurs testés ; fonctions de session et rapports disponibles | Focus V6 et étoiles ergo à rapprocher après arbitrage ; persistance et raccordement aux deux outils non homologués |
+| Garde de disponibilité et adaptateurs ergo | availability/training-release refusent les références non approuvées selon leur code lu | Inspection de code seulement dans C05, pas une nouvelle suite d'intégration ni une autorisation de publier |
+
+Les composants expérimentaux recensés dans R.11 sont des candidats ; leur présence ou les réussites des prototypes ne prouvent pas leur interchangeabilité. Les identifiants CP restent proposés et les contrats sont inchangés.
+
+### Preuves, reprise et incidents du harnais
+
+Exécution locale : Node `v24.22.3`, Chrome headless déjà installé, profils dédiés, viewport 390×844. Serveur lié seulement à 127.0.0.1 ; toutes les requêtes vers l'extérieur interceptées et bloquées ; aucun accès à MBF Laboratoire, INFRA, un site public ou un compte réel. Processus de test et serveurs fermés après chaque groupe. Aucun fichier applicatif d'origine modifié.
+
+Preuves publiques : matrice atomique R.12 avec ID stable, résultat et référence de source ; tableaux des SHA ci-dessus. Preuves locales de reprise : `exports/C05/*-results.json`, `summary.json`, `source-equivalence.json`, `all-results.json`, scripts .cjs et copies sources. Aucun de ces fichiers locaux n'est ajouté au dépôt : autorisation d'archivage limitée aux quatre documents existants. La capture locale `ergo-mobile-focus.png` complète le log ; pas de copie V55 complète ni de profil navigateur publié.
+
+Incidents de harnais distingués des défauts : premier essai clavier V6 focalisait avant la microtâche de focus du titre ; reprise de ce seul cas après stabilisation réussie. Un sélecteur data-token propre à V6 n'existait pas dans S3 ; corrigé dans le harnais, sans toucher S3. Un pointeur de débogage périmé a nécessité un profil neuf. La disponibilité des fonctions V55 est désormais attendue explicitement dans le groupe clavier supplémentaire. Ces essais non concluants sont conservés localement et ne sont pas comptés comme défauts applicatifs supplémentaires ; les groupes concluants restent dans leurs journaux, sans relance générale.
+
+Pour reprendre : comparer la provenance, les empreintes des sources et le runtime aux références, lire les ID C05 de la matrice et les checkpoints ; ne réexécuter que les cas bloqués/affectés par un changement. Les lignes T11 restent bloquées tant que les références intégrées et les validations pédagogiques nécessaires ne sont pas disponibles.
+
+Aucune fusion, aucun déploiement ni GitHub Actions. Aucun compte créé ; données et records fictifs. Aucun contrat, corpus, barème ou outil actif modifié. Publication limitée à ARCH.json, registre transversal, R.12 et R.13. **Arrêt après C05 ; attendre validation avant toute correction ou mutualisation C06.**

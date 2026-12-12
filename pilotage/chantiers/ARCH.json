@@ -1,9 +1,9 @@
 {
   "id": "ARCH",
-  "date": "2026-12-11",
-  "statut": "pause_provisoire",
-  "dernier_lot": "ARCH-04R.22 — clôture provisoire documentaire",
-  "prochain_lot": "C05 / ARCH-04R.13 — recette isolée T01–T12, après arbitrage de priorité INFRA et disponibilité des sources; C06 seulement après recette et accord",
+  "date": "2026-12-12",
+  "statut": "recette_isolee_executee_anomalies_et_blocages",
+  "dernier_lot": "C05 / ARCH-04R.13 — recette isolée T01–T12, 255 PASS, 17 FAIL, 8 BLOQUE",
+  "prochain_lot": "Attendre validation de C05 ; aucune correction ni mutualisation C06 autorisée",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -434,7 +434,7 @@
     "Référence GRAM-04 définitive et barèmes vert/violet manquants",
     "Tests navigateur et conformité non terminés",
     "Synchronisation automatique non installée",
-    "ARCH-04R.13 : T01 à T12 non exécutés; parité moteur / espace enseignant non établie",
+    "C05 : recette partielle exécutée, advanced reproduit sur 002/003 V55 ; parité intégrée non homologuée, sources manquantes 001 enseignant/006 moteur/005 verte moteur",
     "Mutualisation logicielle non autorisée avant recette et arbitrage; aucune modification des outils actifs dans R.11 à R.14"
   ],
   "tests": {
@@ -564,10 +564,27 @@
     "arch04r19": {
       "etat": "contrôles structurels réussis avant écriture",
       "integration": "index documentaire uniquement"
+    },
+    "c05": {
+      "date": "2026-12-12",
+      "total": 280,
+      "passed": 255,
+      "failed": 17,
+      "blocked": 8,
+      "provenance": "main, ergo, develop, archive, V55/V6 et prototypes Ressources distincts ; voir R.13",
+      "matrix": "modeles-pedagogiques/grammaire/ARCH-04R-12-matrice-tests.md",
+      "report": "modeles-pedagogiques/grammaire/ARCH-04R-13-dossier-recette-codex.md",
+      "integration": "not_homologated",
+      "pedagogical_validation": "partial_historical_approvals_preserved_no_global_homologation",
+      "active_tools_modified": false,
+      "contracts_corpora_rubrics_modified": false,
+      "corrections_applied": false,
+      "mutualisation": false,
+      "stop": "before_C06_waiting_validation"
     }
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",
-  "publication": "Mise à jour de la fiche de pilotage ARCH uniquement; aucun outil actif ni contrat pédagogique modifié.",
+  "publication": "C05 : mise à jour documentaire uniquement dans les quatre fichiers explicitement autorisés ; aucun outil actif, INFRA, contrat ou modèle modifié.",
   "regle_production_grammaire": "modeles-pedagogiques/protocole-production-jumelle-grammaire-v1.json",
   "objectif": "Conserver les modèles grammaticaux, harmoniser les composants et orchestrer la production jumelle et les recettes sans modifier les outils actifs avant validation.",
   "dependances": [
@@ -623,6 +640,10 @@
     {
       "id": "ARCH-04R.22",
       "resultat": "Pause provisoire; abandon de la reconstruction GRAM-05.1 dans ARCH; C05 et C06 conservés; aucun test ni changement actif."
+    },
+    {
+      "id": "C05 / ARCH-04R.13",
+      "resultat": "Recette isolée exécutée et consignée ; quatre constats reproduits, versions et acquis divergents conservés ; pas de correction ni intégration."
     }
   ],
   "cloture_provisoire": {
