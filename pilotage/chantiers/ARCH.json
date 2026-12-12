@@ -2,8 +2,8 @@
   "id": "ARCH",
   "date": "2026-12-12",
   "statut": "recette_isolee_executee_anomalies_et_blocages",
-  "dernier_lot": "C06.2 : deux copies MOD-GRAM-001 corrigées (étoiles V6, focus ergo), 36 contrôles ciblés réussis",
-  "prochain_lot": "Attendre validation des deux aperçus C06.2 ; aucune intégration active ni mutualisation générale autorisée",
+  "dernier_lot": "C06.2 : validation utilisateur des deux aperçus et correction complémentaire de la délimitation autonome",
+  "prochain_lot": "Archiver les HTML validés puis intégrer les correctifs sur branches de développement après vérification des sources ; tests ciblés, sans déploiement.",
   "references": [
     {
       "path": "composants/experimental/exercise-prototype-autonome-v9.html",
@@ -625,6 +625,24 @@
       "active_integration": false,
       "general_mutualisation": false,
       "stop": "after_C06_2_waiting_validation"
+    },
+    "delimitation_rectification": {
+      "date": "2026-12-12",
+      "validation": "Utilisatrice : V6 trois situations représentatives, ergo interactions demandées confirmées",
+      "copies": [
+        {
+          "file": "moteur-GRAM04-V6-delimitation-corrigee.html",
+          "sha256": "0b444696d5a5b5d0366ea0b1745fef19f4555fe49ce3946270c812fc6d34f019"
+        },
+        {
+          "file": "ergo-gram04-delimitation-corrigee.html",
+          "sha256": "496b9f1cb0a7686c55f05e693796361798b843d8c5eb58ef6f672d0240f662e3"
+        }
+      ],
+      "tests": "Contrôles logiques rapportés dans la conversation ; différences et empreintes vérifiées ; recette exhaustive non rejouée",
+      "integration": "aucune",
+      "archive_html": "à effectuer",
+      "regle": "modeles-pedagogiques/grammaire/MOD-GRAM-001.json"
     }
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",
@@ -688,6 +706,10 @@
     {
       "id": "C05 / ARCH-04R.13",
       "resultat": "Recette isolée exécutée et consignée ; quatre constats reproduits, versions et acquis divergents conservés ; pas de correction ni intégration."
+    },
+    {
+      "id": "C06.2 — validation et rectification",
+      "resultat": "Deux copies locales validées sur situations ciblées ; premier essai conservé, analyse bloquée jusqu'à délimitation exacte. Règle consignée dans MOD-GRAM-001. Parité globale non établie."
     }
   ],
   "cloture_provisoire": {
