@@ -55,5 +55,14 @@
     "Tests réponses attendues uniquement",
     "Accessibilité exhaustive non testée",
     "Index non modifié"
-  ]
+  ],
+  "regle_progression_delimitation": {
+    "date": "2026-12-12",
+    "statut": "validee_pedagogiquement_sur_deux_prototypes_locaux",
+    "condition": "En série autonome, toutes les délimitations doivent être exactes avant l'analyse.",
+    "erreur": "Conserver les crochets de l'élève, signaler l'erreur, permettre la rectification et une aide à la demande sans révéler les limites.",
+    "evaluation": "Conserver le résultat de la première validation dans le bilan des délimitations ; les essais suivants ne le remplacent pas. Barème d'analyse inchangé.",
+    "integration": "Non réalisée ; adaptation des composants existants à vérifier.",
+    "portee": "MOD-GRAM-001 ; principe réutilisable pour étapes dépendantes lorsque pertinent, sans modifier automatiquement les autres modèles."
+  }
 }
