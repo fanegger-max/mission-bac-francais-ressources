@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "reprise_pedagogique_autorisee_avec_reserves_PROTO",
   "objectif": "Terminer les exercices jumeaux de versification, vérifier le corpus et toutes les interactions, remettre à l'enseignante un aperçu global de toutes les séries avant toute intégration.",
-  "dernier_lot": "VERS-09.B.5 — audit question par question des bilans bleu et vert V3. Correction V4 du bilan vert : « gloire/victoire » était classé à tort comme rime féminine; remplacé par « belle/nouvelle ». Syntaxe JS vérifiée. Plusieurs autres réserves de fond demeurent.",
-  "prochain_lot": "VERS-09.B.6 — corriger les défauts restants des bilans bleu et vert : contextualiser la diérèse bleue, contrôler les règles de rime et la terminologie des rejets, remplacer les questions descriptives sans poème par des supports exploitables, vérifier les deux banques; puis produire le bilan violet seulement après audit.",
+  "dernier_lot": "FINAL-VERS.18 — localisation du doublon Éviradnus dans bilan vert moteur Q12; atelier V2 et bilan vert V11 présents localement; pilotage actualisé.",
+  "prochain_lot": "Remplacer le doublon avec source vérifiée, contrôler corpus central et effectuer recette navigateur avant validation générale.",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md",
@@ -60,7 +60,7 @@
     "Fiche propriétaire introuvable sur main: présente fiche de reprise créée sur branche dédiée et non fusionnée, à relire/faire valider avant adoption comme référence commune.",
     "Modèle spécialisé MOD-VERS-001 non retrouvé dans le dépôt central; références interactives locales des conversations non homologuées par un audit technique complet.",
     "Corpus: index central partiel et audit transversal des vers non exhaustif; contrôle du cours/site et des variantes proches restant à faire.",
-    "VERS-08A violette à enrichir et vérifier; VERS-08B verte prototype uniquement structurel; VERS-08B violette et VERS-09 non produits.",
+    "Prototypes des 30 séries jumelles annoncés assemblés; audit littéraire et doublons non clos; recette navigateur non démontrée.",
     "Identification du composant de destination, du mapping compétences et de la politique de progression P3a non démontrée; aucune intégration autorisée.",
     "P4: validation pédagogique globale attendue; P3b et P5b non exécutés."
   ],
@@ -234,7 +234,7 @@
       "integration": "non executee"
     },
     "validation_pedagogique": "en_attente_validation_globale",
-    "etat": "audit_bloquant_correction_verte_v4_partielle",
+    "etat": "atelier_assemble_non_homologue",
     "blocages": [
       "P0 modèle spécialisé",
       "P1 corpus",
@@ -242,7 +242,7 @@
       "P3a raccordement",
       "P4 accord final"
     ],
-    "prochain_lot": "VERS-09.B.6 — corriger les défauts restants des bilans bleu et vert : contextualiser la diérèse bleue, contrôler les règles de rime et la terminologie des rejets, remplacer les questions descriptives sans poème par des supports exploitables, vérifier les deux banques; puis produire le bilan violet seulement après audit.",
+    "prochain_lot": "Remplacer le doublon avec source vérifiée, contrôler corpus central et effectuer recette navigateur avant validation générale.",
     "dernier_lot_detail": {
       "fichier": "versification-09B-verte-v3.html",
       "corrections": [
@@ -355,5 +355,9 @@
       }
     }
   },
-  "publication": "Aucune fusion, intégration active, migration, ouverture de comptes ou déploiement. Fiche documentaire isolée en branche de travail."
+  "publication": "Aucune fusion, intégration active, migration, ouverture de comptes ou déploiement. Fiche documentaire isolée en branche de travail.",
+  "historique_reprise": {
+    "dernier_lot_ancien": "VERS-09.B.5 — audit question par question des bilans bleu et vert V3. Correction V4 du bilan vert : « gloire/victoire » était classé à tort comme rime féminine; remplacé par « belle/nouvelle ». Syntaxe JS vérifiée. Plusieurs autres réserves de fond demeurent.",
+    "rectification": "gloire/victoire sont bien des rimes féminines (e caduc final)."
+  }
 }
