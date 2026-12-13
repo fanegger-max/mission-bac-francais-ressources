@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "inventaire_partiel_conception_proposee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-00.A — Inventaire documentaire initial et proposition de progression; aucun exercice nouveau.",
-  "prochain_lot": "TH-00.B — compléter inventaire des activités WordPress, branches de développement, banques de textes et composants; soumettre progression à validation. Production après décision PROTO.",
+  "dernier_lot": "TH-00.B — Cartographie documentaire des activités du cours, catalogues de branches et banques de textes; validation pédagogique en attente.",
+  "prochain_lot": "TH-00.C — Examiner modèles et ateliers d’analyse littéraire existants, préciser matrice compétences/interactions et règles de recette théâtre; aucune production avant décision PROTO.",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -43,7 +43,8 @@
     "Jumeaux distincts, diversité auteurs/autrices, œuvres, siècles, extraits; contrôler exacts, inclusions et variantes proches avant production et archivage; pas de répétition des corpus entre lots.",
     "Validation par petits lots, chapeau neutre, texte avant questions, écran partagé si modèle compatible, aides discriminantes, correction contextualisée, réutilisation composants; aucune nouvelle infrastructure.",
     "Progression proposée, non validée : TH-01 structure; TH-02 formes de parole; TH-03 didascalies; TH-04 double énonciation; TH-05 intrigue; TH-06 rapports de force; TH-07 stratégies de parole; TH-08 comique; TH-09 tragique et dilemme; TH-10 rythme; TH-11 implicite et silences; TH-12 genres et conventions; TH-13 mise en scène; TH-14 interprétation argumentée; TH-15 rédaction. Trois niveaux de difficulté proposés, pas de séries obligatoires.",
-    "Corpus envisagé : Corneille, Racine, Molière, Marivaux, Beaumarchais, Diderot, Olympe de Gouges, Hugo, Musset, George Sand, Labiche, Rostand, Courteline; XXe sous réserve de droits. Aucun extrait sélectionné."
+    "Corpus envisagé : Corneille, Racine, Molière, Marivaux, Beaumarchais, Diderot, Olympe de Gouges, Hugo, Musset, George Sand, Labiche, Rostand, Courteline; XXe sous réserve de droits. Aucun extrait sélectionné.",
+    "TH-00.B : proposer de conserver les QCM du site et de privilégier l’analyse sur extraits distincts; priorités à valider."
   ],
   "blocages": [
     "PROTO-09 clôture définitive et CL-02 en attente; pas de production nouvelle.",
@@ -137,6 +138,119 @@
       "validation_pedagogique": "en_attente",
       "tests_applicatifs": "non exécutés",
       "index_corpus": "inchangé, aucun nouveau corpus"
+    },
+    "TH_00_B": {
+      "site": {
+        "qcm": [
+          4,
+          6,
+          6,
+          4,
+          5,
+          5
+        ],
+        "total": 30,
+        "interactions": "radio, validation, feedback, score, reset; lecture statique uniquement",
+        "double_enonciation": "scène inventée Lina/Paul, correction dépliable et bilan",
+        "frise": "deux séries, déplacement ou sélection puis classement par siècle",
+        "regles_classiques": [
+          "1. La bienséance dans Phèdre",
+          "2. Deux unités mises à l’épreuve",
+          "3. L'unité d'action : une nuance importante",
+          "4. Une rupture romantique : Hernani",
+          "5. Distinguer vraisemblance et bienséance"
+        ]
+      },
+      "catalogues": [
+        {
+          "id": "la-double-enonciation",
+          "moteur": 10,
+          "enseignant": 10,
+          "identiques": true
+        },
+        {
+          "id": "les-regles-du-theatre-classique",
+          "moteur": 8,
+          "enseignant": 8,
+          "identiques": true
+        },
+        {
+          "id": "on-ne-badine-pas-avec-l-amour",
+          "moteur": 8,
+          "enseignant": 8,
+          "identiques": true
+        },
+        {
+          "id": "pour-un-oui-pour-un-non",
+          "moteur": 8,
+          "enseignant": 8,
+          "identiques": true
+        },
+        {
+          "id": "le-theatre-de-l-absurde",
+          "moteur": 8,
+          "enseignant": 8,
+          "identiques": true
+        }
+      ],
+      "branches": {
+        "moteur": [
+          "main",
+          "ergo/01c-couleurs-accueil",
+          "fiche-02e-integration",
+          "codex/fix-fiche-import"
+        ],
+        "enseignant": [
+          "main",
+          "develop",
+          "feature/espace-classe",
+          "integration/sync-v55"
+        ],
+        "limite": "catalogues seulement, archive GRAM-04 non examinée"
+      },
+      "banques": {
+        "blob": "cdf57f48efe864d571c32d5e9ed5827916ab01f9",
+        "total": 34,
+        "theatre_reperes": 12,
+        "ids": [
+          "beaumarchais-mariage-figaro-monologue",
+          "marivaux-ile-des-esclaves-scene-2",
+          "marivaux-ile-des-esclaves-scene-1",
+          "beckett-oh-les-beaux-jours-fin-acte-1",
+          "beckett-oh-les-beaux-jours-ouverture",
+          "malade-imaginaire-acte-3-scene-12",
+          "malade-imaginaire-acte-3-scene-5",
+          "malade-imaginaire-acte-1-scene-2",
+          "badine-texte-1",
+          "badine-texte-2",
+          "badine-texte-3",
+          "fausses-confidences-texte-4"
+        ]
+      },
+      "priorites_proposees": {
+        "haute": [
+          "TH-03",
+          "TH-05",
+          "TH-06",
+          "TH-07",
+          "TH-08",
+          "TH-09",
+          "TH-10",
+          "TH-11",
+          "TH-13"
+        ],
+        "moyenne": [
+          "TH-02",
+          "TH-04",
+          "TH-14",
+          "TH-15"
+        ],
+        "faible": [
+          "TH-01",
+          "TH-12"
+        ]
+      },
+      "limites": "Pas de test navigateur, pas de contrôle exhaustif des extraits ou des branches hors catalogues; modèles littéraires à localiser; index corpus inchangé."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
