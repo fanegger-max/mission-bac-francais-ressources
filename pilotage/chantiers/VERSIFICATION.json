@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "reprise_pedagogique_autorisee_avec_reserves_PROTO",
   "objectif": "Terminer les exercices jumeaux de versification, vérifier le corpus et toutes les interactions, remettre à l'enseignante un aperçu global de toutes les séries avant toute intégration.",
-  "dernier_lot": "VERS-09.B.4 — VERS-09 vert V3 corrective préparée : retrait des citations réemployées (Mallarmé, Corneille, Racine), remplacement de la question lexicale « nation » par une question de diérèse contextualisée dans un vers construit; corrections de décompte et césure sur deux vers construits. Syntaxe JS vérifiée.",
-  "prochain_lot": "VERS-09.B.5 — audit question par question de VERS-09 bleu et vert V3, contrôle du corpus local/central et de la scansion; corriger toute anomalie restante avant production du violet.",
+  "dernier_lot": "VERS-09.B.5 — audit question par question des bilans bleu et vert V3. Correction V4 du bilan vert : « gloire/victoire » était classé à tort comme rime féminine; remplacé par « belle/nouvelle ». Syntaxe JS vérifiée. Plusieurs autres réserves de fond demeurent.",
+  "prochain_lot": "VERS-09.B.6 — corriger les défauts restants des bilans bleu et vert : contextualiser la diérèse bleue, contrôler les règles de rime et la terminologie des rejets, remplacer les questions descriptives sans poème par des supports exploitables, vérifier les deux banques; puis produire le bilan violet seulement après audit.",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md",
@@ -81,7 +81,8 @@
       "versification-09B-verte.html",
       "versification-09B-verte-v2.html",
       "audit-VERS-09B-lot-suivant.md",
-      "versification-09B-verte-v3.html"
+      "versification-09B-verte-v3.html",
+      "versification-09B-verte-v4.html"
     ],
     "inspection": {
       "VERS-08B bleue": "2 banques de 4 questions; identification /4, schémas et deux poèmes construits; non homologué",
@@ -233,7 +234,7 @@
       "integration": "non executee"
     },
     "validation_pedagogique": "en_attente_validation_globale",
-    "etat": "prototype_vert_v3_corrections_partielles",
+    "etat": "audit_bloquant_correction_verte_v4_partielle",
     "blocages": [
       "P0 modèle spécialisé",
       "P1 corpus",
@@ -241,7 +242,7 @@
       "P3a raccordement",
       "P4 accord final"
     ],
-    "prochain_lot": "VERS-09.B.5 — audit question par question de VERS-09 bleu et vert V3, contrôle du corpus local/central et de la scansion; corriger toute anomalie restante avant production du violet.",
+    "prochain_lot": "VERS-09.B.6 — corriger les défauts restants des bilans bleu et vert : contextualiser la diérèse bleue, contrôler les règles de rime et la terminologie des rejets, remplacer les questions descriptives sans poème par des supports exploitables, vérifier les deux banques; puis produire le bilan violet seulement après audit.",
     "dernier_lot_detail": {
       "fichier": "versification-09B-verte-v3.html",
       "corrections": [
@@ -275,6 +276,79 @@
         "P2": "bloque",
         "P3a": "bloque",
         "P4": "non valide",
+        "P5a": "non exécuté",
+        "P3b": "non exécuté",
+        "P5b": "non exécuté"
+      }
+    },
+    "dernier_audit_detail": {
+      "date": "2026-12-13",
+      "fichiers": [
+        "versification-09B-bleue.html",
+        "versification-09B-verte-v3.html",
+        "versification-09B-verte-v4.html"
+      ],
+      "constats": [
+        {
+          "fichier": "VERS-09 bleu",
+          "question": 3,
+          "statut": "à corriger",
+          "motif": "Opposition phonétique isolée /nɥaʒ/ → /ny.aʒ/ sans vers ni contexte métrique; ne démontre pas une décision métrique comme demandé par PROTO-03."
+        },
+        {
+          "fichier": "VERS-09 bleu",
+          "question": 7,
+          "statut": "à recontrôler",
+          "motif": "Césure sur un alexandrin construit; segmentation plausible, mais le bilan doit être contrôlé avec les critères de césure et la syntaxe du vers."
+        },
+        {
+          "fichier": "VERS-09 bleu",
+          "question": 8,
+          "statut": "à corriger",
+          "motif": "L'exemple « une vieille / Lettre » isole le nom « Lettre » après l'adjectif; à vérifier comme rejet et non comme simple enjambement, correction à expliciter."
+        },
+        {
+          "fichier": "VERS-09 vert V3",
+          "question": 6,
+          "statut": "corrigé en V4",
+          "motif": "« gloire/victoire » ne sont pas des rimes féminines; remplacés par « belle/nouvelle », terminés par e caduc."
+        },
+        {
+          "fichier": "VERS-09 vert V3",
+          "question": 3,
+          "statut": "à recontrôler",
+          "motif": "Diérèse proposée sur « li-on »; exemple construit, choix prosodique à confirmer par un mètre régulier et prononciation historiquement recevable."
+        },
+        {
+          "fichier": "VERS-09 vert V3",
+          "question": 8,
+          "statut": "à corriger",
+          "motif": "« une / Réponse » est analysé comme rejet; l'exemple peut être recevable mais la justification doit expliquer précisément la construction syntaxique et le rythme."
+        },
+        {
+          "fichier": "VERS-09 vert",
+          "questions": "9-10",
+          "statut": "à améliorer",
+          "motif": "Identification de strophe et de forme sur description abstraite, non sur un support poétique; validité du bilan global à discuter."
+        },
+        {
+          "fichier": "VERS-09 vert",
+          "banque": "2",
+          "statut": "à recontrôler",
+          "motif": "« passion » donné en diérèse pas-si-on sans vers métrique; support lexical seul insuffisant pour tester une décision de scansion."
+        }
+      ],
+      "corrections": [
+        "VERS-09 vert V4 : « gloire/victoire » remplacé par « belle/nouvelle »; justification de la rime féminine corrigée.",
+        "node --check réussi sur le script V4."
+      ],
+      "limites": "Contrôle statique local des banques et du code; aucune exécution navigateur, aucun contrôle clavier/mobile, aucune validation complète des phonèmes dans les éditions, index central partiel et corpus WordPress incomplet. Les bilans ne sont pas homologués.",
+      "portes": {
+        "P0": "réussi pour la reprise",
+        "P1": "bloqué — corpus incomplet",
+        "P2": "bloqué — corrections restantes",
+        "P3a": "bloqué — mapping non confirmé",
+        "P4": "non validé",
         "P5a": "non exécuté",
         "P3b": "non exécuté",
         "P5b": "non exécuté"
