@@ -170,3 +170,18 @@ Réserves : R3 automatique ne réussit qu'au premier plan (difficulté d'automat
 **Correctif prioritaire distinct : INFRA-TEST-NAV-01**, sécurisation du navigateur de test (profils hors OneDrive, sans compte Microsoft, sans synchronisation, sans enregistrement des mots de passe, nettoyage automatique). **Aucun test automatisé utilisant Edge avant sa résolution.** Le code fonctionnel validé n'est pas modifié.
 
 [Commit INFRA c44171f — clôture](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/c44171fb6b1a59846359d3a3f234ed8412fcd19a) — [rapport final](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/c44171fb6b1a59846359d3a3f234ed8412fcd19a/documentation/REV-COMPTES-07-resultats.md). Branche `codex/rev-comptes-07-integration`, non fusionnée. **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
+
+## INFRA-TEST-NAV-01 — Navigateur de test sécurisé (13 décembre 2026)
+
+Correctif prioritaire issu de REV-COMPTES.07, limité à l'outillage de test : ni le code fonctionnel, ni les réglages personnels de navigation, ni les stratégies Windows ne sont modifiés. Un module commun, `tests/lib/edge-test-profile.cjs`, devient le seul point d'entrée pour lancer Edge dans un test :
+- profils dans le dossier temporaire local, tout dossier OneDrive (personnel ou scolaire), Dropbox ou Google Drive étant refusé ;
+- aucune connexion au compte Microsoft, aucune synchronisation, aucun enregistrement des mots de passe ;
+- suppression vérifiée, même en cas d'échec, et purge des profils abandonnés.
+
+Trois tests branchés (actualisation R3, parcours R1, récupération F84). Une garde statique refuse désormais tout lancement direct de navigateur.
+
+**Validation :** 21/21 sans navigateur ; 15/15 sur un Edge réel, page locale neutre, sans site ni base du laboratoire (attente de 25 s puis de 60 s). Aucun compte lié, aucune synchronisation, 0 identifiant, aucun profil restant. Les 57 contrôles REV-COMPTES.07 n'ont pas été rejoués. Les scripts ponctuels hors dépôt sont recensés, non modifiés.
+
+**Règle pour tous les chantiers :** tout test navigateur passe par ce module. L'interdiction des tests Edge est levée sous cette condition.
+
+[Commit INFRA 3727008](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/37270080e92361170a1c3f97e54e095d6071cbcd) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/37270080e92361170a1c3f97e54e095d6071cbcd/documentation/INFRA-TEST-NAV-01-resultats.md). Branche `infra/test-nav-01-navigateur-isole`, issue de `c44171f`, non fusionnée. **Chantier proposé ensuite, sur décision :** création et gestion autonome d'un compte élève dans le laboratoire, sans hébergement ni mise en ligne.
