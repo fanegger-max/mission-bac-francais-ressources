@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "reprise_pedagogique_autorisee_avec_reserves_PROTO",
   "objectif": "Terminer les exercices jumeaux de versification, vérifier le corpus et toutes les interactions, remettre à l'enseignante un aperçu global de toutes les séries avant toute intégration.",
-  "dernier_lot": "VERS-09.B.3 — audit statique des bilans bleu et vert V2. Anomalies bloquantes identifiées : réemplois de vers dans le corpus vert, question de diérèse « nation » insuffisamment justifiée, exemples construits encore provisoires, bilan violet absent.",
-  "prochain_lot": "VERS-09.B.4 — produire VERS-09 vert V3 corrective après vérification des corpus et références; remplacer les exemples litigieux, auditer les 24 questions bleues et vérifier l'équivalence des deux banques. Ne pas produire le bilan violet avant ces corrections.",
+  "dernier_lot": "VERS-09.B.4 — VERS-09 vert V3 corrective préparée : retrait des citations réemployées (Mallarmé, Corneille, Racine), remplacement de la question lexicale « nation » par une question de diérèse contextualisée dans un vers construit; corrections de décompte et césure sur deux vers construits. Syntaxe JS vérifiée.",
+  "prochain_lot": "VERS-09.B.5 — audit question par question de VERS-09 bleu et vert V3, contrôle du corpus local/central et de la scansion; corriger toute anomalie restante avant production du violet.",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md",
@@ -80,7 +80,8 @@
       "versification-09B-bleue.html",
       "versification-09B-verte.html",
       "versification-09B-verte-v2.html",
-      "audit-VERS-09B-lot-suivant.md"
+      "audit-VERS-09B-lot-suivant.md",
+      "versification-09B-verte-v3.html"
     ],
     "inspection": {
       "VERS-08B bleue": "2 banques de 4 questions; identification /4, schémas et deux poèmes construits; non homologué",
@@ -232,7 +233,7 @@
       "integration": "non executee"
     },
     "validation_pedagogique": "en_attente_validation_globale",
-    "etat": "audit_bloquant_bilans_bleu_vert",
+    "etat": "prototype_vert_v3_corrections_partielles",
     "blocages": [
       "P0 modèle spécialisé",
       "P1 corpus",
@@ -240,24 +241,19 @@
       "P3a raccordement",
       "P4 accord final"
     ],
-    "prochain_lot": "VERS-09.B.4 — produire VERS-09 vert V3 corrective après vérification des corpus et références; remplacer les exemples litigieux, auditer les 24 questions bleues et vérifier l'équivalence des deux banques. Ne pas produire le bilan violet avant ces corrections.",
+    "prochain_lot": "VERS-09.B.5 — audit question par question de VERS-09 bleu et vert V3, contrôle du corpus local/central et de la scansion; corriger toute anomalie restante avant production du violet.",
     "dernier_lot_detail": {
-      "constat": "Inspection du HTML VERS-09B-verte.html : les vers « Ô rage ! ô désespoir ! ô vieillesse ennemie ! » et « Je le vis, je rougis, je pâlis à sa vue » sont réutilisés dans VERS-06B et/ou lot-06. Ils ont été retirés du bilan vert.",
-      "remplacements": [
-        {
-          "question": "Décompte syllabique",
-          "texte": "Le vent du soir traverse la vallée",
-          "statut": "vers construit inédit; décasyllabe 10 syllabes proposé; e final de traverse compté devant la consonne de la"
-        },
-        {
-          "question": "Césure",
-          "texte": "Le vent du soir s’endort sur les grands champs lointains",
-          "statut": "vers construit inédit; alexandrin proposé, coupe après « s’endort » (6//6)"
-        }
+      "fichier": "versification-09B-verte-v3.html",
+      "corrections": [
+        "Remplacement du vers de Mallarmé déjà réutilisé par un exemple construit sur le e caduc de « brume ».",
+        "Remplacement de la question lexicale « nation » par un vers construit où la diérèse de « li-on » permet le compte alexandrin; synérèse = 11, diérèse = 12.",
+        "Remplacement de deux citations de Corneille déjà présentes dans le lot 06 par exemples construits.",
+        "Remplacement de la citation de Racine déjà présente dans VERS-06B par un exemple construit.",
+        "Décompte d'un décasyllabe construit et d'un alexandrin avec césure après le sixième pied."
       ],
-      "limites": "Le contrôle local exact a porté sur les fichiers versification-*.html montés dans /mnt/data; corpus WordPress et autres sources non montés, index central partiel. Ces deux vers construits ne sont pas des citations littéraires. L'aperçu n'a pas été testé dans un navigateur. Les autres citations, erreurs métriques potentielles, réponses et jumeaux restent à auditer.",
-      "fichier": "/mnt/data/versification-09B-verte-v2.html",
-      "syntaxe": "node --check réussi"
+      "technique": "node --check réussi sur le script extrait du HTML",
+      "limites": "Exemples construits, non littéraires. L'index corpus est partiel; aucune garantie globale de non-réemploi. Test navigateur non exécuté. Les autres questions et l'équivalence complète des deux banques restent à auditer.",
+      "statut": "prototype_correctif_partiel_non_homologue"
     },
     "dernier_audit": {
       "date": "2026-12-13",
