@@ -258,7 +258,7 @@ La réserve sur la régression V7 est levée.
 
 [Commit INFRA c4ed0fd — clôture](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/c4ed0fd75965017f9712383338cffd95d9e6a606) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/c4ed0fd75965017f9712383338cffd95d9e6a606/documentation/PERSIST-01-resultats.md). Branche `persist/01-p5-pages-annexes`, issue de `persist/01-etat-compte`, non fusionnée. **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
 
-## ERGO-02 — Finalisation ergonomique du moteur, ERGO-02A installé (13 décembre 2026)
+## ERGO-02 — Finalisation ergonomique du moteur, ERGO-02A et ERGO-02B installés (13 décembre 2026)
 
 Priorité donnée à ERGO/NAV avant FICHE-02. Aucune fiche ERGO/NAV n'existait. L'historique se trouve dans les commits de `ergo/01c-couleurs-accueil` (ERGO-01C à NAV-08B, `7d58232`), qui est la version installée au laboratoire. Une partie des travaux NAV reste inactive : 32 modules expérimentaux (séries colorées et étoiles, temps de révision, indicateurs, recommandations, aides). Leur validation reste à confirmer avant les lots ERGO-02B à 02D.
 
@@ -291,3 +291,43 @@ Les exercices, leurs corrections et les données sont inchangés.
 La recette personnelle est à faire.
 
 [Commit INFRA 6dd9224](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/6dd922474e79bbbed29fad06d90e681591dbbef1) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/6dd922474e79bbbed29fad06d90e681591dbbef1/documentation/ERGO-02-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
+
+**Réserve ERGO-02A (en-tête), installée :**
+- espace du compte compact dans l'en-tête du moteur : icône, « Progression enregistrée » discret, déconnexion discrète ;
+- résultats enregistrés déplacés dans le tableau de bord, en barres colorées avec pourcentages ;
+- recettes : affichage 18/18, P5d 25/25, P4 18/18, REV-COMPTES.08 22/22 ; empreinte V7 identique.
+
+**ERGO-02B — Exercices interactifs rattachés aux notions, installé :**
+- **Rattachement :** toute notion peut recevoir des exercices complets à l'étape « Je m'entraîne », créée si elle manque.
+  - Le nombre d'exercices est variable, et chacun a ses séries : bleue / verte / violette avec étoiles, ou séries sans niveau.
+  - Les exercices existants sont conservés.
+  - L'élève peut quitter une série et la reprendre.
+  - Un même exercice peut être rattaché à plusieurs notions sans copie.
+- **Exercices et sources :** déclarations dans `exercices-interactifs/` ; procédure d'ajout pour ChatGPT et Codex dans `exercices-interactifs/LISEZMOI.md` ; contrat additif `contrat-exercice-interactif-v1.json`. Le HTML validé est repris tel quel, dans un cadre isolé.
+- **Modifications communes additives :**
+  - champs d'affichage et de barème par série ;
+  - message de résultat `mbf-exercice/1` par canal privé ;
+  - domaine PERSIST `exercises` ;
+  - enregistrement V7 des séries publiées (`EXO:<id>`), avec validation serveur du statut, de la version, de la série, du barème et des bornes.
+
+  Le schéma V7 est inchangé.
+- **Recalcul des scores :** le serveur ne recalcule pas le score à partir des réponses : `score_verified=false`. Une note dans l'espace enseignant exigera un corrigé et un recalcul côté serveur.
+- **Premier essai limité, en aperçu de laboratoire** (non homologué, rien n'est enregistré) :
+  - VERS-04 version 2, sur les séries corrigées par Codex (`5076062`), les originaux étant gardés en historique ;
+  - VERS-07 ;
+  - VERS-08B, rattaché aussi au sonnet.
+- **Pas d'intégration massive** des 60 séries avant la validation pédagogique finale.
+- **Tests :**
+  - émulateur : 23/23, plus les tests existants touchés ;
+  - laboratoire, sur les vraies routes : ERGO-02B 19/19, enregistrement V7 20/20, P5d 25/25, P4 18/18, REV-COMPTES.08 22/22 (après une relance sans changement) ;
+  - sauvegarde complète ; empreinte V7 identique après chaque recette.
+- **Branches :**
+  - moteur `ergo/02-finalisation` `b9d5214` ;
+  - INFRA `ergo/02b-exercices-interactifs` `06f03b3` ;
+  - ressources `ergo/02b-exercices-interactifs` `f2ca088`.
+
+  Aucune fusion.
+
+**Suite :** recette personnelle d'ERGO-02B, puis harmonisation graphique des exercices de lexique (lot suivant).
+
+[Rapport ERGO-02](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/06f03b3d062e82f56093e3a1079a3826152542b9/documentation/ERGO-02-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**

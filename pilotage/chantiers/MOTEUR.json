@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "MOTEUR",
+  "date": "2026-12-13",
+  "statut": "ergo02b_installe_laboratoire_recette_personnelle_attendue",
+  "objectif": "Finaliser l'ergonomie du moteur de révision (ERGO/NAV) et y raccorder les exercices interactifs complets, sans prototype concurrent ni refonte.",
+  "dernier_lot": "ERGO-02B : exercices interactifs rattachés aux notions (étape Je m'entraîne), aperçu de trois exercices de versification, enregistrement des séries publiées (PERSIST exercises et V7 EXO:)",
+  "prochain_lot": "Recette personnelle ERGO-02B ; harmonisation graphique des exercices de lexique ; puis ERGO-02C (charte, écran partagé, aides lexicales), 02D (temps), 02E (indicateurs, historique), 02F.",
+  "references": [
+    {
+      "path": "exercices-interactifs/LISEZMOI.md"
+    },
+    {
+      "path": "exercices-interactifs/contrat-exercice-interactif-v1.json"
+    },
+    {
+      "path": "exercices-interactifs/versification/VERS-04.json"
+    },
+    {
+      "path": "exercices-interactifs/versification/VERS-07.json"
+    },
+    {
+      "path": "exercices-interactifs/versification/VERS-08B.json"
+    }
+  ],
+  "decisions": [
+    "Les exercices interactifs s'ajoutent aux exercices existants, sans les remplacer.",
+    "Le HTML validé est repris tel quel dans un cadre isolé ; un adaptateur déclaré émet le résultat.",
+    "Aperçus visibles au laboratoire seulement et jamais enregistrés ; statut publie exige une homologation validée.",
+    "Une nouvelle version garde l'historique des résultats de l'ancienne.",
+    "Pas d'intégration massive des séries de versification avant la validation pédagogique finale."
+  ],
+  "blocages": [],
+  "dependances": [
+    "VERSIFICATION (Codex) : séries et corrections, par exemple VERS-04 5076062",
+    "PERSIST-01 et REV-COMPTES : comptes et persistance"
+  ],
+  "tests": {
+    "emulateur": "ergo-02b-exercices 23/23",
+    "laboratoire": "ergo-02b-browser 19/19, ergo-02b-record 20/20, P5d 25/25, P4 18/18, REV-COMPTES.08 22/22, empreinte V7 identique",
+    "score": "bornes et barème vérifiés côté serveur, pas de recalcul ; score_verified=false"
+  },
+  "publication": "Branches dédiées sans fusion : revisions ergo/02-finalisation b9d5214 ; infrastructure ergo/02b-exercices-interactifs 06f03b3 ; ressources ergo/02b-exercices-interactifs f2ca088.",
+  "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
+}
