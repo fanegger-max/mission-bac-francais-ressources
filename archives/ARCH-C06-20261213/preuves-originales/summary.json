@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-12",
+  "runtime": "v24.22.3",
+  "browser": "Chrome headless installé, profil dédié jetable ; appels CDP réels pour clavier, clics DOM et callbacks natifs selon cas",
+  "isolation": "serveur 127.0.0.1 uniquement, réseau externe intercepté et bloqué, aucun compte ni outil actif modifié",
+  "statuses": {
+    "PASS": 255,
+    "FAIL": 17,
+    "BLOQUE": 8
+  },
+  "total": 280,
+  "by_test": {
+    "T01": {
+      "PASS": 78
+    },
+    "T02": {
+      "PASS": 55
+    },
+    "T03": {
+      "PASS": 43,
+      "FAIL": 4
+    },
+    "T04": {
+      "FAIL": 12,
+      "PASS": 6
+    },
+    "T05": {
+      "PASS": 5
+    },
+    "T06": {
+      "BLOQUE": 1,
+      "PASS": 3
+    },
+    "T07": {
+      "PASS": 6
+    },
+    "T08": {
+      "PASS": 8
+    },
+    "T09": {
+      "PASS": 8
+    },
+    "T10": {
+      "FAIL": 1,
+      "PASS": 11
+    },
+    "T11": {
+      "BLOQUE": 7
+    },
+    "T12": {
+      "PASS": 32
+    }
+  },
+  "limits": [
+    "Les PASS concernent les scénarios explicités, pas une homologation globale du test Txx",
+    "Sources intégrées manquantes : pas de substitution silencieuse",
+    "240 réponses attendues testées par commandes DOM sur prototypes V55/moteur, 36 questions évaluées dans le moteur ergo avec rendu des corrections finales ; positives V6 historiques conservées",
+    "Validation répétée testée par clic sur le bouton désactivé/retiré ; autres callbacks malveillants et concurrence non couverts",
+    "Clavier Espace et mobile 390x844 testés ; audit accessibilité exhaustif et tous appareils non couverts",
+    "Références : présence et archives prises en compte ; aucun audit indépendant exhaustif des citations ni garantie générale de non-duplication, index partiel 338 entrées"
+  ],
+  "harness_incidents": [
+    "Premier clavier V6 visait un token avant le focus différé du titre : résultat initial non concluant, reprise V6 seule après stabilisation réussie",
+    "Premier groupe ergo interrompu par sélecteur data-token absent dans cette version ; reprise avec .sentence button ; ancien pointeur DevTools périmé éliminé par profils uniques",
+    "Groupe clavier supplémentaire initialement démarré avant disponibilité des fonctions V55 ; attente explicite ajoutée au seul harnais"
+  ],
+  "source_equivalence": [
+    {
+      "file": "gram-002-trois-series-v6.html",
+      "upstream_blob": "990e3a1e875fed68e7eb08c52bdbcd255e3c2e73",
+      "upstream_text_blob": "990e3a1e875fed68e7eb08c52bdbcd255e3c2e73",
+      "tested_blob": "1ea0e452125a9f470975936e379c2e94b0f1e725",
+      "text_equal_except_eol_and_final_newline": true,
+      "scripts_equal": true
+    },
+    {
+      "file": "gram-003-trois-series-v5.html",
+      "upstream_blob": "378ff08f9d83c0ba9c3cd5fb3f1730182892d324",
+      "upstream_text_blob": "378ff08f9d83c0ba9c3cd5fb3f1730182892d324",
+      "tested_blob": "953ebc0d8dad3a15782ce3964b1522301325b68f",
+      "text_equal_except_eol_and_final_newline": true,
+      "scripts_equal": true
+    },
+    {
+      "file": "gram-004-trois-series-v4.html",
+      "upstream_blob": "15a5382f2fd0f0d4405f3f64707ee0b6638fd580",
+      "upstream_text_blob": "15a5382f2fd0f0d4405f3f64707ee0b6638fd580",
+      "tested_blob": "9f9dcaaa2541988d8ba380e5a0bc3cb385028b08",
+      "text_equal_except_eol_and_final_newline": true,
+      "scripts_equal": true
+    },
+    {
+      "file": "gram-005-prototype-v4.html",
+      "upstream_blob": "7f24578d6b50b8ed121c1296d01a48efc8cb024b",
+      "upstream_text_blob": "7f24578d6b50b8ed121c1296d01a48efc8cb024b",
+      "tested_blob": "182d94b6975c929cfa7234f9b43ec6f0b4701259",
+      "text_equal_except_eol_and_final_newline": true,
+      "scripts_equal": true
+    },
+    {
+      "file": "ergo-gram04-preview-v3.html",
+      "upstream_blob": "3f45449f07da6116341f560ce5c487daa42cc874",
+      "upstream_text_blob": "3f45449f07da6116341f560ce5c487daa42cc874",
+      "tested_blob": "21f8b68285e69956f729729e375b085115790e3e",
+      "text_equal_except_eol_and_final_newline": true,
+      "scripts_equal": true
+    },
+    {
+      "file": "index.json",
+      "upstream_blob": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+      "upstream_text_blob": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+      "tested_blob": "b6433054dc9daee65abf499f9b0ee53a8cade486",
+      "text_equal_except_eol_and_final_newline": true,
+      "scripts_equal": true
+    }
+  ]
+}

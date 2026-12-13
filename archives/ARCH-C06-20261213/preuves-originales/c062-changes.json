@@ -1,0 +1,61 @@
+{
+  "status": "targeted_tests_complete",
+  "proofs": [
+    {
+      "name": "V6",
+      "source": "moteur-GRAM04-V6.html",
+      "corrected_file": "moteur-GRAM04-V6-etoiles-C06-2.html",
+      "original_sha256": "96cc826183c2d1a6ba2b4c23ac70814b1722308a056c33c5c2f38cd6d614fa7c",
+      "corrected_sha256": "dccf674bfe624ab8fd342742d6842c7a7173ccee7198116176017a283fc7d32d",
+      "original_blob": "baea2669513b6395c46934a9c46bb4fdd8f8815d",
+      "corrected_blob": "856f2ed10aba904cf62a8d24f24d9a8dc9561454",
+      "reverse_patch_byte_identical": true,
+      "changes": [
+        {
+          "before": "btn(\"Série \"+series.id,",
+          "after": "btn(\"Série \"+series.id+\" \"+\"★\".repeat(({bleue:1,verte:2,violette:3})[series.id]),"
+        }
+      ]
+    },
+    {
+      "name": "ergo",
+      "source": "ergo-gram04-preview-v3.html",
+      "corrected_file": "ergo-gram04-focus-C06-2.html",
+      "original_sha256": "ab37c3e5c927e16cc6303a22fafbe23ee5239990ff85f893e050845e0377e3c3",
+      "corrected_sha256": "aaf1787520bbf5f5fc7e08c7b1b3833d402adea6716eaeb26b6c19727079f6c0",
+      "original_blob": "21f8b68285e69956f729729e375b085115790e3e",
+      "corrected_blob": "5e2834bde499714f447ee2a075e1afc5f8fdda6a",
+      "reverse_patch_byte_identical": true,
+      "changes": [
+        {
+          "before": "function draw(){app.replaceChildren();",
+          "after": "function draw(){const focus=document.activeElement?.dataset.focus;const oldPhase=app.dataset.phase;const phase=s?`${s.series.id}:${s.index}:${s.phase}:${s.analysis}:${s.step}`:\"home\";app.dataset.phase=phase;app.replaceChildren();queueMicrotask(()=>{if(oldPhase===phase&&focus){const b=[...app.querySelectorAll(\"[data-focus]\")].find(x=>x.dataset.focus===focus);b?.focus({preventScroll:true})}else if(oldPhase!==phase){const heading=app.querySelector(\"section h2, h2\");if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true})}}});"
+        },
+        {
+          "before": "if(click&&b.tagName===\"BUTTON\")b.setAttribute(\"aria-pressed\",String(sel.includes(i)));",
+          "after": "if(click&&b.tagName===\"BUTTON\"){b.setAttribute(\"aria-pressed\",String(sel.includes(i)));b.dataset.focus=\"token-\"+i;b.dataset.token=String(i)}"
+        },
+        {
+          "before": "b.setAttribute(\"aria-pressed\",String(choice===v))",
+          "after": "b.setAttribute(\"aria-pressed\",String(choice===v));b.dataset.focus=\"choice-\"+v"
+        },
+        {
+          "before": "const x=el(\"button\",v,p);x.onclick=f;return x",
+          "after": "const x=el(\"button\",v,p);x.onclick=f;x.dataset.focus=\"button-\"+v;return x"
+        }
+      ]
+    }
+  ],
+  "tests": {
+    "total": 36,
+    "replayed_failures": 4,
+    "passed": 36,
+    "failed": 0,
+    "javascript_errors": 0,
+    "full_280_repeated": false
+  },
+  "harness_note": "Initial Enter dispatch did not trigger validation; three transition observations superseded, resume used native button Space with pre-focus and real phase-change assertions. Other passing cases retained without repetition.",
+  "harness_feedback_note": "Three ergo correction checks initially used V6 CSS class; fixed to existing ergo DOM and replayed those checks only.",
+  "documentation_commit": "e3b7b8d6a5eb48eb165bff5117a1736c0640a266",
+  "stop": "after_C06_2_waiting_validation"
+}

@@ -1,0 +1,265 @@
+[
+  {
+    "id": "C062-01",
+    "test": "T03",
+    "version": "V6",
+    "series": "bleue",
+    "scenario": "étoiles, série et lisibilité mobile",
+    "expected": "1/2/3 étoiles ; série correcte, pas de débordement",
+    "observed": {
+      "labels": [
+        "Série bleue ★",
+        "Série verte ★★",
+        "Série violette ★★★"
+      ],
+      "stars": [
+        1,
+        2,
+        3
+      ],
+      "series": "bleue",
+      "width": 390,
+      "viewport": 390,
+      "accent": "#608abf"
+    },
+    "status": "PASS",
+    "previously_failed_case": true
+  },
+  {
+    "id": "C062-02",
+    "test": "T03",
+    "version": "V6",
+    "series": "bleue",
+    "scenario": "premier mot sélectionné avec Espace",
+    "expected": "sélection effective et focus conservé sur le même token",
+    "observed": {
+      "focused": true,
+      "pending": false,
+      "selected": 1,
+      "ranges": 0,
+      "phase": "analysis"
+    },
+    "status": "PASS",
+    "previously_failed_case": false
+  },
+  {
+    "id": "C062-03",
+    "test": "T03",
+    "version": "V6",
+    "series": "bleue",
+    "scenario": "deuxième Espace sur le même mot",
+    "expected": "focus conservé ; désélection ou fermeture de la plage sans perte",
+    "observed": {
+      "focused": true,
+      "pending": false,
+      "selected": 0,
+      "ranges": 0
+    },
+    "status": "PASS",
+    "previously_failed_case": false
+  },
+  {
+    "id": "C062-04",
+    "test": "T03",
+    "version": "V6",
+    "series": "bleue",
+    "scenario": "validation au clavier et changement de phase/étape",
+    "expected": "focus transféré au titre de la nouvelle étape",
+    "observed": {
+      "heading_focused": false,
+      "phase": "analysis",
+      "step": 0,
+      "index": 0
+    },
+    "status": "FAIL",
+    "previously_failed_case": false
+  },
+  {
+    "id": "C062-05",
+    "test": "T03",
+    "version": "V6",
+    "series": "bleue",
+    "scenario": "focus du titre et correction de Q1",
+    "expected": "correction conservée, score conforme à son barème, focus au titre",
+    "observed": {
+      "heading_focused": true,
+      "feedback": true,
+      "cards": 1,
+      "score": 4,
+      "max": 4,
+      "help_controls": 2,
+      "overflow": false
+    },
+    "status": "PASS",
+    "previously_failed_case": false
+  },
+  {
+    "id": "C062-06",
+    "test": "T03",
+    "version": "V6",
+    "series": "verte",
+    "scenario": "étoiles, série et lisibilité mobile",
+    "expected": "1/2/3 étoiles ; série correcte, pas de débordement",
+    "observed": {
+      "labels": [
+        "Série bleue ★",
+        "Série verte ★★",
+        "Série violette ★★★"
+      ],
+      "stars": [
+        1,
+        2,
+        3
+      ],
+      "series": "verte",
+      "width": 390,
+      "viewport": 390,
+      "accent": "#6b9b72"
+    },
+    "status": "PASS",
+    "previously_failed_case": true
+  },
+  {
+    "id": "C062-07",
+    "test": "T03",
+    "version": "V6",
+    "series": "verte",
+    "scenario": "premier mot sélectionné avec Espace",
+    "expected": "sélection effective et focus conservé sur le même token",
+    "observed": {
+      "focused": true,
+      "pending": false,
+      "selected": 1,
+      "ranges": 0,
+      "phase": "analysis"
+    },
+    "status": "PASS",
+    "previously_failed_case": false
+  },
+  {
+    "id": "C062-08",
+    "test": "T03",
+    "version": "V6",
+    "series": "verte",
+    "scenario": "deuxième Espace sur le même mot",
+    "expected": "focus conservé ; désélection ou fermeture de la plage sans perte",
+    "observed": {
+      "focused": true,
+      "pending": false,
+      "selected": 0,
+      "ranges": 0
+    },
+    "status": "PASS",
+    "previously_failed_case": false
+  },
+  {
+    "id": "C062-09",
+    "test": "T03",
+    "version": "V6",
+    "series": "verte",
+    "scenario": "validation au clavier et changement de phase/étape",
+    "expected": "focus transféré au titre de la nouvelle étape",
+    "observed": {
+      "heading_focused": false,
+      "phase": "analysis",
+      "step": 0,
+      "index": 0
+    },
+    "status": "FAIL",
+    "previously_failed_case": false
+  },
+  {
+    "id": "C062-10",
+    "test": "T03",
+    "version": "V6",
+    "series": "verte",
+    "scenario": "focus du titre et correction de Q1",
+    "expected": "correction conservée, score conforme à son barème, focus au titre",
+    "observed": {
+      "heading_focused": true,
+      "feedback": true,
+      "cards": 1,
+      "score": 4,
+      "max": 4,
+      "help_controls": 2,
+      "overflow": false
+    },
+    "status": "PASS",
+    "previously_failed_case": false
+  },
+  {
+    "id": "C062-11",
+    "test": "T03",
+    "version": "V6",
+    "series": "violette",
+    "scenario": "étoiles, série et lisibilité mobile",
+    "expected": "1/2/3 étoiles ; série correcte, pas de débordement",
+    "observed": {
+      "labels": [
+        "Série bleue ★",
+        "Série verte ★★",
+        "Série violette ★★★"
+      ],
+      "stars": [
+        1,
+        2,
+        3
+      ],
+      "series": "violette",
+      "width": 390,
+      "viewport": 390,
+      "accent": "#9474b7"
+    },
+    "status": "PASS",
+    "previously_failed_case": true
+  },
+  {
+    "id": "C062-12",
+    "test": "T03",
+    "version": "V6",
+    "series": "violette",
+    "scenario": "premier mot sélectionné avec Espace",
+    "expected": "sélection effective et focus conservé sur le même token",
+    "observed": {
+      "focused": true,
+      "pending": true,
+      "selected": 0,
+      "ranges": 0,
+      "phase": "limits"
+    },
+    "status": "PASS",
+    "previously_failed_case": false
+  },
+  {
+    "id": "C062-13",
+    "test": "T03",
+    "version": "V6",
+    "series": "violette",
+    "scenario": "deuxième Espace sur le même mot",
+    "expected": "focus conservé ; désélection ou fermeture de la plage sans perte",
+    "observed": {
+      "focused": true,
+      "pending": false,
+      "selected": 0,
+      "ranges": 1
+    },
+    "status": "PASS",
+    "previously_failed_case": false
+  },
+  {
+    "id": "C062-14",
+    "test": "T03",
+    "version": "V6",
+    "series": "violette",
+    "scenario": "validation au clavier et changement de phase/étape",
+    "expected": "focus transféré au titre de la nouvelle étape",
+    "observed": {
+      "heading_focused": false,
+      "phase": "limits",
+      "step": 0,
+      "index": 0
+    },
+    "status": "FAIL",
+    "previously_failed_case": false
+  }
+]

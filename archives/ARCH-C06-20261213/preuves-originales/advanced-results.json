@@ -1,0 +1,408 @@
+[
+  {
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "type": "d",
+        "selected": [],
+        "typeOK": true,
+        "justOK": false,
+        "points": 1
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "type": "q",
+        "selected": [],
+        "typeOK": false,
+        "justOK": false,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "type": "d",
+        "selected": [],
+        "typeOK": true,
+        "justOK": false,
+        "points": 1
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "type": "q",
+        "selected": [],
+        "typeOK": false,
+        "justOK": false,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "type": "d",
+        "selected": [
+          1,
+          3
+        ],
+        "typeOK": true,
+        "justOK": true,
+        "points": 2
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 2
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "type": "q",
+        "selected": [
+          0
+        ],
+        "typeOK": false,
+        "justOK": false,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "forms": [
+          0
+        ],
+        "selected": [],
+        "typeOK": true,
+        "justOK": false,
+        "points": 1
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "forms": [
+          1
+        ],
+        "selected": [],
+        "typeOK": false,
+        "justOK": false,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "forms": [
+          0
+        ],
+        "selected": [],
+        "typeOK": true,
+        "justOK": false,
+        "points": 1
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "forms": [
+          1
+        ],
+        "selected": [],
+        "typeOK": false,
+        "justOK": false,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "forms": [
+          5
+        ],
+        "selected": [
+          0
+        ],
+        "typeOK": true,
+        "justOK": true,
+        "points": 2
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 2
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "answer": {
+        "forms": [
+          1
+        ],
+        "selected": [
+          2,
+          3
+        ],
+        "typeOK": false,
+        "justOK": false,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "test": "T02",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  }
+]

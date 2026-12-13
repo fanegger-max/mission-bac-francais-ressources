@@ -1,0 +1,293 @@
+{
+  "rows": [
+    {
+      "test": "T10",
+      "model": 2,
+      "series": "bleue",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 0,
+        "motor_references": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "T10",
+      "model": 2,
+      "series": "verte",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 6,
+        "motor_references": 12
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "T10",
+      "model": 2,
+      "series": "violette",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 7,
+        "motor_references": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "T10",
+      "model": 3,
+      "series": "bleue",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 0,
+        "motor_references": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "T10",
+      "model": 3,
+      "series": "verte",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 12,
+        "motor_references": 12
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "T10",
+      "model": 3,
+      "series": "violette",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 0,
+        "motor_references": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "T10",
+      "model": 4,
+      "series": "bleue",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 0,
+        "motor_references": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "T10",
+      "model": 4,
+      "series": "verte",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 0,
+        "motor_references": 12
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "T10",
+      "model": 4,
+      "series": "violette",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 0,
+        "motor_references": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "T10",
+      "model": 5,
+      "series": "bleue",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 0,
+        "motor_references": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "T11",
+      "model": 5,
+      "series": "verte",
+      "status": "BLOQUE",
+      "expected": "variante moteur disponible",
+      "observed": "série absente du prototype récupéré"
+    },
+    {
+      "test": "T10",
+      "model": 5,
+      "series": "violette",
+      "support": "comparaison V55 / prototype moteur",
+      "scenario": "distinctivité exacte des corpus jumeaux",
+      "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+      "observed": {
+        "teacher_questions": 12,
+        "motor_questions": 12,
+        "exact_normalized_pairs": [],
+        "teacher_references": 3,
+        "motor_references": 0
+      },
+      "status": "PASS"
+    }
+  ],
+  "index": {
+    "entries": 338,
+    "status": "initialisation_partielle",
+    "coverage_partial": true
+  },
+  "coverage": [
+    {
+      "model": 1,
+      "series": "bleue",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 0
+    },
+    {
+      "model": 1,
+      "series": "verte",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 12
+    },
+    {
+      "model": 1,
+      "series": "violette",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 3
+    },
+    {
+      "model": 2,
+      "series": "bleue",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 0
+    },
+    {
+      "model": 2,
+      "series": "verte",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 12
+    },
+    {
+      "model": 2,
+      "series": "violette",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 0
+    },
+    {
+      "model": 3,
+      "series": "bleue",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 0
+    },
+    {
+      "model": 3,
+      "series": "verte",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 12
+    },
+    {
+      "model": 3,
+      "series": "violette",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 0
+    },
+    {
+      "model": 4,
+      "series": "bleue",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 0
+    },
+    {
+      "model": 4,
+      "series": "verte",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 12
+    },
+    {
+      "model": 4,
+      "series": "violette",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 0
+    },
+    {
+      "model": 5,
+      "series": "bleue",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 0
+    },
+    {
+      "model": 5,
+      "series": "violette",
+      "count": 12,
+      "exact_index_matches": 0,
+      "refs": 0
+    }
+  ]
+}

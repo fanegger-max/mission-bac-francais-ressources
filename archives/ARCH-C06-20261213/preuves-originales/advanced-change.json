@@ -1,0 +1,26 @@
+{
+  "original_sha256": "db22a07dd33be9b2095ff416fd6c3d2b78c6745a68318e8d54dce72c1377a94a",
+  "corrected_sha256": "4897a41d324459efa2b98b217c8e9de9c8e5b4a1b31f27975f14bc11e0ec04fb",
+  "only_two_declarations": true,
+  "reverse_patch_byte_identical": true,
+  "original_preserved": true,
+  "corrected_file": "sources/enseignant-V55-advanced-corrige.html",
+  "changes": [
+    {
+      "before": "const qs=nativeTypes[series], labels=",
+      "after": "const advanced=series==='violette',qs=nativeTypes[series], labels="
+    },
+    {
+      "before": "const qs=nativeForms[series],color=nativeColor(series),max=",
+      "after": "const qs=nativeForms[series],color=nativeColor(series),advanced=color==='violette',max="
+    }
+  ],
+  "status": "targeted_pass",
+  "targeted_cases": 12,
+  "direct_regressions": 12,
+  "all_pass": true,
+  "controls_locked": true,
+  "ran_full_C05_suite": false,
+  "documentation_commit": "010dbf0ebe4aeaded24fcdd980679ab8673dc23b",
+  "stop": "await_validation_no_active_integration_no_mutualisation"
+}

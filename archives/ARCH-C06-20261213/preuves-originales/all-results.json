@@ -1,0 +1,4412 @@
+[
+  {
+    "case_id": "C05-001",
+    "test": "T01",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-002",
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-003",
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-004",
+    "test": "T01",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-005",
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-006",
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-007",
+    "test": "T01",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-008",
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-009",
+    "test": "T04",
+    "model": 2,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-010",
+    "test": "T01",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-011",
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-012",
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-013",
+    "test": "T01",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-014",
+    "test": "T05",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "option aucune exclusive",
+    "expected": "aucune exclusive dans les deux sens",
+    "observed": {
+      "exclusive": true,
+      "bidirectional": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-015",
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-016",
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-017",
+    "test": "T01",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-018",
+    "test": "T05",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "option aucune exclusive",
+    "expected": "aucune exclusive dans les deux sens",
+    "observed": {
+      "exclusive": true,
+      "bidirectional": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-019",
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse attendue Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-020",
+    "test": "T04",
+    "model": 3,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "aucune ReferenceError ; score conforme",
+    "observed": {
+      "error": "ReferenceError: advanced is not defined"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-021",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-022",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse attendue Q1",
+    "expected": "score maximal",
+    "observed": {
+      "answer": {
+        "verbs": [
+          4
+        ],
+        "selected": [],
+        "n": 1,
+        "type": "simple",
+        "verbOK": true,
+        "typeOK": true,
+        "justOK": true,
+        "points": 1
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-023",
+    "test": "T02",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-024",
+    "test": "T12",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-025",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "série complète réponses attendues",
+    "expected": "12/12 ou 24/24 et une tentative",
+    "observed": {
+      "score": {
+        "score": 12,
+        "max": 12,
+        "first": 12,
+        "attempts": 1
+      },
+      "done": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-026",
+    "test": "T02",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "nouvelle tentative",
+    "expected": "index 0, réponses effacées, historique conservé",
+    "observed": {
+      "index": 0,
+      "answers": 0,
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-027",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification fausse",
+    "observed": {
+      "answer": {
+        "verbs": [
+          0
+        ],
+        "selected": [],
+        "n": 2,
+        "type": "simple",
+        "verbOK": false,
+        "typeOK": false,
+        "justOK": true,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-028",
+    "test": "T02",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-029",
+    "test": "T12",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-030",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-031",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse attendue Q1",
+    "expected": "score maximal",
+    "observed": {
+      "answer": {
+        "verbs": [
+          4,
+          6
+        ],
+        "selected": [],
+        "n": 1,
+        "type": "simple",
+        "verbOK": true,
+        "typeOK": true,
+        "justOK": true,
+        "points": 1
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-032",
+    "test": "T02",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-033",
+    "test": "T12",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-034",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "série complète réponses attendues",
+    "expected": "12/12 ou 24/24 et une tentative",
+    "observed": {
+      "score": {
+        "score": 12,
+        "max": 12,
+        "first": 12,
+        "attempts": 1
+      },
+      "done": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-035",
+    "test": "T02",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "nouvelle tentative",
+    "expected": "index 0, réponses effacées, historique conservé",
+    "observed": {
+      "index": 0,
+      "answers": 0,
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-036",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification fausse",
+    "observed": {
+      "answer": {
+        "verbs": [
+          0
+        ],
+        "selected": [],
+        "n": 2,
+        "type": "simple",
+        "verbOK": false,
+        "typeOK": false,
+        "justOK": true,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-037",
+    "test": "T02",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-038",
+    "test": "T12",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-039",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-040",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse attendue Q1",
+    "expected": "score maximal",
+    "observed": {
+      "answer": {
+        "verbs": [
+          4
+        ],
+        "selected": [
+          0,
+          1
+        ],
+        "n": 1,
+        "type": "simple",
+        "verbOK": true,
+        "typeOK": true,
+        "justOK": true,
+        "points": 2
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-041",
+    "test": "T02",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 2
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-042",
+    "test": "T12",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-043",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "série complète réponses attendues",
+    "expected": "12/12 ou 24/24 et une tentative",
+    "observed": {
+      "score": {
+        "score": 24,
+        "max": 24,
+        "first": 24,
+        "attempts": 1
+      },
+      "done": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-044",
+    "test": "T02",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "nouvelle tentative",
+    "expected": "index 0, réponses effacées, historique conservé",
+    "observed": {
+      "index": 0,
+      "answers": 0,
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-045",
+    "test": "T01",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification fausse",
+    "observed": {
+      "answer": {
+        "verbs": [
+          0
+        ],
+        "selected": [
+          3,
+          4,
+          5
+        ],
+        "n": 2,
+        "type": "simple",
+        "verbOK": false,
+        "typeOK": false,
+        "justOK": false,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-046",
+    "test": "T02",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-047",
+    "test": "T12",
+    "model": 4,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-048",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-049",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse attendue Q1",
+    "expected": "score maximal",
+    "observed": {
+      "answer": {
+        "links": [
+          7
+        ],
+        "m": {
+          "7": "J"
+        },
+        "selected": [],
+        "typeOK": true,
+        "justOK": true,
+        "points": 1
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-050",
+    "test": "T02",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-051",
+    "test": "T12",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-052",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "série complète réponses attendues",
+    "expected": "12/12 ou 24/24 et une tentative",
+    "observed": {
+      "score": {
+        "score": 12,
+        "max": 12,
+        "first": 12,
+        "attempts": 1
+      },
+      "done": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-053",
+    "test": "T02",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "nouvelle tentative",
+    "expected": "index 0, réponses effacées, historique conservé",
+    "observed": {
+      "index": 0,
+      "answers": 0,
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-054",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification fausse",
+    "observed": {
+      "answer": {
+        "links": [
+          7
+        ],
+        "m": {
+          "7": "C"
+        },
+        "selected": [],
+        "typeOK": false,
+        "justOK": true,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-055",
+    "test": "T02",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-056",
+    "test": "T12",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-057",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-058",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse attendue Q1",
+    "expected": "score maximal",
+    "observed": {
+      "answer": {
+        "links": [
+          5,
+          15
+        ],
+        "m": {
+          "5": "J",
+          "15": "C"
+        },
+        "selected": [],
+        "typeOK": true,
+        "justOK": true,
+        "points": 1
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-059",
+    "test": "T02",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-060",
+    "test": "T12",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-061",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "série complète réponses attendues",
+    "expected": "12/12 ou 24/24 et une tentative",
+    "observed": {
+      "score": {
+        "score": 12,
+        "max": 12,
+        "first": 12,
+        "attempts": 1
+      },
+      "done": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-062",
+    "test": "T02",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "nouvelle tentative",
+    "expected": "index 0, réponses effacées, historique conservé",
+    "observed": {
+      "index": 0,
+      "answers": 0,
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-063",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification fausse",
+    "observed": {
+      "answer": {
+        "links": [
+          5,
+          15
+        ],
+        "m": {
+          "5": "C",
+          "15": "S"
+        },
+        "selected": [],
+        "typeOK": false,
+        "justOK": true,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-064",
+    "test": "T02",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-065",
+    "test": "T12",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-066",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-067",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse attendue Q1",
+    "expected": "score maximal",
+    "observed": {
+      "answer": {
+        "links": [
+          6,
+          17,
+          29
+        ],
+        "m": {
+          "6": "S",
+          "17": "C",
+          "29": "C"
+        },
+        "selected": [
+          0,
+          4
+        ],
+        "typeOK": true,
+        "justOK": true,
+        "points": 2
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-068",
+    "test": "T02",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 2
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-069",
+    "test": "T12",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-070",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "série complète réponses attendues",
+    "expected": "12/12 ou 24/24 et une tentative",
+    "observed": {
+      "score": {
+        "score": 24,
+        "max": 24,
+        "first": 24,
+        "attempts": 1
+      },
+      "done": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-071",
+    "test": "T02",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "nouvelle tentative",
+    "expected": "index 0, réponses effacées, historique conservé",
+    "observed": {
+      "index": 0,
+      "answers": 0,
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-072",
+    "test": "T01",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification fausse",
+    "observed": {
+      "answer": {
+        "links": [
+          6,
+          17,
+          29
+        ],
+        "m": {
+          "6": "J",
+          "17": "S",
+          "29": "S"
+        },
+        "selected": [
+          1,
+          2
+        ],
+        "typeOK": false,
+        "justOK": false,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-073",
+    "test": "T02",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-074",
+    "test": "T12",
+    "model": 5,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-075",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-076",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse attendue Q1",
+    "expected": "score maximal",
+    "observed": {
+      "answer": {
+        "ranges": [
+          [
+            5,
+            8
+          ]
+        ],
+        "selected": [],
+        "typeOK": true,
+        "justOK": true,
+        "points": 1
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-077",
+    "test": "T02",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-078",
+    "test": "T12",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-079",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "série complète réponses attendues",
+    "expected": "12/12 ou 24/24 et une tentative",
+    "observed": {
+      "score": {
+        "score": 12,
+        "max": 12,
+        "first": 12,
+        "attempts": 1
+      },
+      "done": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-080",
+    "test": "T02",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "nouvelle tentative",
+    "expected": "index 0, réponses effacées, historique conservé",
+    "observed": {
+      "index": 0,
+      "answers": 0,
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-081",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification fausse",
+    "observed": {
+      "answer": {
+        "ranges": [
+          [
+            0,
+            0
+          ]
+        ],
+        "selected": [],
+        "typeOK": false,
+        "justOK": true,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-082",
+    "test": "T02",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-083",
+    "test": "T12",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-084",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-085",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse attendue Q1",
+    "expected": "score maximal",
+    "observed": {
+      "answer": {
+        "ranges": [
+          [
+            0,
+            4
+          ],
+          [
+            8,
+            14
+          ]
+        ],
+        "selected": [],
+        "typeOK": true,
+        "justOK": true,
+        "points": 1
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-086",
+    "test": "T02",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-087",
+    "test": "T12",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-088",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "série complète réponses attendues",
+    "expected": "12/12 ou 24/24 et une tentative",
+    "observed": {
+      "score": {
+        "score": 12,
+        "max": 12,
+        "first": 12,
+        "attempts": 1
+      },
+      "done": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-089",
+    "test": "T02",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "nouvelle tentative",
+    "expected": "index 0, réponses effacées, historique conservé",
+    "observed": {
+      "index": 0,
+      "answers": 0,
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-090",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification fausse",
+    "observed": {
+      "answer": {
+        "ranges": [
+          [
+            0,
+            0
+          ]
+        ],
+        "selected": [],
+        "typeOK": false,
+        "justOK": true,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-091",
+    "test": "T02",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-092",
+    "test": "T12",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-093",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-094",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse attendue Q1",
+    "expected": "score maximal",
+    "observed": {
+      "answer": {
+        "ranges": [
+          [
+            3,
+            11
+          ],
+          [
+            6,
+            9
+          ]
+        ],
+        "selected": [
+          0,
+          2
+        ],
+        "typeOK": true,
+        "justOK": true,
+        "points": 2
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-095",
+    "test": "T02",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 2
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-096",
+    "test": "T12",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-097",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "série complète réponses attendues",
+    "expected": "12/12 ou 24/24 et une tentative",
+    "observed": {
+      "score": {
+        "score": 24,
+        "max": 24,
+        "first": 24,
+        "attempts": 1
+      },
+      "done": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-098",
+    "test": "T02",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "nouvelle tentative",
+    "expected": "index 0, réponses effacées, historique conservé",
+    "observed": {
+      "index": 0,
+      "answers": 0,
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-099",
+    "test": "T01",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification fausse",
+    "observed": {
+      "answer": {
+        "ranges": [
+          [
+            0,
+            0
+          ]
+        ],
+        "selected": [
+          1,
+          3
+        ],
+        "typeOK": false,
+        "justOK": false,
+        "points": 0
+      },
+      "disabled_controls": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-100",
+    "test": "T02",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double comptage",
+    "observed": {
+      "answers": 1,
+      "points": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-101",
+    "test": "T12",
+    "model": 6,
+    "support": "V55 local enseignant — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "correction Q1 mobile 390px",
+    "expected": "schéma/mémo présents sans dépassement",
+    "observed": {
+      "over": 0,
+      "memo": true,
+      "diagram": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-102",
+    "test": "T01",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-103",
+    "test": "T03",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "#476b9d",
+      "series": "bleue"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-104",
+    "test": "T02",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-105",
+    "test": "T04",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 12,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-106",
+    "test": "T12",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": false,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-107",
+    "test": "T02",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "nouvelle tentative",
+    "expected": "résultats remis à zéro",
+    "observed": {
+      "results": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-108",
+    "test": "T01",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-109",
+    "test": "T01",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-110",
+    "test": "T03",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "#50785b",
+      "series": "verte"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-111",
+    "test": "T02",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-112",
+    "test": "T04",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 12,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-113",
+    "test": "T12",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": false,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-114",
+    "test": "T02",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "nouvelle tentative",
+    "expected": "résultats remis à zéro",
+    "observed": {
+      "results": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-115",
+    "test": "T01",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-116",
+    "test": "T01",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-117",
+    "test": "T03",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "#74558f",
+      "series": "violette"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-118",
+    "test": "T02",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-119",
+    "test": "T04",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 24,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-120",
+    "test": "T12",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": false,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-121",
+    "test": "T02",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "nouvelle tentative",
+    "expected": "résultats remis à zéro",
+    "observed": {
+      "results": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-122",
+    "test": "T01",
+    "model": 2,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-123",
+    "test": "T01",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-124",
+    "test": "T03",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "#476b9d",
+      "series": "bleue"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-125",
+    "test": "T02",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-126",
+    "test": "T04",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 12,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-127",
+    "test": "T12",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": false,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-128",
+    "test": "T02",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "nouvelle tentative",
+    "expected": "résultats remis à zéro",
+    "observed": {
+      "results": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-129",
+    "test": "T01",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-130",
+    "test": "T01",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-131",
+    "test": "T03",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "#50785b",
+      "series": "verte"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-132",
+    "test": "T05",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "aucune exclusive",
+    "expected": "exclusivité bidirectionnelle",
+    "observed": {
+      "exclusive": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-133",
+    "test": "T02",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-134",
+    "test": "T04",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 12,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-135",
+    "test": "T12",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": false,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-136",
+    "test": "T02",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "nouvelle tentative",
+    "expected": "résultats remis à zéro",
+    "observed": {
+      "results": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-137",
+    "test": "T01",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-138",
+    "test": "T01",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-139",
+    "test": "T03",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "#74558f",
+      "series": "violette"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-140",
+    "test": "T05",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "aucune exclusive",
+    "expected": "exclusivité bidirectionnelle",
+    "observed": {
+      "exclusive": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-141",
+    "test": "T02",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-142",
+    "test": "T04",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 24,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-143",
+    "test": "T12",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": false,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-144",
+    "test": "T02",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "nouvelle tentative",
+    "expected": "résultats remis à zéro",
+    "observed": {
+      "results": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-145",
+    "test": "T01",
+    "model": 3,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-146",
+    "test": "T01",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-147",
+    "test": "T03",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "#608abf",
+      "series": "bleue"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-148",
+    "test": "T02",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-149",
+    "test": "T01",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 12,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-150",
+    "test": "T12",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": true,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-151",
+    "test": "T02",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "nouvelle tentative",
+    "expected": "résultats remis à zéro",
+    "observed": {
+      "results": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-152",
+    "test": "T01",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-153",
+    "test": "T01",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-154",
+    "test": "T03",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "#6b9b72",
+      "series": "verte"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-155",
+    "test": "T02",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-156",
+    "test": "T01",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 12,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-157",
+    "test": "T12",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": true,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-158",
+    "test": "T02",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "nouvelle tentative",
+    "expected": "résultats remis à zéro",
+    "observed": {
+      "results": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-159",
+    "test": "T01",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "verte",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-160",
+    "test": "T01",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-161",
+    "test": "T03",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "#9474b7",
+      "series": "violette"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-162",
+    "test": "T02",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-163",
+    "test": "T01",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 24,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-164",
+    "test": "T12",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": true,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-165",
+    "test": "T02",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "nouvelle tentative",
+    "expected": "résultats remis à zéro",
+    "observed": {
+      "results": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-166",
+    "test": "T01",
+    "model": 4,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-167",
+    "test": "T01",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-168",
+    "test": "T03",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "",
+      "series": "bleue"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-169",
+    "test": "T02",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-170",
+    "test": "T01",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 12,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-171",
+    "test": "T12",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": true,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-172",
+    "test": "T02",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "bilan répété",
+    "expected": "une seule tentative historisée",
+    "observed": {
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-173",
+    "test": "T01",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "bleue",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-174",
+    "test": "T01",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse vide",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-175",
+    "test": "T03",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "couleurs, étoiles et mobile 390px",
+    "expected": "navigation séries étoilée et sans débordement horizontal",
+    "observed": {
+      "stars": true,
+      "page_width": 390,
+      "viewport": 390,
+      "accent": "",
+      "series": "violette"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-176",
+    "test": "T02",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "validation répétée",
+    "expected": "pas de double résultat",
+    "observed": {
+      "count": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-177",
+    "test": "T01",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "12 réponses attendues",
+    "expected": "12/12 ou 24/24 sans erreur JS",
+    "observed": {
+      "score": 24,
+      "questions": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-178",
+    "test": "T12",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "correction longue Q12 mobile",
+    "expected": "mémo, correction et schéma sans débordement",
+    "observed": {
+      "overflow": 0,
+      "diagram": true,
+      "memo": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-179",
+    "test": "T02",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "bilan répété",
+    "expected": "une seule tentative historisée",
+    "observed": {
+      "attempts": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-180",
+    "test": "T01",
+    "model": 5,
+    "support": "prototype moteur Ressources — intégration dépôt non établie",
+    "series": "violette",
+    "scenario": "réponse incorrecte Q1",
+    "expected": "identification refusée",
+    "observed": {
+      "score": 0,
+      "identification": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-181",
+    "test": "T09",
+    "model": 6,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "zéro plage",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-182",
+    "test": "T09",
+    "model": 6,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "borne en attente",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true,
+      "status": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-183",
+    "test": "T08",
+    "model": 6,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "bornes inversées et doublon",
+    "expected": "délimitation correcte et doublon ignoré",
+    "observed": {
+      "duplicate_ignored": true,
+      "typeOK": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-184",
+    "test": "T08",
+    "model": 6,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "plages croisées",
+    "expected": "saisie possible, comparaison exacte refuse la réponse",
+    "observed": {
+      "ranges": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "typeOK": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-185",
+    "test": "T09",
+    "model": 6,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "zéro plage",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-186",
+    "test": "T09",
+    "model": 6,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "borne en attente",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true,
+      "status": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-187",
+    "test": "T08",
+    "model": 6,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "bornes inversées et doublon",
+    "expected": "délimitation correcte et doublon ignoré",
+    "observed": {
+      "duplicate_ignored": true,
+      "typeOK": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-188",
+    "test": "T08",
+    "model": 6,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "plages croisées",
+    "expected": "saisie possible, comparaison exacte refuse la réponse",
+    "observed": {
+      "ranges": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "typeOK": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-189",
+    "test": "T09",
+    "model": 6,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "zéro plage",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-190",
+    "test": "T09",
+    "model": 6,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "borne en attente",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true,
+      "status": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-191",
+    "test": "T08",
+    "model": 6,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "bornes inversées et doublon",
+    "expected": "délimitation correcte et doublon ignoré",
+    "observed": {
+      "duplicate_ignored": true,
+      "typeOK": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-192",
+    "test": "T08",
+    "model": 6,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "plages croisées",
+    "expected": "saisie possible, comparaison exacte refuse la réponse",
+    "observed": {
+      "ranges": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "typeOK": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-193",
+    "test": "T06",
+    "model": 4,
+    "series": "bleue",
+    "scenario": "temps composé séparé",
+    "status": "BLOQUE",
+    "expected": "corpus contenant auxiliaire et participe séparés",
+    "observed": "cas non identifié par la recherche ciblée"
+  },
+  {
+    "case_id": "C05-194",
+    "test": "T06",
+    "model": 4,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "temps composé — token attendu oublié",
+    "expected": "identification refusée si ensemble verbal incomplet",
+    "observed": {
+      "question": 6,
+      "expected_tokens": [
+        "a",
+        "préparé",
+        "a",
+        "dressé"
+      ],
+      "verbOK": false,
+      "typeOK": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-195",
+    "test": "T06",
+    "model": 4,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "temps composé — token attendu oublié",
+    "expected": "identification refusée si ensemble verbal incomplet",
+    "observed": {
+      "question": 2,
+      "expected_tokens": [
+        "ont",
+        "été",
+        "fermées",
+        "lève"
+      ],
+      "verbOK": false,
+      "typeOK": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-196",
+    "test": "T01",
+    "model": 1,
+    "series": "bleue",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "réponse vide",
+    "expected": "analyse bloquée ; délimitation zéro autorisée sous confirmation",
+    "observed": {
+      "phase": "analysis",
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-197",
+    "test": "T03",
+    "model": 1,
+    "series": "bleue",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "étoiles de difficulté visibles",
+    "expected": "étoiles visibles avec les séries",
+    "observed": {
+      "stars": false,
+      "text": "Série bleueSérie verteSérie violette"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-198",
+    "test": "T01",
+    "model": 1,
+    "series": "verte",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "réponse vide",
+    "expected": "analyse bloquée ; délimitation zéro autorisée sous confirmation",
+    "observed": {
+      "phase": "analysis",
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-199",
+    "test": "T03",
+    "model": 1,
+    "series": "verte",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "étoiles de difficulté visibles",
+    "expected": "étoiles visibles avec les séries",
+    "observed": {
+      "stars": false,
+      "text": "Série bleueSérie verteSérie violette"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-200",
+    "test": "T01",
+    "model": 1,
+    "series": "violette",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "réponse vide",
+    "expected": "analyse bloquée ; délimitation zéro autorisée sous confirmation",
+    "observed": {
+      "phase": "limits",
+      "disabled": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-201",
+    "test": "T03",
+    "model": 1,
+    "series": "violette",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "étoiles de difficulté visibles",
+    "expected": "étoiles visibles avec les séries",
+    "observed": {
+      "stars": false,
+      "text": "Série bleueSérie verteSérie violette"
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-202",
+    "test": "T08",
+    "model": 1,
+    "series": "violette",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "bornes inversées/doublon V6 UI",
+    "expected": "bornes normalisées, doublon ignoré",
+    "observed": {
+      "ranges": [
+        [
+          5,
+          8
+        ]
+      ],
+      "count": 1,
+      "duplicate_ignored": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-203",
+    "test": "T09",
+    "model": 1,
+    "series": "violette",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "borne en attente V6",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-204",
+    "test": "T09",
+    "model": 1,
+    "series": "violette",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "zéro plage moteur V6",
+    "expected": "zéro accepté et comparé, contrairement à 006",
+    "observed": {
+      "phase": "analysis",
+      "limits": {
+        "matched": 0,
+        "expected": 1,
+        "extra": 0,
+        "correct": false
+      }
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-205",
+    "test": "T08",
+    "model": 1,
+    "series": "violette",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "plages croisées V6",
+    "expected": "plages non attendues comptées en erreurs",
+    "observed": {
+      "limits": {
+        "matched": 0,
+        "expected": 1,
+        "extra": 2,
+        "correct": false
+      }
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-206",
+    "test": "T01",
+    "model": 1,
+    "series": "bleue",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "soumission vide moteur",
+    "expected": "exception contrôlée sans progression",
+    "observed": {
+      "rejected": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-207",
+    "test": "T02",
+    "model": 1,
+    "series": "bleue",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "validation après correction",
+    "expected": "pas de double comptage, opération rejetée",
+    "observed": {
+      "rejected": true,
+      "partial_score": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-208",
+    "test": "T02",
+    "model": 1,
+    "series": "bleue",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "navigation après erreur",
+    "expected": "question suivante accessible",
+    "observed": {
+      "index": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-209",
+    "test": "T01",
+    "model": 1,
+    "series": "verte",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "soumission vide moteur",
+    "expected": "exception contrôlée sans progression",
+    "observed": {
+      "rejected": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-210",
+    "test": "T02",
+    "model": 1,
+    "series": "verte",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "validation après correction",
+    "expected": "pas de double comptage, opération rejetée",
+    "observed": {
+      "rejected": true,
+      "partial_score": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-211",
+    "test": "T02",
+    "model": 1,
+    "series": "verte",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "navigation après erreur",
+    "expected": "question suivante accessible",
+    "observed": {
+      "index": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-212",
+    "test": "T01",
+    "model": 1,
+    "series": "violette",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "soumission vide moteur",
+    "expected": "exception contrôlée sans progression",
+    "observed": {
+      "rejected": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-213",
+    "test": "T02",
+    "model": 1,
+    "series": "violette",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "validation après correction",
+    "expected": "pas de double comptage, opération rejetée",
+    "observed": {
+      "rejected": true,
+      "partial_score": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-214",
+    "test": "T02",
+    "model": 1,
+    "series": "violette",
+    "support": "GRAM04 V6 moteur blob baea266",
+    "scenario": "navigation après erreur",
+    "expected": "question suivante accessible",
+    "observed": {
+      "index": 1
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-215",
+    "test": "T06",
+    "model": 4,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "Q10 auxiliaire m’as et participe recommandé séparés par si vivement ; participe omis",
+    "expected": "verbes et identification refusés",
+    "observed": {
+      "omitted": "recommandé",
+      "verbOK": false,
+      "typeOK": false,
+      "expected_tokens": [
+        "as",
+        "recommandé",
+        "semble"
+      ]
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-216",
+    "test": "T07",
+    "model": 5,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "élément sélectionné sans mode",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-217",
+    "test": "T07",
+    "model": 5,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "marqueur composé atomique",
+    "expected": "un bouton par marqueur composé",
+    "observed": {
+      "question": 3,
+      "compound": [
+        "parce que"
+      ],
+      "available": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-218",
+    "test": "T07",
+    "model": 5,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "élément sélectionné sans mode",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-219",
+    "test": "T07",
+    "model": 5,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "marqueur composé atomique",
+    "expected": "un bouton par marqueur composé",
+    "observed": {
+      "question": 4,
+      "compound": [
+        "avant que"
+      ],
+      "available": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-220",
+    "test": "T07",
+    "model": 5,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "élément sélectionné sans mode",
+    "expected": "validation désactivée",
+    "observed": {
+      "disabled": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-221",
+    "test": "T07",
+    "model": 5,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "marqueur composé atomique",
+    "expected": "un bouton par marqueur composé",
+    "observed": {
+      "question": 2,
+      "compound": [
+        "parce que"
+      ],
+      "available": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-222",
+    "test": "T10",
+    "model": 5,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "références affichables de la série verte",
+    "expected": "références disponibles pour contrôle littéraire",
+    "observed": {
+      "references": 0,
+      "questions": 12
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-223",
+    "test": "T05",
+    "model": 3,
+    "series": "violette",
+    "support": "prototype moteur 003 v5",
+    "scenario": "deux formes correctes mais indices couvrant une seule forme",
+    "expected": "identification acquise, justification refusée",
+    "observed": {
+      "question": "gram003-m-p-1",
+      "score": 1,
+      "criteria": [
+        {
+          "id": "identification",
+          "ok": true
+        },
+        {
+          "id": "justification",
+          "ok": false
+        }
+      ]
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-224",
+    "test": "T12",
+    "model": 1,
+    "series": "bleue",
+    "support": "revisions ergo/01c-couleurs-accueil gram04-preview-v3 blob 3f45449",
+    "scenario": "correction finale mobile",
+    "expected": "aucun débordement correction",
+    "observed": {
+      "overflow": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-225",
+    "test": "T01",
+    "model": 1,
+    "series": "bleue",
+    "support": "revisions ergo/01c-couleurs-accueil gram04-preview-v3 blob 3f45449",
+    "scenario": "36 réponses attendues — moteur de correction, série bleue",
+    "expected": "score conforme 45/45,45/45,80/80",
+    "observed": {
+      "score": 45,
+      "max": 45,
+      "correct": 12,
+      "total": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-226",
+    "test": "T03",
+    "model": 1,
+    "series": "bleue",
+    "support": "revisions ergo/01c-couleurs-accueil gram04-preview-v3 blob 3f45449",
+    "scenario": "séries et étoiles branche ergo",
+    "expected": "étoiles présentes",
+    "observed": {
+      "text": "Série bleue★Série verte★★Série violette★★★",
+      "stars": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-227",
+    "test": "T12",
+    "model": 1,
+    "series": "verte",
+    "support": "revisions ergo/01c-couleurs-accueil gram04-preview-v3 blob 3f45449",
+    "scenario": "correction finale mobile",
+    "expected": "aucun débordement correction",
+    "observed": {
+      "overflow": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-228",
+    "test": "T01",
+    "model": 1,
+    "series": "verte",
+    "support": "revisions ergo/01c-couleurs-accueil gram04-preview-v3 blob 3f45449",
+    "scenario": "36 réponses attendues — moteur de correction, série verte",
+    "expected": "score conforme 45/45,45/45,80/80",
+    "observed": {
+      "score": 45,
+      "max": 45,
+      "correct": 12,
+      "total": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-229",
+    "test": "T03",
+    "model": 1,
+    "series": "verte",
+    "support": "revisions ergo/01c-couleurs-accueil gram04-preview-v3 blob 3f45449",
+    "scenario": "séries et étoiles branche ergo",
+    "expected": "étoiles présentes",
+    "observed": {
+      "text": "Série bleue★Série verte★★Série violette★★★",
+      "stars": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-230",
+    "test": "T12",
+    "model": 1,
+    "series": "violette",
+    "support": "revisions ergo/01c-couleurs-accueil gram04-preview-v3 blob 3f45449",
+    "scenario": "correction finale mobile",
+    "expected": "aucun débordement correction",
+    "observed": {
+      "overflow": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-231",
+    "test": "T01",
+    "model": 1,
+    "series": "violette",
+    "support": "revisions ergo/01c-couleurs-accueil gram04-preview-v3 blob 3f45449",
+    "scenario": "36 réponses attendues — moteur de correction, série violette",
+    "expected": "score conforme 45/45,45/45,80/80",
+    "observed": {
+      "score": 80,
+      "max": 80,
+      "correct": 12,
+      "total": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-232",
+    "test": "T03",
+    "model": 1,
+    "series": "violette",
+    "support": "revisions ergo/01c-couleurs-accueil gram04-preview-v3 blob 3f45449",
+    "scenario": "séries et étoiles branche ergo",
+    "expected": "étoiles présentes",
+    "observed": {
+      "text": "Série bleue★Série verte★★Série violette★★★",
+      "stars": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-233",
+    "test": "T03",
+    "model": 1,
+    "series": "violette",
+    "support": "revisions ergo preview v3",
+    "scenario": "activation clavier Espace et maintien du focus",
+    "expected": "borne en attente et focus conservé",
+    "observed": {
+      "pending": true,
+      "focus_retained": false
+    },
+    "status": "FAIL"
+  },
+  {
+    "case_id": "C05-234",
+    "test": "T03",
+    "model": 2,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "pending": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-235",
+    "test": "T03",
+    "model": 2,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "pending": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-236",
+    "test": "T03",
+    "model": 3,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "pending": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-237",
+    "test": "T03",
+    "model": 3,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "pending": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-238",
+    "test": "T03",
+    "model": 4,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "pending": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-239",
+    "test": "T03",
+    "model": 4,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "pending": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-240",
+    "test": "T03",
+    "model": 5,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "pending": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-241",
+    "test": "T03",
+    "model": 5,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "pending": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-242",
+    "test": "T03",
+    "model": 6,
+    "series": "verte",
+    "support": "V55 local enseignant",
+    "scenario": "activation clavier Espace",
+    "expected": "borne sélectionnée",
+    "observed": {
+      "selected": false,
+      "pending": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-243",
+    "test": "T03",
+    "model": 6,
+    "series": "violette",
+    "support": "V55 local enseignant",
+    "scenario": "activation clavier Espace",
+    "expected": "borne sélectionnée",
+    "observed": {
+      "selected": false,
+      "pending": true
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-244",
+    "test": "T03",
+    "model": 2,
+    "series": "bleue",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "INPUT"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-245",
+    "test": "T03",
+    "model": 2,
+    "series": "verte",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "INPUT"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-246",
+    "test": "T03",
+    "model": 2,
+    "series": "violette",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "INPUT"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-247",
+    "test": "T03",
+    "model": 3,
+    "series": "bleue",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "INPUT"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-248",
+    "test": "T03",
+    "model": 3,
+    "series": "verte",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "INPUT"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-249",
+    "test": "T03",
+    "model": 3,
+    "series": "violette",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "INPUT"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-250",
+    "test": "T03",
+    "model": 4,
+    "series": "bleue",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "BODY"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-251",
+    "test": "T03",
+    "model": 4,
+    "series": "verte",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "BODY"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-252",
+    "test": "T03",
+    "model": 4,
+    "series": "violette",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "BODY"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-253",
+    "test": "T03",
+    "model": 5,
+    "series": "bleue",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "BODY"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-254",
+    "test": "T03",
+    "model": 5,
+    "series": "violette",
+    "support": "prototype moteur Ressources",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "BODY"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-255",
+    "test": "T03",
+    "model": 1,
+    "series": "bleue",
+    "support": "moteur V6",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "BUTTON"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-256",
+    "test": "T03",
+    "model": 1,
+    "series": "verte",
+    "support": "moteur V6",
+    "scenario": "activation clavier Espace",
+    "expected": "sélection activée",
+    "observed": {
+      "selected": true,
+      "focused": "BUTTON"
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-257",
+    "test": "T03",
+    "model": 2,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "activation au clavier Espace, mobile 390px",
+    "expected": "sélection activée au clavier",
+    "observed": {
+      "selected": true,
+      "pending": false,
+      "horizontal_overflow": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-258",
+    "test": "T03",
+    "model": 3,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "activation au clavier Espace, mobile 390px",
+    "expected": "sélection activée au clavier",
+    "observed": {
+      "selected": true,
+      "pending": false,
+      "horizontal_overflow": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-259",
+    "test": "T03",
+    "model": 4,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "activation au clavier Espace, mobile 390px",
+    "expected": "sélection activée au clavier",
+    "observed": {
+      "selected": true,
+      "pending": false,
+      "horizontal_overflow": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-260",
+    "test": "T03",
+    "model": 5,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "activation au clavier Espace, mobile 390px",
+    "expected": "sélection activée au clavier",
+    "observed": {
+      "selected": true,
+      "pending": false,
+      "horizontal_overflow": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-261",
+    "test": "T03",
+    "model": 6,
+    "series": "bleue",
+    "support": "V55 local enseignant",
+    "scenario": "activation au clavier Espace, mobile 390px",
+    "expected": "borne sélectionnée au clavier",
+    "observed": {
+      "selected": false,
+      "pending": true,
+      "horizontal_overflow": false
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-262",
+    "test": "T03",
+    "model": 1,
+    "series": "violette",
+    "support": "moteur GRAM04 V6",
+    "scenario": "activation clavier après stabilisation du rendu",
+    "expected": "borne en attente et focus conservé",
+    "observed": {
+      "before": {
+        "token": "0"
+      },
+      "pending": true,
+      "focus_retained": true
+    },
+    "status": "PASS",
+    "supersedes": "keyboard-results.json V6 only; initial fixture focused token before queued heading focus, not a proven app failure"
+  },
+  {
+    "case_id": "C05-263",
+    "test": "T10",
+    "model": 2,
+    "series": "bleue",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 0,
+      "motor_references": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-264",
+    "test": "T10",
+    "model": 2,
+    "series": "verte",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 6,
+      "motor_references": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-265",
+    "test": "T10",
+    "model": 2,
+    "series": "violette",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 7,
+      "motor_references": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-266",
+    "test": "T10",
+    "model": 3,
+    "series": "bleue",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 0,
+      "motor_references": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-267",
+    "test": "T10",
+    "model": 3,
+    "series": "verte",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 12,
+      "motor_references": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-268",
+    "test": "T10",
+    "model": 3,
+    "series": "violette",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 0,
+      "motor_references": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-269",
+    "test": "T10",
+    "model": 4,
+    "series": "bleue",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 0,
+      "motor_references": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-270",
+    "test": "T10",
+    "model": 4,
+    "series": "verte",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 0,
+      "motor_references": 12
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-271",
+    "test": "T10",
+    "model": 4,
+    "series": "violette",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 0,
+      "motor_references": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-272",
+    "test": "T10",
+    "model": 5,
+    "series": "bleue",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 0,
+      "motor_references": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-273",
+    "test": "T11",
+    "model": 5,
+    "series": "verte",
+    "status": "BLOQUE",
+    "expected": "variante moteur disponible",
+    "observed": "série absente du prototype récupéré"
+  },
+  {
+    "case_id": "C05-274",
+    "test": "T10",
+    "model": 5,
+    "series": "violette",
+    "support": "comparaison V55 / prototype moteur",
+    "scenario": "distinctivité exacte des corpus jumeaux",
+    "expected": "pas de phrase identique sur même compétence sauf mutualisation validée",
+    "observed": {
+      "teacher_questions": 12,
+      "motor_questions": 12,
+      "exact_normalized_pairs": [],
+      "teacher_references": 3,
+      "motor_references": 0
+    },
+    "status": "PASS"
+  },
+  {
+    "case_id": "C05-275",
+    "test": "T11",
+    "model": 1,
+    "series": "toutes",
+    "support": "V55/V6, prototypes et branches main/develop/ergo distingués",
+    "scenario": "parité complète des deux supports intégrés",
+    "expected": "contrat, barème, difficulté et intégration comparables sur des références homologuées",
+    "observed": {
+      "blocker": "original enseignant GRAM04 distinct toujours absent ; archive enseignante contient la copie moteur V6"
+    },
+    "status": "BLOQUE"
+  },
+  {
+    "case_id": "C05-276",
+    "test": "T11",
+    "model": 2,
+    "series": "toutes",
+    "support": "V55/V6, prototypes et branches main/develop/ergo distingués",
+    "scenario": "parité complète des deux supports intégrés",
+    "expected": "contrat, barème, difficulté et intégration comparables sur des références homologuées",
+    "observed": {
+      "blocker": "validation enseignant bloquée par advanced ; parité des scores impossible",
+      "type_distribution": {
+        "bleue": {
+          "teacher": [
+            4,
+            4,
+            4
+          ],
+          "motor": [
+            4,
+            4,
+            4
+          ]
+        },
+        "verte": {
+          "teacher": [
+            4,
+            4,
+            4
+          ],
+          "motor": [
+            4,
+            4,
+            4
+          ]
+        },
+        "violette": {
+          "teacher": [
+            4,
+            4,
+            4
+          ],
+          "motor": [
+            4,
+            4,
+            4
+          ]
+        }
+      }
+    },
+    "status": "BLOQUE"
+  },
+  {
+    "case_id": "C05-277",
+    "test": "T11",
+    "model": 3,
+    "series": "toutes",
+    "support": "V55/V6, prototypes et branches main/develop/ergo distingués",
+    "scenario": "parité complète des deux supports intégrés",
+    "expected": "contrat, barème, difficulté et intégration comparables sur des références homologuées",
+    "observed": {
+      "blocker": "validation enseignant bloquée par advanced ; équivalence de difficulté non homologuée",
+      "form_distributions": {
+        "bleue": {
+          "teacher": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            0
+          ],
+          "motor": [
+            3,
+            3,
+            3,
+            2,
+            3,
+            0
+          ],
+          "teacher_double": 2,
+          "motor_double": 2
+        },
+        "verte": {
+          "teacher": [
+            6,
+            1,
+            1,
+            2,
+            3,
+            2
+          ],
+          "motor": [
+            3,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "teacher_double": 3,
+          "motor_double": 1
+        },
+        "violette": {
+          "teacher": [
+            3,
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "motor": [
+            3,
+            1,
+            2,
+            2,
+            3,
+            4
+          ],
+          "teacher_double": 3,
+          "motor_double": 3
+        }
+      }
+    },
+    "status": "BLOQUE"
+  },
+  {
+    "case_id": "C05-278",
+    "test": "T11",
+    "model": 4,
+    "series": "toutes",
+    "support": "V55/V6, prototypes et branches main/develop/ergo distingués",
+    "scenario": "parité complète des deux supports intégrés",
+    "expected": "contrat, barème, difficulté et intégration comparables sur des références homologuées",
+    "observed": {
+      "blocker": "barèmes compatibles et suites positives réussies ; conventions de corpus et citations à valider, aucun raccordement intégré homologué"
+    },
+    "status": "BLOQUE"
+  },
+  {
+    "case_id": "C05-279",
+    "test": "T11",
+    "model": 5,
+    "series": "toutes",
+    "support": "V55/V6, prototypes et branches main/develop/ergo distingués",
+    "scenario": "parité complète des deux supports intégrés",
+    "expected": "contrat, barème, difficulté et intégration comparables sur des références homologuées",
+    "observed": {
+      "blocker": "série verte moteur absente du prototype ; références vertes enseignant absentes"
+    },
+    "status": "BLOQUE"
+  },
+  {
+    "case_id": "C05-280",
+    "test": "T11",
+    "model": 6,
+    "series": "toutes",
+    "support": "V55/V6, prototypes et branches main/develop/ergo distingués",
+    "scenario": "parité complète des deux supports intégrés",
+    "expected": "contrat, barème, difficulté et intégration comparables sur des références homologuées",
+    "observed": {
+      "blocker": "variante moteur autonome non retrouvée ; ne pas la reconstruire"
+    },
+    "status": "BLOQUE"
+  }
+]
