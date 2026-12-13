@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "reprise_pedagogique_autorisee_avec_reserves_PROTO",
   "objectif": "Terminer les exercices jumeaux de versification, vérifier le corpus et toutes les interactions, remettre à l'enseignante un aperçu global de toutes les séries avant toute intégration.",
-  "dernier_lot": "VERS-08B.B.3 — prototype local série verte : 2 supports × 4 questions, identification et justification /8 par support; schémas provisoires, aucun texte littéraire inséré, aucune validation finale.",
-  "prochain_lot": "VERS-08B.B.4 — vérifier les formes, établir deux corpus distincts authentiques et sans doublons, remplacer les schémas du prototype vert uniquement après P1/P2; reprendre ensuite la série violette et le bilan.",
+  "dernier_lot": "VERS-09.B.2-correction — V2 du bilan vert : remplacement des citations Corneille et Racine détectées comme déjà utilisées dans les exercices 06B/lot-06 par deux vers construits inédits; scansion explicitée; prototype conservé provisoire.",
+  "prochain_lot": "VERS-09.B.3 — audit complet du bilan violet et des deux bilans précédents; reprendre les 72 questions et vérifier chaque source, métrique, barème, équilibre et doublon avant assemblage de la recette globale.",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md",
@@ -75,7 +75,8 @@
     "support": "moteur_autonome_et_espace_enseignant",
     "reference_locale": [
       "versification-08B-bleue.html",
-      "versification-08B-verte-prototype.html"
+      "versification-08B-verte-prototype.html",
+      "versification-09B-verte-v2.html"
     ],
     "inspection": {
       "VERS-08B bleue": "2 banques de 4 questions; identification /4, schémas et deux poèmes construits; non homologué",
@@ -222,12 +223,12 @@
       }
     ],
     "tests_techniques": {
-      "javascript_syntaxe": "reussi sur les deux HTML VERS-08B (node --check sur scripts extraits, 13 dec 2026); n'atteste pas l'execution navigateur",
-      "navigateur": "non_executé",
-      "integration": "non_executée"
+      "javascript_syntaxe": "reussi (node --check sur script extrait du V2, 13 dec 2026)",
+      "navigateur": "non execute",
+      "integration": "non executee"
     },
     "validation_pedagogique": "en_attente_validation_globale",
-    "etat": "reprise_documentaire_en_branche",
+    "etat": "prototype_corrige_partiellement_non_homologue",
     "blocages": [
       "P0 modèle spécialisé",
       "P1 corpus",
@@ -235,7 +236,25 @@
       "P3a raccordement",
       "P4 accord final"
     ],
-    "prochain_lot": "VERS-08B.B.4"
+    "prochain_lot": "VERS-09.B.3",
+    "dernier_lot_detail": {
+      "constat": "Inspection du HTML VERS-09B-verte.html : les vers « Ô rage ! ô désespoir ! ô vieillesse ennemie ! » et « Je le vis, je rougis, je pâlis à sa vue » sont réutilisés dans VERS-06B et/ou lot-06. Ils ont été retirés du bilan vert.",
+      "remplacements": [
+        {
+          "question": "Décompte syllabique",
+          "texte": "Le vent du soir traverse la vallée",
+          "statut": "vers construit inédit; décasyllabe 10 syllabes proposé; e final de traverse compté devant la consonne de la"
+        },
+        {
+          "question": "Césure",
+          "texte": "Le vent du soir s’endort sur les grands champs lointains",
+          "statut": "vers construit inédit; alexandrin proposé, coupe après « s’endort » (6//6)"
+        }
+      ],
+      "limites": "Le contrôle local exact a porté sur les fichiers versification-*.html montés dans /mnt/data; corpus WordPress et autres sources non montés, index central partiel. Ces deux vers construits ne sont pas des citations littéraires. L'aperçu n'a pas été testé dans un navigateur. Les autres citations, erreurs métriques potentielles, réponses et jumeaux restent à auditer.",
+      "fichier": "/mnt/data/versification-09B-verte-v2.html",
+      "syntaxe": "node --check réussi"
+    }
   },
   "publication": "Aucune fusion, intégration active, migration, ouverture de comptes ou déploiement. Fiche documentaire isolée en branche de travail."
 }
