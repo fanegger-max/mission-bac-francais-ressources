@@ -32,6 +32,14 @@ function runTests(inspect,inspectCorpus,compareTwins,inspectCompetences,data,mod
  test("D","corpus partagé",()=>{const x=clone(right);q(x.data).texte=q(left.data).texte;q(x.data).tokens=[...q(left.data).tokens];return compareTwins(left,x,model).status==="echec"});
  test("D","lien erroné",()=>compareTwins(left,{...right,twinId:"X"},model).status==="echec");
  test("D","distribution différente",()=>{const x=clone(right);q(x.data).analyses[0].kind="fixture";return compareTwins(left,x,model).summary.some(s=>!s.distributionIdentical)});
+ test("D","supports inversés",()=>compareTwins({...left,support:right.support},{...right,support:left.support},model).status==="echec");
+ test("D","id partagé",()=>{const x=clone(right);q(x.data).id=q(left.data).id;return compareTwins(left,x,model).errors.some(e=>typeof e==="string"&&e.includes("Identifiant de question partagé"))});
+ test("D","lien gauche erroné",()=>compareTwins({...left,twinId:"X"},right,model).status==="echec");
+ test("D","identités identiques",()=>compareTwins(left,{...right,id:left.id},model).status==="echec");
+ test("D","structure invalide",()=>{const x=clone(right);q(x.data).tokens=[];return compareTwins(left,x,model).status==="echec"});
+ test("D","doublon interne droit",()=>{const x=clone(right),a=q(x.data),b=x.data.series[0].questions[1];b.texte=a.texte;b.tokens=[...a.tokens];return compareTwins(left,x,model).errors.some(e=>e.type==="exact"&&e.scope==="interne")});
+ test("D","compétences différentes",()=>{const x=clone(right);r(x.data).competenceIds=["test"];return compareTwins(left,x,model).summary.some(s=>!s.distributionIdentical)});
+ test("D","tokens identiques",()=>{const x=clone(right);q(x.data).tokens=[...q(left.data).tokens];q(x.data).texte=q(left.data).texte;return compareTwins(left,x,model).errors.some(e=>e.type==="tokens_identiques")});
  test("E","170 absences",()=>inspectCompetences(data).issues.length===170);
  for(const [name,value,type] of [["doublon",["test","test"],"invalide"],["inconnu",["x"],"inconnu"],["type invalide","test","invalide"]])test("E",name,()=>{const x=clone(data);r(x).competenceIds=value;return inspectCompetences(x,["test"]).issues.some(i=>i.type===type)});
  test("E","association complète fictive",()=>{const x=clone(data);for(const s of x.series)for(const q of s.questions)for(const a of q.analyses)for(const r of a.rubric)r.competenceIds=["test"];return inspectCompetences(x,["test"]).status==="a_examiner"&&inspectCompetences(x).status==="bloque"});
