@@ -1,0 +1,56 @@
+{
+  "schema": "mbf-exercice-interactif-v1",
+  "id": "VERS-08B",
+  "version": 1,
+  "titre": "Formes poétiques",
+  "discipline": "francais",
+  "statut": "apercu",
+  "homologation": "non_documentee",
+  "rattachements": [
+    {
+      "notion_id": "la-versification",
+      "etape": "entrainement"
+    },
+    {
+      "notion_id": "le-sonnet",
+      "etape": "entrainement"
+    }
+  ],
+  "competences": [],
+  "adaptateur": "MBFExercice.surveiller(()=>mode===0&&n===4,()=>({points:score}))",
+  "series": [
+    {
+      "id": "bleue",
+      "niveau": "bleue",
+      "maximum": 4,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-bleue.html",
+        "blob": "68cf0ace513d3103942be4e3db482f81cb53a750"
+      }
+    },
+    {
+      "id": "verte",
+      "niveau": "verte",
+      "maximum": 8,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-verte-corpus-v2.html",
+        "blob": "8246631d47e273a8c2ac1507b86dc30b01dd2086"
+      }
+    },
+    {
+      "id": "violette",
+      "niveau": "violette",
+      "maximum": 8,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-violette.html",
+        "blob": "69513e90aa6f34ef9719b31f50436a1c4eb52a12"
+      }
+    }
+  ]
+}

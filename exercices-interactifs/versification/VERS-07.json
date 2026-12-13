@@ -1,0 +1,52 @@
+{
+  "schema": "mbf-exercice-interactif-v1",
+  "id": "VERS-07",
+  "version": 1,
+  "titre": "Enjambement, rejet et contre-rejet",
+  "discipline": "francais",
+  "statut": "apercu",
+  "homologation": "non_documentee",
+  "rattachements": [
+    {
+      "notion_id": "la-versification",
+      "etape": "entrainement"
+    }
+  ],
+  "competences": [],
+  "adaptateur": "MBFExercice.surveiller(()=>mode===0&&locked&&q===data[mode].length-1,()=>({points:score}))",
+  "series": [
+    {
+      "id": "bleue",
+      "niveau": "bleue",
+      "maximum": 6,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-bleue.html",
+        "blob": "367e8bb719755822e9b2ba008a2b2b3c16cd456a"
+      }
+    },
+    {
+      "id": "verte",
+      "niveau": "verte",
+      "maximum": 12,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-verte.html",
+        "blob": "fb8c637021b8844d9662e896850a7ef7d63e800a"
+      }
+    },
+    {
+      "id": "violette",
+      "niveau": "violette",
+      "maximum": 12,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-violette-v5.html",
+        "blob": "53d87f335c353e7905ba6686a96a2915115fdc39"
+      }
+    }
+  ]
+}
