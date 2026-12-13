@@ -2,10 +2,10 @@
   "version": 1,
   "id": "THEATRE",
   "date": "2026-12-13",
-  "statut": "inventaire_partiel_conception_proposee",
+  "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A.7 — assemblage provisoire 12 paires",
-  "prochain_lot": "TH-03.A.8 — résoudre écarts de corpus et sources puis validation explicite avant série verte",
+  "dernier_lot": "TH-03.A.8 — V5 appliquée, correction de deux paires et contrôle de corpus partiel, non validé",
+  "prochain_lot": "TH-03.A.9 — compléter vérifications P0/P1/P2 et présenter les deux versions corrigées pour validation explicite, sans intégration technique",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -46,12 +46,14 @@
     "Corpus envisagé : Corneille, Racine, Molière, Marivaux, Beaumarchais, Diderot, Olympe de Gouges, Hugo, Musset, George Sand, Labiche, Rostand, Courteline; XXe sous réserve de droits. Aucun extrait sélectionné.",
     "TH-00.B : proposer de conserver les QCM du site et de privilégier l’analyse sur extraits distincts; priorités à valider.",
     "TH-00.D : quatre blocs, niveaux bleu/vert/violet et pilote TH-03 proposés; petits lots de trois situations par support à confirmer. Fin de conception initiale; aucune production sans arbitrage PROTO.",
-    "Autorisation explicite utilisatrice : reprise anticipée TH-03.A, prototypes et validation pédagogique uniquement; archivage définitif et intégration après PROTO; aucun contrat/composant commun modifié."
+    "Autorisation explicite utilisatrice : reprise anticipée TH-03.A, prototypes et validation pédagogique uniquement; archivage définitif et intégration après PROTO; aucun contrat/composant commun modifié.",
+    "PROTO-09.A.7 (13 décembre 2026) : reprise officiellement autorisée après consolidation avec réserves. Les anciennes mentions de gel dans l'historique demeurent historiques; archivage possible uniquement après portes P0/P1/P2/P4 et validation explicite. Maintien blocage intégration P3a/P3b/P5b et restrictions INFRA/ARCH.",
+    "TH-03.A.8 : corriger provisoirement le jumeau de mouvement avec Figaro et la sortie avec Marianne; pour Cyrano ne sélectionner que « ricanant », et pour les apartés seulement « à part »; aucun corpus validé encore."
   ],
   "blocages": [
-    "PROTO-09 clôture définitive et CL-02 en attente; pas de production nouvelle.",
     "P0 incomplet : modèles spécialisés théâtre et fiches roman/versification/figures non localisés; branches développement et contenus complets non inspectés.",
-    "Index corpus partiel; aucune garantie d’absence de doublons; raccordement progression non validé."
+    "Index corpus partiel; aucune garantie d’absence de doublons; raccordement progression non validé.",
+    "TH-03.A.8 : relecture complète des éditions/citations et variantes proches, parité P2, P0-03 (modèle théâtral homologué non localisé) et P4 (validation explicite) encore bloquées."
   ],
   "dependances": [
     "PROTO",
@@ -815,6 +817,159 @@
       ],
       "bareme": "24 points par support",
       "limites": "Aucune nouvelle vérification indépendante des sources dans ce lot; références incomplètes et diversité à améliorer; pas de recette navigateur ni vérificateur officiel; corpus A.2 non retenu dans assemblage; validation explicite attendue."
+    },
+    "TH_03_A_8": {
+      "statut": "consolidation_corpus_partielle_non_validee",
+      "instructions_v5": {
+        "sha": "dc66bd25ecfe29f87016983348c2946df48e8ff3",
+        "programme_sha": "7a5a064bdb094143e35eabe765d4bc3b21561c25",
+        "protocole_sha": "7f8d8e3907075a1e4afa746023c4e7be281e4314",
+        "recette_sha": "afd1e2ed76bc867b34314317b927cf188e40652b"
+      },
+      "historique": "Conserver TH-03.A à TH-03.A.7 et leurs données non validées sans réécriture.",
+      "paires": [
+        [
+          "M2",
+          "E2"
+        ],
+        [
+          "M12",
+          "E12"
+        ],
+        [
+          "M3",
+          "E3"
+        ],
+        [
+          "M6",
+          "E6"
+        ],
+        [
+          "M4",
+          "E4"
+        ],
+        [
+          "M5",
+          "E5"
+        ],
+        [
+          "M7",
+          "E7"
+        ],
+        [
+          "M8",
+          "E8"
+        ],
+        [
+          "M9",
+          "E9"
+        ],
+        [
+          "M1",
+          "E1"
+        ],
+        [
+          "M10",
+          "E10"
+        ],
+        [
+          "M11",
+          "E11"
+        ]
+      ],
+      "corrections": {
+        "E3": {
+          "old": "Molière, L’Avare, V, 4",
+          "source": "Beaumarchais, Le Mariage de Figaro, acte I, scène première",
+          "texte": "Figaro court après elle. Oh ! mais ce n’est pas ainsi que vous l’avez reçu.",
+          "segment": "Figaro court après elle.",
+          "categorie": "mouvement",
+          "url": "https://fr.wikisource.org/wiki/Le_Mariage_de_Figaro/Texte_entier"
+        },
+        "E9": {
+          "old": "Labiche, Les Petits Oiseaux",
+          "source": "Alfred de Musset, Les Caprices de Marianne, acte I, scène première",
+          "texte": "Marianne. Me direz-vous aussi pourquoi je vous écoute ? Adieu, seigneur Octave ; voilà une plaisanterie qui a duré assez longtemps. Elle sort.",
+          "segment": "Elle sort.",
+          "categorie": "sortie",
+          "url": "https://fr.wikisource.org/wiki/Les_Caprices_de_Marianne_(Charpentier,_1888)/Acte_I"
+        },
+        "E2": {
+          "source": "Edmond Rostand, Cyrano de Bergerac, acte III, scène XIV",
+          "texte": "De Guiche, ricanant, à Cyrano. La nuit de noce est encore lointaine !",
+          "segment": "ricanant",
+          "categorie": "manière de parler",
+          "url": "https://fr.wikisource.org/wiki/Cyrano_de_Bergerac_(Rostand)/Texte_entier",
+          "motif": "Supprimer la répétition de Christian ! due au rendu du dialogue ; cibler seulement ricanant"
+        },
+        "M1": {
+          "segment": "à part",
+          "categorie": "aparté",
+          "motif": "Écarter « dans le fond du théâtre » de la zone sélectionnée"
+        },
+        "E1": {
+          "segment": "à part",
+          "categorie": "aparté",
+          "motif": "Écarter « au fond du théâtre » de la zone sélectionnée"
+        }
+      },
+      "controle_corpus": {
+        "source": "logique exact/inclusion équivalente à validation/verifier-corpus-v1.mjs SHA 2304d7e24ad8e81e0cbbb3b58ef66d8ce32d3409; reproduction JS V8 dans cette session, PAS exécution Node du module",
+        "index_sha": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "index_entrees": 338,
+        "exclusions": 1,
+        "candidats": 24,
+        "comparaisons": 8412,
+        "correspondances": [],
+        "banque_moteur_et_prof_sha": "cdf57f48efe864d571c32d5e9ed5827916ab01f9",
+        "banque_nb": 34,
+        "banque_inclusions_completes": [],
+        "catalogue_moteur_sha": "6d1911354926e70b07f79cdc7b1f7c5671bcc04e",
+        "catalogue_enseignant_sha": "156037e2335ea193d2135b1d222f5123d06943a8",
+        "correspondances_texte_integral_catalogues": [],
+        "limites": "Pas de détection des variantes proches sémantiques/éditions; sous-extraits et usages non exhaustifs; texte des catalogues JSON vérifié par inclusion longue; sources de 21 autres extraits à recontrôler. Reproduction algorithme, pas import/exécution officielle."
+      },
+      "recette": {
+        "P0": {
+          "P0-01": "reussi — V5, protocole général, grille, fiche consultés",
+          "P0-02": "reussi — dernier lot réellement enregistré TH-03.A.7 et écarts repris",
+          "P0-03": "bloque — modèle théâtre validé non identifié, destination et composants réels non homologués"
+        },
+        "P1": {
+          "P1-01": "reussi_partiel — corpus index 338 + exclusions et catalogues/banque consultés",
+          "P1-02": "bloque — 0 exact/inclusion sur 24 candidats, variantes proches non contrôlées",
+          "P1-03": "bloque — 3 corrections sources contrôlées directement, autres à revérifier",
+          "P1-04": "reussi_partiel — 12 paires distinctes par texte et corrections ; contrôle final nécessaire"
+        },
+        "P2": {
+          "P2-01": "bloque — mouvement E3 corrigé sur le papier, équivalence globale à tester",
+          "P2-02": "bloque — segments, leurres et barèmes complets à revérifier",
+          "P2-03": "non_teste — aperçu historique existant, recette intégrale non exécutée",
+          "P2-04": "bloque — précision locuteurs/didascalies et édition à finir",
+          "P2-05": "non_teste — accessibilité/clavier/mobile non vérifiés"
+        },
+        "P3a": {
+          "P3a-01": "bloque — identifiants notion/compétences techniques et version non mappés",
+          "P3a-02": "bloque — composant de destination, règles d'achèvement et résultat persistant non prouvés",
+          "P3a-03": "bloque — contribution à progression non arbitrée"
+        },
+        "P4": {
+          "P4-01": "reussi_partiel — aperçu interactif historique TH-03.A.7 visible et manipulable dans la conversation, ni navigateur applicatif ni conformité certifiée",
+          "P4-02": "bloque — corrections E3/E9 et E2 encore à reporter dans jeu complet; contrôle final non rejoué",
+          "P4-03": "non_teste — validation pédagogique explicite attendue"
+        },
+        "P5a": {
+          "P5a-01": "non_teste — aucun exercice archivé définitivement",
+          "P5a-02": "reussi_partiel — fiche métier mise à jour, index corpus inchangé jusqu'à validation",
+          "P5a-03": "non_teste — aucune intégration autorisée/entreprise"
+        },
+        "P3b": "non_teste — pas d'état connecté",
+        "P5b": "non_teste — pas d'état opérationnel"
+      },
+      "validation_pedagogique": "en_attente",
+      "archivage": "non_effectue",
+      "integration": "non_effectue",
+      "prochain": "TH-03.A.9 : revue des sources et variantes puis évaluation pédagogique complète de l'assemblage corrigé"
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
