@@ -16,6 +16,14 @@ function runTests(inspect,inspectCorpus,compareTwins,inspectCompetences,data,mod
  test("C","accents conservés",()=>cmp("cote","côte").length===0);
  test("C","interne",()=>inspectCorpus([{id:"a",texte:"Oui."},{id:"b",texte:"oui"}],{entrees:[{id:"c",texte:"Non"}]}).matches.some(m=>m.scope==="interne"));
  test("C","index vide refusé",()=>{try{inspectCorpus([{id:"a",texte:"oui"}],{entrees:[]});return false}catch{return true}});
+ test("C","exclusion exacte",()=>inspectCorpus([{id:"a",texte:"Un loup survint."}],{entrees:[{id:"b",texte:"Autre."}],exclusions:[{texte:"Un loup survint.",motif:"refus",competence_id:"test"}]}).matches.some(m=>m.scope==="exclusion"&&m.type==="exact"&&m.motif==="refus"&&m.competence_id==="test"));
+ test("C","exclusion inclusion",()=>inspectCorpus([{id:"a",texte:"Un loup survint."}],{entrees:[{id:"b",texte:"Autre."}],exclusions:[{texte:"Un loup"}]}).matches.some(m=>m.scope==="exclusion"&&m.type==="inclusion"));
+ test("C","invisible",()=>cmp("merveille","mer\u00adveille")[0]?.type==="exact"&&cmp("merveille","mer\u200bveille")[0]?.type==="exact");
+ test("C","inclusion inverse",()=>cmp("la mer","Il voit la mer.")[0]?.type==="inclusion");
+ test("C","NFKC",()=>cmp("ﬁn","fin")[0]?.type==="exact");
+ test("C","chiffres conservés",()=>cmp("an 1","an 2").length===0);
+ test("C","limites et compteur",()=>{const x=inspectCorpus([{id:"a",texte:"oui"}],{entrees:[{id:"b",texte:"non"}],exclusions:[{texte:"jamais"}],couverture:"partielle"});return x.comparisons===2&&x.exclusions===1&&x.coverage==="partielle"&&x.limits.length>0});
+ test("C","exclusion invalide",()=>{try{inspectCorpus([{id:"a",texte:"oui"}],{entrees:[{id:"b",texte:"non"}],exclusions:[null]});return false}catch{return true}});
  const left={id:"A",twinId:"B",support:"moteur_autonome",data:clone(data)},right={id:"B",twinId:"A",support:"espace_enseignant",data:clone(data)};
  // Textes artificiels uniquement pour tester le comparateur, aucune validité linguistique.
  for(const s of right.data.series)for(const q of s.questions){q.id="test-"+q.id;q.tokens=q.tokens.map((_,i)=>"fixture"+i+q.id.replace(/\W/g,""));q.texte=q.tokens.join(" ")}
