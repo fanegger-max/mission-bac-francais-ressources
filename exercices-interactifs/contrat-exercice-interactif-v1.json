@@ -4,11 +4,12 @@
   "complete": "modeles-pedagogiques/contrat-commun-v1.json",
   "declaration": {
     "schema": "mbf-exercice-interactif-v1",
-    "champs_obligatoires": ["schema", "id", "version", "titre", "statut", "rattachements", "series"],
+    "champs_obligatoires": ["schema", "id", "version", "titre", "statut", "support", "rattachements", "series"],
     "id": "^[A-Z0-9][A-Z0-9-]{1,40}$ ; identique au nom du fichier",
     "version": "entier >= 1 ; incrémenté à chaque changement de contenu ou de barème",
     "statut": ["apercu", "publie", "retire"],
-    "homologation": "\"validee\" exigé pour statut publie",
+    "homologation": "\"validee\" exigé pour statut publie, avec homologation_preuve (date, auteur, document de la validation)",
+    "support": "\"moteur_autonome\" uniquement : le moteur ne sert que le jumeau de révision autonome ; le jumeau espace enseignant n'est jamais déclaré ici",
     "rattachements": "[{ notion_id (catalogue du moteur), etape: \"entrainement\" }] ; plusieurs notions possibles, source non dupliquée",
     "adaptateur": "null ou JavaScript <= 2000 caractères utilisant MBFExercice.surveiller / MBFExercice.terminer",
     "series": "1 à 12 séries : { id, niveau (bleue|verte|violette|null), titre (facultatif, <= 80), maximum (entier 1-1000), rendu: \"html-integral\", source: { commit, chemin, blob } }"
@@ -27,5 +28,5 @@
     "v7": "action exercise_record ; resource_id EXO:<id>, resource_version v<version>, series_id ; validation serveur contre la publication assemblée (statut publie, version, série, maximum, bornes des points) ; score_verified=false tant que la correction n'est pas recalculée côté serveur",
     "historique": "les versions et les exercices retirés conservent leurs résultats"
   },
-  "espace_enseignant": "Les jumeaux restent ceux du contrat commun (variantes espace_enseignant / moteur_autonome). Une future notation exigera une correction recalculée côté serveur : le score transmis par le cadre n'est jamais considéré comme vérifié."
+  "espace_enseignant": "Règle permanente : deux jumeaux en fichiers distincts (variantes espace_enseignant / moteur_autonome du contrat commun). Le fichier du moteur ne contient ni données de l'espace enseignant, ni bascule vers lui, ni mention des jumeaux ou mention technique ; l'assemblage refuse toute série qui en contient. Les prototypes réunissant les deux supports restent archivés pour la conception et ne sont jamais servis. Une future notation exigera une correction recalculée côté serveur : le score transmis par le cadre n'est jamais considéré comme vérifié."
 }

@@ -1,0 +1,54 @@
+{
+  "schema": "mbf-exercice-interactif-v1",
+  "id": "VERS-02",
+  "version": 1,
+  "titre": "Diérèse et synérèse",
+  "discipline": "francais",
+  "statut": "apercu",
+  "homologation": "non_documentee",
+  "support": "moteur_autonome",
+  "rattachements": [
+    {
+      "notion_id": "la-versification",
+      "etape": "entrainement"
+    }
+  ],
+  "competences": [],
+  "adaptateur": "MBFExercice.surveiller(()=>/(?:Bilan|Total)\\s*:\\s*\\d+\\s*\\/\\s*\\d+/.test(document.body.innerText),()=>({points:+document.body.innerText.match(/(?:Bilan|Total)\\s*:\\s*(\\d+)\\s*\\//)[1]}))",
+  "series": [
+    {
+      "id": "bleue",
+      "niveau": "bleue",
+      "maximum": 4,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-02-bleue.html",
+        "blob": "5011dbda8994f4dc75116630b04aeb67c1b66831"
+      }
+    },
+    {
+      "id": "verte",
+      "niveau": "verte",
+      "maximum": 12,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-02-verte.html",
+        "blob": "a80070b1e821d1783ac459a3c4c86737d78cdb7c"
+      }
+    },
+    {
+      "id": "violette",
+      "niveau": "violette",
+      "maximum": 16,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-02-violette.html",
+        "blob": "55a51179e4d3f5f463a30d2cbc8f0895f9e771f8"
+      }
+    }
+  ],
+  "separation": "Jumeau « moteur de révision » séparé du prototype d’origine par versification/jumeaux/separer-jumeaux.mjs : banque de l’autre support, bascule et mentions techniques retirées ; questions, interactions, aides, corrections et barèmes inchangés."
+}

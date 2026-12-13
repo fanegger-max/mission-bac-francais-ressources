@@ -1,11 +1,12 @@
 {
   "schema": "mbf-exercice-interactif-v1",
   "id": "VERS-07",
-  "version": 1,
+  "version": 2,
   "titre": "Enjambement, rejet et contre-rejet",
   "discipline": "francais",
   "statut": "apercu",
   "homologation": "non_documentee",
+  "support": "moteur_autonome",
   "rattachements": [
     {
       "notion_id": "la-versification",
@@ -13,17 +14,17 @@
     }
   ],
   "competences": [],
-  "adaptateur": "MBFExercice.surveiller(()=>mode===0&&locked&&q===data[mode].length-1,()=>({points:score}))",
+  "adaptateur": "MBFExercice.surveiller(()=>/(?:Bilan|Total)\\s*:\\s*\\d+\\s*\\/\\s*\\d+/.test(document.body.innerText),()=>({points:+document.body.innerText.match(/(?:Bilan|Total)\\s*:\\s*(\\d+)\\s*\\//)[1]}))",
   "series": [
     {
       "id": "bleue",
       "niveau": "bleue",
-      "maximum": 6,
+      "maximum": 12,
       "rendu": "html-integral",
       "source": {
-        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
-        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-bleue.html",
-        "blob": "367e8bb719755822e9b2ba008a2b2b3c16cd456a"
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-07-bleue.html",
+        "blob": "07f2a257ee0d84dd461d841c02aca2362d3718b4"
       }
     },
     {
@@ -32,9 +33,9 @@
       "maximum": 12,
       "rendu": "html-integral",
       "source": {
-        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
-        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-verte.html",
-        "blob": "fb8c637021b8844d9662e896850a7ef7d63e800a"
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-07-verte.html",
+        "blob": "7ff375f0e374d02d43cd125f043cdf56f5343a04"
       }
     },
     {
@@ -43,10 +44,43 @@
       "maximum": 12,
       "rendu": "html-integral",
       "source": {
-        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
-        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-violette-v5.html",
-        "blob": "53d87f335c353e7905ba6686a96a2915115fdc39"
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-07-violette.html",
+        "blob": "88b4f969aaa421c40d55d4e9902c2decfd9676ae"
       }
     }
-  ]
+  ],
+  "historique": [
+    {
+      "version": 1,
+      "motif": "Prototype archivé VERS-INT.01 réunissant les deux supports (moteur et espace enseignant) ; maximum de la série bleue déclaré 6 par erreur : la série compte 6 questions (3 + 3 ajoutées par une seconde banque), bilan sur 12. Aperçu uniquement, aucun résultat enregistré.",
+      "series": [
+        {
+          "id": "bleue",
+          "source": {
+            "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+            "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-bleue.html",
+            "blob": "367e8bb719755822e9b2ba008a2b2b3c16cd456a"
+          }
+        },
+        {
+          "id": "verte",
+          "source": {
+            "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+            "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-verte.html",
+            "blob": "fb8c637021b8844d9662e896850a7ef7d63e800a"
+          }
+        },
+        {
+          "id": "violette",
+          "source": {
+            "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+            "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-violette-v5.html",
+            "blob": "53d87f335c353e7905ba6686a96a2915115fdc39"
+          }
+        }
+      ]
+    }
+  ],
+  "separation": "Jumeau « moteur de révision » séparé du prototype d’origine par versification/jumeaux/separer-jumeaux.mjs : banque de l’autre support, bascule et mentions techniques retirées ; questions, interactions, aides, corrections et barèmes inchangés."
 }

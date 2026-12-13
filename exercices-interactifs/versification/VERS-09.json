@@ -1,0 +1,54 @@
+{
+  "schema": "mbf-exercice-interactif-v1",
+  "id": "VERS-09",
+  "version": 1,
+  "titre": "Bilan de versification",
+  "discipline": "francais",
+  "statut": "apercu",
+  "homologation": "non_documentee",
+  "support": "moteur_autonome",
+  "rattachements": [
+    {
+      "notion_id": "la-versification",
+      "etape": "entrainement"
+    }
+  ],
+  "competences": [],
+  "adaptateur": "MBFExercice.surveiller(()=>/(?:Bilan|Total)\\s*:\\s*\\d+\\s*\\/\\s*\\d+/.test(document.body.innerText),()=>({points:+document.body.innerText.match(/(?:Bilan|Total)\\s*:\\s*(\\d+)\\s*\\//)[1]}))",
+  "series": [
+    {
+      "id": "bleue",
+      "niveau": "bleue",
+      "maximum": 12,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-09-bleue.html",
+        "blob": "4fa94973db3f8861ed2c935969d8c52c35fc8a43"
+      }
+    },
+    {
+      "id": "verte",
+      "niveau": "verte",
+      "maximum": 12,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-09-verte.html",
+        "blob": "6488330fe85b38754a3ef579a307fc4ca8db25c1"
+      }
+    },
+    {
+      "id": "violette",
+      "niveau": "violette",
+      "maximum": 12,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-09-violette.html",
+        "blob": "5552f2f0caa201472f01e8dc7b10fb93ff0e5457"
+      }
+    }
+  ],
+  "separation": "Jumeau « moteur de révision » séparé du prototype d’origine par versification/jumeaux/separer-jumeaux.mjs : banque de l’autre support, bascule et mentions techniques retirées ; questions, interactions, aides, corrections et barèmes inchangés."
+}

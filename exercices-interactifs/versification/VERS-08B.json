@@ -1,11 +1,12 @@
 {
   "schema": "mbf-exercice-interactif-v1",
   "id": "VERS-08B",
-  "version": 1,
+  "version": 2,
   "titre": "Formes poétiques",
   "discipline": "francais",
   "statut": "apercu",
   "homologation": "non_documentee",
+  "support": "moteur_autonome",
   "rattachements": [
     {
       "notion_id": "la-versification",
@@ -17,7 +18,7 @@
     }
   ],
   "competences": [],
-  "adaptateur": "MBFExercice.surveiller(()=>mode===0&&n===4,()=>({points:score}))",
+  "adaptateur": "MBFExercice.surveiller(()=>/(?:Bilan|Total)\\s*:\\s*\\d+\\s*\\/\\s*\\d+/.test(document.body.innerText),()=>({points:+document.body.innerText.match(/(?:Bilan|Total)\\s*:\\s*(\\d+)\\s*\\//)[1]}))",
   "series": [
     {
       "id": "bleue",
@@ -25,9 +26,9 @@
       "maximum": 4,
       "rendu": "html-integral",
       "source": {
-        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
-        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-bleue.html",
-        "blob": "68cf0ace513d3103942be4e3db482f81cb53a750"
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-08B-bleue.html",
+        "blob": "5e177bee853877361f8893be6e87f2ff6b62e6a8"
       }
     },
     {
@@ -36,9 +37,9 @@
       "maximum": 8,
       "rendu": "html-integral",
       "source": {
-        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
-        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-verte-corpus-v2.html",
-        "blob": "8246631d47e273a8c2ac1507b86dc30b01dd2086"
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-08B-verte.html",
+        "blob": "543fada4ad89d8be145a7a4416f293fe4a46ff63"
       }
     },
     {
@@ -47,10 +48,43 @@
       "maximum": 8,
       "rendu": "html-integral",
       "source": {
-        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
-        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-violette.html",
-        "blob": "69513e90aa6f34ef9719b31f50436a1c4eb52a12"
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-08B-violette.html",
+        "blob": "8ba1a5ac17e00729db8e2e1f2d965ec9329bceff"
       }
     }
-  ]
+  ],
+  "historique": [
+    {
+      "version": 1,
+      "motif": "Prototype archivé VERS-INT.01 réunissant les deux supports (moteur et espace enseignant).",
+      "series": [
+        {
+          "id": "bleue",
+          "source": {
+            "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+            "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-bleue.html",
+            "blob": "68cf0ace513d3103942be4e3db482f81cb53a750"
+          }
+        },
+        {
+          "id": "verte",
+          "source": {
+            "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+            "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-verte-corpus-v2.html",
+            "blob": "8246631d47e273a8c2ac1507b86dc30b01dd2086"
+          }
+        },
+        {
+          "id": "violette",
+          "source": {
+            "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+            "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-violette.html",
+            "blob": "69513e90aa6f34ef9719b31f50436a1c4eb52a12"
+          }
+        }
+      ]
+    }
+  ],
+  "separation": "Jumeau « moteur de révision » séparé du prototype d’origine par versification/jumeaux/separer-jumeaux.mjs : banque de l’autre support, bascule et mentions techniques retirées ; questions, interactions, aides, corrections et barèmes inchangés."
 }

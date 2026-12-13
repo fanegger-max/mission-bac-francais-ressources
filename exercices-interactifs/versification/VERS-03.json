@@ -1,0 +1,54 @@
+{
+  "schema": "mbf-exercice-interactif-v1",
+  "id": "VERS-03",
+  "version": 1,
+  "titre": "La disposition des rimes",
+  "discipline": "francais",
+  "statut": "apercu",
+  "homologation": "non_documentee",
+  "support": "moteur_autonome",
+  "rattachements": [
+    {
+      "notion_id": "la-versification",
+      "etape": "entrainement"
+    }
+  ],
+  "competences": [],
+  "adaptateur": "MBFExercice.surveiller(()=>/(?:Bilan|Total)\\s*:\\s*\\d+\\s*\\/\\s*\\d+/.test(document.body.innerText),()=>({points:+document.body.innerText.match(/(?:Bilan|Total)\\s*:\\s*(\\d+)\\s*\\//)[1]}))",
+  "series": [
+    {
+      "id": "bleue",
+      "niveau": "bleue",
+      "maximum": 8,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-03-bleue.html",
+        "blob": "e9198e9e4f6e06adb4731d4848d38685bece7c37"
+      }
+    },
+    {
+      "id": "verte",
+      "niveau": "verte",
+      "maximum": 8,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-03-verte.html",
+        "blob": "91ce6f4b76cc030ce38e3c99e9fc522fb2961ffe"
+      }
+    },
+    {
+      "id": "violette",
+      "niveau": "violette",
+      "maximum": 8,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-03-violette.html",
+        "blob": "23f9fca05d3031f6c40eb4e5dbda79ff05f3b6d7"
+      }
+    }
+  ],
+  "separation": "Jumeau « moteur de révision » séparé du prototype d’origine par versification/jumeaux/separer-jumeaux.mjs : banque de l’autre support, bascule et mentions techniques retirées ; questions, interactions, aides, corrections et barèmes inchangés."
+}

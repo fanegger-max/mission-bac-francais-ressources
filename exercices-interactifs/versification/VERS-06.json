@@ -1,0 +1,54 @@
+{
+  "schema": "mbf-exercice-interactif-v1",
+  "id": "VERS-06",
+  "version": 1,
+  "titre": "La césure",
+  "discipline": "francais",
+  "statut": "apercu",
+  "homologation": "non_documentee",
+  "support": "moteur_autonome",
+  "rattachements": [
+    {
+      "notion_id": "la-versification",
+      "etape": "entrainement"
+    }
+  ],
+  "competences": [],
+  "adaptateur": "MBFExercice.surveiller(()=>/(?:Bilan|Total)\\s*:\\s*\\d+\\s*\\/\\s*\\d+/.test(document.body.innerText),()=>({points:+document.body.innerText.match(/(?:Bilan|Total)\\s*:\\s*(\\d+)\\s*\\//)[1]}))",
+  "series": [
+    {
+      "id": "bleue",
+      "niveau": "bleue",
+      "maximum": 8,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-06-bleue.html",
+        "blob": "ab0241b94859d3e5b72492f93dfb50a132039c81"
+      }
+    },
+    {
+      "id": "verte",
+      "niveau": "verte",
+      "maximum": 8,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-06-verte.html",
+        "blob": "504cf072dc4103ccf349ace6bde761a1e8ce0dab"
+      }
+    },
+    {
+      "id": "violette",
+      "niveau": "violette",
+      "maximum": 8,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-06-violette.html",
+        "blob": "f39d732a54136c585e20bffd337dc3666835872e"
+      }
+    }
+  ],
+  "separation": "Jumeau « moteur de révision » séparé du prototype d’origine par versification/jumeaux/separer-jumeaux.mjs : banque de l’autre support, bascule et mentions techniques retirées ; questions, interactions, aides, corrections et barèmes inchangés."
+}

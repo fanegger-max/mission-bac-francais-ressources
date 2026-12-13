@@ -1,0 +1,54 @@
+{
+  "schema": "mbf-exercice-interactif-v1",
+  "id": "VERS-08A",
+  "version": 1,
+  "titre": "Les strophes",
+  "discipline": "francais",
+  "statut": "apercu",
+  "homologation": "non_documentee",
+  "support": "moteur_autonome",
+  "rattachements": [
+    {
+      "notion_id": "la-versification",
+      "etape": "entrainement"
+    }
+  ],
+  "competences": [],
+  "adaptateur": "MBFExercice.surveiller(()=>/(?:Bilan|Total)\\s*:\\s*\\d+\\s*\\/\\s*\\d+/.test(document.body.innerText),()=>({points:+document.body.innerText.match(/(?:Bilan|Total)\\s*:\\s*(\\d+)\\s*\\//)[1]}))",
+  "series": [
+    {
+      "id": "bleue",
+      "niveau": "bleue",
+      "maximum": 4,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-08A-bleue.html",
+        "blob": "9927d9a14a2e62a0c9b657e25b1fbf40727c775c"
+      }
+    },
+    {
+      "id": "verte",
+      "niveau": "verte",
+      "maximum": 4,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-08A-verte.html",
+        "blob": "19617d33260548763549dc4cdd5d2de585b8841a"
+      }
+    },
+    {
+      "id": "violette",
+      "niveau": "violette",
+      "maximum": 4,
+      "rendu": "html-integral",
+      "source": {
+        "commit": "4bf72a988c7737e6cab48dc09d7c34785eb69859",
+        "chemin": "versification/jumeaux/moteur/VERS-08A-violette.html",
+        "blob": "d6fd9a1180674792b041ef7801cd975c39abba24"
+      }
+    }
+  ],
+  "separation": "Jumeau « moteur de révision » séparé du prototype d’origine par versification/jumeaux/separer-jumeaux.mjs : banque de l’autre support, bascule et mentions techniques retirées ; questions, interactions, aides, corrections et barèmes inchangés."
+}
