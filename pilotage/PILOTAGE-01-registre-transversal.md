@@ -185,3 +185,32 @@ Trois tests branchés (actualisation R3, parcours R1, récupération F84). Une g
 **Règle pour tous les chantiers :** tout test navigateur passe par ce module. L'interdiction des tests Edge est levée sous cette condition.
 
 [Commit INFRA 3727008](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/37270080e92361170a1c3f97e54e095d6071cbcd) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/37270080e92361170a1c3f97e54e095d6071cbcd/documentation/INFRA-TEST-NAV-01-resultats.md). Branche `infra/test-nav-01-navigateur-isole`, issue de `c44171f`, non fusionnée. **Chantier proposé ensuite, sur décision :** création et gestion autonome d'un compte élève dans le laboratoire, sans hébergement ni mise en ligne.
+
+## REV-COMPTES.08 — Comptes élèves autonomes, clos avec réserves (13 décembre 2026)
+
+Création et gestion autonomes d'un compte élève fictif dans le laboratoire local, sans hébergement ni mise en ligne. Le travail s'est fait en six lots :
+- inscription libre avec un code d'inscription temporaire, sans rattachement à une classe ni à un enseignant ;
+- changement du mot de passe, avec révocation de toutes les sessions ;
+- suppression immédiate du compte, dans une transaction InnoDB unique (suppression complète ou rien) ;
+- rubrique « Mon compte » ;
+- recette dans le laboratoire ;
+- clôture.
+
+Le stockage V7, les contrats communs et le moteur ne sont pas modifiés.
+
+**Recette dans le laboratoire :**
+- une seule installation de 6 fichiers, après sauvegarde ;
+- vrai MySQL : 31/31 ;
+- navigateur isolé (INFRA-TEST-NAV-01) : 22/22 ;
+- comparaison complète de la base : seuls les compteurs de tentatives prévus diffèrent ;
+- données préexistantes intactes.
+
+**Recette personnelle :** confirmée par l'utilisatrice. Elle a révélé une boucle de rechargement de l'espace élève, héritée de F84, qui provoquait des erreurs 502 dans Local. Elle a été corrigée de façon ciblée (`8b13859`), puis confirmée.
+
+**Réserves :**
+- **prioritaire :** le parcours personnalisé, son avancement et les trophées ne sont pas retrouvés après reconnexion. Un diagnostic de persistance est ouvert ; FICHE-02 est reportée ;
+- Local sous Windows : chaque processus php-cgi s'arrête après 500 requêtes ;
+- outillage de test : R3 n'est automatisable qu'au premier plan, et les anciens tests `run.php` et `static-checks.cjs` restent à corriger ;
+- règles à fixer avant toute ouverture à de vrais élèves.
+
+[Commit INFRA fed741a — clôture](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/fed741a6354fba7083ed2292c8802db263def52c) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/fed741a6354fba7083ed2292c8802db263def52c/documentation/REV-COMPTES-08-resultats.md). Branche `rev-comptes/08-compte-autonome`, issue de `3727008`, non fusionnée. **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
