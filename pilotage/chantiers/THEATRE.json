@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "id": "THEATRE",
+  "date": "2026-12-13",
+  "statut": "inventaire_partiel_conception_proposee",
+  "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
+  "dernier_lot": "TH-00.A — Inventaire documentaire initial et proposition de progression; aucun exercice nouveau.",
+  "prochain_lot": "TH-00.B — compléter inventaire des activités WordPress, branches de développement, banques de textes et composants; soumettre progression à validation. Production après décision PROTO.",
+  "references": [
+    {
+      "path": "pilotage/DEMARRER-ICI.md"
+    },
+    {
+      "path": "modeles-pedagogiques/protocole-production-general.md"
+    },
+    {
+      "path": "validation/protocole-recette-modeles-v1.json"
+    },
+    {
+      "path": "corpus/index.json",
+      "statut": "couverture_partielle"
+    },
+    {
+      "path": "pilotage/PILOTAGE-07-programme-pedagogique.md"
+    },
+    {
+      "repo": "mission-bac-francais-revisions",
+      "path": "data/catalogue.json",
+      "blob": "6d1911354926e70b07f79cdc7b1f7c5671bcc04e"
+    },
+    {
+      "repo": "mission-bac-francais-espace-prof",
+      "path": "data/catalogue.json",
+      "blob": "156037e2335ea193d2135b1d222f5123d06943a8"
+    },
+    {
+      "url": "https://missionbacfrancais.fr/le-vocabulaire-theatral/",
+      "id": 1131
+    }
+  ],
+  "decisions": [
+    "Autorisation utilisatrice : inventaire et conception uniquement pendant attente CL-02; aucune intégration ni architecture modifiée.",
+    "Jumeaux distincts, diversité auteurs/autrices, œuvres, siècles, extraits; contrôler exacts, inclusions et variantes proches avant production et archivage; pas de répétition des corpus entre lots.",
+    "Validation par petits lots, chapeau neutre, texte avant questions, écran partagé si modèle compatible, aides discriminantes, correction contextualisée, réutilisation composants; aucune nouvelle infrastructure.",
+    "Progression proposée, non validée : TH-01 structure; TH-02 formes de parole; TH-03 didascalies; TH-04 double énonciation; TH-05 intrigue; TH-06 rapports de force; TH-07 stratégies de parole; TH-08 comique; TH-09 tragique et dilemme; TH-10 rythme; TH-11 implicite et silences; TH-12 genres et conventions; TH-13 mise en scène; TH-14 interprétation argumentée; TH-15 rédaction. Trois niveaux de difficulté proposés, pas de séries obligatoires.",
+    "Corpus envisagé : Corneille, Racine, Molière, Marivaux, Beaumarchais, Diderot, Olympe de Gouges, Hugo, Musset, George Sand, Labiche, Rostand, Courteline; XXe sous réserve de droits. Aucun extrait sélectionné."
+  ],
+  "blocages": [
+    "PROTO-09 clôture définitive et CL-02 en attente; pas de production nouvelle.",
+    "P0 incomplet : modèles spécialisés théâtre et fiches roman/versification/figures non localisés; branches développement et contenus complets non inspectés.",
+    "Index corpus partiel; aucune garantie d’absence de doublons; raccordement progression non validé."
+  ],
+  "dependances": [
+    "PROTO",
+    "INDEX",
+    "ARCH",
+    "MOTEUR",
+    "ENSEIGNANT",
+    "REV-COMPTES.07"
+  ],
+  "tests": {
+    "TH_00_A": {
+      "inventaire": {
+        "site": {
+          "page_1131_sections": [
+            "Structure",
+            "Formes de parole",
+            "Intrigue",
+            "Représentation",
+            "Particularités",
+            "Tragédie",
+            "Règles classiques",
+            "Évolution"
+          ],
+          "activites": "rubriques de vérification, double énonciation, frise repérées; fonctionnement non testé",
+          "autres_pages": [
+            1142,
+            1168,
+            866,
+            924,
+            740,
+            1166,
+            2528,
+            2531
+          ]
+        },
+        "catalogues": {
+          "moteur_total": 83,
+          "enseignant_total": 52,
+          "modules": [
+            [
+              "la-double-enonciation",
+              10
+            ],
+            [
+              "les-regles-du-theatre-classique",
+              8
+            ],
+            [
+              "on-ne-badine-pas-avec-l-amour",
+              8
+            ],
+            [
+              "pour-un-oui-pour-un-non",
+              8
+            ]
+          ],
+          "questions_identiques": true,
+          "regle": "préserver ancien contenu; nouveaux jumeaux distincts"
+        },
+        "autres_ressources": [
+          "mission-bac-exercices/bilan-musset/index.html",
+          "mission-bac-exercices/automatismes-dissertation-musset.html",
+          "moteur/data/lectures-oeuvres/on-ne-badine-pas-avec-l-amour.json",
+          "moteur/data/lectures-oeuvres/pour-un-oui-pour-un-non.json",
+          "moteur/data/vocabulaire-musset.json"
+        ],
+        "composants_candidats": [
+          "QCM et fiches mémoire des catalogues",
+          "composants/experimental/selection-core.mjs",
+          "composants/experimental/criteria-feedback.mjs",
+          "composants/experimental/exercise-report.mjs",
+          "composants/experimental/glossary-aid.mjs"
+        ],
+        "limite": "Présence des fichiers vérifiée; compatibilité et fonctionnement non testés. Recherche arbres main des quatre dépôts non tronqués et index central: aucune fiche théâtre identifiée."
+      },
+      "portes": {
+        "P0": "bloque pour production",
+        "P1": "non_teste hors consultation index",
+        "P2": "non_teste",
+        "P3a": "bloque",
+        "P4": "non_teste",
+        "P5a": "non_teste pour ressources",
+        "P3b": "non_teste",
+        "P5b": "non_teste"
+      },
+      "validation_pedagogique": "en_attente",
+      "tests_applicatifs": "non exécutés",
+      "index_corpus": "inchangé, aucun nouveau corpus"
+    }
+  },
+  "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
+  "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
+}
