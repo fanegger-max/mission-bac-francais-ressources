@@ -38,3 +38,20 @@ Références obligatoires : [protocole général](../modeles-pedagogiques/protoc
 | PROTO-07 | À faire | Appliquer la grille à un exercice existant, sans recréer ni intégrer; relever preuves et blocages |
 | PROTO-08 | À faire | Tester les contrôles objectifs automatisables hors applications; aucune modification des contrats |
 Les priorités anciennes ci-dessus sont conservées comme historique; pour INFRA et ARCH, suivre le registre transversal actuel et les fiches propriétaires. Prochain lot PROTO-07. Aucun test applicatif exécuté dans PROTO-06.
+
+### PROTO-01.B — Audit ciblé des règles (13 décembre)
+Sources lues : MOD-GRAM-001 à 006 (blobs b3b2338, 7e5f9cf, 65fce5a, 0da7a66, 56081f9, 1d9ee1a), catalogue-visuel-v5 (e9f462c), protocole général a807291, DEMARRER-ICI 03d827d. Historique conversationnel retrouvé partiellement, non exhaustif.
+| Écart / règle à préserver | Portée et traitement PROTO-01.C |
+|---|---|
+| Délimitation exacte avant analyse, crochets conservés, rectification et aide sans révéler les bornes, première validation seule comptée | MOD-GRAM-001 règle du 12 décembre validée sur deux prototypes; ne pas généraliser automatiquement à MOD-GRAM-006 ni modifier barème |
+| Justifications : indice discriminant obligatoire, complément facultatif, exact mais non pertinent distinct d'incorrect | MOD-GRAM-002 à 006 : règles d'ensembles différentes selon modèle; préserver les différences, ne pas uniformiser les barèmes |
+| Formes composées : sélectionner auxiliaire et participe même séparés; marqueurs de liaison composés atomiques | MOD-GRAM-004 et 005 respectivement; conserver tokenisation propre |
+| Nature/fonction non évaluées dans exercice de délimitation seul | MOD-GRAM-006; ne pas ajouter de points pour approfondissement |
+| Statut des modèles | 001 candidat avec règle spécifique validée; 002–006 extraits à valider; ne pas les déclarer tous homologués. Anomalies et limites historiques à confronter aux recettes ultérieures |
+| Figures de style : terme figure de construction, consigne uniforme pour identification, bilans en colonne, accepter une autre figure défendable et expliquer | Remarques utilisatrice retrouvées; portée identification, pas toutes activités; barème des réponses alternatives à confirmer par modèle |
+| Corpus : diversité auteurs, autrices, siècles, genres, romans et littérature d'idées; éviter surreprésentation et sous-extraits répétés; corpus évaluatif inédit | Règle transversale à expliciter, sans quotas arbitraires |
+| Ancienne demande enseignant cumulant questions moteur et autres | Antérieure à règle jumelle générale du 11 décembre; conserver distinction corpus jumeaux, signaler arbitrage si mutualisation demandée |
+| Dissertation seule : méthodologie; dissertation + œuvre : conserver questions sur œuvre | Demande spécifique moteur; ne pas transformer la répartition 3+2 rapportée en règle universelle sans vérifier modèle |
+| Ergonomie | Bilans en colonne pour figures; lisibilité mobile et clavier, focus, étoiles et couleurs selon modèles; ne pas assimiler recette partielle catalogue à homologation |
+Limites : pas d'audit exhaustif des conversations, ni des fiches de littérature/versification/roman ou recettes postérieures; pas de test applicatif. Les nouvelles règles à consolider ne sont pas encore inscrites dans les modèles propriétaires.
+Ordre révisé : PROTO-01.C consolidation et complément ciblé des fiches; PROTO-04.B règles pédagogiques de progression; PROTO-04.C cartographie des activités; PROTO-04.D confrontation au rapport Codex; PROTO-07 expérimentation; PROTO-08 automatisation; PROTO-09 audit final. Ne pas ouvrir de nouveau chantier avant décision de reprise.
