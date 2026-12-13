@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A.8 — V5 appliquée, correction de deux paires et contrôle de corpus partiel, non validé",
-  "prochain_lot": "TH-03.A.9 — compléter vérifications P0/P1/P2 et présenter les deux versions corrigées pour validation explicite, sans intégration technique",
+  "dernier_lot": "TH-03.A.10 — quatre sources recontrôlées et règles de correction enregistrées",
+  "prochain_lot": "TH-03.A.11 — terminer sources restantes et soumettre assemblage corrigé",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -970,6 +970,25 @@
       "archivage": "non_effectue",
       "integration": "non_effectue",
       "prochain": "TH-03.A.9 : revue des sources et variantes puis évaluation pédagogique complète de l'assemblage corrigé"
+    },
+    "TH_03_A_9": {
+      "statut": "controle_partiel",
+      "historique": "Aperçus des corrections E3/E9 et des catégories ambiguës présentés dans conversation; pas de validation explicite."
+    },
+    "TH_03_A_10": {
+      "statut": "controle_partiel_non_valide",
+      "sources_recontrolees": [
+        "M12 Cromwell page 157",
+        "M10 Pelléas et Mélisande page 23",
+        "E11 Rocambole première partie",
+        "E8 Les Petits Oiseaux scène VI"
+      ],
+      "regles": [
+        "Ne pas opposer geste et manipulation d'accessoire",
+        "Ne pas opposer déplacement et entrée/sortie lorsque les deux sont recevables",
+        "Pour didascalies multiples préciser la cible sans attribuer un point de catégorisation redondant"
+      ],
+      "limites": "Quatre sources recontrôlées dans ce lot; pas de recette complète, pas de validation explicite, pas de vérificateur officiel exécuté; P0/P1/P2/P4 non clos."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
