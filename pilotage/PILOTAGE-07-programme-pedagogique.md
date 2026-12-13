@@ -67,3 +67,6 @@ Cartographie fonctionnelle inscrite au protocole général, sources moteur 51796
 
 ### PROTO-04.D — Confrontation INFRA
 Inspection documentaire effectuée, clôture Codex non retrouvée dans fiche consultée; contrat agrégé six champs, détail par compétence et effet réel progression non démontrés. PROTO-04.D partiel, validation finale bloquée par rapport/recette REV-COMPTES.07 et arbitrage pédagogique B. Aucun changement INFRA ni test. Prochain lot PROTO-07 : expérimentation documentaire sur GRAM-04 existant, sans recréation ni intégration. CL-01 audit indépendant confié à Claude par utilisatrice, lecture seule, rapport à recevoir; aucune intervention concurrente autorisée. Intégrer conclusions vérifiées avant PROTO-09.
+
+### PROTO-07 — Expérimentation documentaire GRAM-04
+31 contrôles renseignés dans ARCH.tests.proto_07 : 4 réussis, 12 bloqués, 15 non testés (aucune homologation). Données V4 : 36 IDs/textes distincts, 170 critères, maxima analyse 45/45/80, 21 clauses violettes; 338 entrées comparées, 0 exact, 1 inclusion à arbitrer; 170 critères sans competenceIds explicites. Sources, jumeau et copies finales non vérifiés. Aucun test navigateur ni intégration. Prochain PROTO-08 automatiser contrôles objectifs hors ligne, sans créer de registre concurrent. CL-01 attendu.
