@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "inventaire_partiel_conception_proposee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A.3 — six candidats décor, costume, posture, en attente de validation",
-  "prochain_lot": "TH-03.A.4 — consolidation des jumeaux et régularisation A.2",
+  "dernier_lot": "TH-03.A.4 — six candidats destinataire, entrée, sortie",
+  "prochain_lot": "TH-03.A.5 — consolidation et diversification, régularisation A.2",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -580,6 +580,67 @@
       },
       "interaction": "catégorie puis indice parmi segments; 2 points par situation",
       "limites": "comparaison exacte/inclusion simple; variantes et catalogues non contrôlés, vérificateur officiel non exécuté; extraits tronqués signalés dans aperçu; validation et intégration non réalisées. A.2 non enregistré précédemment, à régulariser."
+    },
+    "TH_03_A_4": {
+      "corpus_candidats": [
+        [
+          "M7",
+          "Corneille, Le Menteur, I, V",
+          "PHILISTE, à Alcippe. Sans raison toutefois votre âme en est saisie :",
+          "à Alcippe",
+          "destinataire",
+          "https://fr.wikisource.org/wiki/Le_Menteur_(Corneille,_Marty-Laveaux,_1862)/Acte_I"
+        ],
+        [
+          "M8",
+          "Labiche, Le roi des Frontins, X",
+          "ARTHUR, entrant par la droite et apercevant Thomas qui tient l’habit. Ah bravo, Frontin !",
+          "entrant par la droite",
+          "entrée",
+          "https://fr.wikisource.org/wiki/Page:Labiche_-_Le_roi_des_Frontins,_1845.djvu/11"
+        ],
+        [
+          "M9",
+          "Labiche, Le Sopha, II, IV",
+          "Madame Dubois. À merveille… Je vous laisse… Vous êtes chez vous !… Elle sort au fond.",
+          "Elle sort au fond",
+          "sortie",
+          "https://fr.wikisource.org/wiki/Le_Sopha_(Labiche)"
+        ],
+        [
+          "E7",
+          "Corneille, Le Menteur, V, VII",
+          "GÉRONTE, à Lucrèce. Un mot de votre bouche achève l’hyménée.",
+          "à Lucrèce",
+          "destinataire",
+          "https://fr.wikisource.org/wiki/Le_Menteur_(Corneille,_Marty-Laveaux,_1862)/Acte_V"
+        ],
+        [
+          "E8",
+          "Labiche, Les Petits Oiseaux, scène VI (acte à préciser)",
+          "LÉONCE, entrant par le fond. Je viens de chez l’agent de change…",
+          "entrant par le fond",
+          "entrée",
+          "https://fr.wikisource.org/wiki/Les_Petits_Oiseaux_(Labiche)"
+        ],
+        [
+          "E9",
+          "Labiche, Les Petits Oiseaux, scène IV (acte à préciser)",
+          "HENRIETTE. Pardon !… un fournisseur qui m’attend ! Elle sort par la droite.",
+          "Elle sort par la droite",
+          "sortie",
+          "https://fr.wikisource.org/wiki/Les_Petits_Oiseaux_(Labiche)"
+        ]
+      ],
+      "index": {
+        "sha": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "entrees": 338,
+        "exclusions": 1,
+        "matches": []
+      },
+      "statut": "propose",
+      "limites": "Sources Wikisource consultées; actes E8/E9 à préciser; diversité auteurs insuffisante (Corneille et Labiche), à rééquilibrer avant validation finale. Comparaison exacte/inclusion simple, hors variantes et catalogues; vérificateur officiel non exécuté. A.2 reste à régulariser.",
+      "bareme": "2 points, sélection puis catégorie"
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
