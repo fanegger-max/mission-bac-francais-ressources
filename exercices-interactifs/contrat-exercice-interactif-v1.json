@@ -1,0 +1,31 @@
+{
+  "schema": "mbf-contrat-exercice-interactif-v1",
+  "objet": "Ajout additif au contrat commun des modèles : rattachement d'une série HTML intégrale à une ou plusieurs notions du moteur, avec un barème propre à chaque série.",
+  "complete": "modeles-pedagogiques/contrat-commun-v1.json",
+  "declaration": {
+    "schema": "mbf-exercice-interactif-v1",
+    "champs_obligatoires": ["schema", "id", "version", "titre", "statut", "rattachements", "series"],
+    "id": "^[A-Z0-9][A-Z0-9-]{1,40}$ ; identique au nom du fichier",
+    "version": "entier >= 1 ; incrémenté à chaque changement de contenu ou de barème",
+    "statut": ["apercu", "publie", "retire"],
+    "homologation": "\"validee\" exigé pour statut publie",
+    "rattachements": "[{ notion_id (catalogue du moteur), etape: \"entrainement\" }] ; plusieurs notions possibles, source non dupliquée",
+    "adaptateur": "null ou JavaScript <= 2000 caractères utilisant MBFExercice.surveiller / MBFExercice.terminer",
+    "series": "1 à 12 séries : { id, niveau (bleue|verte|violette|null), titre (facultatif, <= 80), maximum (entier 1-1000), rendu: \"html-integral\", source: { commit, chemin, blob } }"
+  },
+  "champs_ajoutes_au_contrat_commun": {
+    "mode_affichage": "rendu par série ; seule valeur actuelle : html-integral (HTML validé repris sans modification, cadre isolé)",
+    "bareme_par_serie": "maximum propre à chaque série ; pas de format imposé de mini-test"
+  },
+  "message_resultat": {
+    "protocole": "mbf-exercice/1",
+    "transport": "canal MessageChannel privé ouvert par le moteur ; seul le parent peut l'initialiser",
+    "contenu": { "type": "resultat", "nonce": "jeton de l'ouverture", "exercice": "id", "version": "entier", "serie": "id", "points": "entier 0..maximum", "maximum": "maximum déclaré" }
+  },
+  "enregistrement": {
+    "persist": "domaine exercises, clé mbf-exercice-<id en minuscules>-v<version> ; progression de l'élève (tentatives, dernier, meilleur)",
+    "v7": "action exercise_record ; resource_id EXO:<id>, resource_version v<version>, series_id ; validation serveur contre la publication assemblée (statut publie, version, série, maximum, bornes des points) ; score_verified=false tant que la correction n'est pas recalculée côté serveur",
+    "historique": "les versions et les exercices retirés conservent leurs résultats"
+  },
+  "espace_enseignant": "Les jumeaux restent ceux du contrat commun (variantes espace_enseignant / moteur_autonome). Une future notation exigera une correction recalculée côté serveur : le score transmis par le cadre n'est jamais considéré comme vérifié."
+}

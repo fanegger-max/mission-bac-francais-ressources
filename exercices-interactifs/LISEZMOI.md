@@ -1,0 +1,75 @@
+# Exercices interactifs : procédure d'ajout (ERGO-02B)
+
+Ce dossier rattache des exercices interactifs complets (séries HTML validées) aux notions du moteur de révision, à l'étape **« Je m'entraîne »**. L'ajout d'une ressource ne demande aucun travail d'architecture : on écrit **une déclaration JSON**, sans toucher au HTML de la série ni au code du moteur.
+
+## Principes
+
+- Le HTML validé de chaque série est repris **tel quel**. On le désigne par son commit, son chemin et son empreinte Git (`blob`). L'assemblage vérifie cette empreinte, puis affiche la série dans un cadre isolé (`sandbox="allow-scripts"`).
+- Un exercice peut compter **autant de séries que nécessaire**, de 1 à 12. Les séries `bleue`, `verte` et `violette` reçoivent leur couleur et leurs étoiles. Une série sans `niveau` peut porter un `titre` (« Série unique », « Corpus »…).
+- Un exercice peut être **rattaché à plusieurs notions** sans dupliquer sa source : le fichier HTML n'est stocké qu'une fois.
+- Les exercices existants d'une notion ne sont **jamais remplacés**. Les exercices interactifs s'ajoutent à la suite.
+- Le barème propre à chaque série (`maximum`) est conservé. Le format du mini-test n'est pas imposé.
+
+## Ajouter un exercice
+
+1. Archiver les séries HTML validées dans le dépôt de ressources (comme `versification/archives/…`), puis noter le commit.
+2. Créer `exercices-interactifs/<discipline-ou-domaine>/<ID>.json`. Le nom du fichier doit être l'`id`.
+3. Remplir la déclaration :
+
+```json
+{
+  "schema": "mbf-exercice-interactif-v1",
+  "id": "VERS-08B",
+  "version": 1,
+  "titre": "Formes poétiques",
+  "discipline": "francais",
+  "statut": "apercu",
+  "homologation": "non_documentee",
+  "rattachements": [
+    { "notion_id": "la-versification", "etape": "entrainement" },
+    { "notion_id": "le-sonnet", "etape": "entrainement" }
+  ],
+  "competences": [],
+  "adaptateur": "MBFExercice.surveiller(()=>mode===0&&n===4,()=>({points:score}))",
+  "series": [
+    { "id": "bleue", "niveau": "bleue", "maximum": 4, "rendu": "html-integral",
+      "source": { "commit": "<commit 40 caractères>", "chemin": "<chemin du HTML>", "blob": "<git rev-parse commit:chemin>" } }
+  ]
+}
+```
+
+4. Obtenir l'empreinte d'un fichier avec `git rev-parse <commit>:<chemin>`.
+5. Vérifier que chaque `notion_id` existe dans `data/catalogue.json` du moteur. Pour l'instant, l'étape est toujours `entrainement`.
+
+## Émission du résultat (adaptateur)
+
+Le moteur doit savoir qu'une série est terminée et connaître ses points. Deux possibilités :
+
+- **Sans modifier le HTML** : l'`adaptateur` est une ligne de JavaScript (2 000 caractères au plus) exécutée après le HTML de la série. `MBFExercice.surveiller(condition, résultat)` observe la page après chaque clic ou saisie. La première fois que `condition()` devient vraie, il transmet `résultat()`, c'est-à-dire `{points: …}`. La condition s'appuie sur les variables de la série (écran de bilan, mode « moteur de révision »).
+- **Dans les futures productions** : appeler directement `window.MBFExercice?.terminer({points: score})` à l'affichage du bilan. L'adaptateur devient alors inutile (`null`).
+
+Le moteur n'accepte un résultat que dans les cas suivants :
+- il vient du canal privé ouvert avec la série (un message forgé est ignoré) ;
+- il porte l'identité, la version et la série attendues ;
+- ses points sont un entier compris entre 0 et le `maximum` déclaré.
+
+## Statuts
+
+| statut | où il apparaît | résultats |
+|---|---|---|
+| `apercu` | laboratoire uniquement (hôtes locaux `.local` / `.test` / localhost) | non enregistrés, avec la mention « Aperçu du laboratoire » |
+| `publie` | partout ; exige `"homologation": "validee"` | progression enregistrée dans le compte (PERSIST, domaine `exercises`) et score de série dans V7 (reçu, agrégat par série) |
+| `retire` | nulle part | l'historique déjà enregistré est conservé |
+
+## Mettre à jour ou retirer
+
+- **Correction du contenu ou du barème** : augmenter `version` et pointer les nouvelles sources. Les résultats de l'ancienne version restent dans l'historique de l'élève, et les nouveaux sont comptés à part. Après publication de la nouvelle version, le serveur refuse les résultats de l'ancienne.
+- **Retrait** : passer `statut` à `retire`, sans supprimer le fichier, pour garder la trace et l'historique.
+
+## Mise en service
+
+Le moteur lit les déclarations à un commit épinglé (`documentation/ERGO-02-exercices-source.json` du dépôt INFRA). L'assemblage refuse toute déclaration invalide, ainsi que toute source dont l'empreinte ne correspond pas. Aucune intégration en masse (par exemple les 60 séries de versification) ne se fait avant la recette d'un petit nombre de séries représentatives.
+
+## Point à corriger signalé par ERGO-02B
+
+Les trois séries `versification-04B-*` (VERS-04, « Richesse des rimes ») appellent `clear()` dans un attribut `onclick`. Dans un navigateur, ce nom désigne d'abord `document.clear()`, une fonction qui ne fait rien. Résultat : la série ne dépasse pas la question 1, même ouverte seule hors du moteur. Il suffit de renommer la fonction (par exemple `effacer()`). VERS-07 et VERS-08B ne sont pas concernés.
