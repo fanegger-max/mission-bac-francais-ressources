@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "inventaire_partiel_conception_proposee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-00.C — Proposition de six familles pédagogiques et recette spécialisée; validation en attente.",
-  "prochain_lot": "TH-00.D — Définir plan de production priorisé et critères de difficulté, sans sélectionner ni rédiger de corpus avant décision PROTO.",
+  "dernier_lot": "TH-00.D — Programme de production et niveaux proposés, sans corpus ni exercice.",
+  "prochain_lot": "Attendre décision explicite de reprise après audit CL-02 et clôture PROTO; puis TH-03.A, sous réserve de P0/P1/P3a et validation du modèle pilote.",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -44,7 +44,8 @@
     "Validation par petits lots, chapeau neutre, texte avant questions, écran partagé si modèle compatible, aides discriminantes, correction contextualisée, réutilisation composants; aucune nouvelle infrastructure.",
     "Progression proposée, non validée : TH-01 structure; TH-02 formes de parole; TH-03 didascalies; TH-04 double énonciation; TH-05 intrigue; TH-06 rapports de force; TH-07 stratégies de parole; TH-08 comique; TH-09 tragique et dilemme; TH-10 rythme; TH-11 implicite et silences; TH-12 genres et conventions; TH-13 mise en scène; TH-14 interprétation argumentée; TH-15 rédaction. Trois niveaux de difficulté proposés, pas de séries obligatoires.",
     "Corpus envisagé : Corneille, Racine, Molière, Marivaux, Beaumarchais, Diderot, Olympe de Gouges, Hugo, Musset, George Sand, Labiche, Rostand, Courteline; XXe sous réserve de droits. Aucun extrait sélectionné.",
-    "TH-00.B : proposer de conserver les QCM du site et de privilégier l’analyse sur extraits distincts; priorités à valider."
+    "TH-00.B : proposer de conserver les QCM du site et de privilégier l’analyse sur extraits distincts; priorités à valider.",
+    "TH-00.D : quatre blocs, niveaux bleu/vert/violet et pilote TH-03 proposés; petits lots de trois situations par support à confirmer. Fin de conception initiale; aucune production sans arbitrage PROTO."
   ],
   "blocages": [
     "PROTO-09 clôture définitive et CL-02 en attente; pas de production nouvelle.",
@@ -378,6 +379,82 @@
         "P5b": "non testé"
       },
       "limites": "Aucun modèle spécialisé validé, aucun exercice, aucun test applicatif; CL-02 toujours attendu selon pilotage PROTO-09. Familles A-F labels locaux de conception, pas identifiants techniques."
+    },
+    "TH_00_D": {
+      "etat": "concu_non_valide",
+      "blocs": [
+        {
+          "nom": "Lire le texte théâtral",
+          "ids": [
+            "TH-01",
+            "TH-02",
+            "TH-03",
+            "TH-04"
+          ]
+        },
+        {
+          "nom": "Comprendre l’action dramatique",
+          "ids": [
+            "TH-05",
+            "TH-06",
+            "TH-07",
+            "TH-10",
+            "TH-11"
+          ]
+        },
+        {
+          "nom": "Comprendre les effets théâtraux",
+          "ids": [
+            "TH-08",
+            "TH-09",
+            "TH-12",
+            "TH-13"
+          ]
+        },
+        {
+          "nom": "Préparer les épreuves du bac",
+          "ids": [
+            "TH-14",
+            "TH-15"
+          ]
+        }
+      ],
+      "niveaux": [
+        {
+          "couleur": "bleu",
+          "etoiles": 1,
+          "objectif": "identifier et comprendre, guidage explicite"
+        },
+        {
+          "couleur": "vert",
+          "etoiles": 2,
+          "objectif": "analyser et justifier, indices multiples"
+        },
+        {
+          "couleur": "violet",
+          "etoiles": 3,
+          "objectif": "interpréter et argumenter, complexité du raisonnement"
+        }
+      ],
+      "pilote": {
+        "id": "TH-03",
+        "bleu": "repérer et catégoriser didascalies",
+        "vert": "interpréter jeu et relations",
+        "violet": "contradictions paroles/gestes, silences, sous-texte et effets"
+      },
+      "lots": "Proposition 3 situations par support, 6 distinctes par lot de validation; nombre final par série à arbitrer. Une situation peut comporter plusieurs questions.",
+      "diversite": "Varier siècles, genres, auteurs et autrices, éviter répétitions et inclusions entre lots; vérifier sources et droits avant rédaction; pas de corpus sélectionné.",
+      "portes": {
+        "P0": "partiel",
+        "P1": "non applicable à plan sans corpus",
+        "P2": "non testé",
+        "P3a": "bloqué",
+        "P4": "en attente",
+        "P5a": "fiche documentaire uniquement",
+        "P3b": "non testé",
+        "P5b": "non testé"
+      },
+      "limites": "Aucune validation de modèle, aucun exercice ni test applicatif; index corpus inchangé. PROTO-09 toujours conditionnel dans pilotage consulté."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
