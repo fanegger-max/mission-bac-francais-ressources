@@ -1,0 +1,32 @@
+import {readFileSync} from "node:fs";
+import {inspect} from "./verifier-structure-gram04-v1.mjs";
+import {inspectCorpus} from "./verifier-corpus-v1.mjs";
+import {compareTwins} from "./verifier-jumeaux-gram04-v1.mjs";
+import {inspectCompetences} from "./verifier-competences-gram04-v1.mjs";
+function runTests(inspect,inspectCorpus,compareTwins,inspectCompetences,data,model){
+ const results=[],clone=x=>JSON.parse(JSON.stringify(x)),test=(group,name,fn)=>{try{results.push({group,name,ok:fn()===true})}catch(e){results.push({group,name,ok:false,error:String(e)})}},q=x=>x.series[0].questions[0],r=x=>q(x).analyses[0].rubric[0],mut=(fn,reason)=>{const x=clone(data);fn(x);return inspect(x,model).errors.some(e=>e.reason===reason)};
+ test("B","original valide",()=>inspect(data,model).errors.length===0);
+ for(const [name,fn,reason] of [["série manquante",x=>x.series.pop(),"série absente"],["question manquante",x=>x.series[0].questions.pop(),"structure différente du modèle"],["ID répété",x=>x.series[0].questions[1].id=q(x).id,"identifiant absent ou répété"],["borne invalide",x=>q(x).clauses[0].end=999,"délimitation invalide"],["analyse manquante",x=>q(x).analyses=[],"analyse manquante"],["poids négatif",x=>r(x).weight=-1,"poids invalide"],["maximum modifié",x=>r(x).weight=2,"maximum différent du modèle"],["correction vide",x=>r(x).correction="","correction ou réponses absentes"],["réponses vides",x=>r(x).accepted=[],"correction ou réponses absentes"]])test("B",name,()=>mut(fn,reason));
+ const cmp=(a,b)=>inspectCorpus([{id:"a",texte:a}],{entrees:[{id:"b",texte:b}]}).matches;
+ test("C","exact normalisé",()=>cmp("« ÉTÉ ! »","été")[0]?.type==="exact");
+ test("C","inclusion",()=>cmp("Il voit la mer.","la mer")[0]?.type==="inclusion");
+ test("C","frontière de mot",()=>cmp("merveille","mer").length===0);
+ test("C","accents conservés",()=>cmp("cote","côte").length===0);
+ test("C","interne",()=>inspectCorpus([{id:"a",texte:"Oui."},{id:"b",texte:"oui"}],{entrees:[{id:"c",texte:"Non"}]}).matches.some(m=>m.scope==="interne"));
+ test("C","index vide refusé",()=>{try{inspectCorpus([{id:"a",texte:"oui"}],{entrees:[]});return false}catch{return true}});
+ const left={id:"A",twinId:"B",support:"moteur_autonome",data:clone(data)},right={id:"B",twinId:"A",support:"espace_enseignant",data:clone(data)};
+ // Textes artificiels uniquement pour tester le comparateur, aucune validité linguistique.
+ for(const s of right.data.series)for(const q of s.questions){q.id="test-"+q.id;q.texte="fixture "+q.id}
+ test("D","jumeau absent",()=>compareTwins(left,null,model).status==="bloque");
+ test("D","structure équivalente fictive",()=>compareTwins(left,right,model).status==="a_examiner");
+ test("D","corpus partagé",()=>{const x=clone(right);q(x.data).texte=q(left.data).texte;return compareTwins(left,x,model).status==="echec"});
+ test("D","lien erroné",()=>compareTwins(left,{...right,twinId:"X"},model).status==="echec");
+ test("D","distribution différente",()=>{const x=clone(right);q(x.data).analyses[0].kind="fixture";return compareTwins(left,x,model).summary.some(s=>!s.distributionIdentical)});
+ test("E","170 absences",()=>inspectCompetences(data).issues.length===170);
+ for(const [name,value,type] of [["doublon",["test","test"],"invalide"],["inconnu",["x"],"inconnu"],["type invalide","test","invalide"]])test("E",name,()=>{const x=clone(data);r(x).competenceIds=value;return inspectCompetences(x,["test"]).issues.some(i=>i.type===type)});
+ test("E","association complète fictive",()=>{const x=clone(data);for(const s of x.series)for(const q of s.questions)for(const a of q.analyses)for(const r of a.rubric)r.competenceIds=["test"];return inspectCompetences(x,["test"]).status==="a_examiner"&&inspectCompetences(x).status==="bloque"});
+ return results;
+}
+const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),"utf8"));
+const results=runTests(inspect,inspectCorpus,compareTwins,inspectCompetences,read("../variantes/moteur/gram-04-donnees-communes-v4.json"),read("../modeles-pedagogiques/grammaire/MOD-GRAM-001.json"));
+console.log(JSON.stringify(results,null,2));if(results.some(r=>!r.ok))process.exitCode=1;
