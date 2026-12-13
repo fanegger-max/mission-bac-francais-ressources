@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A.13 — six sources confirmées et corrections de références",
-  "prochain_lot": "TH-03.A.14 — assembler les 24 situations avec corrections, contrôler les sources encore incertaines et soumettre validation",
+  "dernier_lot": "TH-03.B.6 — paire candidate supplication, sources consultées",
+  "prochain_lot": "TH-03.B.7 — résistance à l'autorité, paire candidate",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1095,6 +1095,28 @@
       ],
       "regle": "Sélection de toutes les indications scéniques présentes, puis question sur un segment explicitement désigné; ne pas opposer catégories compatibles.",
       "limites": "Six sources effectivement retrouvées dans résultats web de ce lot. Les attestations historiques ne sont pas une nouvelle vérification indépendante; modèle spécifique non homologué, recette globale et validation non réalisées."
+    },
+    "TH_03_B_6": {
+      "statut": "candidats_non_valides",
+      "corpus_candidats": [
+        [
+          "VM7",
+          "Mariane, aux genoux d’Orgon. Mon père, au nom du ciel, qui connaît ma douleur, Et par tout ce qui peut émouvoir votre cœur, Relâchez-vous un peu des droits de la naissance, Et dispensez mes vœux de cette obéissance."
+        ],
+        [
+          "VE7",
+          "Andromaque, se jetant aux pieds de Pyrrhus. Ah, seigneur ! arrêtez ! Que prétendez-vous faire ? Si vous livrez le fils, livrez-leur donc la mère !"
+        ]
+      ],
+      "sources": [
+        "https://fr.wikisource.org/wiki/Tartuffe_ou_l’Imposteur/Édition_Louandre,_1910/Texte_entier",
+        "https://fr.wikisource.org/wiki/Andromaque_(Racine,_éditions_Didot,_1854)/Acte_III"
+      ],
+      "controle": {
+        "index": 338,
+        "matches": []
+      },
+      "limites": "Contrôle simple inclusion sur texte indexé, pas de vérificateur officiel ni contrôle exhaustif des variantes. Lots A.14 et B.1–B.5 présentés en conversation, non archivés ni validés."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
