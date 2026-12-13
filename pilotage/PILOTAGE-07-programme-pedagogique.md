@@ -58,3 +58,6 @@ Ordre révisé : PROTO-01.C consolidation et complément ciblé des fiches; PROT
 
 ### PROTO-01.C — Consolidation
 Règles accessibles consolidées dans le protocole général. Recherche GitHub versification, figures de style, romanesque sans résultat; historique conversationnel partiel. PROTO-01 : socle consolidé, exhaustivité non démontrée; retrouver fiches spécialisées avant reprise de chaque domaine, appliquer P0 si référence indispensable manque. Aucun test applicatif. Prochain lot PROTO-04.B (règles pédagogiques de progression), sous réserve de cette limite; audit final PROTO-09 devra vérifier les références manquantes.
+
+### PROTO-04.B — Politique de progression
+Proposition documentée dans protocole général : avancement, réussite, maîtrise, mémorisation séparés; seuils existants vérifiés dans moteur blob 5179644; règles nouvelles à valider, aucun calcul changé. Prochain lot PROTO-04.C cartographie des activités réelles, puis D confrontation Codex. Aucun test applicatif.
