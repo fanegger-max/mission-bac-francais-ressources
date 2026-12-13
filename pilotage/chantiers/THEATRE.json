@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.10 — paire candidate Tartuffe IV,7 / Mariage de Figaro V,19, source et doublons contrôlés partiellement",
-  "prochain_lot": "TH-03.B.11 — présenter les deux exercices jumeaux complets, vérifier les réponses et soumettre à validation pédagogique",
+  "dernier_lot": "TH-03.B.11 — textes confrontés; correction des deux interprétations; paire conservée comme candidate à double renversement et réconciliation",
+  "prochain_lot": "TH-03.B.12 — soumettre les exercices jumeaux corrigés pour validation pédagogique explicite, puis seulement poursuivre les rapports de force",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -53,7 +53,12 @@
   "blocages": [
     "P0 incomplet : modèles spécialisés théâtre et fiches roman/versification/figures non localisés; branches développement et contenus complets non inspectés.",
     "Index corpus partiel; aucune garantie d’absence de doublons; raccordement progression non validé.",
-    "TH-03.A.8 : relecture complète des éditions/citations et variantes proches, parité P2, P0-03 (modèle théâtral homologué non localisé) et P4 (validation explicite) encore bloquées."
+    "TH-03.A.8 : relecture complète des éditions/citations et variantes proches, parité P2, P0-03 (modèle théâtral homologué non localisé) et P4 (validation explicite) encore bloquées.",
+    "P0-03 : modèle spécialisé théâtre homologué non localisé; les aperçus ne valent pas modèle homologué.",
+    "P2 : parité complète des exercices jumeaux, barème, aides, leurres et corrections à finaliser avant validation.",
+    "P3 : contrat de progression et composants de destination non vérifiés; aucune intégration autorisée sans preuves.",
+    "P4 : validation pédagogique explicite des deux exercices absente.",
+    "Index corpus partiel et catalogues non entièrement importés : contrôle de doublons non exhaustif."
   ],
   "dependances": [
     "PROTO",
@@ -1189,7 +1194,16 @@
         "P3 : contribution à la progression et contrats de destination non vérifiés.",
         "P4 : validation explicite de l'utilisatrice absente.",
         "P5 : archivage définitif et intégration non réalisés."
-      ]
+      ],
+      "correction_edition": {
+        "tartuffe": "La citation exacte comprend aussi la réponse de Tartuffe : « C’est à vous d’en sortir, vous qui parlez en maître. La maison m’appartient ». Le rapport de force est donc momentanément renversé par Orgon, puis Tartuffe révèle sa maîtrise juridique de la situation.",
+        "figaro": "La Comtesse se jette d’abord à genoux; le Comte veut la relever et demande pardon d’un ton suppliant; elle pardonne puis se relève. L’effet est un jeu collectif de renversement et de réconciliation, non une simple domination stable de la Comtesse.",
+        "references": [
+          "https://fr.wikisource.org/wiki/Tartuffe_ou_l%E2%80%99Imposteur/%C3%89dition_Louandre,_1910/Acte_IV",
+          "https://fsbopera.org/Events/Nozze/La%20Folle%20journe%CC%81e%20ou%20le%20mariage%20de%20Figaro%2C%20par%20M.%20Beaumarchais..pdf#page=145",
+          "https://dme.mozarteum.at/libretti-edition/para.php?end=7040&idwnma=5677&line=6822&p=172&v=28"
+        ]
+      }
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
