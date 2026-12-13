@@ -4,7 +4,7 @@
   "date": "2026-12-13",
   "statut": "sources_conservees_raccordement_bloque_sans_modification_commune",
   "objectif": "Terminer les exercices jumeaux de versification, vérifier le corpus et toutes les interactions, remettre à l'enseignante un aperçu global de toutes les séries avant toute intégration.",
-  "dernier_lot": "VERS-INT.02 — 30 HTML et atelier archivés à l’identique, 60 séries/306 questions inventoriées, six vers réemployés retrouvés ; composants cibles et PERSIST examinés en lecture seule. Aucune intégration d’exécution.",
+  "dernier_lot": "VERS-04 micro-lot — conflit clear/document.clear confirmé sur les trois originaux ; trois copies avec renommage minimal resetRhymeQuestion, six séries complètes (24 questions) et transitions partielles testées dans Edge isolé. Aucune intégration.",
   "prochain_lot": "Coordonner avec Claude un point d’accueil des séries intégrales et un raccordement autorisé aux résultats ; traiter les trois passages réemployés et documenter la validation pédagogique, puis seulement reprendre l’intégration additive et la recette.",
   "references": [
     {
@@ -52,6 +52,27 @@
       "ref": "integration/versification-20261213-preparation",
       "commit": "f88021fad7deeaabc0f14f69360c5e0c0c31dec5",
       "statut": "cadrage_prealable_non_integré"
+    },
+    {
+      "path": "versification/correctifs/VERS-04-clear-20261213/README.md",
+      "statut": "correctif_technique_teste_non_integre",
+      "referencesCorrigees": [
+        {
+          "original": "versification/archives/VERS-INT-01-20261213/prototypes/versification-04B-bleue.html",
+          "corrected": "versification/correctifs/VERS-04-clear-20261213/versification-04B-bleue-clear-corrige.html",
+          "sha256": "031db48784d12dda3e30b5c36511033cb3d85fe6fe77704d480217ea1c1f36c9"
+        },
+        {
+          "original": "versification/archives/VERS-INT-01-20261213/prototypes/versification-04B-verte-audit-v3.html",
+          "corrected": "versification/correctifs/VERS-04-clear-20261213/versification-04B-verte-audit-v3-clear-corrige.html",
+          "sha256": "1ec9572e7feef7449c5c50f3dfe7ecc762512cfb1b50bb3f05922d579100a82b"
+        },
+        {
+          "original": "versification/archives/VERS-INT-01-20261213/prototypes/versification-04B-violette.html",
+          "corrected": "versification/correctifs/VERS-04-clear-20261213/versification-04B-violette-clear-corrige.html",
+          "sha256": "f28cffe5b35c16a125bb16d1b0823fee3eeea4b1f52e9eed59ef4b8e46ba8f51"
+        }
+      ]
     }
   ],
   "decisions": [
@@ -398,6 +419,31 @@
       "comptes_et_progression": "aucun accès aux données ou test",
       "preview_laboratoire": "non installé",
       "modifiedScope": "sources archivées et documentation propriétaire uniquement"
+    },
+    "VERS_04_CLEAR": {
+      "date": "2026-12-13",
+      "diagnosticsConfirmes": 3,
+      "renommage": "clear() → resetRhymeQuestion(), définition et deux appels, uniquement",
+      "preuves": "versification/correctifs/VERS-04-clear-20261213/resultats.json",
+      "seriesCompletes": 6,
+      "questions": 24,
+      "bilans": "6 × 8/8",
+      "transitionsPartielles": 6,
+      "recommencer": 6,
+      "erreursJavaScript": 0,
+      "isolement": {
+        "compte_lie": false,
+        "synchronisation": false,
+        "identifiants_enregistres": 0,
+        "mots_de_passe_actives": false,
+        "connexion_autorisee": false,
+        "isole": true
+      },
+      "profilSupprime": true,
+      "originauxConserves": true,
+      "ancienControleRejoue": false,
+      "integration": "aucune",
+      "reserves": "Réserves VERS-INT.02 inchangées ; aucune homologation pédagogique globale ni persistance vérifiée ; ERGO-02B réservé à Claude"
     }
   },
   "publication": "Aucune fusion, intégration active, migration, ouverture de comptes ou déploiement. Fiche documentaire isolée en branche de travail.",
