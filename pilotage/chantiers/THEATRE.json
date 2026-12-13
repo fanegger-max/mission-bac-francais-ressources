@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.6 — paire candidate supplication, sources consultées",
-  "prochain_lot": "TH-03.B.7 — résistance à l'autorité, paire candidate",
+  "dernier_lot": "TH-03.B.8 — candidat Marivaux sur le jeu d'influence, à compléter",
+  "prochain_lot": "TH-03.B.9 — compléter et évaluer le candidat, puis rechercher un véritable extrait jumeau",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1117,6 +1117,16 @@
         "matches": []
       },
       "limites": "Contrôle simple inclusion sur texte indexé, pas de vérificateur officiel ni contrôle exhaustif des variantes. Lots A.14 et B.1–B.5 présentés en conversation, non archivés ni validés."
+    },
+    "TH_03_B_8": {
+      "statut": "candidat_a_evaluer_non_valide",
+      "axe": "Renversement des rapports de force par la maîtrise de l'information et la stratégie du dialogue",
+      "source": "Marivaux, Les Sincères, scène I, Lisette et Frontin",
+      "url": "https://fr.wikisource.org/wiki/Les_Sinc%C3%A8res",
+      "passage": "Lisette, à part : « Il ne me retient point, c’est bon signe. » puis « (Haut, à Frontin.) »",
+      "interet": "Le passage permet d'étudier le contraste entre aparté et parole adressée, ainsi que l'initiative stratégique de Lisette. Il ne démontre pas à lui seul un renversement de pouvoir social : traiter plutôt comme jeu d'influence interpersonnel.",
+      "controle": "Source consultée via résultat Wikisource; scène I identifiée. Index central non recontrôlé dans ce lot; corpus antérieur à comparer avant validation.",
+      "limites": "Aucune paire jumelle établie; extrait à compléter avec réplique exacte de la parole haute et contexte immédiatement suivant; pas de recette pédagogique ni validation explicite."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
