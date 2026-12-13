@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "inventaire_partiel_conception_proposee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-00.B — Cartographie documentaire des activités du cours, catalogues de branches et banques de textes; validation pédagogique en attente.",
-  "prochain_lot": "TH-00.C — Examiner modèles et ateliers d’analyse littéraire existants, préciser matrice compétences/interactions et règles de recette théâtre; aucune production avant décision PROTO.",
+  "dernier_lot": "TH-00.C — Proposition de six familles pédagogiques et recette spécialisée; validation en attente.",
+  "prochain_lot": "TH-00.D — Définir plan de production priorisé et critères de difficulté, sans sélectionner ni rédiger de corpus avant décision PROTO.",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -251,6 +251,133 @@
         ]
       },
       "limites": "Pas de test navigateur, pas de contrôle exhaustif des extraits ou des branches hors catalogues; modèles littéraires à localiser; index corpus inchangé."
+    },
+    "TH_00_C": {
+      "etat": "concu_non_valide",
+      "references": [
+        "modeles-pedagogiques/protocole-production-general.md",
+        "validation/protocole-recette-modeles-v1.json",
+        "composants/experimental/cartographie-mutualisation-v1.json",
+        "pilotage/PILOTAGE-07-programme-pedagogique.md"
+      ],
+      "familles": [
+        {
+          "id": "A",
+          "nom": "Repérer et identifier",
+          "competences": [
+            "TH-01",
+            "TH-02",
+            "TH-03",
+            "TH-08"
+          ],
+          "candidats": [
+            "selection-core.mjs",
+            "selection-adapter.mjs",
+            "choix unique/multiple"
+          ]
+        },
+        {
+          "id": "B",
+          "nom": "Mettre en relation",
+          "competences": [
+            "TH-04",
+            "TH-06",
+            "TH-07"
+          ],
+          "candidats": [
+            "relation-renderer.mjs",
+            "choix multiple"
+          ],
+          "limite": "schémas syntaxiques non présumés compatibles"
+        },
+        {
+          "id": "C",
+          "nom": "Organiser et classer",
+          "competences": [
+            "TH-05",
+            "TH-10",
+            "TH-12"
+          ],
+          "candidats": [
+            "frise WordPress page 1131"
+          ],
+          "limite": "réutilisation hors site non établie"
+        },
+        {
+          "id": "D",
+          "nom": "Interpréter et justifier",
+          "competences": [
+            "TH-03",
+            "TH-06",
+            "TH-07",
+            "TH-08",
+            "TH-09",
+            "TH-10",
+            "TH-11",
+            "TH-14"
+          ],
+          "candidats": [
+            "justification-core.mjs",
+            "criteria-feedback.mjs",
+            "selection-core.mjs"
+          ]
+        },
+        {
+          "id": "E",
+          "nom": "Du texte à la scène",
+          "competences": [
+            "TH-03",
+            "TH-10",
+            "TH-11",
+            "TH-13"
+          ],
+          "candidats": [
+            "choix multiple",
+            "feedback-core.mjs"
+          ],
+          "limite": "pas de simulation scénique nouvelle"
+        },
+        {
+          "id": "F",
+          "nom": "Construire et rédiger une analyse",
+          "competences": [
+            "TH-14",
+            "TH-15"
+          ],
+          "candidats": [
+            "atelier Hernani à examiner",
+            "correction guidée"
+          ],
+          "limite": "pas de notation automatique de rédaction libre présumée"
+        }
+      ],
+      "ergonomie": "chapeau neutre, noms des locuteurs, didascalies distinctes, texte avant questions, écran partagé si compatible, aides graduées, correction procédé/indice/interprétation/effet",
+      "bareme_propose": {
+        "reperage": 1,
+        "identification": 1,
+        "indices": 2,
+        "interpretation": 2,
+        "total": 6,
+        "statut": "exemple non validé, aucune pondération progression"
+      },
+      "recette_proposee": [
+        "Vérifier édition, acte/scène, locuteurs, didascalies, contexte et droits; exclure doublons et inclusions.",
+        "Distinguer destinataire interne et public, aparté et monologue, tirade et fonction, comique et tragique non exclusifs.",
+        "Accepter interprétations concurrentes justifiées; écarter questions ambiguës; préciser nombre de sélections.",
+        "Distinguer indications du dramaturge et choix possibles du metteur en scène; ne pas imposer un effet unique sans preuve.",
+        "Vérifier équivalence des jumeaux, barème, aides discriminantes, lisibilité, clavier, score nul/partiel/maximal après autorisation."
+      ],
+      "portes": {
+        "P0": "partiel; modèles roman/versification/figures non localisés dans arbre main central",
+        "P1": "non applicable à conception sans corpus",
+        "P2": "non testé",
+        "P3a": "bloqué, compatibilité et mapping non établis",
+        "P4": "en attente; maquette non interactive",
+        "P5a": "fiche documentaire seulement",
+        "P3b": "non testé",
+        "P5b": "non testé"
+      },
+      "limites": "Aucun modèle spécialisé validé, aucun exercice, aucun test applicatif; CL-02 toujours attendu selon pilotage PROTO-09. Familles A-F labels locaux de conception, pas identifiants techniques."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
