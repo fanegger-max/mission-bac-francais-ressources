@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A.11 — quatre sources vérifiées et correction posture",
-  "prochain_lot": "TH-03.A.12 — vérifier les autres sources et assembler la version finale",
+  "dernier_lot": "TH-03.A.12 — six sources vérifiées et corrections éditoriales",
+  "prochain_lot": "TH-03.A.13 — sources restantes et assemblage complet",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1016,6 +1016,48 @@
       ],
       "decision": "Pour une didascalie composée, accepter la totalité pertinente ou isoler explicitement le segment dans un extrait signalé. Ne pas pénaliser une sélection valide.",
       "limites": "Quatre sources effectivement consultées; pas de recette globale ni validation; autres sources non revérifiées dans ce lot."
+    },
+    "TH_03_A_12": {
+      "statut": "controle_partiel",
+      "sources": [
+        {
+          "id": "M4",
+          "url": "https://fr.wikisource.org/wiki/Esther_(Racine),_Didot,_1854",
+          "preuve": "lignes 770–772"
+        },
+        {
+          "id": "E4",
+          "url": "https://fr.wikisource.org/wiki/Le_Père_de_famille/Acte_I",
+          "preuve": "lignes 125–127"
+        },
+        {
+          "id": "M5",
+          "url": "https://fr.wikisource.org/wiki/Gabriel_(Hetzel,_illustré_1854)/Scène_2-3",
+          "preuve": "scène III; suite après chambre à signaler par […]"
+        },
+        {
+          "id": "M7",
+          "url": "https://fr.wikisource.org/wiki/Le_Menteur_(Corneille,_Marty-Laveaux,_1862)/Acte_I",
+          "preuve": "lignes 745–748"
+        },
+        {
+          "id": "E7",
+          "url": "https://fr.wikisource.org/wiki/Le_Menteur_(Corneille,_Marty-Laveaux,_1862)/Acte_V",
+          "preuve": "lignes 964–983"
+        },
+        {
+          "id": "M8",
+          "url": "https://fr.wikisource.org/wiki/Le_Roi_des_Frontins",
+          "preuve": "acte I scène X; co-auteur Auguste Lefranc; compléter réplique ou signaler coupe"
+        }
+      ],
+      "decisions": [
+        "M8 attribution Labiche et Lefranc, I X",
+        "M5 signaler coupe",
+        "M7/E7 conserver vers et didascalies distincts",
+        "M4/E4 sélectionner phrase didascalique entière"
+      ],
+      "limites": "Six extraits vérifiés dans ce lot; pas de recette globale ni validation; autres sources non revérifiées ici."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
