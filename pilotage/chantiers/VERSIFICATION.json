@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "reprise_pedagogique_autorisee_avec_reserves_PROTO",
   "objectif": "Terminer les exercices jumeaux de versification, vérifier le corpus et toutes les interactions, remettre à l'enseignante un aperçu global de toutes les séries avant toute intégration.",
-  "dernier_lot": "FINAL-VERS.18 — localisation du doublon Éviradnus dans bilan vert moteur Q12; atelier V2 et bilan vert V11 présents localement; pilotage actualisé.",
-  "prochain_lot": "Remplacer le doublon avec source vérifiée, contrôler corpus central et effectuer recette navigateur avant validation générale.",
+  "dernier_lot": "VERS-INT.01 — lecture des composants, création de trois branches de préparation isolées, règle additive inscrite dans versification/VERS-INT-01-raccordement-additif.md ; aucune intégration applicative.",
+  "prochain_lot": "Vérifier la recette pédagogique complète, clôturer le corpus puis préparer l'archivage des 30 HTML et le mapping des 60 séries sur les contrats validés après PERSIST-01.P5.",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md",
@@ -46,6 +46,12 @@
     {
       "url": "https://github.com/fanegger-max/mission-bac-francais-ressources/pull/2",
       "statut": "PR brouillon isolée, non fusionnée"
+    },
+    {
+      "path": "versification/VERS-INT-01-raccordement-additif.md",
+      "ref": "integration/versification-20261213-preparation",
+      "commit": "f88021fad7deeaabc0f14f69360c5e0c0c31dec5",
+      "statut": "cadrage_prealable_non_integré"
     }
   ],
   "decisions": [
@@ -54,7 +60,8 @@
     "Ne réutiliser aucun vers dans des exercices de versification différents, même pour des compétences distinctes, ni d'un support à l'autre; contrôler aussi les extraits du site et les variantes proches; si une référence est invérifiable, retirer le candidat.",
     "Préserver les corrections visuelles: syllabes numérotées et espacées, e caduc barré, césure et hémistiches distincts, rimes colorées, alternatives de segmentation recevables, sélections syntaxiquement étendues lorsque justifiées.",
     "Tous les prototypes, y compris ceux validés individuellement, doivent rester accessibles dans une interface unique de recette finale; aucune intégration avant approbation explicite.",
-    "Ne pas modifier les composants INFRA/ARCH réservés; ne pas créer de système de stockage ni de moteur d'exercice concurrent."
+    "Ne pas modifier les composants INFRA/ARCH réservés; ne pas créer de système de stockage ni de moteur d'exercice concurrent.",
+    "Décision explicite de l'enseignante : ajouter les séries bleue, verte et violette COMPLÈTES de chacun des dix modules aux exercices existants, sans en remplacer ni supprimer aucun; ne pas tronquer les séries en mini-tests de cinq questions."
   ],
   "blocages": [
     "Fiche propriétaire introuvable sur main: présente fiche de reprise créée sur branche dédiée et non fusionnée, à relire/faire valider avant adoption comme référence commune.",
@@ -62,7 +69,8 @@
     "Corpus: index central partiel et audit transversal des vers non exhaustif; contrôle du cours/site et des variantes proches restant à faire.",
     "Prototypes des 30 séries jumelles annoncés assemblés; audit littéraire et doublons non clos; recette navigateur non démontrée.",
     "Identification du composant de destination, du mapping compétences et de la politique de progression P3a non démontrée; aucune intégration autorisée.",
-    "P4: validation pédagogique globale attendue; P3b et P5b non exécutés."
+    "P4: validation pédagogique globale attendue; P3b et P5b non exécutés.",
+    "PERSIST-01.P5 en cours chez Claude : exclure les fichiers/contrats de compte et conserver parcours, trophées, mémorisation, scores et historiques existants."
   ],
   "dependances": [
     "PROTO v5; recette commune P0–P5b",
@@ -231,10 +239,10 @@
     "tests_techniques": {
       "javascript_syntaxe": "reussi (node --check sur script extrait du V2, 13 dec 2026)",
       "navigateur": "non execute",
-      "integration": "non executee"
+      "integration": "aucune, préparation documentaire uniquement"
     },
-    "validation_pedagogique": "en_attente_validation_globale",
-    "etat": "atelier_assemble_non_homologue",
+    "validation_pedagogique": "validation_finale_des_60_series_non_documentee",
+    "etat": "raccordement_additif_documenté_non_integré",
     "blocages": [
       "P0 modèle spécialisé",
       "P1 corpus",
