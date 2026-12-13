@@ -643,6 +643,271 @@
       "integration": "aucune",
       "archive_html": "à effectuer",
       "regle": "modeles-pedagogiques/grammaire/MOD-GRAM-001.json"
+    },
+    "proto_07": {
+      "date": "2026-12-13",
+      "scope": "inspection documentaire V4, pas recette navigateur ni homologation",
+      "references": {
+        "modele": "b3b2338",
+        "donnees": "d98daff",
+        "index": "b05d621",
+        "recette": "afd1e2e",
+        "protocole": "2469c27",
+        "arch_avant": "41ca94e"
+      },
+      "controles": [
+        {
+          "id": "P0-01",
+          "statut": "reussi",
+          "methode": "inspection documentaire / comparaison statique",
+          "observe": "Documents communs, ARCH, modèle, données et index lus",
+          "preuve": "Références ci-dessus",
+          "motif": ""
+        },
+        {
+          "id": "P0-02",
+          "statut": "reussi",
+          "methode": "inspection documentaire / comparaison statique",
+          "observe": "C06.2 et règle de rectification retrouvées",
+          "preuve": "Références ci-dessus",
+          "motif": ""
+        },
+        {
+          "id": "P0-03",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Version finale HTML et jumeau enseignant non établis; INFRA réservée",
+          "preuve": "Références ci-dessus",
+          "motif": "Version finale HTML et jumeau enseignant non établis; INFRA réservée"
+        },
+        {
+          "id": "P1-01",
+          "statut": "reussi",
+          "methode": "inspection documentaire / comparaison statique",
+          "observe": "36 textes comparés aux 338 entrées, couverture partielle",
+          "preuve": "Références ci-dessus",
+          "motif": ""
+        },
+        {
+          "id": "P1-02",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "0 exact, 1 inclusion gram-04-violette-03 / corpus-wp-cours-1192-001; variantes proches et arbitrage non faits",
+          "preuve": "Références ci-dessus",
+          "motif": "0 exact, 1 inclusion gram-04-violette-03 / corpus-wp-cours-1192-001; variantes proches et arbitrage non faits"
+        },
+        {
+          "id": "P1-03",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "15 sources déclarées, plusieurs à confirmer, aucune source externe vérifiée ici",
+          "preuve": "Références ci-dessus",
+          "motif": "15 sources déclarées, plusieurs à confirmer, aucune source externe vérifiée ici"
+        },
+        {
+          "id": "P1-04",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Jumeau complet non inspecté",
+          "preuve": "Références ci-dessus",
+          "motif": "Jumeau complet non inspecté"
+        },
+        {
+          "id": "P2-01",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Parité non établie",
+          "preuve": "Références ci-dessus",
+          "motif": "Parité non établie"
+        },
+        {
+          "id": "P2-02",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "36 questions, 170 critères, sommes 45/45/80; barèmes provisoires, vérification pédagogique exhaustive absente",
+          "preuve": "Références ci-dessus",
+          "motif": "36 questions, 170 critères, sommes 45/45/80; barèmes provisoires, vérification pédagogique exhaustive absente"
+        },
+        {
+          "id": "P2-03",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P2-04",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P2-05",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P3a-01",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "170 critères sans competenceIds explicites dans données V4; mapping externe non vérifié",
+          "preuve": "Références ci-dessus",
+          "motif": "170 critères sans competenceIds explicites dans données V4; mapping externe non vérifié"
+        },
+        {
+          "id": "P3a-02",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Maxima analyse vérifiés; destination autorisée et barème final non établis",
+          "preuve": "Références ci-dessus",
+          "motif": "Maxima analyse vérifiés; destination autorisée et barème final non établis"
+        },
+        {
+          "id": "P3a-03",
+          "statut": "reussi",
+          "methode": "inspection documentaire / comparaison statique",
+          "observe": "Blocage progression déclaré PROTO-04.D",
+          "preuve": "Références ci-dessus",
+          "motif": ""
+        },
+        {
+          "id": "P4-01",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Copies finales signalées mais non archivées selon ARCH",
+          "preuve": "Références ci-dessus",
+          "motif": "Copies finales signalées mais non archivées selon ARCH"
+        },
+        {
+          "id": "P4-02",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P4-03",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Validation ciblée rectification seulement; modèle candidat",
+          "preuve": "Références ci-dessus",
+          "motif": "Validation ciblée rectification seulement; modèle candidat"
+        },
+        {
+          "id": "P5a-01",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Archive finale et jumeau incomplets selon ARCH",
+          "preuve": "Références ci-dessus",
+          "motif": "Archive finale et jumeau incomplets selon ARCH"
+        },
+        {
+          "id": "P5a-02",
+          "statut": "bloque",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Fiche actualisée ici, usages V4 non réservés selon données; index inchangé",
+          "preuve": "Références ci-dessus",
+          "motif": "Fiche actualisée ici, usages V4 non réservés selon données; index inchangé"
+        },
+        {
+          "id": "P5a-03",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P3b-01",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P3b-02",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P3b-03",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P3b-04",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P3b-05",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P5b-01",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P5b-02",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P5b-03",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P5b-04",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        },
+        {
+          "id": "P5b-05",
+          "statut": "non_teste",
+          "methode": "inspection des limites; aucune exécution applicative",
+          "observe": "Non exécuté dans PROTO-07; preuves historiques non transférées à une autre version",
+          "preuve": "",
+          "motif": "Recette applicative hors périmètre"
+        }
+      ],
+      "validation_pedagogique": "partielle historique",
+      "etat": "candidat; pas de promotion",
+      "prochain_lot": "PROTO-08 contrôles objectifs hors ligne"
     }
   },
   "guide_final": "ARCH-10 : guide Word et PDF et mémo imprimable",
