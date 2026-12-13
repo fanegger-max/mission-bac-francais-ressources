@@ -23,3 +23,18 @@
 
 ## Priorités de reprise
 Au retour du quota confirmé, C01 INFRA selon PILOTAGE-06, sans installation. En parallèle, travail pédagogique possible après vérification de la fiche concernée. ARCH R.13 reste une mission préparée, non exécutée. Ne pas imposer de cadence ni de quantité de cours sans accord. Les sept lots initiaux de coordination sont documentés ; l'inventaire des fiches reste partiel. Aucun exercice nouveau ni code actif dans ce lot.
+
+## PROTO — Renforcement prioritaire du cycle (13 décembre 2026)
+Décision : terminer la consolidation et l'expérimentation du protocole avant d'ouvrir un nouveau chantier d'exercices. Priorité générale moteur autonome, espace enseignant fonctionnel différé; production jumelle conservée. REV-COMPTES.07 réservé à Codex jusqu'à clôture; aucun changement applicatif ici.
+Références obligatoires : [protocole général](../modeles-pedagogiques/protocole-production-general.md), [recette commune](../validation/protocole-recette-modeles-v1.json), modèles propriétaires et index unique.
+| Lot | État confirmé | Preuve / reste |
+|---|---|---|
+| PROTO-01 | Partiel | Recensement des règles accessibles; historique non exhaustif |
+| PROTO-02 | Documenté | 44f9445 |
+| PROTO-03 | Socle documenté | 940404c; modèles spécialisés à confronter |
+| PROTO-04 | Documenté, raccordement à confirmer | 3c37917; progression serveur et compétences à arbitrer après Codex |
+| PROTO-05 | Grille enregistrée | f808389 et aa65e39; 31 contrôles généraux (3+4+5+3+3+3+5+5), plus contrôles historiques et spécialisés |
+| PROTO-06 | Consolidation documentaire | Présente section et DEMARRER-ICI v4 |
+| PROTO-07 | À faire | Appliquer la grille à un exercice existant, sans recréer ni intégrer; relever preuves et blocages |
+| PROTO-08 | À faire | Tester les contrôles objectifs automatisables hors applications; aucune modification des contrats |
+Les priorités anciennes ci-dessus sont conservées comme historique; pour INFRA et ARCH, suivre le registre transversal actuel et les fiches propriétaires. Prochain lot PROTO-07. Aucun test applicatif exécuté dans PROTO-06.
