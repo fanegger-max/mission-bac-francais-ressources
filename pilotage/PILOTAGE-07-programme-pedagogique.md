@@ -61,3 +61,6 @@ Règles accessibles consolidées dans le protocole général. Recherche GitHub v
 
 ### PROTO-04.B — Politique de progression
 Proposition documentée dans protocole général : avancement, réussite, maîtrise, mémorisation séparés; seuils existants vérifiés dans moteur blob 5179644; règles nouvelles à valider, aucun calcul changé. Prochain lot PROTO-04.C cartographie des activités réelles, puis D confrontation Codex. Aucun test applicatif.
+
+### PROTO-04.C — Cartographie
+Cartographie fonctionnelle inscrite au protocole général, sources moteur 5179644 et composant expérimental 909f4b7. Distinction éligibilité mini-test, entraînement seul, résultats multicritères partiels, mémoire, lexique, œuvres et assignations. Mapping exact par exercice et persistance restent à vérifier; politique B à valider. Aucun test applicatif ni code modifié. Prochain lot PROTO-04.D : vérifier clôture Codex et contrats; si indisponible, consigner blocage sans prétendre clôturer PROTO-04.
