@@ -1,0 +1,328 @@
+{
+  "exitCode": 0,
+  "signal": null,
+  "error": null,
+  "results": [
+    {
+      "id": "S01",
+      "sev": "haute",
+      "kind": "structure",
+      "title": "accepted hors bornes ([999]) accepté",
+      "ok": true,
+      "observed": "1 erreur(s)"
+    },
+    {
+      "id": "S02",
+      "sev": "haute",
+      "kind": "structure",
+      "title": "accepted dégénéré ([[]], [null], [\"\"]) accepté",
+      "ok": true,
+      "observed": "erreurs pour [[]],[null],[\"\"] = 1,1,1"
+    },
+    {
+      "id": "S03",
+      "sev": "haute",
+      "kind": "structure",
+      "title": "tokens sans rapport avec texte accepté",
+      "ok": true,
+      "observed": "1 erreur(s)"
+    },
+    {
+      "id": "S04",
+      "sev": "moyenne",
+      "kind": "structure",
+      "title": "tokens non-chaîne / vides acceptés",
+      "ok": true,
+      "observed": "2 erreur(s)"
+    },
+    {
+      "id": "S05",
+      "sev": "moyenne",
+      "kind": "structure",
+      "title": "délimitations qui se croisent acceptées",
+      "ok": true,
+      "observed": "1 erreur(s)"
+    },
+    {
+      "id": "S06",
+      "sev": "basse",
+      "kind": "structure",
+      "title": "deux délimitations identiques acceptées",
+      "ok": true,
+      "observed": "1 erreur(s)"
+    },
+    {
+      "id": "S07",
+      "sev": "moyenne",
+      "kind": "structure",
+      "title": "faux rejet : poids décimaux de somme exacte (arithmétique flottante)",
+      "ok": true,
+      "observed": "0.1+0.2+2.7=3 → accepté ; 1.1+0.7+1.2=3 → accepté ; 0.3+0.6+2.1=3 → accepté ; 0.7+0.1+2.2=3 → accepté ; 0.2+0.7+2.1=3 → accepté"
+    },
+    {
+      "id": "S08",
+      "sev": "basse",
+      "kind": "structure",
+      "title": "compensation de barème (1,1 → 1.5,0.5) non vue : seul le total est contrôlé",
+      "ok": false,
+      "observed": "0 erreur(s)"
+    },
+    {
+      "id": "S09",
+      "sev": "haute",
+      "kind": "structure",
+      "title": "valeur null dans une liste ⇒ plantage au lieu d'une erreur",
+      "ok": true,
+      "observed": "{\"series[null]\":\"ok\",\"questions[null]\":\"ok\",\"clauses[null]\":\"ok\",\"analyses[null]\":\"ok\",\"rubric[null]\":\"ok\"}"
+    },
+    {
+      "id": "S10",
+      "sev": "moyenne",
+      "kind": "structure",
+      "title": "aides (indices) supprimées : accepté",
+      "ok": false,
+      "observed": "0 erreur(s)"
+    },
+    {
+      "id": "S11",
+      "sev": "moyenne",
+      "kind": "structure",
+      "title": "marker/target hors bornes ([99,100], [-5,3]) acceptés",
+      "ok": true,
+      "observed": "2 erreur(s)"
+    },
+    {
+      "id": "S12",
+      "sev": "basse",
+      "kind": "structure",
+      "title": "identifiant de critère inconnu ('subordonant') accepté",
+      "ok": false,
+      "observed": "0 erreur(s)"
+    },
+    {
+      "id": "S13",
+      "sev": "info",
+      "kind": "structure",
+      "title": "CONTRÔLE : nombre de délimitations (violette) bien détecté (non couvert par les 26 tests)",
+      "ok": true,
+      "observed": "maximum différent du modèle | nombre de délimitations différent"
+    },
+    {
+      "id": "S14",
+      "sev": "info",
+      "kind": "structure",
+      "title": "CONTRÔLE : mode de délimitation modifié bien détecté (non couvert par les 26 tests)",
+      "ok": true,
+      "observed": "structure différente du modèle"
+    },
+    {
+      "id": "S15",
+      "sev": "info",
+      "kind": "structure",
+      "title": "NOTE : une question sans proposition subordonnée est rejetée (peut être voulu)",
+      "ok": true,
+      "observed": "structure question invalide | maximum différent du modèle"
+    },
+    {
+      "id": "C01",
+      "sev": "moyenne",
+      "kind": "corpus",
+      "title": "trait d'union conditionnel (U+00AD) : doublon non détecté",
+      "ok": true,
+      "observed": "1 correspondance(s)"
+    },
+    {
+      "id": "C02",
+      "sev": "moyenne",
+      "kind": "corpus",
+      "title": "espace de largeur nulle (U+200B) : fausse inclusion « mer » dans « mer​veille »",
+      "ok": true,
+      "observed": "aucune"
+    },
+    {
+      "id": "C03",
+      "sev": "basse",
+      "kind": "corpus",
+      "title": "ligature œ/oe : doublon non détecté",
+      "ok": false,
+      "observed": "0 correspondance(s)"
+    },
+    {
+      "id": "C04",
+      "sev": "moyenne",
+      "kind": "corpus",
+      "title": "quasi-doublon (1 mot changé) non détecté",
+      "ok": false,
+      "observed": "0 correspondance(s)"
+    },
+    {
+      "id": "C05",
+      "sev": "haute",
+      "kind": "corpus",
+      "title": "index.exclusions (texte signalé réutilisé) ignoré",
+      "ok": true,
+      "observed": "1 correspondance(s) pour un texte explicitement exclu"
+    },
+    {
+      "id": "C06",
+      "sev": "basse",
+      "kind": "corpus",
+      "title": "homoglyphes (« а » cyrillique) : doublon non détecté",
+      "ok": false,
+      "observed": "0 correspondance(s)"
+    },
+    {
+      "id": "C07",
+      "sev": "basse",
+      "kind": "corpus",
+      "title": "bruit : une entrée très courte (« la ») est « incluse » dans de nombreuses entrées de l'index",
+      "ok": false,
+      "observed": "113 inclusion(s) sur 338 entrées"
+    },
+    {
+      "id": "C08",
+      "sev": "info",
+      "kind": "corpus",
+      "title": "CONTRÔLE : apostrophes droite/courbe, NBSP, casse ⇒ doublon détecté",
+      "ok": true,
+      "observed": "exact"
+    },
+    {
+      "id": "C09",
+      "sev": "info",
+      "kind": "corpus",
+      "title": "CONTRÔLE : normalisation cohérente avec les 338 cle_normalisee de l'index réel",
+      "ok": true,
+      "observed": "0 écart(s)"
+    },
+    {
+      "id": "C10",
+      "sev": "basse",
+      "kind": "corpus",
+      "title": "sens de l'inclusion et taux de recouvrement absents du résultat",
+      "ok": false,
+      "observed": "clés : scope,type,candidate,other,otherUsages,decision"
+    },
+    {
+      "id": "C11",
+      "sev": "info",
+      "kind": "corpus",
+      "title": "PERF : 1000 candidats × 5000 entrées d'index",
+      "ok": true,
+      "observed": "1164 ms"
+    },
+    {
+      "id": "D01",
+      "sev": "haute",
+      "kind": "jumeaux",
+      "title": "texte « ... » (accepté par la structure) ⇒ compareTwins lève une exception",
+      "ok": true,
+      "observed": "status=echec"
+    },
+    {
+      "id": "D02",
+      "sev": "haute",
+      "kind": "jumeaux",
+      "title": "jumeaux aux tokens/clauses/analyses IDENTIQUES (seul texte réécrit) acceptés — c'est la fixture des tests existants",
+      "ok": true,
+      "observed": "status=echec, errors=36, review=absent"
+    },
+    {
+      "id": "D03",
+      "sev": "moyenne",
+      "kind": "jumeaux",
+      "title": "quasi-jumeaux (1 mot changé par phrase, tokens inclus) : aucun signal",
+      "ok": false,
+      "observed": "status=a_examiner, errors=0, review=0"
+    },
+    {
+      "id": "D04",
+      "sev": "moyenne",
+      "kind": "jumeaux",
+      "title": "compétences différentes entre jumeaux non comparées",
+      "ok": true,
+      "observed": "status=a_examiner, errors=0, review=3"
+    },
+    {
+      "id": "D05",
+      "sev": "info",
+      "kind": "jumeaux",
+      "title": "CONTRÔLE : barèmes à distribution différente ⇒ signalés dans review (status reste a_examiner)",
+      "ok": true,
+      "observed": "status=a_examiner, review=[\"bleue: distribution nature/critère/poids/compétences explicites différente\"]"
+    },
+    {
+      "id": "D06",
+      "sev": "info",
+      "kind": "jumeaux",
+      "title": "CONTRÔLE : identifiant de question partagé ⇒ échec (ligne 15, non couvert par les 26 tests)",
+      "ok": true,
+      "observed": "status=echec"
+    },
+    {
+      "id": "D07",
+      "sev": "info",
+      "kind": "jumeaux",
+      "title": "CONTRÔLE : supports inversés ⇒ échec",
+      "ok": true,
+      "observed": "status=echec"
+    },
+    {
+      "id": "D08",
+      "sev": "basse",
+      "kind": "jumeaux",
+      "title": "errors mélange chaînes et objets (consommateur fragile)",
+      "ok": false,
+      "observed": "types : string+object"
+    },
+    {
+      "id": "D09",
+      "sev": "info",
+      "kind": "jumeaux",
+      "title": "CONTRÔLE : inclusion entre jumeaux ⇒ review seulement (status a_examiner)",
+      "ok": true,
+      "observed": "status=a_examiner, review=1"
+    },
+    {
+      "id": "K01",
+      "sev": "moyenne",
+      "kind": "competences",
+      "title": "série vide ⇒ statut a_examiner (succès à vide)",
+      "ok": true,
+      "observed": "status=bloque"
+    },
+    {
+      "id": "K02",
+      "sev": "moyenne",
+      "kind": "competences",
+      "title": "knownIds passé comme chaîne ⇒ ensemble de caractères",
+      "ok": true,
+      "observed": "status=bloque (« t » reconnu comme compétence)"
+    },
+    {
+      "id": "K03",
+      "sev": "haute",
+      "kind": "competences",
+      "title": "analyses/rubric manquants ⇒ plantage TypeError au lieu d'un signalement",
+      "ok": true,
+      "observed": "ok,ok,ok"
+    },
+    {
+      "id": "K04",
+      "sev": "basse",
+      "kind": "competences",
+      "title": "counts[] indexé par r.id : id « constructor » corrompt le compteur",
+      "ok": true,
+      "observed": "typeof counts.constructor = number"
+    },
+    {
+      "id": "K05",
+      "sev": "basse",
+      "kind": "competences",
+      "title": "API incohérente : lève une exception (≠ structure/jumeaux qui retournent des erreurs)",
+      "ok": false,
+      "observed": "exception : Format non pris en charge"
+    }
+  ],
+  "stderr": ""
+}

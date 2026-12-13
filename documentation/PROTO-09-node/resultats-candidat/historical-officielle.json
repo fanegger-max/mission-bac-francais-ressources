@@ -1,0 +1,138 @@
+{
+  "exitCode": 0,
+  "signal": null,
+  "error": null,
+  "results": [
+    {
+      "group": "B",
+      "name": "original valide",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "série manquante",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "question manquante",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "ID répété",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "borne invalide",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "analyse manquante",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "poids négatif",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "maximum modifié",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "correction vide",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "réponses vides",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "exact normalisé",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "inclusion",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "frontière de mot",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "accents conservés",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "interne",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "index vide refusé",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "jumeau absent",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "structure équivalente fictive",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "corpus partagé",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "lien erroné",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "distribution différente",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "170 absences",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "doublon",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "inconnu",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "type invalide",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "association complète fictive",
+      "ok": true
+    }
+  ],
+  "stderr": ""
+}

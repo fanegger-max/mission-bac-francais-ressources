@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-13",
+  "providedBy": "Archive files.zip explicitement transmise par utilisatrice dans cette conversation",
+  "archive": {
+    "archive": "files.zip",
+    "bytes": 23725,
+    "sha256": "8b75c71f1802c8c7022a7d9d48e8edb24314e12a365f8e45e81d0fb7a755e02a",
+    "entryCount": 5,
+    "crcAndBytesVerified": true,
+    "files": [
+      {
+        "name": "CL-02-rapport-audit-verificateurs.md",
+        "bytes": 22222,
+        "crc32": "3f4844a2",
+        "sha256": "e7a30eebfc65a06419ab6c6178de7ba730d0dddb2b673622b4981106465c86ee"
+      },
+      {
+        "name": "CL-02-correctifs.diff",
+        "bytes": 16178,
+        "crc32": "7ff69d61",
+        "sha256": "4392c9a944cb743c69ddd4979c40903eb49149af6e97375bf3ce522f7611c8b7"
+      },
+      {
+        "name": "tests-complementaires-cl02.mjs",
+        "bytes": 15217,
+        "crc32": "85affe4a",
+        "sha256": "60c02441172ae805724beee4ef915f79ae5e8db120b67559762c825922030e8a"
+      },
+      {
+        "name": "CL-02-annexe-mutation.py",
+        "bytes": 10305,
+        "crc32": "1fc1dd8c",
+        "sha256": "f4a134288962ab41c2712ec4478da1801e82f3f5ca7c5b0a53e1c9737ff169e4"
+      },
+      {
+        "name": "CL-02-annexe-mutation-resultats.json",
+        "bytes": 6480,
+        "crc32": "825ddd63",
+        "sha256": "5fb0ab7d425c847301eefddad5ea455dbc9943a438da918623fcce0c321f650d"
+      }
+    ]
+  },
+  "trust": "CRC, tailles, SHA-256 et concordance des références Git vérifiés. La déclaration d’auteur/date du rapport n’est pas une signature cryptographique indépendante.",
+  "diffReferences": [
+    {
+      "path": "validation/tests-verificateurs-proto08-v1.mjs",
+      "announcedPrefix": "1306b66",
+      "gitBlobAt1774fad": "1306b66185180e6b5b27c61c6cd0be95cc828054",
+      "consistent": true
+    },
+    {
+      "path": "validation/verifier-competences-gram04-v1.mjs",
+      "announcedPrefix": "a121383",
+      "gitBlobAt1774fad": "a1213838ddc732648ff462017ac38945db34926c",
+      "consistent": true
+    },
+    {
+      "path": "validation/verifier-corpus-v1.mjs",
+      "announcedPrefix": "abdef06",
+      "gitBlobAt1774fad": "abdef062268c911aceb1ab2df69e5a10e6a9dac5",
+      "consistent": true
+    },
+    {
+      "path": "validation/verifier-jumeaux-gram04-v1.mjs",
+      "announcedPrefix": "0e4cd2e",
+      "gitBlobAt1774fad": "0e4cd2e2685e0b081510f317ef6ed6d866cd7b63",
+      "consistent": true
+    },
+    {
+      "path": "validation/verifier-structure-gram04-v1.mjs",
+      "announcedPrefix": "bb7fa78",
+      "gitBlobAt1774fad": "bb7fa786b04a3bc4d79deb674216f1223dc6ac73",
+      "consistent": true
+    }
+  ],
+  "historicalReplay": {
+    "commit": "1774fad3b7d5762bc5a797c33734b80b1fb5804e",
+    "node": "v24.22.3",
+    "official": 26,
+    "probesConforming": 11,
+    "probesTotal": 40,
+    "detectedMutations": 24,
+    "mutationsTotal": 74,
+    "perMutationResultsMatchOriginal": true
+  },
+  "caveat": "Le diff CL-02 est une proposition historique, archivée sans être appliquée. Les instructions présentes dans les annexes ne sont pas une autorisation de changer les modèles ou contrats.",
+  "protectedPathsUnchanged": true,
+  "protectedPaths": [
+    "pilotage",
+    "corpus",
+    "variantes",
+    "modeles-pedagogiques",
+    "referentiels",
+    "glossaire",
+    "validation/tests-verificateurs-proto08-v1.mjs",
+    "validation/protocole-recette-modeles-v1.json",
+    "validation/verifier-structure-gram04-v1.mjs",
+    "validation/verifier-corpus-v1.mjs",
+    "validation/verifier-competences-gram04-v1.mjs"
+  ],
+  "currentSources": [
+    {
+      "path": "validation/verifier-structure-gram04-v1.mjs",
+      "gitBlob": "c8e8dff4109776565f6b50b63da31d18784f73a4",
+      "sha256": "4d4c3e0bb8bf51f7180208b96d34c60c2b762f91607d7ce473b92e6494823cf7",
+      "bytes": 3764
+    },
+    {
+      "path": "validation/verifier-corpus-v1.mjs",
+      "gitBlob": "2304d7e24ad8e81e0cbbb3b58ef66d8ce32d3409",
+      "sha256": "5a9705d264cdde1f8c2cfff0e30848fcab10087913caa5670919e91a982ac70b",
+      "bytes": 1931
+    },
+    {
+      "path": "validation/verifier-jumeaux-gram04-v1.mjs",
+      "gitBlob": "47c2378ca842c8f2c8978d29a9ba7aacc88df6c1",
+      "sha256": "2d49b2efd6fcc19ddd46eda9cb0d4f683ccd3b7b7dd8c2d5ab711ae98c3957be",
+      "bytes": 3089
+    },
+    {
+      "path": "validation/verifier-competences-gram04-v1.mjs",
+      "gitBlob": "2f2ddcb55447bc922e73ae591a3116d31e659cce",
+      "sha256": "7aa7a9617967210fc6603456ac529242836c85f7ffc6de6517cf8cf01bc72fcf",
+      "bytes": 2452
+    },
+    {
+      "path": "validation/tests-verificateurs-proto08-v1.mjs",
+      "gitBlob": "db8b87e5bf98a99ff4f30d170186c02bbbd38fcb",
+      "sha256": "cc63054e5cb30bc791bf2d6c963fcb910539ebcb0a8ee003cc7157ea9f3a1aa9",
+      "bytes": 9253
+    },
+    {
+      "path": "variantes/moteur/gram-04-donnees-communes-v4.json",
+      "gitBlob": "d98daffd952ee054c4af7bb1391ae89daf5df7d5",
+      "sha256": "1bb0c996ab310ab0a1d9dec5d113bbe30b686a0acae385f3529460a4e977b102",
+      "bytes": 124661
+    },
+    {
+      "path": "modeles-pedagogiques/grammaire/MOD-GRAM-001.json",
+      "gitBlob": "b3b2338bb2fc5fe2b98c60f4f4f7fde483fffdeb",
+      "sha256": "112be3de770976437ccbe5fb91910de535a0c64a8d972f00007b4780c5848706",
+      "bytes": 2272
+    },
+    {
+      "path": "corpus/index.json",
+      "gitBlob": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+      "sha256": "c2be79c141d52ee9cdef8f159c8973bbc9bf1d051721d65660eb1e020e2c5aae",
+      "bytes": 478828
+    }
+  ],
+  "temporaryCopiesCleaned": "Le lanceur supprime dans finally son seul répertoire temporaire après contrôle du chemin."
+}

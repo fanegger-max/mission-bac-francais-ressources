@@ -1,0 +1,113 @@
+diff --git a/validation/tests-verificateurs-proto08-v1.mjs b/validation/tests-verificateurs-proto08-v1.mjs
+index 1306b66..3b46673 100644
+--- a/validation/tests-verificateurs-proto08-v1.mjs
++++ b/validation/tests-verificateurs-proto08-v1.mjs
+@@ -16,10 +16,10 @@ function runTests(inspect,inspectCorpus,compareTwins,inspectCompetences,data,mod
+  test("C","index vide refusé",()=>{try{inspectCorpus([{id:"a",texte:"oui"}],{entrees:[]});return false}catch{return true}});
+  const left={id:"A",twinId:"B",support:"moteur_autonome",data:clone(data)},right={id:"B",twinId:"A",support:"espace_enseignant",data:clone(data)};
+  // Textes artificiels uniquement pour tester le comparateur, aucune validité linguistique.
+- for(const s of right.data.series)for(const q of s.questions){q.id="test-"+q.id;q.texte="fixture "+q.id}
++ for(const s of right.data.series)for(const q of s.questions){q.id="test-"+q.id;q.tokens=q.tokens.map((t,i)=>"fixture"+i+q.id.replace(/\W/g,""));q.texte=q.tokens.join(" ")}
+  test("D","jumeau absent",()=>compareTwins(left,null,model).status==="bloque");
+  test("D","structure équivalente fictive",()=>compareTwins(left,right,model).status==="a_examiner");
+- test("D","corpus partagé",()=>{const x=clone(right);q(x.data).texte=q(left.data).texte;return compareTwins(left,x,model).status==="echec"});
++ test("D","corpus partagé",()=>{const x=clone(right);q(x.data).texte=q(left.data).texte;q(x.data).tokens=[...q(left.data).tokens];return compareTwins(left,x,model).status==="echec"});
+  test("D","lien erroné",()=>compareTwins(left,{...right,twinId:"X"},model).status==="echec");
+  test("D","distribution différente",()=>{const x=clone(right);q(x.data).analyses[0].kind="fixture";return compareTwins(left,x,model).summary.some(s=>!s.distributionIdentical)});
+  test("E","170 absences",()=>inspectCompetences(data).issues.length===170);
+diff --git a/validation/verifier-competences-gram04-v1.mjs b/validation/verifier-competences-gram04-v1.mjs
+index a121383..3497736 100644
+--- a/validation/verifier-competences-gram04-v1.mjs
++++ b/validation/verifier-competences-gram04-v1.mjs
+@@ -1,7 +1,18 @@
+ // PROTO-08.E : audit statique des associations explicites, sans création d'identifiants.
+ export function inspectCompetences(data,knownIds=null){
+  if(data?.modele_id!=="phrase-complexe-04"||data.version!==4||!Array.isArray(data.series))throw Error("Format non pris en charge");
+- const known=knownIds===null?null:new Set(knownIds),issues=[],counts={},series=[];
+- for(const s of data.series){let total=0,mapped=0;for(const q of s.questions)for(const a of q.analyses)for(const r of a.rubric){total++;counts[r.id]=(counts[r.id]||0)+1;const ids=r.competenceIds,where=[s.id,q.id,a.clauseId,r.id];if(ids===undefined||Array.isArray(ids)&&!ids.length){issues.push({where,type:"absent"});continue}if(!Array.isArray(ids)||ids.some(x=>typeof x!=="string"||!x.trim())||new Set(ids).size!==ids.length){issues.push({where,type:"invalide"});continue}mapped++;if(known)for(const id of ids)if(!known.has(id))issues.push({where,type:"inconnu",id});}series.push({id:s.id,total,mapped});}
+- return {status:issues.length?"bloque":known?"a_examiner":"bloque",registryChecked:known!==null,series,counts,issues,limits:["Association externe non inspectée","Pertinence pédagogique non vérifiée","Délimitation autonome hors rubric analyse"]};
++ if(knownIds!==null&&!Array.isArray(knownIds)&&!(knownIds instanceof Set))throw Error("knownIds doit être un tableau ou un Set");
++ const known=knownIds===null?null:new Set(knownIds),issues=[],counts=Object.create(null),series=[];
++ if(!data.series.length)issues.push({where:[],type:"vide"});
++ for(const s of data.series){let total=0,mapped=0;
++  if(!Array.isArray(s?.questions)){issues.push({where:[s?.id],type:"structure"});continue}
++  for(const q of s.questions){if(!Array.isArray(q?.analyses)){issues.push({where:[s.id,q?.id],type:"structure"});continue}
++   for(const a of q.analyses){if(!Array.isArray(a?.rubric)){issues.push({where:[s.id,q.id,a?.clauseId],type:"structure"});continue}
++    for(const r of a.rubric){total++;counts[r?.id]=(counts[r?.id]||0)+1;const ids=r?.competenceIds,where=[s.id,q.id,a.clauseId,r?.id];
++     if(ids===undefined||Array.isArray(ids)&&!ids.length){issues.push({where,type:"absent"});continue}
++     if(!Array.isArray(ids)||ids.some(x=>typeof x!=="string"||!x.trim())||new Set(ids).size!==ids.length){issues.push({where,type:"invalide"});continue}
++     mapped++;if(known)for(const id of ids)if(!known.has(id))issues.push({where,type:"inconnu",id});}}}
++  if(!total)issues.push({where:[s.id],type:"vide"});
++  series.push({id:s.id,total,mapped});}
++ return {status:issues.length||!known?"bloque":"a_examiner",registryChecked:known!==null,series,counts,issues,limits:["Association externe non inspectée","Pertinence pédagogique non vérifiée","Délimitation autonome hors rubric analyse"]};
+ }
+diff --git a/validation/verifier-corpus-v1.mjs b/validation/verifier-corpus-v1.mjs
+index abdef06..0c7585e 100644
+--- a/validation/verifier-corpus-v1.mjs
++++ b/validation/verifier-corpus-v1.mjs
+@@ -1,9 +1,10 @@
+ // PROTO-08.C — comparaison statique en lecture seule. Aucun arbitrage automatique.
+ export function inspectCorpus(candidates,index){
+- const normalize=s=>s.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
+- const prepare=(rows,label)=>{if(!Array.isArray(rows)||!rows.length)throw Error(label+": liste vide ou absente");const ids=new Set();return rows.map(r=>{if(typeof r?.id!=="string"||!r.id.trim()||ids.has(r.id)||typeof r.texte!=="string"||!normalize(r.texte))throw Error(label+": entrée invalide ou identifiant répété");ids.add(r.id);return {...r,key:normalize(r.texte)}})};
+- const a=prepare(candidates,"candidats"),b=prepare(index?.entrees,"index"),matches=[];
+- const compare=(x,y,scope)=>{const exact=x.key===y.key;const inclusion=!exact&&((" "+x.key+" ").includes(" "+y.key+" ")||(" "+y.key+" ").includes(" "+x.key+" "));if(exact||inclusion)matches.push({scope,type:exact?"exact":"inclusion",candidate:x.id,other:y.id,otherUsages:y.usages??null,decision:"a_examiner"})};
+- for(let j=0;j<a.length;j++){for(let k=j+1;k<a.length;k++)compare(a[j],a[k],"interne");for(const y of b)compare(a[j],y,"index")}
+- return {candidates:a.length,index:b.length,coverage:index.couverture??null,comparisons:a.length*b.length+a.length*(a.length-1)/2,matches};
++ const normalize=s=>s.normalize("NFKC").replace(/\p{Cf}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
++ const prepare=(rows,label)=>{if(!Array.isArray(rows)||!rows.length)throw Error(label+": liste vide ou absente");const ids=new Set();return rows.map(r=>{if(typeof r?.id!=="string"||!r.id.trim()||ids.has(r.id)||typeof r.texte!=="string"||!normalize(r.texte))throw Error(label+": entrée invalide ou identifiant répété");ids.add(r.id);const key=normalize(r.texte);return {...r,key,w:new Set(key.split(" "))}})};
++ const a=prepare(candidates,"candidats"),b=prepare(index?.entrees,"index"),matches=[],ex=(Array.isArray(index?.exclusions)?index.exclusions:[]).filter(e=>typeof e?.texte==="string"&&normalize(e.texte)).map((e,i)=>{const key=normalize(e.texte);return {id:"exclusion-"+i,key,w:new Set(key.split(" ")),usages:e.motif??null}});
++ const jac=(x,y)=>{const A=x.w,B=y.w;if(A.size<6||B.size<6||Math.min(A.size,B.size)/Math.max(A.size,B.size)<0.75)return 0;let i=0;for(const w of A)if(B.has(w))i++;return i/(A.size+B.size-i)};
++ const compare=(x,y,scope)=>{const exact=x.key===y.key;const inclusion=!exact&&((" "+x.key+" ").includes(" "+y.key+" ")||(" "+y.key+" ").includes(" "+x.key+" "));const near=!exact&&!inclusion&&jac(x,y)>=0.75;if(exact||inclusion||near)matches.push({scope,type:exact?"exact":inclusion?"inclusion":"proche",candidate:x.id,other:y.id,otherUsages:y.usages??null,decision:"a_examiner"})};
++ for(let j=0;j<a.length;j++){for(let k=j+1;k<a.length;k++)compare(a[j],a[k],"interne");for(const y of b)compare(a[j],y,"index");for(const y of ex)compare(a[j],y,"exclusion")}
++ return {candidates:a.length,index:b.length,coverage:index.couverture??null,comparisons:a.length*(b.length+ex.length)+a.length*(a.length-1)/2,matches};
+ }
+diff --git a/validation/verifier-jumeaux-gram04-v1.mjs b/validation/verifier-jumeaux-gram04-v1.mjs
+index 0e4cd2e..8e88875 100644
+--- a/validation/verifier-jumeaux-gram04-v1.mjs
++++ b/validation/verifier-jumeaux-gram04-v1.mjs
+@@ -6,11 +6,11 @@ function inspectTwins(left,right,model,inspect,inspectCorpus){
+  const errors=[],review=[],summary=[];
+  if(left.support!=="moteur_autonome"||right.support!=="espace_enseignant"||!left.id||!right.id||left.id===right.id||left.twinId!==right.id||right.twinId!==left.id)errors.push("Identités, supports ou liens de jumelage invalides");
+  const a=inspect(left.data,model),b=inspect(right.data,model);
+- if(a.errors.length||b.errors.length)return {status:"echec",errors:[...errors,...a.errors,...b.errors]};
+- const profile=s=>{const counts={};for(const q of s.questions)for(const a of q.analyses)for(const r of a.rubric){const k=JSON.stringify([a.kind,r.id,r.weight]);counts[k]=(counts[k]||0)+1}return Object.entries(counts).sort(([a],[b])=>a.localeCompare(b))};
+- for(const s of left.data.series){const t=right.data.series.find(x=>x.id===s.id);const equal=JSON.stringify(profile(s))===JSON.stringify(profile(t));if(!equal)review.push(s.id+": distribution nature/critère/poids différente");summary.push({series:s.id,distributionIdentical:equal})}
++ if(a.errors.length||b.errors.length)return {status:"echec",errors:[...errors,...a.errors,...b.errors],review,summary,manual:[]};
++ const profile=s=>{const counts={};for(const q of s.questions)for(const a of q.analyses)for(const r of a.rubric){const k=JSON.stringify([a.kind,r.id,r.weight,[...(r.competenceIds||[])].sort()]);counts[k]=(counts[k]||0)+1}return Object.entries(counts).sort(([a],[b])=>a.localeCompare(b))};
++ for(const s of left.data.series){const t=right.data.series.find(x=>x.id===s.id);const equal=JSON.stringify(profile(s))===JSON.stringify(profile(t));if(!equal)review.push(s.id+": distribution nature/critère/poids/compétences différente");summary.push({series:s.id,distributionIdentical:equal})}
+  const rows=x=>x.data.series.flatMap(s=>s.questions).map(q=>({...q,id:x.support+":"+q.id}));
+- const corpus=inspectCorpus(rows(left),{entrees:rows(right)});
++ let corpus;try{corpus=inspectCorpus(rows(left),{entrees:rows(right)})}catch(e){return {status:"echec",errors:[...errors,"Corpus non comparable : "+e.message],review,summary,manual:[]}}
+  for(const m of corpus.matches){if(m.type==="exact")errors.push(m);else review.push(m)}
+  const rightIds=new Set(right.data.series.flatMap(s=>s.questions.map(q=>q.id)));for(const q of left.data.series.flatMap(s=>s.questions))if(rightIds.has(q.id))errors.push("Identifiant de question partagé : "+q.id);
+  return {status:errors.length?"echec":"a_examiner",errors,review,summary,manual:["difficulté et complexité syntaxique","consignes, interactions, ergonomie et progression","aides, leurres, schémas et corrections","authenticité et diversité des sources","mapping réel des compétences"]};
+diff --git a/validation/verifier-structure-gram04-v1.mjs b/validation/verifier-structure-gram04-v1.mjs
+index bb7fa78..db757de 100644
+--- a/validation/verifier-structure-gram04-v1.mjs
++++ b/validation/verifier-structure-gram04-v1.mjs
+@@ -1,16 +1,19 @@
+ // PROTO-08.B : contrôle statique, lecture seule. Adaptateur limité au format GRAM-04 V4 / MOD-GRAM-001.
+ export function inspect(data,model){
+- const errors=[],series=[],ids=new Set(),bad=(where,reason)=>errors.push({where,reason}),arr=Array.isArray,nonempty=x=>typeof x==="string"&&x.trim().length>0;
++ const errors=[],series=[],ids=new Set(),bad=(where,reason)=>errors.push({where,reason}),arr=Array.isArray,obj=x=>x!==null&&typeof x==="object"&&!arr(x),nonempty=x=>typeof x==="string"&&x.trim().length>0,flat=x=>x.normalize("NFKC").replace(/\s+/g,"").replace(/[’‘`]/g,"'"),isIdx=(i,n)=>Number.isInteger(i)&&i>=0&&i<n,isSpan=(v,n)=>arr(v)&&v.length===2&&Number.isInteger(v[0])&&Number.isInteger(v[1])&&v[0]>=0&&v[0]<v[1]&&v[1]<=n;
+  if(model?.id!=="MOD-GRAM-001"||data?.modele_id!=="phrase-complexe-04"||data?.version!==4||!arr(model.series)||!arr(data.series))return {errors:[{where:"input",reason:"format non pris en charge"}],series};
+  const seen=new Set();
+- for(const s of data.series){const e=model.series.find(x=>x.id===s.id);if(!e||seen.has(s.id)){bad(s.id,"série inconnue ou répétée");continue}seen.add(s.id);
++ for(const s of data.series){if(!obj(s)){bad("série","série invalide");continue}const e=model.series.find(x=>x.id===s.id);if(!e||seen.has(s.id)){bad(s.id,"série inconnue ou répétée");continue}seen.add(s.id);
+  if(!arr(s.questions)){bad(s.id,"questions absentes");continue}
+  if(s.questions.length!==e.questions||s.delimitation!==e.delimitation)bad(s.id,"structure différente du modèle");
+  let points=0,criteria=0,clauses=0;
+- for(const q of s.questions){const w=q.id;if(!nonempty(w)||ids.has(w))bad(w,"identifiant absent ou répété");ids.add(w);
++ for(const q of s.questions){if(!obj(q)){bad(s.id,"structure question invalide");continue}const w=q.id;if(!nonempty(w)||ids.has(w))bad(w,"identifiant absent ou répété");ids.add(w);
+  if(!nonempty(q.texte)||!arr(q.tokens)||!q.tokens.length||!arr(q.clauses)||!q.clauses.length||!arr(q.analyses)){bad(w,"structure question invalide");continue}
+- const cs=new Set(),as=new Set();for(const c of q.clauses){clauses++;if(!nonempty(c.id)||cs.has(c.id)||!Number.isInteger(c.start)||!Number.isInteger(c.end)||c.start<0||c.end<=c.start||c.end>q.tokens.length)bad(w,"délimitation invalide");cs.add(c.id)}
+- for(const a of q.analyses){if(!cs.has(a.clauseId)||as.has(a.clauseId))bad(w,"analyse sans clause unique");as.add(a.clauseId);if(!arr(a.rubric)||!a.rubric.length){bad(w,"barème absent");continue}const rs=new Set();for(const r of a.rubric){criteria++;if(!nonempty(r.id)||rs.has(r.id))bad(w,"critère absent ou répété");rs.add(r.id);if(!Number.isFinite(r.weight)||r.weight<=0)bad(w,"poids invalide");else points+=r.weight;if(!nonempty(r.correction)||!arr(r.accepted)||!r.accepted.length)bad(w,"correction ou réponses absentes")}}
++ if(q.tokens.some(t=>!nonempty(t))){bad(w,"tokens invalides");continue}
++ if(flat(q.tokens.join(""))!==flat(q.texte))bad(w,"tokens différents du texte");
++ const cs=new Set(),as=new Set();for(const c of q.clauses){clauses++;if(!obj(c)){bad(w,"délimitation invalide");continue}if(!nonempty(c.id)||cs.has(c.id)||!Number.isInteger(c.start)||!Number.isInteger(c.end)||c.start<0||c.end<=c.start||c.end>q.tokens.length)bad(w,"délimitation invalide");cs.add(c.id)}
++ for(let i=0;i<q.clauses.length;i++)for(let j=i+1;j<q.clauses.length;j++){const c=q.clauses[i],d=q.clauses[j];if(!obj(c)||!obj(d))continue;if(c.start===d.start&&c.end===d.end)bad(w,"délimitations identiques");else if(c.start<d.start&&d.start<c.end&&c.end<d.end||d.start<c.start&&c.start<d.end&&d.end<c.end)bad(w,"délimitations qui se croisent")}
++ for(const a of q.analyses){if(!obj(a)){bad(w,"analyse sans clause unique");continue}if(!cs.has(a.clauseId)||as.has(a.clauseId))bad(w,"analyse sans clause unique");as.add(a.clauseId);for(const f of ["marker","target"])if(a[f]!==undefined&&!isSpan(a[f],q.tokens.length))bad(w,"repère hors des tokens");if(!arr(a.rubric)||!a.rubric.length){bad(w,"barème absent");continue}const rs=new Set();for(const r of a.rubric){criteria++;if(!obj(r)){bad(w,"critère absent ou répété");continue}if(!nonempty(r.id)||rs.has(r.id))bad(w,"critère absent ou répété");rs.add(r.id);if(!Number.isFinite(r.weight)||r.weight<=0)bad(w,"poids invalide");else points+=r.weight;if(!nonempty(r.correction)||!arr(r.accepted)||!r.accepted.length)bad(w,"correction ou réponses absentes");else if(r.accepted.some(v=>!(nonempty(v)||arr(v)&&v.length&&v.every(i=>isIdx(i,q.tokens.length)))))bad(w,"réponse acceptée invalide");if(!nonempty(a.aides?.indices?.[r.id]))bad(w,"aide absente")}}
+  if(as.size!==cs.size)bad(w,"analyse manquante");
+  }
+  if(points!==e.score_analyse)bad(s.id,"maximum différent du modèle");if(e.delimitations!==undefined&&clauses!==e.delimitations)bad(s.id,"nombre de délimitations différent");

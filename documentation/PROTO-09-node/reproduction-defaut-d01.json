@@ -1,0 +1,11 @@
+{
+  "base": "5982dd3f0f9887f76109e69e90a726bb5066715d",
+  "node": "v24.22.3",
+  "counterSuiteBeforeFix": {"total":104,"passed":103,"failed":1},
+  "id": "D01-adapte-ponctuation",
+  "input": "Fixture artificielle : chaque token du jumeau droit remplacé par '.', texte = tokens.join(' '), identifiants distincts et structure GRAM-04 conservée",
+  "expected": "status=echec, diagnostic Corpus non comparable",
+  "observed": "Error: index: entrée invalide ou identifiant répété",
+  "otherReproduction": "Même transformation à gauche : inspect.errors.length = 0 ; compareTwins lève Error: candidats: entrée invalide ou identifiant répété",
+  "classification": "défaut de diagnostic du vérificateur, aucune anomalie du corpus réel démontrée"
+}

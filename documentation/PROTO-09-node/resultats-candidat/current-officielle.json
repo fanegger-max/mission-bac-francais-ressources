@@ -1,0 +1,353 @@
+{
+  "exitCode": 0,
+  "signal": null,
+  "error": null,
+  "results": [
+    {
+      "group": "B",
+      "name": "original valide",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "série manquante",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "question manquante",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "ID répété",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "borne invalide",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "analyse manquante",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "poids négatif",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "maximum modifié",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "correction vide",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "réponses vides",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "indice hors limites",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "réponse tableau vide",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "réponse null",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "réponse blanche",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "texte divergent",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "token null",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "marker hors limites",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "question null",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "clause null",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "analyse null",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "critère null",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "croisement",
+      "ok": true
+    },
+    {
+      "group": "B",
+      "name": "bornes identiques",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "exact normalisé",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "inclusion",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "frontière de mot",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "accents conservés",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "interne",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "index vide refusé",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "exclusion exacte",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "exclusion inclusion",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "invisible",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "inclusion inverse",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "NFKC",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "chiffres conservés",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "limites et compteur",
+      "ok": true
+    },
+    {
+      "group": "C",
+      "name": "exclusion invalide",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "jumeau absent",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "structure équivalente fictive",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "corpus partagé",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "lien erroné",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "distribution différente",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "supports inversés",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "id partagé",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "lien gauche erroné",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "identités identiques",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "structure invalide",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "doublon interne droit",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "compétences différentes",
+      "ok": true
+    },
+    {
+      "group": "D",
+      "name": "tokens identiques",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "170 absences",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "doublon",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "inconnu",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "type invalide",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "association complète fictive",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "séries vides",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "registre chaîne",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "registre vide",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "registre invalide",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "association vide",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "association blanche",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "association null",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "série null",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "question null",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "analyse null",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "critère null",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "barème vide",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "série manquante",
+      "ok": true
+    },
+    {
+      "group": "E",
+      "name": "série répétée",
+      "ok": true
+    }
+  ],
+  "stderr": ""
+}

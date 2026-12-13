@@ -1,0 +1,372 @@
+[
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "contrôle model.id",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "contrôle data.modele_id",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "contrôle data.version",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "doublon de série non rejeté",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "série inconnue non rejetée",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "mode de délimitation non comparé",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "nombre de questions non comparé",
+  "TUÉ"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "id question vide",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "id question répété (global)",
+  "TUÉ"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "texte vide",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "tokens absents/vides",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "clauses absentes/vides",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "id de clause vide/répété",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "bornes non entières",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "start<0",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "end<=start",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "end>tokens.length",
+  "TUÉ"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "analyse sur clause inexistante",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "analyse en double pour une clause",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "barème vide",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "id critère répété",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "id critère vide",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "poids NaN/Infinity/non numérique",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "poids nul",
+  "TUÉ"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "correction vide (ancienne cond.)",
+  "TUÉ"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "analyse manquante",
+  "TUÉ"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "maximum de points non comparé",
+  "TUÉ"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "nombre de délimitations non comparé",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-structure-gram04-v1.mjs",
+  "série absente non signalée",
+  "TUÉ"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "normalisation NFKC",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "passage en minuscules",
+  "TUÉ"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "chiffres traités comme séparateurs",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "id candidat répété",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "liste vide acceptée",
+  "TUÉ"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "texte vide après normalisation",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "inclusion dans un seul sens (candidat⊂autre)",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "inclusion dans un seul sens (autre⊂candidat)",
+  "TUÉ"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "inclusion SANS frontière de mot (x⊃y)",
+  "TUÉ"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "comparaison interne supprimée",
+  "TUÉ"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "comparaison à l'index supprimée",
+  "TUÉ"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "usages non renvoyés",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "compteur de comparaisons faux",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-corpus-v1.mjs",
+  "couverture non renvoyée",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "jumeau absent",
+  "TUÉ"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "support gauche non contrôlé",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "support droit non contrôlé",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "ids identiques acceptés",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "twinId gauche non contrôlé",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "twinId droit non contrôlé",
+  "TUÉ"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "erreurs de structure ignorées",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "distribution différente non signalée (review)",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "summary supprimé",
+  "TUÉ"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "kind exclu du profil",
+  "TUÉ"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "r.id exclu du profil",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "poids exclu du profil",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "doublon exact entre jumeaux → seulement review",
+  "TUÉ"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "inclusion entre jumeaux → erreur",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "id de question partagé non contrôlé",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "statut toujours a_examiner",
+  "TUÉ"
+ ],
+ [
+  "verifier-jumeaux-gram04-v1.mjs",
+  "liste manual renommée",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "contrôle modele_id",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "contrôle version",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "absence non détectée",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "undefined non détecté comme absent",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "tableau vide non détecté comme absent",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "type non-tableau accepté",
+  "TUÉ"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "éléments vides/non-chaînes acceptés",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "élément vide (\"  \") accepté",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "doublons acceptés",
+  "TUÉ"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "identifiants inconnus non signalés",
+  "TUÉ"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "registre absent ⇒ a_examiner",
+  "TUÉ"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "issues ignorées dans le statut",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "registryChecked supprimé",
+  "SURVIVANT"
+ ],
+ [
+  "verifier-competences-gram04-v1.mjs",
+  "compteur mapped",
+  "SURVIVANT"
+ ]
+]

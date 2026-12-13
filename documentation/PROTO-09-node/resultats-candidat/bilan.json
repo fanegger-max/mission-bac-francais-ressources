@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-13",
+  "node": "v24.22.3",
+  "v8": "13.6.233.17-node.63",
+  "platform": "win32",
+  "arch": "x64",
+  "base": "5982dd3f0f9887f76109e69e90a726bb5066715d",
+  "historical": {
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "probes": {
+      "exitCode": 0,
+      "total": 40,
+      "passed": 11,
+      "failed": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C10",
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D08",
+        "K01",
+        "K02",
+        "K03",
+        "K04",
+        "K05"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "mutations": {
+      "total": 74,
+      "detected": 24,
+      "survivors": [
+        {
+          "id": "M01",
+          "description": "contrôle model.id"
+        },
+        {
+          "id": "M02",
+          "description": "contrôle data.modele_id"
+        },
+        {
+          "id": "M03",
+          "description": "contrôle data.version"
+        },
+        {
+          "id": "M04",
+          "description": "doublon de série non rejeté"
+        },
+        {
+          "id": "M05",
+          "description": "série inconnue non rejetée"
+        },
+        {
+          "id": "M06",
+          "description": "mode de délimitation non comparé"
+        },
+        {
+          "id": "M08",
+          "description": "id question vide"
+        },
+        {
+          "id": "M10",
+          "description": "texte vide"
+        },
+        {
+          "id": "M11",
+          "description": "tokens absents/vides"
+        },
+        {
+          "id": "M12",
+          "description": "clauses absentes/vides"
+        },
+        {
+          "id": "M13",
+          "description": "id de clause vide/répété"
+        },
+        {
+          "id": "M14",
+          "description": "bornes non entières"
+        },
+        {
+          "id": "M15",
+          "description": "start<0"
+        },
+        {
+          "id": "M16",
+          "description": "end<=start"
+        },
+        {
+          "id": "M18",
+          "description": "analyse sur clause inexistante"
+        },
+        {
+          "id": "M19",
+          "description": "analyse en double pour une clause"
+        },
+        {
+          "id": "M20",
+          "description": "barème vide"
+        },
+        {
+          "id": "M21",
+          "description": "id critère répété"
+        },
+        {
+          "id": "M22",
+          "description": "id critère vide"
+        },
+        {
+          "id": "M23",
+          "description": "poids NaN/Infinity/non numérique"
+        },
+        {
+          "id": "M28",
+          "description": "nombre de délimitations non comparé"
+        },
+        {
+          "id": "M30",
+          "description": "normalisation NFKC"
+        },
+        {
+          "id": "M32",
+          "description": "chiffres traités comme séparateurs"
+        },
+        {
+          "id": "M33",
+          "description": "id candidat répété"
+        },
+        {
+          "id": "M35",
+          "description": "texte vide après normalisation"
+        },
+        {
+          "id": "M36",
+          "description": "inclusion dans un seul sens (candidat⊂autre)"
+        },
+        {
+          "id": "M41",
+          "description": "usages non renvoyés"
+        },
+        {
+          "id": "M42",
+          "description": "compteur de comparaisons faux"
+        },
+        {
+          "id": "M43",
+          "description": "couverture non renvoyée"
+        },
+        {
+          "id": "M45",
+          "description": "support gauche non contrôlé"
+        },
+        {
+          "id": "M46",
+          "description": "support droit non contrôlé"
+        },
+        {
+          "id": "M47",
+          "description": "ids identiques acceptés"
+        },
+        {
+          "id": "M48",
+          "description": "twinId gauche non contrôlé"
+        },
+        {
+          "id": "M50",
+          "description": "erreurs de structure ignorées"
+        },
+        {
+          "id": "M51",
+          "description": "distribution différente non signalée (review)"
+        },
+        {
+          "id": "M54",
+          "description": "r.id exclu du profil"
+        },
+        {
+          "id": "M55",
+          "description": "poids exclu du profil"
+        },
+        {
+          "id": "M57",
+          "description": "inclusion entre jumeaux → erreur"
+        },
+        {
+          "id": "M58",
+          "description": "id de question partagé non contrôlé"
+        },
+        {
+          "id": "M60",
+          "description": "liste manual renommée"
+        },
+        {
+          "id": "M61",
+          "description": "contrôle modele_id"
+        },
+        {
+          "id": "M62",
+          "description": "contrôle version"
+        },
+        {
+          "id": "M63",
+          "description": "absence non détectée"
+        },
+        {
+          "id": "M64",
+          "description": "undefined non détecté comme absent"
+        },
+        {
+          "id": "M65",
+          "description": "tableau vide non détecté comme absent"
+        },
+        {
+          "id": "M67",
+          "description": "éléments vides/non-chaînes acceptés"
+        },
+        {
+          "id": "M68",
+          "description": "élément vide (\"  \") accepté"
+        },
+        {
+          "id": "M72",
+          "description": "issues ignorées dans le statut"
+        },
+        {
+          "id": "M73",
+          "description": "registryChecked supprimé"
+        },
+        {
+          "id": "M74",
+          "description": "compteur mapped"
+        }
+      ],
+      "invalid": [],
+      "detectedByOfficial": 24
+    },
+    "archivedResultsAgreement": true
+  },
+  "candidate": true,
+  "annexes": {
+    "archive": "files.zip",
+    "bytes": 23725,
+    "sha256": "8b75c71f1802c8c7022a7d9d48e8edb24314e12a365f8e45e81d0fb7a755e02a",
+    "entryCount": 5,
+    "crcAndBytesVerified": true,
+    "files": [
+      {
+        "name": "CL-02-rapport-audit-verificateurs.md",
+        "bytes": 22222,
+        "crc32": "3f4844a2",
+        "sha256": "e7a30eebfc65a06419ab6c6178de7ba730d0dddb2b673622b4981106465c86ee"
+      },
+      {
+        "name": "CL-02-correctifs.diff",
+        "bytes": 16178,
+        "crc32": "7ff69d61",
+        "sha256": "4392c9a944cb743c69ddd4979c40903eb49149af6e97375bf3ce522f7611c8b7"
+      },
+      {
+        "name": "tests-complementaires-cl02.mjs",
+        "bytes": 15217,
+        "crc32": "85affe4a",
+        "sha256": "60c02441172ae805724beee4ef915f79ae5e8db120b67559762c825922030e8a"
+      },
+      {
+        "name": "CL-02-annexe-mutation.py",
+        "bytes": 10305,
+        "crc32": "1fc1dd8c",
+        "sha256": "f4a134288962ab41c2712ec4478da1801e82f3f5ca7c5b0a53e1c9737ff169e4"
+      },
+      {
+        "name": "CL-02-annexe-mutation-resultats.json",
+        "bytes": 6480,
+        "crc32": "825ddd63",
+        "sha256": "5fb0ab7d425c847301eefddad5ea455dbc9943a438da918623fcce0c321f650d"
+      }
+    ]
+  },
+  "sources": {
+    "historical": [
+      {
+        "path": "validation/verifier-structure-gram04-v1.mjs",
+        "gitBlob": "bb7fa786b04a3bc4d79deb674216f1223dc6ac73",
+        "sha256": "fd4e3ee8ef2c14440624c9246b2a149b36c93379efa95d4328531b4027de436d",
+        "bytes": 2391
+      },
+      {
+        "path": "validation/verifier-corpus-v1.mjs",
+        "gitBlob": "abdef062268c911aceb1ab2df69e5a10e6a9dac5",
+        "sha256": "8266c765bbddf47c0236e34db528b2d509d460724c0cda821d0dc36cee64b045",
+        "bytes": 1276
+      },
+      {
+        "path": "validation/verifier-jumeaux-gram04-v1.mjs",
+        "gitBlob": "0e4cd2e2685e0b081510f317ef6ed6d866cd7b63",
+        "sha256": "6c36b958eb4d8e31d864fd4e94a966991fa8fde82d37ed2ae55fa20305fdc06a",
+        "bytes": 2193
+      },
+      {
+        "path": "validation/verifier-competences-gram04-v1.mjs",
+        "gitBlob": "a1213838ddc732648ff462017ac38945db34926c",
+        "sha256": "9060e46f12d62db94b65792357ba18d2fb0665948f78fb2429e4326fa712c57a",
+        "bytes": 1222
+      },
+      {
+        "path": "validation/tests-verificateurs-proto08-v1.mjs",
+        "gitBlob": "1306b66185180e6b5b27c61c6cd0be95cc828054",
+        "sha256": "26a66d7ffb060ed2ff42593405f4000ef437526de76d904920eab09040fa5ece",
+        "bytes": 4163
+      },
+      {
+        "path": "variantes/moteur/gram-04-donnees-communes-v4.json",
+        "gitBlob": "d98daffd952ee054c4af7bb1391ae89daf5df7d5",
+        "sha256": "1bb0c996ab310ab0a1d9dec5d113bbe30b686a0acae385f3529460a4e977b102",
+        "bytes": 124661
+      },
+      {
+        "path": "modeles-pedagogiques/grammaire/MOD-GRAM-001.json",
+        "gitBlob": "b3b2338bb2fc5fe2b98c60f4f4f7fde483fffdeb",
+        "sha256": "112be3de770976437ccbe5fb91910de535a0c64a8d972f00007b4780c5848706",
+        "bytes": 2272
+      },
+      {
+        "path": "corpus/index.json",
+        "gitBlob": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "sha256": "c2be79c141d52ee9cdef8f159c8973bbc9bf1d051721d65660eb1e020e2c5aae",
+        "bytes": 478828
+      }
+    ],
+    "current": [
+      {
+        "path": "validation/verifier-structure-gram04-v1.mjs",
+        "gitBlob": "c8e8dff4109776565f6b50b63da31d18784f73a4",
+        "sha256": "4d4c3e0bb8bf51f7180208b96d34c60c2b762f91607d7ce473b92e6494823cf7",
+        "bytes": 3764
+      },
+      {
+        "path": "validation/verifier-corpus-v1.mjs",
+        "gitBlob": "2304d7e24ad8e81e0cbbb3b58ef66d8ce32d3409",
+        "sha256": "5a9705d264cdde1f8c2cfff0e30848fcab10087913caa5670919e91a982ac70b",
+        "bytes": 1931
+      },
+      {
+        "path": "validation/verifier-jumeaux-gram04-v1.mjs",
+        "gitBlob": "47c2378ca842c8f2c8978d29a9ba7aacc88df6c1",
+        "sha256": "2d49b2efd6fcc19ddd46eda9cb0d4f683ccd3b7b7dd8c2d5ab711ae98c3957be",
+        "bytes": 3089
+      },
+      {
+        "path": "validation/verifier-competences-gram04-v1.mjs",
+        "gitBlob": "2f2ddcb55447bc922e73ae591a3116d31e659cce",
+        "sha256": "7aa7a9617967210fc6603456ac529242836c85f7ffc6de6517cf8cf01bc72fcf",
+        "bytes": 2452
+      },
+      {
+        "path": "validation/tests-verificateurs-proto08-v1.mjs",
+        "gitBlob": "db8b87e5bf98a99ff4f30d170186c02bbbd38fcb",
+        "sha256": "cc63054e5cb30bc791bf2d6c963fcb910539ebcb0a8ee003cc7157ea9f3a1aa9",
+        "bytes": 9253
+      },
+      {
+        "path": "variantes/moteur/gram-04-donnees-communes-v4.json",
+        "gitBlob": "d98daffd952ee054c4af7bb1391ae89daf5df7d5",
+        "sha256": "1bb0c996ab310ab0a1d9dec5d113bbe30b686a0acae385f3529460a4e977b102",
+        "bytes": 124661
+      },
+      {
+        "path": "modeles-pedagogiques/grammaire/MOD-GRAM-001.json",
+        "gitBlob": "b3b2338bb2fc5fe2b98c60f4f4f7fde483fffdeb",
+        "sha256": "112be3de770976437ccbe5fb91910de535a0c64a8d972f00007b4780c5848706",
+        "bytes": 2272
+      },
+      {
+        "path": "corpus/index.json",
+        "gitBlob": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "sha256": "c2be79c141d52ee9cdef8f159c8973bbc9bf1d051721d65660eb1e020e2c5aae",
+        "bytes": 478828
+      }
+    ]
+  },
+  "current": {
+    "official": {
+      "exitCode": 0,
+      "total": 69,
+      "passed": 69,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "probes": {
+      "exitCode": 0,
+      "total": 40,
+      "passed": 29,
+      "failed": [
+        "S08",
+        "S10",
+        "S12",
+        "C03",
+        "C04",
+        "C06",
+        "C07",
+        "C10",
+        "D03",
+        "D08",
+        "K05"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": {
+      "exitCode": 0,
+      "total": 104,
+      "passed": 104,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "mutations": {
+      "total": 74,
+      "detected": 74,
+      "survivors": [],
+      "invalid": [],
+      "detectedByOfficial": 37
+    }
+  },
+  "testHarness": {
+    "counterSha256": "964c54f82a7096388e736c891f2cc3240b7e6d4f7067109dd7eed2d5defd0416",
+    "runnerSha256": "8359a1d4ba846bc83854256ba88aa097d1bca78a1c1765d2d9dd94a50f295ecc"
+  }
+}

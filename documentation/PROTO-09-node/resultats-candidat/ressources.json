@@ -1,0 +1,1787 @@
+{
+  "snapshot": "5982dd3 (aucune prétention de couverture des productions simultanées)",
+  "indexSha256Raw": "f1fb420fae6d64c5ece41adb6770a1890e93882fd7e9857175b6e222b747c73f",
+  "structure": {
+    "errors": [],
+    "series": [
+      {
+        "id": "bleue",
+        "questions": 12,
+        "points": 45,
+        "criteria": 45,
+        "clauses": 12
+      },
+      {
+        "id": "verte",
+        "questions": 12,
+        "points": 45,
+        "criteria": 45,
+        "clauses": 12
+      },
+      {
+        "id": "violette",
+        "questions": 12,
+        "points": 80,
+        "criteria": 80,
+        "clauses": 21
+      }
+    ]
+  },
+  "corpus": {
+    "candidates": 36,
+    "index": 338,
+    "coverage": {
+      "wordpress": {
+        "statut": "partiel",
+        "page": 1215,
+        "exercices": [
+          "phrase-complexe-fiche1.html",
+          "phrase-complexe-fiche2.html",
+          "phrase-complexe-fiche3-corrigee.html",
+          "phrase-complexe-fiche4.html"
+        ],
+        "questions": 27,
+        "limites": "cours, exemples de démonstration et autres pages non importés; sources littéraires non attribuées",
+        "cours": {
+          "pages": [
+            1192,
+            303,
+            119
+          ],
+          "exemples": 57,
+          "limites": "exemples principaux et manipulations sélectionnés; vidéos et exercices externes relatifs/circonstanciels non importés"
+        },
+        "relatives": {
+          "exercices": 8,
+          "questions": 51,
+          "extraits_partiels_candidats": [
+            [
+              "corpus-wp-rel-3-03",
+              "corpus-wp-rel-4-06"
+            ]
+          ],
+          "limites": "attributions importées non vérifiées indépendamment"
+        },
+        "circonstancielles": {
+          "exercices": 7,
+          "questions": 61,
+          "extraits_partiels_candidats": [
+            [
+              "corpus-wp-rel-7-06",
+              "corpus-wp-circ-1-04"
+            ]
+          ],
+          "limites": "attributions importées non vérifiées indépendamment"
+        },
+        "banque_bac": {
+          "questions": 60,
+          "repartition": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "extraits_partiels_candidats": [
+            [
+              "corpus-wp-rel-2-06",
+              "corpus-wp-bac-08"
+            ],
+            [
+              "corpus-wp-rel-7-04",
+              "corpus-wp-bac-31"
+            ],
+            [
+              "corpus-wp-rel-3-07",
+              "corpus-wp-bac-48"
+            ],
+            [
+              "corpus-wp-rel-1-04",
+              "corpus-wp-bac-51"
+            ],
+            [
+              "corpus-wp-rel-3-02",
+              "corpus-wp-bac-52"
+            ],
+            [
+              "corpus-wp-rel-2-05",
+              "corpus-wp-bac-55"
+            ],
+            [
+              "corpus-wp-rel-5-05",
+              "corpus-wp-bac-55"
+            ],
+            [
+              "corpus-wp-rel-8-02",
+              "corpus-wp-bac-56"
+            ]
+          ],
+          "limites": "attributions importées non vérifiées indépendamment; compétences catégorisées par type de sujet"
+        },
+        "expansions_nom": {
+          "exercices": 7,
+          "occurrences": 50,
+          "textes_distincts": 40,
+          "nouvelles_entrees": 35,
+          "reutilisations": 15,
+          "rapprochements_inclusion": [
+            {
+              "texte": "une étroite banquette de velours",
+              "id": "corpus-wp-bac-07"
+            },
+            {
+              "texte": "un calepin où il inscrivait ses dépenses",
+              "id": "corpus-wp-bac-51"
+            },
+            {
+              "texte": "les secrets de toilette",
+              "id": "corpus-wp-rel-8-02"
+            },
+            {
+              "texte": "les secrets de toilette",
+              "id": "corpus-wp-bac-56"
+            },
+            {
+              "texte": "les fonds de casserole",
+              "id": "corpus-wp-bac-55"
+            },
+            {
+              "texte": "l horloge du château",
+              "id": "corpus-wp-bac-42"
+            },
+            {
+              "texte": "la nudité malpropre de l adultère",
+              "id": "corpus-wp-rel-2-05"
+            },
+            {
+              "texte": "la nudité malpropre de l adultère",
+              "id": "corpus-wp-bac-55"
+            },
+            {
+              "texte": "en approchant de son usine le père sorel appela julien de sa voix de stentor personne ne répondit il ne vit que ses fils aînés espèce de géants qui armés de lourdes haches équarrissaient les troncs de sapin qu ils allaient porter à la scie",
+              "id": "corpus-wp-bac-26"
+            },
+            {
+              "texte": "en approchant de son usine le père sorel appela julien de sa voix de stentor personne ne répondit il ne vit que ses fils aînés espèce de géants qui armés de lourdes haches équarrissaient les troncs de sapin qu ils allaient porter à la scie",
+              "id": "corpus-wp-bac-27"
+            }
+          ],
+          "limites": "Attributions importées non vérifiées; rapprochements par inclusion conservés pour revue, non fusionnés; compétences catégorisées lors de l'import."
+        }
+      },
+      "moteur": "non_importe",
+      "espace_enseignant": "36 propositions non intégrées",
+      "espace_enseignant_expansions_v55": {
+        "occurrences": 46,
+        "limites": "Extraction des textes visibles dans les extraits de recherche V55; pas de confirmation de déploiement, ni inventaire exhaustif. Questions comparatives conservées ensemble."
+      }
+    },
+    "limits": [
+      "Absence de correspondance ne garantit pas originalité ni exhaustivité du corpus",
+      "Quasi-doublons sémantiques non contrôlés"
+    ],
+    "exclusions": 1,
+    "comparisons": 12834,
+    "matches": [
+      {
+        "scope": "index",
+        "type": "inclusion",
+        "candidate": "gram-04-violette-03",
+        "other": "corpus-wp-cours-1192-001",
+        "otherUsages": [
+          {
+            "activite_id": "wp-cours-1192-grammaire.propositions.compter",
+            "competence_id": "grammaire.propositions.compter",
+            "role": "exemple_cours",
+            "question": 1,
+            "supports": [
+              "wordpress"
+            ],
+            "statut": "publie",
+            "url": "https://missionbacfrancais.fr/la-phrase-complexe-seconde/"
+          }
+        ],
+        "decision": "a_examiner"
+      }
+    ]
+  },
+  "competences": {
+    "status": "bloque",
+    "registryChecked": false,
+    "series": [
+      {
+        "id": "bleue",
+        "total": 45,
+        "mapped": 0
+      },
+      {
+        "id": "verte",
+        "total": 45,
+        "mapped": 0
+      },
+      {
+        "id": "violette",
+        "total": 80,
+        "mapped": 0
+      }
+    ],
+    "counts": {
+      "subordonnant": 45,
+      "categorie": 45,
+      "cible": 35,
+      "nature": 45
+    },
+    "issues": [
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-01",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-01",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-01",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-01",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-02",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-02",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-02",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-02",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-03",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-03",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-03",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-04",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-04",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-04",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-04",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-05",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-05",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-05",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-05",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-06",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-06",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-06",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-06",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-07",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-07",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-07",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-08",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-08",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-08",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-08",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-09",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-09",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-09",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-09",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-10",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-10",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-10",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-10",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-11",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-11",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-11",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-12",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-12",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-12",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "bleue",
+          "phrase-complexe-04-bleue-12",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-01",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-01",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-01",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-01",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-02",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-02",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-02",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-02",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-03",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-03",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-03",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-03",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-04",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-04",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-04",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-05",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-05",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-05",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-05",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-06",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-06",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-06",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-06",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-07",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-07",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-07",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-07",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-08",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-08",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-08",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-09",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-09",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-09",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-09",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-10",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-10",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-10",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-10",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-11",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-11",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-11",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-11",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-12",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-12",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "verte",
+          "gram-04-verte-12",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-01",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-01",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-01",
+          "s0",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-01",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-02",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-02",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-02",
+          "s0",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-02",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-03",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-03",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-03",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-04",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-04",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-04",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-04",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-04",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-04",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-04",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-05",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-05",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-05",
+          "s0",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-05",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-05",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-05",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-05",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-05",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-06",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-06",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-06",
+          "s0",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-06",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-06",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-06",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-06",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-06",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-07",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-07",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-07",
+          "s0",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-07",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-07",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-07",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-07",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-07",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-08",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-08",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-08",
+          "s0",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-08",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-08",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-08",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-08",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-08",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-09",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-09",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-09",
+          "s0",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-09",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-09",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-09",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-09",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-10",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-10",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-10",
+          "s0",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-10",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-10",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-10",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-10",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-10",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-11",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-11",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-11",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-11",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-11",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-11",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-11",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-12",
+          "s0",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-12",
+          "s0",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-12",
+          "s0",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-12",
+          "s0",
+          "nature"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-12",
+          "s1",
+          "subordonnant"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-12",
+          "s1",
+          "categorie"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-12",
+          "s1",
+          "cible"
+        ],
+        "type": "absent"
+      },
+      {
+        "where": [
+          "violette",
+          "gram-04-violette-12",
+          "s1",
+          "nature"
+        ],
+        "type": "absent"
+      }
+    ],
+    "limits": [
+      "Association externe non inspectée",
+      "Pertinence pédagogique non vérifiée",
+      "Délimitation autonome hors rubric analyse"
+    ]
+  },
+  "facts": {
+    "questions": 36,
+    "points": 170,
+    "missingSource": 21,
+    "missingCorpusId": 36,
+    "normalizedIndexKeyDifferences": []
+  },
+  "interpretation": {
+    "structure": "Aucune erreur structurelle dans le format limité pris en charge ; pas de validation linguistique.",
+    "corpus": "Rapprochements à arbitrer ; un rapprochement ne constitue pas automatiquement un défaut de ressource.",
+    "competences": "170 associations explicites absentes : réserve des ressources, pas panne du vérificateur. Mapping externe non inspecté.",
+    "sources": "Champs null constatés, sans conclusion sur les attestations éventuellement conservées dans des fichiers sources distincts.",
+    "twins": "Aucune vraie paire enseignant/moteur homologuée fournie à cette recette ; fixtures techniques uniquement.",
+    "progression": "P3a/P3b/P5b et contribution réelle non testées ; aucun accès aux comptes ni à INFRA."
+  },
+  "inputsUnchangedInMemory": true
+}

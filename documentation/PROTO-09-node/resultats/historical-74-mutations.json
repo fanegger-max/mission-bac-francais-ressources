@@ -1,0 +1,1312 @@
+[
+  {
+    "id": "M01",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "model?.id!==\"MOD-GRAM-001\"||",
+    "replacement": "",
+    "description": "contrôle model.id",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M02",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "data?.modele_id!==\"phrase-complexe-04\"||",
+    "replacement": "",
+    "description": "contrôle data.modele_id",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M03",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "||data?.version!==4",
+    "replacement": "",
+    "description": "contrôle data.version",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M04",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(!e||seen.has(s.id)){bad(s.id,\"série inconnue ou répétée\");continue}",
+    "replacement": "if(!e){bad(s.id,\"série inconnue ou répétée\");continue}",
+    "description": "doublon de série non rejeté",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M05",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(!e||seen.has(s.id))",
+    "replacement": "if(seen.has(s.id))",
+    "description": "série inconnue non rejetée",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M06",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "||s.delimitation!==e.delimitation",
+    "replacement": "",
+    "description": "mode de délimitation non comparé",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M07",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "s.questions.length!==e.questions||",
+    "replacement": "",
+    "description": "nombre de questions non comparé",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "question manquante"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M08",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(!nonempty(w)||ids.has(w))",
+    "replacement": "if(ids.has(w))",
+    "description": "id question vide",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M09",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "||ids.has(w))bad",
+    "replacement": "||false)bad",
+    "description": "id question répété (global)",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "ID répété"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M10",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "!nonempty(q.texte)||",
+    "replacement": "",
+    "description": "texte vide",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M11",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "!arr(q.tokens)||!q.tokens.length||",
+    "replacement": "",
+    "description": "tokens absents/vides",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M12",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "!arr(q.clauses)||!q.clauses.length||",
+    "replacement": "",
+    "description": "clauses absentes/vides",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M13",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(!nonempty(c.id)||cs.has(c.id)||",
+    "replacement": "if(",
+    "description": "id de clause vide/répété",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M14",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "!Number.isInteger(c.start)||!Number.isInteger(c.end)||",
+    "replacement": "",
+    "description": "bornes non entières",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M15",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "c.start<0||",
+    "replacement": "",
+    "description": "start<0",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M16",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "c.end<=c.start||",
+    "replacement": "",
+    "description": "end<=start",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M17",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "||c.end>q.tokens.length)",
+    "replacement": "||false)",
+    "description": "end>tokens.length",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "borne invalide"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M18",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(!cs.has(a.clauseId)||as.has(a.clauseId))",
+    "replacement": "if(as.has(a.clauseId))",
+    "description": "analyse sur clause inexistante",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M19",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(!cs.has(a.clauseId)||as.has(a.clauseId))",
+    "replacement": "if(!cs.has(a.clauseId))",
+    "description": "analyse en double pour une clause",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M20",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(!arr(a.rubric)||!a.rubric.length){bad(w,\"barème absent\");continue}",
+    "replacement": "if(!arr(a.rubric)){bad(w,\"barème absent\");continue}",
+    "description": "barème vide",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M21",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(!nonempty(r.id)||rs.has(r.id))bad",
+    "replacement": "if(!nonempty(r.id))bad",
+    "description": "id critère répété",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M22",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(!nonempty(r.id)||rs.has(r.id))bad",
+    "replacement": "if(rs.has(r.id))bad",
+    "description": "id critère vide",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M23",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "!Number.isFinite(r.weight)||r.weight<=0",
+    "replacement": "r.weight<=0",
+    "description": "poids NaN/Infinity/non numérique",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M24",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "!Number.isFinite(r.weight)||r.weight<=0",
+    "replacement": "!Number.isFinite(r.weight)",
+    "description": "poids nul",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "poids négatif"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M25",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "!nonempty(r.correction)||!arr(r.accepted)||!r.accepted.length",
+    "replacement": "!arr(r.accepted)||!r.accepted.length",
+    "description": "correction vide (ancienne cond.)",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "correction vide"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M26",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(as.size!==cs.size)bad(w,\"analyse manquante\")",
+    "replacement": "",
+    "description": "analyse manquante",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "analyse manquante"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M27",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(points!==e.score_analyse)bad(s.id,\"maximum différent du modèle\");",
+    "replacement": "",
+    "description": "maximum de points non comparé",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "maximum modifié"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M28",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "if(e.delimitations!==undefined&&clauses!==e.delimitations)bad(s.id,\"nombre de délimitations différent\");",
+    "replacement": "",
+    "description": "nombre de délimitations non comparé",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M29",
+    "file": "verifier-structure-gram04-v1.mjs",
+    "old": "for(const e of model.series)if(!seen.has(e.id))bad(e.id,\"série absente\");",
+    "replacement": "",
+    "description": "série absente non signalée",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "série manquante"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M30",
+    "file": "verifier-corpus-v1.mjs",
+    "old": ".normalize(\"NFKC\")",
+    "replacement": "",
+    "description": "normalisation NFKC",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M31",
+    "file": "verifier-corpus-v1.mjs",
+    "old": ".toLowerCase()",
+    "replacement": "",
+    "description": "passage en minuscules",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 24,
+      "failed": [
+        "exact normalisé",
+        "interne"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M32",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "[^\\p{L}\\p{N}]+",
+    "replacement": "[^\\p{L}]+",
+    "description": "chiffres traités comme séparateurs",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M33",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "||ids.has(r.id)||",
+    "replacement": "||",
+    "description": "id candidat répété",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M34",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "if(!Array.isArray(rows)||!rows.length)throw",
+    "replacement": "if(!Array.isArray(rows))throw",
+    "description": "liste vide acceptée",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "index vide refusé"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M35",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "||typeof r.texte!==\"string\"||!normalize(r.texte))",
+    "replacement": "||typeof r.texte!==\"string\")",
+    "description": "texte vide après normalisation",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M36",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "||(\" \"+y.key+\" \").includes(\" \"+x.key+\" \")",
+    "replacement": "",
+    "description": "inclusion dans un seul sens (candidat⊂autre)",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M37",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "(\" \"+x.key+\" \").includes(\" \"+y.key+\" \")||",
+    "replacement": "",
+    "description": "inclusion dans un seul sens (autre⊂candidat)",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "inclusion"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M38",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "(\" \"+x.key+\" \").includes(\" \"+y.key+\" \")",
+    "replacement": "x.key.includes(y.key)",
+    "description": "inclusion SANS frontière de mot (x⊃y)",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "frontière de mot"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M39",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "for(let k=j+1;k<a.length;k++)compare(a[j],a[k],\"interne\");",
+    "replacement": "",
+    "description": "comparaison interne supprimée",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "interne"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M40",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "for(const y of b)compare(a[j],y,\"index\")",
+    "replacement": "",
+    "description": "comparaison à l'index supprimée",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 23,
+      "failed": [
+        "exact normalisé",
+        "inclusion",
+        "corpus partagé"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M41",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "otherUsages:y.usages??null,",
+    "replacement": "",
+    "description": "usages non renvoyés",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M42",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "a.length*b.length+a.length*(a.length-1)/2",
+    "replacement": "0",
+    "description": "compteur de comparaisons faux",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M43",
+    "file": "verifier-corpus-v1.mjs",
+    "old": "coverage:index.couverture??null,",
+    "replacement": "",
+    "description": "couverture non renvoyée",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M44",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "if(!left||!right)return",
+    "replacement": "if(false)return",
+    "description": "jumeau absent",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "jumeau absent"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M45",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "left.support!==\"moteur_autonome\"||",
+    "replacement": "",
+    "description": "support gauche non contrôlé",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M46",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "right.support!==\"espace_enseignant\"||",
+    "replacement": "",
+    "description": "support droit non contrôlé",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M47",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "||left.id===right.id",
+    "replacement": "",
+    "description": "ids identiques acceptés",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M48",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "||left.twinId!==right.id",
+    "replacement": "",
+    "description": "twinId gauche non contrôlé",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M49",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "||right.twinId!==left.id",
+    "replacement": "",
+    "description": "twinId droit non contrôlé",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "lien erroné"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M50",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "if(a.errors.length||b.errors.length)return",
+    "replacement": "if(false)return",
+    "description": "erreurs de structure ignorées",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M51",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "if(!equal)review.push(",
+    "replacement": "if(false)review.push(",
+    "description": "distribution différente non signalée (review)",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M52",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "summary.push({series:s.id,distributionIdentical:equal})",
+    "replacement": "",
+    "description": "summary supprimé",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "distribution différente"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M53",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "JSON.stringify([a.kind,r.id,r.weight])",
+    "replacement": "JSON.stringify([r.id,r.weight])",
+    "description": "kind exclu du profil",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "distribution différente"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M54",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "JSON.stringify([a.kind,r.id,r.weight])",
+    "replacement": "JSON.stringify([a.kind,r.weight])",
+    "description": "r.id exclu du profil",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M55",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "JSON.stringify([a.kind,r.id,r.weight])",
+    "replacement": "JSON.stringify([a.kind,r.id])",
+    "description": "poids exclu du profil",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M56",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "if(m.type===\"exact\")errors.push(m);else review.push(m)",
+    "replacement": "review.push(m)",
+    "description": "doublon exact entre jumeaux → seulement review",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "corpus partagé"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M57",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "if(m.type===\"exact\")errors.push(m);else review.push(m)",
+    "replacement": "errors.push(m)",
+    "description": "inclusion entre jumeaux → erreur",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M58",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "for(const q of left.data.series.flatMap(s=>s.questions))if(rightIds.has(q.id))errors.push(\"Identifiant de question partagé : \"+q.id);",
+    "replacement": "",
+    "description": "id de question partagé non contrôlé",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M59",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "status:errors.length?\"echec\":\"a_examiner\"",
+    "replacement": "status:\"a_examiner\"",
+    "description": "statut toujours a_examiner",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 24,
+      "failed": [
+        "corpus partagé",
+        "lien erroné"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M60",
+    "file": "verifier-jumeaux-gram04-v1.mjs",
+    "old": "manual:[",
+    "replacement": "manualX:[",
+    "description": "liste manual renommée",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M61",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "data?.modele_id!==\"phrase-complexe-04\"||",
+    "replacement": "",
+    "description": "contrôle modele_id",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M62",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "||data.version!==4",
+    "replacement": "",
+    "description": "contrôle version",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M63",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "if(ids===undefined||Array.isArray(ids)&&!ids.length)",
+    "replacement": "if(false)",
+    "description": "absence non détectée",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M64",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "ids===undefined||Array.isArray(ids)&&!ids.length",
+    "replacement": "Array.isArray(ids)&&!ids.length",
+    "description": "undefined non détecté comme absent",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M65",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "ids===undefined||Array.isArray(ids)&&!ids.length",
+    "replacement": "ids===undefined",
+    "description": "tableau vide non détecté comme absent",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M66",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "!Array.isArray(ids)||",
+    "replacement": "",
+    "description": "type non-tableau accepté",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "type invalide"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M67",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "ids.some(x=>typeof x!==\"string\"||!x.trim())||",
+    "replacement": "",
+    "description": "éléments vides/non-chaînes acceptés",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M68",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "ids.some(x=>typeof x!==\"string\"||!x.trim())",
+    "replacement": "ids.some(x=>typeof x!==\"string\")",
+    "description": "élément vide (\"  \") accepté",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M69",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "||new Set(ids).size!==ids.length",
+    "replacement": "",
+    "description": "doublons acceptés",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "doublon"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M70",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "if(known)for(const id of ids)if(!known.has(id))issues.push({where,type:\"inconnu\",id});",
+    "replacement": "",
+    "description": "identifiants inconnus non signalés",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "inconnu"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M71",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "status:issues.length?\"bloque\":known?\"a_examiner\":\"bloque\"",
+    "replacement": "status:issues.length?\"bloque\":\"a_examiner\"",
+    "description": "registre absent ⇒ a_examiner",
+    "status": "detecte",
+    "official": {
+      "exitCode": 1,
+      "total": 26,
+      "passed": 25,
+      "failed": [
+        "association complète fictive"
+      ],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M72",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "status:issues.length?\"bloque\":known?\"a_examiner\":\"bloque\"",
+    "replacement": "status:known?\"a_examiner\":\"bloque\"",
+    "description": "issues ignorées dans le statut",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M73",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "registryChecked:known!==null,",
+    "replacement": "",
+    "description": "registryChecked supprimé",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  },
+  {
+    "id": "M74",
+    "file": "verifier-competences-gram04-v1.mjs",
+    "old": "mapped++;",
+    "replacement": "",
+    "description": "compteur mapped",
+    "status": "survivant",
+    "official": {
+      "exitCode": 0,
+      "total": 26,
+      "passed": 26,
+      "failed": [],
+      "error": null,
+      "stderr": ""
+    },
+    "counter": null
+  }
+]

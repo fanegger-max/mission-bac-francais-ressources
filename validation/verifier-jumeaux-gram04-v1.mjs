@@ -10,8 +10,11 @@ function inspectTwins(left,right,model,inspect,inspectCorpus){
  const profile=s=>{const counts=Object.create(null);for(const q of s.questions)for(const a of q.analyses)for(const r of a.rubric){const k=JSON.stringify([a.kind,r.id,r.weight,Array.isArray(r.competenceIds)?[...r.competenceIds].sort():null]);counts[k]=(counts[k]||0)+1}return Object.entries(counts).sort(([a],[b])=>a.localeCompare(b))};
  for(const s of left.data.series){const t=right.data.series.find(x=>x.id===s.id);const equal=JSON.stringify(profile(s))===JSON.stringify(profile(t));if(!equal)review.push(s.id+": distribution nature/critère/poids/compétences explicites différente");summary.push({series:s.id,distributionIdentical:equal})}
  const rows=x=>x.data.series.flatMap(s=>s.questions).map(q=>({...q,id:x.support+":"+q.id}));
- const corpus=inspectCorpus(rows(left),{entrees:rows(right)});
- const internalRight=inspectCorpus(rows(right),{entrees:[{id:"sentinel",texte:"sentinelle technique hors corpus"}]}).matches.filter(m=>m.scope==="interne");
+ let corpus,internalRight;
+ try{
+ corpus=inspectCorpus(rows(left),{entrees:rows(right)});
+ internalRight=inspectCorpus(rows(right),{entrees:[{id:"sentinel",texte:"sentinelle technique hors corpus"}]}).matches.filter(m=>m.scope==="interne");
+ }catch(error){return {status:"echec",errors:[...errors,"Corpus non comparable : "+String(error.message)]};}
  for(const m of [...corpus.matches,...internalRight]){if(m.type==="exact")errors.push(m);else review.push(m)}
  const tokenKey=q=>q.tokens.join("").normalize("NFKC").replace(/[\s\u00ad\u200b\u2060\ufeff]/gu,"").replace(/[’‘`]/g,"\u0027").toLowerCase();
  const leftKeys=new Map(left.data.series.flatMap(s=>s.questions).map(q=>[tokenKey(q),q.id]));for(const q of right.data.series.flatMap(s=>s.questions))if(leftKeys.has(tokenKey(q)))errors.push({type:"tokens_identiques",candidate:leftKeys.get(tokenKey(q)),other:q.id});
