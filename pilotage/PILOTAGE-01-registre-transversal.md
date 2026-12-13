@@ -214,3 +214,20 @@ Le stockage V7, les contrats communs et le moteur ne sont pas modifiés.
 - règles à fixer avant toute ouverture à de vrais élèves.
 
 [Commit INFRA fed741a — clôture](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/fed741a6354fba7083ed2292c8802db263def52c) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/fed741a6354fba7083ed2292c8802db263def52c/documentation/REV-COMPTES-08-resultats.md). Branche `rev-comptes/08-compte-autonome`, issue de `3727008`, non fusionnée. **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
+
+## PERSIST-01 — Conservation de la progression individuelle, P1 à P4 validés (13 décembre 2026)
+
+Diagnostic ouvert après REV-COMPTES.08 : le pont du moteur gardait l'état en mémoire de page, d'où la perte du parcours à la reconnexion. Correction sur le stockage existant : une métadonnée native WordPress par compte (`_mbf_revision_state_v1`), sans modification du schéma V7, des contrats communs ni des fonctions pédagogiques. Quatre lots :
+- P1 : stockage serveur avec contrôle de révision (isolé 30/30, MySQL du laboratoire 26/26) ;
+- P2 : raccordement du pont (navigateur isolé 18/18) ;
+- P3 : écritures simultanées (7/7), vrai moteur et pont (11/11), trois textes du moteur corrigés ;
+- P4 : installation de quatre fichiers au laboratoire après sauvegarde ; vraies routes WordPress 18/18, non-régression REV-COMPTES.08 22/22.
+
+**Recette personnelle :** validée par l'utilisatrice. Après déconnexion, fermeture du navigateur privé et reconnexion : parcours, notions, activités, position, trophées, mémorisation et scores conservés.
+
+**Réserves :**
+- erreurs 502 au premier passage P4, au redémarrage simultané des processus PHP de Local (limite connue de 500 requêtes par php-cgi) ;
+- régression V7 non exécutée (empreinte préalable absente) ; données préexistantes vérifiées identiques par les recettes ;
+- pages annexes (œuvres, lecture guidée, bibliothèque des fiches) non raccordées : **P5 ouvert**, diagnostic et plan d'abord, en coordination avec FICHE-02, qui reste reportée.
+
+[Commit INFRA 9396b7d](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/9396b7df56f0d6e0323d2acf8f63139082fe742c) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/9396b7df56f0d6e0323d2acf8f63139082fe742c/documentation/PERSIST-01-resultats.md). Branche `persist/01-etat-compte`, issue de `fed741a`, non fusionnée. **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
