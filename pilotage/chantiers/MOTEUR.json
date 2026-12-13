@@ -2,10 +2,10 @@
   "version": 1,
   "id": "MOTEUR",
   "date": "2026-12-13",
-  "statut": "ergo02b_installe_laboratoire_recette_personnelle_attendue",
+  "statut": "ergo02b_et_lexique_installes_laboratoire_recette_personnelle_attendue",
   "objectif": "Finaliser l'ergonomie du moteur de révision (ERGO/NAV) et y raccorder les exercices interactifs complets, sans prototype concurrent ni refonte.",
-  "dernier_lot": "ERGO-02B : exercices interactifs rattachés aux notions (étape Je m'entraîne), aperçu de trois exercices de versification, enregistrement des séries publiées (PERSIST exercises et V7 EXO:)",
-  "prochain_lot": "Recette personnelle ERGO-02B ; harmonisation graphique des exercices de lexique ; puis ERGO-02C (charte, écran partagé, aides lexicales), 02D (temps), 02E (indicateurs, historique), 02F.",
+  "dernier_lot": "Harmonisation graphique des exercices de lexique (feuille commune css/lexique-harmonise.css, présentation seule), après ERGO-02B",
+  "prochain_lot": "Recette personnelle ERGO-02B et lexique ; puis ERGO-02C (charte, écran partagé, aides lexicales), 02D (temps), 02E (indicateurs, historique), 02F.",
   "references": [
     {
       "path": "exercices-interactifs/LISEZMOI.md"
@@ -28,7 +28,8 @@
     "Le HTML validé est repris tel quel dans un cadre isolé ; un adaptateur déclaré émet le résultat.",
     "Aperçus visibles au laboratoire seulement et jamais enregistrés ; statut publie exige une homologation validée.",
     "Une nouvelle version garde l'historique des résultats de l'ancienne.",
-    "Pas d'intégration massive des séries de versification avant la validation pédagogique finale."
+    "Pas d'intégration massive des séries de versification avant la validation pédagogique finale.",
+    "Les exercices de lexique sont harmonisés par une feuille commune ; contenus, interactions, aides, corrections, barèmes et sauvegarde inchangés."
   ],
   "blocages": [],
   "dependances": [
@@ -38,8 +39,9 @@
   "tests": {
     "emulateur": "ergo-02b-exercices 23/23",
     "laboratoire": "ergo-02b-browser 19/19, ergo-02b-record 20/20, P5d 25/25, P4 18/18, REV-COMPTES.08 22/22, empreinte V7 identique",
-    "score": "bornes et barème vérifiés côté serveur, pas de recalcul ; score_verified=false"
+    "score": "bornes et barème vérifiés côté serveur, pas de recalcul ; score_verified=false",
+    "lexique": "captures avant/après 22+22, P5b 24/24, ERGO-02A 18/18, P5d laboratoire 25/25, empreinte V7 identique"
   },
-  "publication": "Branches dédiées sans fusion : revisions ergo/02-finalisation b9d5214 ; infrastructure ergo/02b-exercices-interactifs 06f03b3 ; ressources ergo/02b-exercices-interactifs f2ca088.",
+  "publication": "Branches dédiées sans fusion : revisions ergo/02-finalisation b9d5214 ; infrastructure ergo/02b-exercices-interactifs 06f03b3 ; ressources ergo/02b-exercices-interactifs f2ca088. Lexique : revisions ergo/02-finalisation 4b89ab8 ; infrastructure ergo/02-lexique-harmonise fe278dd.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
 }

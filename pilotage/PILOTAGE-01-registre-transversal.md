@@ -328,6 +328,22 @@ La recette personnelle est à faire.
 
   Aucune fusion.
 
-**Suite :** recette personnelle d'ERGO-02B, puis harmonisation graphique des exercices de lexique (lot suivant).
+**Harmonisation graphique des exercices de lexique, installée :**
+- **Pages :** `lexique-entrainement` et les trois pages de vocabulaire des œuvres partagent une feuille commune du moteur, `css/lexique-harmonise.css`. L'assemblage n'ajoute que le lien.
+- **À l'écran :**
+  - vert sauge, mot étudié encadré ;
+  - réponses, validations et navigation bien distinctes ;
+  - coups de pouce avec ampoule, dans un encadré dépliable ;
+  - barre de progression arrondie ;
+  - retour aux domaines en haut ;
+  - correction avant l'autoévaluation ;
+  - mise en page adaptée au téléphone.
+- **Inchangés :** contenus, interactions, aides, corrections, barèmes et sauvegarde.
+- **Tests :**
+  - émulateur : 22 captures avant et 22 après, pages annexes 24/24, affichage 18/18 ;
+  - laboratoire : 5 fichiers installés après sauvegarde (fichiers, base, empreinte V7) ; P5d 25/25 ; empreinte V7 identique.
+- **Branches :** moteur `ergo/02-finalisation` `4b89ab8` ; INFRA `ergo/02-lexique-harmonise` `fe278dd`. Aucune fusion.
+
+**Suite :** recette personnelle d'ERGO-02B et du lexique.
 
 [Rapport ERGO-02](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/06f03b3d062e82f56093e3a1079a3826152542b9/documentation/ERGO-02-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
