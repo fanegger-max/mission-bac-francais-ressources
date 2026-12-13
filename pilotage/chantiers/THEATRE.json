@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A.12 — six sources vérifiées et corrections éditoriales",
-  "prochain_lot": "TH-03.A.13 — sources restantes et assemblage complet",
+  "dernier_lot": "TH-03.A.13 — six sources confirmées et corrections de références",
+  "prochain_lot": "TH-03.A.14 — assembler les 24 situations avec corrections, contrôler les sources encore incertaines et soumettre validation",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1058,6 +1058,43 @@
         "M4/E4 sélectionner phrase didascalique entière"
       ],
       "limites": "Six extraits vérifiés dans ce lot; pas de recette globale ni validation; autres sources non revérifiées ici."
+    },
+    "TH_03_A_13": {
+      "statut": "six_sources_confirmees_assemblage_non_valide",
+      "sources": [
+        [
+          "M1",
+          "https://fr.wikisource.org/wiki/L%E2%80%99Avare_(Moli%C3%A8re)/%C3%89dition_Louandre,_1910/Acte_I",
+          "I IX"
+        ],
+        [
+          "E1",
+          "https://fr.wikisource.org/wiki/Ruy_Blas/Acte_2",
+          "II III"
+        ],
+        [
+          "M3",
+          "https://fr.wikisource.org/wiki/Page:Labiche_-_Th%C3%A9%C3%A2tre_complet,_Calman-L%C3%A9vy,_1898,_volume_01.djvu/104",
+          "scène X, page validée"
+        ],
+        [
+          "M9",
+          "https://fr.wikisource.org/wiki/Le_Sopha_(Labiche)",
+          "scène IV; auteurs Labiche, Desnoyer, Mélesville"
+        ],
+        [
+          "E10",
+          "https://fr.wikisource.org/wiki/Int%C3%A9rieur_(Maeterlinck)/Drame_en_un_acte",
+          "acte unique; ajouter locuteur précédent après vérification ou commencer au silence"
+        ],
+        [
+          "M11",
+          "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_(Beaumarchais)/Theatre/Texte_entier_2",
+          "scène XIV; réplique coupée à signaler"
+        ]
+      ],
+      "regle": "Sélection de toutes les indications scéniques présentes, puis question sur un segment explicitement désigné; ne pas opposer catégories compatibles.",
+      "limites": "Six sources effectivement retrouvées dans résultats web de ce lot. Les attestations historiques ne sont pas une nouvelle vérification indépendante; modèle spécifique non homologué, recette globale et validation non réalisées."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
