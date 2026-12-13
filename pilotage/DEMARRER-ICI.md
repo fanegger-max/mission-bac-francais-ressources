@@ -34,3 +34,6 @@ Actualiser la fiche propriétaire selon son modèle, sans écraser historique ni
 ## 6. Reprise
 Message minimal : « Mission Bac Français — consulte la version actuelle de DEMARRER-ICI.md et la fiche du chantier [nom], applique le protocole et la grille de recette à chaque lot, puis reprends le dernier lot confirmé. »
 La lecture effective du document est nécessaire ; ce fichier ne garantit pas la mémoire ni l'accès GitHub d'une autre conversation.
+
+## 7. Contrôles statiques
+Appliquer la section PROTO-08.G du protocole général : exécuter les vérificateurs compatibles, documenter leurs limites et conserver les contrôles manuels et portes existantes. Statut expérimental jusqu'à recette et audit; ne jamais assimiler un test statique à une validation pédagogique ou applicative.
