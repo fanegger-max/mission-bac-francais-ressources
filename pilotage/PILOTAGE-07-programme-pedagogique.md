@@ -64,3 +64,6 @@ Proposition documentée dans protocole général : avancement, réussite, maîtr
 
 ### PROTO-04.C — Cartographie
 Cartographie fonctionnelle inscrite au protocole général, sources moteur 5179644 et composant expérimental 909f4b7. Distinction éligibilité mini-test, entraînement seul, résultats multicritères partiels, mémoire, lexique, œuvres et assignations. Mapping exact par exercice et persistance restent à vérifier; politique B à valider. Aucun test applicatif ni code modifié. Prochain lot PROTO-04.D : vérifier clôture Codex et contrats; si indisponible, consigner blocage sans prétendre clôturer PROTO-04.
+
+### PROTO-04.D — Confrontation INFRA
+Inspection documentaire effectuée, clôture Codex non retrouvée dans fiche consultée; contrat agrégé six champs, détail par compétence et effet réel progression non démontrés. PROTO-04.D partiel, validation finale bloquée par rapport/recette REV-COMPTES.07 et arbitrage pédagogique B. Aucun changement INFRA ni test. Prochain lot PROTO-07 : expérimentation documentaire sur GRAM-04 existant, sans recréation ni intégration. CL-01 audit indépendant confié à Claude par utilisatrice, lecture seule, rapport à recevoir; aucune intervention concurrente autorisée. Intégrer conclusions vérifiées avant PROTO-09.
