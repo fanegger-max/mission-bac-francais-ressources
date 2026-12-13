@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.9 — Les Sincères reclassé jeu d'influence; Tartuffe IV,7 retenu comme candidat de renversement",
-  "prochain_lot": "TH-03.B.10 — rechercher un véritable jumeau du renversement scénique, puis soumettre les deux candidats à validation",
+  "dernier_lot": "TH-03.B.10 — paire candidate Tartuffe IV,7 / Mariage de Figaro V,19, source et doublons contrôlés partiellement",
+  "prochain_lot": "TH-03.B.11 — présenter les deux exercices jumeaux complets, vérifier les réponses et soumettre à validation pédagogique",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1151,6 +1151,45 @@
       },
       "pedagogie": "Ne pas faire une paire jumelle directe avec Les Sincères : Marivaux = influence réciproque sans renversement social net; Tartuffe = renversement dramatique avéré. Préparer des exercices distincts au sein d'une même compétence élargie, ou rechercher un jumeau de Tartuffe.",
       "recette": "P0 à P5 non clos; pas de modèle Théâtre homologué ni validation enseignante; pas d'archivage ni intégration."
+    },
+    "TH_03_B_10": {
+      "statut": "paire_candidate_a_valider",
+      "competence": "Analyser le renversement du rapport de force par le dévoilement d'une stratégie ou d'une imposture",
+      "moteur": {
+        "source": "Molière, Tartuffe, IV, 7",
+        "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l%E2%80%99Imposteur/%C3%89dition_Louandre,_1910/Acte_IV",
+        "extrait": "Orgon, arrêtant Tartuffe. « Tout doux ! vous suivez trop votre amoureuse envie… »",
+        "nuance": "Orgon croit reprendre l'ascendant, mais Tartuffe réplique que la maison lui appartient : le renversement est provisoire et la domination se déplace du jeu de scène vers le droit de propriété."
+      },
+      "enseignant": {
+        "source": "Beaumarchais, Le Mariage de Figaro, V, 19",
+        "url": "https://fr.wikisource.org/wiki/Le_Mariage_de_Figaro/Acte_V",
+        "extrait": "Le Comte, d’un ton suppliant : « Il n’y a qu’un pardon bien généreux… » ; la Comtesse accorde le pardon et se relève.",
+        "nuance": "Le Comte, maître du château et de la situation sociale, se trouve à genoux et demande pardon; la Comtesse détient momentanément le pouvoir moral et dramatique."
+      },
+      "index": {
+        "entrees": 338,
+        "comparaison": "Inclusion normalisée des extraits transmis contre les textes indexés",
+        "resultats": [
+          {
+            "id": "Tartuffe",
+            "matches": []
+          },
+          {
+            "id": "Figaro",
+            "matches": []
+          }
+        ],
+        "limites": "Index partiel; aucune garantie contre variantes, extraits partiels non indexés ou corpus des catalogues non importés."
+      },
+      "equivalence": "Paire plausible : dévoilement d'une manœuvre et renversement scénique du dominant. Différence de dénouement à enseigner : renversement provisoire chez Molière, pardon et rééquilibrage final chez Beaumarchais.",
+      "blocages": [
+        "P0-03 : modèle spécialisé théâtre homologué non localisé; les aperçus précédents ne sont pas un modèle validé.",
+        "P2 : parité complète des consignes, réponses, leurres, aides et barèmes à finaliser.",
+        "P3 : contribution à la progression et contrats de destination non vérifiés.",
+        "P4 : validation explicite de l'utilisatrice absente.",
+        "P5 : archivage définitif et intégration non réalisés."
+      ]
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
