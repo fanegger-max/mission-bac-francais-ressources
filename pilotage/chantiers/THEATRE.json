@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "inventaire_partiel_conception_proposee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A.6 — six candidats complémentaires sourcés",
-  "prochain_lot": "TH-03.A.7 — arbitrage final des 12 paires et validation",
+  "dernier_lot": "TH-03.A.7 — assemblage provisoire 12 paires",
+  "prochain_lot": "TH-03.A.8 — résoudre écarts de corpus et sources puis validation explicite avant série verte",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -755,6 +755,66 @@
         "matches": []
       },
       "limites": "Sources textuelles consultées; références acte/scène et attribution Rocambole à compléter; mêmes formulations de geste/silence mais extraits distincts; catégories mouvement et aparté à rééquilibrer dans ensemble; vérificateur officiel non exécuté, variantes/catalogues non contrôlés; aucun archivage définitif."
+    },
+    "TH_03_A_7": {
+      "statut": "assemblage_provisoire_non_valide",
+      "paires": [
+        [
+          "M2",
+          "E2"
+        ],
+        [
+          "M12",
+          "E12"
+        ],
+        [
+          "M3",
+          "E3"
+        ],
+        [
+          "M6",
+          "E6"
+        ],
+        [
+          "M4",
+          "E4"
+        ],
+        [
+          "M5",
+          "E5"
+        ],
+        [
+          "M7",
+          "E7"
+        ],
+        [
+          "M8",
+          "E8"
+        ],
+        [
+          "M9",
+          "E9"
+        ],
+        [
+          "M1",
+          "E1"
+        ],
+        [
+          "M10",
+          "E10"
+        ],
+        [
+          "M11",
+          "E11"
+        ]
+      ],
+      "corrections": [
+        "E2 retirer Christian ! attribué à Roxane dans lot A.2; cibler ricanant",
+        "M3/E3 catégorie commune indication corporelle, équivalence mouvement/posture non acquise",
+        "M1/E1 cibler aparté uniquement"
+      ],
+      "bareme": "24 points par support",
+      "limites": "Aucune nouvelle vérification indépendante des sources dans ce lot; références incomplètes et diversité à améliorer; pas de recette navigateur ni vérificateur officiel; corpus A.2 non retenu dans assemblage; validation explicite attendue."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
