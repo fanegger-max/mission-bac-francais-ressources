@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "ROM",
+  "date": "2026-12-13",
+  "statut": "reprise_documentaire_prototypes_non_homologues",
+  "objectif": "Analyse romanesque lycée, production jumelle moteur et enseignant.",
+  "dernier_lot": "ROM-02.F.2 — création fiche propriétaire; corpus global non exécuté",
+  "prochain_lot": "ROM-02.F.3 — contrôle corpus global et formalisation du modèle spécialisé avant corrections",
+  "references": [
+    "pilotage/DEMARRER-ICI.md (v5)",
+    "modeles-pedagogiques/protocole-production-general.md",
+    "validation/protocole-recette-modeles-v1.json",
+    "corpus/index.json"
+  ],
+  "decisions": [
+    "Corpus distincts sans réemploi entre exercices ROM; citations exactes et contextualisées.",
+    "Chapeau neutre, texte avant questions, écran partagé pour analyses longues.",
+    "Sélection directe, surligneurs multiples, alternatives pertinentes acceptées, corrections et schémas contextualisés.",
+    "Rédaction avant corrigé; autoévaluation séparée du score.",
+    "Trois séries bleue verte violette, six questions par support et série, barème /12 pour ROM-01 et ROM-02."
+  ],
+  "blocages": [
+    "Modèle spécialisé central non homologué; P0 production définitive suspendue.",
+    "Collation des citations et contrôle global corpus à effectuer.",
+    "ROM-02 équivalence: bleue 2/4, verte 1/2/4, violette 1/2/3/5; autobiographie Q6 à arbitrer.",
+    "P3a/P3b/P5b non démontrées; restrictions INFRA/ARCH."
+  ],
+  "dependances": [
+    "PROTO-09.A.7",
+    "INDEX",
+    "ARCH",
+    "INFRA",
+    "REV-COMPTES.07"
+  ],
+  "tests": {
+    "P0": "partiel",
+    "P1": "partiel, index 338 entrées",
+    "P2": "écarts identifiés",
+    "P3a": "bloque",
+    "P4": "ROM-01 bleue et verte validées selon historique; violette et ROM-02 à confirmer explicitement",
+    "P5a": "non exécuté",
+    "P3b": "non exécuté",
+    "P5b": "non exécuté"
+  },
+  "publication": "Fiche documentaire uniquement; aucun exercice archivé ni intégré.",
+  "programme": [
+    "ROM-01 Auteur narrateur personnage",
+    "ROM-02 Statut du narrateur",
+    "ROM-03 Focalisations",
+    "ROM-04 Justifier une focalisation",
+    "ROM-05 Personne grammaticale et focalisation",
+    "ROM-06 Variations de focalisation",
+    "ROM-07 Effets des choix narratifs",
+    "ROM-08 Rédiger une analyse littéraire"
+  ],
+  "historique": [
+    "ROM-01 et ROM-02: 36 questions préparées chacun selon audits locaux antérieurs; fichiers non archivés centralement.",
+    "ROM-02.E sauvegarde provisoire; ROM-02.F audit v5; ROM-02.F.1 proposition de régularisation."
+  ],
+  "regle": "Conserver historique et décisions; ne renseigner que faits vérifiés."
+}
