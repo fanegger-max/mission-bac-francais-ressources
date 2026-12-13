@@ -2,10 +2,10 @@
   "version": 1,
   "id": "VERSIFICATION",
   "date": "2026-12-13",
-  "statut": "reprise_pedagogique_autorisee_avec_reserves_PROTO",
+  "statut": "sources_conservees_raccordement_bloque_sans_modification_commune",
   "objectif": "Terminer les exercices jumeaux de versification, vérifier le corpus et toutes les interactions, remettre à l'enseignante un aperçu global de toutes les séries avant toute intégration.",
-  "dernier_lot": "VERS-INT.01 — lecture des composants, création de trois branches de préparation isolées, règle additive inscrite dans versification/VERS-INT-01-raccordement-additif.md ; aucune intégration applicative.",
-  "prochain_lot": "Vérifier la recette pédagogique complète, clôturer le corpus puis préparer l'archivage des 30 HTML et le mapping des 60 séries sur les contrats validés après PERSIST-01.P5.",
+  "dernier_lot": "VERS-INT.02 — 30 HTML et atelier archivés à l’identique, 60 séries/306 questions inventoriées, six vers réemployés retrouvés ; composants cibles et PERSIST examinés en lecture seule. Aucune intégration d’exécution.",
+  "prochain_lot": "Coordonner avec Claude un point d’accueil des séries intégrales et un raccordement autorisé aux résultats ; traiter les trois passages réemployés et documenter la validation pédagogique, puis seulement reprendre l’intégration additive et la recette.",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md",
@@ -61,16 +61,18 @@
     "Préserver les corrections visuelles: syllabes numérotées et espacées, e caduc barré, césure et hémistiches distincts, rimes colorées, alternatives de segmentation recevables, sélections syntaxiquement étendues lorsque justifiées.",
     "Tous les prototypes, y compris ceux validés individuellement, doivent rester accessibles dans une interface unique de recette finale; aucune intégration avant approbation explicite.",
     "Ne pas modifier les composants INFRA/ARCH réservés; ne pas créer de système de stockage ni de moteur d'exercice concurrent.",
-    "Décision explicite de l'enseignante : ajouter les séries bleue, verte et violette COMPLÈTES de chacun des dix modules aux exercices existants, sans en remplacer ni supprimer aucun; ne pas tronquer les séries en mini-tests de cinq questions."
+    "Décision explicite de l'enseignante : ajouter les séries bleue, verte et violette COMPLÈTES de chacun des dix modules aux exercices existants, sans en remplacer ni supprimer aucun; ne pas tronquer les séries en mini-tests de cinq questions.",
+    "VERS-INT.02 : autorisation technique d’intégration reçue ; ERGO/NAV, navigation/progression/comptes/persistance communs réservés à Claude. Signaler toute modification commune indispensable avant intervention. Préserver tous les anciens exercices, les interactions natives et les acquis REV-COMPTES/PERSIST confirmés personnellement."
   ],
   "blocages": [
     "Fiche propriétaire introuvable sur main: présente fiche de reprise créée sur branche dédiée et non fusionnée, à relire/faire valider avant adoption comme référence commune.",
     "Modèle spécialisé MOD-VERS-001 non retrouvé dans le dépôt central; références interactives locales des conversations non homologuées par un audit technique complet.",
     "Corpus: index central partiel et audit transversal des vers non exhaustif; contrôle du cours/site et des variantes proches restant à faire.",
     "Prototypes des 30 séries jumelles annoncés assemblés; audit littéraire et doublons non clos; recette navigateur non démontrée.",
-    "Identification du composant de destination, du mapping compétences et de la politique de progression P3a non démontrée; aucune intégration autorisée.",
     "P4: validation pédagogique globale attendue; P3b et P5b non exécutés.",
-    "PERSIST-01.P5 en cours chez Claude : exclure les fichiers/contrats de compte et conserver parcours, trophées, mémorisation, scores et historiques existants."
+    "PERSIST-01.P5 en cours chez Claude : exclure les fichiers/contrats de compte et conserver parcours, trophées, mémorisation, scores et historiques existants.",
+    "VERS-INT.02 : aucun point d’accueil compatible établi pour les 60 séries intégrales ; contrat mini-test de cinq questions incompatible, domaines/allowlists PERSIST fermés et réservés. Aucun contournement ni stockage concurrent.",
+    "VERS-INT.02 : trois passages réemployés (six vers), et 14 rapprochements exact/inclusion avec l’index partiel ; validation finale non documentée dans les 60 statuts du manifeste."
   ],
   "dependances": [
     "PROTO v5; recette commune P0–P5b",
@@ -361,6 +363,41 @@
         "P3b": "non exécuté",
         "P5b": "non exécuté"
       }
+    },
+    "VERS_INT_02": {
+      "date": "2026-12-13",
+      "rapport": "versification/VERS-INT-02-inventaire-et-raccordements.md",
+      "archive": "versification/archives/VERS-INT-01-20261213",
+      "archive_sha256": "52cd19e25aa1bf93c79cfeeafee7d0325533b0213acff59f1b27d1724def9065",
+      "sources": {
+        "html": 30,
+        "series": 60,
+        "questions": 306,
+        "zipEntries": 33,
+        "sha256_et_tailles": "30/30 conformes au manifeste",
+        "crc32": "33 entrées vérifiées"
+      },
+      "corpus": {
+        "repeatedVerses": 6,
+        "repeatedPassages": 3,
+        "indexMatches": 14,
+        "indexModified": false,
+        "limits": "fragments >= 4 mots, exact/inclusion seulement, pas collation littéraire ni variantes proches"
+      },
+      "versions": {
+        "ressources": "3c579cfd01c126b068555006c1ca75ef47736781",
+        "moteur": "bb2f581a0c5bbd4833386023c20ee52ea02aa65f",
+        "enseignant": "71386794ab47ec8c1632a66a51e03fc2a927b3a5",
+        "persistP5": "652da8e05c09f1272c4174b4f9635d66ca997b09"
+      },
+      "validation_pedagogique": "not_documented dans le manifeste ; ne pas assimiler autorisation technique et homologation",
+      "recette_navigateur": "non exécutée",
+      "anciens_controles": "non rejoués",
+      "integration": "0/60 ; bloquée par points communs réservés",
+      "conservation_sources": "effectuée ; archivage pédagogique définitif et mise à jour index non exécutés",
+      "comptes_et_progression": "aucun accès aux données ou test",
+      "preview_laboratoire": "non installé",
+      "modifiedScope": "sources archivées et documentation propriétaire uniquement"
     }
   },
   "publication": "Aucune fusion, intégration active, migration, ouverture de comptes ou déploiement. Fiche documentaire isolée en branche de travail.",

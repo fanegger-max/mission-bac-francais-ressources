@@ -1,0 +1,1054 @@
+{
+  "archiveSha256": "52cd19e25aa1bf93c79cfeeafee7d0325533b0213acff59f1b27d1724def9065",
+  "entries": [
+    {
+      "file": "prototypes/versification-01C-bleue.html",
+      "sha256": "a9e66eca41d26ddaf569e5baf92e445d6e63b63f410fdab43192b4cd7284ad20",
+      "bytes": 13823,
+      "crc32": "a40a61f1"
+    },
+    {
+      "file": "prototypes/versification-01C-verte.html",
+      "sha256": "2db8d373fed2ed10d0ca49d979b8b8a4523697184e97cd8162dc9832b85fd783",
+      "bytes": 14462,
+      "crc32": "07eefccc"
+    },
+    {
+      "file": "prototypes/versification-01C-violette.html",
+      "sha256": "b6edd158b300d7e714fc48c1f16da14b217c5a2e8520fd4682ff8bcb68dd4609",
+      "bytes": 13826,
+      "crc32": "1ce450ee"
+    },
+    {
+      "file": "prototypes/versification-02B-bleue.html",
+      "sha256": "338bc8b5ca99c44871980ee9a3337af399ea064ff9388846e85955f21c67e16d",
+      "bytes": 5663,
+      "crc32": "3e6ec638"
+    },
+    {
+      "file": "prototypes/versification-02B-verte-v3.html",
+      "sha256": "9b68c014d67f97e2413ac98048ccabcad1c1fb7b2179c8ced38e31317fd3a99c",
+      "bytes": 13221,
+      "crc32": "214060e2"
+    },
+    {
+      "file": "prototypes/versification-02B-violette-audit-v5.html",
+      "sha256": "e024736e1a2c94c5738fb6ec4a690957b6fad6d6d4b89d9fe9e76db6785a2d64",
+      "bytes": 14733,
+      "crc32": "98504c17"
+    },
+    {
+      "file": "prototypes/versification-03B-bleue.html",
+      "sha256": "0711fb6740fa18fdf71432eacea6c6554a5a55b3383e36ff07a567808605d041",
+      "bytes": 7103,
+      "crc32": "ad61c32d"
+    },
+    {
+      "file": "prototypes/versification-03B-verte-audit-v3.html",
+      "sha256": "9a5d2f5af9dddf1fbe228cb6a6528876c6519266527f92d1600fa53ef864fa4b",
+      "bytes": 7870,
+      "crc32": "e462ba67"
+    },
+    {
+      "file": "prototypes/versification-03B-violette-audit-v2.html",
+      "sha256": "490cd2aa0ad973402dffe8a16b7eb502138c7375f061359bce49be06ba068cac",
+      "bytes": 9626,
+      "crc32": "d14e4b0d"
+    },
+    {
+      "file": "prototypes/versification-04B-bleue.html",
+      "sha256": "f62e768c69591911d5b6c81dbf75852556135a151223820b98f8b1e6f81e853c",
+      "bytes": 4227,
+      "crc32": "03d22f0a"
+    },
+    {
+      "file": "prototypes/versification-04B-verte-audit-v3.html",
+      "sha256": "e4b8fb47b2df14835062cb721107082433941a8e8192e60059c609e79be8ae35",
+      "bytes": 5422,
+      "crc32": "00773d97"
+    },
+    {
+      "file": "prototypes/versification-04B-violette.html",
+      "sha256": "c93cb1553e0340b7546771ae4605448946b78d17998025af1e888bbef9c4a698",
+      "bytes": 5173,
+      "crc32": "5366cb0d"
+    },
+    {
+      "file": "prototypes/versification-05B-bleue.html",
+      "sha256": "476229f4bedcd85e5a4227f1948662510b59e1e52f52315db4675690401ed2be",
+      "bytes": 4347,
+      "crc32": "2e94d621"
+    },
+    {
+      "file": "prototypes/versification-05B-verte-audit-v5.html",
+      "sha256": "ac7d455855ac34fad1c5169d6047686955333e64d7384fecc521710e44796b56",
+      "bytes": 5422,
+      "crc32": "18885798"
+    },
+    {
+      "file": "prototypes/versification-05B-violette.html",
+      "sha256": "29c19cc0765b94f8f6f66c6fc972fbd764a52ee1461243dea7a1fbcfc115ab4f",
+      "bytes": 5352,
+      "crc32": "1cde913d"
+    },
+    {
+      "file": "prototypes/versification-06B-bleue-v2.html",
+      "sha256": "a86c4a0449bb252ed06aefac638278e7a9e9a3533131427f818464e47a407fe0",
+      "bytes": 7914,
+      "crc32": "aed71a67"
+    },
+    {
+      "file": "prototypes/versification-06B-verte-v2.html",
+      "sha256": "f517708c3a17597e5ac655f8120ff0df79e635da9060715e886830faeeab7f02",
+      "bytes": 8125,
+      "crc32": "8dd0b945"
+    },
+    {
+      "file": "prototypes/versification-06B-violette-v2.html",
+      "sha256": "ba045a6c01e9c690de81d07bd8e089114a4903e78ef7d1b0e2723add3a5a83d0",
+      "bytes": 8802,
+      "crc32": "14bb28d2"
+    },
+    {
+      "file": "prototypes/versification-07B-bleue.html",
+      "sha256": "2d9841c9b15ab7cff772c979f56c91bb77c726753a26e4b64ef44197f8326547",
+      "bytes": 10075,
+      "crc32": "b77a813a"
+    },
+    {
+      "file": "prototypes/versification-07B-verte.html",
+      "sha256": "f60def841503e9c63074126a94b19459331faacc15c293732cac2deaee56576e",
+      "bytes": 10756,
+      "crc32": "120e6c7e"
+    },
+    {
+      "file": "prototypes/versification-07B-violette-v5.html",
+      "sha256": "5279b1c9af9a4da6796dc468aa0dee7bcb3016a69a77abafe192e79ffe82f291",
+      "bytes": 11494,
+      "crc32": "9a9077f8"
+    },
+    {
+      "file": "prototypes/versification-08A-bleue.html",
+      "sha256": "892d06be2b615730476c1bce64d4f880629b767f398553501e3f5d574c4762e5",
+      "bytes": 7628,
+      "crc32": "ebf2b872"
+    },
+    {
+      "file": "prototypes/versification-08A-verte-v2.html",
+      "sha256": "9c5e1287c6d92802a60b9b7cc040e985f54c4183c8071ca3eb367734eb1941f3",
+      "bytes": 9019,
+      "crc32": "f80608ed"
+    },
+    {
+      "file": "prototypes/versification-08A-violette-v2.html",
+      "sha256": "c4b8011fb5d62c87600fa975a353e9f50d28c1959ea1af6c2122596cd438c5a0",
+      "bytes": 9566,
+      "crc32": "e5dd3130"
+    },
+    {
+      "file": "prototypes/versification-08B-bleue.html",
+      "sha256": "e8910b675f16cd55003d1a9197f3c550e01e3d240b7e5bc7ef779b24345e48bf",
+      "bytes": 5892,
+      "crc32": "f599c049"
+    },
+    {
+      "file": "prototypes/versification-08B-verte-corpus-v2.html",
+      "sha256": "509810b5ee3dc2ff66bc8646f0dfa4df304d1f3987d0d3538d678508d2b56466",
+      "bytes": 11752,
+      "crc32": "317fc2ca"
+    },
+    {
+      "file": "prototypes/versification-08B-violette.html",
+      "sha256": "8845684fa96e0856f16106166e3b9fd467ece21e3a73d793ca492f282d1a30b5",
+      "bytes": 7208,
+      "crc32": "222d0966"
+    },
+    {
+      "file": "prototypes/versification-09B-bleue-v3.html",
+      "sha256": "415107f0c41a748c64fe4d7f1a2237d9a78bb71fa20bfe515470cd252975acbc",
+      "bytes": 8067,
+      "crc32": "4b3c5acd"
+    },
+    {
+      "file": "prototypes/versification-09B-verte-v11.html",
+      "sha256": "eccdc84548e7fcb25659000f377aff8cc85ad1b433078abf33cbb84bc29b302d",
+      "bytes": 11768,
+      "crc32": "50448a41"
+    },
+    {
+      "file": "prototypes/versification-09B-violette-v2.html",
+      "sha256": "12b5353e1589b3c39c87407764974ff6ab2544f5441781fccf83702ff4aac5d9",
+      "bytes": 8651,
+      "crc32": "b48cf8de"
+    },
+    {
+      "file": "atelier-validation-versification.html",
+      "sha256": "f21d30e65c79d86a8220a6ea5ed33ad24299c77c6e77e8b96841cafd95de3dd4",
+      "bytes": 362657,
+      "crc32": "374fe678"
+    },
+    {
+      "file": "VERS-INT-01-manifeste.json",
+      "sha256": "3110da9ade8dd062b767d2c6919ac5c0d9a42a99b325ae166b507901c04f3dab",
+      "bytes": 20912,
+      "crc32": "0bae073c"
+    },
+    {
+      "file": "VERS-INT-01-bilan.md",
+      "sha256": "4b142f7675a2d172a4f51c68c31055128718732265502b04c73aeb288c8b3feb",
+      "bytes": 2803,
+      "crc32": "4c69dba7"
+    }
+  ],
+  "inventory": [
+    {
+      "module": "VERS-01",
+      "level": "bleue",
+      "support": "moteur",
+      "file": "versification-01C-bleue.html",
+      "sourceManifestId": "VERS-01-BLEUE",
+      "questions": 6,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-01",
+      "level": "bleue",
+      "support": "enseignant",
+      "file": "versification-01C-bleue.html",
+      "sourceManifestId": "VERS-01-BLEUE",
+      "questions": 6,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-01",
+      "level": "verte",
+      "support": "moteur",
+      "file": "versification-01C-verte.html",
+      "sourceManifestId": "VERS-01-VERTE",
+      "questions": 6,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-01",
+      "level": "verte",
+      "support": "enseignant",
+      "file": "versification-01C-verte.html",
+      "sourceManifestId": "VERS-01-VERTE",
+      "questions": 6,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-01",
+      "level": "violette",
+      "support": "moteur",
+      "file": "versification-01C-violette.html",
+      "sourceManifestId": "VERS-01-VIOLETTE",
+      "questions": 6,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-01",
+      "level": "violette",
+      "support": "enseignant",
+      "file": "versification-01C-violette.html",
+      "sourceManifestId": "VERS-01-VIOLETTE",
+      "questions": 6,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-02",
+      "level": "bleue",
+      "support": "moteur",
+      "file": "versification-02B-bleue.html",
+      "sourceManifestId": "VERS-02-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-02",
+      "level": "bleue",
+      "support": "enseignant",
+      "file": "versification-02B-bleue.html",
+      "sourceManifestId": "VERS-02-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-02",
+      "level": "verte",
+      "support": "moteur",
+      "file": "versification-02B-verte-v3.html",
+      "sourceManifestId": "VERS-02-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-02",
+      "level": "verte",
+      "support": "enseignant",
+      "file": "versification-02B-verte-v3.html",
+      "sourceManifestId": "VERS-02-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-02",
+      "level": "violette",
+      "support": "moteur",
+      "file": "versification-02B-violette-audit-v5.html",
+      "sourceManifestId": "VERS-02-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-02",
+      "level": "violette",
+      "support": "enseignant",
+      "file": "versification-02B-violette-audit-v5.html",
+      "sourceManifestId": "VERS-02-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-03",
+      "level": "bleue",
+      "support": "moteur",
+      "file": "versification-03B-bleue.html",
+      "sourceManifestId": "VERS-03-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-03",
+      "level": "bleue",
+      "support": "enseignant",
+      "file": "versification-03B-bleue.html",
+      "sourceManifestId": "VERS-03-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-03",
+      "level": "verte",
+      "support": "moteur",
+      "file": "versification-03B-verte-audit-v3.html",
+      "sourceManifestId": "VERS-03-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-03",
+      "level": "verte",
+      "support": "enseignant",
+      "file": "versification-03B-verte-audit-v3.html",
+      "sourceManifestId": "VERS-03-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-03",
+      "level": "violette",
+      "support": "moteur",
+      "file": "versification-03B-violette-audit-v2.html",
+      "sourceManifestId": "VERS-03-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-03",
+      "level": "violette",
+      "support": "enseignant",
+      "file": "versification-03B-violette-audit-v2.html",
+      "sourceManifestId": "VERS-03-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-04",
+      "level": "bleue",
+      "support": "moteur",
+      "file": "versification-04B-bleue.html",
+      "sourceManifestId": "VERS-04-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-04",
+      "level": "bleue",
+      "support": "enseignant",
+      "file": "versification-04B-bleue.html",
+      "sourceManifestId": "VERS-04-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-04",
+      "level": "verte",
+      "support": "moteur",
+      "file": "versification-04B-verte-audit-v3.html",
+      "sourceManifestId": "VERS-04-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-04",
+      "level": "verte",
+      "support": "enseignant",
+      "file": "versification-04B-verte-audit-v3.html",
+      "sourceManifestId": "VERS-04-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-04",
+      "level": "violette",
+      "support": "moteur",
+      "file": "versification-04B-violette.html",
+      "sourceManifestId": "VERS-04-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-04",
+      "level": "violette",
+      "support": "enseignant",
+      "file": "versification-04B-violette.html",
+      "sourceManifestId": "VERS-04-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-05",
+      "level": "bleue",
+      "support": "moteur",
+      "file": "versification-05B-bleue.html",
+      "sourceManifestId": "VERS-05-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-05",
+      "level": "bleue",
+      "support": "enseignant",
+      "file": "versification-05B-bleue.html",
+      "sourceManifestId": "VERS-05-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-05",
+      "level": "verte",
+      "support": "moteur",
+      "file": "versification-05B-verte-audit-v5.html",
+      "sourceManifestId": "VERS-05-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-05",
+      "level": "verte",
+      "support": "enseignant",
+      "file": "versification-05B-verte-audit-v5.html",
+      "sourceManifestId": "VERS-05-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-05",
+      "level": "violette",
+      "support": "moteur",
+      "file": "versification-05B-violette.html",
+      "sourceManifestId": "VERS-05-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-05",
+      "level": "violette",
+      "support": "enseignant",
+      "file": "versification-05B-violette.html",
+      "sourceManifestId": "VERS-05-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-06",
+      "level": "bleue",
+      "support": "moteur",
+      "file": "versification-06B-bleue-v2.html",
+      "sourceManifestId": "VERS-06-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-06",
+      "level": "bleue",
+      "support": "enseignant",
+      "file": "versification-06B-bleue-v2.html",
+      "sourceManifestId": "VERS-06-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-06",
+      "level": "verte",
+      "support": "moteur",
+      "file": "versification-06B-verte-v2.html",
+      "sourceManifestId": "VERS-06-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-06",
+      "level": "verte",
+      "support": "enseignant",
+      "file": "versification-06B-verte-v2.html",
+      "sourceManifestId": "VERS-06-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-06",
+      "level": "violette",
+      "support": "moteur",
+      "file": "versification-06B-violette-v2.html",
+      "sourceManifestId": "VERS-06-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-06",
+      "level": "violette",
+      "support": "enseignant",
+      "file": "versification-06B-violette-v2.html",
+      "sourceManifestId": "VERS-06-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-07",
+      "level": "bleue",
+      "support": "moteur",
+      "file": "versification-07B-bleue.html",
+      "sourceManifestId": "VERS-07-BLEUE",
+      "questions": 3,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-07",
+      "level": "bleue",
+      "support": "enseignant",
+      "file": "versification-07B-bleue.html",
+      "sourceManifestId": "VERS-07-BLEUE",
+      "questions": 3,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-07",
+      "level": "verte",
+      "support": "moteur",
+      "file": "versification-07B-verte.html",
+      "sourceManifestId": "VERS-07-VERTE",
+      "questions": 6,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-07",
+      "level": "verte",
+      "support": "enseignant",
+      "file": "versification-07B-verte.html",
+      "sourceManifestId": "VERS-07-VERTE",
+      "questions": 6,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-07",
+      "level": "violette",
+      "support": "moteur",
+      "file": "versification-07B-violette-v5.html",
+      "sourceManifestId": "VERS-07-VIOLETTE",
+      "questions": 6,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-07",
+      "level": "violette",
+      "support": "enseignant",
+      "file": "versification-07B-violette-v5.html",
+      "sourceManifestId": "VERS-07-VIOLETTE",
+      "questions": 6,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08A",
+      "level": "bleue",
+      "support": "moteur",
+      "file": "versification-08A-bleue.html",
+      "sourceManifestId": "VERS-08-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08A",
+      "level": "bleue",
+      "support": "enseignant",
+      "file": "versification-08A-bleue.html",
+      "sourceManifestId": "VERS-08-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08A",
+      "level": "verte",
+      "support": "moteur",
+      "file": "versification-08A-verte-v2.html",
+      "sourceManifestId": "VERS-08-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08A",
+      "level": "verte",
+      "support": "enseignant",
+      "file": "versification-08A-verte-v2.html",
+      "sourceManifestId": "VERS-08-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08A",
+      "level": "violette",
+      "support": "moteur",
+      "file": "versification-08A-violette-v2.html",
+      "sourceManifestId": "VERS-08-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08A",
+      "level": "violette",
+      "support": "enseignant",
+      "file": "versification-08A-violette-v2.html",
+      "sourceManifestId": "VERS-08-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08B",
+      "level": "bleue",
+      "support": "moteur",
+      "file": "versification-08B-bleue.html",
+      "sourceManifestId": "VERS-09-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08B",
+      "level": "bleue",
+      "support": "enseignant",
+      "file": "versification-08B-bleue.html",
+      "sourceManifestId": "VERS-09-BLEUE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08B",
+      "level": "verte",
+      "support": "moteur",
+      "file": "versification-08B-verte-corpus-v2.html",
+      "sourceManifestId": "VERS-09-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08B",
+      "level": "verte",
+      "support": "enseignant",
+      "file": "versification-08B-verte-corpus-v2.html",
+      "sourceManifestId": "VERS-09-VERTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08B",
+      "level": "violette",
+      "support": "moteur",
+      "file": "versification-08B-violette.html",
+      "sourceManifestId": "VERS-09-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-08B",
+      "level": "violette",
+      "support": "enseignant",
+      "file": "versification-08B-violette.html",
+      "sourceManifestId": "VERS-09-VIOLETTE",
+      "questions": 4,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-09",
+      "level": "bleue",
+      "support": "moteur",
+      "file": "versification-09B-bleue-v3.html",
+      "sourceManifestId": "VERS-10-BLEUE",
+      "questions": 12,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-09",
+      "level": "bleue",
+      "support": "enseignant",
+      "file": "versification-09B-bleue-v3.html",
+      "sourceManifestId": "VERS-10-BLEUE",
+      "questions": 12,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-09",
+      "level": "verte",
+      "support": "moteur",
+      "file": "versification-09B-verte-v11.html",
+      "sourceManifestId": "VERS-10-VERTE",
+      "questions": 12,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-09",
+      "level": "verte",
+      "support": "enseignant",
+      "file": "versification-09B-verte-v11.html",
+      "sourceManifestId": "VERS-10-VERTE",
+      "questions": 12,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-09",
+      "level": "violette",
+      "support": "moteur",
+      "file": "versification-09B-violette-v2.html",
+      "sourceManifestId": "VERS-10-VIOLETTE",
+      "questions": 12,
+      "approval": "not_documented"
+    },
+    {
+      "module": "VERS-09",
+      "level": "violette",
+      "support": "enseignant",
+      "file": "versification-09B-violette-v2.html",
+      "sourceManifestId": "VERS-10-VIOLETTE",
+      "questions": 12,
+      "approval": "not_documented"
+    }
+  ],
+  "totalSeries": 60,
+  "totalQuestionInstances": 306,
+  "pedagogicalApproval": "not_documented_in_source_manifest",
+  "corpusCheck": {
+    "method": "Extraction statique des supports, comparaison exacte normalisée/inclusion, fragments >= 4 mots ; seuil technique de ce relevé uniquement, aucune homologation. Pas de variantes proches ni vérification littéraire.",
+    "indexBlob": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+    "indexEntries": 338,
+    "repeats": [
+      {
+        "key": "qui suivent indolents compagnons de voyage",
+        "occurrences": [
+          {
+            "module": "VERS-03",
+            "level": "verte",
+            "support": "enseignant",
+            "question": 4,
+            "text": "Qui suivent, indolents compagnons de voyage",
+            "key": "qui suivent indolents compagnons de voyage",
+            "file": "versification-03B-verte-audit-v3.html"
+          },
+          {
+            "module": "VERS-07",
+            "level": "verte",
+            "support": "enseignant",
+            "question": 4,
+            "text": "Qui suivent, indolents compagnons de voyage,",
+            "key": "qui suivent indolents compagnons de voyage",
+            "file": "versification-07B-verte.html"
+          }
+        ]
+      },
+      {
+        "key": "le navire glissant sur les gouffres amers",
+        "occurrences": [
+          {
+            "module": "VERS-03",
+            "level": "verte",
+            "support": "enseignant",
+            "question": 4,
+            "text": "Le navire glissant sur les gouffres amers",
+            "key": "le navire glissant sur les gouffres amers",
+            "file": "versification-03B-verte-audit-v3.html"
+          },
+          {
+            "module": "VERS-07",
+            "level": "verte",
+            "support": "enseignant",
+            "question": 4,
+            "text": "Le navire glissant sur les gouffres amers.",
+            "key": "le navire glissant sur les gouffres amers",
+            "file": "versification-07B-verte.html"
+          }
+        ]
+      },
+      {
+        "key": "petit poucet rêveur j égrenais dans ma course",
+        "occurrences": [
+          {
+            "module": "VERS-03",
+            "level": "violette",
+            "support": "enseignant",
+            "question": 2,
+            "text": "— Petit-Poucet rêveur, j’égrenais dans ma course",
+            "key": "petit poucet rêveur j égrenais dans ma course",
+            "file": "versification-03B-violette-audit-v2.html"
+          },
+          {
+            "module": "VERS-07",
+            "level": "verte",
+            "support": "enseignant",
+            "question": 5,
+            "text": "Petit-Poucet rêveur, j’égrenais dans ma course",
+            "key": "petit poucet rêveur j égrenais dans ma course",
+            "file": "versification-07B-verte.html"
+          }
+        ]
+      },
+      {
+        "key": "des rimes mon auberge était à la grande ourse",
+        "occurrences": [
+          {
+            "module": "VERS-03",
+            "level": "violette",
+            "support": "enseignant",
+            "question": 2,
+            "text": "Des rimes. Mon auberge était à la Grande-Ourse.",
+            "key": "des rimes mon auberge était à la grande ourse",
+            "file": "versification-03B-violette-audit-v2.html"
+          },
+          {
+            "module": "VERS-07",
+            "level": "verte",
+            "support": "enseignant",
+            "question": 5,
+            "text": "Des rimes. Mon auberge était à la Grande-Ourse.",
+            "key": "des rimes mon auberge était à la grande ourse",
+            "file": "versification-07B-verte.html"
+          }
+        ]
+      },
+      {
+        "key": "à l histoire qu il va continuer la loi",
+        "occurrences": [
+          {
+            "module": "VERS-07",
+            "level": "verte",
+            "support": "moteur",
+            "question": 6,
+            "text": "À l’histoire qu’il va continuer. La loi",
+            "key": "à l histoire qu il va continuer la loi",
+            "file": "versification-07B-verte.html"
+          },
+          {
+            "module": "VERS-09",
+            "level": "verte",
+            "support": "moteur",
+            "question": 12,
+            "text": "À l’histoire qu’il va continuer. La loi",
+            "key": "à l histoire qu il va continuer la loi",
+            "file": "versification-09B-verte-v11.html"
+          }
+        ]
+      },
+      {
+        "key": "veut qu il soit seul pendant la nuit qui le fait roi",
+        "occurrences": [
+          {
+            "module": "VERS-07",
+            "level": "verte",
+            "support": "moteur",
+            "question": 6,
+            "text": "Veut qu’il soit seul pendant la nuit qui le fait roi.",
+            "key": "veut qu il soit seul pendant la nuit qui le fait roi",
+            "file": "versification-07B-verte.html"
+          },
+          {
+            "module": "VERS-09",
+            "level": "verte",
+            "support": "moteur",
+            "question": 12,
+            "text": "Veut qu’il soit seul pendant la nuit qui le fait roi.",
+            "key": "veut qu il soit seul pendant la nuit qui le fait roi",
+            "file": "versification-09B-verte-v11.html"
+          }
+        ]
+      }
+    ],
+    "indexMatches": [
+      {
+        "candidate": {
+          "module": "VERS-01",
+          "level": "verte",
+          "support": "moteur",
+          "question": 1,
+          "text": "La Cigale, ayant chanté,"
+        },
+        "indexId": "corpus-sub-04-verte-09",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-01",
+          "level": "verte",
+          "support": "enseignant",
+          "question": 4,
+          "text": "Se trouva fort dépourvue"
+        },
+        "indexId": "corpus-sub-04-verte-09",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-01",
+          "level": "violette",
+          "support": "moteur",
+          "question": 5,
+          "text": "Mignonne, allons voir si la rose"
+        },
+        "indexId": "corpus-sub-04-violette-12",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-01",
+          "level": "violette",
+          "support": "enseignant",
+          "question": 4,
+          "text": "Qui ce matin avait déclose"
+        },
+        "indexId": "corpus-sub-04-violette-12",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-02",
+          "level": "violette",
+          "support": "moteur",
+          "question": 1,
+          "text": "Je fis souffler un vent révolutionnaire."
+        },
+        "indexId": "corpus-wp-pc-1-04",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-08A",
+          "level": "verte",
+          "support": "moteur",
+          "question": 2,
+          "text": "Elle essuya ses pieds à l’herbe de la rive ;"
+        },
+        "indexId": "corpus-wp-pc-1-02",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-08A",
+          "level": "verte",
+          "support": "moteur",
+          "question": 2,
+          "text": "Elle me regarda pour la seconde fois,"
+        },
+        "indexId": "corpus-wp-pc-1-02",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-08A",
+          "level": "verte",
+          "support": "moteur",
+          "question": 2,
+          "text": "Et la belle folâtre alors devint pensive."
+        },
+        "indexId": "corpus-wp-pc-1-02",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-08A",
+          "level": "verte",
+          "support": "enseignant",
+          "question": 2,
+          "text": "Je vis venir à moi, dans les grands roseaux verts,"
+        },
+        "indexId": "corpus-wp-pc-1-06",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-08A",
+          "level": "verte",
+          "support": "enseignant",
+          "question": 2,
+          "text": "La belle fille heureuse, effarée et sauvage,"
+        },
+        "indexId": "corpus-wp-pc-1-06",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-08A",
+          "level": "verte",
+          "support": "enseignant",
+          "question": 2,
+          "text": "Ses cheveux dans ses yeux, et riant au travers."
+        },
+        "indexId": "corpus-wp-pc-1-06",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-08A",
+          "level": "verte",
+          "support": "enseignant",
+          "question": 4,
+          "text": "Moi qui passais par là, je crus voir une fée,"
+        },
+        "indexId": "corpus-wp-pc-4-04",
+        "kind": "exact"
+      },
+      {
+        "candidate": {
+          "module": "VERS-08A",
+          "level": "verte",
+          "support": "enseignant",
+          "question": 4,
+          "text": "Elle me regarda de ce regard suprême"
+        },
+        "indexId": "corpus-wp-pc-3-01",
+        "kind": "inclusion"
+      },
+      {
+        "candidate": {
+          "module": "VERS-08A",
+          "level": "verte",
+          "support": "enseignant",
+          "question": 4,
+          "text": "Qui reste à la beauté quand nous en triomphons,"
+        },
+        "indexId": "corpus-wp-pc-3-01",
+        "kind": "inclusion"
+      }
+    ]
+  },
+  "testsNotReplayed": [
+    "30 analyses syntaxiques annoncées dans le manifeste",
+    "comparaison historique atelier/prototypes"
+  ],
+  "applicationIntegrated": false
+}

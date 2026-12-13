@@ -1,0 +1,694 @@
+{
+  "schema": "VERS-INT.01-archive-inventaire-local-v1",
+  "source": "atelier-validation-versification.html",
+  "date": "2026-12-13",
+  "scope": "prototypes autonomes; ne constitue pas un contrat de persistance ni un index central",
+  "total_modules": 10,
+  "total_html_files": 30,
+  "total_individual_versions": 60,
+  "entries": [
+    {
+      "id": "VERS-01-BLEUE",
+      "module": "Décompte syllabique",
+      "level": "bleue",
+      "file": "versification-01C-bleue.html",
+      "sha256": "a9e66eca41d26ddaf569e5baf92e445d6e63b63f410fdab43192b4cd7284ad20",
+      "bytes": 13823,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-01-VERTE",
+      "module": "Décompte syllabique",
+      "level": "verte",
+      "file": "versification-01C-verte.html",
+      "sha256": "2db8d373fed2ed10d0ca49d979b8b8a4523697184e97cd8162dc9832b85fd783",
+      "bytes": 14462,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-01-VIOLETTE",
+      "module": "Décompte syllabique",
+      "level": "violette",
+      "file": "versification-01C-violette.html",
+      "sha256": "b6edd158b300d7e714fc48c1f16da14b217c5a2e8520fd4682ff8bcb68dd4609",
+      "bytes": 13826,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-02-BLEUE",
+      "module": "Diérèse et synérèse",
+      "level": "bleue",
+      "file": "versification-02B-bleue.html",
+      "sha256": "338bc8b5ca99c44871980ee9a3337af399ea064ff9388846e85955f21c67e16d",
+      "bytes": 5663,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-02-VERTE",
+      "module": "Diérèse et synérèse",
+      "level": "verte",
+      "file": "versification-02B-verte-v3.html",
+      "sha256": "9b68c014d67f97e2413ac98048ccabcad1c1fb7b2179c8ced38e31317fd3a99c",
+      "bytes": 13221,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-02-VIOLETTE",
+      "module": "Diérèse et synérèse",
+      "level": "violette",
+      "file": "versification-02B-violette-audit-v5.html",
+      "sha256": "e024736e1a2c94c5738fb6ec4a690957b6fad6d6d4b89d9fe9e76db6785a2d64",
+      "bytes": 14733,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-03-BLEUE",
+      "module": "Disposition des rimes",
+      "level": "bleue",
+      "file": "versification-03B-bleue.html",
+      "sha256": "0711fb6740fa18fdf71432eacea6c6554a5a55b3383e36ff07a567808605d041",
+      "bytes": 7103,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-03-VERTE",
+      "module": "Disposition des rimes",
+      "level": "verte",
+      "file": "versification-03B-verte-audit-v3.html",
+      "sha256": "9a5d2f5af9dddf1fbe228cb6a6528876c6519266527f92d1600fa53ef864fa4b",
+      "bytes": 7870,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-03-VIOLETTE",
+      "module": "Disposition des rimes",
+      "level": "violette",
+      "file": "versification-03B-violette-audit-v2.html",
+      "sha256": "490cd2aa0ad973402dffe8a16b7eb502138c7375f061359bce49be06ba068cac",
+      "bytes": 9626,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-04-BLEUE",
+      "module": "Richesse des rimes",
+      "level": "bleue",
+      "file": "versification-04B-bleue.html",
+      "sha256": "f62e768c69591911d5b6c81dbf75852556135a151223820b98f8b1e6f81e853c",
+      "bytes": 4227,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-04-VERTE",
+      "module": "Richesse des rimes",
+      "level": "verte",
+      "file": "versification-04B-verte-audit-v3.html",
+      "sha256": "e4b8fb47b2df14835062cb721107082433941a8e8192e60059c609e79be8ae35",
+      "bytes": 5422,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-04-VIOLETTE",
+      "module": "Richesse des rimes",
+      "level": "violette",
+      "file": "versification-04B-violette.html",
+      "sha256": "c93cb1553e0340b7546771ae4605448946b78d17998025af1e888bbef9c4a698",
+      "bytes": 5173,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-05-BLEUE",
+      "module": "Genre des rimes",
+      "level": "bleue",
+      "file": "versification-05B-bleue.html",
+      "sha256": "476229f4bedcd85e5a4227f1948662510b59e1e52f52315db4675690401ed2be",
+      "bytes": 4347,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-05-VERTE",
+      "module": "Genre des rimes",
+      "level": "verte",
+      "file": "versification-05B-verte-audit-v5.html",
+      "sha256": "ac7d455855ac34fad1c5169d6047686955333e64d7384fecc521710e44796b56",
+      "bytes": 5422,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-05-VIOLETTE",
+      "module": "Genre des rimes",
+      "level": "violette",
+      "file": "versification-05B-violette.html",
+      "sha256": "29c19cc0765b94f8f6f66c6fc972fbd764a52ee1461243dea7a1fbcfc115ab4f",
+      "bytes": 5352,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-06-BLEUE",
+      "module": "Césure et hémistiches",
+      "level": "bleue",
+      "file": "versification-06B-bleue-v2.html",
+      "sha256": "a86c4a0449bb252ed06aefac638278e7a9e9a3533131427f818464e47a407fe0",
+      "bytes": 7914,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-06-VERTE",
+      "module": "Césure et hémistiches",
+      "level": "verte",
+      "file": "versification-06B-verte-v2.html",
+      "sha256": "f517708c3a17597e5ac655f8120ff0df79e635da9060715e886830faeeab7f02",
+      "bytes": 8125,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-06-VIOLETTE",
+      "module": "Césure et hémistiches",
+      "level": "violette",
+      "file": "versification-06B-violette-v2.html",
+      "sha256": "ba045a6c01e9c690de81d07bd8e089114a4903e78ef7d1b0e2723add3a5a83d0",
+      "bytes": 8802,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-07-BLEUE",
+      "module": "Enjambement, rejet et contre-rejet",
+      "level": "bleue",
+      "file": "versification-07B-bleue.html",
+      "sha256": "2d9841c9b15ab7cff772c979f56c91bb77c726753a26e4b64ef44197f8326547",
+      "bytes": 10075,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-07-VERTE",
+      "module": "Enjambement, rejet et contre-rejet",
+      "level": "verte",
+      "file": "versification-07B-verte.html",
+      "sha256": "f60def841503e9c63074126a94b19459331faacc15c293732cac2deaee56576e",
+      "bytes": 10756,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-07-VIOLETTE",
+      "module": "Enjambement, rejet et contre-rejet",
+      "level": "violette",
+      "file": "versification-07B-violette-v5.html",
+      "sha256": "5279b1c9af9a4da6796dc468aa0dee7bcb3016a69a77abafe192e79ffe82f291",
+      "bytes": 11494,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-08-BLEUE",
+      "module": "Strophes",
+      "level": "bleue",
+      "file": "versification-08A-bleue.html",
+      "sha256": "892d06be2b615730476c1bce64d4f880629b767f398553501e3f5d574c4762e5",
+      "bytes": 7628,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-08-VERTE",
+      "module": "Strophes",
+      "level": "verte",
+      "file": "versification-08A-verte-v2.html",
+      "sha256": "9c5e1287c6d92802a60b9b7cc040e985f54c4183c8071ca3eb367734eb1941f3",
+      "bytes": 9019,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-08-VIOLETTE",
+      "module": "Strophes",
+      "level": "violette",
+      "file": "versification-08A-violette-v2.html",
+      "sha256": "c4b8011fb5d62c87600fa975a353e9f50d28c1959ea1af6c2122596cd438c5a0",
+      "bytes": 9566,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-09-BLEUE",
+      "module": "Formes poétiques",
+      "level": "bleue",
+      "file": "versification-08B-bleue.html",
+      "sha256": "e8910b675f16cd55003d1a9197f3c550e01e3d240b7e5bc7ef779b24345e48bf",
+      "bytes": 5892,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-09-VERTE",
+      "module": "Formes poétiques",
+      "level": "verte",
+      "file": "versification-08B-verte-corpus-v2.html",
+      "sha256": "509810b5ee3dc2ff66bc8646f0dfa4df304d1f3987d0d3538d678508d2b56466",
+      "bytes": 11752,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-09-VIOLETTE",
+      "module": "Formes poétiques",
+      "level": "violette",
+      "file": "versification-08B-violette.html",
+      "sha256": "8845684fa96e0856f16106166e3b9fd467ece21e3a73d793ca492f282d1a30b5",
+      "bytes": 7208,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-10-BLEUE",
+      "module": "Bilan général",
+      "level": "bleue",
+      "file": "versification-09B-bleue-v3.html",
+      "sha256": "415107f0c41a748c64fe4d7f1a2237d9a78bb71fa20bfe515470cd252975acbc",
+      "bytes": 8067,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-10-VERTE",
+      "module": "Bilan général",
+      "level": "verte",
+      "file": "versification-09B-verte-v11.html",
+      "sha256": "eccdc84548e7fcb25659000f377aff8cc85ad1b433078abf33cbb84bc29b302d",
+      "bytes": 11768,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    },
+    {
+      "id": "VERS-10-VIOLETTE",
+      "module": "Bilan général",
+      "level": "violette",
+      "file": "versification-09B-violette-v2.html",
+      "sha256": "12b5353e1589b3c39c87407764974ff6ab2544f5441781fccf83702ff4aac5d9",
+      "bytes": 8651,
+      "embedded_source_identical": true,
+      "javascript_syntax": "ok",
+      "tools": [
+        {
+          "id": "moteur",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        },
+        {
+          "id": "enseignant",
+          "pedagogical_final_approval": "not_documented",
+          "application_integrated": false
+        }
+      ]
+    }
+  ],
+  "blocking_issues": [
+    {
+      "id": "P4",
+      "issue": "Absence de validation pédagogique finale enregistrée et récupérée pour chacune des 60 versions"
+    },
+    {
+      "id": "P1",
+      "issue": "Revue corpus non achevée; VERS-09 vert moteur question 12 réemploie le passage Éviradnus"
+    },
+    {
+      "id": "P3a",
+      "issue": "Pas de correspondance vérifiée avec les composants et contrats de persistance actuellement en cours dans PERSIST-01.P5"
+    },
+    {
+      "id": "P3b",
+      "issue": "Tests navigateur et tests de scores compte individuel non exécutés"
+    }
+  ],
+  "exclusions": [
+    "Ne pas remplacer data/catalogue.json des applications",
+    "Ne pas utiliser les localStorage des prototypes pour écrire dans des comptes",
+    "Ne pas modifier les branches de Claude"
+  ]
+}
