@@ -344,6 +344,38 @@ La recette personnelle est à faire.
   - laboratoire : 5 fichiers installés après sauvegarde (fichiers, base, empreinte V7) ; P5d 25/25 ; empreinte V7 identique.
 - **Branches :** moteur `ergo/02-finalisation` `4b89ab8` ; INFRA `ergo/02-lexique-harmonise` `fe278dd`. Aucune fusion.
 
-**Suite :** recette personnelle d'ERGO-02B et du lexique.
+**Recette personnelle :** l'utilisatrice a validé les 17 contrôles d'ERGO-02B et du lexique.
 
-[Rapport ERGO-02](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/06f03b3d062e82f56093e3a1079a3826152542b9/documentation/ERGO-02-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
+**ERGO-02V — versification intégrée en aperçu, jumeaux séparés (installé) :**
+- **Règle permanente de l'enseignante.** Le moteur ne reçoit que le jumeau de révision autonome. Le jumeau de l'espace enseignant est un fichier distinct, jamais servi par le moteur : ni données enseignant, ni bascule, ni mention des jumeaux ou mention technique. Les prototypes réunissant les deux supports restent archivés pour la conception. La règle est consignée à trois endroits :
+  - PROTO-09 du protocole de production ;
+  - `exercices-interactifs/LISEZMOI.md` ;
+  - le contrat additif.
+
+  L'assemblage refuse toute série non conforme.
+- **Séparation :** les 30 prototypes donnent 60 jumeaux (`versification/jumeaux/`). Les banques sont copiées à l'identique, les originaux ne sont pas modifiés et le relevé figure dans `separation.json`.
+- **Intégration :** dix exercices, VERS-01 à VERS-09 (30 séries), sont rattachés à la versification ; VERS-08B l'est aussi au sonnet.
+  - Tous sont **en aperçu** : aucune validation pédagogique finale n'est documentée.
+  - Ils passeront en `publie` sur validation de l'enseignante, avec la preuve dans la déclaration.
+  - Les anciens exercices des notions sont conservés.
+- **Validations manquantes :**
+  - validation finale P4 des 30 séries du moteur, puis des 30 séries de l'espace enseignant ;
+  - contrôle du corpus P1.
+- **Réserves** (relevé de Codex, non réaudité, détaillé dans `versification/jumeaux/LISEZMOI.md`) :
+  - le passage *Éviradnus* est réemployé dans le moteur (VERS-07 verte Q6 et VERS-09 verte Q12) ;
+  - deux autres passages réemployés ne figurent plus que dans l'espace enseignant ;
+  - 14 rapprochements avec l'index ;
+  - plusieurs séries sont marquées « à valider » ou « provisoire » par leurs auteurs ;
+  - des remarques d'audit portent sur VERS-09.
+- **Constats :**
+  - VERS-07 bleue compte 6 questions, soit un bilan sur 12, et non 3 questions sur 6 ; le total réel est de 312 questions ;
+  - l'original de VERS-09 violette affichait « Série verte ».
+- **Tests :**
+  - parité des 60 jumeaux avec leurs originaux : 60/60 (Edge isolé ; scores transmis égaux aux scores affichés) ;
+  - émulateur 24/24 ;
+  - laboratoire : publication seule installée après sauvegarde ; recette 20/20 ; empreinte V7 identique.
+- **Branches :** ressources `ergo/02v-versification-jumeaux` `fa4256b` ; INFRA `ergo/02v-versification` `5f73439`. Aucune fusion.
+
+**Suite :** recette personnelle de la versification, puis finalisation ergonomique générale (ERGO-02C à 02F).
+
+[Rapport ERGO-02](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/5f73439721bd57470932f55253f55ca8a24e107a/documentation/ERGO-02-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**

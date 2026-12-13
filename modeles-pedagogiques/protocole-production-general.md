@@ -7,6 +7,18 @@ P2 Pédagogie : deux jumeaux par défaut (moteur et enseignant), mêmes objectif
 P3 Compatibilité et progression : avant rédaction identifier modèle et composant de destination existants, notion/compétence, type d'activité, identifiants stables exercice/jumeau/série/question, version, barème, maximum, achèvement, politique de contribution à la progression. Ce sont exigences fonctionnelles à mapper aux contrats existants, pas un nouveau schéma. Distinguer consultation, entraînement guidé, autonome, mini-test, mémorisation et assignation. Ne pas inventer pondération ou mesure de maîtrise. Si contrat absent ou non validé, marquer contribution bloquée et archiver après validation pédagogique; ne pas intégrer de transport concurrent. Respecter REV-COMPTES.07 et branches réservées. Ne pas envoyer de score arbitraire ou identité client; utiliser mécanisme commun autorisé. Tester score zéro, partiel, maximal, abandon, reprise, répétition, version, isolation, enregistrement et lecture après reconnexion, puis effet réel sur progression; adapter les tests au type d'activité. Pas de double comptabilisation, ni confusion des travaux assignés avec révision personnelle. Aucun résultat réel dans dépôt.
 P4 Validation : fournir aperçu testable, bilan des portes et limites. Corriger les remarques, rejouer les contrôles affectés. Validation explicite du contenu avant archivage définitif/intégration. Une remarque générale récurrente devient une règle dans le modèle ou protocole propriétaire après confirmation de sa portée; ne pas créer un registre concurrent.
 P5 Livraison : archiver les deux jumeaux et usages dans référentiel/index existants, actualiser fiche métier; intégrer uniquement dans branches autorisées, composants existants, sans changement structurel ni déploiement. Relire index au moment d'écrire, éviter écrasement concurrent. Vérifier rendu et résultats réels; signaler blocage au registre transversal si nécessaire.
+## PROTO-09 — Jumeaux livrés en fichiers séparés (règle permanente, 13 décembre 2026)
+
+Décision de l'enseignante, valable pour toutes les productions pédagogiques futures. Chaque exercice existant pour les deux supports est livré en **deux fichiers distincts**. Le jumeau **moteur de révision** est le seul servi par le moteur. Le jumeau **espace enseignant** est réservé à cet espace.
+
+Masquer un bouton ne suffit pas. Le fichier du moteur ne contient :
+- aucune donnée de l'espace enseignant ;
+- aucune bascule vers lui ;
+- aucune mention des jumeaux ;
+- aucune mention technique (identifiant interne, version, « prototype », « aperçu », « à valider »).
+
+Un prototype de conception qui réunit les deux supports reste archivé tel quel, sans jamais être servi. L'intégration suit `exercices-interactifs/LISEZMOI.md` (champ `support: moteur_autonome`) et l'assemblage du moteur refuse toute série non conforme. Exemple de séparation : `versification/jumeaux/`.
+
 ## Règles spécialisées minimales
 - Grammaire : protocole-production-jumelle-grammaire-v1.json et MOD-GRAM validé; trois séries bleue, verte, violette de 12 par défaut par support; phrases construites, citations, complexité selon modèle. Délimitation exacte, liens syntaxiques, indices discriminants si difficultés simultanées; conserver schémas.
 - Versification : diversifier mètres et époques; vérifier chaque vers dans sa source, décompte syllabique, e caduc, élision, coupe, diérèse/synérèse et contexte historique; ne pas déduire mécaniquement une règle de la ponctuation. Écarter cas ambigus non justifiés; privilégier exemples nets et justifier chaque découpage.
