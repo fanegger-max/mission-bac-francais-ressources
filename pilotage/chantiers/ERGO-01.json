@@ -1,0 +1,1150 @@
+{
+  "version": 1,
+  "id": "ERGO-01",
+  "date": "2026-12-09",
+  "statut": "cadrage_auditer",
+  "objectif": "Harmoniser partiellement l'ergonomie du moteur de révision autonome avec l'espace enseignant tout en maintenant leurs accès, usages et fonctionnalités propres, sans toucher aux outils actifs avant validation.",
+  "dernier_lot": "NAV-07D — Audit des sauvegardes spécialisées",
+  "prochain_lot": "NAV-08C — révisions espacées",
+  "references": [
+    {
+      "depot": "fanegger-max/mission-bac-francais-ressources",
+      "path": "pilotage/index-chantiers-v1.json",
+      "role": "index de pilotage central v1, consultation seulement"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-ressources",
+      "path": "pilotage/modele-fiche-chantier-v1.json",
+      "role": "modèle de la présente fiche"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-ressources",
+      "path": "pilotage/protocole-synchronisation-v1.json",
+      "role": "protocole proposé de protection des modifications parallèles"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-ressources",
+      "path": "pilotage/chantiers/ARCH.json",
+      "role": "état du chantier d'architecture commune consulté, sans modification"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-ressources",
+      "path": "composants/experimental/exercise-prototype-autonome-v9.html",
+      "role": "référence expérimentale citée par ARCH; non inspectée ici"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "path": null,
+      "version": "non vérifiée",
+      "role": "moteur autonome actif à auditer"
+    },
+    {
+      "depot": null,
+      "path": "CONV-03B2C-V55-lecteur-eleve(1).html",
+      "version": "V55, évoquée dans les échanges; existence et actualité non vérifiées ici",
+      "role": "prototype enseignant potentiel à comparer"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "path": "index.html",
+      "ref": "ergo/01c-couleurs-accueil",
+      "blob": "dab63c1076df763bf2b4850cde436c13a1f2fe7e",
+      "pr": 2
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "path": "index.html",
+      "ref": "ergo/01c-couleurs-accueil",
+      "blob": "2172fdb6bb60facf62f8f4ed35fe6066bf2d7c1e",
+      "pr": 2
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "ref": "ergo/01c-couleurs-accueil",
+      "path": "js/parcours-workspace.js",
+      "blob": "6b9d06693e8dd32c3d681063bf8a13c9373695b3"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "ref": "ergo/01c-couleurs-accueil",
+      "path": "index.html",
+      "blob": "0ae2329ebee6e67d63763d617e5a95f58766bc76"
+    },
+    {
+      "depot": "fanegger-max/mission-bac-francais-revisions",
+      "ref": "ergo/01c-couleurs-accueil",
+      "path": "index.html",
+      "blob": "7ca31d7b2db7cca04762f59ab4ec4921a2da6b48"
+    }
+  ],
+  "decisions": [
+    "Deux espaces distincts : moteur librement accessible aux élèves, espace classe/enseignant avec accès encadré.",
+    "Harmoniser conventions de couleur (bleu brume cours, vert sauge entraînement, lavande mémorisation, terracotta analyse), boutons, lisibilité, exercices, aides et corrections sans imposer l'identité des interfaces.",
+    "Préserver les choix autonomes de notions et œuvres, les parcours courts/longs, la mémorisation, les bilans et la progression.",
+    "Réserver la création de classes, la prescription des activités, les échéances, le suivi et les corrections enseignantes à l'espace enseignant.",
+    "Préparer les changements sur prototype HTML indépendant, avec validation visuelle progressive avant toute intégration.",
+    "Ne modifier ni index partagé, ni identifiants, ni contrats pédagogiques, ni ressources, ni fiches des autres chantiers; aucun Codex mobilisé pour ce cadrage.",
+    "Maquette ERGO-01C validée : accueil bleu brume, raccourci vocabulaire vert sauge, fiche oral terracotta; conserver textes, mascotte et liens.",
+    "Catégories actives bleu brume, notions cochées et sélection vert sauge; aucune modification des données ou interactions.",
+    "Maquette accueil ERGO-01E acceptée par utilisateur; parcours F validé; cours/vidéo bleu, exercices/test vert, rappel lavande, étapes mixtes bleu avec repère pratique vert; types inconnus neutres.",
+    "Mémorisation lavande, en-têtes bilan bleu, progression vert; préserver les états de réussite, trophées et impression.",
+    "SOCLE prolonge ERGO sans modifier les contrats; correspondances provisoires non exécutables.",
+    "Préserver les entraînements historiques; ne pas afficher de séries non validées dans le moteur public.",
+    "Validation explicite, version, support, série, questions, références et composant requis; métadonnées de validation locales provisoires, pas de nouveau contrat central."
+  ],
+  "blocages": [
+    "Rendu navigateur de la branche non vérifié; codes exacts de la dernière version enseignant non confirmés.",
+    "Audit comparatif complet ERGO-01B encore ouvert.",
+    "Aperçu fonctionnel de la branche non disponible; utilisateur consulte encore main."
+  ],
+  "dependances": [
+    "ARCH : architecture pédagogique et composants communs; consulter ses mises à jour sans modifier ARCH.json.",
+    "MOTEUR : version active, révisions et conservation des acquis; coordination nécessaire avant déploiement.",
+    "ENSEIGNANT : modèles ergonomiques et pédagogiques validés; accès des élèves inchangé.",
+    "SYNC : intégration contrôlée ultérieure, sans intervention dans ce lot."
+  ],
+  "tests": {
+    "index_modele_protocole_lus": true,
+    "absence_fiche_ERGO_01_sur_main_verifiee": true,
+    "validation_schema": "structure alignée sur le modèle v1, extension des champs détaillés",
+    "tests_interface": "non effectués",
+    "tests_navigateur": "non effectués",
+    "tests_regression": "non effectués",
+    "publication_outils": "aucune",
+    "scripts_et_href_identiques": true,
+    "ergo_01d": "Ajout CSS uniquement vérifié par comparaison textuelle; navigateur non testé.",
+    "ergo_01f": "Insertion unique vérifiée; pas de test navigateur ni de non-régression automatisée.",
+    "ergo_01g": "Ajout CSS écran uniquement vérifié textuellement; rendu navigateur non testé.",
+    "socle_02b": "Deux identifiants modules vérifiés dans ZIP; six références modèles vérifiées sur main; aucun test d'intégration.",
+    "socle_03a": "Six contrôles locaux rapportés au lot précédent; non réexécutés.",
+    "socle_03b": "HTML autonome créé; navigation et rendu navigateur non testés; données de maquette statiques.",
+    "socle_03c": "6 assertions Node réussies sur catalogue ZIP; aperçu HTML généré depuis les groupes calculés, sans chargement live ni test navigateur.",
+    "socle_03d": "10/10 tests Node sur fixtures synthétiques; GRAM-04 central consulté, non déployable; aucune intégration navigateur.",
+    "socle_03e": "10 assertions Node réussies sur catalogue ZIP et fixtures synthétiques; aucun exercice réel activé, aucun rendu navigateur.",
+    "socle_03f": "10 assertions intégration + 3 assertions filtrage réussies; catalogue ZIP; données de simulation; navigateur non testé.",
+    "socle_03g": "ARCH main consulté au lot 34E; filtre enregistré mais non testé ni raccordé; manifeste de confiance à définir avec ARCH/SYNC.",
+    "socle_03h2": "15 assertions Node exécutées sur catalogue ZIP et fixtures; contrôle provenance raccordé; manifeste de confiance et empreintes à fournir par processus de déploiement; archive SOCLE-03H2.zip locale.",
+    "socle_03h3": "15 assertions locales réexécutées avec catalogue ZIP; six fichiers publiés; pas de test navigateur ni de CI distante.",
+    "socle_04a": "16 fichiers lus sur main, exports recensés statiquement; aucun test exécuté ni compatibilité démontrée."
+  },
+  "publication": "PR moteur n°2 en brouillon; main et outils actifs inchangés. Fiche pilotage sur PR n°1.",
+  "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles.",
+  "cartographie_socle_02a": {
+    "version": 1,
+    "statut": "proposition_non_active",
+    "source": {
+      "path": "referentiels/grammaire-brouillon-v1.json",
+      "blob": "ecba66482cf5e8e066e5f80360739aad9cc37ed8"
+    },
+    "catalogue": "ZIP ergo-01c-couleurs-accueil, 83 modules",
+    "correspondances": [
+      {
+        "competence_id": "grammaire.propositions.compter",
+        "module_id": "la-phrase-complexe",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.propositions.modes_liaison",
+        "module_id": "la-phrase-complexe",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.subordonnees.identifier_nature",
+        "module_id": "la-phrase-complexe",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.subordonnees.delimiter",
+        "module_id": "la-phrase-complexe",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.identifier",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.fonction_pronom",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.substantives",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.antecedent",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.reperer_pronom",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.relatives.fonction",
+        "module_id": "la-subordonnee-relative",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.valeur",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.manipulations",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.mode",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.justifier_mode",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.groupes",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.reperer_subordonnant",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.circonstancielles.reperer_verbe",
+        "module_id": "la-subordonnee-circonstancielle",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.interrogation.analyser",
+        "module_id": "l-interrogation",
+        "statut": "a_valider"
+      },
+      {
+        "competence_id": "grammaire.negation.analyser",
+        "module_id": "la-negation",
+        "statut": "a_valider"
+      }
+    ],
+    "regle": "Correspondances de compétences, non affectation automatique des exercices; notion_id du modèle et statut de publication à contrôler."
+  },
+  "raccordement_socle_02b": {
+    "statut": "provisoire_non_executable",
+    "sources": [
+      {
+        "path": "modeles-pedagogiques/catalogue-modeles-exercices-v1.json",
+        "blob": "3e302e9c0c6f9e146f5548ed2d4353f135d2a916"
+      },
+      {
+        "path": "modeles-pedagogiques/grammaire/phrase-complexe-04-brouillon.json",
+        "blob": "e0ed31f55183773e9f6960fc3b801e50c478e4f3"
+      },
+      {
+        "path": "modeles-pedagogiques/grammaire/phrase-complexe-04-raccordement-v1.json",
+        "blob": "42a797b4aea9b6d6d42b55b2a2c8a6e4ed231537"
+      }
+    ],
+    "groupes": [
+      {
+        "module_id": "les-types-et-formes-de-phrase",
+        "modeles": [
+          "types-phrase",
+          "formes-phrase"
+        ]
+      },
+      {
+        "module_id": "la-phrase-complexe",
+        "modeles": [
+          "propositions",
+          "liaisons",
+          "delimitation-subordonnees",
+          "phrase-complexe-04"
+        ]
+      }
+    ],
+    "gram04": {
+      "notion_id": "grammaire.subordonnees",
+      "series": [
+        "bleue",
+        "verte",
+        "violette"
+      ],
+      "questions_prevues_par_serie": 12,
+      "activation": false
+    }
+  },
+  "sauvegarde_socle": {
+    "branche": "ergo/01c-couleurs-accueil",
+    "chemin": "js/experimental/socle/",
+    "commit": "7eab777df8f2060800bbc03ffa485124021fea25"
+  },
+  "inventaire_socle_04a": {
+    "statut": "candidats_non_autorises",
+    "arch_blob": "fd7d4680a6cd8f4176d0a42e4c8d131d66ae7e29",
+    "composants": [
+      {
+        "path": "composants/experimental/selection-core.mjs",
+        "blob": "d03bd6f48330d0a49821eafffe65adb1a095183b",
+        "exports": [
+          "normalizeRange",
+          "toggleWord",
+          "toggleRange",
+          "equalRanges",
+          "scoreCriteria"
+        ]
+      },
+      {
+        "path": "composants/experimental/selection-adapter.mjs",
+        "blob": "62f58027bf21a5b97206892a9a0eba693ecbc277",
+        "exports": [
+          "toSpan",
+          "toRange",
+          "matchesSelection",
+          "annotateTokens"
+        ]
+      },
+      {
+        "path": "composants/experimental/syntax-diagram.mjs",
+        "blob": "5f75ec813e76e3123246b94ae5c5579a87eb77c6",
+        "exports": [
+          "buildDiagram",
+          "renderDiagram"
+        ]
+      },
+      {
+        "path": "composants/experimental/dependency-layout.mjs",
+        "blob": "9524cc92851b914b2f835ef02abe703b545d44f5",
+        "exports": [
+          "layoutDependencies"
+        ]
+      },
+      {
+        "path": "composants/experimental/relation-renderer.mjs",
+        "blob": "bfb126dc3241711f69dcecbfb51c3196240dd318",
+        "exports": [
+          "describeRelations",
+          "renderRelations"
+        ]
+      },
+      {
+        "path": "composants/experimental/feedback-core.mjs",
+        "blob": "6c7004c99d7d87707366b260761e8636c2fd2c77",
+        "exports": [
+          "buildFeedback",
+          "renderFeedback"
+        ]
+      },
+      {
+        "path": "composants/experimental/criteria-feedback.mjs",
+        "blob": "93965485b53b84a7eef9abedcd64d14cbdecdee2",
+        "exports": [
+          "evaluateCriteria",
+          "summarizeCriteria"
+        ]
+      },
+      {
+        "path": "composants/experimental/attempt-core.mjs",
+        "blob": "f672fb270f1dae7eacd65a369db892ca9f17d1a9",
+        "exports": [
+          "startAttempt",
+          "submitAnswer",
+          "advance",
+          "summarize",
+          "retryFailed"
+        ]
+      },
+      {
+        "path": "composants/experimental/exercise-session.mjs",
+        "blob": "6391d3f445cb0bb15afb297f9d8e3e79a6334448",
+        "exports": [
+          "beginExercise",
+          "answerOperation",
+          "nextQuestion",
+          "exerciseSummary"
+        ]
+      },
+      {
+        "path": "composants/experimental/glossary-aid.mjs",
+        "blob": "7e9aa276823ab2629708a07592418146dfdcda9b",
+        "exports": [
+          "resolveAid"
+        ]
+      },
+      {
+        "path": "composants/experimental/multi-clause.mjs",
+        "blob": "516ea0ca98130aadcb0c4a58d42939357ff8d90d",
+        "exports": [
+          "toggleClause",
+          "compareClauses",
+          "clauseMarkers"
+        ]
+      },
+      {
+        "path": "composants/experimental/question-validator.mjs",
+        "blob": "ebcb37c381601157eb8f559c84399e4ba323a102",
+        "exports": [
+          "validateQuestion"
+        ]
+      },
+      {
+        "path": "composants/experimental/reference-validator.mjs",
+        "blob": "03bca9790353bb61e64beb65b62e2bf2df8ad8bf",
+        "exports": [
+          "normalizeCorpus",
+          "auditCorpusUsage",
+          "validateAgainstReferences"
+        ]
+      },
+      {
+        "path": "composants/experimental/gram04-series-core-v2.mjs",
+        "blob": "4da0a1ded7aceb2ee77d0bd46936a500b0fbf3e8",
+        "exports": [
+          "beginSeries",
+          "submitLimits",
+          "currentOperation",
+          "submitOperation",
+          "advanceSeries",
+          "seriesSummary"
+        ]
+      },
+      {
+        "path": "composants/experimental/exercise-ui.css",
+        "blob": "aeda359c36df05319488f3f77cde49297cde1a92",
+        "exports": []
+      },
+      {
+        "path": "composants/experimental/syntax-diagram.css",
+        "blob": "79a67b69d13572a9198c56c6dfa14e87ea7bed93",
+        "exports": []
+      }
+    ]
+  },
+  "reorientation_navigation": {
+    "socle_04": "suspendu après 04A; acquis conservés",
+    "priorites": [
+      "audit de l'accueil et des entrées",
+      "organisation des espaces et parcours court/long",
+      "navigation et reprise",
+      "progression et bilans",
+      "cohérence graphique et mobile"
+    ],
+    "integration_exercices": "ultérieure, après validation ARCH",
+    "index_consulte": "bede32faf6c885df93f8b370c9794a99a8544ea4"
+  },
+  "audit_nav_01": {
+    "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+    "sources": [
+      {
+        "path": "index.html",
+        "blob": "7ca31d7b2db7cca04762f59ab4ec4921a2da6b48"
+      },
+      {
+        "path": "js/parcours-workspace.js",
+        "blob": "6b9d06693e8dd32c3d681063bf8a13c9373695b3"
+      },
+      {
+        "path": "js/application-memorisation-20261201.js",
+        "blob": "56aee303e8bd17fb7f9e93edc52e652cb2d4c362"
+      }
+    ],
+    "constats": [
+      "raccourcis vocabulaire et oral avant application",
+      "cinq vues existantes à préserver",
+      "reprise et position locale existantes",
+      "tableau de bord ouvert par défaut hors lien entrant",
+      "clarifier activité réalisée et maîtrise"
+    ],
+    "limites": "audit statique, sans test navigateur; parcours court/long à examiner séparément"
+  },
+  "nav_02": {
+    "statut": "integration_experimentale_non_testee",
+    "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+    "principes": [
+      "cinq espaces conservés",
+      "reprise prioritaire",
+      "sélection et recherche",
+      "outils complémentaires en bas"
+    ],
+    "limites": "HTML local avec données fictives, sans connexion au moteur, sans test navigateur; non publié sur GitHub",
+    "vocabulaire_rimbaud": "Décision utilisateur : retirer le raccourci de l'accueil général et intégrer le vocabulaire existant dans la révision des Cahiers de Douai, préserver contenu et progression. Généralisation aux ressources spécifiques aux œuvres proposée.",
+    "modifications": [
+      "raccourci Rimbaud supprimé de l'accueil; lien oeuvre existant conservé",
+      "oral après application",
+      "actions prioritaires avant statistiques",
+      "reprise via renderPlan et position locale"
+    ],
+    "controle": {
+      "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+      "syntaxe_js": "2 scripts analysés sans erreur",
+      "reprise": "openView(plan) conserve le DOM existant, renderPlan si absent",
+      "limites": "aucun test navigateur; reprise après rechargement et brouillons non vérifiés"
+    }
+  },
+  "nav_03": {
+    "statut": "integration_experimentale_controles_statiques",
+    "index_blob": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+    "catalogue_blob": "6d1911354926e70b07f79cdc7b1f7c5671bcc04e",
+    "modules": 83,
+    "principes": [
+      "lexique distinct visuellement sans modifier catégorie technique",
+      "groupes repliables",
+      "recherche transversale proposée",
+      "sélection conservée entre domaines"
+    ],
+    "limites": "syntaxe JS contrôlée; navigateur non testé; sous-groupes grammaticaux à créer; catalogue inchangé",
+    "modifications": [
+      "lexique distinct visuellement",
+      "recherche transversale avec filtre niveau",
+      "groupes existants repliables",
+      "compteurs"
+    ],
+    "grammaire": {
+      "modules": 13,
+      "groupes": 6,
+      "couverture": "13/13 sans doublon",
+      "recherche": "inclut intitulés de groupes",
+      "limites": "syntaxe et couverture vérifiées, navigateur non testé; ordre réel dépend du catalogue"
+    },
+    "selection": {
+      "statut": "integration_experimentale",
+      "principes": [
+        "compteur et lancement visibles via sticky",
+        "détail repliable",
+        "confirmation avant vidage",
+        "sauvegarde existante conservée"
+      ],
+      "limites": "syntaxe contrôlée; sticky, focus et petits écrans non testés en navigateur"
+    },
+    "oeuvres": {
+      "modules": 7,
+      "statut": "integration_experimentale",
+      "principes": [
+        "cartes sans couverture externe",
+        "auteur et genre recherchables",
+        "sélection et filtre niveau conservés"
+      ],
+      "limites": "métadonnées d'affichage ajoutées manuellement; syntaxe contrôlée; navigateur non testé; accès direct aux ressources inchangé"
+    },
+    "controle": {
+      "recherche": "5 cas sur données réelles réussis (fonction isolée)",
+      "corrections": [
+        "apostrophes, ligatures, espaces",
+        "changement de catégorie efface la recherche mais pas la sélection",
+        "sélection groupée lexique limitée aux résultats visibles pendant recherche"
+      ],
+      "limites": "pas de navigateur; tests de sélection, focus et sticky à réaliser"
+    }
+  },
+  "nav_04": {
+    "statut": "proposition_a_valider",
+    "sources": {
+      "index": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+      "workspace": "6b9d06693e8dd32c3d681063bf8a13c9373695b3",
+      "application": "4875c865bc4e4464252e3d15ebaa10de91b95de0"
+    },
+    "principes": [
+      "durée indépendante du guidage",
+      "réutiliser mécanismes existants",
+      "ne pas modifier les banques",
+      "ne pas confondre séance courte et maîtrise"
+    ],
+    "proposition": [
+      "express 5–10 min",
+      "complète 15–25 min",
+      "approfondie 30 min et plus"
+    ],
+    "limites": "durées non mesurées; aucun changement moteur; scripts examinés ne montrent pas de durée globale",
+    "policy": {
+      "path": "js/experimental/navigation/path-policy.mjs",
+      "commit": "46d2873c99ec9d742ad54282b653deace8c1ade0",
+      "tests": "83 modules, priorité module faible, mini-tests conservés",
+      "limites": "non raccordé; priorités au niveau module uniquement; aucun budget temporel; tâches multiparties non détaillées; guidage non disponible pour tous; statut mini-test non renseigné"
+    },
+    "budget": {
+      "path": "js/experimental/navigation/session-budget.mjs",
+      "commit": "4a5f26bf9cb437aaf146df02ff43ba601e651916",
+      "tests": "7 contrôles réussis: six budgets sur 83 modules et sept parties versification",
+      "limites": "durées forfaitaires non mesurées; allocation gloutonne; mini-test reportable; correspondance étapes réelles et dépendances à vérifier; non raccordé"
+    },
+    "synchronisation": {
+      "statut": "exigence_architecturale_a_mettre_en_oeuvre",
+      "principes": [
+        "composer depuis le catalogue réel et les ressources validées à chaque nouvelle séance",
+        "réutiliser les métadonnées et identifiants du référentiel commun, sans second index",
+        "prévoir durée estimée, compétence, guidage, prérequis, granularité et statut",
+        "durées absentes: estimation explicite et signalement, pas d'exclusion silencieuse",
+        "préserver les séances en cours et recalculer les prochaines sans perdre la progression",
+        "test de non-régression avec ajout, retrait et mise à jour de ressources"
+      ],
+      "limites": "composants actuels expérimentaux à durées forfaitaires; synchronisation automatique non implémentée; contrat commun non modifié"
+    },
+    "inventory": {
+      "path": "js/experimental/navigation/resource-inventory.mjs",
+      "commit": "ac9414ae58721e51c64b79f6e551218b5ffe01b3",
+      "resources": 349,
+      "fallback": 349,
+      "tests": "ajout, modification, retrait simulés réussis",
+      "limites": "inventaire dérivé des tâches et parties du catalogue, pas des questions individuelles; estimatedMinutes convention locale expérimentale non commune; validation externe et raccordement budget non réalisés"
+    },
+    "integration": {
+      "commit": "6dad8084e21b390a66556a6418623b627c9c5362",
+      "tests": "10 contrôles isolés: six budgets, ajout/modification/retrait, progression",
+      "principes": [
+        "inventaire unique importé",
+        "ordre catalogue préservé dans chaque module",
+        "report sans perte",
+        "durées et diagnostics propagés"
+      ],
+      "limites": "non raccordé à l'interface; validation des ressources centrales non raccordée; ordre catalogue non équivalent à prérequis; mini-test reportable; tests par évaluation des fonctions, pas import ESM réel"
+    },
+    "continuity": {
+      "commit": "c0922e66af8b64e120f6b238ffc5d8afe0cf7ac6",
+      "path": "js/experimental/navigation/session-continuity.mjs",
+      "tests": "9 assertions isolées",
+      "limites": "filtre sur sortie SOCLE supposée fiable, pas vérification autonome; prérequis explicites seulement; détection changement limitée à durée et disparition, pas version de contenu; snapshot non persisté; aucun raccordement actif"
+    },
+    "duration_settings": {
+      "statut": "exigence_a_developper",
+      "principes": [
+        "paramétrage administrateur sans modification de code",
+        "durées spécifiques prioritaires sur estimations génériques",
+        "calcul selon granularité réelle et complexité lorsque métadonnées disponibles",
+        "réglages appliqués aux nouvelles séances sans modifier celles en cours",
+        "pas de second référentiel pédagogique"
+      ],
+      "propositions_non_validees": {
+        "cours": 5,
+        "video": 6,
+        "memorisation": 8,
+        "exercices": 10,
+        "test": 5,
+        "bilan": 5,
+        "secondes_par_question_memorisation": 45
+      },
+      "limites": "interface et stockage administrateur non implémentés; valeurs à valider et mesurer",
+      "implementation": {
+        "commit": "18a99d7cfbe9542775d5971bf402b1c4163d6c29",
+        "path": "js/experimental/navigation/duration-policy.mjs",
+        "tests": "8 assertions isolées",
+        "limites": "valeurs provisoires; réglages passés en argument, sans stockage ni interface admin; calcul par nombre de rappels seulement; bilan non inventorié séparément; validation SOCLE et continuité non raccordées"
+      },
+      "prototype": {
+        "path": "js/experimental/navigation/duration-admin.html",
+        "commit": "2065e0668c1a08e6d435747911a330d824ffdce7",
+        "tests": "syntaxe du corps JS vérifiée après retrait imports",
+        "limites": "serveur HTTP requis; pas de test navigateur; simulation une notion; export JSON uniquement, pas de publication, authentification ou stockage; bilan non raccordé"
+      },
+      "lifecycle": {
+        "path": "js/experimental/navigation/duration-config.mjs",
+        "commit": "dca58023ea477a72ff67d4067f65376d1d312551",
+        "tests": "11 assertions isolées",
+        "limites": "fonctions pures uniquement; aucun stockage serveur, authentification, contrôle transactionnel réel ni raccordement interface; historique non borné; paramètres spécifiques par ressource non inclus"
+      },
+      "interfaceIntegration": {
+        "commit": "bd2f05ed8798dccb58ec4a7611dc4e6bf62fa6ff",
+        "tests": "syntaxe du corps JS vérifiée, pas de test DOM",
+        "storagePlan": [
+          "lecture publique limitée aux paramètres publiés",
+          "écriture réservée à administrateur authentifié côté serveur",
+          "contrôle de révision atomique",
+          "historique et audit",
+          "aucune donnée élève dans configuration globale"
+        ],
+        "limites": "état en mémoire perdu au rechargement; pas de serveur ni authentification; simulation une notion; pas de déploiement"
+      }
+    },
+    "validation": {
+      "commit": "62fd720e860dcb97ff3f87839ad8e2931284354b",
+      "path": "js/experimental/navigation/navigation-checks.mjs",
+      "tests": "13 assertions combinées sur 83 modules et 349 unités; exécutées par évaluation concaténée des sources, pas chargement ESM réel",
+      "statut": "prototype non homologué",
+      "reste": [
+        "raccordement SOCLE et prérequis au planificateur",
+        "persistance et sécurité administrateur",
+        "tests navigateur et ESM",
+        "durées réelles et granularité",
+        "intégration à l’espace élève"
+      ]
+    }
+  },
+  "nav_05": {
+    "audit": {
+      "source": "js/parcours-workspace.js",
+      "blob": "6b9d06693e8dd32c3d681063bf8a13c9373695b3",
+      "constats": [
+        "navigation notions et étapes existante",
+        "étape courante mémorisée localement",
+        "progression distincte de maîtrise",
+        "boutons suivants variables, pas de précédent global d'étape",
+        "parties intégrées et œuvres spécifiques à préserver",
+        "champs de reformulation créés sans sauvegarde visible dans addRecall"
+      ],
+      "propositions": [
+        "repère notion et étape compact",
+        "navigation précédente/suivante distincte des questions",
+        "aides contextuelles sans perte de travail",
+        "préserver étapes réelles et parcours spécifiques"
+      ],
+      "limites": "audit statique, pas de test navigateur ni modification du moteur"
+    },
+    "navigation": {
+      "commits": [
+        "997db3ddd9ceff72d686913b4314b3a951383bfd",
+        "b931879c642937d784fa12b8615a02c0047cd431"
+      ],
+      "tests": "syntaxe JS et unicité des points de remplacement",
+      "limites": "pas de navigateur; bouton précédent ajouté en fin de panneau, suivant existant conservé; repère non sticky; œuvres spécifiques sans étapes locales; sauvegarde des réponses non traitée"
+    },
+    "layout": {
+      "commit": "def85c6c3b2b254aa61c7efd2c066c2a958dfaa0",
+      "path": "index.html",
+      "style": "nav-05c",
+      "tests": "inspection des sélecteurs existants et ajout CSS ciblé; aucun test navigateur",
+      "limites": "gains théoriques; pas de modification DOM, pas de suppression de cadres internes, pas de modification impression"
+    },
+    "concentration": {
+      "commits": [
+        "5ecab123d53cac176f02f84e7700d5c225fcffe1",
+        "cba53ff6467eb6ed1e304d2f0d39096534e815cd"
+      ],
+      "tests": "syntaxe JS vérifiée; inspection statique du toggle sans reconstruction DOM",
+      "limites": "pas de test navigateur; mode limité au workspace, navigation générale et étapes visibles; état non persistant après remontage; pas de plein écran"
+    },
+    "aides": {
+      "commits": [
+        "50b9c391968ee2aeed16f10f23f690d4b505cd40",
+        "09588de658d8b03d35ba729c41e8a93e81a61a05"
+      ],
+      "tests": "syntaxe JS vérifiée; inspection statique",
+      "limites": "liens cours et vidéo en nouvel onglet explicitement annoncé; pas d'intégration lecteur ni extension glossaire; mini-tests exclus; pas de test navigateur",
+      "correctif": "renommage locationLabel pour éviter masquage de window.location dans résolution URL"
+    },
+    "parcours_specifiques": {
+      "commits": [
+        "828f2ac3d641487400859b869a921e50c9cdabbf",
+        "ba96c03006f78008e4c7722ffabebf12280cf35b"
+      ],
+      "inventaire": {
+        "oeuvres": 7,
+        "multipart": 5,
+        "differencies": 39
+      },
+      "tests": "syntaxe JS et inspection statique catalogue",
+      "limites": "harmonisation des entrées uniquement; pages dédiées œuvres et vocabulaire non modifiées; pas de test navigateur; parcours multipart et différenciés conservés"
+    },
+    "validation": {
+      "commit": "1e30628cbb33d30166b551f9403034fcc63ebcb9",
+      "path": "js/experimental/navigation/workspace-checks.mjs",
+      "tests": "13 contrôles statiques réussis (syntaxe et présence des marqueurs), catalogue 83 modules, 5 multipart, 39 différenciés",
+      "statut": "prévalidation statique uniquement",
+      "reste": [
+        "tests DOM/navigateur, clavier et responsive",
+        "préservation réelle des réponses lors du toggle",
+        "navigation et liens œuvres",
+        "sauvegarde des réponses de reformulation",
+        "intégration directe des cours et vidéos"
+      ]
+    }
+  },
+  "nav_06": {
+    "audit": {
+      "catalogue": "6d1911354926e70b07f79cdc7b1f7c5671bcc04e",
+      "workspace": "53bbc3a2dcab5f877cee66a519522b440b2c4c89",
+      "liens": 182,
+      "urls_uniques": 135,
+      "ancres": 170,
+      "domaines": {
+        "missionbacfrancais.fr": 180,
+        "youtu.be": 1,
+        "learningapps.org": 1
+      },
+      "types": {
+        "cours": 81,
+        "video": 2,
+        "exercices": 47,
+        "partie": 16,
+        "synthese": 23,
+        "autres": 13
+      },
+      "principes": [
+        "préserver ancres et URL source",
+        "pas de copie de cours ni second index",
+        "intégration selon capacité et autorisation du fournisseur",
+        "lien externe de secours",
+        "pas de marquage automatique de complétion"
+      ],
+      "limites": "inventaire statique du catalogue, pas de contrôle HTTP/CSP/CORS, pas d’inventaire des vidéos imbriquées dans WordPress, aucune modification du moteur"
+    },
+    "resolution": {
+      "commit": "fd754c9e03fb245b4560790ea6aee25a7963e49e",
+      "path": "js/experimental/navigation/resource-resolver.mjs",
+      "tests": "7 assertions isolées réussies, 182 références classées",
+      "counts": {
+        "wordpress": 179,
+        "wordpress-video": 1,
+        "youtube": 1,
+        "learningapps": 1
+      },
+      "limites": "classification par URL HTTPS et type déclaré, parseur restrictif expérimental, pas de validation HTTP/CSP/CORS, pas de lecteur ni raccordement runtime, pas de détection vidéo imbriquée; candidat ne signifie pas autorisé"
+    },
+    "course_view": {
+      "commit": "fe117926310ee309e3614a6280c4ea087c80d42a",
+      "path": "js/experimental/navigation/course-view.mjs",
+      "tests": "4 assertions isolées sur courseView; syntaxe évaluée",
+      "limites": "iframe page entière avec ancre, pas extraction de section ni suppression menus; sandbox allow-scripts sans same-origin; compatibilité CSP/X-Frame-Options et rendu non vérifiés; aucun raccordement actif; prévoir vue WordPress dédiée et audit sécurité avant publication"
+    },
+    "video_view": {
+      "commit": "311544cf9aa59b4f48e74e2ae8f2b5e3f14184c7",
+      "path": "js/experimental/navigation/video-view.mjs",
+      "tests": "6 assertions isolées sur la classification",
+      "limites": "pas de test navigateur ni raccordement; URL média native directe uniquement; ancres WordPress restent liens externes; pas de découverte automatique ni synchronisation effective de l’index enseignant; fermeture détruit lecteur et position; consentement et compatibilité à vérifier"
+    },
+    "split_aid": {
+      "commits": [
+        "ce15cd740d0c680c3323da0f914037eb4510ea2e",
+        "25e084336b8ac2e54230c4e4f01c315e19f8ac2e"
+      ],
+      "tests": "syntaxe JS après retrait import/export",
+      "limites": "non raccordé, pas de test DOM/navigateur; double action pour ouvrir iframe; seuil viewport 1000px, pas largeur conteneur; iframe conservée masquée et peut continuer à jouer; politique d'aide à appliquer par appelant, exclure mini-tests; compatibilité WordPress non vérifiée"
+    },
+    "memory_transition": {
+      "commit": "9a0872d3212478fd831cad53347538d062d6614a",
+      "tests": "syntaxe JS vérifiée",
+      "limites": "compteur de champs non vides, pas évaluation ni sauvegarde; pas de test DOM; consigne suppose notion déjà travaillée même si accès direct; aides et durées inchangées; cache script à actualiser avant validation"
+    },
+    "fallback": {
+      "commits": [
+        "62a1d5c4025af2a6f9f02fd16055d035fd60cdd7",
+        "0faab8b9f837c0c745107d8f4a4f496be5e426a4"
+      ],
+      "tests": "syntaxe JS vérifiée, remplacement cache contrôlé",
+      "limites": "aide manuelle sur liens génériques uniquement; pas de détection HTTP ou iframe, pas de statut indisponible persistant, pas de signalement serveur; checkbox existante reste manuelle; pas de test navigateur"
+    },
+    "validation": {
+      "commits": [
+        "220adc3e39aa278616f53d4984d585f2fe6af270",
+        "6757bc8ed1e71361ccf5d5ff428ab85a28354225"
+      ],
+      "tests": "11 contrôles transitions évalués en isolate (imports retirés), 13 contrôles workspace après adaptation version, 182 références conservées, 83 modules",
+      "statut": "prévalidation statique, non homologué",
+      "reste": [
+        "raccordement runtime des quatre composants expérimentaux",
+        "tests ESM et DOM/navigateur",
+        "vue WordPress dédiée et autorisations",
+        "index vidéo commun",
+        "sauvegarde des réponses et états reportés",
+        "tests responsive et accessibilité"
+      ]
+    }
+  },
+  "nav_07": {
+    "audit": {
+      "app": "4875c865bc4e4464252e3d15ebaa10de91b95de0",
+      "workspace": "afe1efaad861ed30a4992d4637f3d394b91fa2ad",
+      "storage": {
+        "mission-bac-francais-revisions-v1": "sélection, complétion, évaluations, historique, trophées, parcours et lexique",
+        "mission-bac-francais-navigation-v1": "module, étapes, entraînement par partie, sessions différenciées et brouillons associés",
+        "mbf-lexique-12d-v1": "progression lexique",
+        "mbf-rimbaud-v1": "progression spécifique lue par tableau de bord"
+      },
+      "gaps": [
+        "reformulations perdues au rechargement et index question réinitialisé",
+        "navigation absente du snapshot exporté",
+        "erreurs remember silencieuses",
+        "reset principal ne supprime pas clé navigation",
+        "annotations et outils spécialisés non audités exhaustivement"
+      ],
+      "limits": "audit statique des deux scripts principaux, aucun test navigateur ni modification moteur; pas de synchronisation multi-appareils démontrée"
+    },
+    "design": {
+      "status": "proposition expérimentale, sans changement de contrat commun",
+      "scope": "moteur autonome local uniquement",
+      "legacy": "conserver les clés existantes et leurs lecteurs; aucune migration destructive",
+      "records": {
+        "progression": "résultats et complétion existants",
+        "navigation": "moduleId, stageId, questionId si disponible",
+        "draft": "moduleId, stageId, questionId ou empreinte du contenu si absence d’identifiant, version de contenu, texte, date de modification",
+        "annotations": "identifiant du texte, version, ancrage et type; adaptateur à définir après audit",
+        "deferred": "identifiant activité, motif facultatif, date; distinct de complétion"
+      },
+      "rules": [
+        "ne jamais attribuer un brouillon à une question différente sur la seule base de son rang",
+        "conserver les brouillons orphelins sans les réinjecter automatiquement",
+        "ne pas écraser une sauvegarde illisible",
+        "signaler les échecs de stockage",
+        "export et réinitialisation cohérents après validation des adaptateurs",
+        "aucune synchronisation serveur ni transfert enseignant implicite"
+      ],
+      "tests_planned": [
+        "ancienne sauvegarde",
+        "ajout et réorganisation de questions",
+        "modification et suppression de question",
+        "stockage indisponible",
+        "export et restauration"
+      ],
+      "limits": "cadrage documentaire uniquement; aucun code ni test exécuté"
+    },
+    "recall": {
+      "commits": [
+        "6da46f41357eedcaba675d1cfbad668600b4508e",
+        "44f9a413bb298dcecd4de21fdc1b2bb679e401a3"
+      ],
+      "key": "mission-bac-francais-recall-v1",
+      "identity": "module, tâche, id éventuel, consigne et correction exactes",
+      "tests": "syntaxe JS et remplacement cache contrôlés",
+      "limits": "pas de test navigateur; clé supplémentaire provisoire à intégrer export/reset; question courante non sauvegardée; doublons exacts non sauvegardés; anciennes versions conservées sans interface de récupération; écritures synchrones et concurrence multi-onglets non garanties"
+    },
+    "specialized": {
+      "sources": {
+        "js/fiche.js": "38cbb11655e178b62743a437a39e0918108134aa",
+        "js/lecture-guidee-oeuvre.js": "301f6527b4d386d92e3f6b0c53fd88de2aeb99c3"
+      },
+      "keys": {
+        "mbf-fiche-library-v1": "bibliothèque de fiches, état HTML des champs, genre et numérotation; restauration via clean",
+        "mbf-lecture-{id}-{themeId}-v1": "réponses par identifiant de question"
+      },
+      "decision": "préserver lecteurs et formats spécialisés; prévoir adaptateurs export/import après audit des clés historiques et validation; ne pas écraser les fiches par une réinitialisation de parcours",
+      "limits": "audit statique partiel, aucune modification des outils ni test navigateur; conservation exacte des annotations et compatibilité avec branche import DOCX non vérifiées; lecture guidée ne vérifie pas version du contenu"
+    },
+    "pause": {
+      "status": "suspendu temporairement à la demande de l’utilisatrice",
+      "resume": "NAV-07E — Reprise précise d’une activité interrompue",
+      "remaining": [
+        "NAV-07E",
+        "NAV-07F",
+        "NAV-07G",
+        "NAV-07H"
+      ],
+      "condition": "après mise à disposition et premiers tests de la version complète navigable"
+    },
+    "resume": {
+      "commits": [
+        "691bba278c75be6266b3c90e1b9555055e057e02",
+        "5edea0a17e649183d26d9ba8278a7569f9c3df91"
+      ],
+      "scope": "curseur mémorisation par identité exacte dans clé navigation existante; retour première question si référence absente ou ambiguë",
+      "tests": "syntaxe workspace",
+      "limits": "pas de test navigateur; remember silencieux; doublon sélectionné ne remplace pas ancien curseur; GRAM04 iframe et export/reset non raccordés",
+      "feedback": "utilisatrice indique que dernier essai SOCLE est bon, sans détail des six contrôles"
+    },
+    "transfer": {
+      "commits": [
+        "e43e654b5f0fa859403dac826049831c0caefb06",
+        "5e55bde4283ac8731cc30cbfdaaed8c4b42e936a"
+      ],
+      "scope": "extension facultative recallDrafts du fichier v1, validation identités, fusion avec confirmation des conflits, anciennes sauvegardes acceptées",
+      "tests": "syntaxe JS",
+      "limits": "pas de recette navigateur; import non transactionnel entre brouillons et progression; navigation, curseur, outils spécialisés et séries non exportés; stockage inaccessible peut bloquer export; limite 2 Mo import existante",
+      "next": "NAV-07G — erreurs, cohérence transactionnelle et reset"
+    },
+    "safety": {
+      "commits": [
+        "9f75451f92dbd33468145d97d6a729318187a4c2",
+        "366585b7d7fcc55b071a00810f630e9fb5758857"
+      ],
+      "scope": "reset quatre clés explicites, confirmation, rollback auxiliaire lexique/brouillons",
+      "tests": "syntaxe et deux contrôles isolés rollback/suppression",
+      "limits": "pas de transaction globale avec état principal ni garantie rollback si stockage indisponible; navigation non exportée; remember silencieux; navigateur non testé; outils spécialisés non modifiés",
+      "next": "NAV-07H — recette et corrections"
+    },
+    "recipe": {
+      "commits": [
+        "edd434f8904ca2a5deca993a98ad521ee5e00006",
+        "a1189dddbfbee681a195f82b38a2fed054267f7c"
+      ],
+      "tests": "syntaxe deux scripts et six assertions isolées sur validation brouillons, rollback et suppression ciblée",
+      "scope": "avertissement navigation et protection données illisibles",
+      "limits": "recette navigateur en attente, export navigation non réalisé, transaction globale non garantie, séries expérimentales non persistantes",
+      "next": "NAV-08 en parallèle de recette utilisateur NAV-07"
+    }
+  },
+  "preview_v1": {
+    "branch": "ergo/01c-couleurs-accueil",
+    "html": "5d9ebb6e56c3b6a013f2aa9b23703fa93c54162c",
+    "app": "4875c865bc4e4464252e3d15ebaa10de91b95de0",
+    "workspace": "abd7b5695d8f2c0ad4958ece75122b36c1c46018",
+    "tests": "syntaxe des deux scripts et cache nav07c",
+    "delivery": "archive GitHub de la branche à télécharger et serveur local; aucun hébergement de prévisualisation vérifié",
+    "next": "validation visuelle puis NAV-07E",
+    "feedback": {
+      "search": {
+        "commits": [
+          "046c429ea468e9bd849129621f2774fdc843e750",
+          "ee81903b3325e85dc7a844b2463c3ffd11b77e46"
+        ]
+      },
+      "inline": {
+        "commits": [
+          "b50d6e9ac9059fb24ffbf051b290982fbf61d4e5",
+          "846e3b04eedbae22d3e37495d403f634eee134b4",
+          "a8c86e69542091766953cc3152583604e2af554b"
+        ],
+        "limits": "raccordement direct expérimental, iframe WordPress page entière avec ancre, pas extraction vidéo WP, compatibilité sandbox/CSP et DOM non testée, seuil viewport 1050px, fermeture étape détruit lecteur, mini-tests exclus"
+      },
+      "multipart": {
+        "commits": [
+          "475f6f2f50e587f2b142c5f92c9c2129bd8a2415",
+          "a35ba6a5e1ad9a64c73fd3020dba2a6e0a6b09c1"
+        ],
+        "scope": "13 parties de 3 modules multipart; accès visible à la ressource existante, titres cours et entraînement; identifiants inchangés",
+        "limits": "syntaxe vérifiée, DOM non testé; ancre exercices de la satire à distinguer du cours; couleurs spécifiques et cohérence des deux modules integratedPractice à vérifier"
+      },
+      "concentration": {
+        "commits": [
+          "addbb72bdaf3628eb2bbfbb5cfc9bf14c6f75b03",
+          "c8bc9e7c0154ef15190e8ad5e1fcaff28c755b03"
+        ],
+        "limits": "syntaxe vérifiée, navigateur non testé"
+      }
+    }
+  },
+  "training_integration": {
+    "status": "cadrage à raccorder après validation",
+    "source": "Catalogue-MBF-V5(1).html, six démonstrations MOD-GRAM-001 à 006, non publiables telles quelles",
+    "principles": [
+      "réutiliser SOCLE et contrats communs existants",
+      "découverte depuis catalogue central validé, sans second index",
+      "rattachement par identifiants stables de notion et compétence",
+      "variantes moteur distinctes et approuvées, contrôle doublons",
+      "conserver interactions, aides, schémas, barèmes, séries et exercices existants",
+      "mini-tests indépendants",
+      "préserver sessions en cours et reprendre NAV-07E"
+    ],
+    "index_sha": "bede32faf6c885df93f8b370c9794a99a8544ea4",
+    "lot01": {
+      "commit": "68ad0bf9631fed99a1f0a2aca15e0cf0975e6d38",
+      "path": "js/experimental/socle/training-view.mjs",
+      "tests": "5 contrôles logiques sur données fictives",
+      "limits": "non chargé dans workspace; registre vide en production; libellés techniques; DOM non testé; routes historiques fixes et nouveaux MOD-GRAM incompatibles directement avec ancien format; aucune publication",
+      "arch": "a63b9d337004fb2dd33a51fad9a7311839dbc6ca"
+    },
+    "lot02": {
+      "commit": "3f21db335fdb69228ab3e65f80e539080344ad19",
+      "path": "js/experimental/socle/model-compatibility.mjs",
+      "tests": "5 contrôles isolés; deux modules et étapes exercices vérifiés dans catalogue réel",
+      "limits": "six fiches descriptives avec nombre de questions, non tableaux exécutables; alias locaux non branchés à integration; aucun modèle publié; extension future par métadonnées centrales validées",
+      "next": "SOCLE-NAV 03 — raccordement interface avec absence de séries autorisées gérée"
+    },
+    "lot03": {
+      "commits": [
+        "b2b227ad1c121259ae6888c2b4ebc98de89f46ab",
+        "c9ccbf718be5c6cf79c9bf31dace83ce825e7d40"
+      ],
+      "scope": "montage optionnel dans étape exercices via options.trainingSource, import dynamique, suppression du conteneur vide ou en erreur",
+      "tests": "syntaxe workspace",
+      "limits": "application ne fournit pas encore trainingSource; aucune série réelle affichée; multipart sans étape exercices non couvert; DOM non testé; labels techniques et persistance à traiter",
+      "next": "SOCLE-NAV 04 — raccordement modèle pilote et source validée"
+    },
+    "lot04": {
+      "commits": [
+        "ada8e01ab563ebade0f74bef841f07e982b5fead",
+        "ade8bdae8505e833c47232d43f925d418229653a",
+        "5990e0385158b0a4d81eb2ca5fd61a1e55b83d66"
+      ],
+      "source": "variantes/moteur/gram-04-trois-series-v3.html",
+      "sourceBlob": "66ae06457336554aaf20af3ed73713d6a8e237ee",
+      "scope": "copie exacte V3, iframe sandbox allow-scripts, montage uniquement localhost et recette=gram04 dans étape exercices phrase complexe",
+      "tests": "syntaxe script prototype et workspace",
+      "limits": "V3 historique, non V6 validée; aucune recette navigateur; accès local conditionnel non contrôle autorisation; fichier présent dans branche; pas de remontée résultats ni persistance; registre production non raccordé; blocages ARCH maintenus",
+      "next": "SOCLE-NAV 05 — synchronisation des séries autorisées, sans publication implicite",
+      "feedback": {
+        "commit": "04f2ac067f392872c49c333d40653c3714346e02",
+        "scope": "couleurs permanentes, étoiles, retour au choix, reprise en mémoire par série sans confirm",
+        "limits": "syntaxe vérifiée uniquement; pas de persistance après rechargement; autre confirm dans délimitation reste à traiter; modification de copie expérimentale seulement; généralisation à valider avec ARCH"
+      }
+    },
+    "lot04b": {
+      "commit": "aaba7f4439c83ebc14d362112f7d3368540221b6",
+      "scope": "navigation compétences puis séries puis exercice unique visible; panneaux conservés en mémoire; couleurs et étoiles",
+      "limits": "syntaxe uniquement; source production non raccordée; prototype local GRAM04 séparé inchangé; libellés six modèles locaux, anciens identifiants non harmonisés; pas de persistance ni test DOM",
+      "next": "SOCLE-NAV 05"
+    },
+    "lot05": {
+      "commits": [
+        "90efbac43ae0b425ce7cddb28a305db03a4ce62c",
+        "1ecfa84b4e12826056da15ed0457470626c3dd15"
+      ],
+      "scope": "adaptateur snapshot de publication, rattachements explicites dynamiques, registre versionné et pipeline existant",
+      "tests": "4 contrôles isolés rattachements; syntaxe integration",
+      "limits": "pas de producteur snapshot ni chargement application, confiance et vérification des octets à établir, pas de test bout en bout, multipart non couvert, aucune publication",
+      "next": "SOCLE-NAV 05B — producteur de snapshot depuis références centrales et validation"
+    },
+    "lot05b": {
+      "commit": "107049a9f2fb515557b6a3a6ef8380bc1d5422aa",
+      "archBlob": "004354882d7c81a6d0d9d9f75f347aa6084a7785",
+      "scope": "constructeur snapshot à partir de références épinglées et approbations explicites",
+      "tests": "4 tests simulés constructeur",
+      "limits": "entrées et approbations à fournir par processus de confiance, readVerified injecté non implémenté, manifeste dérivé des approbations et non preuve indépendante, validation finale par integrate nécessaire, aucun snapshot réel publié",
+      "next": "SOCLE-NAV 05C — lecteur vérifié et découverte des références centrales"
+    },
+    "lot05c": {
+      "commit": "3679d8f2fda722baf6ead2add8c4406be8d03290",
+      "archBlob": "ef606bbd840d418b26ba7990c0b4fe092569206f",
+      "scope": "lecteur Node build-time git cat-file, révision épinglée, empreinte blob calculée sur octets, JSON UTF8, chemins restreints",
+      "limits": "non exécuté; clone local de confiance requis; découverte et approbations indépendantes non raccordées; aucun snapshot publié",
+      "next": "SOCLE-NAV 05D — tests lecteur et raccordement aux références de publication"
+    },
+    "lot05d": {
+      "commit": "93f37a38c1f585d4349f28a1c10dc9285dd98c1f",
+      "archBlob": "3275007df44c409025bd019e16094a4d73346bf7",
+      "tests": "6 assertions exécutées sur reproduction locale du lecteur avec vrai dépôt Git temporaire; suite distante de 9 assertions écrite mais non exécutée intégralement",
+      "limits": "pas de clone central ni approbations réelles raccordées, pas de publication, découverte automatique à traiter",
+      "next": "SOCLE-NAV 05E — raccordement du processus de publication et diagnostic des références"
+    },
+    "lot05e": {
+      "commit": "aabc14910ab64ace6bb3cfc0a4924187a9f0d3d2",
+      "archBlob": "a69c008fef45301516c66e2f9e95a84c3b9324b7",
+      "scope": "assemblage lecteur, constructeur, intégration et diagnostic; publication explicitement désactivée",
+      "tests": "syntaxe du corps uniquement",
+      "limits": "entrées et approbations de confiance encore externes, aucun clone central exécuté, aucune publication ni découverte automatique; suite 05D à exécuter",
+      "next": "SOCLE-NAV 05F — exécution intégrale et raccordement source centrale"
+    },
+    "lot05f": {
+      "archBlob": "0c19b17683bd958cff0d136494ea5f2ccd777621",
+      "tests": "6 assertions exécutées sur code distant de six modules assemblés en mémoire; lecteur injecté fictif; acceptation valide, refus sans approbation, brouillon, question divergente, registre vide, simulation",
+      "limits": "pas de lecture Git réelle dans ce test, pas de publication, approbations centrales et registre réel manquants, suite Node 05D non exécutée intégralement",
+      "next": "SOCLE-NAV 06 — durées sur séries autorisées; publication réelle bloquée par ARCH"
+    },
+    "lot06": {
+      "commit": "f16ed71093a7f5de993d214cd863d6122c80ac98",
+      "scope": "options complémentaires autorisées, durée metadata ou réglage NAV04, sélection sous budget et priorité compétence faible",
+      "tests": "5 assertions isolées",
+      "limits": "non raccordé à allocateSession ni interface, durée fallback par série non mesurée, aucune sélection partielle ni historique réel, pas de séries publiées",
+      "next": "SOCLE-NAV 07 — recette et raccordement effectif, puis NAV-07E"
+    },
+    "lot07": {
+      "commits": [
+        "773a0d667b57b28634866e18b5d327f6af77255e",
+        "1eaf700248c4aed26604e5aafd1ca1b49849df8d"
+      ],
+      "scope": "recette locale: choix compétence puis iframe GRAM04 conservée au retour; cache actualisé",
+      "tests": "syntaxe workspace",
+      "limits": "recette locale seulement, une compétence, pas de registre réel ni budget raccordé, pas de test navigateur, pas de sauvegarde après sortie étape",
+      "next": "NAV-07E; validation utilisateur recette et raccordement production en attente ARCH"
+    }
+  },
+  "nav_08": {
+    "indicators": {
+      "commit": "f1b1661549da23b8ceca730301ca0becdd551535",
+      "scope": "avancement, couverture, réussite dernière réponse, statut prudent; maîtrise durable inconnue",
+      "tests": "7 conditions isolées",
+      "limits": "non raccordé au tableau de bord; questions éligibles à fournir; historique sans dates, pas de révision espacée mesurable; seuils provisoires",
+      "next": "NAV-08B — recommandations ciblées"
+    },
+    "recommendations": {
+      "commit": "7d58232dd591fbe92b0ae628e32738c15a3109bd",
+      "scope": "priorité erreurs, erreurs répétées, questions inédites, entretien; filtre budget individuel",
+      "tests": "5 conditions isolées réussies",
+      "limits": "durées provisoires 10/5 non raccordées NAV04, budget par suggestion non cumulatif, questions éligibles à fournir, historique sans dates, pas de raccordement UI",
+      "next": "NAV-08C — révisions espacées"
+    }
+  }
+}
