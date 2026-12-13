@@ -53,5 +53,214 @@
     "non_applicable"
   ],
   "regle": "Aucune validation définitive sans preuves de tests et approbation pédagogique explicite",
-  "blocage": "Téléchargement local V3 impossible : résolution DNS raw.githubusercontent.com"
+  "blocage": "Téléchargement local V3 impossible : résolution DNS raw.githubusercontent.com",
+  "production_generale": {
+    "version": 1,
+    "reference": "modeles-pedagogiques/protocole-production-general.md",
+    "portee": "Tous les lots pédagogiques; compléter les contrôles historiques ci-dessus sans les remplacer.",
+    "statuts": [
+      "reussi",
+      "echec",
+      "bloque",
+      "non_teste",
+      "non_applicable"
+    ],
+    "preuve": "Pour chaque contrôle: statut, référence/version, méthode, résultat observé, preuve ou motif. Non applicable motivé; jamais réussi par défaut.",
+    "portes": [
+      {
+        "id": "P0",
+        "moment": "avant rédaction",
+        "controles": [
+          {
+            "id": "P0-01",
+            "libelle": "Références et fiche métier lues"
+          },
+          {
+            "id": "P0-02",
+            "libelle": "Dernier lot confirmé et remarques repris"
+          },
+          {
+            "id": "P0-03",
+            "libelle": "Modèles/catalogues et branches réservées identifiés"
+          }
+        ]
+      },
+      {
+        "id": "P1",
+        "moment": "avant rédaction et archivage",
+        "controles": [
+          {
+            "id": "P1-01",
+            "libelle": "Index et corpus accessibles contrôlés avec limites"
+          },
+          {
+            "id": "P1-02",
+            "libelle": "Doublons exacts, inclusions et variantes proches contrôlés"
+          },
+          {
+            "id": "P1-03",
+            "libelle": "Sources et références vérifiées"
+          },
+          {
+            "id": "P1-04",
+            "libelle": "Corpus jumeaux distincts et exceptions justifiées"
+          }
+        ]
+      },
+      {
+        "id": "P2",
+        "moment": "avant aperçu",
+        "controles": [
+          {
+            "id": "P2-01",
+            "libelle": "Jumeaux et équivalence vérifiés"
+          },
+          {
+            "id": "P2-02",
+            "libelle": "Consignes, réponses, leurres, aides et barèmes vérifiés"
+          },
+          {
+            "id": "P2-03",
+            "libelle": "Interactions et correction cohérentes"
+          },
+          {
+            "id": "P2-04",
+            "libelle": "Contrôles spécialisés du domaine effectués"
+          },
+          {
+            "id": "P2-05",
+            "libelle": "Ergonomie, couleurs et schémas conservés"
+          }
+        ]
+      },
+      {
+        "id": "P3a",
+        "moment": "avant production",
+        "controles": [
+          {
+            "id": "P3a-01",
+            "libelle": "Notion, compétences, identifiants et version mappés aux contrats existants"
+          },
+          {
+            "id": "P3a-02",
+            "libelle": "Composant, barème, maximum, achèvement et destination identifiés"
+          },
+          {
+            "id": "P3a-03",
+            "libelle": "Règle de progression existante identifiée ou blocage déclaré"
+          }
+        ]
+      },
+      {
+        "id": "P4",
+        "moment": "avant archivage définitif",
+        "controles": [
+          {
+            "id": "P4-01",
+            "libelle": "Aperçu testable"
+          },
+          {
+            "id": "P4-02",
+            "libelle": "Remarques corrigées et contrôles affectés rejoués"
+          },
+          {
+            "id": "P4-03",
+            "libelle": "Validation explicite de l'enseignante"
+          }
+        ]
+      },
+      {
+        "id": "P5a",
+        "moment": "archivage et intégration",
+        "controles": [
+          {
+            "id": "P5a-01",
+            "libelle": "Ressources et usages archivés sans écrasement"
+          },
+          {
+            "id": "P5a-02",
+            "libelle": "Index et fiche propriétaire actualisés"
+          },
+          {
+            "id": "P5a-03",
+            "libelle": "Intégration autorisée et vérifiée sur chaque support concerné"
+          }
+        ]
+      },
+      {
+        "id": "P3b",
+        "moment": "avant état connecté",
+        "controles": [
+          {
+            "id": "P3b-01",
+            "libelle": "Scores nul, partiel et maximal exacts"
+          },
+          {
+            "id": "P3b-02",
+            "libelle": "Abandon, reprise et répétition conformes"
+          },
+          {
+            "id": "P3b-03",
+            "libelle": "Double soumission sans doublon"
+          },
+          {
+            "id": "P3b-04",
+            "libelle": "Compte et reconnexion vérifiés"
+          },
+          {
+            "id": "P3b-05",
+            "libelle": "Isolation et versions vérifiées"
+          }
+        ]
+      },
+      {
+        "id": "P5b",
+        "moment": "avant état opérationnel",
+        "controles": [
+          {
+            "id": "P5b-01",
+            "libelle": "Effet réel sur tableau de progression vérifié"
+          },
+          {
+            "id": "P5b-02",
+            "libelle": "Notions étrangères inchangées"
+          },
+          {
+            "id": "P5b-03",
+            "libelle": "Pas de double comptage local/serveur"
+          },
+          {
+            "id": "P5b-04",
+            "libelle": "Séparation personnel/assigné respectée"
+          },
+          {
+            "id": "P5b-05",
+            "libelle": "Absence de régression ciblée"
+          }
+        ]
+      }
+    ],
+    "regle": "Chaque contrôle applicable doit réussir pour franchir sa porte. P3a non résolu: conception/validation pédagogique et archivage possibles avec blocage explicite, aucune intégration non compatible. P3b/P5b non exécutés: ne pas déclarer connecté/opérationnel. P0/P1/P2/P4 bloqués: ne pas franchir l'étape concernée.",
+    "format_resultat": {
+      "lot": "",
+      "support": "",
+      "references": [],
+      "controles": [
+        {
+          "id": "",
+          "statut": "non_teste",
+          "methode": "",
+          "observe": "",
+          "preuve": "",
+          "motif": ""
+        }
+      ],
+      "validation_pedagogique": "en_attente",
+      "etat": "concu",
+      "blocages": [],
+      "prochain_lot": ""
+    },
+    "stockage": "Renseigner dans tests de la fiche métier existante ou référencer une recette existante; aucun second registre.",
+    "limite": "Contrôles documentaires, aucune automatisation ni exécution applicative dans PROTO-05."
+  }
 }
