@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "inventaire_partiel_conception_proposee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A.5 — plan de consolidation proposé, A.2 régularisé",
-  "prochain_lot": "TH-03.A.6 — compléter et vérifier corpus jumeaux, puis validation explicite",
+  "dernier_lot": "TH-03.A.6 — six candidats complémentaires sourcés",
+  "prochain_lot": "TH-03.A.7 — arbitrage final des 12 paires et validation",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -695,6 +695,66 @@
         "correction explicative"
       ],
       "limites": "18 candidats jumelés et 3 candidats A.2 non jumelés; 24 extraits définitifs non constitués; sources non revérifiées dans ce lot; diversité et équivalence à consolider; aucun test applicatif ni archivage définitif."
+    },
+    "TH_03_A_6": {
+      "statut": "propose",
+      "corpus_candidats": [
+        [
+          "M10",
+          "Maeterlinck, Pelléas et Mélisande, édition 1907, page numérisée 23",
+          "PELLÉAS. La nuit tombe très vite… Un silence. GENEVIÈVE. Il est temps de rentrer.",
+          "Un silence.",
+          "silence",
+          "https://fr.wikisource.org/wiki/Page:Maeterlinck_-_Pelléas_et_Mélisande,_1907.djvu/23"
+        ],
+        [
+          "E10",
+          "Maeterlinck, Intérieur, drame en un acte",
+          "Au contraire, elle la ferme. (Un silence) MARTHE. Grand-père n’est pas entré ?",
+          "(Un silence)",
+          "silence",
+          "https://fr.wikisource.org/wiki/Intérieur_(Maeterlinck)/Drame_en_un_acte"
+        ],
+        [
+          "M11",
+          "Beaumarchais, Le Barbier de Séville, scène XIV",
+          "LE COMTE, lui montrant la lettre. Non, attachez-vous à la lettre, à la lettre.",
+          "lui montrant la lettre",
+          "accessoire",
+          "https://fr.wikisource.org/wiki/Œuvres_complètes_(Beaumarchais)/Theatre/Texte_entier_2"
+        ],
+        [
+          "E11",
+          "Ponson du Terrail, Rocambole (théâtre), première partie",
+          "MADAME FIPPART, prenant la lettre. Ah ! c’est de Joseph ! c’est de mon fils !",
+          "prenant la lettre",
+          "accessoire",
+          "https://fr.wikisource.org/wiki/Rocambole_(théâtre)/1"
+        ],
+        [
+          "M12",
+          "Hugo, Cromwell, scène X, page numérisée 157",
+          "CARR, haussant les épaules. La trahison, te dis-je !",
+          "haussant les épaules",
+          "geste",
+          "https://fr.wikisource.org/wiki/Page:Hugo_-_Œuvres_complètes,_Impr._nat.,_Théâtre,_tome_I.djvu/157"
+        ],
+        [
+          "E12",
+          "Achard, Féval, Hostein, Bellerose, II, tableau 3, scène 1",
+          "PIERRE, haussant les épaules. Un monseigneur à l’auberge de la Tête-Noire !… Allons donc !",
+          "haussant les épaules",
+          "geste",
+          "https://fr.wikisource.org/wiki/Page:Achard,_Feval,_Hostein_-_Bellerose,_1876.djvu/11"
+        ]
+      ],
+      "index": {
+        "sha": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "entrees": 338,
+        "exclusions": 1,
+        "matches": []
+      },
+      "limites": "Sources textuelles consultées; références acte/scène et attribution Rocambole à compléter; mêmes formulations de geste/silence mais extraits distincts; catégories mouvement et aparté à rééquilibrer dans ensemble; vérificateur officiel non exécuté, variantes/catalogues non contrôlés; aucun archivage définitif."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
