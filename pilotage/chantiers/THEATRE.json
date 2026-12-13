@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "inventaire_partiel_conception_proposee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A.4 — six candidats destinataire, entrée, sortie",
-  "prochain_lot": "TH-03.A.5 — consolidation et diversification, régularisation A.2",
+  "dernier_lot": "TH-03.A.5 — plan de consolidation proposé, A.2 régularisé",
+  "prochain_lot": "TH-03.A.6 — compléter et vérifier corpus jumeaux, puis validation explicite",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -641,6 +641,60 @@
       "statut": "propose",
       "limites": "Sources Wikisource consultées; actes E8/E9 à préciser; diversité auteurs insuffisante (Corneille et Labiche), à rééquilibrer avant validation finale. Comparaison exacte/inclusion simple, hors variantes et catalogues; vérificateur officiel non exécuté. A.2 reste à régulariser.",
       "bareme": "2 points, sélection puis catégorie"
+    },
+    "TH_03_A_2": {
+      "statut": "candidats_non_verifies",
+      "corpus_candidats": [
+        [
+          "A2-1",
+          "Labiche et Marc-Michel, Un chapeau de paille d’Italie, V",
+          "Émile, brusquement. Offrez donc un siège à madame.",
+          "brusquement",
+          "ton"
+        ],
+        [
+          "A2-2",
+          "Courteline, Hortense, couche-toi !, I",
+          "La Brige, entrant. Une petite minute, s’il vous plaît, messieurs les déménageurs.",
+          "entrant",
+          "entrée"
+        ],
+        [
+          "A2-3",
+          "Rostand, Cyrano de Bergerac, III, XIII",
+          "De Guiche, haussant les épaules. Oui. Laissez-moi passer !",
+          "haussant les épaules",
+          "geste"
+        ]
+      ],
+      "limites": "Régularisation documentaire de l’aperçu antérieur, transcriptions et localisations à vérifier indépendamment; pas de jumeaux validés."
+    },
+    "TH_03_A_5": {
+      "statut": "plan_propose",
+      "nombre_par_support": 12,
+      "bareme": "2 points par situation, 24 par support",
+      "distribution": [
+        "ton",
+        "geste",
+        "mouvement",
+        "posture",
+        "décor",
+        "costume",
+        "destinataire",
+        "entrée",
+        "sortie",
+        "aparté",
+        "silence",
+        "accessoire"
+      ],
+      "regles": [
+        "consigne neutre sans réponse suggérée",
+        "catégories mélangées",
+        "sélection de segment et catégorie",
+        "indices facultatifs",
+        "correction explicative"
+      ],
+      "limites": "18 candidats jumelés et 3 candidats A.2 non jumelés; 24 extraits définitifs non constitués; sources non revérifiées dans ce lot; diversité et équivalence à consolider; aucun test applicatif ni archivage définitif."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
