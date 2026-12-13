@@ -70,6 +70,6 @@ Le moteur n'accepte un résultat que dans les cas suivants :
 
 Le moteur lit les déclarations à un commit épinglé (`documentation/ERGO-02-exercices-source.json` du dépôt INFRA). L'assemblage refuse toute déclaration invalide, ainsi que toute source dont l'empreinte ne correspond pas. Aucune intégration en masse (par exemple les 60 séries de versification) ne se fait avant la recette d'un petit nombre de séries représentatives.
 
-## Point à corriger signalé par ERGO-02B
+## Exemple de mise à jour : VERS-04 version 2
 
-Les trois séries `versification-04B-*` (VERS-04, « Richesse des rimes ») appellent `clear()` dans un attribut `onclick`. Dans un navigateur, ce nom désigne d'abord `document.clear()`, une fonction qui ne fait rien. Résultat : la série ne dépasse pas la question 1, même ouverte seule hors du moteur. Il suffit de renommer la fonction (par exemple `effacer()`). VERS-07 et VERS-08B ne sont pas concernés.
+Les trois séries `versification-04B-*` archivées (VERS-INT.01) appelaient `clear()` dans un `onclick`. Ce nom y désigne `document.clear()`, si bien que la série ne dépassait pas la question 1. Codex les a corrigées (commit `5076062`, dossier `versification/correctifs/VERS-04-clear-20261213/`), en renommant seulement la fonction en `resetRhymeQuestion()`. La déclaration passe en `version` 2 et pointe vers les fichiers corrigés. Les originaux restent cités dans `historique` comme références : ils ne sont ni modifiés ni servis.
