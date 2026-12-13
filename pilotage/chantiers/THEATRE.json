@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.11 — textes confrontés; correction des deux interprétations; paire conservée comme candidate à double renversement et réconciliation",
-  "prochain_lot": "TH-03.B.12 — soumettre les exercices jumeaux corrigés pour validation pédagogique explicite, puis seulement poursuivre les rapports de force",
+  "dernier_lot": "TH-03.B.12 — accord pédagogique explicite sur aperçu de la paire",
+  "prochain_lot": "TH-03.B.13 — consolider le modèle et les sources, poursuivre la conception de la série verte selon les portes applicables",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -48,7 +48,8 @@
     "TH-00.D : quatre blocs, niveaux bleu/vert/violet et pilote TH-03 proposés; petits lots de trois situations par support à confirmer. Fin de conception initiale; aucune production sans arbitrage PROTO.",
     "Autorisation explicite utilisatrice : reprise anticipée TH-03.A, prototypes et validation pédagogique uniquement; archivage définitif et intégration après PROTO; aucun contrat/composant commun modifié.",
     "PROTO-09.A.7 (13 décembre 2026) : reprise officiellement autorisée après consolidation avec réserves. Les anciennes mentions de gel dans l'historique demeurent historiques; archivage possible uniquement après portes P0/P1/P2/P4 et validation explicite. Maintien blocage intégration P3a/P3b/P5b et restrictions INFRA/ARCH.",
-    "TH-03.A.8 : corriger provisoirement le jumeau de mouvement avec Figaro et la sortie avec Marianne; pour Cyrano ne sélectionner que « ricanant », et pour les apartés seulement « à part »; aucun corpus validé encore."
+    "TH-03.A.8 : corriger provisoirement le jumeau de mouvement avec Figaro et la sortie avec Marianne; pour Cyrano ne sélectionner que « ricanant », et pour les apartés seulement « à part »; aucun corpus validé encore.",
+    "TH-03.B.12 : accord pédagogique sur la paire présentée; validation groupée des séries proposée et acceptée, sans dispense des contrôles obligatoires."
   ],
   "blocages": [
     "P0 incomplet : modèles spécialisés théâtre et fiches roman/versification/figures non localisés; branches développement et contenus complets non inspectés.",
@@ -1204,6 +1205,22 @@
           "https://dme.mozarteum.at/libretti-edition/para.php?end=7040&idwnma=5677&line=6822&p=172&v=28"
         ]
       }
+    },
+    "TH_03_B_12": {
+      "validation_pedagogique": "accord explicite utilisatrice : « ok validé », après présentation TH-03.B.11 et proposition de validation par série",
+      "portee": "Paire Tartuffe / Mariage de Figaro, accord pédagogique sur aperçu; ne certifie pas les citations ni la recette technique.",
+      "organisation": "Poursuivre la conception par lots; soumettre les séries complètes à validation explicite avant archivage définitif.",
+      "portes": {
+        "P0": "bloque",
+        "P1": "non_teste",
+        "P2": "non_teste",
+        "P3a": "bloque",
+        "P4": "reussi",
+        "P5a": "bloque",
+        "P3b": "non_teste",
+        "P5b": "non_teste"
+      },
+      "limites": "Vérification mot à mot des sources, variantes proches, modèle spécialisé et parité complète restent à établir; aucune intégration."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
