@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "reprise_documentaire_prototypes_non_homologues",
   "objectif": "Analyse romanesque lycée, production jumelle moteur et enseignant.",
-  "dernier_lot": "ROM-02.F.4 partiel — modèle documenté dans fiche ROM",
-  "prochain_lot": "ROM-02.F.4 — exécuter contrôle corpus puis corriger les paires",
+  "dernier_lot": "ROM-02.F.4 — contrôle global indépendant et modèle documenté",
+  "prochain_lot": "ROM-02.F.5 — confirmer modèle et corriger les paires vertes, après collation des sources",
   "references": [
     "pilotage/DEMARRER-ICI.md (v5)",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -21,7 +21,7 @@
   ],
   "blocages": [
     "Modèle spécialisé central non homologué; P0 production définitive suspendue.",
-    "Collation des citations et contrôle global corpus à effectuer.",
+    "Collation des citations, variantes proches et exécution directe du vérificateur officiel à compléter.",
     "ROM-02 équivalence: bleue 2/4, verte 1/2/4, violette 1/2/3/5; autobiographie Q6 à arbitrer.",
     "P3a/P3b/P5b non démontrées; restrictions INFRA/ARCH."
   ],
@@ -34,7 +34,7 @@
   ],
   "tests": {
     "P0": "partiel",
-    "P1": "partiel, index 338 entrées",
+    "P1": "partiel : 72 textes, 338 entrées + 1 exclusion, 26964 comparaisons, 0 exact/inclusion, 0 recoupement de six mots; reproduction indépendante des règles du vérificateur 2304d7e, pas exécution directe; citations et proximité sémantique non vérifiées",
     "P2": "écarts identifiés",
     "P3a": "bloque",
     "P4": "ROM-01 bleue et verte validées selon historique; violette et ROM-02 à confirmer explicitement",
@@ -56,7 +56,8 @@
   "historique": [
     "ROM-01 et ROM-02: 36 questions préparées chacun selon audits locaux antérieurs; fichiers non archivés centralement.",
     "ROM-02.E sauvegarde provisoire; ROM-02.F audit v5; ROM-02.F.1 proposition de régularisation.",
-    "ROM-02.F.4 : formalisation documentaire des invariants; contrôle officiel corpus encore non exécuté."
+    "ROM-02.F.4 : formalisation documentaire des invariants; contrôle officiel corpus encore non exécuté.",
+    "ROM-02.F.4 : contrôle global indépendant exécuté sur textes des deux archives, index b05d621; aucun rapprochement exact, inclusion ou six mots consécutifs."
   ],
   "regle": "Conserver historique et décisions; ne renseigner que faits vérifiés.",
   "modele_pedagogique": {
