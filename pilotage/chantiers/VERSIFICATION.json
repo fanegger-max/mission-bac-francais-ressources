@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "reprise_pedagogique_autorisee_avec_reserves_PROTO",
   "objectif": "Terminer les exercices jumeaux de versification, vérifier le corpus et toutes les interactions, remettre à l'enseignante un aperçu global de toutes les séries avant toute intégration.",
-  "dernier_lot": "VERS-09.B.2-correction — V2 du bilan vert : remplacement des citations Corneille et Racine détectées comme déjà utilisées dans les exercices 06B/lot-06 par deux vers construits inédits; scansion explicitée; prototype conservé provisoire.",
-  "prochain_lot": "VERS-09.B.3 — audit complet du bilan violet et des deux bilans précédents; reprendre les 72 questions et vérifier chaque source, métrique, barème, équilibre et doublon avant assemblage de la recette globale.",
+  "dernier_lot": "VERS-09.B.3 — audit statique des bilans bleu et vert V2. Anomalies bloquantes identifiées : réemplois de vers dans le corpus vert, question de diérèse « nation » insuffisamment justifiée, exemples construits encore provisoires, bilan violet absent.",
+  "prochain_lot": "VERS-09.B.4 — produire VERS-09 vert V3 corrective après vérification des corpus et références; remplacer les exemples litigieux, auditer les 24 questions bleues et vérifier l'équivalence des deux banques. Ne pas produire le bilan violet avant ces corrections.",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md",
@@ -76,7 +76,11 @@
     "reference_locale": [
       "versification-08B-bleue.html",
       "versification-08B-verte-prototype.html",
-      "versification-09B-verte-v2.html"
+      "versification-09B-verte-v2.html",
+      "versification-09B-bleue.html",
+      "versification-09B-verte.html",
+      "versification-09B-verte-v2.html",
+      "audit-VERS-09B-lot-suivant.md"
     ],
     "inspection": {
       "VERS-08B bleue": "2 banques de 4 questions; identification /4, schémas et deux poèmes construits; non homologué",
@@ -228,7 +232,7 @@
       "integration": "non executee"
     },
     "validation_pedagogique": "en_attente_validation_globale",
-    "etat": "prototype_corrige_partiellement_non_homologue",
+    "etat": "audit_bloquant_bilans_bleu_vert",
     "blocages": [
       "P0 modèle spécialisé",
       "P1 corpus",
@@ -236,7 +240,7 @@
       "P3a raccordement",
       "P4 accord final"
     ],
-    "prochain_lot": "VERS-09.B.3",
+    "prochain_lot": "VERS-09.B.4 — produire VERS-09 vert V3 corrective après vérification des corpus et références; remplacer les exemples litigieux, auditer les 24 questions bleues et vérifier l'équivalence des deux banques. Ne pas produire le bilan violet avant ces corrections.",
     "dernier_lot_detail": {
       "constat": "Inspection du HTML VERS-09B-verte.html : les vers « Ô rage ! ô désespoir ! ô vieillesse ennemie ! » et « Je le vis, je rougis, je pâlis à sa vue » sont réutilisés dans VERS-06B et/ou lot-06. Ils ont été retirés du bilan vert.",
       "remplacements": [
@@ -254,6 +258,31 @@
       "limites": "Le contrôle local exact a porté sur les fichiers versification-*.html montés dans /mnt/data; corpus WordPress et autres sources non montés, index central partiel. Ces deux vers construits ne sont pas des citations littéraires. L'aperçu n'a pas été testé dans un navigateur. Les autres citations, erreurs métriques potentielles, réponses et jumeaux restent à auditer.",
       "fichier": "/mnt/data/versification-09B-verte-v2.html",
       "syntaxe": "node --check réussi"
+    },
+    "dernier_audit": {
+      "date": "2026-12-13",
+      "fichier": "audit-VERS-09B-lot-suivant.md",
+      "etat": "audit_statistique_partiel_bloquant",
+      "constats": [
+        "VERS-09B-violette.html absent; aucune série violette disponible.",
+        "VERS-09B-verte-v2.html réemploie « Je suis jeune, il est vrai… » déjà présent dans versification-lot-06.html.",
+        "« Pour qui sont ces serpents qui sifflent sur vos têtes ? » réutilisé de versification-06B-verte.html.",
+        "Question diérèse « nation » non contextualisée par un vers et sans décision métrique vérifiable.",
+        "Le vers Mallarmé est présent dans plusieurs versions antérieures du bilan vert; nouveauté non établie.",
+        "Corpus central en initialisation partielle; couverture WordPress/cours incomplète.",
+        "Les scripts des bilans bleu et vert V2 passent l'analyse syntaxique, mais aucun test navigateur n'a été exécuté."
+      ],
+      "decision": "Bilan vert V2 non validable; corriger et auditer les deux bilans existants avant de produire le violet.",
+      "portes": {
+        "P0": "partiel",
+        "P1": "bloque",
+        "P2": "bloque",
+        "P3a": "bloque",
+        "P4": "non valide",
+        "P5a": "non exécuté",
+        "P3b": "non exécuté",
+        "P5b": "non exécuté"
+      }
     }
   },
   "publication": "Aucune fusion, intégration active, migration, ouverture de comptes ou déploiement. Fiche documentaire isolée en branche de travail."
