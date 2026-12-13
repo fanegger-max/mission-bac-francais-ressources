@@ -40,9 +40,15 @@ function runTests(inspect,inspectCorpus,compareTwins,inspectCompetences,data,mod
  test("D","doublon interne droit",()=>{const x=clone(right),a=q(x.data),b=x.data.series[0].questions[1];b.texte=a.texte;b.tokens=[...a.tokens];return compareTwins(left,x,model).errors.some(e=>e.type==="exact"&&e.scope==="interne")});
  test("D","compétences différentes",()=>{const x=clone(right);r(x.data).competenceIds=["test"];return compareTwins(left,x,model).summary.some(s=>!s.distributionIdentical)});
  test("D","tokens identiques",()=>{const x=clone(right);q(x.data).tokens=[...q(left.data).tokens];q(x.data).texte=q(left.data).texte;return compareTwins(left,x,model).errors.some(e=>e.type==="tokens_identiques")});
- test("E","170 absences",()=>inspectCompetences(data).issues.length===170);
+ test("E","170 absences",()=>inspectCompetences(data).issues.length===170&&inspectCompetences(data).issues.every(i=>i.type==="absent"));
  for(const [name,value,type] of [["doublon",["test","test"],"invalide"],["inconnu",["x"],"inconnu"],["type invalide","test","invalide"]])test("E",name,()=>{const x=clone(data);r(x).competenceIds=value;return inspectCompetences(x,["test"]).issues.some(i=>i.type===type)});
  test("E","association complète fictive",()=>{const x=clone(data);for(const s of x.series)for(const q of s.questions)for(const a of q.analyses)for(const r of a.rubric)r.competenceIds=["test"];return inspectCompetences(x,["test"]).status==="a_examiner"&&inspectCompetences(x).status==="bloque"});
+ test("E","séries vides",()=>inspectCompetences({...data,series:[]},["test"]).status==="bloque");
+ test("E","registre chaîne",()=>{const z=inspectCompetences(data,"test");return !z.registryChecked&&z.issues.some(i=>i.type==="registre_invalide")});
+ test("E","registre vide",()=>!inspectCompetences(data,[]).registryChecked);
+ test("E","registre invalide",()=>!inspectCompetences(data,[null]).registryChecked);
+ for(const [name,value,type] of [["association vide",[],"absent"],["association blanche",[" "],"invalide"],["association null",[null],"invalide"]])test("E",name,()=>{const x=clone(data);r(x).competenceIds=value;return inspectCompetences(x,["test"]).issues.some(i=>i.type===type)});
+ for(const [name,fn] of [["série null",x=>x.series[0]=null],["question null",x=>x.series[0].questions[0]=null],["analyse null",x=>q(x).analyses[0]=null],["critère null",x=>q(x).analyses[0].rubric[0]=null],["barème vide",x=>q(x).analyses[0].rubric=[]],["série manquante",x=>x.series.pop()],["série répétée",x=>x.series.push(x.series[0])]])test("E",name,()=>{const x=clone(data);fn(x);const z=inspectCompetences(x,["test"]);return z.status==="bloque"&&z.issues.some(i=>i.type==="structure_invalide")});
  return results;
 }
 const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),"utf8"));
