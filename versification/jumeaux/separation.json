@@ -1,0 +1,1158 @@
+{
+  "schema": "mbf-versification-jumeaux-v1",
+  "generator": "versification/jumeaux/separer-jumeaux.mjs",
+  "sources": {
+    "archive": {
+      "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+      "dir": "versification/archives/VERS-INT-01-20261213/prototypes/"
+    },
+    "vers04": {
+      "commit": "50760624004249bf4a9d0024139561f52f4c24e0",
+      "dir": "versification/correctifs/VERS-04-clear-20261213/"
+    }
+  },
+  "files": [
+    {
+      "module": "VERS-01",
+      "niveau": "bleue",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-01C-bleue.html",
+        "blob": "1864c6ca29b1e522a4351f524b28d83564739187"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-01-bleue.html",
+          "sha256": "f43933a0be39f3bd543857cd0a59c94eab6182f2b871d228758dac38f08be2cd",
+          "octets": 11683,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 6
+            }
+          ],
+          "autreSupportAbsent": 12,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-01-bleue.html",
+          "sha256": "68552c17046574a56b0e2fefcbce0a9d30353a466bddf08b66b27ae981eb7555",
+          "octets": 11691,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 6
+            }
+          ],
+          "autreSupportAbsent": 12,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-01",
+      "niveau": "verte",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-01C-verte.html",
+        "blob": "d39b6833b938de1746e543083012162b8613e516"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-01-verte.html",
+          "sha256": "aa68ce8a5e8bb350b7713da08b6d553275052cdd478271d20f00651c64215324",
+          "octets": 12205,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 6
+            }
+          ],
+          "autreSupportAbsent": 13,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-01-verte.html",
+          "sha256": "22bb44e3158cc541e02f8807f24dc4b63e0fd91e56f614e67bfea93c0bb86a93",
+          "octets": 11865,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 6
+            }
+          ],
+          "autreSupportAbsent": 12,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-01",
+      "niveau": "violette",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-01C-violette.html",
+        "blob": "7ef675be3d2efb201f1e0e6c416768a0e66f6a2b"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-01-violette.html",
+          "sha256": "d6e673b07d2b17b61445d49085b232f44f4b5058288b4696b29d0131fb6e6896",
+          "octets": 11725,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 6
+            }
+          ],
+          "autreSupportAbsent": 13,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-01-violette.html",
+          "sha256": "f1fa15ab38380c02e70d234b8772925224b8999d2cfe8fbdd91d0008bd01ded8",
+          "octets": 11795,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 6
+            }
+          ],
+          "autreSupportAbsent": 13,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-02",
+      "niveau": "bleue",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-02B-bleue.html",
+        "blob": "501e2849c94c30691a4211988666c78973c6f5be"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-02-bleue.html",
+          "sha256": "cf2a470fcfa1557050f9baf04a8f17db45eeeba137d1e41ac4cb308df4a55eb5",
+          "octets": 5124,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 5,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-02-bleue.html",
+          "sha256": "1b3af9ca21e6fde7fbb11072b8d6d9660d1e4988ad4688ab4c0cec996fd95421",
+          "octets": 5120,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 5,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-02",
+      "niveau": "verte",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-02B-verte-v3.html",
+        "blob": "0fbf46c07f8f2713afc3a62294c5a21b04df3543"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-02-verte.html",
+          "sha256": "0048c65a311632ce4b7d6a04661eb89bc3df03bceed7488ca3e4de2c3375c196",
+          "octets": 11450,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 15,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-02-verte.html",
+          "sha256": "aab73dfccafd9439b90c49b56295cc910e87ae2ae7c11a7f6354010abdaa4944",
+          "octets": 11689,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 14,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-02",
+      "niveau": "violette",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-02B-violette-audit-v5.html",
+        "blob": "b8c73c833bf0b0fb5ba1038bf1928ff5bcdd2aa5"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-02-violette.html",
+          "sha256": "d24130b17c56a01a8e5e7e2b57df0e142e56bd4216d8d49812559059a3730ef9",
+          "octets": 12726,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 19,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-02-violette.html",
+          "sha256": "616ae6b749386e9ebcf1692863427af8824f404a3c9a78a64014576ef050d332",
+          "octets": 12547,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 19,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-03",
+      "niveau": "bleue",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-03B-bleue.html",
+        "blob": "b7e1212085266c13ba6d38ac0441460bfc5dce8f"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-03-bleue.html",
+          "sha256": "ffb5a731c236fd078202fb05870cb697564858d0ea5ba776125ec18cf2fc63e0",
+          "octets": 5841,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 16,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-03-bleue.html",
+          "sha256": "5e40d60d47c5b4fc27b33da6be34adb6d15d73fbafbc80f02d3c97fd3778d06a",
+          "octets": 5825,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 16,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-03",
+      "niveau": "verte",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-03B-verte-audit-v3.html",
+        "blob": "019fb82a08438b771165a2e9aa920840254da525"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-03-verte.html",
+          "sha256": "32a41a9af727066f6a8cba06bf81417617164ad5dfbeb5449ced8c1746a2cfe5",
+          "octets": 6218,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 23,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-03-verte.html",
+          "sha256": "1bcc6058a0afb4c21f29458a0dc193281a19c747e8aac5fa116ff83652e372ba",
+          "octets": 6218,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 20,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-03",
+      "niveau": "violette",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-03B-violette-audit-v2.html",
+        "blob": "ecb3e96f1e4aec7b2a9fa1987c10b1d593909c89"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-03-violette.html",
+          "sha256": "f164254d06426710246ec01f47c97de38efeca42a1e795e093764d5e7b4c6e6c",
+          "octets": 7339,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 42,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-03-violette.html",
+          "sha256": "9396e3414e71515e0d9332686df5cd4a0dad05327390c4c8299a2029df99cbcc",
+          "octets": 7364,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 38,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-04",
+      "niveau": "bleue",
+      "source": {
+        "commit": "50760624004249bf4a9d0024139561f52f4c24e0",
+        "chemin": "versification/correctifs/VERS-04-clear-20261213/versification-04B-bleue-clear-corrige.html",
+        "blob": "53c4ff948165b3ef28bf51c127dfb3388f3d06e2"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-04-bleue.html",
+          "sha256": "a34680d724b244463f26e2e0c4447571dac3b74138e0160859ba2c72857f80a6",
+          "octets": 3753,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 0,
+          "interrupteurRetire": 2
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-04-bleue.html",
+          "sha256": "aeade5eda0a60ecb7d56abaf8e350d115cf0b294a8412d8563b093a07a60bbb1",
+          "octets": 3757,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 0,
+          "interrupteurRetire": 2
+        }
+      }
+    },
+    {
+      "module": "VERS-04",
+      "niveau": "verte",
+      "source": {
+        "commit": "50760624004249bf4a9d0024139561f52f4c24e0",
+        "chemin": "versification/correctifs/VERS-04-clear-20261213/versification-04B-verte-audit-v3-clear-corrige.html",
+        "blob": "fe2ff2ee095770c6e3d3ebdc134d1d7a7d58856e"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-04-verte.html",
+          "sha256": "dbc22fc5b7d65a8c3ddad4dbaab940a8913803c10486c4f2368d2f9cc5016fde",
+          "octets": 4384,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 14,
+          "interrupteurRetire": 2
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-04-verte.html",
+          "sha256": "78770d9ef2fc0f93a3be919cab0747c2fce9919853b85ed0fb6e70e8edb407d1",
+          "octets": 4412,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 12,
+          "interrupteurRetire": 2
+        }
+      }
+    },
+    {
+      "module": "VERS-04",
+      "niveau": "violette",
+      "source": {
+        "commit": "50760624004249bf4a9d0024139561f52f4c24e0",
+        "chemin": "versification/correctifs/VERS-04-clear-20261213/versification-04B-violette-clear-corrige.html",
+        "blob": "39ba98445f01f58ed78fc576138597a7a860a0ad"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-04-violette.html",
+          "sha256": "5765da7557df51b24ae920c30bb918587a909d8b55f37e0e782b542cf8b40a0d",
+          "octets": 4292,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 8,
+          "interrupteurRetire": 2
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-04-violette.html",
+          "sha256": "af30fb0d45e569d1eabb287301c3a5251c90b0a5e8f9016eabb9b0f2002174bc",
+          "octets": 4254,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 8,
+          "interrupteurRetire": 2
+        }
+      }
+    },
+    {
+      "module": "VERS-05",
+      "niveau": "bleue",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-05B-bleue.html",
+        "blob": "f51a5402e7e9243496a787c08a0cb9d1e3b9e88f"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-05-bleue.html",
+          "sha256": "e379b826f1690e9b5ba969a7e5b7b664ad1c7b826a1d7a0d32a28644b884e860",
+          "octets": 3888,
+          "banques": [
+            {
+              "nom": "sets",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 0,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-05-bleue.html",
+          "sha256": "0933e1d26b57bc4d32c038b36fb5dbf5f65c7442ca456516bbdab85b75f9dd09",
+          "octets": 3888,
+          "banques": [
+            {
+              "nom": "sets",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 0,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-05",
+      "niveau": "verte",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-05B-verte-audit-v5.html",
+        "blob": "6c4e55c8833add8bb2e31f84dba4a9c54a0ac04e"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-05-verte.html",
+          "sha256": "e090b2647efa2639ab181fe0b1f4279df3c3f700fedb443b59def598d7f447a8",
+          "octets": 4568,
+          "banques": [
+            {
+              "nom": "sets",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 9,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-05-verte.html",
+          "sha256": "49c95be046a4cf8cc1aa89c63b6d6c8c2e0a5bf73a7c040e2417436b8f8bb0da",
+          "octets": 4515,
+          "banques": [
+            {
+              "nom": "sets",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 11,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-05",
+      "niveau": "violette",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-05B-violette.html",
+        "blob": "3e1f70c67143dab6fe92ee80af83e7a10484120b"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-05-violette.html",
+          "sha256": "c859988b3bbbc5231599074e96bb51e58b192952a1e3a5bc6a0a51b7f5049588",
+          "octets": 4526,
+          "banques": [
+            {
+              "nom": "sets",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 9,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-05-violette.html",
+          "sha256": "f97a5f9d0dcbded554bf83d0878b10852e5be6b963a229db90c6728add809395",
+          "octets": 4548,
+          "banques": [
+            {
+              "nom": "sets",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 8,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-06",
+      "niveau": "bleue",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-06B-bleue-v2.html",
+        "blob": "93f228f80785116da68c9773a5b3814951743d08"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-06-bleue.html",
+          "sha256": "172dea4237271741aa1bd82cd0cbd5e733aae088e8028f9a41bc9babecab3eb4",
+          "octets": 6936,
+          "banques": [
+            {
+              "nom": "D",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 4,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-06-bleue.html",
+          "sha256": "5fa266eca4a0f72d199ddf64e5634f634267c17371fed0664d2b4c0cccc3c7e4",
+          "octets": 6933,
+          "banques": [
+            {
+              "nom": "D",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 4,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-06",
+      "niveau": "verte",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-06B-verte-v2.html",
+        "blob": "5720a72239aeaa528e3ba0e094301c079f0f3142"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-06-verte.html",
+          "sha256": "c553462cdf9021ae9cc64e28b3e77aefbb0262817df3c587a6a6bb83c2cdf96a",
+          "octets": 7132,
+          "banques": [
+            {
+              "nom": "D",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 7,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-06-verte.html",
+          "sha256": "383550d69d31b069a409a45e881baa12bbbdd52fd3f532694adf349eb859367c",
+          "octets": 7168,
+          "banques": [
+            {
+              "nom": "D",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 7,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-06",
+      "niveau": "violette",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-06B-violette-v2.html",
+        "blob": "057575c01ca7d8952cdb2c4e4cc5c11328fc5251"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-06-violette.html",
+          "sha256": "547cfdfb61abedcbbc910f278bc55e56489c8573cabfa72a52356f2312c6f0a5",
+          "octets": 7500,
+          "banques": [
+            {
+              "nom": "D",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 12,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-06-violette.html",
+          "sha256": "60c754d4bf9f52d8799e5d8b0fc7244702888190a536802237020c01f7b71bf4",
+          "octets": 7394,
+          "banques": [
+            {
+              "nom": "D",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 12,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-07",
+      "niveau": "bleue",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-bleue.html",
+        "blob": "367e8bb719755822e9b2ba008a2b2b3c16cd456a"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-07-bleue.html",
+          "sha256": "035b5ae576089546fabf391a4167f76045773dbb0d36d1354176c186ab85c10c",
+          "octets": 8036,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 3
+            },
+            {
+              "nom": "groups",
+              "elements": 3
+            },
+            {
+              "nom": "extra",
+              "elements": 3
+            }
+          ],
+          "autreSupportAbsent": 25,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-07-bleue.html",
+          "sha256": "df4af3de21a3b1251380e333543401c28e918fc65b30083edf718440e9c415d4",
+          "octets": 8246,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 3
+            },
+            {
+              "nom": "groups",
+              "elements": 3
+            },
+            {
+              "nom": "extra",
+              "elements": 3
+            }
+          ],
+          "autreSupportAbsent": 22,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-07",
+      "niveau": "verte",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-verte.html",
+        "blob": "fb8c637021b8844d9662e896850a7ef7d63e800a"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-07-verte.html",
+          "sha256": "26a97f2feacd48af7df90c1b3980085631ad288f3779f1098d9cdd3985949473",
+          "octets": 8258,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 6
+            },
+            {
+              "nom": "groups",
+              "elements": 6
+            }
+          ],
+          "autreSupportAbsent": 35,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-07-verte.html",
+          "sha256": "9ddf0ed9f2161de40fe10f9795d2a4fde81d12748ad42008053b89994938987a",
+          "octets": 8494,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 6
+            },
+            {
+              "nom": "groups",
+              "elements": 6
+            }
+          ],
+          "autreSupportAbsent": 34,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-07",
+      "niveau": "violette",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-07B-violette-v5.html",
+        "blob": "53d87f335c353e7905ba6686a96a2915115fdc39"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-07-violette.html",
+          "sha256": "f49ef302e853fc9ad118146c348d11b380d10b5fdbb37ba58fa2b4da79fbd54b",
+          "octets": 8910,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 6
+            },
+            {
+              "nom": "groups",
+              "elements": 6
+            }
+          ],
+          "autreSupportAbsent": 37,
+          "interrupteurRetire": 3
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-07-violette.html",
+          "sha256": "1165d7967a7f435debe44a643329c04408351f189af4a5606346a4249c6f26de",
+          "octets": 8718,
+          "banques": [
+            {
+              "nom": "data",
+              "elements": 6
+            },
+            {
+              "nom": "groups",
+              "elements": 6
+            }
+          ],
+          "autreSupportAbsent": 36,
+          "interrupteurRetire": 3
+        }
+      }
+    },
+    {
+      "module": "VERS-08A",
+      "niveau": "bleue",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08A-bleue.html",
+        "blob": "5201d33aedc1cee8eff3b1ce137d53d83ac74260"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-08A-bleue.html",
+          "sha256": "ff67ce6fa3869480a1cc674aaf99428f45d0d258b3c75171e2c54b58eb0970e3",
+          "octets": 6280,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 20,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-08A-bleue.html",
+          "sha256": "40f381e5d8b58d92f4b081002978cda7d973c0e09fb4731a916712c3ea4c8376",
+          "octets": 6342,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 18,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-08A",
+      "niveau": "verte",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08A-verte-v2.html",
+        "blob": "8d0d5106c1437ed28aeaf6aea9a6b020f33c915c"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-08A-verte.html",
+          "sha256": "b5f537c44c25a523ce9e792c8a6104be2b97524cc7f0fce2204fff7d89048be6",
+          "octets": 6975,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 25,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-08A-verte.html",
+          "sha256": "1d9115c747db629bd4124eba01f5449fef667f030f158398579520f153c983e3",
+          "octets": 7026,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 26,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-08A",
+      "niveau": "violette",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08A-violette-v2.html",
+        "blob": "d10fb4a8f36f4e315c7d347e672a9c296ce5cd62"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-08A-violette.html",
+          "sha256": "c874f0272a0288f8b62f96206f01914e0a3890d4fa32ab195cec32dfc566224f",
+          "octets": 7535,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 29,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-08A-violette.html",
+          "sha256": "00b2db7c345629fbd6ff78be435db80f814c5e6fda0476a8e4cf95608e5e40ab",
+          "octets": 7482,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 31,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-08B",
+      "niveau": "bleue",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-bleue.html",
+        "blob": "68cf0ace513d3103942be4e3db482f81cb53a750"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-08B-bleue.html",
+          "sha256": "e96cd71a699c7ec8fa792b8155284ec578d4e030c8c74cec867d4063e4ed109e",
+          "octets": 4604,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 12,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-08B-bleue.html",
+          "sha256": "e8e3708220e3ac4ce2463455a90219c8015fdcfc279d9bfe6cb96c2ecf33597d",
+          "octets": 4572,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 13,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-08B",
+      "niveau": "verte",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-verte-corpus-v2.html",
+        "blob": "8246631d47e273a8c2ac1507b86dc30b01dd2086"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-08B-verte.html",
+          "sha256": "70c9fccf1a0502bb9a052241ee8929c1ffba6e3c6921cae82fd7329cc6e1cbb4",
+          "octets": 7362,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 80,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-08B-verte.html",
+          "sha256": "e762e4bf2dbe1f80c9b75a05a408b99d9313adfc77deb7fb8b067577d81ba8f8",
+          "octets": 8152,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 71,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-08B",
+      "niveau": "violette",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-08B-violette.html",
+        "blob": "69513e90aa6f34ef9719b31f50436a1c4eb52a12"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-08B-violette.html",
+          "sha256": "fcffffed1181419f70ceca54f9453585b5d9448468aa4ea6cb9474372b35981f",
+          "octets": 5569,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 20,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-08B-violette.html",
+          "sha256": "cee89b7d4caa9d360a1738b68e3aea1827a8d5c0e01bf21490b691e2bcf205ac",
+          "octets": 5611,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 4
+            }
+          ],
+          "autreSupportAbsent": 20,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-09",
+      "niveau": "bleue",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-09B-bleue-v3.html",
+        "blob": "3293edd19d56ab8ed09d0ce846dcc65be1b7719b"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-09-bleue.html",
+          "sha256": "538a8d9983394c7fa8822a83354e6fca4a9927e153bebbe966ab77768ed3f22d",
+          "octets": 5518,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 12
+            }
+          ],
+          "autreSupportAbsent": 28,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-09-bleue.html",
+          "sha256": "819cfbf7bc4ec564323289cdcb3dfb69e939d483601399c6ff4ea0eb2892a846",
+          "octets": 5461,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 12
+            }
+          ],
+          "autreSupportAbsent": 27,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-09",
+      "niveau": "verte",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-09B-verte-v11.html",
+        "blob": "4f8e1a46c54dd325956d9e9beca86f01e689688b"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-09-verte.html",
+          "sha256": "6c4486689a4b230eb53bcb4a0eb0551045e6ec868bab9b22284ad9d63f0160e9",
+          "octets": 7423,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 12
+            }
+          ],
+          "autreSupportAbsent": 30,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-09-verte.html",
+          "sha256": "ceeb626d209e715f3b5a9b2dfa471a88c0272508921935ed145c4b382a5d313b",
+          "octets": 7237,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 12
+            }
+          ],
+          "autreSupportAbsent": 31,
+          "interrupteurRetire": 5
+        }
+      }
+    },
+    {
+      "module": "VERS-09",
+      "niveau": "violette",
+      "source": {
+        "commit": "1ad2acc8d01b92a3d276b2c54bfd27a454aa8c77",
+        "chemin": "versification/archives/VERS-INT-01-20261213/prototypes/versification-09B-violette-v2.html",
+        "blob": "e6830c6730b721e3288b7f2ecd276b74bc9512fc"
+      },
+      "supports": {
+        "moteur": {
+          "chemin": "versification/jumeaux/moteur/VERS-09-violette.html",
+          "sha256": "867bcdd2fdad6164633769e28b40f3ac0b4442391ae6479b8a6a0df876b90f6a",
+          "octets": 5745,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 12
+            }
+          ],
+          "autreSupportAbsent": 24,
+          "interrupteurRetire": 5
+        },
+        "enseignant": {
+          "chemin": "versification/jumeaux/enseignant/VERS-09-violette.html",
+          "sha256": "5f0ebbabc3f312b9855b6bb34d2dab455f0ac38bfa7356674da9d818bc3c8936",
+          "octets": 5805,
+          "banques": [
+            {
+              "nom": "banks",
+              "elements": 12
+            }
+          ],
+          "autreSupportAbsent": 24,
+          "interrupteurRetire": 5
+        }
+      }
+    }
+  ]
+}
