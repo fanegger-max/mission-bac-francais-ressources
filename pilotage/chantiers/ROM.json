@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "reprise_documentaire_prototypes_non_homologues",
   "objectif": "Analyse romanesque lycée, production jumelle moteur et enseignant.",
-  "dernier_lot": "ROM-02.F.2 — création fiche propriétaire; corpus global non exécuté",
-  "prochain_lot": "ROM-02.F.3 — contrôle corpus global et formalisation du modèle spécialisé avant corrections",
+  "dernier_lot": "ROM-02.F.4 partiel — modèle documenté dans fiche ROM",
+  "prochain_lot": "ROM-02.F.4 — exécuter contrôle corpus puis corriger les paires",
   "references": [
     "pilotage/DEMARRER-ICI.md (v5)",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -55,7 +55,25 @@
   ],
   "historique": [
     "ROM-01 et ROM-02: 36 questions préparées chacun selon audits locaux antérieurs; fichiers non archivés centralement.",
-    "ROM-02.E sauvegarde provisoire; ROM-02.F audit v5; ROM-02.F.1 proposition de régularisation."
+    "ROM-02.E sauvegarde provisoire; ROM-02.F audit v5; ROM-02.F.1 proposition de régularisation.",
+    "ROM-02.F.4 : formalisation documentaire des invariants; contrôle officiel corpus encore non exécuté."
   ],
-  "regle": "Conserver historique et décisions; ne renseigner que faits vérifiés."
+  "regle": "Conserver historique et décisions; ne renseigner que faits vérifiés.",
+  "modele_pedagogique": {
+    "statut": "formalisation_des_decisions_a_confirmer",
+    "series": [
+      "bleue : identifier",
+      "verte : distinguer et justifier",
+      "violette : analyser et rédiger"
+    ],
+    "etapes": [
+      "Chapeau neutre contextualisant",
+      "Texte avant questions, écran partagé si pertinent",
+      "Sélection directe multicatégorie, indices alternatifs acceptés",
+      "Correction contextualisée et schéma",
+      "Score automatique distinct de l’autoévaluation"
+    ],
+    "bareme": "ROM-01/02 : six questions par support, 1 point identification et 1 point indices; rédaction autoévaluée lorsque prévue.",
+    "compatibilite": "Composant de production et mapping compétences non vérifiés."
+  }
 }
