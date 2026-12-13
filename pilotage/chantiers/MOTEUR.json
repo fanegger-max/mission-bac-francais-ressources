@@ -2,10 +2,10 @@
   "version": 1,
   "id": "MOTEUR",
   "date": "2026-12-13",
-  "statut": "ergo02v_versification_installee_laboratoire_recette_personnelle_attendue",
+  "statut": "ergo02c_02f_installes_laboratoire_recettes_personnelles_attendues",
   "objectif": "Finaliser l'ergonomie du moteur de révision (ERGO/NAV) et y raccorder les exercices interactifs complets, sans prototype concurrent ni refonte.",
-  "dernier_lot": "ERGO-02V : dix exercices de versification (30 séries) en aperçu sur leurs jumeaux moteur ; jumeaux enseignant séparés ; règle permanente appliquée par l'assemblage",
-  "prochain_lot": "Recette personnelle de la versification ; validation pédagogique des séries pour publication ; puis ERGO-02C (charte, écran partagé, aides lexicales), 02D (temps), 02E (indicateurs, historique), 02F.",
+  "dernier_lot": "ERGO-02C à 02F : charte des quatre couleurs par type d'étape, écran partagé et glossaire dans les séries, durées estimées et budget de séance, révisions espacées, dernière révision, erreurs persistantes ; entraînement différencié corrigé",
+  "prochain_lot": "Recettes personnelles (versification, ERGO-02C à 02F) ; durée cible de mémorisation à fixer ; question export/import des pages d'œuvres ; validations pédagogiques de la versification avant publication.",
   "references": [
     {
       "path": "exercices-interactifs/LISEZMOI.md"
@@ -30,7 +30,9 @@
     "13 décembre 2026 : l'enseignante confie l'intégration complète de la versification ; les séries sont intégrées en aperçu (laboratoire, sans enregistrement) et aucune n'est déclarée homologuée sans preuve.",
     "Les exercices de lexique sont harmonisés par une feuille commune ; contenus, interactions, aides, corrections, barèmes et sauvegarde inchangés.",
     "Règle permanente : le moteur ne reçoit que le jumeau de révision autonome ; le jumeau espace enseignant est un fichier distinct jamais servi par le moteur ; les prototypes à deux supports restent archivés.",
-    "Toute série sans validation pédagogique documentée reste en aperçu ; publier exige homologation validee et homologation_preuve."
+    "Toute série sans validation pédagogique documentée reste en aperçu ; publier exige homologation validee et homologation_preuve.",
+    "Mémorisation : valeur prudente et réglable conservée (au moins 8 min, plus 45 s par question) tant que la durée cible n'est pas fixée.",
+    "Révisions espacées : 1, 3, 7, 14 puis 30 jours selon le nombre de réussites ; le jour de réponse est un champ facultatif de l'historique."
   ],
   "blocages": [],
   "dependances": [
@@ -42,8 +44,9 @@
     "laboratoire": "ergo-02b-browser 19/19, ergo-02b-record 20/20, P5d 25/25, P4 18/18, REV-COMPTES.08 22/22, empreinte V7 identique",
     "score": "bornes et barème vérifiés côté serveur, pas de recalcul ; score_verified=false",
     "lexique": "captures avant/après 22+22, P5b 24/24, ERGO-02A 18/18, P5d laboratoire 25/25, empreinte V7 identique",
-    "versification": "parité des 60 jumeaux 60/60, émulateur ergo-02b 24/24, laboratoire ergo-02b-browser 20/20, empreinte V7 identique"
+    "versification": "parité des 60 jumeaux 60/60, émulateur ergo-02b 24/24, laboratoire ergo-02b-browser 20/20, empreinte V7 identique",
+    "ergonomie": "émulateur ergo-02c-ergonomie 20/20 ; ERGO-02A, ERGO-02B 24/24, P5b, PERSIST-01 moteur réussis ; laboratoire P5d 25/25, ergo-02b-browser 20/20, empreinte V7 identique ; REV-COMPTES.08 non rejouée (dossier de lot antérieur requis)"
   },
-  "publication": "Branches dédiées sans fusion : revisions ergo/02-finalisation b9d5214 ; infrastructure ergo/02b-exercices-interactifs 06f03b3 ; ressources ergo/02b-exercices-interactifs f2ca088. Lexique : revisions ergo/02-finalisation 4b89ab8 ; infrastructure ergo/02-lexique-harmonise fe278dd. Versification : ressources ergo/02v-versification-jumeaux fa4256b ; infrastructure ergo/02v-versification 5f73439.",
+  "publication": "Branches dédiées sans fusion : revisions ergo/02-finalisation b9d5214 ; infrastructure ergo/02b-exercices-interactifs 06f03b3 ; ressources ergo/02b-exercices-interactifs f2ca088. Lexique : revisions ergo/02-finalisation 4b89ab8 ; infrastructure ergo/02-lexique-harmonise fe278dd. Versification : ressources ergo/02v-versification-jumeaux fa4256b ; infrastructure ergo/02v-versification 5f73439. ERGO-02C à 02F : revisions ergo/02-finalisation d4dbab8 ; infrastructure ergo/02c-02f-ergonomie c6fa00b.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
 }

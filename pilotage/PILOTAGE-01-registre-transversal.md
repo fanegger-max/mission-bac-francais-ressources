@@ -379,3 +379,35 @@ La recette personnelle est à faire.
 **Suite :** recette personnelle de la versification, puis finalisation ergonomique générale (ERGO-02C à 02F).
 
 [Rapport ERGO-02](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/5f73439721bd57470932f55253f55ca8a24e107a/documentation/ERGO-02-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
+
+**ERGO-02C à 02F — charte, confort, temps de révision et suivi (installé, reprise autonome) :**
+- **02C — charte et confort :**
+  - chaque étape prend la couleur de son type de travail : cours en bleu brume, entraînement en vert sauge, mémorisation et citations en lavande, oral et atelier en terracotta ;
+  - l'aide au cours et l'écran partagé accompagnent aussi « Je m'entraîne », donc les séries ;
+  - le glossaire est consultable à la demande dans chaque série.
+- **02D — temps :**
+  - durée estimée de chaque étape ;
+  - carte « Ma séance » (15 à 60 min), fondée sur les modules existants du moteur ;
+  - mémorisation : la valeur prudente et réglable est conservée (au moins 8 min, plus 45 s par question). **La durée cible de l'enseignante reste à fixer.**
+- **02E — suivi :**
+  - jour de chaque réponse (champ facultatif ; anciens historiques valides) ;
+  - révisions espacées à 1, 3, 7, 14 puis 30 jours, avec un bloc « À revoir aujourd'hui » ;
+  - dernière révision par notion ;
+  - erreurs qui reviennent signalées dans « Mes prochaines missions ».
+  - **La question de l'export et de l'import des pages d'œuvres reste ouverte.**
+- **02F — harmonisation :** l'entraînement différencié n'efface plus l'en-tête de son étape (défaut antérieur révélé par le test).
+- **Tests :**
+  - émulateur `ergo-02c-ergonomie` 20/20 ;
+  - non-régression ERGO-02A, ERGO-02B 24/24, P5b, moteur PERSIST-01 ;
+  - laboratoire, après sauvegarde : cinq fichiers du moteur installés, P5d 25/25, ERGO-02B 20/20, empreinte V7 identique avant et après ;
+  - code d'inscription désactivé pendant les recettes, puis renouvelé.
+  - Non rejouée : l'ancienne recette REV-COMPTES.08, qui dépend d'un dossier de lot antérieur ; le chemin d'enregistrement des mini-tests n'a pas changé.
+- **Branches :** revisions `ergo/02-finalisation` `d4dbab8` ; INFRA `ergo/02c-02f-ergonomie` `c6fa00b`. Aucune fusion.
+
+**En attente de l'enseignante :**
+- recette de la versification et validations pédagogiques ;
+- recette des lots 02C à 02F ;
+- durée cible de mémorisation ;
+- question de l'export et de l'import.
+
+[Rapport ERGO-02C à 02F](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/c6fa00b374b946e9aa1257ddbd0fe8c417a8b851/documentation/ERGO-02-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
