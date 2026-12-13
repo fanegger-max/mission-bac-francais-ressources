@@ -7,6 +7,8 @@ function runTests(inspect,inspectCorpus,compareTwins,inspectCompetences,data,mod
  const results=[],clone=x=>JSON.parse(JSON.stringify(x)),test=(group,name,fn)=>{try{results.push({group,name,ok:fn()===true})}catch(e){results.push({group,name,ok:false,error:String(e)})}},q=x=>x.series[0].questions[0],r=x=>q(x).analyses[0].rubric[0],mut=(fn,reason)=>{const x=clone(data);fn(x);return inspect(x,model).errors.some(e=>e.reason===reason)};
  test("B","original valide",()=>inspect(data,model).errors.length===0);
  for(const [name,fn,reason] of [["série manquante",x=>x.series.pop(),"série absente"],["question manquante",x=>x.series[0].questions.pop(),"structure différente du modèle"],["ID répété",x=>x.series[0].questions[1].id=q(x).id,"identifiant absent ou répété"],["borne invalide",x=>q(x).clauses[0].end=999,"délimitation invalide"],["analyse manquante",x=>q(x).analyses=[],"analyse manquante"],["poids négatif",x=>r(x).weight=-1,"poids invalide"],["maximum modifié",x=>r(x).weight=2,"maximum différent du modèle"],["correction vide",x=>r(x).correction="","correction ou réponses absentes"],["réponses vides",x=>r(x).accepted=[],"correction ou réponses absentes"]])test("B",name,()=>mut(fn,reason));
+
+ for(const [name,fn,reason] of [["indice hors limites",x=>r(x).accepted=[[999]],"réponse acceptée invalide"],["réponse tableau vide",x=>r(x).accepted=[[]],"réponse acceptée invalide"],["réponse null",x=>r(x).accepted=[null],"réponse acceptée invalide"],["réponse blanche",x=>r(x).accepted=[" "],"réponse acceptée invalide"],["texte divergent",x=>q(x).texte="Autre texte","tokens différents du texte"],["token null",x=>q(x).tokens[0]=null,"tokens invalides"],["marker hors limites",x=>q(x).analyses[0].marker=[99,100],"repère hors des tokens"],["question null",x=>x.series[0].questions[0]=null,"structure question invalide"],["clause null",x=>q(x).clauses[0]=null,"délimitation invalide"],["analyse null",x=>q(x).analyses[0]=null,"analyse sans clause unique"],["critère null",x=>q(x).analyses[0].rubric[0]=null,"critère absent ou répété"],["croisement",x=>q(x).clauses=[{id:"a",start:0,end:3},{id:"b",start:1,end:4}],"délimitations qui se croisent"],["bornes identiques",x=>q(x).clauses=[{id:"a",start:0,end:3},{id:"b",start:0,end:3}],"délimitations identiques"]])test("B",name,()=>mut(fn,reason));
  const cmp=(a,b)=>inspectCorpus([{id:"a",texte:a}],{entrees:[{id:"b",texte:b}]}).matches;
  test("C","exact normalisé",()=>cmp("« ÉTÉ ! »","été")[0]?.type==="exact");
  test("C","inclusion",()=>cmp("Il voit la mer.","la mer")[0]?.type==="inclusion");
@@ -16,10 +18,10 @@ function runTests(inspect,inspectCorpus,compareTwins,inspectCompetences,data,mod
  test("C","index vide refusé",()=>{try{inspectCorpus([{id:"a",texte:"oui"}],{entrees:[]});return false}catch{return true}});
  const left={id:"A",twinId:"B",support:"moteur_autonome",data:clone(data)},right={id:"B",twinId:"A",support:"espace_enseignant",data:clone(data)};
  // Textes artificiels uniquement pour tester le comparateur, aucune validité linguistique.
- for(const s of right.data.series)for(const q of s.questions){q.id="test-"+q.id;q.texte="fixture "+q.id}
+ for(const s of right.data.series)for(const q of s.questions){q.id="test-"+q.id;q.tokens=q.tokens.map((_,i)=>"fixture"+i+q.id.replace(/\W/g,""));q.texte=q.tokens.join(" ")}
  test("D","jumeau absent",()=>compareTwins(left,null,model).status==="bloque");
  test("D","structure équivalente fictive",()=>compareTwins(left,right,model).status==="a_examiner");
- test("D","corpus partagé",()=>{const x=clone(right);q(x.data).texte=q(left.data).texte;return compareTwins(left,x,model).status==="echec"});
+ test("D","corpus partagé",()=>{const x=clone(right);q(x.data).texte=q(left.data).texte;q(x.data).tokens=[...q(left.data).tokens];return compareTwins(left,x,model).status==="echec"});
  test("D","lien erroné",()=>compareTwins(left,{...right,twinId:"X"},model).status==="echec");
  test("D","distribution différente",()=>{const x=clone(right);q(x.data).analyses[0].kind="fixture";return compareTwins(left,x,model).summary.some(s=>!s.distributionIdentical)});
  test("E","170 absences",()=>inspectCompetences(data).issues.length===170);
