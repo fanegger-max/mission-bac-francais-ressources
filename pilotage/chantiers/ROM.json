@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "reprise_documentaire_prototypes_non_homologues",
   "objectif": "Analyse romanesque lycée, production jumelle moteur et enseignant.",
-  "dernier_lot": "ROM-02.F.4 — contrôle global indépendant et modèle documenté",
-  "prochain_lot": "ROM-02.F.5 — confirmer modèle et corriger les paires vertes, après collation des sources",
+  "dernier_lot": "ROM-02.F.8 — prototype verte V2 préparé, validation en attente",
+  "prochain_lot": "ROM-02.F.9 — recette pédagogique verte V2 puis correction des paires violettes",
   "references": [
     "pilotage/DEMARRER-ICI.md (v5)",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -57,7 +57,8 @@
     "ROM-01 et ROM-02: 36 questions préparées chacun selon audits locaux antérieurs; fichiers non archivés centralement.",
     "ROM-02.E sauvegarde provisoire; ROM-02.F audit v5; ROM-02.F.1 proposition de régularisation.",
     "ROM-02.F.4 : formalisation documentaire des invariants; contrôle officiel corpus encore non exécuté.",
-    "ROM-02.F.4 : contrôle global indépendant exécuté sur textes des deux archives, index b05d621; aucun rapprochement exact, inclusion ou six mots consécutifs."
+    "ROM-02.F.4 : contrôle global indépendant exécuté sur textes des deux archives, index b05d621; aucun rapprochement exact, inclusion ou six mots consécutifs.",
+    "ROM-02.F.8 : prototype local verte V2, 12 questions, 6 paires de statuts identiques, syntaxe JS vérifiée; sources et recette navigateur en attente. V1 conservée."
   ],
   "regle": "Conserver historique et décisions; ne renseigner que faits vérifiés.",
   "modele_pedagogique": {
