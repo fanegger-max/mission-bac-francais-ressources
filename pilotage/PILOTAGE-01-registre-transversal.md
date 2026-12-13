@@ -257,3 +257,37 @@ La réserve sur la régression V7 est levée.
 **Priorité suivante :** ERGO/NAV, finalisation ergonomique du moteur, avant FICHE-02. Un plan sera présenté avant tout lot.
 
 [Commit INFRA c4ed0fd — clôture](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/c4ed0fd75965017f9712383338cffd95d9e6a606) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/c4ed0fd75965017f9712383338cffd95d9e6a606/documentation/PERSIST-01-resultats.md). Branche `persist/01-p5-pages-annexes`, issue de `persist/01-etat-compte`, non fusionnée. **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
+
+## ERGO-02 — Finalisation ergonomique du moteur, ERGO-02A installé (13 décembre 2026)
+
+Priorité donnée à ERGO/NAV avant FICHE-02. Aucune fiche ERGO/NAV n'existait. L'historique se trouve dans les commits de `ergo/01c-couleurs-accueil` (ERGO-01C à NAV-08B, `7d58232`), qui est la version installée au laboratoire. Une partie des travaux NAV reste inactive : 32 modules expérimentaux (séries colorées et étoiles, temps de révision, indicateurs, recommandations, aides). Leur validation reste à confirmer avant les lots ERGO-02B à 02D.
+
+**Branches :**
+- moteur : `ergo/02-finalisation` du dépôt des révisions, issue de `7d58232` ;
+- pont et assemblage : `ergo/02a-bandeau-compte` d'INFRA.
+
+Aucune fusion.
+
+**Coordination avec la versification** (`integration/versification-20261213-preparation`) :
+- les lots ERGO ne touchent ni `data/`, ni le catalogue, ni le contenu des exercices ;
+- la versification ne touche ni `css/`, ni `js/parcours-workspace.js`, ni `js/application-memorisation-20261201.js` ;
+- les deux se rejoignent dans l'assemblage épinglé.
+
+**ERGO-02A :**
+- les cinq vues du moteur sont visibles sur téléphone ;
+- les notions sont listées sans coupure ;
+- les titres vides sont masqués ;
+- textes et éléments à toucher ont des tailles minimales ;
+- un seul bandeau du compte, en haut de toutes les pages, avec le retour à l'espace de révision ;
+- le lien de la fiche ouvre le moteur.
+
+Les exercices, leurs corrections et les données sont inchangés.
+
+**Tests et installation :**
+- affichage 16/16, avec les tests PERSIST rejoués (24, 18 et 11) ;
+- installation au laboratoire de 6 fichiers, après sauvegarde et empreinte V7 (identique après) ;
+- vraies routes : pages annexes 25/25, moteur 18/18, REV-COMPTES.08 22/22.
+
+La recette personnelle est à faire.
+
+[Commit INFRA 6dd9224](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/6dd922474e79bbbed29fad06d90e681591dbbef1) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/6dd922474e79bbbed29fad06d90e681591dbbef1/documentation/ERGO-02-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
