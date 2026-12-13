@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "inventaire_partiel_conception_proposee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A — Six micro-extraits candidats, prototype de repérage et catégorisation, validation en attente.",
-  "prochain_lot": "TH-03.A suite — recueillir validation, compléter localisation et contrôle des corpus, vérifier équivalence; puis TH-03.B si validé.",
+  "dernier_lot": "TH-03.A.3 — six candidats décor, costume, posture, en attente de validation",
+  "prochain_lot": "TH-03.A.4 — consolidation des jumeaux et régularisation A.2",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -519,6 +519,67 @@
       "interaction": "sélection de segment puis catégorie, correction explicative; aperçu conversationnel indépendant, pas composant applicatif",
       "bareme": "2 points par situation (repérage 1, catégorie 1), 6 par support, proposé",
       "limites": "M2/E2 catégories non strictement équivalentes; E3 posture vs M3 mouvement, à arbitrer; P0/P1/P2/P3a incomplets; aucun archivage définitif ni intégration."
+    },
+    "TH_03_A_3": {
+      "corpus_candidats": [
+        [
+          "M4",
+          "Racine, Esther, II, ouverture",
+          "Le théâtre représente la chambre où est le trône d’Assuérus.",
+          "la chambre où est le trône d’Assuérus",
+          "décor",
+          "https://fr.wikisource.org/wiki/Esther_(Racine),_Didot,_1854"
+        ],
+        [
+          "M5",
+          "George Sand, Gabriel, deuxième partie, III",
+          "GABRIEL, en habit de femme très-élégant, sort lentement de sa chambre",
+          "en habit de femme très-élégant",
+          "costume",
+          "https://fr.wikisource.org/wiki/Gabriel_(Hetzel,_illustré_1854)/Scène_2-3"
+        ],
+        [
+          "M6",
+          "Augier et Musset, L’Habit vert, I (scène première)",
+          "Raoul, assis devant la table, tourné vers la fenêtre ouverte.",
+          "assis devant la table",
+          "posture",
+          "https://fr.wikisource.org/wiki/L’Habit_vert_(Augier_et_Musset)"
+        ],
+        [
+          "E4",
+          "Diderot, Le Père de famille, I, ouverture",
+          "Le théâtre représente une salle de compagnie, décorée de tapisseries, glaces, tableaux, pendule, etc.",
+          "une salle de compagnie, décorée de tapisseries, glaces, tableaux, pendule",
+          "décor",
+          "https://fr.wikisource.org/wiki/Le_Père_de_famille/Acte_I"
+        ],
+        [
+          "E5",
+          "Maupassant et Jacques Normand, Musotte, I, 1",
+          "GILBERTE, en robe de mariée, sans couronne ni voile.",
+          "en robe de mariée, sans couronne ni voile",
+          "costume",
+          "https://fr.wikisource.org/wiki/Page:Maupassant_-_Théâtre,_OC,_Conard,_1910.djvu/59"
+        ],
+        [
+          "E6",
+          "Diderot, Le Joueur (traduction d’Edward Moore), II, 1",
+          "BEVERLEY, assis à une de ces tables.",
+          "assis à une de ces tables",
+          "posture",
+          "https://fr.wikisource.org/wiki/Le_Joueur_(Diderot)/Acte_II"
+        ]
+      ],
+      "statut": "propose",
+      "index": {
+        "sha": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "entrees": 338,
+        "exclusions": 1,
+        "matches": []
+      },
+      "interaction": "catégorie puis indice parmi segments; 2 points par situation",
+      "limites": "comparaison exacte/inclusion simple; variantes et catalogues non contrôlés, vérificateur officiel non exécuté; extraits tronqués signalés dans aperçu; validation et intégration non réalisées. A.2 non enregistré précédemment, à régulariser."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
