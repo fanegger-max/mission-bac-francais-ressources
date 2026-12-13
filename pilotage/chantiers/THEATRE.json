@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.8 — candidat Marivaux sur le jeu d'influence, à compléter",
-  "prochain_lot": "TH-03.B.9 — compléter et évaluer le candidat, puis rechercher un véritable extrait jumeau",
+  "dernier_lot": "TH-03.B.9 — Les Sincères reclassé jeu d'influence; Tartuffe IV,7 retenu comme candidat de renversement",
+  "prochain_lot": "TH-03.B.10 — rechercher un véritable jumeau du renversement scénique, puis soumettre les deux candidats à validation",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1127,6 +1127,30 @@
       "interet": "Le passage permet d'étudier le contraste entre aparté et parole adressée, ainsi que l'initiative stratégique de Lisette. Il ne démontre pas à lui seul un renversement de pouvoir social : traiter plutôt comme jeu d'influence interpersonnel.",
       "controle": "Source consultée via résultat Wikisource; scène I identifiée. Index central non recontrôlé dans ce lot; corpus antérieur à comparer avant validation.",
       "limites": "Aucune paire jumelle établie; extrait à compléter avec réplique exacte de la parole haute et contexte immédiatement suivant; pas de recette pédagogique ni validation explicite."
+    },
+    "TH_03_B_9": {
+      "statut": "candidat_a_evaluer_non_valide",
+      "marivaux": {
+        "source": "Les Sincères, I, 1",
+        "url": "https://fr.wikisource.org/wiki/Les_Sinc%C3%A8res",
+        "verification": "Suite retrouvée; Lisette et Frontin conduisent chacun une stratégie de séduction et d'observation; pas de renversement hiérarchique démontré.",
+        "decision": "Réaffecter au sous-axe jeu d'influence et stratégie du dialogue."
+      },
+      "moliere": {
+        "source": "Tartuffe, IV, 7",
+        "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l%E2%80%99Imposteur/%C3%89dition_Louandre,_1910/Acte_IV",
+        "passage": "Orgon, arrêtant Tartuffe. « Tout doux ! vous suivez trop votre amoureuse envie… »",
+        "competence": "Renversement du rapport de force par dévoilement de l'imposture et reprise de contrôle de l'espace scénique.",
+        "validation_texte": "Source Wikisource, édition Louandre 1910, scène VII retrouvée dans les résultats; source complémentaire édition Molière Œuvres complètes 1888, page corrigée conforme au fac-similé.",
+        "index": {
+          "entrees": 338,
+          "comparaison": "Inclusion normalisée du passage candidat avec les textes indexés",
+          "matches": []
+        },
+        "limites": "Le contrôle ne couvre pas variantes proches ni extraits partiels. Il ne prouve pas l'absence de doublon global."
+      },
+      "pedagogie": "Ne pas faire une paire jumelle directe avec Les Sincères : Marivaux = influence réciproque sans renversement social net; Tartuffe = renversement dramatique avéré. Préparer des exercices distincts au sein d'une même compétence élargie, ou rechercher un jumeau de Tartuffe.",
+      "recette": "P0 à P5 non clos; pas de modèle Théâtre homologué ni validation enseignante; pas d'archivage ni intégration."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
