@@ -231,3 +231,29 @@ Diagnostic ouvert après REV-COMPTES.08 : le pont du moteur gardait l'état en m
 - pages annexes (œuvres, lecture guidée, bibliothèque des fiches) non raccordées : **P5 ouvert**, diagnostic et plan d'abord, en coordination avec FICHE-02, qui reste reportée.
 
 [Commit INFRA 9396b7d](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/9396b7df56f0d6e0323d2acf8f63139082fe742c) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/9396b7df56f0d6e0323d2acf8f63139082fe742c/documentation/PERSIST-01-resultats.md). Branche `persist/01-etat-compte`, issue de `fed741a`, non fusionnée. **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
+
+## PERSIST-01 — Clôture (13 décembre 2026)
+
+P5 raccorde au compte de l'élève les pages annexes : œuvres, parcours Rimbaud, 21 lectures guidées, construction de fiche (version `main`, FICHE-02E), vocabulaire et entraînement au lexique. Il réutilise le stockage natif par compte, réparti en domaines (œuvres, lectures, fiches, préférences), sans modification du schéma V7 ni des contrats communs. Les anciennes données du navigateur ne sont ni importées ni effacées.
+- P5a : domaines serveur (isolé 90/90, MySQL du laboratoire 36/36).
+- P5b : pages servies sous le compte et pont par domaine (navigateur isolé 24/24, route PHP 20/20).
+- P5d : installation au laboratoire après sauvegarde et empreinte V7. Vraies routes 25/25 ; régression V7 en 6 recettes et 94 contrôles ; recette P4 rejouée 18/18.
+
+**Recette personnelle :** neuf contrôles validés par l'utilisatrice, « Tout fonctionne ». **PERSIST-01 est clos.**
+
+**Comptes du laboratoire :**
+- Camille fictive et Alex fictif sont conservés.
+- Le compte de test personnel est conservé.
+- Aucun compte de recette automatique ne reste.
+- Le code d'inscription est désactivé.
+
+**Réserves :**
+- erreur 502 de Local, non réapparue en P5d : limite de l'environnement local ;
+- limites des pages annexes : alerte possible sur un retour arrière rapide, sans perte ; lexique et moteur partagent un domaine ;
+- correction d'import DOCX non intégrée : FICHE-02, reportée.
+
+La réserve sur la régression V7 est levée.
+
+**Priorité suivante :** ERGO/NAV, finalisation ergonomique du moteur, avant FICHE-02. Un plan sera présenté avant tout lot.
+
+[Commit INFRA c4ed0fd — clôture](https://github.com/fanegger-max/mission-bac-francais-infrastructure/commit/c4ed0fd75965017f9712383338cffd95d9e6a606) — [rapport](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/c4ed0fd75965017f9712383338cffd95d9e6a606/documentation/PERSIST-01-resultats.md). Branche `persist/01-p5-pages-annexes`, issue de `persist/01-etat-compte`, non fusionnée. **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion ni mise en production.**
