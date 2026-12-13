@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.A.10 — quatre sources recontrôlées et règles de correction enregistrées",
-  "prochain_lot": "TH-03.A.11 — terminer sources restantes et soumettre assemblage corrigé",
+  "dernier_lot": "TH-03.A.11 — quatre sources vérifiées et correction posture",
+  "prochain_lot": "TH-03.A.12 — vérifier les autres sources et assembler la version finale",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -989,6 +989,33 @@
         "Pour didascalies multiples préciser la cible sans attribuer un point de catégorisation redondant"
       ],
       "limites": "Quatre sources recontrôlées dans ce lot; pas de recette complète, pas de validation explicite, pas de vérificateur officiel exécuté; P0/P1/P2/P4 non clos."
+    },
+    "TH_03_A_11": {
+      "statut": "controle_partiel",
+      "sources_verifiees": [
+        [
+          "M2",
+          "https://fr.wikisource.org/wiki/Le_Jeu_de_l’amour_et_du_hasard/Acte_II",
+          "II XIII confirmé"
+        ],
+        [
+          "M6",
+          "https://fr.wikisource.org/wiki/L’Habit_vert_(Augier_et_Musset)",
+          "acte unique scène première; deux indications de posture contiguës, accepter ensemble ou isoler extrait"
+        ],
+        [
+          "E5",
+          "https://fr.wikisource.org/wiki/Musotte/Acte_Premier",
+          "I 1 confirmé, indication dans liste des personnages"
+        ],
+        [
+          "E6",
+          "https://fr.wikisource.org/wiki/Le_Joueur_(Diderot)/Acte_II",
+          "II 1 confirmé"
+        ]
+      ],
+      "decision": "Pour une didascalie composée, accepter la totalité pertinente ou isoler explicitement le segment dans un extrait signalé. Ne pas pénaliser une sélection valide.",
+      "limites": "Quatre sources effectivement consultées; pas de recette globale ni validation; autres sources non revérifiées dans ce lot."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
