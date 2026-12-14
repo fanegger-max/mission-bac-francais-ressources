@@ -1,0 +1,205 @@
+{
+  "id": "EXP-LEX.07.A",
+  "validation": "explicite",
+  "questions": [
+    [
+      "L’élève",
+      "étaye",
+      "son interprétation en s’appuyant sur plusieurs citations précises du texte.",
+      [
+        "renforce son interprétation par des éléments concrets",
+        "résume son interprétation",
+        "conteste son interprétation"
+      ],
+      0,
+      "Étayer une interprétation, c’est lui donner des appuis solides : citations, procédés et observations."
+    ],
+    [
+      "L’essayiste",
+      "réfute",
+      "l’opinion de son adversaire en mettant en évidence les contradictions de son raisonnement.",
+      [
+        "présente cette opinion",
+        "montre que cette opinion est mal fondée",
+        "accepte cette opinion"
+      ],
+      1,
+      "Réfuter ne signifie pas simplement être en désaccord : il faut opposer des raisons à l’idée contestée."
+    ],
+    [
+      "L’auteur",
+      "concède",
+      "que le progrès technique améliore certaines conditions de vie, avant d’en dénoncer les dangers.",
+      [
+        "nie cette amélioration",
+        "démontre cette amélioration",
+        "reconnaît cette amélioration"
+      ],
+      2,
+      "Concéder consiste à admettre un élément du point de vue adverse sans nécessairement accepter l’ensemble de ce point de vue."
+    ],
+    [
+      "Les points de suspension",
+      "suggèrent",
+      "une hésitation que le personnage n’exprime jamais directement.",
+      [
+        "laissent deviner",
+        "démontrent par un raisonnement",
+        "font disparaître"
+      ],
+      0,
+      "Suggérer consiste à faire comprendre quelque chose de manière implicite."
+    ],
+    [
+      "Le récit de cette expérience personnelle",
+      "illustre",
+      "l’idée selon laquelle les préjugés peuvent conduire à l’exclusion.",
+      [
+        "contredit cette idée",
+        "donne un exemple concret de cette idée",
+        "atténue cette idée"
+      ],
+      1,
+      "Illustrer une idée, c’est la rendre plus concrète ou plus compréhensible à l’aide d’un exemple."
+    ],
+    [
+      "Par une succession d’arguments logiquement organisés, le philosophe cherche à",
+      "démontrer",
+      "que la liberté suppose la responsabilité.",
+      [
+        "évoquer brièvement cette idée",
+        "répéter cette idée",
+        "établir cette idée par un raisonnement"
+      ],
+      2,
+      "Démontrer consiste à établir le bien-fondé d’une affirmation par un raisonnement."
+    ],
+    [
+      "L’expression « dans une certaine mesure » permet à l’auteur de",
+      "nuancer",
+      "son jugement sur le comportement du personnage.",
+      [
+        "apporter une réserve à son jugement",
+        "renforcer son jugement sans réserve",
+        "supprimer entièrement son jugement"
+      ],
+      0,
+      "Nuancer consiste à éviter une affirmation trop catégorique en introduisant des distinctions ou des réserves."
+    ],
+    [
+      "La répétition de l’adverbe « toujours »",
+      "souligne",
+      "le caractère permanent de cette inquiétude.",
+      [
+        "dissimule",
+        "met particulièrement en évidence",
+        "conteste"
+      ],
+      1,
+      "Souligner signifie ici attirer l’attention sur un élément et le mettre en valeur."
+    ],
+    [
+      "Les contradictions entre les paroles du personnage et ses actes",
+      "révèlent",
+      "son hypocrisie.",
+      [
+        "justifient",
+        "atténuent",
+        "font apparaître"
+      ],
+      2,
+      "Révéler consiste à rendre perceptible quelque chose qui n’était pas immédiatement visible."
+    ],
+    [
+      "L’élève",
+      "justifie",
+      "son choix de titre en expliquant son rapport avec le thème principal du passage.",
+      [
+        "donne les raisons de son choix",
+        "modifie son choix",
+        "répète son choix"
+      ],
+      0,
+      "Justifier consiste à expliquer pourquoi un choix, une affirmation ou une interprétation est fondé."
+    ],
+    [
+      "L’emploi d’un euphémisme permet d’",
+      "atténuer",
+      "la violence de l’annonce.",
+      [
+        "augmenter",
+        "diminuer",
+        "décrire précisément"
+      ],
+      1,
+      "Atténuer signifie rendre moins fort, moins brutal ou moins intense."
+    ],
+    [
+      "L’accumulation d’adjectifs dévalorisants contribue à",
+      "amplifier",
+      "la critique du personnage.",
+      [
+        "rendre moins sévère",
+        "rendre implicite",
+        "renforcer"
+      ],
+      2,
+      "Amplifier consiste à augmenter l’intensité ou l’importance de quelque chose."
+    ],
+    [
+      "Le décalage entre la prétention du personnage et son ignorance",
+      "suscite",
+      "le rire du lecteur.",
+      [
+        "provoque",
+        "exprime",
+        "dissimule"
+      ],
+      0,
+      "Susciter signifie faire naître une réaction ou un sentiment chez quelqu’un."
+    ],
+    [
+      "Les phrases interrompues et les nombreuses exclamations",
+      "traduisent",
+      "le trouble du locuteur.",
+      [
+        "provoquent nécessairement",
+        "expriment",
+        "font disparaître"
+      ],
+      1,
+      "Traduire signifie ici rendre perceptible un sentiment ou un état intérieur."
+    ],
+    [
+      "La description de la chambre vide",
+      "montre",
+      "l’isolement dans lequel vit le personnage.",
+      [
+        "réfute",
+        "justifie moralement",
+        "met en évidence"
+      ],
+      2,
+      "Montrer signifie ici faire apparaître un élément grâce à sa représentation."
+    ]
+  ],
+  "order": [
+    0,
+    3,
+    7,
+    1,
+    11,
+    5,
+    8,
+    2,
+    14,
+    4,
+    12,
+    9,
+    6,
+    13,
+    10
+  ],
+  "maximum": 15,
+  "html": "<section id=\"mbf-exp-lex07a\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 8 – Comprendre les verbes de l’analyse littéraire</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (15 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-lex07a');if(!r)return;const q=[[\"L’élève\",\"étaye\",\"son interprétation en s’appuyant sur plusieurs citations précises du texte.\",[\"renforce son interprétation par des éléments concrets\",\"résume son interprétation\",\"conteste son interprétation\"],0,\"Étayer une interprétation, c’est lui donner des appuis solides : citations, procédés et observations.\"],[\"L’essayiste\",\"réfute\",\"l’opinion de son adversaire en mettant en évidence les contradictions de son raisonnement.\",[\"présente cette opinion\",\"montre que cette opinion est mal fondée\",\"accepte cette opinion\"],1,\"Réfuter ne signifie pas simplement être en désaccord : il faut opposer des raisons à l’idée contestée.\"],[\"L’auteur\",\"concède\",\"que le progrès technique améliore certaines conditions de vie, avant d’en dénoncer les dangers.\",[\"nie cette amélioration\",\"démontre cette amélioration\",\"reconnaît cette amélioration\"],2,\"Concéder consiste à admettre un élément du point de vue adverse sans nécessairement accepter l’ensemble de ce point de vue.\"],[\"Les points de suspension\",\"suggèrent\",\"une hésitation que le personnage n’exprime jamais directement.\",[\"laissent deviner\",\"démontrent par un raisonnement\",\"font disparaître\"],0,\"Suggérer consiste à faire comprendre quelque chose de manière implicite.\"],[\"Le récit de cette expérience personnelle\",\"illustre\",\"l’idée selon laquelle les préjugés peuvent conduire à l’exclusion.\",[\"contredit cette idée\",\"donne un exemple concret de cette idée\",\"atténue cette idée\"],1,\"Illustrer une idée, c’est la rendre plus concrète ou plus compréhensible à l’aide d’un exemple.\"],[\"Par une succession d’arguments logiquement organisés, le philosophe cherche à\",\"démontrer\",\"que la liberté suppose la responsabilité.\",[\"évoquer brièvement cette idée\",\"répéter cette idée\",\"établir cette idée par un raisonnement\"],2,\"Démontrer consiste à établir le bien-fondé d’une affirmation par un raisonnement.\"],[\"L’expression « dans une certaine mesure » permet à l’auteur de\",\"nuancer\",\"son jugement sur le comportement du personnage.\",[\"apporter une réserve à son jugement\",\"renforcer son jugement sans réserve\",\"supprimer entièrement son jugement\"],0,\"Nuancer consiste à éviter une affirmation trop catégorique en introduisant des distinctions ou des réserves.\"],[\"La répétition de l’adverbe « toujours »\",\"souligne\",\"le caractère permanent de cette inquiétude.\",[\"dissimule\",\"met particulièrement en évidence\",\"conteste\"],1,\"Souligner signifie ici attirer l’attention sur un élément et le mettre en valeur.\"],[\"Les contradictions entre les paroles du personnage et ses actes\",\"révèlent\",\"son hypocrisie.\",[\"justifient\",\"atténuent\",\"font apparaître\"],2,\"Révéler consiste à rendre perceptible quelque chose qui n’était pas immédiatement visible.\"],[\"L’élève\",\"justifie\",\"son choix de titre en expliquant son rapport avec le thème principal du passage.\",[\"donne les raisons de son choix\",\"modifie son choix\",\"répète son choix\"],0,\"Justifier consiste à expliquer pourquoi un choix, une affirmation ou une interprétation est fondé.\"],[\"L’emploi d’un euphémisme permet d’\",\"atténuer\",\"la violence de l’annonce.\",[\"augmenter\",\"diminuer\",\"décrire précisément\"],1,\"Atténuer signifie rendre moins fort, moins brutal ou moins intense.\"],[\"L’accumulation d’adjectifs dévalorisants contribue à\",\"amplifier\",\"la critique du personnage.\",[\"rendre moins sévère\",\"rendre implicite\",\"renforcer\"],2,\"Amplifier consiste à augmenter l’intensité ou l’importance de quelque chose.\"],[\"Le décalage entre la prétention du personnage et son ignorance\",\"suscite\",\"le rire du lecteur.\",[\"provoque\",\"exprime\",\"dissimule\"],0,\"Susciter signifie faire naître une réaction ou un sentiment chez quelqu’un.\"],[\"Les phrases interrompues et les nombreuses exclamations\",\"traduisent\",\"le trouble du locuteur.\",[\"provoquent nécessairement\",\"expriment\",\"font disparaître\"],1,\"Traduire signifie ici rendre perceptible un sentiment ou un état intérieur.\"],[\"La description de la chambre vide\",\"montre\",\"l’isolement dans lequel vit le personnage.\",[\"réfute\",\"justifie moralement\",\"met en évidence\"],2,\"Montrer signifie ici faire apparaître un élément grâce à sa représentation.\"]],order=[0,3,7,1,11,5,8,2,14,4,12,9,6,13,10];let i=0,s=0,errors=[];const stage=r.querySelector('[data-stage]');function el(t,s,p){const e=document.createElement(t);e.textContent=s;p.appendChild(e);return e;}function btn(t,p,fn){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px 14px;margin:6px 3px';b.onclick=fn;return b;}function show(){stage.replaceChildren();if(i===q.length){el('h4','Bilan : '+s+' / '+q.length,stage);if(errors.length){el('h4','Les verbes à revoir',stage);errors.forEach(j=>el('p',q[j][5],stage));}el('h4','Mon récapitulatif',stage);q.forEach(d=>{el('strong',d[1],stage);el('p',d[5],stage);});return;}const x=q[order[i]];const score=el('p','Question '+(i+1)+' / '+q.length+' — Score : '+s+' / '+i,stage);const progress=el('progress','',stage);progress.max=q.length;progress.value=i;el('p','Choisis l’expression qui correspond au sens du verbe surligné dans cette phrase.',stage);const p=el('p',x[0]+(x[0].endsWith('’')?'':' '),stage);const m=el('mark',x[1],p);m.style.cssText='background:#dce8f8;color:#285c98;font-weight:bold';p.append(document.createTextNode(' '+x[2]));const fs=el('fieldset','',stage);el('legend','Choisis une réponse',fs);const labels=x[3].map((o,j)=>{const lab=el('label','',fs);lab.style.cssText='display:block;padding:8px';const a=el('input','',lab);a.type='radio';a.name='mbf-exp-lex07a-choice';a.value=j;el('span',' '+o,lab);return lab;});const b=btn('Vérifier',stage,()=>{const a=fs.querySelector('input:checked');if(!a||b.disabled)return;b.disabled=true;fs.disabled=true;const j=Number(a.value),ok=j===x[4];s+=Number(ok);if(!ok)errors.push(order[i]);progress.value=i+1;score.textContent='Question '+(i+1)+' / '+q.length+' — Score : '+s+' / '+(i+1);labels.forEach((lab,k)=>{if(k===x[4]||k===j)lab.style.background=k===x[4]?'#dcfce7':'#fee2e2';});el('p',ok?'Bonne réponse !':'Ce n’est pas le sens attendu.',stage);el('strong',x[1]+' → '+x[3][x[4]],stage);el('p',x[5],stage);btn(i===q.length-1?'Voir mon bilan':'Question suivante',stage,()=>{i++;show();});});b.disabled=true;fs.onchange=()=>{if(!fs.disabled)b.disabled=false;};}r.querySelector('[data-reset]').onclick=()=>{i=0;s=0;errors=[];show();};show();})();</script></section>"
+}
