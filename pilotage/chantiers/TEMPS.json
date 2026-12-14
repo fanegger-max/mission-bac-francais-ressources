@@ -2,10 +2,10 @@
   "version": 1,
   "id": "TEMPS",
   "date": "2026-12-14",
-  "statut": "modele_valide_corpus_en_cours",
+  "statut": "corpus_present_pret",
   "objectif": "Exercices de grammaire raisonnés sur les valeurs des temps (présent, imparfait, passé simple, temps composés, futur, conditionnel, articulation dans le récit, effets littéraires), en jumeaux moteur autonome / espace enseignant, trois séries bleue, verte, violette, à partir des modèles et composants existants.",
-  "dernier_lot": "TEMPS-01 — modèle candidat MOD-GRAM-007 et aperçu de conception (3 questions fictives), fiche de raccordement initiale.",
-  "prochain_lot": "TEMPS-02 — liste locale de contrôle des doublons (site + moteur) et banque de citations candidates vérifiées pour les lots 03 à 05, après validation du modèle.",
+  "dernier_lot": "TEMPS-02 — liste locale de contrôle (170 phrases), banque de 51 citations vérifiées pour le présent (27 vertes, 24 violettes), contrôle corpus exécuté (14 inclusions toutes intentionnelles et documentées).",
+  "prochain_lot": "TEMPS-03 — exercice « valeurs du présent » : répartition des citations entre jumeaux, rédaction des 6 séries (bleue construite), aperçus séparés moteur/enseignant. Les banques de citations des exercices suivants sont constituées au début de chaque lot.",
   "references": [
     {
       "path": "grammaire/temps/TEMPS-00-bilan-initial.md",
@@ -110,7 +110,8 @@
       "P3a": "bloque (registre)",
       "P4": "reussi pour le modèle (aperçu et barème validés le 14/12/2026)",
       "P5": "non_applicable"
-    }
+    },
+    "TEMPS-02_corpus": "verifier-corpus-v1.mjs sur 51 candidats contre index (338) + liste locale (170) : 14 inclusions, aucun doublon exact ; sources lues une à une sur Wikisource le 14/12/2026"
   },
   "publication": "Branche chantier/temps (e513208 et suivants) ; aucune fusion, aucune PR, aucun déploiement.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
