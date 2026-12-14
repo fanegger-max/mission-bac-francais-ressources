@@ -479,4 +479,52 @@ La recette personnelle est à faire.
 
 [Rapport ERGO-03](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/4f7781c/documentation/ERGO-03-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
 
-**ERGO-03.2 — en attente :** recette personnelle de l'enseignante. Ses remarques ergonomiques seront regroupées dans un seul lot de corrections avant ERGO-03.3.
+**ERGO-03.2 — recette personnelle :** principe validé ; validation définitive conditionnée aux corrections ERGO-R36 à R48, regroupées dans un seul lot.
+
+### ERGO-03.2 — Corrections R36 à R48 (installées au laboratoire, recette personnelle attendue)
+
+- **Mes progrès par domaine :**
+  - tous les domaines du catalogue, calculés automatiquement, avec les totaux du domaine entier ;
+  - cartes identiques et cliquables (consultation du domaine sans encombrer le suivi) ;
+  - lexique traité comme les autres domaines, ses statistiques dans sa carte et son détail ;
+  - rubrique « Mes œuvres » à part.
+- **Mes notions et mes prochaines étapes :**
+  - suivi personnel seulement (notions commencées, dans un parcours actif ou hors parcours) ;
+  - une ligne par parcours pour les notions à découvrir ;
+  - cartes compactes, sans double mention, résultats détaillés seulement s'ils existent.
+- **Indicateurs :** couleurs pastel rétablies, bordure pour le filtre actif, périmètre de suivi affiché.
+- **Nom des parcours :** nom demandé à la création, crayon de renommage, mécanisme unique réutilisé.
+- **Constat :** les 18 notions lexicales de la liste étaient enregistrées dans le premier parcours du compte de recette ; aucune donnée modifiée.
+- **Contrôles :**
+  - émulateur : ERGO-03.2 29/29 (quatre profils d'élève), 03.1 26/26, 02A 18/18, 02C 20/20, 02B exercices 25/25 ;
+  - laboratoire : recette de l'accueil 16/16 au second passage (premier passage arrêté sur un délai d'attente, sans erreur de page au second) ;
+  - empreinte V7 conforme.
+- **Laboratoire :** sauvegarde `mbf-laboratoire-sauvegarde-ergo03-2b` ; trois fichiers du moteur ; code d'inscription renouvelé hors dépôt.
+- **Branches :** revisions `ergo/03-2-tableau-de-bord` `6f31c45` ; INFRA `ergo/03-2-tableau-de-bord` `ad9ed50`. Aucune fusion.
+- **Réserve ouverte :** recette technique de récupération des comptes au laboratoire.
+
+### Expression écrite (ERGO-R49) — inventaire
+
+- **Produite :** seule « Construire mes phrases » (10 exercices, 80 questions), dont la seule source est la page publique.
+- **Annoncées seulement :** les sept autres rubriques.
+- **Non retrouvé :** le corpus de 26 phrases.
+- **Raccordement :** prévu en ERGO-03.5, par le système de publication d'ERGO-02B, espace enseignant à part.
+
+### Priorité ajoutée — Homologation et enregistrement des exercices interactifs
+
+- **Priorité :** passe avant les futurs développements de personnalisation et de motivation. Mécanisme existant (ERGO-02B/02V), à réutiliser comme procédure permanente.
+- **Blocage :** aucune validation pédagogique finale documentée ; les 30 séries VERS sont en aperçu. Aucune homologation sans l'accord explicite de l'enseignante, série par série.
+- **Réserves à trancher :** VERS-08B verte et violette, VERS-09 (trois séries), passage *Éviradnus* (VERS-07 verte, VERS-09 verte).
+- **Après accord :**
+  - publication des séries validées ;
+  - résultats intégrés au tableau de bord (réussite aux exercices distincte de la maîtrise), aux indicateurs, aux recommandations et aux trophées ;
+  - recette de laboratoire sur une série réellement homologuée (reconnexion, second appareil, bandeau retiré pour elle seule) ;
+  - même procédure ensuite pour la grammaire, les figures de style, le roman, le théâtre et les autres domaines.
+
+[Rapport ERGO-03](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/ad9ed50/documentation/ERGO-03-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
+
+**En attente :**
+- recette personnelle des corrections d'ERGO-03.2 ;
+- accord de l'enseignante sur les séries de versification à homologuer.
+
+ERGO-03.3 suit la validation des corrections.
