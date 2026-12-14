@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.23 — paire apartés harmonisée en aperçu",
-  "prochain_lot": "TH-03.B.24 — assembler les autres paires et compléter les contrôles",
+  "dernier_lot": "TH-03.B.26 — inventaire de récupération des premiers prototypes",
+  "prochain_lot": "TH-03.B.27 — vérifier et apparier les candidats émotions",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1378,6 +1378,50 @@
         "methode": "inclusion normalisée simple, non vérificateur officiel"
       },
       "limites": "Deux sources consultées dans ce lot; localisation Marivaux à confirmer; pas de contrôle variantes, exclusions, catalogues ou recette applicative. Aperçu conversationnel uniquement; autres paires non assemblées."
+    },
+    "TH_03_B_26": {
+      "statut": "inventaire_provisoire",
+      "paires_assemblees": [
+        "supplication",
+        "rapports de force",
+        "apartés",
+        "silences",
+        "espace",
+        "sons"
+      ],
+      "candidats_a_recuperer": [
+        [
+          "B.2",
+          "George Sand, Molière",
+          "colère"
+        ],
+        [
+          "B.3",
+          "Molière, L’Avare / Marivaux, Le Père prudent et équitable",
+          "émotions; équivalence à revoir"
+        ],
+        [
+          "B.4",
+          "Hugo, Don Sanche et Doña Rose",
+          "attribution à vérifier"
+        ],
+        [
+          "B.5",
+          "Marivaux, Les Fausses Confidences / Musset, Un caprice",
+          "dissimulation; équivalence à revoir"
+        ],
+        [
+          "B.7–8",
+          "Beaumarchais, Eugénie / Hugo, Hernani",
+          "interposition; équivalence à revoir"
+        ],
+        [
+          "B.8–9",
+          "Marivaux, Les Sincères",
+          "jeu d’influence"
+        ]
+      ],
+      "limites": "Inventaire de candidats conversationnels, non validation des citations. B.24–25 aperçus conversationnels, six paires au total, aucune recette définitive. Ne pas compter les candidats comme paires achevées."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
