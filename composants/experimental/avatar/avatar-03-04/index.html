@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AVATAR-03 et 04 — Récompenses et règles de déblocage (proposition)</title>
+<meta name="claude:search" content="Simulateur des récompenses d'un espace de révision pour lycéens : familles de trophées par niveaux bronze, argent, or et platine, règles de déblocage et garde-robe d'avatar. On choisit un profil d'élève fictif ou on règle ses indicateurs de travail pour voir les trophées et les éléments d'avatar obtenus.">
+<link rel="stylesheet" href="../avatar-02/avatar-createur.css">
+<style>
+:root{color-scheme:light;--bleu:#dce8f2;--bleu-f:#405c76;--encre:#263f55;--vert:#dfebdd;--vert-f:#35563e;--mauve:#e8e0f2;--mauve-f:#65517e;--ligne:#dfe5eb;--doux:#556373}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f6f8fb;color:#1f2a36;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+header.hero{background:var(--bleu);padding:22px clamp(12px,3vw,32px);color:var(--encre)}
+header.hero h1{margin:0;font-size:clamp(26px,4vw,36px);line-height:1.1}
+header.hero p{margin:6px 0 0;color:var(--bleu-f);max-width:75ch}
+.note{display:inline-block;margin-top:10px;background:#fff;border:1px solid #a9bfd3;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600;color:var(--bleu-f)}
+main{max-width:1240px;margin:0 auto;padding:20px clamp(12px,3vw,32px) 40px;display:grid;gap:18px}
+.card{background:#fff;border:1px solid var(--ligne);border-radius:18px;padding:16px 18px}
+h2{margin:0 0 8px;font-size:20px;color:var(--encre)}
+.sim{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px}
+@media(max-width:860px){.sim{grid-template-columns:minmax(0,1fr)}}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.btn{font:inherit;font-weight:600;min-height:44px;border:1px solid #b6c8d8;background:#fff;color:var(--bleu-f);border-radius:10px;padding:8px 14px;cursor:pointer}
+.btn[aria-pressed=true]{background:var(--bleu);border-color:var(--bleu-f)}
+.btn.primary{background:var(--bleu-f);border-color:var(--bleu-f);color:#fff}
+.btn:focus-visible,input:focus-visible{outline:3px solid #f2b84b;outline-offset:2px}
+.sliders{display:grid;gap:8px;max-height:520px;overflow:auto;padding-right:6px}
+.sl{display:grid;grid-template-columns:minmax(0,1fr) 120px 36px;gap:8px;align-items:center;font-size:14px}
+.sl input{width:100%;accent-color:var(--bleu-f);height:28px}
+.sl output{font-weight:700;text-align:right;color:var(--encre)}
+.sl.off{color:#8a93a0}
+.sl small{display:block;color:var(--doux);font-size:13px}
+.chk{display:flex;gap:8px;align-items:center;font-size:14px;margin-top:10px}
+.chk input{width:18px;height:18px}
+.result{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.result .pic{width:140px;height:168px;flex:none}
+.result .pic svg{width:100%;height:100%;display:block}
+.stats{display:grid;gap:6px}
+.stats b{font-size:26px;color:var(--encre)}
+.msg{background:var(--vert);color:var(--vert-f);border-radius:12px;padding:8px 12px;font-size:14px;margin:10px 0 0}
+.msg:empty{display:none}
+.fams{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
+.fam h3{margin:0;font-size:18px;color:var(--encre)}
+.fam .sub{font-size:13px;color:var(--doux);margin:2px 0 10px}
+.badge{display:grid;grid-template-columns:40px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--ligne)}
+.medal{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;color:#fff}
+.badge.locked .medal{filter:grayscale(.7);opacity:.55}
+.badge strong{font-size:15px}
+.badge p{margin:2px 0;font-size:13px;color:var(--doux)}
+.tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.tags span{font-size:12px;border-radius:999px;padding:0 8px;background:#f1f4f7;color:var(--doux)}
+.tags .ex{background:var(--bleu);color:var(--bleu-f)}
+.tags .ok{background:var(--vert);color:var(--vert-f)}
+.tags .na{background:#fff1dc;color:#7a5414}
+.bar{height:6px;border-radius:3px;background:#eef1f4;margin-top:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--vert-f)}
+.item{width:54px;height:54px;border-radius:12px;overflow:hidden;background:var(--bleu)}
+.item svg{width:100%;height:100%;display:block}
+.badge.locked .item svg{filter:grayscale(.8) opacity(.6)}
+ul.rules{margin:0;padding-left:20px}
+ul.rules li{margin:4px 0}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.legend span{font-size:13px;border-radius:999px;padding:2px 10px;color:#fff}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-top:1px solid var(--ligne);vertical-align:top}
+.scroll{overflow-x:auto}
+.overlay{position:fixed;inset:0;background:#1f2a3666;display:grid;place-items:center;padding:12px;z-index:10}
+.overlay[hidden]{display:none}
+.dialog{background:#f6f8fb;border-radius:20px;width:min(1100px,100%);max-height:calc(100dvh - 24px);overflow:auto;padding:14px 16px 16px}
+@media (max-width:600px){.overlay{padding:0}.dialog{max-height:100dvh;height:100dvh;border-radius:0;padding:10px}}
+footer{max-width:1240px;margin:0 auto;padding:0 clamp(12px,3vw,32px) 30px;font-size:13px;color:var(--doux)}
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>Récompenses et garde-robe</h1>
+  <p>Proposition pour AVATAR-03 (familles, sous-catégories, niveaux) et AVATAR-04 (règles de déblocage). Choisis un profil d'élève fictif ou règle ses indicateurs : les trophées obtenus et les éléments d'avatar débloqués s'affichent aussitôt. Les dix trophées actuels du moteur sont conservés tels quels et rangés dans leur famille.</p>
+  <span class="note">Proposition à valider : rien n'est enregistré, le moteur, les trophées existants et PERSIST ne sont pas modifiés</span>
+</header>
+<main>
+  <section class="card sim" aria-labelledby="sim-t">
+    <div>
+      <h2 id="sim-t">Profil fictif</h2>
+      <div class="presets" id="presets" role="group" aria-label="Profils d'exemple"></div>
+      <div class="sliders" id="sliders"></div>
+      <label class="chk"><input type="checkbox" id="na"> Simuler aussi les données pas encore disponibles (oral, « Construire mes phrases »)</label>
+      <p><button class="btn" type="button" id="pause">Simuler une pause de deux mois</button></p>
+    </div>
+    <div>
+      <h2>Ce que l'élève obtient</h2>
+      <div class="result"><div class="pic" id="pic"></div><div class="stats" id="stats"></div></div>
+      <p><button class="btn primary" type="button" id="wardrobe">Ouvrir la garde-robe de ce profil</button></p>
+      <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+  <section aria-labelledby="fam-t">
+    <h2 id="fam-t">Neuf familles, quatre niveaux indicatifs</h2>
+    <div class="legend" id="legend"></div>
+    <div class="fams" id="fams" style="margin-top:12px"></div>
+  </section>
+  <section class="card" aria-labelledby="gf-t">
+    <h2 id="gf-t">Garde-fous des règles de déblocage</h2>
+    <ul class="rules" id="gardefous"></ul>
+  </section>
+  <details class="card">
+    <summary style="cursor:pointer;font-weight:700;color:var(--bleu-f)">Indicateurs et données utilisées (aucun nouveau stockage)</summary>
+    <div class="scroll"><table><thead><tr><th>Indicateur</th><th>Donnée existante</th><th>Disponible</th></tr></thead><tbody id="inds"></tbody></table></div>
+  </details>
+</main>
+<div class="overlay" id="overlay" hidden><div class="dialog" role="dialog" aria-modal="true" aria-label="Garde-robe du profil fictif"><div id="editor"></div></div></div>
+<footer>Mission Bac Français — chantier AVATAR, lots AVATAR-03 et AVATAR-04 (proposition). Profils fictifs. Aucun cookie, aucun stockage, aucune ressource externe.</footer>
+<script src="../avatar-02/avatar-catalogue.js"></script>
+<script src="../avatar-02/avatar-rendu.js"></script>
+<script src="../avatar-02/avatar-createur.js"></script>
+<script src="recompenses.js"></script>
+<script>
+{
+  const R = window.MBFRecompenses, A = window.MBFAvatar, K = A.catalogue;
+  const LV = { bronze: ['Bronze', '#a8713a'], argent: ['Argent', '#8b96a1'], or: ['Or', '#b8902a'], platine: ['Platine', '#5f9db0'] };
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const zero = () => Object.fromEntries(R.INDICATEURS.map((i) => [i.id, 0]));
+  const PRESETS = [
+    ['Nouvel élève', {}],
+    ['Débuts en grammaire', { notionsTerminees: 2, miniTestsParfaits: 1, notionsMaitrisees: 1, grammaireMaitrisees: 1, questionsCorrigees: 4, joursActifs: 5, seriesExercices: 2 }],
+    ['Passion poésie', { notionsTerminees: 4, notionsMaitrisees: 3, poesieMaitrisees: 3, seriesVersification: 9, exercicesVersification: 5, seriesExercices: 11, questionsCorrigees: 12, rappelsEspaces: 8, joursActifs: 14, oeuvresTravaillees: 2 }],
+    ['Retour après une pause', { notionsTerminees: 3, miniTestsParfaits: 1, questionsCorrigees: 6, joursActifs: 9, retours: 1, lexiqueEntrainements: 3 }],
+    ['Révisions au long cours', { notionsTerminees: 22, miniTestsParfaits: 12, notionsMaitrisees: 14, maitriseDurable: 4, grammaireMaitrisees: 6, poesieMaitrisees: 2, seriesVersification: 12, exercicesVersification: 4, seriesExercices: 18, questionsCorrigees: 35, rappelsEspaces: 30, joursActifs: 34, retours: 2, lexiqueEntrainements: 8, lexiqueCorriges: 18, lexiqueCategorieComplete: 1, methodesTerminees: 4, oeuvresTravaillees: 5 }],
+  ];
+  const AVATAR = { ...K.DEFAULT, face: 'ovale', skin: 's7', hair: 'milong', hairColor: 'h2', eyeColor: 'e2', glasses: 'rect', outfit: 'tshirt', outfitColor: 'o3', decor: 'mauve' };
+  let ind = zero(), earned = new Set(), preset = 0, editor = null;
+  const $ = (id) => document.getElementById(id);
+  const say = (m) => { $('msg').textContent = m; };
+  // Vignette d'un élément d'avatar, posé sur l'avatar d'exemple.
+  const itemPic = (key) => { const [cat, opt] = key.split(':'); const c = K.CAT[cat]; return A.render({ ...AVATAR, [cat]: opt }, { view: c.thumb, label: '' }); };
+  function sliders() {
+    $('sliders').innerHTML = R.INDICATEURS.map((i) => `<label class="sl${i.calculable === false ? ' off' : ''}"><span>${esc(i.label)}${i.calculable === false ? '<small>Donnée pas encore disponible</small>' : ''}</span><input type="range" min="0" max="${i.max}" step="1" value="${ind[i.id]}" data-ind="${i.id}" aria-describedby="o-${i.id}"><output id="o-${i.id}">${ind[i.id]}</output></label>`).join('');
+  }
+  function paint() {
+    ind.__simulerNonCalculables = $('na').checked;
+    earned = R.evaluate(ind, earned);
+    const keys = R.avatarKeys(earned);
+    const worn = K.validate({ ...AVATAR, ...Object.fromEntries(keys.slice(-2).map((k) => k.split(':'))) }, keys);
+    $('pic').innerHTML = A.render(worn, { view: 'portrait' });
+    const nNew = R.BADGES.filter((x) => !x.existant && earned.has(x.id)).length, nOld = R.BADGES.filter((x) => x.existant && earned.has(x.id)).length;
+    $('stats').innerHTML = `<div><b>${nNew + nOld}</b> trophées sur ${R.BADGES.length}</div><div>dont <b>${nOld}</b> trophées actuels du moteur</div><div><b>${keys.length}</b> éléments d'avatar débloqués sur ${K.rewards().length}</div>`;
+    $('fams').innerHTML = R.FAMILLES.map((f) => {
+      const list = R.BADGES.filter((x) => x.famille === f.id).sort((a, b) => R.NIVEAUX.indexOf(a.niveau) - R.NIVEAUX.indexOf(b.niveau));
+      return `<article class="card fam"><h3>${esc(f.label)}</h3><p class="sub">${Object.values(f.sous).map(esc).join(' · ')}</p>${list.map((x) => {
+        const p = R.progress(x, ind), got = earned.has(x.id), def = R.INDICATEURS.find((i) => i.id === p.ind), na = def && def.calculable === false;
+        const kept = got && p.have < p.need;
+        const status = got ? `<span class="ok">${kept ? 'Obtenu, conservé' : 'Obtenu'}</span>` : na && !ind.__simulerNonCalculables ? '<span class="na">Donnée pas encore disponible</span>' : `<span>${p.have} sur ${p.need}</span>`;
+        return `<div class="badge${got ? '' : ' locked'}"><span class="medal" style="background:${LV[x.niveau][1]}" title="${LV[x.niveau][0]}">${LV[x.niveau][0][0]}</span><div><strong>${esc(x.label)}</strong><p>${esc(x.condition)}</p><div class="tags"><span>${esc(f.sous[x.sous])}</span><span>${esc(R.VALEURS[x.valeur])}</span>${x.existant ? '<span class="ex">Trophée actuel</span>' : ''}${status}</div>${got ? '' : `<div class="bar" aria-hidden="true"><i style="width:${Math.round(100 * p.have / p.need)}%"></i></div>`}</div>${x.avatar ? `<span class="item" title="${esc(K.option(...x.avatar.split(':')).label)}">${itemPic(x.avatar)}</span>` : '<span></span>'}</div>`;
+      }).join('')}</article>`;
+    }).join('');
+    for (const b of $('presets').children) b.setAttribute('aria-pressed', String(Number(b.dataset.i) === preset));
+  }
+  $('presets').innerHTML = PRESETS.map(([l], i) => `<button type="button" class="btn" data-i="${i}">${esc(l)}</button>`).join('');
+  $('presets').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; preset = Number(b.dataset.i); ind = { ...zero(), ...PRESETS[preset][1] }; earned = new Set(); sliders(); say('Profil « ' + PRESETS[preset][0] + ' » chargé.'); paint(); });
+  $('sliders').addEventListener('input', (e) => { const k = e.target.dataset.ind; if (!k) return; const before = earned.size; ind[k] = Number(e.target.value); $('o-' + k).textContent = e.target.value; preset = -1; paint(); if (earned.size > before) say('Nouvelle récompense obtenue.'); else if (k && Number(e.target.value) === 0 && before) say('Un indicateur a baissé : les récompenses déjà obtenues restent acquises.'); });
+  $('na').addEventListener('change', paint);
+  $('pause').addEventListener('click', () => { ind.retours = Math.min((ind.retours || 0) + 1, 5); sliders(); paint(); say('Pause de deux mois simulée : rien n\'est perdu, et la reprise est valorisée par « Bon retour ».'); });
+  function closeEd() { if (editor) editor.destroy(); editor = null; $('overlay').hidden = true; $('wardrobe').focus(); }
+  $('wardrobe').addEventListener('click', () => {
+    $('overlay').hidden = false;
+    editor = A.createEditor($('editor'), { value: AVATAR, unlocked: R.avatarKeys(earned), onSave: () => { closeEd(); say('Garde-robe consultée (rien n\'est enregistré).'); }, onCancel: closeEd, onRemove: closeEd });
+    editor.openTab('garde-robe'); const t = $('editor').querySelector('[role=tab][aria-selected=true]'); if (t) t.focus();
+  });
+  $('overlay').addEventListener('keydown', (e) => { if (e.key === 'Escape') closeEd(); });
+  $('legend').innerHTML = R.NIVEAUX.map((n) => `<span style="background:${LV[n][1]}">${LV[n][0]}</span>`).join('') + Object.values(R.VALEURS).map((v) => `<span style="background:#eef1f4;color:#556373">${esc(v)}</span>`).join('');
+  $('gardefous').innerHTML = R.GARDE_FOUS.map((g) => `<li>${esc(g)}</li>`).join('');
+  $('inds').innerHTML = R.INDICATEURS.map((i) => `<tr><td>${esc(i.label)}</td><td>${esc(i.source)}</td><td>${i.calculable === false ? 'Pas encore' : 'Oui'}</td></tr>`).join('');
+  sliders(); paint();
+}
+</script>
+</body>
+</html>
