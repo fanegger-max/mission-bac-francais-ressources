@@ -1,6 +1,6 @@
 # TEMPS-03 — Les valeurs du présent : bilan du lot
 
-14 décembre 2026. **État : conçu, testé automatiquement, non validé** (porte P4 à franchir). Rien n'est intégré ni déployé.
+14 décembre 2026. **État : bleue validée par l'enseignante (moteur et enseignant, 14/12) ; verte et violette conçues et testées, non validées.** Les questions sont présentées dans un ordre mélangé, identique pour les deux jumeaux, sans deux valeurs principales identiques de suite. Rien n'est intégré ni déployé.
 
 ## Contenu
 

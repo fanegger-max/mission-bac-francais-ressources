@@ -50,7 +50,8 @@
   "2026-12-14 : graphie modernisée affichée aux élèves pour les éditions anciennes, graphie d'origine conservée dans la banque (texte_source).",
   "2026-12-14 : autorisation permanente de pousser sur la branche chantier/temps à la fin de chaque lot ; toujours ni fusion ni PR.",
   "14/12/2026 : violette en cascade, présents et autres temps (carte de décision).",
-  "14/12/2026 : question du temps seulement s’il y a plusieurs verbes analysés dont au moins un n’est pas au présent (message de l’enseignante)."
+  "14/12/2026 : question du temps seulement s’il y a plusieurs verbes analysés dont au moins un n’est pas au présent (message de l’enseignante).",
+  "14/12/2026 : séries bleues (moteur et enseignant) validées par l’enseignante, sous réserve du mélange des questions ; ordre mélangé appliqué aux trois séries (même ordre pour les deux jumeaux, jamais deux valeurs principales identiques de suite)."
  ],
  "competences_proposees": [
   "grammaire.temps.reperer_verbe",
@@ -121,7 +122,7 @@
    "portes": {
     "P1": "reussi (réserve GRAM-04 documentée)",
     "P2": "reussi (tests automatiques)",
-    "P4": "non_teste (relecture enseignante à faire)",
+    "P4": "bleue moteur et bleue enseignant validées le 14/12/2026 (message « parfait pour les deux séries bleues »), mélange des questions demandé et appliqué ; verte et violette non validées",
     "P5": "non_applicable"
    },
    "TEMPS-03b": "10 textes comparés mot pour mot aux pages Wikisource (API parse) le 14/12/2026 : 10/10 identiques"

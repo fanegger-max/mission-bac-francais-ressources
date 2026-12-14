@@ -593,6 +593,23 @@ document.querySelectorAll('iframe').forEach(f=>f.addEventListener('load',()=>{{t
 """
 
 
+def valeur_principale(x):
+    return x["acc"][0][0]
+
+
+def ordre(serie):
+    """Ordre mélangé des questions (demande du 14/12 : ne pas suivre l’ordre des valeurs).
+    Même permutation pour les deux jumeaux ; jamais deux questions de suite avec la même valeur principale."""
+    import random
+    rnd = random.Random("TEMPS-03-" + serie)
+    idx = list(range(12))
+    for _ in range(10000):
+        rnd.shuffle(idx)
+        if all(all(valeur_principale(S.SERIES[s][serie][a]) != valeur_principale(S.SERIES[s][serie][b]) for a, b in zip(idx, idx[1:])) for s in ("moteur", "enseignant")):
+            return list(idx)
+    raise ValueError("aucun ordre valable pour " + serie)
+
+
 def main():
     donnees = {"lot": "TEMPS-03", "exercice": "Les valeurs du présent", "modele": "MOD-GRAM-007", "bareme": {"bleue": 36, "verte": 36, "violette": 48}, "supports": {}}
     fichiers = []
@@ -602,6 +619,7 @@ def main():
         for serie in ("bleue", "verte", "violette"):
             src = S.SERIES[sup][serie]
             assert len(src) == 12, (sup, serie, len(src))
+            src = [src[k] for k in ordre(serie)]
             qs = [construire_cascade(x, sup) if serie == "violette" else construire(x, sup, serie) for x in src]
             donnees["supports"][sup][serie] = [dict(qq, cand=x["cand"]) for qq, x in zip(qs, src)]
             # Le fichier servi ne contient ni identifiant interne ni renvoi à la banque.
