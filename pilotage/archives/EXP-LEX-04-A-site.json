@@ -1,0 +1,148 @@
+{
+  "id": "EXP-LEX.04.A",
+  "validation": "explicite",
+  "questions": [
+    [
+      "Un écrivain invente un personnage qui n’a jamais existé. Pour préciser que ce personnage est une création de l’auteur, on dira qu’il est…",
+      [
+        "réel",
+        "fictif",
+        "irréaliste"
+      ],
+      1,
+      [
+        "Réel signifie qui existe ou a existé effectivement.",
+        "Fictif signifie inventé. Un personnage fictif peut parfaitement sembler crédible.",
+        "Irréaliste signifie qui ne tient pas suffisamment compte de la réalité."
+      ]
+    ],
+    [
+      "Dans un roman, une adolescente se dispute avec ses parents au sujet de son orientation scolaire. Cette situation inventée pourrait parfaitement se produire dans la vie quotidienne. Elle est…",
+      [
+        "vraisemblable",
+        "réelle",
+        "invraisemblable"
+      ],
+      0,
+      [
+        "Vraisemblable signifie qui paraît possible ou crédible.",
+        "Rien ne permet d’affirmer que cette situation s’est réellement produite.",
+        "Invraisemblable signifie difficile à croire."
+      ]
+    ],
+    [
+      "La prise de la Bastille, le 14 juillet 1789, est un événement dont l’existence est historiquement attestée. Cet événement est…",
+      [
+        "fictif",
+        "vraisemblable seulement",
+        "réel"
+      ],
+      2,
+      [
+        "Un événement fictif est inventé.",
+        "Il ne s’agit pas seulement d’un événement possible : son existence est attestée.",
+        "Réel signifie qui existe ou s’est effectivement produit."
+      ]
+    ],
+    [
+      "Un romancier cherche à représenter fidèlement les conditions de travail, les difficultés financières et le quotidien des employés d’un magasin. Sa démarche littéraire est…",
+      [
+        "réaliste",
+        "réelle",
+        "irréaliste"
+      ],
+      0,
+      [
+        "Une démarche réaliste cherche à représenter fidèlement le réel.",
+        "Réel qualifie ce qui existe effectivement, et non une manière de représenter le monde.",
+        "Irréaliste désigne ce qui ne tient pas suffisamment compte de la réalité."
+      ]
+    ],
+    [
+      "Dans un roman historique, l’auteur crée un domestique imaginaire au service de Napoléon. Comment qualifier ce domestique par opposition à Napoléon, qui a réellement existé ?",
+      [
+        "invraisemblable",
+        "réel",
+        "fictif"
+      ],
+      2,
+      [
+        "Un personnage inventé n’est pas nécessairement difficile à croire.",
+        "Le domestique n’a pas réellement existé.",
+        "Le domestique est une création de l’auteur : il est fictif."
+      ]
+    ],
+    [
+      "Dans un récit qui se déroule dans notre monde ordinaire, un personnage traverse la France à pied en une seule heure. Cette action est présentée sans aucune explication. Elle paraît…",
+      [
+        "fictive seulement",
+        "invraisemblable",
+        "vraisemblable"
+      ],
+      1,
+      [
+        "Le caractère fictif de l’action ne suffit pas à expliquer pourquoi elle paraît impossible.",
+        "Invraisemblable signifie difficile à croire compte tenu des circonstances.",
+        "Cette action ne correspond pas aux possibilités humaines ordinaires."
+      ]
+    ],
+    [
+      "Un écrivain s’appuie sur des lettres authentiques pour raconter la vie d’une personne ayant effectivement vécu. Les lettres utilisées comme sources sont…",
+      [
+        "réalistes",
+        "fictives",
+        "réelles"
+      ],
+      2,
+      [
+        "Réaliste qualifie notamment une manière de représenter la réalité.",
+        "Les lettres ne sont pas inventées.",
+        "Ces documents existent effectivement : ils sont réels."
+      ]
+    ],
+    [
+      "Une intrigue policière est entièrement inventée, mais les événements s’enchaînent de manière logique et les réactions des personnages paraissent naturelles. L’intrigue est…",
+      [
+        "fictive et vraisemblable",
+        "réelle et vraisemblable",
+        "fictive et nécessairement invraisemblable"
+      ],
+      0,
+      [
+        "Une intrigue peut être inventée tout en paraissant parfaitement possible.",
+        "L’intrigue n’a pas réellement eu lieu.",
+        "Le fait d’être inventé n’empêche pas d’être vraisemblable."
+      ]
+    ],
+    [
+      "Un personnage souhaite construire seul une maison en deux jours, sans argent, sans matériaux et sans outils. Son projet ne tient aucun compte des contraintes matérielles. Il est…",
+      [
+        "fictif",
+        "irréaliste",
+        "réaliste"
+      ],
+      1,
+      [
+        "Fictif signifie inventé : ce mot ne permet pas de qualifier la faisabilité du projet.",
+        "Irréaliste qualifie ici un projet qui ne tient pas compte des contraintes de la réalité.",
+        "Un projet réaliste serait adapté aux moyens disponibles."
+      ]
+    ],
+    [
+      "Un roman raconte une histoire inventée dans laquelle l’auteur cherche à restituer fidèlement le fonctionnement de la société. Ce roman peut être qualifié de…",
+      [
+        "réel et réaliste",
+        "fictif et irréaliste nécessairement",
+        "fictif et réaliste"
+      ],
+      2,
+      [
+        "L’histoire racontée n’a pas réellement eu lieu.",
+        "Une histoire inventée n’est pas nécessairement irréaliste.",
+        "Une œuvre de fiction peut adopter une démarche réaliste."
+      ]
+    ]
+  ],
+  "maximum": 10,
+  "html": "<section id=\"mbf-exp-lex04a\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 6 – Réel, réaliste, fictif ou vraisemblable ?</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><template data-diagram><div style=\"text-align:center;padding:12px\"><div style=\"background:#285c98;color:white;padding:10px;border-radius:8px\">Est-ce que cela a réellement existé ?</div><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0\"><div>↓ Oui<div style=\"background:#dce8f8;padding:8px\">RÉEL</div></div><div>↓ Non, inventé<div style=\"background:#dce8f8;padding:8px\">FICTIF</div></div></div><div>↓</div><div style=\"background:#64748b;color:white;padding:8px\">Pour ce qui est inventé : cela paraît-il possible ?</div><div style=\"display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0\"><div>↓ Oui<div style=\"background:#e0f1e7;padding:8px\">VRAISEMBLABLE</div></div><div>↓ Non<div style=\"background:#f3e8ff;padding:8px\">INVRAISEMBLABLE</div></div></div><p><strong>Et réaliste ?</strong> Ce mot peut qualifier la manière dont un auteur représente la réalité ou un projet qui tient compte des contraintes réelles.</p></div></template><script>(function(){const r=document.getElementById('mbf-exp-lex04a');if(!r)return;const q=[[\"Un écrivain invente un personnage qui n’a jamais existé. Pour préciser que ce personnage est une création de l’auteur, on dira qu’il est…\",[\"réel\",\"fictif\",\"irréaliste\"],1,[\"Réel signifie qui existe ou a existé effectivement.\",\"Fictif signifie inventé. Un personnage fictif peut parfaitement sembler crédible.\",\"Irréaliste signifie qui ne tient pas suffisamment compte de la réalité.\"]],[\"Dans un roman, une adolescente se dispute avec ses parents au sujet de son orientation scolaire. Cette situation inventée pourrait parfaitement se produire dans la vie quotidienne. Elle est…\",[\"vraisemblable\",\"réelle\",\"invraisemblable\"],0,[\"Vraisemblable signifie qui paraît possible ou crédible.\",\"Rien ne permet d’affirmer que cette situation s’est réellement produite.\",\"Invraisemblable signifie difficile à croire.\"]],[\"La prise de la Bastille, le 14 juillet 1789, est un événement dont l’existence est historiquement attestée. Cet événement est…\",[\"fictif\",\"vraisemblable seulement\",\"réel\"],2,[\"Un événement fictif est inventé.\",\"Il ne s’agit pas seulement d’un événement possible : son existence est attestée.\",\"Réel signifie qui existe ou s’est effectivement produit.\"]],[\"Un romancier cherche à représenter fidèlement les conditions de travail, les difficultés financières et le quotidien des employés d’un magasin. Sa démarche littéraire est…\",[\"réaliste\",\"réelle\",\"irréaliste\"],0,[\"Une démarche réaliste cherche à représenter fidèlement le réel.\",\"Réel qualifie ce qui existe effectivement, et non une manière de représenter le monde.\",\"Irréaliste désigne ce qui ne tient pas suffisamment compte de la réalité.\"]],[\"Dans un roman historique, l’auteur crée un domestique imaginaire au service de Napoléon. Comment qualifier ce domestique par opposition à Napoléon, qui a réellement existé ?\",[\"invraisemblable\",\"réel\",\"fictif\"],2,[\"Un personnage inventé n’est pas nécessairement difficile à croire.\",\"Le domestique n’a pas réellement existé.\",\"Le domestique est une création de l’auteur : il est fictif.\"]],[\"Dans un récit qui se déroule dans notre monde ordinaire, un personnage traverse la France à pied en une seule heure. Cette action est présentée sans aucune explication. Elle paraît…\",[\"fictive seulement\",\"invraisemblable\",\"vraisemblable\"],1,[\"Le caractère fictif de l’action ne suffit pas à expliquer pourquoi elle paraît impossible.\",\"Invraisemblable signifie difficile à croire compte tenu des circonstances.\",\"Cette action ne correspond pas aux possibilités humaines ordinaires.\"]],[\"Un écrivain s’appuie sur des lettres authentiques pour raconter la vie d’une personne ayant effectivement vécu. Les lettres utilisées comme sources sont…\",[\"réalistes\",\"fictives\",\"réelles\"],2,[\"Réaliste qualifie notamment une manière de représenter la réalité.\",\"Les lettres ne sont pas inventées.\",\"Ces documents existent effectivement : ils sont réels.\"]],[\"Une intrigue policière est entièrement inventée, mais les événements s’enchaînent de manière logique et les réactions des personnages paraissent naturelles. L’intrigue est…\",[\"fictive et vraisemblable\",\"réelle et vraisemblable\",\"fictive et nécessairement invraisemblable\"],0,[\"Une intrigue peut être inventée tout en paraissant parfaitement possible.\",\"L’intrigue n’a pas réellement eu lieu.\",\"Le fait d’être inventé n’empêche pas d’être vraisemblable.\"]],[\"Un personnage souhaite construire seul une maison en deux jours, sans argent, sans matériaux et sans outils. Son projet ne tient aucun compte des contraintes matérielles. Il est…\",[\"fictif\",\"irréaliste\",\"réaliste\"],1,[\"Fictif signifie inventé : ce mot ne permet pas de qualifier la faisabilité du projet.\",\"Irréaliste qualifie ici un projet qui ne tient pas compte des contraintes de la réalité.\",\"Un projet réaliste serait adapté aux moyens disponibles.\"]],[\"Un roman raconte une histoire inventée dans laquelle l’auteur cherche à restituer fidèlement le fonctionnement de la société. Ce roman peut être qualifié de…\",[\"réel et réaliste\",\"fictif et irréaliste nécessairement\",\"fictif et réaliste\"],2,[\"L’histoire racontée n’a pas réellement eu lieu.\",\"Une histoire inventée n’est pas nécessairement irréaliste.\",\"Une œuvre de fiction peut adopter une démarche réaliste.\"]]],defs=[[\"Réel\",\"Qui existe ou a effectivement existé.\"],[\"Fictif\",\"Qui a été inventé.\"],[\"Réaliste\",\"Qui représente fidèlement le réel ou tient compte de ses contraintes.\"],[\"Vraisemblable\",\"Qui paraît possible ou crédible.\"],[\"Irréaliste\",\"Qui ne tient pas suffisamment compte de la réalité.\"],[\"Invraisemblable\",\"Qui paraît difficile à croire.\"]];let i=0,s=0;const stage=r.querySelector('[data-stage]');function el(t,s,p){const e=document.createElement(t);e.textContent=s;p.appendChild(e);return e;}function btn(t,p,fn){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px 14px;margin:6px 3px';b.onclick=fn;return b;}function show(){stage.replaceChildren();if(i===q.length){el('h4','Bilan : '+s+' / '+q.length,stage);defs.forEach(d=>{el('h4',d[0],stage);el('p',d[1],stage);});el('strong','Attention : fictif ne signifie pas invraisemblable !',stage);const diagram=r.querySelector('[data-diagram]').content.cloneNode(true);stage.append(diagram);return;}const x=q[i];el('p','Question '+(i+1)+' / '+q.length+' — Score : '+s+' / '+i,stage);const progress=el('progress','',stage);progress.max=q.length;progress.value=i;el('p','Choisis le terme ou l’expression qui correspond le plus précisément à la situation.',stage);el('p',x[0],stage);const fs=el('fieldset','',stage);el('legend','Choisis une réponse',fs);const labels=x[1].map((o,j)=>{const lab=el('label','',fs);lab.style.cssText='display:block;padding:8px';const a=el('input','',lab);a.type='radio';a.name='mbf-exp-lex04a-choice';a.value=j;el('strong',' '+o,lab);return lab;});const b=btn('Vérifier',stage,()=>{const a=fs.querySelector('input:checked');if(!a||b.disabled)return;b.disabled=true;fs.disabled=true;const j=Number(a.value),ok=j===x[2];s+=Number(ok);progress.value=i+1;labels.forEach((lab,k)=>{if(k===x[2]||k===j)lab.style.background=k===x[2]?'#dcfce7':'#fee2e2';el('p',(k===x[2]?'✓ ':'✗ ')+x[3][k],lab);});el('p',ok?'Bonne réponse !':'Attention à la différence de sens entre ces mots.',stage);btn(i===q.length-1?'Voir mon bilan':'Question suivante',stage,()=>{i++;show();});});b.disabled=true;fs.onchange=()=>{if(!fs.disabled)b.disabled=false;};}r.querySelector('[data-reset]').onclick=()=>{i=0;s=0;show();};show();})();</script></section>"
+}
