@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.26 — inventaire de récupération des premiers prototypes",
-  "prochain_lot": "TH-03.B.27 — vérifier et apparier les candidats émotions",
+  "dernier_lot": "TH-03.B.27 — septième paire candidate assemblée",
+  "prochain_lot": "TH-03.B.28 — consolider une deuxième paire sur les contrastes parole et geste",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1422,6 +1422,33 @@
         ]
       ],
       "limites": "Inventaire de candidats conversationnels, non validation des citations. B.24–25 aperçus conversationnels, six paires au total, aucune recette définitive. Ne pas compter les candidats comme paires achevées."
+    },
+    "TH_03_B_27": {
+      "statut": "paire_candidate_apercu",
+      "corpus_candidats": [
+        {
+          "id": "TH-03-B-emotion-M",
+          "texte": "LE COMMISSAIRE Dix mille écus ! HARPAGON, en pleurant. Dix mille écus. LE COMMISSAIRE Le vol est considérable !",
+          "source": "https://fr.wikisource.org/wiki/L%E2%80%99Avare_(Moli%C3%A8re)/%C3%89dition_Garnier,_1904"
+        },
+        {
+          "id": "TH-03-B-emotion-E",
+          "texte": "LE FINANCIER. Voleur ! CRISPIN, en tremblant. Ah ! je suis prêt à rendre L’argent que j’ai reçu… Vous me l’avez fait prendre.",
+          "source": "https://fr.wikisource.org/wiki/Page:%C5%92uvres_de_Marivaux_-_th%C3%A9%C3%A2tre_complet,_1878.djvu/60"
+        }
+      ],
+      "source_verification": "Transcriptions consultées Garnier 1904 V,1 et Marivaux 1878 XXIII; pas de comparaison image fac-similé.",
+      "controle": {
+        "index_sha": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "textes_comparables": 338,
+        "matches": [
+          [],
+          []
+        ],
+        "methode": "inclusion normalisée simple"
+      },
+      "parite": "sélection unique, interprétation, justification, aide et correction /3",
+      "limites": "Variantes proches, exclusions, catalogues et recette applicative non contrôlés; validation globale en attente."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
