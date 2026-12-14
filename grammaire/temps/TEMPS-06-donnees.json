@@ -3,9 +3,9 @@
  "exercice": "Temps composés : antériorité, état résultant",
  "modele": "MOD-GRAM-007",
  "bareme": {
-  "bleue": 36,
-  "verte": 36,
-  "violette": 84
+  "bleue": 48,
+  "verte": 48,
+  "violette": 102
  },
  "valeurs": [
   "anteriorite",
@@ -58,7 +58,7 @@
       6,
       7
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -171,7 +171,7 @@
       7,
       8
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "etat_resultant"
@@ -273,7 +273,7 @@
       2,
       3
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -379,7 +379,7 @@
       2,
       4
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -492,7 +492,7 @@
       3,
       4
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -594,7 +594,7 @@
       2,
       3
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "anteriorite"
@@ -694,7 +694,7 @@
       2,
       3
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "etat_resultant"
@@ -800,7 +800,7 @@
       3,
       4
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -902,7 +902,7 @@
       6,
       7
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -1006,7 +1006,7 @@
       1,
       2
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -1110,7 +1110,7 @@
       9,
       10
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -1222,7 +1222,7 @@
       3,
       4
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -1397,7 +1397,7 @@
       32,
       33
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -1509,7 +1509,7 @@
       7,
       8
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -1665,7 +1665,7 @@
       25,
       26
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -1792,7 +1792,7 @@
       6,
       7
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -1920,7 +1920,7 @@
       19,
       20
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "etat_resultant"
@@ -2107,7 +2107,7 @@
       24,
       25
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -2259,7 +2259,7 @@
       3,
       4
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -2416,7 +2416,7 @@
       22,
       24
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -2528,7 +2528,7 @@
       13,
       14
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -2688,7 +2688,7 @@
       2,
       3
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -2811,7 +2811,7 @@
       1,
       2
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -2987,7 +2987,7 @@
       38,
       39
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "etat_resultant"
@@ -3343,7 +3343,8 @@
         "Quand l’arrivée a-t-elle eu lieu ?",
         "Le narrateur raconte-t-il dans l’ordre ou remonte-t-il dans ses souvenirs ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -3407,7 +3408,8 @@
         "Que trouve la famille dans le jardin ?",
         "La fuite a-t-elle lieu avant ou après l’arrivée ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C33"
@@ -3691,7 +3693,8 @@
         "Où en est le poète dans sa vie ?",
         "Le verbe raconte-t-il une étape ou constate-t-il une situation ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -4034,7 +4037,8 @@
         "Où est le navire au moment du récit ?",
         "Le passage du détroit a-t-il lieu avant ou après ce moment ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -4090,7 +4094,8 @@
         "Le détroit existe-t-il encore ?",
         "Pourquoi ce verbe n’est-il pas au plus-que-parfait comme les autres ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C31"
@@ -4350,7 +4355,8 @@
         "Quelle action vient en premier ?",
         "Quel mot relie les deux actions ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -4414,7 +4420,8 @@
         "Que pense le poète de ceux qui ont vécu sans la Vérité ?",
         "Le verbe situe-t-il une action avant une autre ou dresse-t-il un bilan ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C34"
@@ -4632,7 +4639,8 @@
         "Quand les sœurs ont-elles vu cette personne ?",
         "Quelle action a lieu en premier ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -4688,7 +4696,8 @@
         "Quand Cendrillon a-t-elle été maltraitée ?",
         "Pourquoi les sœurs demandent-elles pardon ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C27"
@@ -5019,7 +5028,8 @@
         "Comment le narrateur trouve-t-il Sylvie ?",
         "Le verbe situe-t-il une action avant une autre ou montre-t-il le résultat d’un changement ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -5027,54 +5037,7 @@
         26
        ],
        "temps": "Plus-que-parfait",
-       "aideTemps": "Auxiliaire à l’imparfait + participe passé (il avait vu, elle était partie) : c’est le plus-que-parfait.",
-       "acceptees": [
-        [
-         "anteriorite"
-        ]
-       ],
-       "indices": [
-        {
-         "id": "i1",
-         "l": "« cette petite fille de village » : le narrateur l’a délaissée autrefois, avant ces retrouvailles.",
-         "role": "obligatoire",
-         "groups": [
-          "anteriorite"
-         ],
-         "explanation": "Indice décisif : il permet d’établir la valeur « antériorité »."
-        },
-        {
-         "id": "i4",
-         "l": "Le narrateur dédaigne Sylvie après l’avoir admirée.",
-         "role": "incorrect",
-         "groups": [],
-         "explanation": "Cette affirmation ne correspond pas au texte."
-        },
-        {
-         "id": "i3",
-         "l": "« plus faite aux grâces du monde » désigne Adrienne.",
-         "role": "non_pertinent",
-         "groups": [],
-         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du verbe."
-        },
-        {
-         "id": "i2",
-         "l": "« Ce n’était plus » oppose l’époque des retrouvailles au passé.",
-         "role": "facultatif",
-         "groups": [],
-         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-        }
-       ],
-       "erreursValeur": {
-        "etat_resultant": "Le texte ne s’arrête pas sur une situation obtenue : il situe cette action avant une autre."
-       },
-       "memo": [
-        "Temps composé d’antériorité : l’action est achevée avant une autre action ou un autre moment, exprimé par le temps simple correspondant (passé composé et présent, plus-que-parfait et imparfait ou passé simple, passé antérieur et passé simple). Indices : quand, lorsque, dès que, après que, aussitôt que, déjà."
-       ],
-       "aides": [
-        "Quand le narrateur a-t-il dédaigné Sylvie ?",
-        "Quelle action a lieu en premier ?"
-       ],
+       "aideTemps": "Auxiliaire avoir à l’imparfait + participe passé : c’est le plus-que-parfait.",
        "demanderTemps": true
       }
      ],
@@ -5374,7 +5337,8 @@
         "Quand l’embuscade a-t-elle eu lieu ?",
         "Le narrateur raconte-t-il dans l’ordre ou revient-il en arrière ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -5430,7 +5394,8 @@
         "Que s’est-il passé après l’embuscade ?",
         "Cette action a-t-elle lieu avant le moment du récit ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -5713,7 +5678,8 @@
         "Dans quel état sont les bancs ?",
         "Le verbe montre-t-il un résultat ou situe-t-il une action avant une autre ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -5769,7 +5735,8 @@
         "À quoi ressemble l’école le jour de la dernière classe ?",
         "Le verbe situe-t-il une action avant une autre ou montre-t-il un état ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -6020,7 +5987,8 @@
         "Où en est la dette au bout de dix ans ?",
         "Le verbe montre-t-il une étape avant une autre, un résultat, ou les deux ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -6084,7 +6052,8 @@
         "Comment est Mathilde au bout de dix ans ?",
         "Le verbe raconte-t-il une étape ou montre-t-il le résultat d’un changement ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C32"
@@ -6372,7 +6341,8 @@
         "Depuis quand le Loup n’a-t-il pas mangé ?",
         "Le verbe situe-t-il une action avant une autre ou montre-t-il un état ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -6590,7 +6560,8 @@
         "Que reste-t-il de la rencontre avec Adrienne ?",
         "Le verbe situe-t-il une action avant une autre ou montre-t-il le résultat du temps passé ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -6646,7 +6617,8 @@
         "Quand le narrateur a-t-il rencontré Adrienne ?",
         "Quelle action a lieu en premier ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -6963,54 +6935,7 @@
         44
        ],
        "temps": "Plus-que-parfait",
-       "aideTemps": "Auxiliaire à l’imparfait + participe passé (il avait vu, elle était partie) : c’est le plus-que-parfait.",
-       "acceptees": [
-        [
-         "anteriorite"
-        ]
-       ],
-       "indices": [
-        {
-         "id": "i1",
-         "l": "« lorsque minuit avait sonné » : minuit sonne juste avant la fuite de la belle dame.",
-         "role": "obligatoire",
-         "groups": [
-          "anteriorite"
-         ],
-         "explanation": "Indice décisif : il permet d’établir la valeur « antériorité »."
-        },
-        {
-         "id": "i4",
-         "l": "Minuit sonne après la fuite.",
-         "role": "incorrect",
-         "groups": [],
-         "explanation": "Cette affirmation ne correspond pas au texte."
-        },
-        {
-         "id": "i3",
-         "l": "« minuit » est l’heure où l’enchantement cesse.",
-         "role": "non_pertinent",
-         "groups": [],
-         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du verbe."
-        },
-        {
-         "id": "i2",
-         "l": "« s’était enfuie » est raconté juste avant.",
-         "role": "facultatif",
-         "groups": [],
-         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-        }
-       ],
-       "erreursValeur": {
-        "etat_resultant": "Le texte ne s’arrête pas sur une situation obtenue : il situe cette action avant une autre."
-       },
-       "memo": [
-        "Temps composé d’antériorité : l’action est achevée avant une autre action ou un autre moment, exprimé par le temps simple correspondant (passé composé et présent, plus-que-parfait et imparfait ou passé simple, passé antérieur et passé simple). Indices : quand, lorsque, dès que, après que, aussitôt que, déjà."
-       ],
-       "aides": [
-        "Quelle action vient en premier : minuit ou la fuite ?",
-        "Quel mot relie les deux actions ?"
-       ],
+       "aideTemps": "Auxiliaire avoir à l’imparfait + participe passé : c’est le plus-que-parfait.",
        "demanderTemps": true
       },
       {
@@ -7067,7 +6992,8 @@
         "Quand la pantoufle a-t-elle été perdue ?",
         "Les sœurs racontent-elles ce qui arrive maintenant ou ce qui s’est passé avant ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C35"
@@ -7122,7 +7048,7 @@
       6,
       7
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -7235,7 +7161,7 @@
       4,
       5
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "etat_resultant"
@@ -7337,7 +7263,7 @@
       3,
       4
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -7439,7 +7365,7 @@
       2,
       3
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -7539,7 +7465,7 @@
       2,
       3
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -7643,7 +7569,7 @@
       5,
       6
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "anteriorite"
@@ -7742,7 +7668,7 @@
       5,
       6
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "etat_resultant"
@@ -7848,7 +7774,7 @@
       3,
       4
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -7952,7 +7878,7 @@
       6,
       7
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -8058,7 +7984,7 @@
       2,
       3
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -8162,7 +8088,7 @@
       8,
       10
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -8272,7 +8198,7 @@
       2,
       3
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -8390,7 +8316,7 @@
       13,
       14
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -8546,7 +8472,7 @@
       2,
       4
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -8668,7 +8594,7 @@
       18,
       19
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -8778,7 +8704,7 @@
       6,
       7
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -8957,7 +8883,7 @@
       2,
       3
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "etat_resultant"
@@ -9112,7 +9038,7 @@
       3,
       4
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -9234,7 +9160,7 @@
       14,
       15
      ],
-     "temps": null,
+     "temps": "Passé antérieur",
      "acceptees": [
       [
        "anteriorite"
@@ -9386,7 +9312,7 @@
       1,
       2
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -9557,7 +9483,7 @@
       25,
       26
      ],
-     "temps": null,
+     "temps": "Passé composé",
      "acceptees": [
       [
        "etat_resultant"
@@ -9684,7 +9610,7 @@
       2,
       3
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -9813,7 +9739,7 @@
       18,
       20
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "anteriorite"
@@ -9955,7 +9881,7 @@
       27,
       29
      ],
-     "temps": null,
+     "temps": "Plus-que-parfait",
      "acceptees": [
       [
        "etat_resultant"
@@ -10235,7 +10161,8 @@
         "Quelle action a lieu en premier ?",
         "Pourquoi Fortunato est-il entré dans la maison ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -10533,7 +10460,8 @@
         "Que voit le narrateur devant l’église ?",
         "Le verbe montre-t-il un état ou situe-t-il une action avant une autre ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -10589,7 +10517,8 @@
         "Comment sont habillés les hommes sur la place ?",
         "Le verbe situe-t-il une action avant une autre ou montre-t-il un état ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C42"
@@ -10860,7 +10789,8 @@
         "Quand Millie a-t-elle manqué la messe ?",
         "Le narrateur raconte-t-il dans l’ordre ou revient-il sur la journée ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -10916,7 +10846,8 @@
         "Quand l’enfant a-t-il guetté sa mère ?",
         "Quelle action a lieu en premier ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C43"
@@ -11199,19 +11130,12 @@
         "Où est Lantier pendant que les enfants jouent ?",
         "Le verbe raconte-t-il un geste ou montre-t-il une position, un état ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
         53
-       ],
-       "temps": "Passé simple",
-       "aideTemps": "Terminaison du passé simple (-a, -it, -ut, -èrent, -irent) : l’action est délimitée.",
-       "demanderTemps": true
-      },
-      {
-       "ks": [
-        57
        ],
        "temps": "Passé simple",
        "aideTemps": "Terminaison du passé simple (-a, -it, -ut, -èrent, -irent) : l’action est délimitée.",
@@ -11408,7 +11332,8 @@
         "Quand la Barbe bleue s’est-il marié ?",
         "Quel adverbe situe ces mariages ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -11472,7 +11397,8 @@
         "Que sait-on du sort de ces femmes ?",
         "Le verbe montre-t-il un résultat ou situe-t-il une action avant une autre ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C39"
@@ -11704,7 +11630,8 @@
         "Les boutiques sont-elles ouvertes au moment décrit ?",
         "Le verbe montre-t-il un état ou situe-t-il une action avant une autre ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -11760,7 +11687,8 @@
         "À quoi ressemble la rue au moment décrit ?",
         "Le verbe situe-t-il une action avant une autre ou montre-t-il un état ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -12104,7 +12032,8 @@
         "Quelle action vient en premier ?",
         "Où est le maître quand il parle ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -12168,7 +12097,8 @@
         "Où en est la situation au moment où le maître parle ?",
         "Le maître insiste-t-il sur l’ordre des événements ou sur leur résultat ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C37"
@@ -12455,7 +12385,8 @@
         "Que reste-t-il des affaires de Lantier ?",
         "Le verbe situe-t-il une action avant une autre ou montre-t-il un état ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -12519,7 +12450,8 @@
         "Que trouve Gervaise sur la cheminée ?",
         "Le verbe situe-t-il une action avant une autre ou montre-t-il ce qui manque ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C38"
@@ -12768,7 +12700,8 @@
         "Qu’a trouvé Loisel ?",
         "Le verbe montre-t-il une action avant une autre, un résultat, ou les deux ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -12824,7 +12757,8 @@
         "Dans quel état sont les Loisel au bout d’une semaine ?",
         "Le verbe situe-t-il une action avant une autre ou constate-t-il une situation ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -13119,7 +13053,8 @@
         "Que trouve Candide dans ce second village ?",
         "Le ravage a-t-il lieu avant ou après son arrivée ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -13376,7 +13311,8 @@
         "Comment le narrateur trouve-t-il la voix d’Adrienne ?",
         "Le verbe situe-t-il une action avant une autre ou montre-t-il le résultat d’un changement ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       },
       {
        "ks": [
@@ -13609,7 +13545,8 @@
         "Quand l’ordre a-t-il été donné ?",
         "Qui est responsable de l’escale ?"
        ],
-       "demanderTemps": true
+       "demanderTemps": true,
+       "noterTemps": true
       }
      ],
      "cand": "C47"

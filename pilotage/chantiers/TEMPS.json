@@ -4,7 +4,7 @@
  "date": "2026-12-14",
  "statut": "TEMPS-06_concu_teste_non_valide",
  "objectif": "Exercices de grammaire raisonnés sur les valeurs des temps (présent, imparfait, passé simple, temps composés, futur, conditionnel, articulation dans le récit, effets littéraires), en jumeaux moteur autonome / espace enseignant, trois séries bleue, verte, violette, à partir des modèles et composants existants.",
- "dernier_lot": "TEMPS-06 — valeurs des temps composés (antériorité, état résultant) : 72 questions, barèmes 36/36/84, 48 citations vérifiées sur Wikisource. Conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
+ "dernier_lot": "TEMPS-06 — valeurs des temps composés (antériorité, état résultant) : 72 questions, barèmes 48/48/102 (question « quel temps composé ? » notée, demande du 14/12), 48 citations vérifiées sur Wikisource. Conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
  "prochain_lot": "TEMPS-07 futur et futur antérieur, enchaîné sans attendre la validation (consigne du 14/12) ; validation P4 de TEMPS-03 (verte, violette) à TEMPS-06 à la fin par l’enseignante.",
  "references": [
   {
@@ -73,7 +73,8 @@
   "14/12/2026 : consigne de l’enseignante relayée : « je veux que tu avances en suivant les mêmes règles sur tous les temps, sans mon accord, je validerai les exercices produits à la fin » ; les lots TEMPS-05 à TEMPS-10 s’enchaînent, chacun poussé sur chantier/temps à sa fin.",
   "14/12/2026 : fr.wikisource.org ajouté à la liste d’accès réseau de l’environnement (accord de l’enseignante) ; vérification des citations par outils/wikisource.py (pages rendues, comparaison segment par segment).",
   "14/12/2026 : demande de l’enseignante pour TEMPS-05 : « il peut être intéressant de demander aux élèves de distinguer ces deux temps et donc de rajouter une question passé simple/ imparfait » ; question du temps posée et notée pour chaque verbe analysé (bleue et verte : choix passé simple / imparfait), barème 48/48/114 ; exception limitée à TEMPS-05.",
-  "14/12/2026 : TEMPS-06 : deux valeurs du cours seulement (antériorité, état résultant) ; ordre des questions : au plus deux valeurs principales identiques de suite (une alternance stricte rendrait la réponse prévisible) ; à soumettre à l’enseignante lors de la validation."
+  "14/12/2026 : TEMPS-06 : deux valeurs du cours seulement (antériorité, état résultant) ; ordre des questions : au plus deux valeurs principales identiques de suite (une alternance stricte rendrait la réponse prévisible) ; à soumettre à l’enseignante lors de la validation.",
+  "14/12/2026 : TEMPS-06 : à la demande de l’enseignante, question notée d’identification du temps composé (passé composé, plus-que-parfait, passé antérieur) pour chaque verbe analysé ; barèmes 48/48/102. Même principe pour TEMPS-07 : futur / futur antérieur, avec leurres conditionnel présent et passé."
  ],
  "competences_proposees": [
   "grammaire.temps.reperer_verbe",
@@ -162,10 +163,10 @@
    "navigateur": "LOT=05 outils/tester_temps03.cjs : 12 parcours OK (maxima 48/48/114, erreurs 40/40/110), points transmis = score affiché, 0 erreur JS ; aperçu 6 cadres. TEMPS-03 et TEMPS-04 repassés après modification du générateur."
   },
   "TEMPS-06": {
-   "statique": "LOT=06 outils/controler_temps03.py : 72 questions, 0 erreur ; barème 36/36/84 identique entre jumeaux et égal au barème annoncé ; 24 citations par support, aucune commune ; aucune mention technique côté moteur.",
+   "statique": "LOT=06 outils/controler_temps03.py : 72 questions, 0 erreur ; barème 48/48/102 identique entre jumeaux et égal au barème annoncé ; 24 citations par support, aucune commune ; aucune mention technique côté moteur.",
    "authenticite": "outils/banque_temps06.py : 48 textes comparés segment par segment aux pages Wikisource : 48/48 conformes.",
    "corpus": "LOT=06 outils/corpus_temps03.mjs : 72 textes contre 508 entrées, 0 correspondance ; aucune suite de 6 mots commune avec TEMPS-03, 04, 05.",
-   "navigateur": "LOT=06 outils/tester_temps03.cjs : 12 parcours OK (maxima 36/36/84, erreurs 28/28/82), points transmis = score affiché, 0 erreur JS ; aperçu 6 cadres."
+   "navigateur": "LOT=06 outils/tester_temps03.cjs : 12 parcours OK (maxima 48/48/102, erreurs 40/40/98), points transmis = score affiché, 0 erreur JS ; aperçu 6 cadres."
   }
  },
  "publication": "Branche chantier/temps (e513208 et suivants) ; aucune fusion, aucune PR, aucun déploiement.",

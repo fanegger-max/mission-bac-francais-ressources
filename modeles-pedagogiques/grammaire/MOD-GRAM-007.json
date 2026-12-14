@@ -1,6 +1,6 @@
 {
  "id": "MOD-GRAM-007",
- "version": 7,
+ "version": 8,
  "titre": "Valeurs des temps en contexte",
  "statut": "valide_pedagogiquement_apercu_conception",
  "chantier": "TEMPS",
@@ -49,7 +49,7 @@
    "corpus": "extraits littéraires plus longs, valeurs concurrentes",
    "verbes_cibles": "2 à 4 analysés en cascade (le verbe principal au temps étudié + 1 à 3 autres), tous repérés ; quand le lot porte sur deux temps (TEMPS-05 : passé simple et imparfait), un verbe de chacun peut recevoir une analyse de valeur",
    "points_par_question": "variable : 1 (verbes) + 2 par verbe analysé avec sa valeur (valeur, indices) + 1 par verbe analysé sans valeur (temps) + 1 (interprétation) ; la question du temps n’est posée que si les verbes analysés mêlent plusieurs temps, et n’est notée que pour les verbes sans analyse de valeur",
-   "maximum": "fixé par série, identique entre jumeaux (TEMPS-03 : 72 ; TEMPS-04 : 79 ; TEMPS-05 : 114 ; TEMPS-06 : 84)"
+   "maximum": "fixé par série, identique entre jumeaux (TEMPS-03 : 72 ; TEMPS-04 : 79 ; TEMPS-05 : 114 ; TEMPS-06 : 102)"
   }
  ],
  "consignes": [
@@ -158,6 +158,12 @@
    "date": "2026-12-14",
    "changement": "Réemploi pour les temps composés (TEMPS-06) : la consigne et la correction nomment la forme composée entière (auxiliaire et participe). Option de lot SUITE_MAX : avec deux valeurs seulement, au plus deux valeurs principales identiques de suite. Barème TEMPS-06 : 36/36/84.",
    "preuve": "consigne de l’enseignante relayée le 14/12/2026 : « je veux que tu avances en suivant les mêmes règles sur tous les temps »"
+  },
+  {
+   "version": 8,
+   "date": "2026-12-14",
+   "changement": "Temps composés : question notée « à quel temps composé ? » (passé composé, plus-que-parfait, passé antérieur) pour chaque verbe analysé, par l’option QUESTION_TEMPS. Barème TEMPS-06 : 48/48/102. Pour les lots suivants, la question d’identification du temps peut proposer des leurres (CHOIX_TEMPS).",
+   "preuve": "demande de l’enseignante du 14/12/2026 : « il faut une question pour les obliger à identifier de quel temps composé il s'agit »"
   }
  ]
 }

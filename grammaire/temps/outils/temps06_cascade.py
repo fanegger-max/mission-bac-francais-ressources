@@ -1,7 +1,7 @@
 # TEMPS-06 — série violette « en cascade » : temps composés.
 # Verbe à un autre temps : ("forme", "Temps", "aide") -> 1 point (temps).
 # Verbe à un temps composé : v(...) -> 2 points (valeur, indices) ; son temps est demandé si l’extrait mêle
-# plusieurs temps, corrigé mais non noté (règle de TEMPS-03). Chaque extrait vaut 7 points dans les deux supports.
+# plusieurs temps. À la demande de fanny, le temps de chaque verbe analysé est aussi demandé et noté (QUESTION_TEMPS).
 from temps03_source import O, F, N, I
 from temps06_source import AN, ER, DEUX, PC, PQP, PA, PAS_AN, PAS_ER
 
@@ -37,12 +37,7 @@ CASCADE = {
      ("Les sœurs maltraiteront Cendrillon après le pardon.", I, [])],
     ["Quand Cendrillon a-t-elle été maltraitée ?", "Pourquoi les sœurs demandent-elles pardon ?"], {ER: PAS_ER}),
     ("reconnurent", PS, A_PS)],
- ("moteur", "w04"): [v("avais", PQP, [[AN]],
-    [("« cette petite fille de village » : le narrateur l’a délaissée autrefois, avant ces retrouvailles.", O, [AN]),
-     ("« Ce n’était plus » oppose l’époque des retrouvailles au passé.", F, []),
-     ("« plus faite aux grâces du monde » désigne Adrienne.", N, []),
-     ("Le narrateur dédaigne Sylvie après l’avoir admirée.", I, [])],
-    ["Quand le narrateur a-t-il dédaigné Sylvie ?", "Quelle action a lieu en premier ?"], {ER: PAS_ER}),
+ ("moteur", "w04"): [("avais", PQP, "Auxiliaire avoir à l’imparfait + participe passé : c’est le plus-que-parfait."),
     ("admirai", PS, A_PS)],
  ("moteur", "w05"): [("dévora", PS, A_PS), ("avait", IMP, "« il y avait » : verbe avoir à l’imparfait, dans une tournure impersonnelle."), ("ferma", PS, A_PS)],
  ("moteur", "w06"): [("faut", PR, A_PR), ("creuse", PR, A_PR), ("Trouveront", FS, "Terminaison -ront : c’est le futur simple, une action à venir.")],
@@ -75,12 +70,7 @@ CASCADE = {
      ("Le poète croit que la Vérité est une amie avant de la connaître.", I, [])],
     ["Quelle action vient en premier ?", "Quel mot relie les deux actions ?"], {ER: PAS_ER}),
     ("étais", IMP, A_IMP)],
- ("moteur", "w11"): [v("avait#2", PQP, [[AN]],
-    [("« lorsque minuit avait sonné » : minuit sonne juste avant la fuite de la belle dame.", O, [AN]),
-     ("« s’était enfuie » est raconté juste avant.", F, []),
-     ("« minuit » est l’heure où l’enchantement cesse.", N, []),
-     ("Minuit sonne après la fuite.", I, [])],
-    ["Quelle action vient en premier : minuit ou la fuite ?", "Quel mot relie les deux actions ?"], {ER: PAS_ER}),
+ ("moteur", "w11"): [("avait#2", PQP, "Auxiliaire avoir à l’imparfait + participe passé : c’est le plus-que-parfait."),
     ("revinrent", PS, A_PS)],
  ("moteur", "w12"): [v("avais", PQP, [[AN]],
     [("« devant le château » : la rencontre a eu lieu des années avant le retour à Loisy.", O, [AN]),
@@ -141,7 +131,7 @@ CASCADE = {
     ["Qu’a trouvé Loisel ?", "Le verbe montre-t-il une action avant une autre, un résultat, ou les deux ?"]),
     ("déclara", PS, A_PS)],
  ("enseignant", "w09"): [("reparut", PS, A_PS), ("présenta", PS, A_PS), ("cria", PS, A_PS)],
- ("enseignant", "w10"): [("amusèrent", PS, A_PS), ("endormit", PS, A_PS), ("resta", PS, A_PS)],
+ ("enseignant", "w10"): [("amusèrent", PS, A_PS), ("endormit", PS, A_PS)],
  ("enseignant", "w11"): [("répondit", PS, A_PS), ("était", IMP, "« C’était » : verbe être à l’imparfait."), ("a#2", PR, "« il n’y a » : verbe avoir au présent, dans une tournure impersonnelle.")],
  ("enseignant", "w12"): [("ceignait", IMP, A_IMP), ("paraissait", IMP, A_IMP), ("brodaient", IMP, A_IMP)],
 }

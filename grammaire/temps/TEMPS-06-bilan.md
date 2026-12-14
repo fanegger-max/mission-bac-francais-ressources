@@ -8,15 +8,16 @@ Lot enchaîné sans validation intermédiaire, selon la consigne de l’enseigna
 
 | Série | Questions | Barème | Support moteur | Support enseignant |
 |---|---|---|---|---|
-| bleue ★ | 12 phrases construites | 36 | `jumeaux/moteur/TEMPS-06-bleue.html` | `jumeaux/enseignant/TEMPS-06-bleue.html` |
-| verte ★★ | 12 citations référencées | 36 | `…/moteur/TEMPS-06-verte.html` | `…/enseignant/TEMPS-06-verte.html` |
-| violette ★★★ | 12 extraits en cascade + interprétation | 84 | `…/moteur/TEMPS-06-violette.html` | `…/enseignant/TEMPS-06-violette.html` |
+| bleue ★ | 12 phrases construites | 48 | `jumeaux/moteur/TEMPS-06-bleue.html` | `jumeaux/enseignant/TEMPS-06-bleue.html` |
+| verte ★★ | 12 citations référencées | 48 | `…/moteur/TEMPS-06-verte.html` | `…/enseignant/TEMPS-06-verte.html` |
+| violette ★★★ | 12 extraits en cascade + interprétation | 102 | `…/moteur/TEMPS-06-violette.html` | `…/enseignant/TEMPS-06-violette.html` |
 
 - Valeurs travaillées : les deux valeurs du cours du site pour les temps composés.
   - **Antériorité** : action achevée avant une autre action, ou avant un moment.
   - **État résultant** : situation laissée par l’action achevée.
   - Le passé composé « temps du discours » n’est pas évalué, parce qu’il est absent du cours (règle de MOD-GRAM-007).
 - Temps des verbes analysés en bleue et verte : passé composé (4 et 3 questions), plus-que-parfait (5 et 6), passé antérieur (3 et 3). Le futur antérieur est laissé à TEMPS-07.
+- **Question « quel temps composé ? »** (demande de l’enseignante du 14/12) : pour chaque verbe analysé, l’élève choisit entre passé composé, plus-que-parfait et passé antérieur ; la réponse est notée (1 point), en bleue, en verte et pour chaque verbe à valeur de la violette. Pour garder des barèmes jumeaux égaux, deux verbes du moteur (violette w04, w11) ne demandent plus que le temps, et un verbe de l’enseignant (violette w10, « resta ») est retiré de la cascade.
 - La correction nomme le temps composé du verbe analysé. Les consignes affichent la forme entière (« avait écrite »), pas seulement l’auxiliaire.
 - Les remarques faites sur TEMPS-03 sont reprises :
   - pas de question du temps quand un seul verbe est analysé ;
@@ -47,7 +48,7 @@ Lot enchaîné sans validation intermédiaire, selon la consigne de l’enseigna
 |---|---|---|
 | bleue (chaque support) | 7 | 6 |
 | verte (chaque support) | 7 | 6 |
-| violette moteur (tous les verbes analysés avec valeur) | 14 | 10 |
+| violette moteur (tous les verbes analysés avec valeur) | 12 | 10 |
 | violette enseignant (tous les verbes analysés avec valeur) | 8 | 13 |
 
 ## Tests (14/12/2026)
@@ -55,14 +56,14 @@ Lot enchaîné sans validation intermédiaire, selon la consigne de l’enseigna
 - `LOT=06 python3 outils/controler_temps03.py` : 72 questions, 0 erreur. Il vérifie aussi :
   - chaque valeur acceptée a un indice obligatoire ;
   - parité des jumeaux ;
-  - barème 36/36/84, égal au barème annoncé ;
+  - barème 48/48/102, égal au barème annoncé ;
   - 24 citations par support, aucune en commun ;
   - aucune mention technique côté moteur.
 - `LOT=06 node outils/corpus_temps03.mjs` : 72 textes, aucune correspondance.
 - `python3 outils/banque_temps06.py` : 48/48 textes conformes aux pages Wikisource.
 - `LOT=06 node outils/tester_temps03.cjs`, Chrome sans interface, 390×844, 12 parcours :
-  - réponses justes : 36/36, 36/36 et 84/84 ;
-  - avec erreurs : 28/36, 28/36 et 82/84 ;
+  - réponses justes : 48/48, 48/48 et 102/102 ;
+  - avec erreurs : 40/48, 40/48 et 98/102 ;
   - les points transmis sont égaux au score affiché ;
   - 0 erreur JavaScript ;
   - l’aperçu affiche ses 6 cadres.

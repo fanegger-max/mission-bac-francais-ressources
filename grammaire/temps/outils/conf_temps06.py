@@ -19,7 +19,7 @@ AIDE_TEMPS_PAR = {
     "Plus-que-parfait": "Auxiliaire à l’imparfait + participe passé (il avait vu, elle était partie) : c’est le plus-que-parfait.",
     "Passé antérieur": "Auxiliaire au passé simple + participe passé (il eut vu, elle fut partie) : c’est le passé antérieur.",
 }
-BAREME = {"bleue": 36, "verte": 36, "violette": 84}
+BAREME = {"bleue": 48, "verte": 48, "violette": 102}
 
 VALEURS = [
     ("anteriorite", "Antériorité (action achevée avant une autre)"),
@@ -36,3 +36,6 @@ MEMO = {
 # Deux valeurs seulement : une alternance stricte rendrait la réponse prévisible.
 # Au plus deux questions de suite avec la même valeur principale (au lieu d’une).
 SUITE_MAX = 2
+# Demande de fanny : identifier le temps composé de chaque verbe analysé (question notée).
+QUESTION_TEMPS = True
+CHOIX_TEMPS = ["Passé composé", "Plus-que-parfait", "Passé antérieur"]
