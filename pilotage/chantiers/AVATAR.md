@@ -153,5 +153,12 @@ Aucune intégration n'est faite et aucune fusion n'a lieu.
   - carte « Mon avatar » juste après les indicateurs du tableau de bord.
   - INFRA : branche `avatar/07-acces`, partie de e8ed2fd (manifeste épinglé, test adapté).
 - **Tests dans l'émulateur :** AVATAR-07 19/19, non-régression ERGO-03.2 38/38.
-- **Laboratoire :** rien n'est installé, l'installation attend l'accord de l'enseignante (règle de coordination). Aucune fusion, aucune mise en ligne.
+- **Laboratoire, installé le 14 décembre 2026 avec l'accord de l'enseignante :**
+  - base vérifiée au préalable : version consolidée R53 (moteur 3daea04, INFRA e8ed2fd), inchangée depuis le diagnostic ;
+  - code d'inscription désactivé, puis sauvegarde `mbf-laboratoire-sauvegarde-avatar07-acces` ;
+  - 4 fichiers installés ;
+  - empreinte V7 conforme ;
+  - recette 9/9, nettoyage complet ;
+  - nouveau code d'inscription, conservé hors dépôt.
+- **État actuel du laboratoire :** moteur `avatar/07-acces` (0269261) = R53 + accès à l'avatar ; manifeste INFRA `avatar/07-acces` (2e commit de cette branche). Aucune fusion, aucune mise en ligne.
 - **Reste à décider :** l'avatar dans le bandeau du compte (pont INFRA commun), qui demande une autorisation à part.
