@@ -5,7 +5,7 @@
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
   "dernier_lot": "EXP-SITE.03 — EXP-04.S1 publié dans ruptures; 6 exercices / 50 questions",
-  "prochain_lot": "EXP-LEX.00 — valider typologie lexicale et progression, puis premier aperçu interactif sur impropriétés lexicales",
+  "prochain_lot": "EXP-LEX.01 — finaliser le premier exercice site sur les impropriétés lexicales (citer, évoquer, mentionner, décrire, employer), vérifier les corpus et soumettre à validation avant publication. LEX distinct à préparer ultérieurement.",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -28,7 +28,8 @@
     "Priorité demandée : enrichir le vocabulaire à partir des erreurs lexicales typiques des copies; distinguer impropriété, paronymie, collocation, imprécision, registre, répétition, terminologie et nuance. Site autocorrectif d'abord.",
     "Ajouter un module sur le choix des mots de liaison : conjonctions de coordination, adverbes et locutions; sens en vocabulaire, réinvestissement en organisation des idées. Distinguer cause, conséquence, addition, opposition, concession, illustration, reformulation, conclusion; contextualiser, expliquer tous les choix. Prototype 6 questions soumis, non publié. Prototype lexical citer accepté en principe.",
     "Troisième axe vocabulaire : confusions terminologiques de l'analyse littéraire en contexte de rédaction (énonciation, poésie, théâtre, narration, genre/tonalité/mouvement, lexique, argumentation, procédé/citation/interprétation). Réutiliser les ressources disciplinaires existantes sans dupliquer les exercices d'identification; distinguer erreur certaine et formulation imprécise. Connecteurs : principe et aperçu acceptés. Nouveaux aperçus terminologiques à valider avant publication.",
-    "Ajouter axe acquisition active du vocabulaire, au-delà de la correction des erreurs : familles sémantiques et morphologiques, définitions accessibles, exemples contextualisés, associations lexicales, reconnaissance puis réemploi et mémorisation. Inclure onirique, crédible, crédibilité, discrédit, discréditer, décrédibiliser; sens courant/littéraire et rapport au réel (irréaliste/surréaliste). Réutiliser le glossaire central, vérifier doublons et ne pas créer de stockage concurrent. Aperçus à valider avant publication."
+    "Ajouter axe acquisition active du vocabulaire, au-delà de la correction des erreurs : familles sémantiques et morphologiques, définitions accessibles, exemples contextualisés, associations lexicales, reconnaissance puis réemploi et mémorisation. Inclure onirique, crédible, crédibilité, discrédit, discréditer, décrédibiliser; sens courant/littéraire et rapport au réel (irréaliste/surréaliste). Réutiliser le glossaire central, vérifier doublons et ne pas créer de stockage concurrent. Aperçus à valider avant publication.",
+    "Décision validée par l'enseignante : séparation EXP (qualité et précision de l'expression, site prioritaire puis moteur et enseignant) / LEX (acquisition systématique, familles lexicales, mémorisation et réemploi, moteur et enseignant uniquement). Glossaire central commun. Conserver les prototypes d'acquisition pour LEX; aucune modification de l'infrastructure de mémorisation. Le site peut expliquer ponctuellement les mots dans les corrections, sans parcours d'acquisition dédié."
   ],
   "blocages": [
     "Fiche EXP antérieure non localisée sur main ; les branches et versions locales non auditées",
