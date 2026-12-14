@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.12 — accord pédagogique explicite sur aperçu de la paire",
-  "prochain_lot": "TH-03.B.13 — consolider le modèle et les sources, poursuivre la conception de la série verte selon les portes applicables",
+  "dernier_lot": "TH-03.B.18 — candidats sonores Goldoni/Sand, contrôle index partiel",
+  "prochain_lot": "TH-03.B.19 — consolidation des prototypes verts B.13–B.18 et contrôle des sources, parité et modèle",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1221,6 +1221,25 @@
         "P5b": "non_teste"
       },
       "limites": "Vérification mot à mot des sources, variantes proches, modèle spécialisé et parité complète restent à établir; aucune intégration."
+    },
+    "TH_03_B_18": {
+      "statut": "candidats_non_valides",
+      "sources": [
+        "https://fr.wikisource.org/wiki/Moli%C3%A8re_(Goldoni)",
+        "https://fr.wikisource.org/wiki/Mauprat_(Th%C3%A9%C3%A2tre)"
+      ],
+      "corpus_candidats": [
+        "On frappe très-fort à la porte. Grand dieu ! l’on frappe. La Forêt. Bon dieu ! bon dieu ! c’est Moliere ! Pirlon. Je suis perdu.",
+        "On frappe violemment à la porte ; Edmée, effrayée, se relève. Laurent, en dehors. Bernard ! êtes-vous là ? Ouvrez !… venez !"
+      ],
+      "index": {
+        "entrees": 338,
+        "matches": [
+          [],
+          []
+        ]
+      },
+      "limites": "Comparaison simple inclusion, non exhaustive; localisation précise, modèle, catalogues et recette à vérifier. B.13–B.17 présentés en conversation mais non archivés; à consolider."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
