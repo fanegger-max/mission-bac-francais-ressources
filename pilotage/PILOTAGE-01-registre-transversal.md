@@ -780,7 +780,7 @@ Ces validations se font séparément.
 2. **Système d'avatars :** AVATAR-07.
 
 **Toujours ouvert :**
-- connexion avec le nouveau compte de l'enseignante, à diagnostiquer ;
+- connexion avec le nouveau compte de l'enseignante : diagnostiquée, ce n'est pas une régression. Le préfixe `mbf_test_` a été tapé dans le choix d'identifiant et s'est donc retrouvé doublé ; le compte est intact. La correction est préparée sur la branche INFRA `rev-comptes/identifiant-connexion` (`47c2652`). Elle est testée hors laboratoire et n'est pas installée ;
 - réserve sur la récupération des comptes ;
 - VERS-07, VERS-08B et VERS-09 en aperçu.
 
