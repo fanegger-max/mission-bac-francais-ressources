@@ -1,6 +1,6 @@
 const {chromium}=require(require('child_process').execSync('npm root -g').toString().trim()+'/playwright');
 const R=require('path').resolve(__dirname,'..')+'/';
-const MAX={bleue:36,verte:36,violette:48};
+const MAX={bleue:36,verte:36,violette:92};
 (async()=>{
  const b=await chromium.launch({...(process.env.CHROME?{executablePath:process.env.CHROME}:{})});
  let echec=0;
@@ -14,6 +14,22 @@ const MAX={bleue:36,verte:36,violette:48};
   let attendu=0;
   for(let i=0;i<Q.length;i++){
    const q=Q[i];const err=mode==='erreurs'&&i%3===0;
+   if(q.cibles){
+    for(const k of q.verbes.flat())await p.click(`.tok[data-k="${k}"]`);await p.click('#valVerbes');
+    let pts=1;
+    for(const [n,c] of q.cibles.entries()){
+     const faux=err&&n===0;
+     await p.click(`input[name=temps][value="${faux?(c.temps==='Imparfait'?'Présent':'Imparfait'):c.temps}"]`);await p.click('#valTemps');pts+=faux?0:1;
+     if(c.temps==='Présent'){const vals=c.acceptees[c.acceptees.length-1];for(const v of vals)await p.click(`input[name=valeur][value="${v}"]`);
+      const pris=[];for(const g of vals){const o=c.indices.find(o=>o.role==='obligatoire'&&o.groups.includes(g));if(!pris.includes(o.id))pris.push(o.id);}
+      for(const id of pris)await p.click(`input[name=indice][value="${id}"]`);await p.click('#valValeur');pts+=2;}
+     await p.click('#cibleSuivante');
+    }
+    const a=q.interpretation.acceptees[q.interpretation.acceptees.length-1];for(const id of a)await p.click(`input[name=interp][value="${id}"]`);await p.click('#valInterp');pts+=1;
+    const got=await p.evaluate(()=>etat.res[etat.i].points);attendu+=pts;
+    if(got!==pts){echec++;console.log('  écart',sup,serie,i+1,got,pts);}
+    await p.click('#suivante');continue;
+   }
    const verbes=q.verbes.flat().concat(i%2?q.facultatifs:[]);
    if(err){ // première sélection fausse : il manque un verbe, puis affichage des verbes attendus
      await p.click(`.tok[data-k="${verbes[0]}"]`);

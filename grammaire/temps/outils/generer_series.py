@@ -16,6 +16,7 @@ TEMPS_DIR = os.path.dirname(ICI)
 sys.path.insert(0, ICI)
 import temps03_source as S  # noqa: E402
 import temps03b_remplacements as RB  # noqa: E402
+import temps03c_cascade as RC  # noqa: E402
 
 # TEMPS-03b : 11 questions de l’espace enseignant remplacées (passages communs avec le moteur).
 for _serie, _nouv in (("verte", RB.VERTE_E_NOUV), ("violette", RB.VIOLETTE_E_NOUV)):
@@ -155,10 +156,57 @@ def construire(question, support, serie):
     return d
 
 
+AIDE_TEMPS_PRESENT = "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?"
+
+
+def cible_present(toks, forme, acc, ind, ev, aides, graine):
+    k = resoudre(toks, forme)
+    union = sorted({v for a in acc for v in a}, key=[x for x, _ in VALEURS].index)
+    idx = []
+    for n, (txt, role, gr) in enumerate(ind, 1):
+        v = " / ".join(LIB[g].split(" (")[0].lower() for g in gr) if gr else ""
+        idx.append({"id": f"i{n}", "l": txt, "role": role, "groups": gr, "explanation": EXPL_ROLE[role].format(v=v)})
+    c = {"ks": [k], "temps": "Présent", "aideTemps": AIDE_TEMPS_PRESENT, "acceptees": acc, "indices": melange(idx, graine + forme),
+         "erreursValeur": {v: ev.get(v, ERREUR_GENERIQUE[v]) for v, _ in VALEURS if v not in union},
+         "memo": [MEMO[v] for v in union], "aides": aides}
+    part = {v: e for v, e in ev.items() if v in union}
+    if part:
+        c["erreursPartielles"] = part
+    return c
+
+
+def construire_cascade(question, support):
+    """Série violette : verbe principal + verbes ajoutés (temps03c), dans l’ordre du texte."""
+    d = construire(question, support, "violette")
+    toks = tokeniser(question["t"])
+    graine = f"{support}-violette-{question['id']}"
+    cibles = [cible_present(toks, question["c"], question["acc"], question["ind"], question["ev"], question["aa"], graine)]
+    flat = {k for g in d["verbes"] for k in g}
+    for x in RC.CASCADE[(support, question["id"])]:
+        if isinstance(x, dict):
+            cibles.append(cible_present(toks, x["f"], x["acc"], x["ind"], x["ev"], x["aides"], graine))
+        else:
+            forme, temps, aide = x
+            grp = next(g for g in d["verbes"] if resoudre(toks, forme) in g)
+            cibles.append({"ks": grp, "temps": temps, "aideTemps": aide})
+    for c in cibles:
+        if not set(c["ks"]) <= flat:
+            raise ValueError(f"{support}/{question['id']} : verbe analysé hors des verbes attendus")
+    if len({c["ks"][0] for c in cibles}) != len(cibles):
+        raise ValueError(f"{support}/{question['id']} : verbe analysé deux fois")
+    cibles.sort(key=lambda c: c["ks"][0])
+    d["cibles"] = cibles
+    for cle in ("cible", "temps", "acceptees", "erreursValeur", "erreursPartielles", "indices", "memo"):
+        d.pop(cle, None)
+    d["aides"] = {"verbes": d["aides"]["verbes"]}
+    return d
+
+
 def html_serie(serie, questions):
     acc, pale, etoiles = COULEURS[serie]
     data = json.dumps({"serie": serie, "questions": questions}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    return (GABARIT.replace("__ACCENT__", acc).replace("__PALE__", pale)
+    gab = GABARIT if serie != "violette" else gabarit_cascade()
+    return (gab.replace("__ACCENT__", acc).replace("__PALE__", pale)
             .replace("__SOUS_TITRE__", f"Série {serie} {etoiles}")
             .replace("__VALEURS__", json.dumps(VALEURS, ensure_ascii=False))
             .replace("__DONNEES__", data))
@@ -232,7 +280,7 @@ function evaluateJustification({policy,options,selected,groups=[]}) {
 const VALEURS=__VALEURS__.map(([id,l])=>({id,l}));
 const DONNEES=__DONNEES__;
 const QUESTIONS=DONNEES.questions;
-const TEMPS=['Présent','Imparfait','Passé simple','Futur simple','Passé composé','Plus-que-parfait','Passé antérieur','Futur antérieur','Conditionnel présent','Conditionnel passé'];
+const TEMPS=['Présent','Imparfait','Passé simple','Futur simple','Passé composé','Plus-que-parfait','Passé antérieur','Futur antérieur','Conditionnel présent','Conditionnel passé','Impératif présent'];
 const ROLES={obligatoire:'Indice discriminant',facultatif:'Indice complémentaire (facultatif)',non_pertinent:'Exact, mais ne justifie pas la valeur',incorrect:'Incorrect'};
 const PONCT=/^[.,;:!?…«»—–()\[\]"]$|^\[…\]$/;
 
@@ -383,6 +431,137 @@ nouvelleQuestion();
 """
 
 
+JS_CASCADE = r"""
+function nomC(c){const T=etat.q.q.tokens;return c.ks.map((k,i)=>(i&&k!==c.ks[i-1]+1?' … ':(i?' ':''))+T[k]).join('');}
+
+function nouvelleQuestion(){
+ const q=QUESTIONS[etat.i];
+ etat.q={q,etape:'verbes',c:0,sous:'temps',sel:new Set(),premierVerbes:null,essais:0,aides:{verbes:0},aidesC:q.cibles.map(()=>({temps:0,analyse:0})),rep:q.cibles.map(()=>({temps:null,valeurs:new Set(),indices:new Set()})),res:[],interp:new Set(),verbesRevele:false,interpRes:null};
+ rendre();
+}
+function texteC(){
+ const s=etat.q,q=s.q,courant=s.etape==='cible'?q.cibles[s.c].ks:[],faits=q.cibles.slice(0,s.etape==='cible'?s.c:q.cibles.length).flatMap(c=>c.ks);
+ let h='';
+ q.tokens.forEach((t,k)=>{
+  if(t==='\n'){h+='<br>';return;}
+  let sep=q.espaces[k]?' ':'';if(sep&&/^[;:!?»]$/.test(t))sep='&nbsp;';
+  if(PONCT.test(t)){h+=sep+esc(t);return;}
+  let cls='tok fixe';if(courant.includes(k))cls+=' cible';else if(faits.includes(k))cls+=' fait';
+  const n=q.cibles.findIndex(c=>c.ks[c.ks.length-1]===k);
+  h+=`${sep}<span class="${cls}">${esc(t)}${(courant.includes(k)||faits.includes(k))&&n>=0?`<sub>${n+1}</sub>`:''}</span>`;
+ });
+ return h;
+}
+function aidesC(type,liste){
+ const s=etat.q,a=s.aidesC[s.c];if(!liste||!liste.length)return '';
+ let h=liste.slice(0,a[type]).map((t,n)=>`<p class="aide">💡 Aide ${n+1} : ${esc(t)}</p>`).join('');
+ if(a[type]<liste.length)h+=`<button class="secondary" data-aidec="${type}">Afficher une aide (${a[type]+1}/${liste.length})</button>`;
+ return h;
+}
+function rendre(){
+ const s=etat.q,q=s.q;
+ let h=`<small>Question ${etat.i+1} / ${QUESTIONS.length}</small><progress value="${etat.i}" max="${QUESTIONS.length}"></progress>`;
+ h+=`<p class="chapeau">${esc(q.chapeau)}</p><div class="texte">${s.etape==='verbes'?texte('verbes'):texteC()}</div>`;
+ if(q.reference)h+=`<p class="ref">${esc(q.reference)}</p>`;
+ h+=`<div class="etape ${s.etape!=='verbes'?'verrou':''}"><h3>1. Clique sur tous les verbes conjugués.</h3><small>Sélectionne aussi le participe passé des formes composées, même séparé de son auxiliaire.</small>`;
+ if(s.etape==='verbes'){
+  if(s.essais>0)h+=`<p class="bad">${esc(s.msgVerbes)}</p>`;
+  h+=blocAides('verbes');
+  h+=`<div class="actions"><button id="valVerbes" ${s.sel.size?'':'disabled'}>Valider les verbes</button>${s.essais>0?'<button class="secondary" id="revVerbes">Afficher les verbes attendus</button>':''}</div></div>`;
+  app.innerHTML=h;brancher();return;
+ }
+ h+= s.premierVerbes&&verbesOk(q,s.premierVerbes)?`<p class="good">✓ Verbes repérés du premier coup.</p>`:`<p class="neutre">Verbes rectifiés ${s.verbesRevele?'(affichés)':'après erreur'} : le premier résultat est conservé dans le bilan.</p>`;
+ h+='</div>';
+ // verbes déjà analysés
+ s.res.forEach((r,n)=>{if(s.etape==='cible'&&n>=s.c)return;h+=`<div class="etape verrou"><h3>${n+2}. Verbe ${n+1} : « ${esc(nomC(q.cibles[n]))} »</h3>${r.html}</div>`;});
+ if(s.etape==='cible'){
+  const c=q.cibles[s.c],rp=s.rep[s.c];
+  h+=`<div class="etape"><h3>${s.c+2}. Verbe ${s.c+1} sur ${q.cibles.length} : « ${esc(nomC(c))} »</h3>`;
+  const lockT=s.sous!=='temps'?'disabled':'';
+  h+=`<p><b>a. À quel temps est conjugué ce verbe ?</b></p>`+TEMPS.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${rp.temps===t?'checked':''} ${lockT}> ${esc(t)}</label>`).join('');
+  if(s.sous==='temps'){h+=aidesC('temps',c.aideTemps?[c.aideTemps]:[]);h+=`<div class="actions"><button id="valTemps" ${rp.temps?'':'disabled'}>Valider le temps</button></div>`;}
+  else{
+   const okT=rp.temps===c.temps;
+   h+=`<p class="${okT?'good':'bad'}">${okT?'✓':'✗'} « ${esc(nomC(c))} » est au <b>${esc(c.temps.toLowerCase())}</b>.${okT?'':` Tu as choisi : ${esc(rp.temps)}.`}</p>`;
+   if(s.sous==='valeur'){
+    h+=`<p><b>b. Quelle est la valeur de ce présent dans le contexte ?</b></p><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${rp.valeurs.has(v.id)?'checked':''}> ${esc(v.l)}</label>`).join('');
+    h+=`<p><b>c. Sélectionne uniquement les indices qui justifient ta réponse.</b></p>`+c.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${rp.indices.has(o.id)?'checked':''}> ${esc(o.l)}</label>`).join('');
+    h+=aidesC('analyse',c.aides);
+    h+=`<div class="actions"><button id="valValeur" ${rp.valeurs.size&&rp.indices.size?'':'disabled'}>Valider la valeur</button></div>`;
+   } else h+=`<div class="actions"><button id="cibleSuivante">${s.c+1<q.cibles.length?'Verbe suivant':'Passer à l’interprétation'}</button></div>`;
+  }
+  h+='</div>';
+ }
+ if(s.etape==='interp'||s.etape==='fin'){
+  const it=q.interpretation,lock=s.etape==='fin'?'disabled':'';
+  h+=`<div class="etape"><h3>${q.cibles.length+2}. ${esc(it.question)}</h3><small>Une ou plusieurs réponses possibles.</small>`+it.options.map(o=>`<label><input type="checkbox" name="interp" value="${o.id}" ${s.interp.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';
+  if(s.etape==='interp')h+=`<div class="actions"><button id="valInterp" ${s.interp.size?'':'disabled'}>Valider l’interprétation</button></div>`;
+  else h+=correctionFinale();
+ }
+ app.innerHTML=h;brancher();
+}
+function brancher(){
+ const s=etat.q;
+ app.querySelectorAll('.tok[data-k]').forEach(el=>{const f=()=>{const k=+el.dataset.k;s.sel.has(k)?s.sel.delete(k):s.sel.add(k);rendre();const n=app.querySelector(`.tok[data-k="${k}"]`);n&&n.focus();};el.onclick=f;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f();}};});
+ app.querySelectorAll('[data-aide]').forEach(b=>b.onclick=()=>{s.aides[b.dataset.aide]++;rendre();});
+ app.querySelectorAll('[data-aidec]').forEach(b=>b.onclick=()=>{s.aidesC[s.c][b.dataset.aidec]++;rendre();});
+ const vv=$('#valVerbes');if(vv)vv.onclick=()=>{validerVerbes();if(s.etape==='analyse'){s.etape='cible';rendre();}};
+ const rv=$('#revVerbes');if(rv)rv.onclick=()=>{s.verbesRevele=true;s.etape='cible';rendre();};
+ app.querySelectorAll('input[name=temps]').forEach(r=>r.onchange=()=>{s.rep[s.c].temps=r.value;rendre();});
+ [['valeur','valeurs'],['indice','indices']].forEach(([n,k])=>app.querySelectorAll(`input[name=${n}]`).forEach(c=>c.onchange=()=>{c.checked?s.rep[s.c][k].add(c.value):s.rep[s.c][k].delete(c.value);rendre();}));
+ app.querySelectorAll('input[name=interp]').forEach(c=>c.onchange=()=>{c.checked?s.interp.add(c.value):s.interp.delete(c.value);rendre();});
+ const vt=$('#valTemps');if(vt)vt.onclick=()=>{const c=s.q.cibles[s.c];s.sous=c.temps==='Présent'?'valeur':'fini';if(s.sous==='fini')noterCible();rendre();};
+ const vl=$('#valValeur');if(vl)vl.onclick=()=>{s.sous='fini';noterCible();rendre();};
+ const cs=$('#cibleSuivante');if(cs)cs.onclick=()=>{s.c++;s.sous='temps';if(s.c>=s.q.cibles.length)s.etape='interp';rendre();};
+ const vi=$('#valInterp');if(vi)vi.onclick=()=>{s.etape='fin';noter();rendre();};
+ const sv=$('#suivante');if(sv)sv.onclick=()=>{etat.i++;etat.i<QUESTIONS.length?nouvelleQuestion():bilan();};
+}
+function noterCible(){
+ const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],r={temps:rp.temps===c.temps,points:0,max:1};
+ r.points+=r.temps?1:0;
+ let h=`<p class="${r.temps?'good':'bad'}">${r.temps?'✓':'✗'} Temps : <b>${esc(c.temps.toLowerCase())}</b>${r.temps?'':` (tu as choisi : ${esc(rp.temps)})`}.</p>`;
+ if(c.temps==='Présent'){
+  const vals=[...rp.valeurs],okVal=c.acceptees.some(a=>egalEns(a,vals));
+  const j=evaluateJustification({policy:'couverture',options:c.indices,selected:[...rp.indices],groups:okVal?vals:c.acceptees[0]});
+  r.valeur=okVal;r.justif=j.ok;r.points+=(okVal?1:0)+(j.ok?1:0);r.max+=2;
+  h+=`<p class="${okVal?'good':'bad'}">${okVal?'✓':'✗'} Valeur — réponse${c.acceptees.length>1?'s':''} acceptée${c.acceptees.length>1?'s':''} : ${esc(c.acceptees.map(a=>a.map(lib).join(' + ')).join(' ; ou '))}.`;
+  vals.filter(v=>c.erreursValeur[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(c.erreursValeur[v])}`);if(!okVal&&c.erreursPartielles)vals.filter(v=>c.erreursPartielles[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(c.erreursPartielles[v])}`);h+='</p>';
+  h+=`<p class="${j.ok?'good':'bad'}">${j.ok?'✓':'✗'} Justification${j.missing.length?' — il manque un indice discriminant.':''}${j.forbidden.length?' — au moins un indice retenu ne justifie pas la valeur.':''}</p>`;
+  h+='<table><tr><th>Indice</th><th>Statut</th><th>Ton choix</th></tr>'+j.details.map(d=>{const o=c.indices.find(x=>x.id===d.id);return `<tr><td>${esc(o.l)}<br><small>${esc(o.explanation)}</small></td><td>${ROLES[d.role]}</td><td>${d.selected?'coché':'—'}</td></tr>`;}).join('')+'</table>';
+  h+=`<div class="memo"><b>À retenir</b>${c.memo.map(m=>`<p>${esc(m)}</p>`).join('')}</div>`;
+ }
+ r.html=h;s.res[s.c]=r;
+}
+function noter(){
+ const s=etat.q,q=s.q,it=[...s.interp];
+ const okV=verbesOk(q,s.premierVerbes||new Set()),okI=q.interpretation.acceptees.some(a=>egalEns(a,it));
+ const criteres=[{label:'Repérage des verbes conjugués',ok:okV}];
+ s.res.forEach((r,n)=>{criteres.push({label:'Temps des verbes analysés',ok:r.temps});if('valeur' in r){criteres.push({label:'Valeur des présents',ok:r.valeur});criteres.push({label:'Justification par les indices',ok:r.justif});}});
+ criteres.push({label:'Interprétation de l’effet',ok:okI});
+ const pts=(okV?1:0)+s.res.reduce((a,r)=>a+r.points,0)+(okI?1:0),max=2+s.res.reduce((a,r)=>a+r.max,0);
+ etat.res[etat.i]={criteres,points:pts,max,okI};
+}
+function correctionFinale(){
+ const s=etat.q,q=s.q,r=etat.res[etat.i],it=q.interpretation;
+ let h=`<p class="${r.okI?'good':'bad'}">${r.okI?'✓':'✗'} <b>Interprétation</b> — ${esc(it.correction)}`;[...s.interp].filter(x=>it.erreurs[x]).forEach(x=>h+=`<br>${esc(it.erreurs[x])}`);h+='</p>';
+ h+=`<p class="neutre">Points : <b>${r.points} / ${r.max}</b></p>`;
+ h+=`<div class="actions"><button id="suivante">${etat.i+1<QUESTIONS.length?'Question suivante':'Voir mon bilan'}</button></div>`;
+ return h;
+}
+"""
+
+
+def gabarit_cascade():
+    g = GABARIT
+    a = g.index("function nouvelleQuestion(){"); b = g.index("function texte(mode){")
+    g = g[:a] + g[b:]
+    a = g.index("function rendre(){"); b = g.index("function validerVerbes(){")
+    g = g[:a] + g[b:]
+    a = g.index("function noter(){"); b = g.index("function bilan(){")
+    g = g[:a] + JS_CASCADE + g[b:]
+    return g.replace(".tok.fixe{cursor:default}", ".tok.fixe{cursor:default}.tok.fait{text-decoration:underline 2px var(--accent)}sub{font-size:11px;color:var(--accent);font-weight:700}")
+
+
 def apercu(fichiers):
     onglets, cadres = [], []
     for n, (sup, serie, contenu) in enumerate(fichiers):
@@ -418,7 +597,7 @@ def main():
         for serie in ("bleue", "verte", "violette"):
             src = S.SERIES[sup][serie]
             assert len(src) == 12, (sup, serie, len(src))
-            qs = [construire(x, sup, serie) for x in src]
+            qs = [construire_cascade(x, sup) if serie == "violette" else construire(x, sup, serie) for x in src]
             donnees["supports"][sup][serie] = [dict(qq, cand=x["cand"]) for qq, x in zip(qs, src)]
             # Le fichier servi ne contient ni identifiant interne ni renvoi à la banque.
             servis = [{k: v for k, v in qq.items() if k != "id"} for qq in qs]

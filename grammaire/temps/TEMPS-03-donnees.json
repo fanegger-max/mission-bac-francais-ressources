@@ -2632,66 +2632,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 13,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "verite"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "« souvent » ne décrit pas l’habitude d’un personnage : il signifie que la règle se vérifie fréquemment, pour tous.",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i1",
-       "l": "« On » et « tout le monde » : la phrase concerne chacun.",
-       "role": "obligatoire",
-       "groups": [
-        "verite"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
-      },
-      {
-       "id": "i4",
-       "l": "« souvent » désigne une habitude du Rat.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i2",
-       "l": "« De cette vérité » : le fabuliste présente lui-même la phrase comme une vérité.",
-       "role": "obligatoire",
-       "groups": [
-        "verite"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
-      },
-      {
-       "id": "i3",
-       "l": "« feront » est au futur.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a cinq verbes conjugués.",
        "« obliger » est un infinitif ; « qu’on peut » contient un verbe."
-      ],
-      "analyse": [
-       "De qui parle-t-on dans « On a souvent besoin » ?",
-       "Comment le fabuliste qualifie-t-il lui-même cette phrase ?"
       ]
      },
-     "memo": [
-      "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
-     ],
      "reference": "La Fontaine, Fables, livre II, 11, « Le Lion et le Rat »",
      "interpretation": {
       "question": "Quel effet produit l’emploi du présent dans ce passage ?",
@@ -2731,6 +2677,74 @@
       },
       "correction": "Le présent de vérité générale donne à la morale la valeur d’une loi ; le futur « feront foi » annonce les récits qui la prouveront."
      },
+     "cibles": [
+      {
+       "ks": [
+        13
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "verite"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i2",
+         "l": "« De cette vérité » : le fabuliste présente lui-même la phrase comme une vérité.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        },
+        {
+         "id": "i3",
+         "l": "« feront » est au futur.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "« On » et « tout le monde » : la phrase concerne chacun.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        },
+        {
+         "id": "i4",
+         "l": "« souvent » désigne une habitude du Rat.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "« souvent » ne décrit pas l’habitude d’un personnage : il signifie que la règle se vérifie fréquemment, pour tous.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "De qui parle-t-on dans « On a souvent besoin » ?",
+        "Comment le fabuliste qualifie-t-il lui-même cette phrase ?"
+       ]
+      },
+      {
+       "ks": [
+        29
+       ],
+       "temps": "Futur simple",
+       "aideTemps": "Remplace « feront » par « font » : quel temps disparaît ?"
+      }
+     ],
      "cand": "51"
     },
     {
@@ -2850,64 +2864,12 @@
      "facultatifs": [
       19
      ],
-     "cible": 30,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "habitude"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Personne ne parle fort au moment précis où elle s’exprime : elle décrit ce qui se passe d’ordinaire dans la maison.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "« parle » est au passé composé.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i2",
-       "l": "« fort » signifie « très ».",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i3",
-       "l": "« la cour du roi Pétaud » est une expression imagée.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i1",
-       "l": "« toutes mes leçons », « rien », « chacun » généralisent un comportement répété.",
-       "role": "obligatoire",
-       "groups": [
-        "habitude"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a cinq verbes conjugués ; « c’est » en contient un.",
        "« contrariée » complète « suis » : tu peux le sélectionner ou non."
-      ],
-      "analyse": [
-       "Madame Pernelle décrit-elle une scène précise ou ce qui se passe d’ordinaire ?",
-       "Quels mots généralisent son reproche ?"
       ]
      },
-     "memo": [
-      "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
-     ],
      "reference": "Molière, Tartuffe, acte I, scène 1",
      "interpretation": {
       "question": "Quel effet produit la succession des présents dans cette réplique ?",
@@ -2947,6 +2909,131 @@
       },
       "correction": "Les présents d’habitude généralisent le reproche et rendent la colère vive : la scène d’exposition présente une famille que Madame Pernelle juge en désordre."
      },
+     "cibles": [
+      {
+       "ks": [
+        3
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "enonciation"
+        ],
+        [
+         "proche"
+        ],
+        [
+         "enonciation",
+         "proche"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i2",
+         "l": "« je sors de chez vous » : la sortie est en train de s’achever ou va suivre à l’instant.",
+         "role": "obligatoire",
+         "groups": [
+          "proche"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « passé ou futur proche »."
+        },
+        {
+         "id": "i4",
+         "l": "Madame Pernelle sort de chez son fils tous les jours.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "Madame Pernelle quitte la maison en parlant : le départ a lieu sur scène, au moment même.",
+         "role": "obligatoire",
+         "groups": [
+          "enonciation"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
+        },
+        {
+         "id": "i3",
+         "l": "« fort mal édifiée » exprime son mécontentement.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "habitude": "Rien n’indique une répétition : il s’agit de ce départ-là.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
+        "Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant)."
+       ],
+       "aides": [
+        "Madame Pernelle est-elle encore dans la maison quand elle parle ?",
+        "Deux lectures sont possibles : coche-les si tu peux les justifier toutes les deux."
+       ]
+      },
+      {
+       "ks": [
+        30
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "habitude"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "« parle » est au passé composé.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "« toutes mes leçons », « rien », « chacun » généralisent un comportement répété.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i2",
+         "l": "« fort » signifie « très ».",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i3",
+         "l": "« la cour du roi Pétaud » est une expression imagée.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Personne ne parle fort au moment précis où elle s’exprime : elle décrit ce qui se passe d’ordinaire dans la maison.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
+       ],
+       "aides": [
+        "Madame Pernelle décrit-elle une scène précise ou ce qui se passe d’ordinaire ?",
+        "Quels mots généralisent son reproche ?"
+       ]
+      }
+     ],
      "cand": "47"
     },
     {
@@ -3176,64 +3263,12 @@
      "facultatifs": [
       46
      ],
-     "cible": 51,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "narration"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
-     },
-     "indices": [
-      {
-       "id": "i1",
-       "l": "Le récit passe de l’imparfait (« tiraient », « suait ») au présent (« survient »).",
-       "role": "obligatoire",
-       "groups": [
-        "narration"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
-      },
-      {
-       "id": "i4",
-       "l": "« Une mouche » désigne toutes les mouches.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i2",
-       "l": "« survient » désigne une arrivée soudaine et unique.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      },
-      {
-       "id": "i3",
-       "l": "« par son bourdonnement » indique le moyen.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a douze verbes conjugués, dont un plus-que-parfait.",
        "« montant », « exposé » et « rendu » qualifient un nom ; « animer » et « aller » sont des infinitifs."
-      ],
-      "analyse": [
-       "Compare le temps des cinq premiers vers et celui du sixième.",
-       "Que change l’arrivée de la mouche dans le récit ?"
       ]
      },
-     "memo": [
-      "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
-     ],
      "reference": "La Fontaine, Fables, livre VII, 8, « Le Coche et la Mouche »",
      "interpretation": {
       "question": "Quel effet produit le passage de l’imparfait au présent ?",
@@ -3273,6 +3308,129 @@
       },
       "correction": "Après l’imparfait du décor, le présent de narration fait surgir la mouche et rend son agitation presque visible."
      },
+     "cibles": [
+      {
+       "ks": [
+        23
+       ],
+       "temps": "Imparfait",
+       "aideTemps": "Remplace « tiraient » par « tirent » : quel temps a-t-on quitté ?"
+      },
+      {
+       "ks": [
+        51
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« par son bourdonnement » indique le moyen.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "« survient » désigne une arrivée soudaine et unique.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i1",
+         "l": "Le récit passe de l’imparfait (« tiraient », « suait ») au présent (« survient »).",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        },
+        {
+         "id": "i4",
+         "l": "« Une mouche » désigne toutes les mouches.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "Compare le temps des cinq premiers vers et celui du sixième.",
+        "Que change l’arrivée de la mouche dans le récit ?"
+       ]
+      },
+      {
+       "ks": [
+        68
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« l’un » et « l’autre » désignent les chevaux.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i4",
+         "l": "La mouche pique les chevaux au moment où le fabuliste écrit.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i2",
+         "l": "Les verbes se succèdent sans sujet répété : le rythme s’accélère.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i1",
+         "l": "« Pique l’un, pique l’autre » prolonge la suite d’actions de la mouche, après « survient ».",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "« Pique l’un, pique l’autre » décrit les actions successives de la mouche dans le récit, pas une habitude générale.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "Quel est le sujet de « Pique » ?",
+        "Ce verbe continue-t-il le récit commencé avec « survient » ?"
+       ]
+      }
+     ],
      "cand": "31"
     },
     {
@@ -3393,73 +3551,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 25,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "enonciation"
-      ],
-      [
-       "verite"
-      ],
-      [
-       "enonciation",
-       "verite"
-      ]
-     ],
-     "erreursValeur": {
-      "habitude": "« jamais » ne compte pas des répétitions : il exprime une manière d’être permanente.",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i1",
-       "l": "« Je » : la Beauté parle d’elle-même.",
-       "role": "obligatoire",
-       "groups": [
-        "enonciation"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
-      },
-      {
-       "id": "i3",
-       "l": "« comme un sphinx incompris » est une comparaison.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i4",
-       "l": "« déplace » est au passé simple.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i2",
-       "l": "« jamais… jamais » : une manière d’être permanente, hors du temps.",
-       "role": "obligatoire",
-       "groups": [
-        "verite"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a six verbes conjugués.",
        "La relative « qui déplace les lignes » contient un verbe."
-      ],
-      "analyse": [
-       "Qui parle dans ce poème ?",
-       "Ici, deux valeurs sont défendables : tu peux en cocher une ou deux, si tu les justifies."
       ]
      },
-     "memo": [
-      "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
-      "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
-     ],
      "reference": "Charles Baudelaire, Les Fleurs du mal, « La Beauté »",
      "interpretation": {
       "question": "Quel effet produit l’emploi du présent dans ce passage ?",
@@ -3499,6 +3596,131 @@
       },
       "correction": "Le présent fait parler la Beauté elle-même et lui donne une immobilité éternelle, celle de la statue."
      },
+     "cibles": [
+      {
+       "ks": [
+        25
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "enonciation"
+        ],
+        [
+         "verite"
+        ],
+        [
+         "enonciation",
+         "verite"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "« déplace » est au passé simple.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i2",
+         "l": "« jamais… jamais » : une manière d’être permanente, hors du temps.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        },
+        {
+         "id": "i3",
+         "l": "« comme un sphinx incompris » est une comparaison.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "« Je » : la Beauté parle d’elle-même.",
+         "role": "obligatoire",
+         "groups": [
+          "enonciation"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
+        }
+       ],
+       "erreursValeur": {
+        "habitude": "« jamais » ne compte pas des répétitions : il exprime une manière d’être permanente.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "Qui parle dans ce poème ?",
+        "Ici, deux valeurs sont défendables : tu peux en cocher une ou deux, si tu les justifies."
+       ]
+      },
+      {
+       "ks": [
+        29
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "verite"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« les lignes » est le complément d’objet du verbe.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i4",
+         "l": "Le mouvement déplace les lignes au moment précis où la Beauté parle.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "« le mouvement qui déplace les lignes » vaut pour tout mouvement, en tout temps.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        },
+        {
+         "id": "i2",
+         "l": "La relative définit ce que la Beauté déteste.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "La relative ne décrit pas un mouvement en train de se produire : elle définit le mouvement en général.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "Quel est le sujet de « déplace » ?",
+        "Ce fait dépend-il d’un moment précis ?"
+       ]
+      }
+     ],
      "cand": "48"
     },
     {
@@ -3729,64 +3951,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 42,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "verite"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i3",
-       "l": "« ne… que » marque la restriction.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i1",
-       "l": "« L’homme », « une goutte d’eau » : termes généraux, sans situation précise.",
-       "role": "obligatoire",
-       "groups": [
-        "verite"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
-      },
-      {
-       "id": "i4",
-       "l": "Une goutte d’eau vient de tuer un homme.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i2",
-       "l": "« écraserait » est au conditionnel.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a douze verbes conjugués, dont deux au conditionnel et un au subjonctif.",
        "« écraser » et « tuer » sont des infinitifs ; « pensant » est un adjectif."
-      ],
-      "analyse": [
-       "Pascal parle-t-il d’un homme précis ?",
-       "Quelle valeur ont les verbes qui énoncent ce que l’homme est ?"
       ]
      },
-     "memo": [
-      "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
-     ],
      "reference": "Blaise Pascal, Pensées",
      "interpretation": {
       "question": "Quel effet produit l’opposition entre le présent et le conditionnel (« écraserait », « serait ») ?",
@@ -3826,6 +3996,72 @@
       },
       "correction": "Le présent de vérité générale fonde le raisonnement ; l’hypothèse au conditionnel pousse l’idée à l’extrême pour montrer la grandeur de l’homme qui pense."
      },
+     "cibles": [
+      {
+       "ks": [
+        42
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "verite"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« ne… que » marque la restriction.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "« écraserait » est au conditionnel.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i4",
+         "l": "Une goutte d’eau vient de tuer un homme.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "« L’homme », « une goutte d’eau » : termes généraux, sans situation précise.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "Pascal parle-t-il d’un homme précis ?",
+        "Quelle valeur ont les verbes qui énoncent ce que l’homme est ?"
+       ]
+      },
+      {
+       "ks": [
+        52
+       ],
+       "temps": "Conditionnel présent",
+       "aideTemps": "Observe la terminaison « -rait » : elle s’ajoute à l’infinitif « écraser »."
+      }
+     ],
      "cand": "44"
     },
     {
@@ -3949,64 +4185,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 14,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "verite"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "« n’ont point coutume » exprime bien une habitude, mais le verbe analysé, « pense », énonce ce que croient tous les hommes : c’est une vérité générale.",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "« pense » se rapporte à Descartes seul.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i1",
-       "l": "« chacun », « ceux même qui… » : l’affirmation vise tous les hommes.",
-       "role": "obligatoire",
-       "groups": [
-        "verite"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
-      },
-      {
-       "id": "i3",
-       "l": "« la mieux partagée » est un superlatif.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i2",
-       "l": "« n’ont point coutume » ajoute l’idée d’un comportement habituel.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a cinq verbes conjugués.",
        "« être », « contenter » et « désirer » sont des infinitifs."
-      ],
-      "analyse": [
-       "Qui désigne « chacun » ?",
-       "L’idée est-elle liée à un moment précis ?"
       ]
      },
-     "memo": [
-      "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
-     ],
      "reference": "René Descartes, Discours de la méthode, première partie",
      "interpretation": {
       "question": "Quel effet produit le présent dans cette première phrase ?",
@@ -4046,6 +4230,122 @@
       },
       "correction": "Le présent de vérité générale pose un constat sur tous les hommes ; la justification (« chacun pense en être si bien pourvu ») le rend malicieux."
      },
+     "cibles": [
+      {
+       "ks": [
+        3
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "verite"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "Le philosophe décrit son propre état d’esprit ce jour-là.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« la mieux partagée » est un superlatif.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "La phrase a la forme d’une définition.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i1",
+         "l": "« Le bon sens » désigne une faculté commune à tous les hommes.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "De quel bon sens parle-t-on ?",
+        "Ce constat vaut-il seulement aujourd’hui ?"
+       ]
+      },
+      {
+       "ks": [
+        14
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "verite"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i1",
+         "l": "« chacun », « ceux même qui… » : l’affirmation vise tous les hommes.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        },
+        {
+         "id": "i4",
+         "l": "« pense » se rapporte à Descartes seul.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« la mieux partagée » est un superlatif.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "« n’ont point coutume » ajoute l’idée d’un comportement habituel.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "« n’ont point coutume » exprime bien une habitude, mais le verbe analysé, « pense », énonce ce que croient tous les hommes : c’est une vérité générale.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "Qui désigne « chacun » ?",
+        "L’idée est-elle liée à un moment précis ?"
+       ]
+      }
+     ],
      "cand": "45"
     },
     {
@@ -4292,64 +4592,12 @@
      "facultatifs": [
       76
      ],
-     "cible": 83,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "habitude"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i3",
-       "l": "« à pied » indique la manière.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i1",
-       "l": "« souvent » indique une répétition.",
-       "role": "obligatoire",
-       "groups": [
-        "habitude"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
-      },
-      {
-       "id": "i4",
-       "l": "« depuis un mois » montre que Rica marche en ce moment.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i2",
-       "l": "« quelquefois » confirme le caractère répété des réactions de Rica.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a onze verbes conjugués, dont deux au conditionnel et un passé composé.",
        "Au passé composé, sélectionne l’auxiliaire et le participe passé, même séparés."
-      ],
-      "analyse": [
-       "Quel adverbe accompagne « vais » ?",
-       "Rica décrit-il une sortie précise ou sa manière ordinaire de se déplacer ?"
       ]
      },
-     "memo": [
-      "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
-     ],
      "reference": "Montesquieu, Lettres persanes, lettre XXIV",
      "interpretation": {
       "question": "Quel effet produisent les présents « ils courent, ils volent » ?",
@@ -4389,6 +4637,138 @@
       },
       "correction": "Ces présents d’habitude, à valeur généralisante, font des Parisiens un peuple toujours pressé ; l’hyperbole amuse et prépare la critique."
      },
+     "cibles": [
+      {
+       "ks": [
+        3
+       ],
+       "temps": "Conditionnel présent",
+       "aideTemps": "Observe la terminaison « -rais » : elle s’ajoute à l’infinitif « croire »."
+      },
+      {
+       "ks": [
+        45
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "habitude"
+        ],
+        [
+         "verite"
+        ],
+        [
+         "habitude",
+         "verite"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« ils volent » est une exagération.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i1",
+         "l": "« ils courent, ils volent » décrit la manière d’aller ordinaire des Parisiens, observée jour après jour.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i4",
+         "l": "« d’Asie » indique une origine.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "« les Français » : le constat porte sur tout un peuple, comme une règle générale.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Rica ne décrit pas une scène qu’il voit en écrivant : il résume ce qu’il observe depuis un mois.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais.",
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "De qui parle-t-on avec « ils » ?",
+        "S’agit-il d’une course unique ou d’une manière d’être ?"
+       ]
+      },
+      {
+       "ks": [
+        83
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "habitude"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "« depuis un mois » montre que Rica marche en ce moment.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "« souvent » indique une répétition.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i2",
+         "l": "« quelquefois » confirme le caractère répété des réactions de Rica.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i3",
+         "l": "« à pied » indique la manière.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
+       ],
+       "aides": [
+        "Quel adverbe accompagne « vais » ?",
+        "Rica décrit-il une sortie précise ou sa manière ordinaire de se déplacer ?"
+       ]
+      }
+     ],
      "cand": "35"
     },
     {
@@ -4605,64 +4985,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 17,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "narration"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "« accourt » décrit une habitude du vent.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i2",
-       "l": "« avec furie » souligne la violence soudaine.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      },
-      {
-       "id": "i1",
-       "l": "« Comme il disait ces mots » : le récit est à l’imparfait juste avant.",
-       "role": "obligatoire",
-       "groups": [
-        "narration"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
-      },
-      {
-       "id": "i3",
-       "l": "« Le plus terrible des enfants » désigne le vent du nord.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a onze verbes conjugués, dont un impératif et un plus-que-parfait du subjonctif.",
        "Le sujet de « accourt » est placé après le verbe."
-      ],
-      "analyse": [
-       "À quel temps est le verbe juste avant « accourt » ?",
-       "Quel moment décisif commence ici ?"
       ]
      },
-     "memo": [
-      "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
-     ],
      "reference": "La Fontaine, Fables, livre I, 22, « Le Chêne et le Roseau »",
      "interpretation": {
       "question": "Quel effet produit le passage au présent à partir de « accourt » ?",
@@ -4702,6 +5030,129 @@
       },
       "correction": "Le présent de narration dramatise le dénouement et accélère le rythme : la chute du Chêne arrive sous nos yeux."
      },
+     "cibles": [
+      {
+       "ks": [
+        7
+       ],
+       "temps": "Imparfait",
+       "aideTemps": "Remplace « disait » par « dit » : la phrase raconte-t-elle la même chose ?"
+      },
+      {
+       "ks": [
+        17
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« Le plus terrible des enfants » désigne le vent du nord.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "« Comme il disait ces mots » : le récit est à l’imparfait juste avant.",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        },
+        {
+         "id": "i2",
+         "l": "« avec furie » souligne la violence soudaine.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i4",
+         "l": "« accourt » décrit une habitude du vent.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "À quel temps est le verbe juste avant « accourt » ?",
+        "Quel moment décisif commence ici ?"
+       ]
+      },
+      {
+       "ks": [
+        45
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "Le Roseau plie chaque fois qu’il y a du vent.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i2",
+         "l": "« L’Arbre tient bon ; le Roseau plie » oppose deux réactions.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i3",
+         "l": "« le Roseau » porte une majuscule : il est personnifié.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "Le récit, commencé à l’imparfait (« disait »), se poursuit au présent : « accourt », « tient », « plie ».",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Dans la fable, la tempête est unique : le Roseau plie ce jour-là.",
+        "verite": "La phrase raconte un moment de l’histoire, pas une loi valable pour tous les roseaux.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "Ce verbe appartient-il au récit de la tempête ?",
+        "À quel temps commence la phrase « Comme il disait ces mots » ?"
+       ]
+      }
+     ],
      "cand": "08"
     },
     {
@@ -4886,64 +5337,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 57,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "enonciation"
-      ]
-     ],
-     "erreursValeur": {
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "« quitte » marque une habitude de Titus.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i1",
-       "l": "Les impératifs (« Vivez », « Portez ») montrent que Bérénice parle à Antiochus, ici et maintenant.",
-       "role": "obligatoire",
-       "groups": [
-        "enonciation"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
-      },
-      {
-       "id": "i2",
-       "l": "« Titus » est sujet de « quitte ».",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i3",
-       "l": "« vos fers » est une image de l’amour.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a dix verbes conjugués, dont quatre impératifs.",
        "« quitter », « aller » et « écouter » sont des infinitifs."
-      ],
-      "analyse": [
-       "À qui Bérénice parle-t-elle ?",
-       "La séparation se produit-elle au moment où elle parle ?"
       ]
      },
-     "memo": [
-      "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."
-     ],
      "reference": "Jean Racine, Bérénice, acte V, scène 7",
      "interpretation": {
       "question": "Quel effet produisent les présents du vers « Je l’aime, je le fuis ; Titus m’aime, il me quitte » ?",
@@ -4983,6 +5382,72 @@
       },
       "correction": "Les présents d’énonciation font de ce vers un résumé de la tragédie : la séparation s’accomplit au moment même où elle est dite."
      },
+     "cibles": [
+      {
+       "ks": [
+        23
+       ],
+       "temps": "Impératif présent",
+       "aideTemps": "« Vivez » donne un ordre à Antiochus : quel mode exprime l’ordre ?"
+      },
+      {
+       "ks": [
+        57
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "enonciation"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i1",
+         "l": "Les impératifs (« Vivez », « Portez ») montrent que Bérénice parle à Antiochus, ici et maintenant.",
+         "role": "obligatoire",
+         "groups": [
+          "enonciation"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
+        },
+        {
+         "id": "i2",
+         "l": "« Titus » est sujet de « quitte ».",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i4",
+         "l": "« quitte » marque une habitude de Titus.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« vos fers » est une image de l’amour.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."
+       ],
+       "aides": [
+        "À qui Bérénice parle-t-elle ?",
+        "La séparation se produit-elle au moment où elle parle ?"
+       ]
+      }
+     ],
      "cand": "49"
     },
     {
@@ -5234,66 +5699,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 73,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "habitude"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i3",
-       "l": "« fort loin » indique la manière.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i2",
-       "l": "Le portrait énumère les gestes ordinaires de Giton.",
-       "role": "obligatoire",
-       "groups": [
-        "habitude"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
-      },
-      {
-       "id": "i4",
-       "l": "« crache » est une action unique de premier plan.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i1",
-       "l": "« le jour… la nuit » : les actions de Giton se répètent sans cesse.",
-       "role": "obligatoire",
-       "groups": [
-        "habitude"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a treize verbes conjugués.",
        "« pendantes », « assuré » et « délibérée » qualifient des noms ; « répéter » est un infinitif."
-      ],
-      "analyse": [
-       "Giton fait-il ces gestes une fois ou toujours ?",
-       "Quel genre de texte est-ce ?"
       ]
      },
-     "memo": [
-      "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
-     ],
      "reference": "La Bruyère, Les Caractères, « Des biens de fortune », 83",
      "interpretation": {
       "question": "Quel effet produit l’accumulation de présents dans ce portrait ?",
@@ -5333,6 +5744,124 @@
       },
       "correction": "Le présent d’habitude transforme Giton en caractère : ses gestes répétés et bruyants révèlent l’assurance du riche, que l’auteur rend ridicule."
      },
+     "cibles": [
+      {
+       "ks": [
+        35
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "habitude"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i2",
+         "l": "Le portrait accumule des actions toujours semblables.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i1",
+         "l": "« il parle avec confiance » décrit la manière constante dont Giton se conduit, comme les autres verbes du portrait.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i4",
+         "l": "Giton parle au moment où l’auteur écrit.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« avec confiance » indique la manière.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "verite": "Le portrait concerne un personnage, Giton : ce n’est pas une vérité valable pour tous.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
+       ],
+       "aides": [
+        "Giton parle-t-il une seule fois ?",
+        "Que montre la suite des verbes du portrait ?"
+       ]
+      },
+      {
+       "ks": [
+        73
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "habitude"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i2",
+         "l": "Le portrait énumère les gestes ordinaires de Giton.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i1",
+         "l": "« le jour… la nuit » : les actions de Giton se répètent sans cesse.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i3",
+         "l": "« fort loin » indique la manière.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i4",
+         "l": "« crache » est une action unique de premier plan.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
+       ],
+       "aides": [
+        "Giton fait-il ces gestes une fois ou toujours ?",
+        "Quel genre de texte est-ce ?"
+       ]
+      }
+     ],
      "cand": "24"
     },
     {
@@ -5441,64 +5970,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 23,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "proche"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Voltaire n’est pas en train de partir : il est « tranquille à Bruxelles ». Le départ aura lieu demain.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i2",
-       "l": "« enfin tranquille » décrit l’état présent de Voltaire.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i1",
-       "l": "« demain » situe le départ juste après le moment de l’écriture.",
-       "role": "obligatoire",
-       "groups": [
-        "proche"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « passé ou futur proche »."
-      },
-      {
-       "id": "i3",
-       "l": "« le roi » est complément du verbe « trouver ».",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i4",
-       "l": "« a changé » est au présent.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a trois verbes conjugués ; « voilà » n’en est pas un.",
        "Au passé composé, sélectionne l’auxiliaire et le participe passé."
-      ],
-      "analyse": [
-       "Voltaire est-il déjà parti ?",
-       "Que précise « demain » ?"
       ]
      },
-     "memo": [
-      "Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant)."
-     ],
      "reference": "Voltaire, Correspondance, 1742",
      "interpretation": {
       "question": "Quel effet produit l’emploi du présent « je pars » au lieu du futur ?",
@@ -5538,6 +6015,73 @@
       },
       "correction": "Le présent à valeur de futur proche donne au projet la certitude d’un fait déjà engagé."
      },
+     "cibles": [
+      {
+       "ks": [
+        23
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "proche"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i1",
+         "l": "« demain » situe le départ juste après le moment de l’écriture.",
+         "role": "obligatoire",
+         "groups": [
+          "proche"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « passé ou futur proche »."
+        },
+        {
+         "id": "i4",
+         "l": "« a changé » est au présent.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« le roi » est complément du verbe « trouver ».",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "« enfin tranquille » décrit l’état présent de Voltaire.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Voltaire n’est pas en train de partir : il est « tranquille à Bruxelles ». Le départ aura lieu demain.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant)."
+       ],
+       "aides": [
+        "Voltaire est-il déjà parti ?",
+        "Que précise « demain » ?"
+       ]
+      },
+      {
+       "ks": [
+        33,
+        34
+       ],
+       "temps": "Passé composé",
+       "aideTemps": "« a changé » est formé d’un auxiliaire et d’un participe passé : quel temps composé est-ce ?"
+      }
+     ],
      "cand": "42"
     },
     {
@@ -5771,64 +6315,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 46,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "narration"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
-     },
-     "indices": [
-      {
-       "id": "i2",
-       "l": "Les verbes juxtaposés (« Il broute, il se repose ») déroulent les actions une à une.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      },
-      {
-       "id": "i1",
-       "l": "Le récit bascule ensuite au passé simple (« Il partit ») : l’histoire est passée.",
-       "role": "obligatoire",
-       "groups": [
-        "narration"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
-      },
-      {
-       "id": "i3",
-       "l": "« se hâte avec lenteur » associe deux idées contraires.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i4",
-       "l": "« broute » énonce une vérité sur tous les lièvres.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a treize verbes conjugués.",
        "Attention : « vit » vient ici du verbe « voir »."
-      ],
-      "analyse": [
-       "À quel temps la fable se termine-t-elle ?",
-       "Le Lièvre broute-t-il au moment où le fabuliste écrit ?"
       ]
      },
-     "memo": [
-      "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
-     ],
      "reference": "La Fontaine, Fables, livre VI, 10, « Le Lièvre et la Tortue »",
      "interpretation": {
       "question": "Quel effet produit le passage du présent au passé simple (« vit », « partit ») ?",
@@ -5868,6 +6360,129 @@
       },
       "correction": "Le présent de narration fait vivre la course et la nonchalance du Lièvre ; le passage au passé simple marque la rupture, trop tardive."
      },
+     "cibles": [
+      {
+       "ks": [
+        1
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« Elle » désigne la Tortue.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "« Elle part, elle s’évertue » : des propositions brèves qui s’enchaînent.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i4",
+         "l": "La Tortue part au moment où le fabuliste écrit.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "Les présents racontent la course de la Tortue dans le récit, avant le retour au passé simple (« vit », « partit »).",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "La Tortue ne part qu’une fois : c’est la course de la fable.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "Ce verbe appartient-il au récit de la course ?",
+        "Comment le récit se termine-t-il ?"
+       ]
+      },
+      {
+       "ks": [
+        46
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "« broute » énonce une vérité sur tous les lièvres.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "Le récit bascule ensuite au passé simple (« Il partit ») : l’histoire est passée.",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        },
+        {
+         "id": "i2",
+         "l": "Les verbes juxtaposés (« Il broute, il se repose ») déroulent les actions une à une.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i3",
+         "l": "« se hâte avec lenteur » associe deux idées contraires.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "À quel temps la fable se termine-t-elle ?",
+        "Le Lièvre broute-t-il au moment où le fabuliste écrit ?"
+       ]
+      },
+      {
+       "ks": [
+        86
+       ],
+       "temps": "Passé simple",
+       "aideTemps": "Compare « part » et « partit » : lequel est au passé simple ?"
+      }
+     ],
      "cand": "05"
     }
    ]
@@ -8772,64 +9387,12 @@
       4,
       30
      ],
-     "cible": 7,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "proche"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Hippolyte n’est pas encore en route : il annonce un départ imminent, qui suit sa décision.",
-      "habitude": "Rien n’indique une répétition : le départ est unique.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "Hippolyte part chaque année de Trézène.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i3",
-       "l": "« Depuis plus de six mois » indique la durée de l’absence de Thésée.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i1",
-       "l": "« Le dessein en est pris » : la décision est prise, le départ va suivre aussitôt.",
-       "role": "obligatoire",
-       "groups": [
-        "proche"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « passé ou futur proche »."
-      },
-      {
-       "id": "i2",
-       "l": "« quitte » : le départ concerne un lieu qu’Hippolyte s’apprête à laisser.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a huit verbes conjugués ; « J’ignore » revient deux fois.",
        "« pris » et « agité » peuvent être sélectionnés ou non ; « rougir » et « cacher » sont des infinitifs."
-      ],
-      "analyse": [
-       "Hippolyte est-il déjà parti ?",
-       "Que signifie « Le dessein en est pris » ?"
       ]
      },
-     "memo": [
-      "Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant)."
-     ],
      "reference": "Jean Racine, Phèdre, acte I, scène 1",
      "interpretation": {
       "question": "Quel effet produit l’emploi du présent dans ce passage ?",
@@ -8869,6 +9432,122 @@
       },
       "correction": "Le présent « je pars » donne au départ l’allure d’un acte déjà engagé ; les présents d’énonciation (« je suis agité », « j’ignore ») expliquent ce départ par l’inquiétude du fils."
      },
+     "cibles": [
+      {
+       "ks": [
+        7
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "proche"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i1",
+         "l": "« Le dessein en est pris » : la décision est prise, le départ va suivre aussitôt.",
+         "role": "obligatoire",
+         "groups": [
+          "proche"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « passé ou futur proche »."
+        },
+        {
+         "id": "i2",
+         "l": "« quitte » : le départ concerne un lieu qu’Hippolyte s’apprête à laisser.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i4",
+         "l": "Hippolyte part chaque année de Trézène.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« Depuis plus de six mois » indique la durée de l’absence de Thésée.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Hippolyte n’est pas encore en route : il annonce un départ imminent, qui suit sa décision.",
+        "habitude": "Rien n’indique une répétition : le départ est unique.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant)."
+       ],
+       "aides": [
+        "Hippolyte est-il déjà parti ?",
+        "Que signifie « Le dessein en est pris » ?"
+       ]
+      },
+      {
+       "ks": [
+        54
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "enonciation"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "Hippolyte ignore chaque année le destin de son père.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "« Depuis plus de six mois » : l’ignorance a commencé avant et dure encore au moment où Hippolyte parle.",
+         "role": "obligatoire",
+         "groups": [
+          "enonciation"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
+        },
+        {
+         "id": "i3",
+         "l": "« une tête si chère » désigne Thésée.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "Hippolyte explique à Théramène pourquoi il part.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        }
+       ],
+       "erreursValeur": {
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "« Depuis plus de six mois » ne situe pas un fait tout proche : il indique une durée qui se prolonge jusqu’au moment où Hippolyte parle.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."
+       ],
+       "aides": [
+        "L’ignorance d’Hippolyte est-elle terminée ?",
+        "Que précise « Depuis plus de six mois » ?"
+       ]
+      }
+     ],
      "cand": "58"
     },
     {
@@ -9144,64 +9823,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 31,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "narration"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Les efforts de la grenouille appartiennent au récit, encadré par des passés simples ; ce n’est pas le moment où le fabuliste parle.",
-      "habitude": "Rien n’indique une répétition : la scène a lieu une fois.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "La grenouille s’enfle chaque jour.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i3",
-       "l": "« Est-ce assez ? » est une question posée dans le dialogue.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i2",
-       "l": "Les trois verbes au présent, coordonnés par « et », s’accumulent.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      },
-      {
-       "id": "i1",
-       "l": "Le récit, commencé au passé simple (« vit », « sembla »), passe au présent puis revient au passé simple (« S’enfla », « creva »).",
-       "role": "obligatoire",
-       "groups": [
-        "narration"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a treize verbes conjugués, dont des impératifs dans le dialogue.",
        "« Disant » est un participe présent ; « égaler » est un infinitif ; « voici » et « voilà » ne sont pas des verbes conjugués."
-      ],
-      "analyse": [
-       "Entre quels temps se trouvent les verbes « s’étend, et s’enfle, et se travaille » ?",
-       "La grenouille s’enfle-t-elle au moment où le fabuliste écrit ?"
       ]
      },
-     "memo": [
-      "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
-     ],
      "reference": "La Fontaine, Fables, livre I, 3, « La Grenouille qui se veut faire aussi grosse que le Bœuf »",
      "interpretation": {
       "question": "Quel effet produit le passage au présent au vers 4 ?",
@@ -9241,6 +9868,79 @@
       },
       "correction": "Le présent de narration met la scène sous nos yeux ; la triple coordination mime l’effort qui enfle, avant le retour au passé simple de la chute."
      },
+     "cibles": [
+      {
+       "ks": [
+        2
+       ],
+       "temps": "Passé simple",
+       "aideTemps": "Remplace « vit » par « voit », puis par « voyait » : lequel des trois temps correspond à « vit » ?"
+      },
+      {
+       "ks": [
+        31
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i2",
+         "l": "Les trois verbes au présent, coordonnés par « et », s’accumulent.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i3",
+         "l": "« Est-ce assez ? » est une question posée dans le dialogue.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "Le récit, commencé au passé simple (« vit », « sembla »), passe au présent puis revient au passé simple (« S’enfla », « creva »).",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        },
+        {
+         "id": "i4",
+         "l": "La grenouille s’enfle chaque jour.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Les efforts de la grenouille appartiennent au récit, encadré par des passés simples ; ce n’est pas le moment où le fabuliste parle.",
+        "habitude": "Rien n’indique une répétition : la scène a lieu une fois.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "Entre quels temps se trouvent les verbes « s’étend, et s’enfle, et se travaille » ?",
+        "La grenouille s’enfle-t-elle au moment où le fabuliste écrit ?"
+       ]
+      },
+      {
+       "ks": [
+        110
+       ],
+       "temps": "Passé simple",
+       "aideTemps": "Compare avec « vit » au début du récit : la terminaison est-elle du même type ?"
+      }
+     ],
      "cand": "59"
     },
     {
@@ -9405,64 +10105,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 48,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "habitude"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "verite": "Le vers parle d’enfants précis, ceux des usines : c’est leur quotidien qui est décrit.",
-      "proche": "« aller » garde ici son sens de déplacement : les enfants se rendent à l’usine, tous les jours. Ce n’est pas un futur proche.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "« vont » forme ici un futur proche (« aller » + infinitif).",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i1",
-       "l": "« de l’aube au soir », « éternellement » : l’action se répète sans fin.",
-       "role": "obligatoire",
-       "groups": [
-        "habitude"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
-      },
-      {
-       "id": "i3",
-       "l": "« Ces filles de huit ans » précise de qui l’on parle.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i2",
-       "l": "« Dans la même prison le même mouvement » : les mêmes gestes reviennent.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a six verbes conjugués, dont trois formes du verbe « aller ».",
        "« cheminer », « travailler » et « faire » sont des infinitifs."
-      ],
-      "analyse": [
-       "Le verbe analysé est le troisième « vont ». Que signifie « de l’aube au soir » ?",
-       "Les enfants vont-ils à l’usine une fois ou chaque jour ?"
       ]
      },
-     "memo": [
-      "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
-     ],
      "reference": "Victor Hugo, Les Contemplations, III, 2, « Melancholia »",
      "interpretation": {
       "question": "Quel effet produit l’emploi du présent dans ce passage ?",
@@ -9502,6 +10150,131 @@
       },
       "correction": "Le présent d’habitude enferme les enfants dans une répétition sans fin ; actuel, il interpelle le lecteur et sert la dénonciation."
      },
+     "cibles": [
+      {
+       "ks": [
+        1
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "enonciation"
+        ],
+        [
+         "habitude"
+        ],
+        [
+         "enonciation",
+         "habitude"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i2",
+         "l": "« dont pas un seul ne rit » décrit leur état constant, jour après jour.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i4",
+         "l": "Les enfants vont à l’usine une seule fois.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "« Où vont tous ces enfants » : le poète interroge le lecteur comme s’il voyait passer les enfants sous ses yeux.",
+         "role": "obligatoire",
+         "groups": [
+          "enonciation"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
+        },
+        {
+         "id": "i3",
+         "l": "La phrase est interrogative.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "verite": "Le poète parle de ces enfants-là, au travail dans les usines : ce n’est pas une vérité valable pour tous.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
+        "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
+       ],
+       "aides": [
+        "Où se trouve le poète quand il pose la question ?",
+        "Deux lectures sont possibles : coche-les si tu peux les justifier toutes les deux."
+       ]
+      },
+      {
+       "ks": [
+        48
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "habitude"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i2",
+         "l": "« Dans la même prison le même mouvement » : les mêmes gestes reviennent.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i1",
+         "l": "« de l’aube au soir », « éternellement » : l’action se répète sans fin.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i4",
+         "l": "« vont » forme ici un futur proche (« aller » + infinitif).",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« Ces filles de huit ans » précise de qui l’on parle.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "verite": "Le vers parle d’enfants précis, ceux des usines : c’est leur quotidien qui est décrit.",
+        "proche": "« aller » garde ici son sens de déplacement : les enfants se rendent à l’usine, tous les jours. Ce n’est pas un futur proche.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
+       ],
+       "aides": [
+        "Le verbe analysé est le troisième « vont ». Que signifie « de l’aube au soir » ?",
+        "Les enfants vont-ils à l’usine une fois ou chaque jour ?"
+       ]
+      }
+     ],
      "cand": "36"
     },
     {
@@ -9665,64 +10438,12 @@
       49,
       59
      ],
-     "cible": 22,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "narration"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "La scène est terminée : Hippolyte est mort. Théramène la raconte comme si elle se déroulait encore.",
-      "habitude": "Rien n’indique une répétition : le monstre surgit une seule fois.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
-     },
-     "indices": [
-      {
-       "id": "i3",
-       "l": "« la plaine liquide » désigne la mer.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i1",
-       "l": "Le récit commence au passé composé, puis passe au présent pour des faits déjà accomplis.",
-       "role": "obligatoire",
-       "groups": [
-        "narration"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
-      },
-      {
-       "id": "i4",
-       "l": "La mer approche au moment où Théramène parle à Thésée.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i2",
-       "l": "« à nos yeux » : Théramène, témoin, revit la scène.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a six verbes conjugués ; le sujet de « S’élève » est placé après le verbe.",
        "« armé » et « couvert » peuvent être sélectionnés ou non ; « menaçantes » et « jaunissantes » sont des adjectifs."
-      ],
-      "analyse": [
-       "La scène a-t-elle lieu pendant que Théramène parle ?",
-       "Quel temps emploie-t-il au début de son récit ?"
       ]
      },
-     "memo": [
-      "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
-     ],
      "reference": "Jean Racine, Phèdre, acte V, scène 6",
      "interpretation": {
       "question": "Quel effet produit l’emploi du présent dans ce passage ?",
@@ -9762,6 +10483,122 @@
       },
       "correction": "Le présent de narration rend présent un spectacle que la tragédie ne montre pas ; l’accumulation des verbes donne au surgissement du monstre sa violence."
      },
+     "cibles": [
+      {
+       "ks": [
+        22
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« la plaine liquide » désigne la mer.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "Le récit commence au passé composé, puis passe au présent pour des faits déjà accomplis.",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        },
+        {
+         "id": "i2",
+         "l": "« à nos yeux » : Théramène, témoin, revit la scène.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i4",
+         "l": "La mer approche au moment où Théramène parle à Thésée.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "La scène est terminée : Hippolyte est mort. Théramène la raconte comme si elle se déroulait encore.",
+        "habitude": "Rien n’indique une répétition : le monstre surgit une seule fois.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "La scène a-t-elle lieu pendant que Théramène parle ?",
+        "Quel temps emploie-t-il au début de son récit ?"
+       ]
+      },
+      {
+       "ks": [
+        48
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i2",
+         "l": "« Son front large » désigne le monstre.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i4",
+         "l": "Le monstre est armé de cornes en tout temps, comme une loi de la nature.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« menaçantes » est un adjectif.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "La description du monstre appartient au même récit que « approche » et « vomit » : un fait déjà passé.",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "verite": "Il s’agit d’un monstre unique, dans un récit : ce n’est pas une vérité générale.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "Le monstre existe-t-il encore au moment où Théramène parle ?",
+        "La description est-elle séparée du récit ?"
+       ]
+      }
+     ],
      "cand": "60"
     },
     {
@@ -9856,64 +10693,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 25,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "verite"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "La phrase ne décrit pas ce qui se passe au moment où l’auteur écrit : elle vaut en tout temps.",
-      "habitude": "Mourir n’est pas une action répétée : la phrase énonce une règle valable pour tout homme.",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "« il » désigne un personnage que l’auteur observe en ce moment.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i1",
-       "l": "« l’homme » désigne tout être humain, pas un homme en particulier.",
-       "role": "obligatoire",
-       "groups": [
-        "verite"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
-      },
-      {
-       "id": "i3",
-       "l": "« naître », « vivre » et « mourir » sont des infinitifs.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i2",
-       "l": "La phrase énumère les trois étapes de toute vie.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a quatre verbes conjugués ; « Il n’y a » en contient un.",
        "Les infinitifs ne se conjuguent pas : « naître », « vivre », « mourir » ne comptent pas."
-      ],
-      "analyse": [
-       "Qui est « il » dans « il souffre » ?",
-       "Ce constat vaut-il pour une personne ou pour tous ?"
       ]
      },
-     "memo": [
-      "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
-     ],
      "reference": "Jean de La Bruyère, Les Caractères, « De l’homme »",
      "interpretation": {
       "question": "Quel effet produit l’emploi du présent dans ce passage ?",
@@ -9953,6 +10738,122 @@
       },
       "correction": "Le présent de vérité générale fait de la remarque une loi universelle ; la construction en trois temps réserve la surprise pour la fin : l’homme oublie de vivre."
      },
+     "cibles": [
+      {
+       "ks": [
+        3
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "verite"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i1",
+         "l": "« pour l’homme » : la phrase vaut pour tout être humain.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        },
+        {
+         "id": "i2",
+         "l": "La phrase énumère trois étapes de toute vie.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i3",
+         "l": "« Il n’y a… que » est une tournure restrictive.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i4",
+         "l": "L’auteur raconte la vie d’un homme précis.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "De quel homme parle-t-on ?",
+        "Ce constat vaut-il seulement aujourd’hui ?"
+       ]
+      },
+      {
+       "ks": [
+        25
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "verite"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« naître », « vivre » et « mourir » sont des infinitifs.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "La phrase énumère les trois étapes de toute vie.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i1",
+         "l": "« l’homme » désigne tout être humain, pas un homme en particulier.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        },
+        {
+         "id": "i4",
+         "l": "« il » désigne un personnage que l’auteur observe en ce moment.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "La phrase ne décrit pas ce qui se passe au moment où l’auteur écrit : elle vaut en tout temps.",
+        "habitude": "Mourir n’est pas une action répétée : la phrase énonce une règle valable pour tout homme.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "Qui est « il » dans « il souffre » ?",
+        "Ce constat vaut-il pour une personne ou pour tous ?"
+       ]
+      }
+     ],
      "cand": "61"
     },
     {
@@ -10140,66 +11041,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 44,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "verite"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "La morale ne décrit pas ce qui se passe au moment où l’on parle : elle vaut en tout temps.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le second « vient » n’appartient plus au récit : il ouvre la morale. Seul le premier « vient » raconte."
-     },
-     "indices": [
-      {
-       "id": "i1",
-       "l": "Le récit est terminé : le fabuliste tire une leçon qui vaut pour tous.",
-       "role": "obligatoire",
-       "groups": [
-        "verite"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
-      },
-      {
-       "id": "i2",
-       "l": "« la devise des hommes » : la leçon concerne l’humanité entière.",
-       "role": "obligatoire",
-       "groups": [
-        "verite"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
-      },
-      {
-       "id": "i4",
-       "l": "La Mort vient une seconde fois chercher le bûcheron.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i3",
-       "l": "« ne bougeons » est un impératif.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a onze verbes conjugués ; « C’est » revient deux fois.",
        "« tarder », « faire », « aider », « recharger », « guérir », « souffrir » et « mourir » sont des infinitifs ; « dit-il » contient un verbe."
-      ],
-      "analyse": [
-       "Le second « vient » appartient-il encore au récit ?",
-       "De qui parle la dernière phrase ?"
       ]
      },
-     "memo": [
-      "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
-     ],
      "reference": "La Fontaine, Fables, livre I, 16, « La Mort et le Bûcheron »",
      "interpretation": {
       "question": "Quel effet produit le passage du récit à la morale, tous deux au présent ?",
@@ -10239,6 +11086,131 @@
       },
       "correction": "Le présent de narration du récit et le présent de vérité générale de la morale se succèdent : l’histoire d’un seul bûcheron illustre une leçon brève, valable pour tous."
      },
+     "cibles": [
+      {
+       "ks": [
+        1
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« la Mort » porte une majuscule : elle est personnifiée.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "Le bûcheron, accablé de misère, est un personnage de la fable.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i4",
+         "l": "Le bûcheron appelle la Mort chaque jour.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "Les verbes « appelle », « vient », « demande » se succèdent comme les actions d’une histoire.",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le fabuliste ne décrit pas ce qui se passe au moment où il écrit : il raconte une histoire.",
+        "habitude": "Rien n’indique une répétition : l’appel a lieu une fois.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "Le bûcheron appelle-t-il la Mort au moment où le fabuliste écrit ?",
+        "Que font les phrases qui suivent : racontent-elles une suite d’actions ?"
+       ]
+      },
+      {
+       "ks": [
+        38
+       ],
+       "temps": "Futur simple",
+       "aideTemps": "Observe la terminaison « -ras » : elle s’ajoute à l’infinitif « tarder »."
+      },
+      {
+       "ks": [
+        44
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "verite"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "La Mort vient une seconde fois chercher le bûcheron.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« ne bougeons » est un impératif.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "Le récit est terminé : le fabuliste tire une leçon qui vaut pour tous.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        },
+        {
+         "id": "i2",
+         "l": "« la devise des hommes » : la leçon concerne l’humanité entière.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "La morale ne décrit pas ce qui se passe au moment où l’on parle : elle vaut en tout temps.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le second « vient » n’appartient plus au récit : il ouvre la morale. Seul le premier « vient » raconte."
+       },
+       "memo": [
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "Le second « vient » appartient-il encore au récit ?",
+        "De qui parle la dernière phrase ?"
+       ]
+      }
+     ],
      "cand": "62"
     },
     {
@@ -10519,66 +11491,12 @@
      "facultatifs": [
       64
      ],
-     "cible": 82,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "habitude"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i2",
-       "l": "Le portrait énumère les comportements ordinaires de Phédon.",
-       "role": "obligatoire",
-       "groups": [
-        "habitude"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
-      },
-      {
-       "id": "i4",
-       "l": "« marche » est une action unique de premier plan.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i3",
-       "l": "« légèrement » est un adverbe de manière.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i1",
-       "l": "« il marche… il marche » : le même geste revient, comme une manie.",
-       "role": "obligatoire",
-       "groups": [
-        "habitude"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a quatorze verbes conjugués.",
        "« creux », « échauffé », « connus » et « baissés » qualifient des noms ; « dire », « parler », « craindre », « fouler » et « lever » sont des infinitifs."
-      ],
-      "analyse": [
-       "Phédon fait-il ces gestes une fois ou toujours ?",
-       "Quel genre de texte est-ce ?"
       ]
      },
-     "memo": [
-      "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
-     ],
      "reference": "La Bruyère, Les Caractères, « Des biens de fortune », 83",
      "interpretation": {
       "question": "Quel effet produit l’accumulation de présents dans ce portrait ?",
@@ -10618,6 +11536,124 @@
       },
       "correction": "Le présent d’habitude transforme Phédon en caractère : ses gestes effacés et répétés révèlent la condition du pauvre."
      },
+     "cibles": [
+      {
+       "ks": [
+        19
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "habitude"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "Phédon dort au moment où l’auteur écrit.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« fort léger » signifie « très léger ».",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "« il dort peu et d’un sommeil fort léger » décrit la manière constante dont Phédon dort.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i2",
+         "l": "Le portrait accumule des comportements toujours semblables.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "verite": "Le portrait concerne un personnage, Phédon : ce n’est pas une vérité valable pour tous.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
+       ],
+       "aides": [
+        "Phédon dort-il une seule nuit ?",
+        "Que montre la suite des verbes du portrait ?"
+       ]
+      },
+      {
+       "ks": [
+        82
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "habitude"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i3",
+         "l": "« légèrement » est un adverbe de manière.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "Le portrait énumère les comportements ordinaires de Phédon.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i4",
+         "l": "« marche » est une action unique de premier plan.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "« il marche… il marche » : le même geste revient, comme une manie.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
+       ],
+       "aides": [
+        "Phédon fait-il ces gestes une fois ou toujours ?",
+        "Quel genre de texte est-ce ?"
+       ]
+      }
+     ],
      "cand": "41"
     },
     {
@@ -10839,74 +11875,13 @@
      "facultatifs": [
       79
      ],
-     "cible": 43,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "verite"
-      ],
-      [
-       "verite",
-       "enonciation"
-      ]
-     ],
-     "erreursValeur": {
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i3",
-       "l": "« Du lieu le plus prochain » répond à « D’où venaient-ils ? ».",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i2",
-       "l": "Le narrateur répond lui-même aux questions qu’il prête au lecteur (« Que vous importe ? »).",
-       "role": "obligatoire",
-       "groups": [
-        "enonciation"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
-      },
-      {
-       "id": "i4",
-       "l": "« sait » décrit ce que Jacques sait au moment du récit.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i1",
-       "l": "« l’on » désigne n’importe qui.",
-       "role": "obligatoire",
-       "groups": [
-        "verite"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a quatorze verbes conjugués ; « Est-ce que » en contient un.",
        "Au plus-que-parfait, sélectionne l’auxiliaire et le participe ; « écrit » peut être sélectionné ou non."
-      ],
-      "analyse": [
-       "Qui désigne « l’on » ?",
-       "La question attend-elle vraiment une réponse ?"
       ]
      },
-     "memo": [
-      "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
-      "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
-     ],
      "reference": "Denis Diderot, Jacques le Fataliste et son maître",
-     "erreursPartielles": {
-      "enonciation": "Le narrateur s’adresse bien au lecteur, mais « l’on » donne à la question une portée générale : coche aussi la vérité générale."
-     },
      "interpretation": {
       "question": "Quel effet produit le mélange de l’imparfait et du présent dans ce début de roman ?",
       "options": [
@@ -10945,6 +11920,81 @@
       },
       "correction": "Les présents mêlent la voix du narrateur, qui joue avec le lecteur, et des vérités générales sur le destin : le roman s’ouvre sur une réflexion."
      },
+     "cibles": [
+      {
+       "ks": [
+        25
+       ],
+       "temps": "Imparfait",
+       "aideTemps": "Remplace « venaient » par « viennent » : quel temps a-t-on quitté ?"
+      },
+      {
+       "ks": [
+        43
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "verite"
+        ],
+        [
+         "verite",
+         "enonciation"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i2",
+         "l": "Le narrateur répond lui-même aux questions qu’il prête au lecteur (« Que vous importe ? »).",
+         "role": "obligatoire",
+         "groups": [
+          "enonciation"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
+        },
+        {
+         "id": "i3",
+         "l": "« Du lieu le plus prochain » répond à « D’où venaient-ils ? ».",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "« l’on » désigne n’importe qui.",
+         "role": "obligatoire",
+         "groups": [
+          "verite"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+        },
+        {
+         "id": "i4",
+         "l": "« sait » décrit ce que Jacques sait au moment du récit.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
+        "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+       ],
+       "aides": [
+        "Qui désigne « l’on » ?",
+        "La question attend-elle vraiment une réponse ?"
+       ],
+       "erreursPartielles": {
+        "enonciation": "Le narrateur s’adresse bien au lecteur, mais « l’on » donne à la question une portée générale : coche aussi la vérité générale."
+       }
+      }
+     ],
      "cand": "33"
     },
     {
@@ -11064,70 +12114,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 4,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "enonciation"
-      ],
-      [
-       "enonciation",
-       "habitude"
-      ]
-     ],
-     "erreursValeur": {
-      "verite": "La locutrice parle de sa propre passion, pas de tous les amoureux.",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i2",
-       "l": "Les antithèses décrivent un état qui revient sans cesse.",
-       "role": "obligatoire",
-       "groups": [
-        "habitude"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
-      },
-      {
-       "id": "i4",
-       "l": "« meurs » est au passé simple.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i3",
-       "l": "« froidure » signifie « froid ».",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i1",
-       "l": "« Je » : la locutrice parle de ce qu’elle éprouve maintenant.",
-       "role": "obligatoire",
-       "groups": [
-        "enonciation"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a sept verbes conjugués.",
        "« endurant » est un participe présent ; « entremêlés » qualifie « ennuis »."
-      ],
-      "analyse": [
-       "Qui parle, et de quoi ?",
-       "La locutrice meurt-elle vraiment ? Quel état décrit-elle ?"
       ]
      },
-     "memo": [
-      "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
-      "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
-     ],
      "reference": "Louise Labé, Sonnets, VIII",
      "interpretation": {
       "question": "Quel effet produisent les présents juxtaposés du premier vers ?",
@@ -11167,6 +12159,128 @@
       },
       "correction": "Le présent d’énonciation et les antithèses font vivre au lecteur le désordre de la passion, éprouvé dans l’instant."
      },
+     "cibles": [
+      {
+       "ks": [
+        4
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "enonciation"
+        ],
+        [
+         "enonciation",
+         "habitude"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "« meurs » est au passé simple.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i1",
+         "l": "« Je » : la locutrice parle de ce qu’elle éprouve maintenant.",
+         "role": "obligatoire",
+         "groups": [
+          "enonciation"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
+        },
+        {
+         "id": "i2",
+         "l": "Les antithèses décrivent un état qui revient sans cesse.",
+         "role": "obligatoire",
+         "groups": [
+          "habitude"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
+        },
+        {
+         "id": "i3",
+         "l": "« froidure » signifie « froid ».",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "verite": "La locutrice parle de sa propre passion, pas de tous les amoureux.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
+        "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
+       ],
+       "aides": [
+        "Qui parle, et de quoi ?",
+        "La locutrice meurt-elle vraiment ? Quel état décrit-elle ?"
+       ]
+      },
+      {
+       "ks": [
+        15
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "enonciation"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i2",
+         "l": "Le vers associe deux sensations contraires.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i3",
+         "l": "« froidure » signifie « froid ».",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "« J’ai chaud extrême en endurant froidure » : la voix décrit ce qu’elle ressent au moment où elle parle.",
+         "role": "obligatoire",
+         "groups": [
+          "enonciation"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
+        },
+        {
+         "id": "i4",
+         "l": "La voix raconte une maladie passée.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "verite": "Ce sont les sensations d’une personne amoureuse, pas une loi valable pour tous.",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."
+       ],
+       "aides": [
+        "La voix parle-t-elle d’un état passé ou présent ?",
+        "Que décrit le vers ?"
+       ]
+      }
+     ],
      "cand": "38"
     },
     {
@@ -11287,64 +12401,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 12,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "enonciation"
-      ]
-     ],
-     "erreursValeur": {
-      "habitude": "« J’entends » n’est pas une habitude : le narrateur précise sa pensée au moment où il écrit. Ce sont les verbes suivants (« fait », « s’éloigne ») qui décrivent les habitudes du lièvre.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "« entends » raconte une action du Lièvre.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i2",
-       "l": "« Notre Lièvre » : le narrateur se montre familier avec le lecteur.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      },
-      {
-       "id": "i3",
-       "l": "« aux calendes » est une expression.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i1",
-       "l": "« J’entends » (« je veux dire ») : le narrateur commente son propre récit.",
-       "role": "obligatoire",
-       "groups": [
-        "enonciation"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a six verbes conjugués.",
        "« faire », « être » et « arpenter » sont des infinitifs ; « atteint » est un participe."
-      ],
-      "analyse": [
-       "Qui dit « J’entends » : le Lièvre ou le narrateur ?",
-       "Que signifie ici « entendre » ?"
       ]
      },
-     "memo": [
-      "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."
-     ],
      "reference": "La Fontaine, Fables, livre VI, 10, « Le Lièvre et la Tortue »",
      "interpretation": {
       "question": "Quel effet produit l’intervention « J’entends de ceux qu’il fait… » ?",
@@ -11384,6 +12446,72 @@
       },
       "correction": "Le présent d’énonciation fait entendre le fabuliste, qui commente avec humour ; les présents d’habitude rappellent la vitesse du lièvre, qui rendra sa défaite plus piquante."
      },
+     "cibles": [
+      {
+       "ks": [
+        3
+       ],
+       "temps": "Imparfait",
+       "aideTemps": "Remplace « avait » par « a » : quel temps a-t-on quitté ?"
+      },
+      {
+       "ks": [
+        12
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "enonciation"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "« entends » raconte une action du Lièvre.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« aux calendes » est une expression.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i1",
+         "l": "« J’entends » (« je veux dire ») : le narrateur commente son propre récit.",
+         "role": "obligatoire",
+         "groups": [
+          "enonciation"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
+        },
+        {
+         "id": "i2",
+         "l": "« Notre Lièvre » : le narrateur se montre familier avec le lecteur.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        }
+       ],
+       "erreursValeur": {
+        "habitude": "« J’entends » n’est pas une habitude : le narrateur précise sa pensée au moment où il écrit. Ce sont les verbes suivants (« fait », « s’éloigne ») qui décrivent les habitudes du lièvre.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
+        "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+       },
+       "memo": [
+        "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."
+       ],
+       "aides": [
+        "Qui dit « J’entends » : le Lièvre ou le narrateur ?",
+        "Que signifie ici « entendre » ?"
+       ]
+      }
+     ],
      "cand": "04"
     },
     {
@@ -11490,64 +12618,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 36,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "narration"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "« montent » est au futur.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i1",
-       "l": "Rodrigue a commencé son récit au passé simple : la bataille est passée.",
-       "role": "obligatoire",
-       "groups": [
-        "narration"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
-      },
-      {
-       "id": "i2",
-       "l": "« Enfin » marque une étape du récit.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      },
-      {
-       "id": "i3",
-       "l": "« trente voiles » désigne trente navires.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a quatre verbes conjugués.",
        "« voir » est un infinitif ; « obscure » est un adjectif."
-      ],
-      "analyse": [
-       "Quand la bataille a-t-elle eu lieu ?",
-       "Pourquoi Rodrigue passe-t-il au présent ?"
       ]
      },
-     "memo": [
-      "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
-     ],
      "reference": "Pierre Corneille, Le Cid, acte IV, scène 3 (« Mores » dans l’édition de 1862)",
      "interpretation": {
       "question": "Quel effet produit le passage au présent dans le récit de Rodrigue ?",
@@ -11587,6 +12663,122 @@
       },
       "correction": "Le présent de narration rend la bataille présente au roi et au spectateur : Rodrigue la revit en la racontant."
      },
+     "cibles": [
+      {
+       "ks": [
+        13
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i1",
+         "l": "Rodrigue raconte au roi la bataille de la nuit : les faits sont passés, mais il les dit au présent.",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        },
+        {
+         "id": "i4",
+         "l": "Le flux fait voir des voiles chaque nuit.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i2",
+         "l": "« Enfin » marque une étape du récit.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i3",
+         "l": "« trente voiles » désigne trente navires.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "La bataille est terminée : Rodrigue la raconte comme si elle se déroulait encore.",
+        "habitude": "Il s’agit de la bataille de cette nuit-là, pas d’une habitude.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "La bataille a-t-elle lieu au moment où Rodrigue parle ?",
+        "Que fait Rodrigue dans cette scène ?"
+       ]
+      },
+      {
+       "ks": [
+        36
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "« montent » est au futur.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i2",
+         "l": "« Enfin » marque une étape du récit.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i1",
+         "l": "Rodrigue a commencé son récit au passé simple : la bataille est passée.",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        },
+        {
+         "id": "i3",
+         "l": "« trente voiles » désigne trente navires.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "Quand la bataille a-t-elle eu lieu ?",
+        "Pourquoi Rodrigue passe-t-il au présent ?"
+       ]
+      }
+     ],
      "cand": "12"
     },
     {
@@ -11716,64 +12908,12 @@
       ]
      ],
      "facultatifs": [],
-     "cible": 10,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "narration"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
-     },
-     "indices": [
-      {
-       "id": "i4",
-       "l": "« tombe » exprime une vérité générale.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i1",
-       "l": "« là-dessus » enchaîne une action soudaine dans le récit.",
-       "role": "obligatoire",
-       "groups": [
-        "narration"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
-      },
-      {
-       "id": "i3",
-       "l": "« marri » signifie « triste ».",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i2",
-       "l": "« adieu… » marque la fin brutale du rêve.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      }
-     ],
      "aides": {
       "verbes": [
        "Il y a trois verbes conjugués.",
        "« quittant » est un participe présent ; « s’excuser » et « être battue » sont des infinitifs."
-      ],
-      "analyse": [
-       "Le rêve de Perrette est-il passé ? Que se passe-t-il ensuite ?",
-       "Le lait tombe-t-il une fois ou souvent ?"
       ]
      },
-     "memo": [
-      "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
-     ],
      "reference": "La Fontaine, Fables, livre VII, 9, « La Laitière et le Pot au lait »",
      "interpretation": {
       "question": "Quel effet produit le présent « tombe » après les rêves de Perrette ?",
@@ -11813,6 +12953,122 @@
       },
       "correction": "Le présent de narration rend la chute soudaine ; l’énumération défait en un vers tout le rêve construit."
      },
+     "cibles": [
+      {
+       "ks": [
+        10
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i1",
+         "l": "« là-dessus » enchaîne une action soudaine dans le récit.",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        },
+        {
+         "id": "i2",
+         "l": "« adieu… » marque la fin brutale du rêve.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i3",
+         "l": "« marri » signifie « triste ».",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i4",
+         "l": "« tombe » exprime une vérité générale.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "Le rêve de Perrette est-il passé ? Que se passe-t-il ensuite ?",
+        "Le lait tombe-t-il une fois ou souvent ?"
+       ]
+      },
+      {
+       "ks": [
+        40
+       ],
+       "temps": "Présent",
+       "aideTemps": "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?",
+       "acceptees": [
+        [
+         "narration"
+        ]
+       ],
+       "indices": [
+        {
+         "id": "i4",
+         "l": "Perrette va s’excuser au moment où le fabuliste écrit.",
+         "role": "incorrect",
+         "groups": [],
+         "explanation": "Cette affirmation ne correspond pas au texte."
+        },
+        {
+         "id": "i3",
+         "l": "« La dame de ces biens » désigne Perrette.",
+         "role": "non_pertinent",
+         "groups": [],
+         "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+        },
+        {
+         "id": "i2",
+         "l": "« quittant d’un œil marri » montre sa tristesse.",
+         "role": "facultatif",
+         "groups": [],
+         "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+        },
+        {
+         "id": "i1",
+         "l": "« Va s’excuser » prolonge la suite des actions de Perrette, après « saute » et « tombe ».",
+         "role": "obligatoire",
+         "groups": [
+          "narration"
+         ],
+         "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+        }
+       ],
+       "erreursValeur": {
+        "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+        "habitude": "Rien n’indique une répétition : Perrette va s’excuser une fois, après la chute.",
+        "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+        "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+       },
+       "memo": [
+        "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
+       ],
+       "aides": [
+        "Ce verbe appartient-il au récit ?",
+        "Qui est « La dame de ces biens » ?"
+       ]
+      }
+     ],
      "cand": "11"
     }
    ]
