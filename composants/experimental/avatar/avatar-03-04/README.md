@@ -3,7 +3,7 @@
 - **Date :** 14 décembre 2026.
 - **Contexte :** AVATAR-02 a été validé par l'enseignante, qui a demandé de lancer les lots suivants.
 - **Branche dédiée :** `avatar/03-04-recompenses`, partie d'`avatar/02-createur-integrable`.
-- **Statut :** proposition à valider par l'enseignante. Le moteur actif, les trophées existants et PERSIST ne sont pas modifiés.
+- **Statut :** validé par l'enseignante le 14 décembre 2026, sans modification. Les deux points à confirmer ci-dessous restent à vérifier au moment de l'intégration (AVATAR-07). Le moteur actif, les trophées existants et PERSIST ne sont pas modifiés.
 
 ## Fichiers
 
