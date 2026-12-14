@@ -62,3 +62,14 @@ Ces réserves viennent du relevé de Codex et des mentions des auteurs. Elles n'
    Rien ne documente si les versions archivées (bleue v3, verte v11) les ont réglées.
 6. **Étiquette erronée dans l'original de VERS-09 violette :** il affichait « Série verte ★★★ ». Les jumeaux affichent « Série violette ★★★ ».
 7. **Décompte des questions :** VERS-07 bleue compte 6 questions par support et non 3, car une seconde banque en ajoute trois. Son bilan est sur 12. Le total réel est donc de **312 questions**, et non 306. La déclaration d'aperçu précédente annonçait un maximum de 6 ; aucun résultat n'avait été enregistré.
+
+## Homologations (14 décembre 2026)
+
+L'enseignante a validé les « séries sans réserve » (porte P4). Sont publiés, avec `homologation: validee` et leur preuve dans la déclaration :
+- VERS-01 à VERS-06 et VERS-08A : toutes leurs séries, soit 21 séries.
+
+Questions, interactions, aides, corrections, barèmes, sources et versions sont inchangés. Seuls le statut et l'homologation changent.
+
+Restent en aperçu :
+- **VERS-07.** Les séries bleue et violette sont validées. La verte porte la réserve *Éviradnus*. Le statut d'une déclaration couvre l'exercice entier : publier deux séries seulement demande une décision sur le contrat, soumise à l'enseignante.
+- **VERS-08B et VERS-09.** Réserves 4 et 5 ci-dessus.
