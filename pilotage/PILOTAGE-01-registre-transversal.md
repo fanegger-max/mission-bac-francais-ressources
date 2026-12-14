@@ -503,6 +503,20 @@ La recette personnelle est à faire.
 - **Branches :** revisions `ergo/03-2-tableau-de-bord` `6f31c45` ; INFRA `ergo/03-2-tableau-de-bord` `ad9ed50`. Aucune fusion.
 - **Réserve ouverte :** recette technique de récupération des comptes au laboratoire.
 
+### ERGO-03.2 — Correction R50 : supprimer un parcours (installée au laboratoire, recette personnelle attendue)
+
+- Demande de l'enseignante du 14 décembre 2026, rattachée au lot de corrections ERGO-03.2.
+- « Supprimer ce parcours », avec confirmation explicite, pour chaque parcours actif ou archivé.
+- Seuls le parcours choisi et son organisation sont effacés. Les résultats, les notions travaillées, la mémorisation, les états de reprise, les trophées et les autres parcours sont conservés.
+- Une notion travaillée reste dans le suivi, hors parcours. Le dernier parcours peut être supprimé sans recréation automatique.
+- Renommer, Archiver et Supprimer sont distingués.
+- Mécanisme existant des parcours et de PERSIST, sans stockage supplémentaire.
+- Règle permanente : principes du moteur, section 4.
+- **Contrôles :**
+  - émulateur : 03.2 38/38, 03.1 26/26, 02B 25/25, 02C 20/20, 02A 18/18 ;
+  - laboratoire : entrée 18/18, dont la suppression retrouvée après déconnexion et reconnexion, et exercices 21/21 ;
+  - empreinte V7 conforme.
+
 ### Expression écrite (ERGO-R49) — inventaire
 
 - **Produite :** seule « Construire mes phrases » (10 exercices, 80 questions), dont la seule source est la page publique.
