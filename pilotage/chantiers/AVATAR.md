@@ -120,3 +120,5 @@ Aucune intégration n'est faite et aucune fusion n'a lieu.
   - Les autres contrôles ERGO ne sont pas rejoués.
 - **Laboratoire :** non installé, parce que le laboratoire porte la recette personnelle d'ERGO-03.2 en attente. L'installation demande l'accord de l'enseignante, ainsi que l'épinglage de la nouvelle source moteur dans le manifeste INFRA.
 - **Intégration publique :** aucune fusion, aucune mise en ligne.
+
+**Décision de l'enseignante (14 décembre 2026) :** AVATAR-07 sera installé au laboratoire **après** sa recette personnelle d'ERGO-03.2. D'ici là, rien n'est installé et le manifeste INFRA n'est pas modifié.
