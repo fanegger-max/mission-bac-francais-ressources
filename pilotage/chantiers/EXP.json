@@ -5,7 +5,7 @@
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
   "dernier_lot": "EXP-04.S1 — principe pédagogique du prototype 3 questions accepté; corpus complet non validé",
-  "prochain_lot": "EXP-04.S1.B — compléter à dix questions, corriger les leurres ambigus, vérifier corpus et doublons site, soumettre aperçu complet avant intégration",
+  "prochain_lot": "EXP-04.S1.C — recueillir validation du corpus complet, contrôler doublons site et recette avant archivage/intégration site",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -57,6 +57,17 @@
       "P2": "partiel : leurre ambigu Q2 à remplacer",
       "P3a": "non vérifié",
       "P4": "prototype accepté, version complète à valider",
+      "P5a": "non exécuté",
+      "P3b": "non exécuté",
+      "P5b": "non exécuté"
+    },
+    "EXP-04.S1.B": {
+      "validation_pedagogique": "aperçu 10 questions soumis; validation attendue",
+      "P0": "références récupérées; audit détaillé site non achevé",
+      "P1": "index récupéré, comparaison exhaustive non exécutée",
+      "P2": "leurre Q2 remplacé; recette complète non exécutée",
+      "P3a": "non vérifié",
+      "P4": "aperçu conversationnel soumis",
       "P5a": "non exécuté",
       "P3b": "non exécuté",
       "P5b": "non exécuté"
