@@ -457,4 +457,26 @@ La recette personnelle est à faire.
 
 [Rapport ERGO-03](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/4a003e9/documentation/ERGO-03-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
 
-**ERGO-03.1 — en attente :** recette personnelle de l'enseignante. ERGO-03.2 ne commence qu'après son retour ; ses remarques ergonomiques seront regroupées dans un seul lot de corrections.
+**ERGO-03.1 — clôturé :** recette personnelle validée par l'enseignante le 14 décembre 2026 (accueil, navigation, parcours multiples). Réserve maintenue : la recette technique de récupération sera rejouée au laboratoire avec sa comparaison adaptée.
+
+### ERGO-03.2 — Tableau de bord et recommandations (installé au laboratoire, recette personnelle attendue)
+
+- **Tableau de bord :**
+  - cinq indicateurs sous le bandeau, qui servent aussi de filtres ;
+  - filtres par domaine et par parcours, hors-parcours compris ;
+  - tout le travail de l'élève est pris en compte ;
+  - entraînement lexical intégré à « Mes progrès par domaine », données inchangées ;
+  - une seule liste de notions, une recommandation par carte, résultats détaillés dépliables ;
+  - quatre dimensions distinctes : avancement, réussite, maîtrise, mémorisation.
+- **Maîtrise :** toutes les questions réussies au dernier essai, sur au moins deux jours différents ; un seul jour donne « En bonne voie ». Ni nouveau stockage ni changement V7.
+- **Recommandations unifiées :** une seule règle sert aux cartes du tableau de bord et aux missions du jour de l'accueil ; « Ma séance » privilégie aussi les révisions dues et les erreurs récurrentes.
+- **Contrôles rejoués (composants modifiés seulement) :**
+  - émulateur : ERGO-03.2 22/22, ERGO-03.1 26/26, 02A 18/18, 02C 20/20, 02B exercices 25/25 ;
+  - recette laboratoire de l'accueil installé : 16/16 ;
+  - empreinte V7 conforme après installation et après recette.
+- **Laboratoire :** sauvegarde `mbf-laboratoire-sauvegarde-ergo03-2` avant installation ; trois fichiers du moteur remplacés ; code d'inscription désactivé pendant la recette puis renouvelé, communiqué hors dépôt.
+- **Branches :** revisions `ergo/03-2-tableau-de-bord` `4aaf5b6` ; INFRA `ergo/03-2-tableau-de-bord` `4f7781c`. Aucune fusion.
+
+[Rapport ERGO-03](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/4f7781c/documentation/ERGO-03-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
+
+**ERGO-03.2 — en attente :** recette personnelle de l'enseignante. Ses remarques ergonomiques seront regroupées dans un seul lot de corrections avant ERGO-03.3.
