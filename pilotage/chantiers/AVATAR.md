@@ -36,7 +36,8 @@ Reprise uniquement sur demande explicite, après les priorités actuelles. Aucun
 - **Trois propositions graphiques sur les mêmes calques :** A pastel doux (charte du moteur), B trait encré, C nuit néon.
 - **Récompenses à venir :** visibles et verrouillées, avec leur famille de trophées et un niveau indicatif. Les neuf familles sont représentées. Les conditions ne sont pas définies (AVATAR-04).
 - **Architecture :** catalogue déclaratif, rendu SVG par calques dans un ordre fixe, trois emplacements d'accessoires, données `mbf-avatar/1` validées par `validateAvatar`.
-- **Validation pédagogique :** en attente. Choix du style, nombre d'options, intitulés et familles des récompenses à valider par l'enseignante.
+- **Décision de l'enseignante (14 décembre 2026) :** style graphique retenu, **A · Pastel doux** (charte du moteur). Les styles B et C sont écartés.
+- **Validation pédagogique :** restent à valider le nombre d'options, ainsi que les intitulés et les familles des récompenses.
 - **Tests techniques :** Edge isolé (INFRA-TEST-NAV-01), fichier local, requêtes extérieures bloquées : 11/11 réussis.
 - **Intégration :** aucune. Composants communs, trophées existants, stockage et moteur non modifiés. Aucun enregistrement, aucune fusion, aucune mise en ligne.
-- **Prochain lot (sur demande) :** AVATAR-02, créateur d'avatar, après le choix du style.
+- **Prochain lot (sur demande explicite) :** AVATAR-02, créateur d'avatar, dans le style A.
