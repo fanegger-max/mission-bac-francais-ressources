@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "id": "TON-LYR",
+  "date": "2026-12-14",
+  "statut": "inventaire_initial_partiel_conception_non_validee",
+  "objectif": "Enrichir l'enseignement de la tonalité lyrique, sans remplacer le module existant le-lyrisme, par quatre axes et trois séries bleue/verte/violette pour seconde/première, avec jumeaux distincts moteur et enseignant.",
+  "dernier_lot": "TON-LYR-00.A — repérage documentaire GitHub et diagnostic de non-duplication",
+  "prochain_lot": "TON-LYR-00.B — inventorier précisément le module existant et la page WordPress, contrôler les corpus dans tous les supports, identifier composants/barèmes/compétences, sélectionner les premiers corpus authentifiés distincts; franchir P0/P1 avant conception de TON-LYR-01.",
+  "references": [
+    {
+      "path": "pilotage/DEMARRER-ICI.md",
+      "version": "7 (14 décembre 2026)"
+    },
+    {
+      "path": "modeles-pedagogiques/protocole-production-general.md"
+    },
+    {
+      "path": "validation/protocole-recette-modeles-v1.json",
+      "section": "production_generale"
+    },
+    {
+      "path": "pilotage/PILOTAGE-07-programme-pedagogique.md"
+    },
+    {
+      "path": "corpus/index.json",
+      "statut": "couverture_partielle"
+    },
+    {
+      "repo": "mission-bac-francais-revisions",
+      "path": "data/catalogue.json",
+      "module": "le-lyrisme"
+    },
+    {
+      "repo": "mission-bac-francais-espace-prof",
+      "path": "data/catalogue.json",
+      "module": "le-lyrisme"
+    },
+    {
+      "repo": "mission-bac-francais-revisions",
+      "path": "lecture-guidee-rimbaud-lyrisme.html"
+    },
+    {
+      "url": "https://missionbacfrancais.fr/la-tonalite-lyrique/",
+      "statut": "référencée dans le catalogue; inspection publique complémentaire requise"
+    }
+  ],
+  "decisions": [
+    "Le module existant le-lyrisme est préservé; ses 15 questions de base et ses 5 questions de pratique repérées dans le catalogue moteur ne sont pas à reproduire.",
+    "Proposition de quatre axes : reconnaître; procédés; distinguer les tonalités; analyser et interpréter.",
+    "À chaque axe, trois séries demandées : bleue identifier, verte justifier, violette interpréter; progression réelle, pas seulement la longueur.",
+    "Jumeaux moteurs/enseignant dans deux fichiers séparés, objectifs/interactions/barèmes équivalents, corpus distincts, aucune bascule ou donnée enseignante dans le moteur.",
+    "Ne pas réemployer les passages déjà repérés : Rimbaud Ma Bohème / Sensation, Labé sonnet VIII, Lamartine Le Lac v.21, Verlaine Il pleure dans mon coeur, Hugo Elle avait pris ce pli, Apollinaire Pont Mirabeau.",
+    "Intégrer poésie, prose et théâtre, émotions heureuses et douloureuses; différencier auteur, locuteur et personnage et admettre des tonalités associées quand justifiées.",
+    "Ne pas inférer le lyrisme d'un je, d'une exclamation ou d'un sentiment isolé; exiger convergence d'indices contextualisés.",
+    "Respect strict des portes P0/P1/P2/P3a/P4/P5a/P3b/P5b et homologation PROTO-10; aucune intégration ou installation dans le laboratoire sans autorisation et compatibilité."
+  ],
+  "blocages": [
+    "P0 : site WordPress actif et ensemble des ressources/corpus des supports non inspectés exhaustivement; modèle spécialisé et composant d'interactivité encore à identifier.",
+    "P1 : index central partiel (338 entrées; couverture moteur non importée); doublons et sous-extraits hors catalogue non exclus; références originales des nouveaux corpus à vérifier.",
+    "P3a : mappage notion/compétences, barèmes, statuts et destination progression des nouveaux exercices encore à vérifier.",
+    "P2/P4 : aucun exercice jumeau rédigé, testé en aperçu ou validé pédagogiquement.",
+    "P3b/P5b : aucun test d'enregistrement, reconnexion, progression ou trophées; homologation et intégration non commencées."
+  ],
+  "dependances": [
+    "INDEX",
+    "ARCH",
+    "MOTEUR",
+    "ENSEIGNANT",
+    "PROTO-10",
+    "REV-COMPTES.07"
+  ],
+  "tests": {
+    "TON-LYR-00.A": {
+      "P0-01": {
+        "statut": "reussi",
+        "preuve": "DEMARRER-ICI v7, protocole général, grille, programme et modèle fiche consultés"
+      },
+      "P0-02": {
+        "statut": "reussi",
+        "preuve": "absence de fiche TON-LYR dans index-chantiers-v1 et liste pilotage/chantiers au 14/12/2026"
+      },
+      "P0-03": {
+        "statut": "bloque",
+        "motif": "modèle spécifique et versions des composants d'interactivité non encore vérifiés"
+      },
+      "P1-01": {
+        "statut": "reussi",
+        "preuve": "corpus/index.json lu; couverture partielle explicitée"
+      },
+      "P1-02": {
+        "statut": "bloque",
+        "motif": "contrôle exhaustif sous-extraits et variantes sur les trois supports à compléter"
+      },
+      "P1-03": {
+        "statut": "non_teste",
+        "motif": "aucun nouveau corpus proposé pour validation"
+      },
+      "P1-04": {
+        "statut": "non_teste",
+        "motif": "jumeaux non rédigés"
+      },
+      "P2": {
+        "statut": "non_teste"
+      },
+      "P3a": {
+        "statut": "bloque"
+      },
+      "P4": {
+        "statut": "non_teste"
+      },
+      "P5a": {
+        "statut": "non_teste"
+      },
+      "P3b": {
+        "statut": "non_teste"
+      },
+      "P5b": {
+        "statut": "non_teste"
+      }
+    }
+  },
+  "publication": "aucun exercice installé, homologué ou enregistré; fiche de pilotage documentaire uniquement"
+}
