@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AVATAR-01 — Créateur d'avatar (prototype de conception)</title>
+<meta name="claude:search" content="Prototype interactif de créateur d'avatar pour lycéens : on choisit forme du visage, teinte de peau, coiffure, couleurs des cheveux et des yeux, lunettes, tenue, accessoires et décor, avec trois styles graphiques au choix. Les récompenses futures apparaissent verrouillées. Proche d'un éditeur de personnage de jeu ou d'un générateur d'avatar illustré.">
+<style>
+:root{--bleu:#dce8f2;--bleu-fonce:#405c76;--encre:#263f55;--vert:#dfebdd;--vert-fonce:#35563e;--mauve:#e8e0f2;--mauve-fonce:#65517e;--terre:#f0dcd2;--terre-fonce:#754b3b;--fond:#f6f8fb;--ligne:#dfe5eb;--texte:#1f2a36;--doux:#5a6878}
+*{box-sizing:border-box}
+html{font-size:16px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--texte);background:var(--fond);line-height:1.45}
+header.top{background:var(--bleu);color:var(--encre);padding:18px clamp(16px,4vw,40px);border-bottom:1px solid #a9bfd3}
+header.top h1{margin:0;font-size:clamp(1.3rem,3vw,1.75rem);letter-spacing:-.01em}
+header.top p{margin:6px 0 0;color:var(--bleu-fonce);max-width:70ch}
+.tag{display:inline-block;margin-top:10px;background:#fff;border:1px solid #a9bfd3;color:var(--bleu-fonce);border-radius:999px;padding:3px 12px;font-size:.82rem;font-weight:600}
+main{padding:20px clamp(12px,4vw,40px) 40px;max-width:1280px;margin:0 auto}
+.studio{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:24px;align-items:start}
+@media (max-width:860px){.studio{grid-template-columns:1fr}}
+.stage{position:sticky;top:12px;background:#fff;border:1px solid var(--ligne);border-radius:20px;padding:16px;box-shadow:0 8px 24px #26394f12}
+@media (max-width:860px){.stage{position:static}}
+.preview{aspect-ratio:200/240;width:100%;max-width:340px;margin:0 auto;display:block}
+.preview svg{width:100%;height:100%;display:block}
+.desc{font-size:.85rem;color:var(--doux);text-align:center;margin:10px 0 12px;min-height:2.6em}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+button{font:inherit;cursor:pointer}
+.btn{border:1px solid #b6c8d8;background:#fff;color:var(--bleu-fonce);border-radius:10px;padding:8px 14px;font-weight:600}
+.btn.primary{background:var(--bleu-fonce);border-color:var(--bleu-fonce);color:#fff}
+.btn:hover{filter:brightness(.97)}
+.btn:focus-visible,.opt:focus-visible,.tab:focus-visible,.sw:focus-visible{outline:3px solid #f2b84b;outline-offset:2px}
+.styles{margin-top:14px;border-top:1px solid var(--ligne);padding-top:12px}
+.styles h2,.toggles h2{font-size:.9rem;margin:0 0 8px;color:var(--encre)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.seg button{border:1px solid #b6c8d8;background:#f8fafc;border-radius:10px;padding:7px 4px;font-size:.82rem;color:var(--encre)}
+.seg button[aria-pressed=true]{background:var(--bleu);border-color:#829fb8;font-weight:700}
+.toggles{margin-top:12px;border-top:1px solid var(--ligne);padding-top:12px;display:grid;gap:6px}
+.toggles label{display:flex;gap:8px;align-items:flex-start;font-size:.86rem}
+.toggles input{margin-top:3px;accent-color:var(--vert-fonce)}
+.live{font-size:.85rem;color:var(--vert-fonce);background:var(--vert);border-radius:10px;padding:8px 10px;margin-top:10px}
+.live:empty{display:none}
+.editor{background:#fff;border:1px solid var(--ligne);border-radius:20px;padding:0 0 16px;overflow:hidden}
+.tabs{display:flex;gap:4px;overflow-x:auto;padding:10px 10px 0;background:#f8fafc;border-bottom:1px solid var(--ligne);scrollbar-width:thin}
+.tab{border:1px solid transparent;border-bottom:0;background:none;border-radius:12px 12px 0 0;padding:10px 14px;font-weight:600;color:var(--doux);white-space:nowrap}
+.tab[aria-selected=true]{background:#fff;border-color:var(--ligne);color:var(--encre);margin-bottom:-1px}
+.panel{padding:6px 16px}
+fieldset{border:0;margin:14px 0 6px;padding:0;min-width:0}
+legend{font-weight:700;color:var(--encre);margin-bottom:8px;padding:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.opt{position:relative;border:1px solid var(--ligne);background:#fbfcfd;border-radius:14px;padding:6px 6px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--texte);font-size:.8rem;text-align:center;min-height:44px}
+.opt svg{width:100%;max-width:84px;aspect-ratio:1;display:block}
+.opt[aria-pressed=true]{border-color:var(--bleu-fonce);background:var(--bleu);box-shadow:inset 0 0 0 1px var(--bleu-fonce)}
+.opt.locked{background:#f6f4f9;color:#6d6380}
+.opt.locked svg{filter:grayscale(.85) opacity(.55)}
+.opt .lock{position:absolute;top:5px;right:5px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;color:#fff;font-weight:700}
+.opt .lvl{font-size:.68rem;color:#6d6380}
+.swatches{display:flex;flex-wrap:wrap;gap:8px}
+.sw{width:40px;height:40px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #c3ccd6;padding:0}
+.sw[aria-pressed=true]{box-shadow:0 0 0 3px var(--bleu-fonce)}
+.swname{font-size:.8rem;color:var(--doux);margin:6px 0 0}
+section.block{margin-top:28px;background:#fff;border:1px solid var(--ligne);border-radius:20px;padding:18px clamp(14px,3vw,26px)}
+section.block h2{margin:0 0 6px;font-size:1.25rem;color:var(--encre)}
+section.block>p{margin:0 0 14px;color:var(--doux);max-width:80ch}
+.props{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.prop{border:1px solid var(--ligne);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.prop h3{margin:0;font-size:1.05rem}
+.prop p{margin:0;font-size:.88rem;color:var(--doux)}
+.prop .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.prop .gallery svg{width:100%;height:auto;display:block;border-radius:12px}
+.prop ul{margin:0;padding-left:18px;font-size:.86rem;color:var(--texte)}
+.prop .btn{align-self:flex-start;margin-top:auto}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.card{border:1px solid var(--ligne);border-radius:14px;padding:12px 14px;background:#fbfcfd}
+.card h3{margin:0 0 6px;font-size:1rem}
+.card ol,.card ul{margin:0;padding-left:20px;font-size:.88rem}
+.fam{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.fam span{border-radius:999px;padding:2px 10px;font-size:.78rem;background:var(--mauve);color:var(--mauve-fonce)}
+pre{background:#1f2a36;color:#e7eef5;border-radius:12px;padding:12px;font-size:.78rem;overflow:auto;max-height:320px}
+details summary{cursor:pointer;font-weight:600;color:var(--bleu-fonce)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{max-width:1280px;margin:0 auto;padding:0 clamp(12px,4vw,40px) 30px;font-size:.8rem;color:var(--doux)}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Mon avatar — créateur (AVATAR-01)</h1>
+  <p>Prototype de conception pour élèves de 15 à 18 ans : un avatar facultatif, composé de calques, sans photo, sans catégorie de genre et sans achat. Toutes les caractéristiques physiques et les tenues de base sont disponibles dès le départ.</p>
+  <span class="tag">Aperçu de conception — rien n'est enregistré, rien n'est relié au moteur</span>
+</header>
+<main>
+  <div class="studio">
+    <section class="stage" aria-label="Aperçu de l'avatar">
+      <div class="preview" id="preview"></div>
+      <p class="desc" id="desc" aria-live="polite"></p>
+      <div class="row">
+        <button class="btn primary" id="random" type="button">Surprends-moi</button>
+        <button class="btn" id="reset" type="button">Recommencer</button>
+      </div>
+      <div class="styles">
+        <h2 id="style-title">Style graphique (proposition)</h2>
+        <div class="seg" role="group" aria-labelledby="style-title" id="style-seg"></div>
+      </div>
+      <div class="toggles">
+        <h2>Récompenses à venir</h2>
+        <label><input type="checkbox" id="show-locked" checked> Montrer les tenues, accessoires et décors à débloquer</label>
+        <label><input type="checkbox" id="simulate"> Simuler les déblocages (aperçu pour l'enseignante)</label>
+      </div>
+      <p class="live" id="live" role="status"></p>
+    </section>
+    <section class="editor" aria-label="Personnaliser">
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="panel" role="tabpanel" id="panel" tabindex="0"></div>
+    </section>
+  </div>
+
+  <section class="block" aria-labelledby="props-title">
+    <h2 id="props-title">Trois propositions graphiques</h2>
+    <p>Mêmes calques, mêmes données : seul le rendu change. Le style retenu sera appliqué partout (profil, tableau de bord, trophées). Les portraits ci-dessous sont des exemples générés par le créateur.</p>
+    <div class="props" id="props"></div>
+  </section>
+
+  <section class="block" aria-labelledby="archi-title">
+    <h2 id="archi-title">Architecture évolutive</h2>
+    <p>Le créateur lit un catalogue déclaratif. Ajouter une tenue, un accessoire ou un décor revient à ajouter une entrée au catalogue et sa fonction de dessin, sans toucher au reste.</p>
+    <div class="cols">
+      <div class="card"><h3>Ordre des calques</h3><ol id="layers"></ol></div>
+      <div class="card"><h3>Emplacements prévus pour les récompenses</h3>
+        <ul>
+          <li>Tenue (une à la fois)</li>
+          <li>Accessoire sur la tête, aux oreilles, sur la tenue (un par emplacement)</li>
+          <li>Décor de fond</li>
+          <li>Plus tard : objets littéraires tenus en main, cadres de profil</li>
+        </ul>
+        <p style="margin:8px 0 0;font-size:.85rem;color:var(--doux)">Familles de trophées de la fiche AVATAR, reprises dans les exemples à débloquer :</p>
+        <div class="fam" id="fams"></div>
+      </div>
+      <div class="card"><h3>Garde-fous intégrés</h3>
+        <ul>
+          <li>Avatar facultatif ; aucune photo ni donnée physique réelle.</li>
+          <li>Aucune catégorie de genre : toutes les options pour tout le monde.</li>
+          <li>Base complète gratuite ; les récompenses n'ajoutent que du décoratif, jamais un avantage pédagogique.</li>
+          <li>Aucun achat, aucune pénalité, aucune obligation quotidienne.</li>
+          <li>Les conditions de déblocage restent à définir et à valider (AVATAR-04).</li>
+        </ul>
+      </div>
+    </div>
+    <details style="margin-top:14px">
+      <summary>Données de l'avatar affiché (format prévu, rien n'est enregistré)</summary>
+      <pre id="json"></pre>
+    </details>
+  </section>
+</main>
+<footer>Mission Bac Français — chantier AVATAR, lot AVATAR-01 (conception). Prototype autonome : aucune ressource externe, aucun cookie, aucun stockage.</footer>
+
+<script>
+'use strict';
+/* ---------- Couleurs ---------- */
+const hex = (h) => { const x = h.length === 4 ? '#' + h[1] + h[1] + h[2] + h[2] + h[3] + h[3] : h; return [1, 3, 5].map((i) => parseInt(x.slice(i, i + 2), 16)); };
+const mix = (a, b, t) => { const A = hex(a), B = hex(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+/* ---------- Catalogue déclaratif ---------- */
+const FAMILLES = { poesie: 'Poésie', grammaire: 'Grammaire', lexique: 'Lexique', expression: 'Expression', culture: 'Culture littéraire', oral: 'Oral', memorisation: 'Mémorisation', perseverance: 'Persévérance', maitrise: 'Maîtrise' };
+const NIVEAUX = { bronze: ['Bronze', '#a8713a'], argent: ['Argent', '#8b96a1'], or: ['Or', '#b8902a'], platine: ['Platine', '#5f9db0'] };
+const o = (id, label, extra) => Object.assign({ id, label }, extra || {});
+const lock = (famille, niveau) => ({ unlock: { famille, niveau, regle: null } });
+const SKIN = [o('s1', 'Très claire', { c: '#f6dfd3' }), o('s2', 'Claire', { c: '#efcfb6' }), o('s3', 'Claire dorée', { c: '#e6bd96' }), o('s4', 'Beige', { c: '#d6a57c' }), o('s5', 'Olive', { c: '#c2925f' }), o('s6', 'Mate', { c: '#a6774f' }), o('s7', 'Brune', { c: '#8a5a3d' }), o('s8', 'Brun profond', { c: '#6d4430' }), o('s9', 'Ébène', { c: '#523426' }), o('s10', 'Ébène profond', { c: '#3b261d' })];
+const HAIRC = [o('h1', 'Noir', { c: '#1f1a1c' }), o('h2', 'Brun foncé', { c: '#3b2a22' }), o('h3', 'Châtain', { c: '#6a4630' }), o('h4', 'Châtain clair', { c: '#8f6b49' }), o('h5', 'Blond foncé', { c: '#b08b57' }), o('h6', 'Blond', { c: '#dcbc7f' }), o('h7', 'Roux', { c: '#a9472b' }), o('h8', 'Cuivré', { c: '#c4703a' }), o('h9', 'Gris', { c: '#9a9a9e' }), o('h10', 'Blanc', { c: '#e8e4de' }), o('h11', 'Bleu nuit', { c: '#2f4a7a' }), o('h12', 'Rose poudré', { c: '#d58ca2' }), o('h13', 'Violet', { c: '#7a5aa8' }), o('h14', 'Vert sauge', { c: '#6f9a7d' })];
+const EYEC = [o('e1', 'Brun foncé', { c: '#3d2618' }), o('e2', 'Brun', { c: '#5e3b22' }), o('e3', 'Noisette', { c: '#8a6a2e' }), o('e4', 'Ambre', { c: '#b07a2a' }), o('e5', 'Vert', { c: '#4f7a4a' }), o('e6', 'Bleu', { c: '#4a74a8' }), o('e7', 'Gris', { c: '#7b8794' })];
+const OUTC = [o('o1', 'Bleu ardoise', { c: '#405c76' }), o('o2', 'Vert forêt', { c: '#466b53' }), o('o3', 'Prune', { c: '#65517e' }), o('o4', 'Terre cuite', { c: '#9a5e47' }), o('o5', 'Sable', { c: '#c9b79c' }), o('o6', 'Anthracite', { c: '#3a3f47' }), o('o7', 'Crème', { c: '#eee6d8' }), o('o8', 'Bordeaux', { c: '#7a2e3a' }), o('o9', 'Moutarde', { c: '#c99a2e' }), o('o10', 'Bleu ciel', { c: '#7fa7cf' })];
+
+const GROUPS = [['visage', 'Visage'], ['cheveux', 'Cheveux'], ['yeux', 'Yeux et lunettes'], ['tenue', 'Tenue'], ['accessoires', 'Accessoires'], ['decor', 'Décor']];
+const HEAD = '42 34 116 132', EYES = '62 88 76 50', MOUTH = '68 120 64 44', FULL = '0 0 200 240', BUST = '30 112 140 120';
+const CATEGORIES = [
+  { id: 'face', group: 'visage', label: 'Forme du visage', thumb: HEAD, options: [o('ovale', 'Ovale'), o('rond', 'Rond'), o('carre', 'Carré'), o('coeur', 'Cœur'), o('long', 'Allongé'), o('diamant', 'Diamant')] },
+  { id: 'skin', group: 'visage', label: 'Teinte de peau', color: true, options: SKIN },
+  { id: 'brows', group: 'visage', label: 'Sourcils', thumb: EYES, options: [o('naturels', 'Naturels'), o('epais', 'Épais'), o('arques', 'Arqués'), o('droits', 'Droits'), o('fins', 'Fins')] },
+  { id: 'mouth', group: 'visage', label: 'Expression', thumb: MOUTH, options: [o('sourire', 'Sourire'), o('grand', 'Grand sourire'), o('calme', 'Calme'), o('confiant', 'Confiant')] },
+  { id: 'details', group: 'visage', label: 'Détails', thumb: HEAD, options: [o('aucun', 'Aucun'), o('taches', 'Taches de rousseur'), o('joues', 'Joues rosées'), o('grain', 'Grain de beauté')] },
+  { id: 'facial', group: 'visage', label: 'Pilosité du visage', thumb: HEAD, options: [o('aucune', 'Aucune'), o('duvet', 'Barbe de quelques jours'), o('barbe', 'Barbe'), o('moustache', 'Moustache'), o('bouc', 'Bouc')] },
+  { id: 'hair', group: 'cheveux', label: 'Coiffure', thumb: '20 14 160 200', options: [o('rase', 'Crâne rasé'), o('tondu', 'Très courts'), o('court', 'Courts'), o('volume', 'Courts avec volume'), o('boucles', 'Bouclés courts'), o('afro', 'Afro'), o('milong', 'Mi-longs'), o('carre', 'Carré'), o('long', 'Longs ondulés'), o('locks', 'Locks ou tresses'), o('chignon', 'Chignon'), o('queue', 'Queue-de-cheval')] },
+  { id: 'hairColor', group: 'cheveux', label: 'Couleur des cheveux', color: true, options: HAIRC },
+  { id: 'headwear', group: 'cheveux', label: 'Couvre-chef', thumb: '20 6 160 200', options: [o('aucun', 'Aucun'), o('bonnet', 'Bonnet'), o('casquette', 'Casquette'), o('foulard', 'Foulard'), o('bandeau', 'Bandeau')] },
+  { id: 'eyes', group: 'yeux', label: 'Forme des yeux', thumb: EYES, options: [o('amande', 'Amande'), o('ronds', 'Ronds'), o('etires', 'Étirés'), o('rieurs', 'Rieurs')] },
+  { id: 'eyeColor', group: 'yeux', label: 'Couleur des yeux', color: true, options: EYEC },
+  { id: 'glasses', group: 'yeux', label: 'Lunettes', thumb: '52 80 96 64', options: [o('aucune', 'Aucune'), o('rondes', 'Rondes'), o('rect', 'Rectangulaires'), o('papillon', 'Œil-de-chat'), o('fines', 'Fines dorées'), o('epaisses', 'Épaisses colorées')] },
+  { id: 'outfit', group: 'tenue', label: 'Tenue', thumb: BUST, options: [o('sweat', 'Sweat à capuche'), o('tshirt', 'T-shirt'), o('chemise', 'Chemise'), o('veste', 'Veste'), o('colroule', 'Col roulé'), o('pullbiblio', 'Pull de la bibliothèque', lock('culture', 'bronze')), o('vestescene', 'Veste de scène', lock('oral', 'argent'))] },
+  { id: 'outfitColor', group: 'tenue', label: 'Couleur de la tenue et du couvre-chef', color: true, options: OUTC },
+  { id: 'accTete', group: 'accessoires', label: 'Sur la tête', thumb: '20 6 160 200', options: [o('aucun', 'Aucun'), o('casque', 'Casque audio'), o('laurier', 'Couronne de laurier', lock('maitrise', 'or'))] },
+  { id: 'accOreilles', group: 'accessoires', label: 'Aux oreilles', thumb: '40 48 130 130', options: [o('aucun', 'Aucun'), o('puces', 'Puces'), o('anneaux', 'Anneaux'), o('plume', 'Plume de poète', lock('poesie', 'bronze'))] },
+  { id: 'accBuste', group: 'accessoires', label: 'Sur la tenue', thumb: BUST, options: [o('aucun', 'Aucun'), o('collier', 'Collier fin'), o('badge', 'Badge « Accords parfaits »', lock('grammaire', 'bronze')), o('marque', 'Marque-page', lock('lexique', 'bronze')), o('stylo', 'Stylo-plume', lock('expression', 'bronze')), o('micro', 'Micro-cravate', lock('oral', 'bronze')), o('sablier', 'Épinglette sablier', lock('perseverance', 'argent')), o('etoile', 'Étoile de mémoire', lock('memorisation', 'argent'))] },
+  { id: 'decor', group: 'decor', label: 'Décor', thumb: FULL, options: [o('bleu', 'Bleu ciel'), o('vert', 'Vert sauge'), o('mauve', 'Mauve'), o('terre', 'Terre cuite'), o('sable', 'Sable'), o('biblio', 'Bibliothèque', lock('culture', 'argent')), o('carnet', 'Carnet de vers', lock('poesie', 'argent')), o('scene', 'Scène de théâtre', lock('oral', 'or')), o('nuit', 'Nuit étoilée', lock('memorisation', 'platine'))] },
+];
+const CAT = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
+const opt = (cat, id) => CAT[cat].options.find((x) => x.id === id);
+const DEFAULT = { schema: 'mbf-avatar/1', face: 'ovale', skin: 's4', brows: 'naturels', mouth: 'sourire', details: 'aucun', facial: 'aucune', hair: 'court', hairColor: 'h2', headwear: 'aucun', eyes: 'amande', eyeColor: 'e2', glasses: 'aucune', outfit: 'sweat', outfitColor: 'o1', accTete: 'aucun', accOreilles: 'aucun', accBuste: 'aucun', decor: 'bleu' };
+
+/* Validation : tout identifiant inconnu ou verrouillé revient à la valeur par défaut (préfigure la lecture depuis le compte). */
+function validateAvatar(input, unlocked) {
+  const out = { schema: 'mbf-avatar/1' };
+  for (const c of CATEGORIES) {
+    const v = input && typeof input[c.id] === 'string' ? opt(c.id, input[c.id]) : null;
+    out[c.id] = v && (!v.unlock || unlocked.has(c.id + ':' + v.id)) ? v.id : DEFAULT[c.id];
+  }
+  return out;
+}
+
+/* ---------- Styles graphiques (propositions) ---------- */
+const THEMES = {
+  pastel: { id: 'pastel', name: 'A · Pastel doux', short: 'Pastel', sw: 0, outline: 'none', shade: 0.12, gloss: true, dark: false,
+    text: 'Aplats doux, ombres légères, palette de la charte du moteur. Calme et lisible, s\'accorde directement avec le tableau de bord.',
+    points: ['Cohérent avec les couleurs actuelles', 'Très lisible en petit (trophées, liste)', 'Risque : un peu sage pour certains élèves'] },
+  encre: { id: 'encre', name: 'B · Trait encré', short: 'Encré', sw: 2.2, outline: '#1f2a36', shade: 0, gloss: false, dark: false,
+    text: 'Contour noir façon roman graphique, couleurs franches sans dégradé. Style affirmé, proche de l\'illustration éditoriale.',
+    points: ['Identité forte, « carnet de lecture »', 'Excellente impression et contraste', 'Risque : plus chargé sur téléphone'] },
+  neon: { id: 'neon', name: 'C · Nuit néon', short: 'Néon', sw: 0, outline: 'none', shade: 0.18, gloss: true, dark: true, rim: '#9fe3ff',
+    text: 'Fond sombre, liseré lumineux, couleurs vives. Ambiance proche des jeux et applications que les lycéens utilisent.',
+    points: ['Le plus « attractif » pour 15-18 ans', 'Met en valeur les récompenses débloquées', 'Risque : s\'écarte de la charte claire du moteur'] },
+};
+
+/* ---------- Géométrie de la tête ---------- */
+const FACE = { ovale: { w: 38, t: 52, c: 148 }, rond: { w: 42, t: 56, c: 147 }, carre: { w: 38, t: 52, c: 148 }, coeur: { w: 41, t: 52, c: 150 }, long: { w: 34, t: 48, c: 152 }, diamant: { w: 39, t: 52, c: 150 } };
+const ell = (cx, cy, rx, ry) => `M${cx - rx},${cy} A${rx},${ry} 0 1,0 ${cx + rx},${cy} A${rx},${ry} 0 1,0 ${cx - rx},${cy} Z`;
+function facePath(shape, g) {
+  const { w, t, c } = g, L = 100 - w, R = 100 + w;
+  switch (shape) {
+    case 'rond': return ell(100, 102, 42, 45);
+    case 'long': return ell(100, 100, 34, 52);
+    case 'carre': return `M${L},70 Q${L},${t} ${L + 16},${t} L${R - 16},${t} Q${R},${t} ${R},70 L${R},116 Q${R},${c - 2} 100,${c} Q${L},${c - 2} ${L},116 Z`;
+    case 'coeur': return `M${L},84 Q${L},${t} 100,${t} Q${R},${t} ${R},84 Q${R},118 100,${c} Q${L},118 ${L},84 Z`;
+    case 'diamant': return `M100,${t} Q${R - 8},${t + 4} ${R},94 Q${R - 6},128 100,${c} Q${L + 6},128 ${L},94 Q${L + 8},${t + 4} 100,${t} Z`;
+    default: return ell(100, 100, 38, 48);
+  }
+}
+
+/* ---------- Rendu par calques ---------- */
+let UID = 0;
+function renderAvatar(st, theme, opts = {}) {
+  const T = THEMES[theme] || THEMES.pastel, u = 'av' + (++UID);
+  const g = FACE[st.face] || FACE.ovale, { w, t, c } = g, L = 100 - w, R = 100 + w;
+  const skin = opt('skin', st.skin).c, hair = opt('hairColor', st.hairColor).c, eye = opt('eyeColor', st.eyeColor).c, cloth = opt('outfitColor', st.outfitColor).c;
+  const ol = T.sw ? ` stroke="${T.outline}" stroke-width="${T.sw}" stroke-linejoin="round"` : '';
+  const ey = st.face === 'long' ? 98 : 100, dx = Math.round(w * 0.4), m = c - 22, neckTop = c - 18;
+  const skinShade = mix(skin, '#3a1f14', 0.28), lip = mix(skin, '#8a3a3a', 0.45), hairDark = mix(hair, '#000', 0.35);
+  const covered = st.headwear === 'foulard';
+  const L_ = []; // calques, dans l'ordre
+  const BODY = { decor: 0, tenue: -8, 'accessoire-tenue': -8, cou: 0 };
+  const add = (layer, svg) => { if (!svg) return; const dy = layer in BODY ? BODY[layer] : 10; L_.push(`<g data-calque="${layer}"${dy ? ` transform="translate(0,${dy})"` : ''}>${svg}</g>`); };
+
+  /* 1. Décor */
+  add('decor', decor(st.decor, T, u));
+  /* 2. Arrière des cheveux */
+  if (!covered) add('cheveux-arriere', hairBack(st.hair, { w, t, c, L, R, hair, hairDark, ol, T }));
+  /* 3. Tenue */
+  add('tenue', outfit(st.outfit, { cloth, skin, ol, T }));
+  /* 4. Cou */
+  add('cou', `<path d="M${100 - 12},${neckTop + 10} L${100 + 12},${neckTop + 10} L${100 + 13},175 Q100,182 ${100 - 13},175 Z" fill="${skin}"${ol}/><path d="M${100 - 12},${neckTop + 10} Q100,${neckTop + 24} ${100 + 12},${neckTop + 10} Z" fill="#000" opacity="${Math.max(T.shade, 0.08) * 1.4}"/>`);
+  /* 5. Foulard (arrière) */
+  if (covered) add('couvre-chef-arriere', `<path d="M${L - 12},${t + 12} C${L - 18},${t - 30} ${R + 18},${t - 30} ${R + 12},${t + 12} C${R + 16},${c - 6} ${R + 26},178 ${R + 40},192 Q100,214 ${L - 40},192 C${L - 26},178 ${L - 16},${c - 6} ${L - 12},${t + 12} Z" fill="${cloth}"${ol}/><path d="M${L - 4},${c - 10} Q100,${c + 30} ${R + 4},${c - 10}" fill="none" stroke="#000" stroke-opacity=".12" stroke-width="3"/>`);
+  /* 6. Oreilles */
+  if (!covered) add('oreilles', `<circle cx="${L}" cy="104" r="8" fill="${skin}"${ol}/><circle cx="${R}" cy="104" r="8" fill="${skin}"${ol}/><path d="M${L - 3},101 q3,4 0,7" stroke="${skinShade}" stroke-width="1.5" fill="none"/><path d="M${R + 3},101 q-3,4 0,7" stroke="${skinShade}" stroke-width="1.5" fill="none"/>`);
+  /* 7. Visage */
+  const fp = facePath(st.face, g);
+  add('visage', `<path d="${fp}" fill="${skin}"${ol}/>` + (T.rim ? `<path d="${fp}" fill="none" stroke="${T.rim}" stroke-width="1.4" stroke-opacity=".75"/>` : ''));
+  /* 8. Détails de peau */
+  add('details', details(st.details, { ey, dx, skin, T }));
+  /* 9. Yeux */
+  add('yeux', eyes(st.eyes, { ey, dx, eye, u }));
+  /* 10. Sourcils */
+  add('sourcils', brows(st.brows, { ey, dx, color: covered ? mix(hair, '#000', 0.2) : hairDark }));
+  /* 11. Nez et bouche */
+  add('nez', `<path d="M${98},${ey + 9} Q${95},${ey + 16} ${100},${ey + 17} Q${104},${ey + 17} ${105},${ey + 14}" stroke="${skinShade}" stroke-width="1.6" fill="none" stroke-linecap="round"/>`);
+  add('bouche', mouth(st.mouth, { m, lip }));
+  /* 12. Pilosité */
+  add('pilosite', facial(st.facial, { w, c, m, L, R, hair }));
+  /* 13. Avant des cheveux */
+  if (!covered) add('cheveux-avant', hairFront(st.hair, { w, t, c, L, R, hair, hairDark, ol, T }));
+  /* 14. Couvre-chef */
+  add('couvre-chef', headwear(st.headwear, { w, t, c, L, R, cloth, ol, fp }));
+  /* 15. Lunettes */
+  add('lunettes', glasses(st.glasses, { ey, dx, L, R, cloth }));
+  /* 16. Accessoires (trois emplacements) */
+  add('accessoire-oreilles', accEars(st.accOreilles, { L, R, t, covered }));
+  add('accessoire-tete', accHead(st.accTete, { L, R, t, w }));
+  add('accessoire-tenue', accBust(st.accBuste, { cloth }));
+
+  const vb = opts.viewBox || FULL, label = opts.label || describe(st);
+  return `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${esc(label)}"><defs><clipPath id="${u}-cadre"><rect width="200" height="240" rx="26"/></clipPath></defs><g clip-path="url(#${u}-cadre)">${L_.join('')}</g></svg>`;
+}
+
+function decor(id, T, u) {
+  const plain = { bleu: '#dce8f2', vert: '#dfebdd', mauve: '#e8e0f2', terre: '#f0dcd2', sable: '#efe6d4' };
+  if (plain[id]) { const bg = T.dark ? mix(plain[id], '#0d1220', 0.82) : plain[id]; return `<rect width="200" height="240" fill="${bg}"/><circle cx="100" cy="104" r="76" fill="${T.dark ? mix(plain[id], '#0d1220', 0.6) : mix(plain[id], '#fff', 0.45)}"/>`; }
+  if (id === 'biblio') {
+    let s = '<rect width="200" height="240" fill="#efe3cf"/>'; const cols = ['#8c3b3b', '#405c76', '#466b53', '#c99a2e', '#65517e', '#9a5e47', '#2f4a7a'];
+    [12, 76, 140].forEach((y, r) => { let x = 4, k = r; while (x < 196) { const bw = 8 + ((k * 7) % 6), bh = 34 + ((k * 13) % 12); s += `<rect x="${x}" y="${y + 48 - bh}" width="${bw}" height="${bh}" rx="1.5" fill="${cols[k % cols.length]}"/>`; x += bw + 1.5; k++; } s += `<rect x="0" y="${y + 48}" width="200" height="6" fill="#a47d50"/>`; });
+    return s;
+  }
+  if (id === 'carnet') { let s = '<rect width="200" height="240" fill="#fbf8ef"/>'; for (let y = 26; y < 240; y += 16) s += `<line x1="0" y1="${y}" x2="200" y2="${y}" stroke="#b9d0e6" stroke-width="1"/>`; s += '<line x1="24" y1="0" x2="24" y2="240" stroke="#e3a0a0" stroke-width="1.5"/>'; for (const y of [24, 40, 56, 200, 216]) s += `<path d="M30,${y - 3} q6,-5 12,0 t12,0 t12,0 t12,0" stroke="#5a6878" stroke-width="1.2" fill="none" opacity=".55"/>`; return s; }
+  if (id === 'scene') { return '<rect width="200" height="240" fill="#2a1a26"/><ellipse cx="100" cy="150" rx="92" ry="120" fill="#fff4d6" opacity=".14"/><path d="M0,0 L48,0 C40,70 54,150 30,240 L0,240 Z" fill="#8c1f2f"/><path d="M200,0 L152,0 C160,70 146,150 170,240 L200,240 Z" fill="#8c1f2f"/><path d="M14,0 C10,80 20,160 8,240 M34,0 C28,80 38,160 22,240 M186,0 C190,80 180,160 192,240 M166,0 C172,80 162,160 178,240" stroke="#5e1420" stroke-width="2" fill="none"/><path d="M0,0 H200 V16 Q190,26 180,16 Q170,26 160,16 Q150,26 140,16 Q130,26 120,16 Q110,26 100,16 Q90,26 80,16 Q70,26 60,16 Q50,26 40,16 Q30,26 20,16 Q10,26 0,16 Z" fill="#a3283a"/>'; }
+  if (id === 'nuit') { let s = '<rect width="200" height="240" fill="#1d2547"/><circle cx="160" cy="40" r="16" fill="#f6eec8"/><circle cx="167" cy="35" r="14" fill="#1d2547"/>'; for (let i = 0; i < 26; i++) { const x = (i * 73) % 196 + 2, y = (i * 47) % 230 + 5, r = i % 5 === 0 ? 1.8 : 1; s += `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity="${0.5 + (i % 3) * 0.2}"/>`; } return s; }
+  return '';
+}
+
+function cap(G, sideY, hl, v, part = 0) { const { L, R, t } = G; return `M${L - 3},${sideY} C${L - 8},${t - 26 - v} ${R + 8},${t - 26 - v} ${R + 3},${sideY} C${R + 1},${hl + 8} ${R - 12 + part},${hl} ${100 + part},${hl} C${L + 12 + part},${hl} ${L - 1},${hl + 8} ${L - 3},${sideY} Z`; }
+const shine = (G) => G.T.gloss ? `<path d="M${G.L + 12},${G.t + 8} Q100,${G.t - 4} ${G.R - 16},${G.t + 6}" stroke="#fff" stroke-opacity=".22" stroke-width="3" fill="none" stroke-linecap="round"/>` : '';
+function hairBack(id, G) {
+  const { L, R, t, c, w, hair, ol } = G;
+  switch (id) {
+    case 'afro': { let s = `<circle cx="100" cy="${t + 32}" r="${w + 28}" fill="${hair}"${ol}/>`; for (let a = 0; a < 360; a += 24) { const r = w + 26, x = 100 + r * Math.cos(a * Math.PI / 180), y = t + 32 + r * Math.sin(a * Math.PI / 180); s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="9" fill="${hair}"/>`; } return s; }
+    case 'milong': return `<path d="M${L - 7},${t + 18} Q${L - 12},${c + 8} ${L - 5},${c + 22} L${R + 5},${c + 22} Q${R + 12},${c + 8} ${R + 7},${t + 18} Z" fill="${hair}"${ol}/>`;
+    case 'carre': return `<path d="M${L - 9},${t + 16} Q${L - 13},${c - 8} ${L - 3},${c - 2} L${R + 3},${c - 2} Q${R + 13},${c - 8} ${R + 9},${t + 16} Z" fill="${hair}"${ol}/>`;
+    case 'long': return `<path d="M${L - 8},${t + 16} C${L - 24},${c} ${L - 4},${c + 22} ${L - 18},206 L${R + 18},206 C${R + 4},${c + 22} ${R + 24},${c} ${R + 8},${t + 16} Z" fill="${hair}"${ol}/>`;
+    case 'locks': { let s = ''; for (let i = -5; i <= 5; i++) { const x = 100 + i * (w + 10) / 5; s += `<path d="M${x.toFixed(1)},${t + 8} C${(x + i * 3).toFixed(1)},${t + 60} ${(x + i * 5).toFixed(1)},${c} ${(x + i * 4).toFixed(1)},${196 - Math.abs(i) * 4}" stroke="${hair}" stroke-width="7" stroke-linecap="round" fill="none"/>`; } return s; }
+    case 'chignon': return `<circle cx="100" cy="${t - 16}" r="15" fill="${hair}"${ol}/>`;
+    case 'queue': return `<path d="M${R - 6},${t + 8} C${R + 32},${t + 18} ${R + 28},${c + 10} ${R + 12},${c + 34} C${R + 14},${c + 2} ${R + 8},${t + 32} ${R - 8},${t + 24} Z" fill="${hair}"${ol}/>`;
+    default: return '';
+  }
+}
+function hairFront(id, G) {
+  const { L, R, t, w, hair, hairDark, ol } = G, f = (d, extra = '') => `<path d="${d}" fill="${hair}"${ol}${extra}/>`;
+  switch (id) {
+    case 'rase': return '';
+    case 'tondu': return f(cap(G, 88, t + 8, -8), ' opacity=".8"') + `<path d="${cap(G, 88, t + 8, -8)}" fill="none" stroke="${hairDark}" stroke-opacity=".25" stroke-dasharray="1 2.5" stroke-width="1.2"/>`;
+    case 'court': return f(cap(G, 96, t + 12, 0)) + `<path d="M94,${t + 12} Q104,${t + 20} 116,${t + 14} Q106,${t + 10} 94,${t + 12} Z" fill="${hair}"/>` + shine(G);
+    case 'volume': return f(cap(G, 86, t + 10, -2)) + f(`M${L + 4},${t + 6} C${L + 6},${t - 30} ${R + 6},${t - 34} ${R - 2},${t + 2} Q100,${t - 6} ${L + 4},${t + 6} Z`) + shine(G);
+    case 'boucles': { let s = f(cap(G, 98, t + 14, 2)); for (let a = 190; a <= 350; a += 20) { const r = w + 4, x = 100 + r * Math.cos(a * Math.PI / 180), y = t + 26 + (r + 2) * Math.sin(a * Math.PI / 180); s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="9" fill="${hair}"${ol}/>`; } return s; }
+    case 'afro': return f(cap(G, 94, t + 10, 6));
+    case 'milong': return f(cap(G, 120, t + 16, 4, -10)) + f(`M${100 - 10},${t + 16} Q${L + 6},${t + 22} ${L + 2},${t + 46} Q${L - 2},${t + 20} ${100 - 10},${t + 6} Z`) + shine(G);
+    case 'carre': return f(cap(G, 128, t + 18, 3)) + f(`M${L + 2},${t + 4} L${R - 2},${t + 4} L${R - 2},${t + 20} Q100,${t + 25} ${L + 2},${t + 20} Z`) + shine(G);
+    case 'long': return f(cap(G, 124, t + 16, 5, 8)) + shine(G);
+    case 'locks': { let s = f(cap(G, 104, t + 12, 6)); for (const x of [L + 2, R - 2]) s += `<path d="M${x},${t + 20} L${x},${t + 66}" stroke="${hair}" stroke-width="7" stroke-linecap="round"/>`; return s; }
+    case 'chignon': return f(cap(G, 92, t + 12, 2)) + shine(G);
+    case 'queue': return f(cap(G, 94, t + 12, 2, 6)) + shine(G);
+    default: return '';
+  }
+}
+function outfit(id, P) {
+  const { cloth, skin, ol } = P, dark = mix(cloth, '#000', 0.22), light = mix(cloth, '#fff', 0.35);
+  const body = (fill) => `<path d="M24,252 C26,200 58,182 100,180 C142,182 174,200 176,252 Z" fill="${fill}"${ol}/>`;
+  const neckV = `<path d="M87,180 Q100,198 113,180 Z" fill="${skin}"/>`;
+  switch (id) {
+    case 'tshirt': return body(cloth) + neckV + `<path d="M86,180 Q100,200 114,180" stroke="${dark}" stroke-width="3" fill="none"/>`;
+    case 'chemise': return body(cloth) + neckV + `<path d="M87,178 L100,198 L80,200 Z M113,178 L100,198 L120,200 Z" fill="${light}"${ol}/><line x1="100" y1="198" x2="100" y2="240" stroke="${dark}" stroke-width="1.5"/>` + [208, 222, 236].map((y) => `<circle cx="100" cy="${y}" r="1.8" fill="${dark}"/>`).join('');
+    case 'veste': return body(cloth) + `<path d="M88,180 L100,240 L112,180 Z" fill="#eee6d8"/>` + neckV + `<path d="M88,180 L76,206 L90,214 L100,240 L94,190 Z M112,180 L124,206 L110,214 L100,240 L106,190 Z" fill="${dark}"${ol}/>`;
+    case 'colroule': return body(cloth) + `<rect x="86" y="170" width="28" height="18" rx="7" fill="${dark}"${ol}/><path d="M88,176 H112 M88,181 H112" stroke="${cloth}" stroke-width="1.2"/>`;
+    case 'pullbiblio': return body('#6a4a3a') + `<path d="M86,180 Q100,196 114,180" stroke="#4a3328" stroke-width="5" fill="none"/>` + neckV + `<g transform="translate(116,206)"><rect x="0" y="0" width="22" height="16" rx="2" fill="#efe3cf"/><path d="M11,1 V15" stroke="#6a4a3a" stroke-width="1.4"/><path d="M3,5 H9 M3,9 H9 M13,5 H19 M13,9 H19" stroke="#a47d50" stroke-width="1.1"/></g>` + [30, 50, 150, 170].map((x) => `<path d="M${x},240 V${x < 100 ? 222 : 222}" stroke="#4a3328" stroke-width="1" opacity=".5"/>`).join('');
+    case 'vestescene': return body('#5d1a2c') + `<path d="M88,180 L100,240 L112,180 Z" fill="#1f1a1c"/>` + neckV + `<path d="M88,180 L76,206 L90,214 L100,240 L94,190 Z M112,180 L124,206 L110,214 L100,240 L106,190 Z" fill="#7a2840"${ol}/><path d="M76,206 L90,214 L100,240 M124,206 L110,214 L100,240" stroke="#d4b15a" stroke-width="1.6" fill="none"/>` + [214, 228].map((y) => `<circle cx="112" cy="${y}" r="2.2" fill="#d4b15a"/>`).join('');
+    default: return `<path d="M68,188 Q100,166 132,188 Q120,202 100,202 Q80,202 68,188 Z" fill="${dark}"${ol}/>` + body(cloth) + neckV + `<path d="M86,180 Q100,198 114,180" stroke="${dark}" stroke-width="3" fill="none"/><path d="M93,196 L91,222 M107,196 L109,222" stroke="${light}" stroke-width="2" stroke-linecap="round"/><path d="M60,226 Q100,234 140,226" stroke="${dark}" stroke-width="1.5" fill="none" opacity=".6"/>`;
+  }
+}
+function details(id, P) {
+  const { ey, dx, skin, T } = P, dot = mix(skin, '#3a1f14', 0.4);
+  let s = T.gloss && !T.dark ? `<ellipse cx="${100 - dx - 2}" cy="${ey + 15}" rx="7" ry="4" fill="#e88" opacity=".14"/><ellipse cx="${100 + dx + 2}" cy="${ey + 15}" rx="7" ry="4" fill="#e88" opacity=".14"/>` : '';
+  if (id === 'joues') s += `<ellipse cx="${100 - dx - 2}" cy="${ey + 15}" rx="8" ry="4.5" fill="#e0707a" opacity=".3"/><ellipse cx="${100 + dx + 2}" cy="${ey + 15}" rx="8" ry="4.5" fill="#e0707a" opacity=".3"/>`;
+  if (id === 'taches') for (const [x, y] of [[-14, 10], [-10, 13], [-17, 14], [-12, 17], [-7, 11], [14, 10], [10, 13], [17, 14], [12, 17], [7, 11], [-3, 8], [3, 8]]) s += `<circle cx="${100 + x}" cy="${ey + y}" r="0.9" fill="${dot}" opacity=".7"/>`;
+  if (id === 'grain') s += `<circle cx="${100 + dx + 6}" cy="${ey + 22}" r="1.3" fill="${dot}"/>`;
+  return s;
+}
+function eyes(id, P) {
+  const { ey, dx, eye, u } = P; let s = '';
+  for (const [k, x] of [['g', 100 - dx], ['d', 100 + dx]]) {
+    if (id === 'rieurs') { s += `<path d="M${x - 7},${ey + 1} Q${x},${ey - 6} ${x + 7},${ey + 1}" stroke="#2a2020" stroke-width="2.2" fill="none" stroke-linecap="round"/>`; continue; }
+    const shape = id === 'ronds' ? ell(x, ey, 6.5, 5.6) : id === 'etires' ? `M${x - 9},${ey + 1} Q${x - 1},${ey - 6} ${x + 9},${ey - 2} Q${x + 1},${ey + 4} ${x - 9},${ey + 1} Z` : `M${x - 8},${ey} Q${x},${ey - 7} ${x + 8},${ey} Q${x},${ey + 5.5} ${x - 8},${ey} Z`;
+    const id2 = `${u}-oeil-${k}`;
+    s += `<clipPath id="${id2}"><path d="${shape}"/></clipPath><path d="${shape}" fill="#fbfaf7"/><g clip-path="url(#${id2})"><circle cx="${x}" cy="${ey}" r="4" fill="${eye}"/><circle cx="${x}" cy="${ey}" r="1.9" fill="#141414"/><circle cx="${x + 1.3}" cy="${ey - 1.3}" r="1" fill="#fff"/></g><path d="${shape}" fill="none" stroke="#2a2020" stroke-width="1.1"/>`;
+  }
+  return s;
+}
+function brows(id, P) {
+  const { ey, dx, color } = P, y = ey - 11; let s = '';
+  for (const sgn of [-1, 1]) {
+    const x = 100 + sgn * dx, a = x - 8 * sgn, b = x + 8 * sgn;
+    const d = id === 'arques' ? `M${a},${y + 2} Q${x},${y - 6} ${b},${y + 1}` : id === 'droits' ? `M${a},${y} L${b},${y - 1}` : `M${a},${y + 1} Q${x},${y - 3} ${b},${y}`;
+    s += `<path d="${d}" stroke="${color}" stroke-width="${id === 'epais' ? 3.8 : id === 'fins' ? 1.5 : 2.6}" fill="none" stroke-linecap="round"/>`;
+  }
+  return s;
+}
+function mouth(id, P) {
+  const { m, lip } = P;
+  switch (id) {
+    case 'grand': return `<path d="M90,${m} Q100,${m + 12} 110,${m} Z" fill="#6b2b2b"/><path d="M91.5,${m + 0.5} Q100,${m + 4} 108.5,${m + 0.5} Z" fill="#fff"/>`;
+    case 'calme': return `<path d="M93,${m + 2} Q100,${m + 3.5} 107,${m + 2}" stroke="${lip}" stroke-width="2.4" fill="none" stroke-linecap="round"/>`;
+    case 'confiant': return `<path d="M92,${m + 2} Q101,${m + 5} 109,${m - 1}" stroke="${lip}" stroke-width="2.4" fill="none" stroke-linecap="round"/>`;
+    default: return `<path d="M92,${m} Q100,${m + 7} 108,${m}" stroke="${lip}" stroke-width="2.4" fill="none" stroke-linecap="round"/>`;
+  }
+}
+function facial(id, P) {
+  const { m, c, L, R, hair } = P;
+  const jaw = `M${L + 1},108 Q${L + 4},${c + 2} 100,${c + 3} Q${R - 4},${c + 2} ${R - 1},108 Q${R - 8},${m + 6} 100,${m + 10} Q${L + 8},${m + 6} ${L + 1},108 Z`;
+  const mous = `<path d="M90,${m - 3} Q100,${m - 9} 110,${m - 3} Q100,${m - 4} 90,${m - 3} Z" fill="${hair}"/>`;
+  switch (id) {
+    case 'duvet': return `<path d="${jaw}" fill="${hair}" opacity=".28"/><path d="M90,${m - 3} Q100,${m - 8} 110,${m - 3} Q100,${m - 4} 90,${m - 3} Z" fill="${hair}" opacity=".3"/>`;
+    case 'barbe': return `<path d="${jaw}" fill="${hair}" opacity=".95"/>` + mous;
+    case 'moustache': return mous;
+    case 'bouc': return `<ellipse cx="100" cy="${m + 11}" rx="6" ry="5" fill="${hair}"/>` + mous;
+    default: return '';
+  }
+}
+function headwear(id, P) {
+  const { L, R, t, cloth, ol, fp } = P, dark = mix(cloth, '#000', 0.22);
+  switch (id) {
+    case 'bonnet': return `<path d="M${L - 4},${t + 18} C${L - 6},${t - 32} ${R + 6},${t - 32} ${R + 4},${t + 18} Z" fill="${cloth}"${ol}/><rect x="${L - 6}" y="${t + 8}" width="${R - L + 12}" height="14" rx="6" fill="${dark}"${ol}/>`;
+    case 'casquette': return `<path d="M${L - 2},${t + 16} C${L - 4},${t - 28} ${R + 4},${t - 28} ${R + 2},${t + 16} Z" fill="${cloth}"${ol}/><path d="M${L + 2},${t + 14} Q100,${t + 4} ${R + 30},${t + 18} Q${R + 10},${t + 26} ${L + 2},${t + 20} Z" fill="${dark}"${ol}/><circle cx="100" cy="${t - 12}" r="2.4" fill="${dark}"/>`;
+    case 'foulard': return `<path d="${fp}" fill="none" stroke="${cloth}" stroke-width="7"/><path d="M${L - 6},${t + 30} C${L - 10},${t - 26} ${R + 10},${t - 26} ${R + 6},${t + 30}" fill="none" stroke="${cloth}" stroke-width="12"/>`;
+    case 'bandeau': return `<path d="M${L - 1},${t + 16} Q100,${t - 4} ${R + 1},${t + 16}" stroke="${cloth}" stroke-width="7" fill="none" stroke-linecap="round"/>`;
+    default: return '';
+  }
+}
+function glasses(id, P) {
+  if (id === 'aucune') return '';
+  const { ey, dx, L, R, cloth } = P; const frame = id === 'fines' ? '#b59a5a' : id === 'epaisses' ? cloth : '#2b2b2b';
+  const sw = id === 'fines' ? 1.1 : id === 'epaisses' ? 3.2 : 1.8; let lens = '';
+  for (const x of [100 - dx, 100 + dx]) {
+    if (id === 'rondes') lens += `<circle cx="${x}" cy="${ey}" r="9.5"/>`;
+    else if (id === 'papillon') { const s = x < 100 ? -1 : 1; lens += `<path d="M${x - 11 * s},${ey - 2} Q${x - 10 * s},${ey + 8} ${x},${ey + 8} Q${x + 10 * s},${ey + 8} ${x + 11 * s},${ey - 8} Q${x},${ey - 8} ${x - 11 * s},${ey - 2} Z"/>`; }
+    else if (id === 'fines') lens += `<ellipse cx="${x}" cy="${ey}" rx="10" ry="7.5"/>`;
+    else lens += `<rect x="${x - 11}" y="${ey - 7.5}" width="22" height="15" rx="${id === 'epaisses' ? 5 : 3}"/>`;
+  }
+  return `<g fill="#ffffff" fill-opacity=".14" stroke="${frame}" stroke-width="${sw}" stroke-linejoin="round">${lens}</g><path d="M${100 - dx + 9},${ey - 1} Q100,${ey - 4} ${100 + dx - 9},${ey - 1}" stroke="${frame}" stroke-width="${sw}" fill="none"/><path d="M${100 - dx - 11},${ey - 2} L${L - 1},${ey + 1} M${100 + dx + 11},${ey - 2} L${R + 1},${ey + 1}" stroke="${frame}" stroke-width="${sw}"/>`;
+}
+function accEars(id, P) {
+  const { L, R, t, covered } = P, gold = '#d4b15a';
+  if (covered && id !== 'plume') return '';
+  switch (id) {
+    case 'puces': return `<circle cx="${L - 1}" cy="112" r="2.2" fill="${gold}"/><circle cx="${R + 1}" cy="112" r="2.2" fill="${gold}"/>`;
+    case 'anneaux': return `<circle cx="${L - 1}" cy="116" r="4.5" stroke="${gold}" stroke-width="1.6" fill="none"/><circle cx="${R + 1}" cy="116" r="4.5" stroke="${gold}" stroke-width="1.6" fill="none"/>`;
+    case 'plume': return `<path d="M${R + 4},${t + 46} C${R + 24},${t + 14} ${R + 32},${t - 6} ${R + 28},${t - 20} C${R + 14},${t - 6} ${R + 2},${t + 16} ${R + 4},${t + 46} Z" fill="#f6f1e6" stroke="#b9a77d" stroke-width="1.2"/><path d="M${R + 4},${t + 46} C${R + 12},${t + 20} ${R + 20},${t + 2} ${R + 27},${t - 18}" stroke="#8a7a5a" stroke-width="1.2" fill="none"/>`;
+    default: return '';
+  }
+}
+function accHead(id, P) {
+  const { L, R, t } = P;
+  if (id === 'casque') return `<path d="M${L - 7},104 C${L - 10},${t - 36} ${R + 10},${t - 36} ${R + 7},104" stroke="#2d2f36" stroke-width="5" fill="none"/><rect x="${L - 14}" y="93" width="12" height="23" rx="5" fill="#2d2f36"/><rect x="${R + 2}" y="93" width="12" height="23" rx="5" fill="#2d2f36"/><rect x="${L - 12}" y="97" width="3" height="15" rx="1.5" fill="#9fe3ff" opacity=".7"/>`;
+  if (id === 'laurier') { let s = ''; for (let i = 0; i < 7; i++) { const a = Math.PI * (1.08 + i * 0.065), r = 46, x = 100 + r * Math.cos(a), y = t + 30 + r * Math.sin(a), x2 = 200 - x; s += `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="6" ry="3" fill="#7a9a4a" transform="rotate(${(a * 180 / Math.PI + 60).toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})"/><ellipse cx="${x2.toFixed(1)}" cy="${y.toFixed(1)}" rx="6" ry="3" fill="#7a9a4a" transform="rotate(${(-a * 180 / Math.PI - 60).toFixed(0)} ${x2.toFixed(1)} ${y.toFixed(1)})"/>`; } return s + `<path d="M${L + 2},${t + 8} Q100,${t - 14} ${R - 2},${t + 8}" stroke="#5b7a35" stroke-width="1.6" fill="none"/>`; }
+  return '';
+}
+function accBust(id) {
+  const pin = (inner, fill, stroke) => `<g transform="translate(70,212)"><circle r="10" fill="${fill}" stroke="${stroke}" stroke-width="2"/>${inner}</g>`;
+  switch (id) {
+    case 'collier': return '<path d="M87,181 Q100,197 113,181" stroke="#d4b15a" stroke-width="1.3" fill="none"/><circle cx="100" cy="193" r="2.4" fill="#d4b15a"/>';
+    case 'badge': return pin('<text x="0" y="3.5" text-anchor="middle" font-size="10" font-weight="700" font-family="Georgia,serif" fill="#405c76">Aa</text>', '#fff', '#405c76');
+    case 'marque': return '<path d="M64,194 H74 V222 L69,216 L64,222 Z" fill="#c0574a" stroke="#8c3b3b" stroke-width="1"/><path d="M66,200 H72" stroke="#f3d6cf" stroke-width="1"/>';
+    case 'stylo': return '<rect x="60" y="204" width="22" height="16" rx="2" fill="#000" opacity=".18"/><rect x="68" y="190" width="5" height="20" rx="2" fill="#1f2a36"/><rect x="72" y="191" width="1.6" height="11" fill="#d4b15a"/>';
+    case 'micro': return '<rect x="110" y="186" width="3" height="7" fill="#555"/><circle cx="111.5" cy="196" r="3.6" fill="#222"/>';
+    case 'sablier': return pin('<path d="M-4,-6 H4 L0,0 L4,6 H-4 L0,0 Z" fill="#c99a2e"/>', '#efe1c4', '#8a6a2e');
+    case 'etoile': return pin('<path d="M0,-7 L2,-2 L7,-2 L3,1.5 L4.5,7 L0,3.8 L-4.5,7 L-3,1.5 L-7,-2 L-2,-2 Z" fill="#f2d36b" stroke="#b8942f" stroke-width=".8"/>', '#2f3a5e', '#b8942f');
+    default: return '';
+  }
+}
+function describe(st) {
+  const lab = (k) => opt(k, st[k]).label.toLowerCase();
+  const parts = ['visage ' + lab('face'), 'peau ' + lab('skin')];
+  if (st.headwear === 'foulard') parts.push('foulard ' + lab('outfitColor')); else parts.push(st.hair === 'rase' ? 'crâne rasé' : 'cheveux ' + lab('hair') + ' ' + lab('hairColor'));
+  parts.push('yeux ' + lab('eyeColor'));
+  if (st.glasses !== 'aucune') parts.push('lunettes ' + lab('glasses'));
+  parts.push(lab('outfit') + ' ' + lab('outfitColor'));
+  return 'Avatar : ' + parts.join(', ') + '.';
+}
+
+/* ---------- Interface ---------- */
+const presets = [
+  { face: 'coeur', skin: 's8', hair: 'afro', hairColor: 'h1', eyes: 'amande', eyeColor: 'e1', glasses: 'rondes', outfit: 'sweat', outfitColor: 'o9', accOreilles: 'anneaux', decor: 'terre', mouth: 'grand' },
+  { face: 'carre', skin: 's2', hair: 'volume', hairColor: 'h7', eyes: 'ronds', eyeColor: 'e6', details: 'taches', outfit: 'veste', outfitColor: 'o6', decor: 'bleu', mouth: 'confiant' },
+  { face: 'ovale', skin: 's5', hair: 'aucun', headwear: 'foulard', eyes: 'etires', eyeColor: 'e3', outfit: 'colroule', outfitColor: 'o3', decor: 'mauve', glasses: 'papillon', mouth: 'sourire' },
+  { face: 'long', skin: 's6', hair: 'locks', hairColor: 'h2', eyes: 'amande', eyeColor: 'e2', facial: 'duvet', outfit: 'tshirt', outfitColor: 'o2', accTete: 'casque', decor: 'vert', mouth: 'calme' },
+  { face: 'rond', skin: 's3', hair: 'carre', hairColor: 'h12', eyes: 'rieurs', eyeColor: 'e5', glasses: 'epaisses', outfit: 'chemise', outfitColor: 'o10', decor: 'sable', details: 'joues' },
+  { face: 'diamant', skin: 's10', hair: 'tondu', hairColor: 'h1', eyes: 'amande', eyeColor: 'e1', facial: 'barbe', outfit: 'sweat', outfitColor: 'o8', accOreilles: 'puces', decor: 'bleu', mouth: 'sourire' },
+];
+const ALL_LOCKED = new Set(CATEGORIES.flatMap((c) => c.options.filter((x) => x.unlock).map((x) => c.id + ':' + x.id)));
+const ui = { theme: 'pastel', group: 'visage', showLocked: true, simulate: false };
+let unlocked = new Set(); // aucun déblocage réel dans ce prototype
+let state = { ...DEFAULT };
+const $ = (id) => document.getElementById(id);
+const say = (msg) => { $('live').textContent = msg; };
+const lockText = (x) => { const [n] = NIVEAUX[x.unlock.niveau]; return `À débloquer · ${FAMILLES[x.unlock.famille]} · ${n}`; };
+
+function paint() {
+  $('preview').innerHTML = renderAvatar(state, ui.theme);
+  $('desc').textContent = describe(state);
+  $('json').textContent = JSON.stringify(state, null, 2);
+  for (const b of $('style-seg').children) b.setAttribute('aria-pressed', String(b.dataset.theme === ui.theme));
+  renderPanel();
+}
+function renderTabs() {
+  const tabs = $('tabs'); tabs.innerHTML = '';
+  for (const [id, label] of GROUPS) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'tab'; b.setAttribute('role', 'tab'); b.id = 'tab-' + id; b.textContent = label;
+    b.setAttribute('aria-selected', String(id === ui.group)); b.setAttribute('aria-controls', 'panel'); b.tabIndex = id === ui.group ? 0 : -1;
+    b.onclick = () => { ui.group = id; renderTabs(); renderPanel(); };
+    b.onkeydown = (e) => { const i = GROUPS.findIndex((g) => g[0] === ui.group); const n = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!n) return; e.preventDefault(); ui.group = GROUPS[(i + n + GROUPS.length) % GROUPS.length][0]; renderTabs(); renderPanel(); $('tab-' + ui.group).focus(); };
+    tabs.appendChild(b);
+  }
+  $('panel').setAttribute('aria-labelledby', 'tab-' + ui.group);
+}
+function available(c, x) { return !x.unlock || unlocked.has(c.id + ':' + x.id) || ui.simulate; }
+function choose(c, x) {
+  if (!available(c, x)) { say(`« ${x.label} » se débloquera par une réussite en ${FAMILLES[x.unlock.famille]} (niveau ${NIVEAUX[x.unlock.niveau][0].toLowerCase()}). La règle exacte reste à définir (AVATAR-04).`); return; }
+  state[c.id] = x.id; say(''); paint();
+  const again = document.querySelector(`[data-cat="${c.id}"][data-opt="${x.id}"]`); if (again) again.focus();
+}
+function renderPanel() {
+  const panel = $('panel'); panel.innerHTML = '';
+  for (const c of CATEGORIES.filter((k) => k.group === ui.group)) {
+    const fs = document.createElement('fieldset'); const lg = document.createElement('legend'); lg.textContent = c.label; fs.appendChild(lg);
+    if (c.color) {
+      const wrap = document.createElement('div'); wrap.className = 'swatches';
+      for (const x of c.options) { const b = document.createElement('button'); b.type = 'button'; b.className = 'sw'; b.style.background = x.c; b.dataset.cat = c.id; b.dataset.opt = x.id; b.setAttribute('aria-label', x.label); b.title = x.label; b.setAttribute('aria-pressed', String(state[c.id] === x.id)); b.onclick = () => choose(c, x); wrap.appendChild(b); }
+      const nm = document.createElement('p'); nm.className = 'swname'; nm.textContent = 'Choix : ' + opt(c.id, state[c.id]).label;
+      fs.append(wrap, nm);
+    } else {
+      const grid = document.createElement('div'); grid.className = 'opts';
+      for (const x of c.options) {
+        if (x.unlock && !ui.showLocked && !available(c, x)) continue;
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'opt'; b.dataset.cat = c.id; b.dataset.opt = x.id;
+        const isLocked = !available(c, x); if (isLocked) { b.classList.add('locked'); b.setAttribute('aria-disabled', 'true'); }
+        b.setAttribute('aria-pressed', String(state[c.id] === x.id));
+        const preview = { ...state, [c.id]: x.id }; if (c.id === 'hair' && preview.headwear === 'foulard') preview.headwear = 'aucun';
+        b.innerHTML = renderAvatar(preview, ui.theme, { viewBox: c.thumb, label: '' }).replace('role="img"', 'aria-hidden="true"') + `<span>${esc(x.label)}</span>` + (x.unlock ? `<span class="lvl">${esc(FAMILLES[x.unlock.famille])} · ${NIVEAUX[x.unlock.niveau][0]}</span>` : '');
+        if (x.unlock) { const lk = document.createElement('span'); lk.className = 'lock'; lk.style.background = NIVEAUX[x.unlock.niveau][1]; lk.textContent = isLocked ? '🔒' : '★'; lk.setAttribute('aria-hidden', 'true'); b.appendChild(lk); b.setAttribute('aria-label', x.label + ' — ' + lockText(x) + (isLocked ? '' : ' (aperçu simulé)')); }
+        b.onclick = () => choose(c, x); grid.appendChild(b);
+      }
+      fs.appendChild(grid);
+    }
+    panel.appendChild(fs);
+  }
+}
+const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+function randomize() {
+  const s = { schema: 'mbf-avatar/1' };
+  for (const c of CATEGORIES) {
+    const pool = c.options.filter((x) => available(c, x));
+    const none = pool.find((x) => /^aucun/.test(x.id));
+    const pNone = { facial: 0.6, glasses: 0.5, headwear: 0.8, accTete: 0.7, accOreilles: 0.5, accBuste: 0.6, details: 0.5 }[c.id];
+    s[c.id] = (none && pNone && Math.random() < pNone) ? none.id : pick(pool).id;
+  }
+  state = s; say(''); paint();
+}
+function renderProposals() {
+  const host = $('props'); host.innerHTML = '';
+  for (const T of Object.values(THEMES)) {
+    const card = document.createElement('article'); card.className = 'prop';
+    const all = new Set(ALL_LOCKED);
+    const gal = presets.slice(0, 4).map((p, i) => renderAvatar(validateAvatar({ ...DEFAULT, ...p, ...(i === 3 ? { accBuste: 'etoile' } : {}), ...(i === 1 ? { decor: 'biblio' } : {}) }, all), T.id)).join('');
+    card.innerHTML = `<h3>${esc(T.name)}</h3><div class="gallery">${gal}</div><p>${esc(T.text)}</p><ul>${T.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul>`;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'btn'; b.textContent = 'Essayer ce style dans le créateur';
+    b.onclick = () => { ui.theme = T.id; paint(); $('preview').scrollIntoView({ behavior: 'smooth', block: 'center' }); say('Style « ' + T.name + ' » appliqué à l\'aperçu.'); };
+    card.appendChild(b); host.appendChild(card);
+  }
+}
+function init() {
+  const seg = $('style-seg');
+  for (const T of Object.values(THEMES)) { const b = document.createElement('button'); b.type = 'button'; b.dataset.theme = T.id; b.textContent = T.short; b.title = T.name; b.onclick = () => { ui.theme = T.id; paint(); }; seg.appendChild(b); }
+  $('random').onclick = randomize;
+  $('reset').onclick = () => { state = { ...DEFAULT }; say('Avatar remis à zéro.'); paint(); };
+  $('show-locked').onchange = (e) => { ui.showLocked = e.target.checked; renderPanel(); };
+  $('simulate').onchange = (e) => { ui.simulate = e.target.checked; if (!ui.simulate) state = validateAvatar(state, unlocked); say(ui.simulate ? 'Aperçu enseignante : les récompenses à venir sont essayables. Rien n\'est réellement débloqué.' : ''); paint(); };
+  $('layers').innerHTML = ['Décor', 'Arrière des cheveux', 'Tenue', 'Cou', 'Couvre-chef (arrière)', 'Oreilles', 'Visage', 'Détails de peau', 'Yeux', 'Sourcils', 'Nez et bouche', 'Pilosité', 'Avant des cheveux', 'Couvre-chef', 'Lunettes', 'Accessoires : oreilles, tête, tenue'].map((x) => `<li>${x}</li>`).join('');
+  $('fams').innerHTML = Object.values(FAMILLES).map((f) => `<span>${f}</span>`).join('');
+  renderTabs(); renderProposals(); paint();
+}
+init();
+</script>
+</body>
+</html>
