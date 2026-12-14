@@ -198,7 +198,7 @@ function correction(){
  let h=&#x27;&lt;h3&gt;Correction&lt;/h3&gt;&#x27;;
  const vt=r.okVT;
  const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=&gt;&#x27;« &#x27;+esc(q.tokens[k])+&#x27; »&#x27;).join(&#x27;, &#x27;)} pouvait être sélectionné ou non.`:&#x27;&#x27;;
- h+=`&lt;p class=&quot;${vt?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${vt?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;${q.temps?&#x27;Verbes et temps&#x27;:&#x27;Verbes conjugués&#x27;}&lt;/b&gt; — verbes attendus : ${q.verbes.map(v=&gt;&#x27;« &#x27;+v.map(k=&gt;esc(q.tokens[k])).join(&#x27; … &#x27;)+&#x27; »&#x27;).join(&#x27;, &#x27;)}.${fac} « ${esc(q.tokens[q.cible])} » est au &lt;b&gt;présent&lt;/b&gt;.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:&#x27;&#x27;}${!r.criteres[0].ok?&#x27; Ton premier repérage des verbes n’était pas exact.&#x27;:&#x27;&#x27;}&lt;/p&gt;`;
+ h+=`&lt;p class=&quot;${vt?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${vt?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;${q.temps?&#x27;Verbes et temps&#x27;:&#x27;Verbes conjugués&#x27;}&lt;/b&gt; — verbes attendus : ${q.verbes.map(v=&gt;&#x27;« &#x27;+v.map(k=&gt;esc(q.tokens[k])).join(&#x27; … &#x27;)+&#x27; »&#x27;).join(&#x27;, &#x27;)}.${fac} « ${esc(q.tokens[q.cible])} » est ${q.autp||&#x27;au &lt;b&gt;présent&lt;/b&gt;&#x27;}.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:&#x27;&#x27;}${!r.criteres[0].ok?&#x27; Ton premier repérage des verbes n’était pas exact.&#x27;:&#x27;&#x27;}&lt;/p&gt;`;
  const vals=[...s.valeurs];
  const legit=q.acceptees.map(a=&gt;a.map(lib).join(&#x27; + &#x27;)).join(&#x27; ; ou &#x27;);
  h+=`&lt;p class=&quot;${r.okVal?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${r.okVal?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;Valeur&lt;/b&gt; — réponse${q.acceptees.length&gt;1?&#x27;s&#x27;:&#x27;&#x27;} acceptée${q.acceptees.length&gt;1?&#x27;s&#x27;:&#x27;&#x27;} : ${esc(legit)}.`;
@@ -415,7 +415,7 @@ function correction(){
  let h=&#x27;&lt;h3&gt;Correction&lt;/h3&gt;&#x27;;
  const vt=r.okVT;
  const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=&gt;&#x27;« &#x27;+esc(q.tokens[k])+&#x27; »&#x27;).join(&#x27;, &#x27;)} pouvait être sélectionné ou non.`:&#x27;&#x27;;
- h+=`&lt;p class=&quot;${vt?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${vt?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;${q.temps?&#x27;Verbes et temps&#x27;:&#x27;Verbes conjugués&#x27;}&lt;/b&gt; — verbes attendus : ${q.verbes.map(v=&gt;&#x27;« &#x27;+v.map(k=&gt;esc(q.tokens[k])).join(&#x27; … &#x27;)+&#x27; »&#x27;).join(&#x27;, &#x27;)}.${fac} « ${esc(q.tokens[q.cible])} » est au &lt;b&gt;présent&lt;/b&gt;.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:&#x27;&#x27;}${!r.criteres[0].ok?&#x27; Ton premier repérage des verbes n’était pas exact.&#x27;:&#x27;&#x27;}&lt;/p&gt;`;
+ h+=`&lt;p class=&quot;${vt?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${vt?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;${q.temps?&#x27;Verbes et temps&#x27;:&#x27;Verbes conjugués&#x27;}&lt;/b&gt; — verbes attendus : ${q.verbes.map(v=&gt;&#x27;« &#x27;+v.map(k=&gt;esc(q.tokens[k])).join(&#x27; … &#x27;)+&#x27; »&#x27;).join(&#x27;, &#x27;)}.${fac} « ${esc(q.tokens[q.cible])} » est ${q.autp||&#x27;au &lt;b&gt;présent&lt;/b&gt;&#x27;}.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:&#x27;&#x27;}${!r.criteres[0].ok?&#x27; Ton premier repérage des verbes n’était pas exact.&#x27;:&#x27;&#x27;}&lt;/p&gt;`;
  const vals=[...s.valeurs];
  const legit=q.acceptees.map(a=&gt;a.map(lib).join(&#x27; + &#x27;)).join(&#x27; ; ou &#x27;);
  h+=`&lt;p class=&quot;${r.okVal?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${r.okVal?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;Valeur&lt;/b&gt; — réponse${q.acceptees.length&gt;1?&#x27;s&#x27;:&#x27;&#x27;} acceptée${q.acceptees.length&gt;1?&#x27;s&#x27;:&#x27;&#x27;} : ${esc(legit)}.`;
@@ -641,18 +641,18 @@ function brancher(){
  app.querySelectorAll(&#x27;input[name=temps]&#x27;).forEach(r=&gt;r.onchange=()=&gt;{s.rep[s.c].temps=r.value;rendre();});
  [[&#x27;valeur&#x27;,&#x27;valeurs&#x27;],[&#x27;indice&#x27;,&#x27;indices&#x27;]].forEach(([n,k])=&gt;app.querySelectorAll(`input[name=${n}]`).forEach(c=&gt;c.onchange=()=&gt;{c.checked?s.rep[s.c][k].add(c.value):s.rep[s.c][k].delete(c.value);rendre();}));
  app.querySelectorAll(&#x27;input[name=interp]&#x27;).forEach(c=&gt;c.onchange=()=&gt;{c.checked?s.interp.add(c.value):s.interp.delete(c.value);rendre();});
- const vt=$(&#x27;#valTemps&#x27;);if(vt)vt.onclick=()=&gt;{const c=s.q.cibles[s.c];s.sous=c.temps===&#x27;Présent&#x27;?&#x27;valeur&#x27;:&#x27;fini&#x27;;if(s.sous===&#x27;fini&#x27;)noterCible();rendre();};
+ const vt=$(&#x27;#valTemps&#x27;);if(vt)vt.onclick=()=&gt;{const c=s.q.cibles[s.c];s.sous=c.acceptees?&#x27;valeur&#x27;:&#x27;fini&#x27;;if(s.sous===&#x27;fini&#x27;)noterCible();rendre();};
  const vl=$(&#x27;#valValeur&#x27;);if(vl)vl.onclick=()=&gt;{s.sous=&#x27;fini&#x27;;noterCible();rendre();};
  const cs=$(&#x27;#cibleSuivante&#x27;);if(cs)cs.onclick=()=&gt;{s.c++;s.sous=s.c&lt;s.q.cibles.length&amp;&amp;!s.q.cibles[s.c].demanderTemps?&#x27;valeur&#x27;:&#x27;temps&#x27;;if(s.c&gt;=s.q.cibles.length)s.etape=&#x27;interp&#x27;;rendre();};
  const vi=$(&#x27;#valInterp&#x27;);if(vi)vi.onclick=()=&gt;{s.etape=&#x27;fin&#x27;;noter();rendre();};
  const sv=$(&#x27;#suivante&#x27;);if(sv)sv.onclick=()=&gt;{etat.i++;etat.i&lt;QUESTIONS.length?nouvelleQuestion():bilan();};
 }
 function noterCible(){
- const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=c.temps===&#x27;Présent&#x27;,r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
+ const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=!!c.acceptees,r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
  /* Le temps d’un présent est demandé (extrait mixte) mais n’est pas noté : seuls les autres temps rapportent 1 point. */
  if(!present)r.points+=r.temps?1:0;
  let h=!c.demanderTemps?&#x27;&#x27;:`&lt;p class=&quot;${r.temps?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${r.temps?&#x27;✓&#x27;:&#x27;✗&#x27;} Temps : &lt;b&gt;${esc(c.temps.toLowerCase())}&lt;/b&gt;${r.temps?&#x27;&#x27;:` (tu as choisi : ${esc(rp.temps)})`}.&lt;/p&gt;`;
- if(c.temps===&#x27;Présent&#x27;){
+ if(present){
   const vals=[...rp.valeurs],okVal=c.acceptees.some(a=&gt;egalEns(a,vals));
   const j=evaluateJustification({policy:&#x27;couverture&#x27;,options:c.indices,selected:[...rp.indices],groups:okVal?vals:c.acceptees[0]});
   r.valeur=okVal;r.justif=j.ok;r.points+=(okVal?1:0)+(j.ok?1:0);r.max+=2;
@@ -881,7 +881,7 @@ function correction(){
  let h=&#x27;&lt;h3&gt;Correction&lt;/h3&gt;&#x27;;
  const vt=r.okVT;
  const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=&gt;&#x27;« &#x27;+esc(q.tokens[k])+&#x27; »&#x27;).join(&#x27;, &#x27;)} pouvait être sélectionné ou non.`:&#x27;&#x27;;
- h+=`&lt;p class=&quot;${vt?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${vt?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;${q.temps?&#x27;Verbes et temps&#x27;:&#x27;Verbes conjugués&#x27;}&lt;/b&gt; — verbes attendus : ${q.verbes.map(v=&gt;&#x27;« &#x27;+v.map(k=&gt;esc(q.tokens[k])).join(&#x27; … &#x27;)+&#x27; »&#x27;).join(&#x27;, &#x27;)}.${fac} « ${esc(q.tokens[q.cible])} » est au &lt;b&gt;présent&lt;/b&gt;.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:&#x27;&#x27;}${!r.criteres[0].ok?&#x27; Ton premier repérage des verbes n’était pas exact.&#x27;:&#x27;&#x27;}&lt;/p&gt;`;
+ h+=`&lt;p class=&quot;${vt?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${vt?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;${q.temps?&#x27;Verbes et temps&#x27;:&#x27;Verbes conjugués&#x27;}&lt;/b&gt; — verbes attendus : ${q.verbes.map(v=&gt;&#x27;« &#x27;+v.map(k=&gt;esc(q.tokens[k])).join(&#x27; … &#x27;)+&#x27; »&#x27;).join(&#x27;, &#x27;)}.${fac} « ${esc(q.tokens[q.cible])} » est ${q.autp||&#x27;au &lt;b&gt;présent&lt;/b&gt;&#x27;}.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:&#x27;&#x27;}${!r.criteres[0].ok?&#x27; Ton premier repérage des verbes n’était pas exact.&#x27;:&#x27;&#x27;}&lt;/p&gt;`;
  const vals=[...s.valeurs];
  const legit=q.acceptees.map(a=&gt;a.map(lib).join(&#x27; + &#x27;)).join(&#x27; ; ou &#x27;);
  h+=`&lt;p class=&quot;${r.okVal?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${r.okVal?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;Valeur&lt;/b&gt; — réponse${q.acceptees.length&gt;1?&#x27;s&#x27;:&#x27;&#x27;} acceptée${q.acceptees.length&gt;1?&#x27;s&#x27;:&#x27;&#x27;} : ${esc(legit)}.`;
@@ -1098,7 +1098,7 @@ function correction(){
  let h=&#x27;&lt;h3&gt;Correction&lt;/h3&gt;&#x27;;
  const vt=r.okVT;
  const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=&gt;&#x27;« &#x27;+esc(q.tokens[k])+&#x27; »&#x27;).join(&#x27;, &#x27;)} pouvait être sélectionné ou non.`:&#x27;&#x27;;
- h+=`&lt;p class=&quot;${vt?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${vt?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;${q.temps?&#x27;Verbes et temps&#x27;:&#x27;Verbes conjugués&#x27;}&lt;/b&gt; — verbes attendus : ${q.verbes.map(v=&gt;&#x27;« &#x27;+v.map(k=&gt;esc(q.tokens[k])).join(&#x27; … &#x27;)+&#x27; »&#x27;).join(&#x27;, &#x27;)}.${fac} « ${esc(q.tokens[q.cible])} » est au &lt;b&gt;présent&lt;/b&gt;.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:&#x27;&#x27;}${!r.criteres[0].ok?&#x27; Ton premier repérage des verbes n’était pas exact.&#x27;:&#x27;&#x27;}&lt;/p&gt;`;
+ h+=`&lt;p class=&quot;${vt?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${vt?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;${q.temps?&#x27;Verbes et temps&#x27;:&#x27;Verbes conjugués&#x27;}&lt;/b&gt; — verbes attendus : ${q.verbes.map(v=&gt;&#x27;« &#x27;+v.map(k=&gt;esc(q.tokens[k])).join(&#x27; … &#x27;)+&#x27; »&#x27;).join(&#x27;, &#x27;)}.${fac} « ${esc(q.tokens[q.cible])} » est ${q.autp||&#x27;au &lt;b&gt;présent&lt;/b&gt;&#x27;}.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:&#x27;&#x27;}${!r.criteres[0].ok?&#x27; Ton premier repérage des verbes n’était pas exact.&#x27;:&#x27;&#x27;}&lt;/p&gt;`;
  const vals=[...s.valeurs];
  const legit=q.acceptees.map(a=&gt;a.map(lib).join(&#x27; + &#x27;)).join(&#x27; ; ou &#x27;);
  h+=`&lt;p class=&quot;${r.okVal?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${r.okVal?&#x27;✓&#x27;:&#x27;✗&#x27;} &lt;b&gt;Valeur&lt;/b&gt; — réponse${q.acceptees.length&gt;1?&#x27;s&#x27;:&#x27;&#x27;} acceptée${q.acceptees.length&gt;1?&#x27;s&#x27;:&#x27;&#x27;} : ${esc(legit)}.`;
@@ -1324,18 +1324,18 @@ function brancher(){
  app.querySelectorAll(&#x27;input[name=temps]&#x27;).forEach(r=&gt;r.onchange=()=&gt;{s.rep[s.c].temps=r.value;rendre();});
  [[&#x27;valeur&#x27;,&#x27;valeurs&#x27;],[&#x27;indice&#x27;,&#x27;indices&#x27;]].forEach(([n,k])=&gt;app.querySelectorAll(`input[name=${n}]`).forEach(c=&gt;c.onchange=()=&gt;{c.checked?s.rep[s.c][k].add(c.value):s.rep[s.c][k].delete(c.value);rendre();}));
  app.querySelectorAll(&#x27;input[name=interp]&#x27;).forEach(c=&gt;c.onchange=()=&gt;{c.checked?s.interp.add(c.value):s.interp.delete(c.value);rendre();});
- const vt=$(&#x27;#valTemps&#x27;);if(vt)vt.onclick=()=&gt;{const c=s.q.cibles[s.c];s.sous=c.temps===&#x27;Présent&#x27;?&#x27;valeur&#x27;:&#x27;fini&#x27;;if(s.sous===&#x27;fini&#x27;)noterCible();rendre();};
+ const vt=$(&#x27;#valTemps&#x27;);if(vt)vt.onclick=()=&gt;{const c=s.q.cibles[s.c];s.sous=c.acceptees?&#x27;valeur&#x27;:&#x27;fini&#x27;;if(s.sous===&#x27;fini&#x27;)noterCible();rendre();};
  const vl=$(&#x27;#valValeur&#x27;);if(vl)vl.onclick=()=&gt;{s.sous=&#x27;fini&#x27;;noterCible();rendre();};
  const cs=$(&#x27;#cibleSuivante&#x27;);if(cs)cs.onclick=()=&gt;{s.c++;s.sous=s.c&lt;s.q.cibles.length&amp;&amp;!s.q.cibles[s.c].demanderTemps?&#x27;valeur&#x27;:&#x27;temps&#x27;;if(s.c&gt;=s.q.cibles.length)s.etape=&#x27;interp&#x27;;rendre();};
  const vi=$(&#x27;#valInterp&#x27;);if(vi)vi.onclick=()=&gt;{s.etape=&#x27;fin&#x27;;noter();rendre();};
  const sv=$(&#x27;#suivante&#x27;);if(sv)sv.onclick=()=&gt;{etat.i++;etat.i&lt;QUESTIONS.length?nouvelleQuestion():bilan();};
 }
 function noterCible(){
- const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=c.temps===&#x27;Présent&#x27;,r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
+ const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=!!c.acceptees,r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
  /* Le temps d’un présent est demandé (extrait mixte) mais n’est pas noté : seuls les autres temps rapportent 1 point. */
  if(!present)r.points+=r.temps?1:0;
  let h=!c.demanderTemps?&#x27;&#x27;:`&lt;p class=&quot;${r.temps?&#x27;good&#x27;:&#x27;bad&#x27;}&quot;&gt;${r.temps?&#x27;✓&#x27;:&#x27;✗&#x27;} Temps : &lt;b&gt;${esc(c.temps.toLowerCase())}&lt;/b&gt;${r.temps?&#x27;&#x27;:` (tu as choisi : ${esc(rp.temps)})`}.&lt;/p&gt;`;
- if(c.temps===&#x27;Présent&#x27;){
+ if(present){
   const vals=[...rp.valeurs],okVal=c.acceptees.some(a=&gt;egalEns(a,vals));
   const j=evaluateJustification({policy:&#x27;couverture&#x27;,options:c.indices,selected:[...rp.indices],groups:okVal?vals:c.acceptees[0]});
   r.valeur=okVal;r.justif=j.ok;r.points+=(okVal?1:0)+(j.ok?1:0);r.max+=2;

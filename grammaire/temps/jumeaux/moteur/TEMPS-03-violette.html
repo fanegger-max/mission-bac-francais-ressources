@@ -195,18 +195,18 @@ function brancher(){
  app.querySelectorAll('input[name=temps]').forEach(r=>r.onchange=()=>{s.rep[s.c].temps=r.value;rendre();});
  [['valeur','valeurs'],['indice','indices']].forEach(([n,k])=>app.querySelectorAll(`input[name=${n}]`).forEach(c=>c.onchange=()=>{c.checked?s.rep[s.c][k].add(c.value):s.rep[s.c][k].delete(c.value);rendre();}));
  app.querySelectorAll('input[name=interp]').forEach(c=>c.onchange=()=>{c.checked?s.interp.add(c.value):s.interp.delete(c.value);rendre();});
- const vt=$('#valTemps');if(vt)vt.onclick=()=>{const c=s.q.cibles[s.c];s.sous=c.temps==='Présent'?'valeur':'fini';if(s.sous==='fini')noterCible();rendre();};
+ const vt=$('#valTemps');if(vt)vt.onclick=()=>{const c=s.q.cibles[s.c];s.sous=c.acceptees?'valeur':'fini';if(s.sous==='fini')noterCible();rendre();};
  const vl=$('#valValeur');if(vl)vl.onclick=()=>{s.sous='fini';noterCible();rendre();};
  const cs=$('#cibleSuivante');if(cs)cs.onclick=()=>{s.c++;s.sous=s.c<s.q.cibles.length&&!s.q.cibles[s.c].demanderTemps?'valeur':'temps';if(s.c>=s.q.cibles.length)s.etape='interp';rendre();};
  const vi=$('#valInterp');if(vi)vi.onclick=()=>{s.etape='fin';noter();rendre();};
  const sv=$('#suivante');if(sv)sv.onclick=()=>{etat.i++;etat.i<QUESTIONS.length?nouvelleQuestion():bilan();};
 }
 function noterCible(){
- const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=c.temps==='Présent',r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
+ const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=!!c.acceptees,r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
  /* Le temps d’un présent est demandé (extrait mixte) mais n’est pas noté : seuls les autres temps rapportent 1 point. */
  if(!present)r.points+=r.temps?1:0;
  let h=!c.demanderTemps?'':`<p class="${r.temps?'good':'bad'}">${r.temps?'✓':'✗'} Temps : <b>${esc(c.temps.toLowerCase())}</b>${r.temps?'':` (tu as choisi : ${esc(rp.temps)})`}.</p>`;
- if(c.temps==='Présent'){
+ if(present){
   const vals=[...rp.valeurs],okVal=c.acceptees.some(a=>egalEns(a,vals));
   const j=evaluateJustification({policy:'couverture',options:c.indices,selected:[...rp.indices],groups:okVal?vals:c.acceptees[0]});
   r.valeur=okVal;r.justif=j.ok;r.points+=(okVal?1:0)+(j.ok?1:0);r.max+=2;

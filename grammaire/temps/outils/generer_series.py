@@ -128,6 +128,8 @@ def construire(question, support, serie):
         "memo": [MEMO[v] for v in union],
         "reference": question["ref"],
     }
+    if question.get("tc"):
+        d["autp"] = CONF.AUTP_PAR[question["tc"]]
     # Explication propre à une valeur acceptée seulement en combinaison : affichée si la réponse est fausse.
     partielles = {v: e for v, e in question["ev"].items() if v in union}
     for v in partielles:
@@ -145,14 +147,14 @@ def construire(question, support, serie):
 AIDE_TEMPS_PRESENT = CONF.AIDE_TEMPS
 
 
-def cible_present(toks, forme, acc, ind, ev, aides, graine):
+def cible_present(toks, forme, acc, ind, ev, aides, graine, temps=None):
     k = resoudre(toks, forme)
     union = sorted({v for a in acc for v in a}, key=[x for x, _ in VALEURS].index)
     idx = []
     for n, (txt, role, gr) in enumerate(ind, 1):
         v = " / ".join(LIB[g].split(" (")[0].lower() for g in gr) if gr else ""
         idx.append({"id": f"i{n}", "l": txt, "role": role, "groups": gr, "explanation": EXPL_ROLE[role].format(v=v)})
-    c = {"ks": [k], "temps": CONF.TP, "aideTemps": AIDE_TEMPS_PRESENT, "acceptees": acc, "indices": melange(idx, graine + forme),
+    c = {"ks": [k], "temps": temps or CONF.TP, "aideTemps": getattr(CONF, "AIDE_TEMPS_PAR", {}).get(temps or CONF.TP, AIDE_TEMPS_PRESENT), "acceptees": acc, "indices": melange(idx, graine + forme),
          "erreursValeur": {v: ev.get(v, ERREUR_GENERIQUE[v]) for v, _ in VALEURS if v not in union},
          "memo": [MEMO[v] for v in union], "aides": aides}
     part = {v: e for v, e in ev.items() if v in union}
@@ -166,11 +168,11 @@ def construire_cascade(question, support):
     d = construire(question, support, "violette")
     toks = tokeniser(question["t"])
     graine = f"{support}-violette-{question['id']}"
-    cibles = [cible_present(toks, question["c"], question["acc"], question["ind"], question["ev"], question["aa"], graine)]
+    cibles = [cible_present(toks, question["c"], question["acc"], question["ind"], question["ev"], question["aa"], graine, question.get("tc"))]
     flat = {k for g in d["verbes"] for k in g}
     for x in RC.CASCADE[(support, question["id"])]:
         if isinstance(x, dict):
-            cibles.append(cible_present(toks, x["f"], x["acc"], x["ind"], x["ev"], x["aides"], graine))
+            cibles.append(cible_present(toks, x["f"], x["acc"], x["ind"], x["ev"], x["aides"], graine, x.get("t")))
         else:
             forme, temps, aide = x
             grp = next(g for g in d["verbes"] if resoudre(toks, forme) in g)
@@ -181,7 +183,7 @@ def construire_cascade(question, support):
     if len({c["ks"][0] for c in cibles}) != len(cibles):
         raise ValueError(f"{support}/{question['id']} : verbe analysé deux fois")
     cibles.sort(key=lambda c: c["ks"][0])
-    mixte = any(c["temps"] != CONF.TP for c in cibles)
+    mixte = len({c["temps"] for c in cibles}) > 1
     for c in cibles:
         c["demanderTemps"] = mixte
     d["cibles"] = cibles
@@ -391,7 +393,7 @@ function correction(){
  let h='<h3>Correction</h3>';
  const vt=r.okVT;
  const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=>'« '+esc(q.tokens[k])+' »').join(', ')} pouvait être sélectionné ou non.`:'';
- h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>${q.temps?'Verbes et temps':'Verbes conjugués'}</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(q.tokens[q.cible])} » est __AUTP__.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
+ h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>${q.temps?'Verbes et temps':'Verbes conjugués'}</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(q.tokens[q.cible])} » est ${q.autp||'__AUTP__'}.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
  const vals=[...s.valeurs];
  const legit=q.acceptees.map(a=>a.map(lib).join(' + ')).join(' ; ou ');
  h+=`<p class="${r.okVal?'good':'bad'}">${r.okVal?'✓':'✗'} <b>Valeur</b> — réponse${q.acceptees.length>1?'s':''} acceptée${q.acceptees.length>1?'s':''} : ${esc(legit)}.`;
@@ -502,18 +504,18 @@ function brancher(){
  app.querySelectorAll('input[name=temps]').forEach(r=>r.onchange=()=>{s.rep[s.c].temps=r.value;rendre();});
  [['valeur','valeurs'],['indice','indices']].forEach(([n,k])=>app.querySelectorAll(`input[name=${n}]`).forEach(c=>c.onchange=()=>{c.checked?s.rep[s.c][k].add(c.value):s.rep[s.c][k].delete(c.value);rendre();}));
  app.querySelectorAll('input[name=interp]').forEach(c=>c.onchange=()=>{c.checked?s.interp.add(c.value):s.interp.delete(c.value);rendre();});
- const vt=$('#valTemps');if(vt)vt.onclick=()=>{const c=s.q.cibles[s.c];s.sous=c.temps==='__TP__'?'valeur':'fini';if(s.sous==='fini')noterCible();rendre();};
+ const vt=$('#valTemps');if(vt)vt.onclick=()=>{const c=s.q.cibles[s.c];s.sous=c.acceptees?'valeur':'fini';if(s.sous==='fini')noterCible();rendre();};
  const vl=$('#valValeur');if(vl)vl.onclick=()=>{s.sous='fini';noterCible();rendre();};
  const cs=$('#cibleSuivante');if(cs)cs.onclick=()=>{s.c++;s.sous=s.c<s.q.cibles.length&&!s.q.cibles[s.c].demanderTemps?'valeur':'temps';if(s.c>=s.q.cibles.length)s.etape='interp';rendre();};
  const vi=$('#valInterp');if(vi)vi.onclick=()=>{s.etape='fin';noter();rendre();};
  const sv=$('#suivante');if(sv)sv.onclick=()=>{etat.i++;etat.i<QUESTIONS.length?nouvelleQuestion():bilan();};
 }
 function noterCible(){
- const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=c.temps==='__TP__',r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
+ const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=!!c.acceptees,r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
  /* Le temps d’un présent est demandé (extrait mixte) mais n’est pas noté : seuls les autres temps rapportent 1 point. */
  if(!present)r.points+=r.temps?1:0;
  let h=!c.demanderTemps?'':`<p class="${r.temps?'good':'bad'}">${r.temps?'✓':'✗'} Temps : <b>${esc(c.temps.toLowerCase())}</b>${r.temps?'':` (tu as choisi : ${esc(rp.temps)})`}.</p>`;
- if(c.temps==='__TP__'){
+ if(present){
   const vals=[...rp.valeurs],okVal=c.acceptees.some(a=>egalEns(a,vals));
   const j=evaluateJustification({policy:'couverture',options:c.indices,selected:[...rp.indices],groups:okVal?vals:c.acceptees[0]});
   r.valeur=okVal;r.justif=j.ok;r.points+=(okVal?1:0)+(j.ok?1:0);r.max+=2;
@@ -599,7 +601,7 @@ def ordre(serie):
 
 
 def main():
-    donnees = {"lot": CONF.LOT, "exercice": CONF.TITRE, "modele": "MOD-GRAM-007", "bareme": CONF.BAREME, "supports": {}}
+    donnees = {"lot": CONF.LOT, "exercice": CONF.TITRE, "modele": "MOD-GRAM-007", "bareme": CONF.BAREME, "valeurs": [v for v, _ in VALEURS], "supports": {}}
     fichiers = []
     for sup in ("moteur", "enseignant"):
         os.makedirs(os.path.join(TEMPS_DIR, "jumeaux", sup), exist_ok=True)

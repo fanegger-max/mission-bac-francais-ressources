@@ -1,6 +1,6 @@
 const {chromium}=require(require('child_process').execSync('npm root -g').toString().trim()+'/playwright');
 const R=require('path').resolve(__dirname,'..')+'/';
-const LOT=process.env.LOT||'03';const VALS=LOT==='03'?['enonciation','habitude','verite','proche','narration']:['second_plan','habitude','description','ulterieur'];const TP=LOT==='03'?'Présent':'Imparfait';const MAX=LOT==='03'?{bleue:36,verte:36,violette:72}:{bleue:36,verte:36,violette:79};
+const LOT=process.env.LOT||'03';const DON=JSON.parse(require('fs').readFileSync(R+`TEMPS-${LOT}-donnees.json`));const VALS=DON.valeurs;const MAX=DON.bareme;
 (async()=>{
  const b=await chromium.launch({...(process.env.CHROME?{executablePath:process.env.CHROME}:{})});
  let echec=0;
@@ -20,8 +20,8 @@ const LOT=process.env.LOT||'03';const VALS=LOT==='03'?['enonciation','habitude',
     for(const [n,c] of q.cibles.entries()){
      const faux=err&&n===0;
      if(c.demanderTemps){await p.click(`input[name=temps][value="${faux?(c.temps==='Imparfait'?'Présent':'Imparfait'):c.temps}"]`);await p.click('#valTemps');}
-     if(c.temps!==TP)pts+=faux?0:1;
-     if(c.temps===TP){const vals=c.acceptees[c.acceptees.length-1];for(const v of vals)await p.click(`input[name=valeur][value="${v}"]`);
+     if(!c.acceptees)pts+=faux?0:1;
+     if(c.acceptees){const vals=c.acceptees[c.acceptees.length-1];for(const v of vals)await p.click(`input[name=valeur][value="${v}"]`);
       const pris=[];for(const g of vals){const o=c.indices.find(o=>o.role==='obligatoire'&&o.groups.includes(g));if(!pris.includes(o.id))pris.push(o.id);}
       for(const id of pris)await p.click(`input[name=indice][value="${id}"]`);await p.click('#valValeur');pts+=2;}
      await p.click('#cibleSuivante');
@@ -37,7 +37,7 @@ const LOT=process.env.LOT||'03';const VALS=LOT==='03'?['enonciation','habitude',
      if(verbes.length===1){const autre=q.tokens.findIndex((t,k)=>!verbes.includes(k)&&/\p{L}/u.test(t)&&t!=='\n');await p.click(`.tok[data-k="${autre}"]`);}
      await p.click('#valVerbes');await p.click('#revVerbes');
    } else {for(const k of verbes)await p.click(`.tok[data-k="${k}"]`);await p.click('#valVerbes');}
-   if(q.temps)await p.click(`input[name=temps][value="${TP}"]`);
+   if(q.temps)await p.click(`input[name=temps][value="${q.temps}"]`);
    const vals=err?VALS.filter(v=>!q.acceptees.flat().includes(v)).slice(0,1):q.acceptees[q.acceptees.length-1];
    for(const v of vals)await p.click(`input[name=valeur][value="${v}"]`);
    const groupes=err?q.acceptees[0]:vals;

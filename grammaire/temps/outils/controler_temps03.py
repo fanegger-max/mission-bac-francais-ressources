@@ -19,13 +19,14 @@ for sup, series in D["supports"].items():
         for q in qs:
             tag = f"{sup}/{serie}/{q['id']}"
             cs = q.get("cibles") or [dict(q, temps=TP)]
-            maxi = 2 + sum(2 if c["temps"] == TP else 1 for c in cs) if "cibles" in q else (4 if "interpretation" in q else 3)
+            if "cibles" not in q: cs[0]["acceptees"] = q["acceptees"]
+            maxi = 2 + sum(2 if "acceptees" in c else 1 for c in cs) if "cibles" in q else (4 if "interpretation" in q else 3)
             totaux[(sup, serie)] = totaux.get((sup, serie), 0) + maxi
             if "cibles" in q and len(cs) < 2: e(tag + " cascade : moins de 2 verbes")
-            if "cibles" in q and any(c["demanderTemps"] != any(x["temps"] != TP for x in cs) for c in cs): e(tag + " règle du temps")
+            if "cibles" in q and any(c["demanderTemps"] != (len({x["temps"] for x in cs}) > 1) for c in cs): e(tag + " règle du temps")
             if "cibles" not in q and q["temps"] is not None: e(tag + " question du temps avec un seul verbe")
             for c in cs:
-              if c["temps"] != TP: continue
+              if "acceptees" not in c: continue
               for a in c["acceptees"]:
                 if not set(a) <= VALS: e(tag + " valeur inconnue")
                 for v in a:
@@ -47,7 +48,7 @@ for sup, series in D["supports"].items():
             if serie != "bleue" and not (q["reference"] and q["cand"]): e(tag + " référence")
             if serie == "bleue" and (q["reference"] or q["cand"]): e(tag + " bleue référencée")
             for c in cs:
-                if c["temps"] != TP: continue
+                if "acceptees" not in c: continue
                 for v in {x for a in c["acceptees"] for x in a}:
                     compte.setdefault((sup, serie), {}).setdefault(v, 0); compte[(sup, serie)][v] += 1
 # parité
