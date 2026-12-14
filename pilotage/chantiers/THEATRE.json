@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.22 — cinq passages confrontés aux sources",
-  "prochain_lot": "TH-03.B.23 — appliquer les corrections dans les prototypes et contrôler les doublons",
+  "dernier_lot": "TH-03.B.23 — paire apartés harmonisée en aperçu",
+  "prochain_lot": "TH-03.B.24 — assembler les autres paires et compléter les contrôles",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1351,6 +1351,33 @@
         }
       ],
       "limites": "Vérification des cinq passages dans les transcriptions web; trois vérifications B.21 à reprendre avec preuves. Aucun fichier exercice modifié, aucun contrôle corpus officiel ni test applicatif exécuté."
+    },
+    "TH_03_B_23": {
+      "statut": "paire_corrigee_apercu_non_valide",
+      "corpus_candidats": [
+        {
+          "id": "TH-03-B-aparte-M",
+          "texte": "Silvia, à part. Partir ! ce n’est pas là mon compte. Dorante. N’approuvez-vous pas mon idée ? Silvia. Mais… pas trop.",
+          "source": "https://fr.wikisource.org/wiki/Page:Marivaux_-_Th%C3%A9%C3%A2tre,_vol._I.djvu/431"
+        },
+        {
+          "id": "TH-03-B-aparte-E",
+          "texte": "Mascarille. (À part.) Il se met en courroux. (Haut.) Tout ce que j’en ai dit N’était rien que pour rire et vous sonder l’esprit.",
+          "source": "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89tourdi_ou_les_Contretemps/%C3%89dition_Librairie_de_France%2C_1922/Acte_I"
+        }
+      ],
+      "parite": "sélection unique de l'aparté, interprétation et justification, 3 points, aide et correction",
+      "controle": {
+        "index_sha": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "entrees_total": 338,
+        "textes_comparables": 338,
+        "matches": [
+          [],
+          []
+        ],
+        "methode": "inclusion normalisée simple, non vérificateur officiel"
+      },
+      "limites": "Deux sources consultées dans ce lot; localisation Marivaux à confirmer; pas de contrôle variantes, exclusions, catalogues ou recette applicative. Aperçu conversationnel uniquement; autres paires non assemblées."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
