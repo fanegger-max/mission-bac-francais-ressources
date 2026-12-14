@@ -11,6 +11,7 @@ D = json.load(open(os.path.join(T, CONF.LOT + "-donnees.json")))
 err = []
 def e(m): err.append(m)
 VALS = {v for v, _ in CONF.VALEURS}
+QT = getattr(CONF, "QUESTION_TEMPS", False)  # TEMPS-05 : question passé simple / imparfait toujours posée
 compte = {}
 totaux = {}
 for sup, series in D["supports"].items():
@@ -20,11 +21,11 @@ for sup, series in D["supports"].items():
             tag = f"{sup}/{serie}/{q['id']}"
             cs = q.get("cibles") or [dict(q, temps=TP)]
             if "cibles" not in q: cs[0]["acceptees"] = q["acceptees"]
-            maxi = 2 + sum(2 if "acceptees" in c else 1 for c in cs) if "cibles" in q else (4 if "interpretation" in q else 3)
+            maxi = 2 + sum((3 if c.get("noterTemps") else 2) if "acceptees" in c else 1 for c in cs) if "cibles" in q else (3 + (q["temps"] is not None) + ("interpretation" in q))
             totaux[(sup, serie)] = totaux.get((sup, serie), 0) + maxi
             if "cibles" in q and len(cs) < 2: e(tag + " cascade : moins de 2 verbes")
-            if "cibles" in q and any(c["demanderTemps"] != (len({x["temps"] for x in cs}) > 1) for c in cs): e(tag + " règle du temps")
-            if "cibles" not in q and q["temps"] is not None: e(tag + " question du temps avec un seul verbe")
+            if "cibles" in q and any(c["demanderTemps"] != (QT or len({x["temps"] for x in cs}) > 1) for c in cs): e(tag + " règle du temps")
+            if "cibles" not in q and (q["temps"] is not None) != QT: e(tag + (" question du temps manquante" if QT else " question du temps avec un seul verbe"))
             for c in cs:
               if "acceptees" not in c: continue
               for a in c["acceptees"]:
@@ -70,6 +71,7 @@ for f in sorted(os.listdir(os.path.join(T, "jumeaux", "moteur"))):
 for k, v in sorted(compte.items()): print(k, v)
 for s in ("bleue", "verte", "violette"):
     print("barème", s, totaux[("moteur", s)], totaux[("enseignant", s)])
+    if totaux[("moteur", s)] != CONF.BAREME[s] or D["bareme"][s] != CONF.BAREME[s]: e(f"barème annoncé différent du barème calculé ({s})")
     if totaux[("moteur", s)] != totaux[("enseignant", s)]: e(f"barème différent entre jumeaux ({s})")
 print("Citations moteur", len(tm), "enseignant", len(te))
 print("ERREURS :", len(err)); [print(" -", x) for x in err]

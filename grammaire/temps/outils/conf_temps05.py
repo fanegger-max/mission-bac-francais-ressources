@@ -18,7 +18,7 @@ AIDE_TEMPS_PAR = {
     "Passé simple": "Observe la terminaison : -a, -it, -ut, -int ou -èrent indiquent le passé simple ; mets le verbe à l’imparfait pour comparer.",
     "Imparfait": "Observe la terminaison : -ais, -ait, -ions, -iez, -aient indiquent l’imparfait ; mets le verbe au passé simple pour comparer.",
 }
-BAREME = {"bleue": 36, "verte": 36, "violette": 85}
+BAREME = {"bleue": 48, "verte": 48, "violette": 114}
 
 VALEURS = [
     ("premier_plan", "Premier plan (action brève ou délimitée)"),
@@ -41,3 +41,9 @@ MEMO = {
     "description": "Imparfait de description : il peint un décor, un portrait ou un état dans un récit au passé (La pièce était sombre). Le récit semble s’arrêter le temps du tableau.",
     "habitude": "Imparfait d’habitude : il exprime une action répétée dans le passé, souvent signalée par un complément (chaque soir, tous les étés, le dimanche).",
 }
+
+# Demande de l’enseignante (14/12/2026) : « il peut être intéressant de demander aux élèves de distinguer ces deux temps
+# et donc de rajouter une question passé simple/ imparfait ». La question du temps est posée et notée (1 point)
+# pour chaque verbe analysé, en bleue et verte (choix limité aux deux temps) comme en violette.
+QUESTION_TEMPS = True
+CHOIX_TEMPS = ["Passé simple", "Imparfait"]

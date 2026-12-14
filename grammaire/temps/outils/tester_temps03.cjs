@@ -23,7 +23,7 @@ const LOT=process.env.LOT||'03';const DON=JSON.parse(require('fs').readFileSync(
      if(!c.acceptees)pts+=faux?0:1;
      if(c.acceptees){const vals=c.acceptees[c.acceptees.length-1];for(const v of vals)await p.click(`input[name=valeur][value="${v}"]`);
       const pris=[];for(const g of vals){const o=c.indices.find(o=>o.role==='obligatoire'&&o.groups.includes(g));if(!pris.includes(o.id))pris.push(o.id);}
-      for(const id of pris)await p.click(`input[name=indice][value="${id}"]`);await p.click('#valValeur');pts+=2;}
+      for(const id of pris)await p.click(`input[name=indice][value="${id}"]`);await p.click('#valValeur');pts+=2+(c.noterTemps&&!faux?1:0);}
      await p.click('#cibleSuivante');
     }
     const a=q.interpretation.acceptees[q.interpretation.acceptees.length-1];for(const id of a)await p.click(`input[name=interp][value="${id}"]`);await p.click('#valInterp');pts+=1;
@@ -47,8 +47,8 @@ const LOT=process.env.LOT||'03';const DON=JSON.parse(require('fs').readFileSync(
    if(q.interpretation){const a=q.interpretation.acceptees[q.interpretation.acceptees.length-1];for(const id of a)await p.click(`input[name=interp][value="${id}"]`);}
    await p.click('#valAnalyse');
    const pts=await p.evaluate(()=>etat.res[etat.i].points);
-   attendu+=err?(1+(q.interpretation?1:0)):(q.interpretation?4:3);
-   if(!err&&pts!==(q.interpretation?4:3)){echec++;console.log('  question non maximale',sup,serie,i+1,pts);}
+   const maxQ=3+(q.temps?1:0)+(q.interpretation?1:0);attendu+=err?(1+(q.temps?1:0)+(q.interpretation?1:0)):maxQ;
+   if(!err&&pts!==maxQ){echec++;console.log('  question non maximale',sup,serie,i+1,pts);}
    await p.click('#suivante');
   }
   const affiche=await p.textContent('#app .neutre b');

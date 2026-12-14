@@ -120,7 +120,10 @@ def construire(question, support, serie):
         "verbes": verbes,
         "facultatifs": opt,
         "cible": cible,
-        "temps": None,  # étape « temps » retirée quand un seul verbe est analysé (décision du 14/12)
+        "cibleKs": next(g for g in verbes if cible in g),
+        # étape « temps » retirée quand un seul verbe est analysé (décision du 14/12),
+        # sauf si le lot oppose deux temps (TEMPS-05, demande de l’enseignante du 14/12 : question passé simple / imparfait)
+        "temps": question.get("tc") if getattr(CONF, "QUESTION_TEMPS", False) else None,
         "acceptees": question["acc"],
         "erreursValeur": {v: question["ev"].get(v, ERREUR_GENERIQUE[v]) for v, _ in VALEURS if v not in union},
         "indices": indices,
@@ -147,14 +150,15 @@ def construire(question, support, serie):
 AIDE_TEMPS_PRESENT = CONF.AIDE_TEMPS
 
 
-def cible_present(toks, forme, acc, ind, ev, aides, graine, temps=None):
+def cible_present(toks, forme, acc, ind, ev, aides, graine, temps=None, verbes=None):
     k = resoudre(toks, forme)
+    grp = next((g for g in verbes or [] if k in g), [k])  # forme composée : auxiliaire et participe
     union = sorted({v for a in acc for v in a}, key=[x for x, _ in VALEURS].index)
     idx = []
     for n, (txt, role, gr) in enumerate(ind, 1):
         v = " / ".join(LIB[g].split(" (")[0].lower() for g in gr) if gr else ""
         idx.append({"id": f"i{n}", "l": txt, "role": role, "groups": gr, "explanation": EXPL_ROLE[role].format(v=v)})
-    c = {"ks": [k], "temps": temps or CONF.TP, "aideTemps": getattr(CONF, "AIDE_TEMPS_PAR", {}).get(temps or CONF.TP, AIDE_TEMPS_PRESENT), "acceptees": acc, "indices": melange(idx, graine + forme),
+    c = {"ks": grp, "temps": temps or CONF.TP, "aideTemps": getattr(CONF, "AIDE_TEMPS_PAR", {}).get(temps or CONF.TP, AIDE_TEMPS_PRESENT), "acceptees": acc, "indices": melange(idx, graine + forme),
          "erreursValeur": {v: ev.get(v, ERREUR_GENERIQUE[v]) for v, _ in VALEURS if v not in union},
          "memo": [MEMO[v] for v in union], "aides": aides}
     part = {v: e for v, e in ev.items() if v in union}
@@ -168,11 +172,11 @@ def construire_cascade(question, support):
     d = construire(question, support, "violette")
     toks = tokeniser(question["t"])
     graine = f"{support}-violette-{question['id']}"
-    cibles = [cible_present(toks, question["c"], question["acc"], question["ind"], question["ev"], question["aa"], graine, question.get("tc"))]
+    cibles = [cible_present(toks, question["c"], question["acc"], question["ind"], question["ev"], question["aa"], graine, question.get("tc"), d["verbes"])]
     flat = {k for g in d["verbes"] for k in g}
     for x in RC.CASCADE[(support, question["id"])]:
         if isinstance(x, dict):
-            cibles.append(cible_present(toks, x["f"], x["acc"], x["ind"], x["ev"], x["aides"], graine, x.get("t")))
+            cibles.append(cible_present(toks, x["f"], x["acc"], x["ind"], x["ev"], x["aides"], graine, x.get("t"), d["verbes"]))
         else:
             forme, temps, aide = x
             grp = next(g for g in d["verbes"] if resoudre(toks, forme) in g)
@@ -185,7 +189,9 @@ def construire_cascade(question, support):
     cibles.sort(key=lambda c: c["ks"][0])
     mixte = len({c["temps"] for c in cibles}) > 1
     for c in cibles:
-        c["demanderTemps"] = mixte
+        c["demanderTemps"] = mixte or getattr(CONF, "QUESTION_TEMPS", False)
+        if getattr(CONF, "QUESTION_TEMPS", False) and "acceptees" in c:
+            c["noterTemps"] = True
         if not mixte and "acceptees" not in c:
             raise ValueError(f"{support}/{question['id']} : verbe sans valeur ni question de temps (aucun mélange de temps)")
     d["cibles"] = cibles
@@ -199,7 +205,7 @@ def html_serie(serie, questions):
     acc, pale, etoiles = COULEURS[serie]
     data = json.dumps({"serie": serie, "questions": questions}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     gab = GABARIT if serie != "violette" else gabarit_cascade()
-    for k, v in (("__TITRE__", CONF.TITRE), ("__DU__", CONF.DU), ("__AUTP__", CONF.AUTP), ("__CE__", CONF.CE), ("__PL__", CONF.PL), ("__TP__", CONF.TP)):
+    for k, v in (("__TITRE__", CONF.TITRE), ("__DU__", CONF.DU), ("__AUTP__", CONF.AUTP), ("__CE__", CONF.CE), ("__PL__", CONF.PL), ("__TP__", CONF.TP), ("__CHOIX_TEMPS__", json.dumps(getattr(CONF, "CHOIX_TEMPS", None), ensure_ascii=False) + "||TEMPS")):
         gab = gab.replace(k, v)
     return (gab.replace("__ACCENT__", acc).replace("__PALE__", pale)
             .replace("__SOUS_TITRE__", f"Série {serie} {etoiles}")
@@ -276,6 +282,7 @@ const VALEURS=__VALEURS__.map(([id,l])=>({id,l}));
 const DONNEES=__DONNEES__;
 const QUESTIONS=DONNEES.questions;
 const TEMPS=['Présent','Imparfait','Passé simple','Futur simple','Passé composé','Plus-que-parfait','Passé antérieur','Futur antérieur','Conditionnel présent','Conditionnel passé','Impératif présent'];
+const TEMPS_Q=__CHOIX_TEMPS__;
 const ROLES={obligatoire:'Indice discriminant',facultatif:'Indice complémentaire (facultatif)',non_pertinent:'Exact, mais ne justifie pas la valeur',incorrect:'Incorrect'};
 const PONCT=/^[.,;:!?…«»—–()\[\]"]$|^\[…\]$/;
 
@@ -294,6 +301,7 @@ function nouvelleQuestion(){
  rendre();
 }
 
+function nomQ(q){const g=q.cibleKs||[q.cible];return g.map((k,i)=>(i&&k!==g[i-1]+1?' … ':(i?' ':''))+q.tokens[k]).join('');}
 function texte(mode){
  const s=etat.q,q=s.q,attendus=new Set(q.verbes.flat());
  let h='';
@@ -306,7 +314,7 @@ function texte(mode){
   let cls='tok';
   if(mode==='verbes'){if(s.sel.has(k))cls+=' sel';}
   else if(mode==='bilan'){cls+=' fixe';const p=s.premierVerbes;if(attendus.has(k))cls+=p&&p.has(k)?' ok':' manque';else if(p&&p.has(k)&&!q.facultatifs.includes(k))cls+=' ko';else if(p&&p.has(k))cls+=' ok';}
-  else{cls+=' fixe';if(q.cible===k)cls+=' cible';}
+  else{cls+=' fixe';if((q.cibleKs||[q.cible]).includes(k))cls+=' cible';}
   const attr=mode==='verbes'?` role="button" tabindex="0" aria-pressed="${s.sel.has(k)}" data-k="${k}"`:'';
   h+=`${sep}<span class="${cls}"${attr}>${esc(t)}</span>`;
  });
@@ -335,8 +343,8 @@ function rendre(){
  if(s.etape==='analyse'||s.etape==='correction'){
   const lock=s.etape==='correction'?'disabled':'';
   let n=2;
-  if(q.temps)h+=`<div class="etape"><h3>${n++}. À quel temps est conjugué « ${esc(q.tokens[q.cible])} » ?</h3>`+TEMPS.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${s.temps===t?'checked':''} ${lock}> ${esc(t)}</label>`).join('')+'</div>';
-  h+=`<div class="etape"><h3>${n++}. Quelle est la valeur __DU__ « ${esc(q.tokens[q.cible])} » dans ce contexte ?</h3><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${s.valeurs.has(v.id)?'checked':''} ${lock}> ${esc(v.l)}</label>`).join('')+'</div>';
+  if(q.temps)h+=`<div class="etape"><h3>${n++}. À quel temps est conjugué « ${esc(nomQ(q))} » ?</h3>`+TEMPS_Q.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${s.temps===t?'checked':''} ${lock}> ${esc(t)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>${n++}. Quelle est la valeur __DU__ « ${esc(nomQ(q))} » dans ce contexte ?</h3><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${s.valeurs.has(v.id)?'checked':''} ${lock}> ${esc(v.l)}</label>`).join('')+'</div>';
   h+=`<div class="etape"><h3>${n++}. Sélectionne uniquement les indices qui justifient ta réponse.</h3>`+q.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${s.indices.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';
   if(q.interpretation){h+=`<div class="etape"><h3>${n++}. ${esc(q.interpretation.question)}</h3><small>Une ou plusieurs réponses possibles.</small>`+q.interpretation.options.map(o=>`<label><input type="checkbox" name="interp" value="${o.id}" ${s.interp.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';}
   if(s.etape==='analyse'){
@@ -384,8 +392,8 @@ function noter(){
  r.criteres.push({label:'Justification par les indices',ok:j.ok});
  if(q.interpretation){const it=[...s.interp];r.okInterp=q.interpretation.acceptees.some(a=>egalEns(a,it));r.criteres.push({label:'Interprétation de l’effet',ok:r.okInterp});}
  const vt=r.criteres[0].ok&&okTemps;r.okVT=vt;r.okTemps=okTemps;
- r.points=(vt?1:0)+(okVal?1:0)+(j.ok?1:0)+(q.interpretation&&r.okInterp?1:0);
- r.max=q.interpretation?4:3;
+ r.points=(r.criteres[0].ok?1:0)+(q.temps&&okTemps?1:0)+(okVal?1:0)+(j.ok?1:0)+(q.interpretation&&r.okInterp?1:0);
+ r.max=3+(q.temps?1:0)+(q.interpretation?1:0);
  r.aides=s.aides.verbes+s.aides.analyse;
  etat.res[etat.i]=r;
 }
@@ -395,7 +403,7 @@ function correction(){
  let h='<h3>Correction</h3>';
  const vt=r.okVT;
  const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=>'« '+esc(q.tokens[k])+' »').join(', ')} pouvait être sélectionné ou non.`:'';
- h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>${q.temps?'Verbes et temps':'Verbes conjugués'}</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(q.tokens[q.cible])} » est ${q.autp||'__AUTP__'}.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
+ h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>${q.temps?'Verbes et temps':'Verbes conjugués'}</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(nomQ(q))} » est ${q.autp||'__AUTP__'}.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
  const vals=[...s.valeurs];
  const legit=q.acceptees.map(a=>a.map(lib).join(' + ')).join(' ; ou ');
  h+=`<p class="${r.okVal?'good':'bad'}">${r.okVal?'✓':'✗'} <b>Valeur</b> — réponse${q.acceptees.length>1?'s':''} acceptée${q.acceptees.length>1?'s':''} : ${esc(legit)}.`;
@@ -513,9 +521,9 @@ function brancher(){
  const sv=$('#suivante');if(sv)sv.onclick=()=>{etat.i++;etat.i<QUESTIONS.length?nouvelleQuestion():bilan();};
 }
 function noterCible(){
- const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=!!c.acceptees,r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
+ const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=!!c.acceptees,r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present&&!c.noterTemps?0:1};
  /* Le temps d’un présent est demandé (extrait mixte) mais n’est pas noté : seuls les autres temps rapportent 1 point. */
- if(!present)r.points+=r.temps?1:0;
+ if(!present||c.noterTemps)r.points+=r.temps?1:0;
  let h=!c.demanderTemps?'':`<p class="${r.temps?'good':'bad'}">${r.temps?'✓':'✗'} Temps : <b>${esc(c.temps.toLowerCase())}</b>${r.temps?'':` (tu as choisi : ${esc(rp.temps)})`}.</p>`;
  if(present){
   const vals=[...rp.valeurs],okVal=c.acceptees.some(a=>egalEns(a,vals));

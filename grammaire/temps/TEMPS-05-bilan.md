@@ -8,9 +8,9 @@ Lot enchaîné sans validation intermédiaire, selon la consigne de l’enseigna
 
 | Série | Questions | Barème | Support moteur | Support enseignant |
 |---|---|---|---|---|
-| bleue ★ | 12 phrases construites | 36 | `jumeaux/moteur/TEMPS-05-bleue.html` | `jumeaux/enseignant/TEMPS-05-bleue.html` |
-| verte ★★ | 12 citations référencées | 36 | `…/moteur/TEMPS-05-verte.html` | `…/enseignant/TEMPS-05-verte.html` |
-| violette ★★★ | 12 extraits en cascade + interprétation | 85 | `…/moteur/TEMPS-05-violette.html` | `…/enseignant/TEMPS-05-violette.html` |
+| bleue ★ | 12 phrases construites | 48 | `jumeaux/moteur/TEMPS-05-bleue.html` | `jumeaux/enseignant/TEMPS-05-bleue.html` |
+| verte ★★ | 12 citations référencées | 48 | `…/moteur/TEMPS-05-verte.html` | `…/enseignant/TEMPS-05-verte.html` |
+| violette ★★★ | 12 extraits en cascade + interprétation | 114 | `…/moteur/TEMPS-05-violette.html` | `…/enseignant/TEMPS-05-violette.html` |
 
 - Le verbe analysé est tantôt au passé simple, tantôt à l’imparfait. L’élève choisit parmi cinq valeurs :
   - passé simple : premier plan (action délimitée qui fait avancer le récit), succession d’actions ;
@@ -18,9 +18,11 @@ Lot enchaîné sans validation intermédiaire, selon la consigne de l’enseigna
 - Les explications d’erreur disent pourquoi une valeur de l’autre temps ne convient pas (« Ce verbe est au passé simple : il présente une action délimitée, pas un arrière-plan »).
 - En violette, un même extrait fait analyser la valeur de verbes aux deux temps (par exemple un imparfait de second plan puis le passé simple qui l’interrompt). Les autres verbes de la cascade (plus-que-parfait, présent, passé composé…) reçoivent la question du temps.
 - Modèle MOD-GRAM-007, passé en v5 sans changer de règle. Seule la cascade est élargie : elle peut faire analyser deux temps avec leur valeur.
-- Les remarques faites sur TEMPS-03 sont reprises :
-  - pas de question du temps quand un seul verbe est analysé ;
-  - en violette, la question du temps est posée seulement si les verbes analysés mêlent plusieurs temps. Elle est alors corrigée mais non notée pour un verbe dont on analyse la valeur ;
+- **Question « passé simple ou imparfait ? »** ajoutée à la demande de l’enseignante (14/12 : « il peut être intéressant de demander aux élèves de distinguer ces deux temps et donc de rajouter une question passé simple/ imparfait ») :
+  - en bleue et verte, elle est posée pour le verbe analysé, avec deux choix (passé simple, imparfait), et notée 1 point : 4 points par question ;
+  - en violette, elle est posée pour chaque verbe analysé ; pour un passé simple ou un imparfait, elle est notée 1 point en plus de la valeur et des indices ; les autres temps gardent la liste complète des temps ;
+  - cette exception à la règle de TEMPS-03 vaut pour ce lot seul (réglage `QUESTION_TEMPS` de `conf_temps05.py`) ; TEMPS-03 et TEMPS-04 sont inchangés.
+- Les autres remarques faites sur TEMPS-03 sont reprises :
   - 2 à 4 verbes en cascade ;
   - questions mélangées, même ordre pour les deux jumeaux, jamais deux valeurs principales identiques de suite ;
   - chapeaux qui situent l’extrait ;
@@ -69,18 +71,18 @@ Lot enchaîné sans validation intermédiaire, selon la consigne de l’enseigna
   - 72 questions, 0 erreur ;
   - chaque valeur acceptée est couverte par un indice obligatoire ;
   - parité des jumeaux ;
-  - barème 36/36/85 dans les deux supports ;
+  - barème 48/48/114 dans les deux supports, égal au barème annoncé ;
   - 24 citations par support, aucune en commun.
 - `LOT=05 node outils/corpus_temps03.mjs` : 72 textes contre 508 entrées, aucune correspondance après remplacement.
 - `python3 outils/banque_temps05.py` : 48/48 textes conformes aux pages Wikisource.
 - `LOT=05 node outils/tester_temps03.cjs`, Chrome sans interface, 390×844, 12 parcours :
-  - réponses justes : 36/36, 36/36 et 85/85 ;
-  - avec erreurs : 28/36, 28/36 et 85/85 ;
+  - réponses justes : 48/48, 48/48 et 114/114 ;
+  - avec erreurs : 40/48, 40/48 et 110/114 ;
   - les points transmis sont égaux au score affiché ;
   - 0 erreur JavaScript ;
   - l’aperçu affiche ses 6 cadres sans erreur.
 
-Le parcours « avec erreurs » de la violette se trompe seulement sur la question du temps du premier verbe analysé, une question sur trois. Dans les 4 questions concernées de ce lot, ce verbe reçoit une analyse de valeur, et son temps n’est alors pas noté : d’où 85/85. Le score des erreurs de valeur est éprouvé par les séries bleue et verte.
+Le parcours « avec erreurs » de la violette se trompe sur le temps du premier verbe analysé, une question sur trois : 4 points perdus sur 114.
 
 ## Réserves
 
