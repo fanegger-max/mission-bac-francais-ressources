@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.33 — onzième paire candidate sonore",
-  "prochain_lot": "TH-03.B.34 — dernière paire rapports de force",
+  "dernier_lot": "TH-03.B.34 — douzième paire candidate",
+  "prochain_lot": "TH-03.B.35 — banc d’essai global et consolidation des sources",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1554,6 +1554,32 @@
       },
       "source_verification": "Passages visibles dans les résultats Wikisource; Hernani transcription avec répétition de vers liée au rendu, mise en page à vérifier; Fantasio page 141 conforme au fac-similé selon Wikisource.",
       "limites": "Localisation acte/scène à compléter, variantes, exclusions, catalogues et recette non contrôlés; difficulté du repérage Fantasio à renforcer; aperçu uniquement."
+    },
+    "TH_03_B_34": {
+      "statut": "paire_candidate_apercu",
+      "corpus_candidats": [
+        {
+          "id": "TH-03-B-12-M",
+          "texte": "Agrippine, s’asseyant. Approchez-vous, Néron, et prenez votre place. On veut sur vos soupçons que je vous satisfasse. J’ignore de quel crime on a pu me noircir :",
+          "source": "https://fr.wikisource.org/wiki/Britannicus_(1760)"
+        },
+        {
+          "id": "TH-03-B-12-E",
+          "texte": "Ruy Blas, comme se réveillant tout à coup. Je m’appelle Ruy Blas, et je suis un laquais ! Arrachant des mains de la reine la plume et le parchemin qu’il déchire. Ne signez pas, madame ! — Enfin ! — Je suffoquais !",
+          "source": "https://fr.wikisource.org/wiki/Ruy_Blas/Acte_5"
+        }
+      ],
+      "source_verification": "Transcriptions web consultées Britannicus 1760 IV,2 et Ruy Blas V,3; suppression des répétitions de rendu des vers partagés; fac-similés non contrôlés.",
+      "controle": {
+        "index_sha": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "textes_comparables": 338,
+        "matches": [
+          [],
+          []
+        ],
+        "methode": "inclusion normalisée simple"
+      },
+      "limites": "Variantes, exclusions, catalogues, parité de difficulté et recette applicative non contrôlés; 12 paires candidates en conversation, pas de série intégrée."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
