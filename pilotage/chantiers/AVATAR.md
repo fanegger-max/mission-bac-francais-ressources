@@ -139,3 +139,19 @@ Aucune intégration n'est faite et aucune fusion n'a lieu.
   - nouveau code d'inscription généré, transmis hors du dépôt.
 - **Effet sur la recette ERGO-03.2 :** le laboratoire porte désormais ERGO-03.2, R51 et AVATAR-07. La carte « Mon avatar » apparaît sous le tableau de bord.
 - **Prochaine étape :** recette personnelle de l'enseignante.
+
+### AVATAR-07 — accès au créateur d'avatar (14 décembre 2026)
+
+- **Signalement :** l'enseignante ne voyait pas l'avatar dans son espace élève.
+- **Diagnostic, en lecture seule :** AVATAR-07 est bien présent dans la version consolidée installée (R53, moteur 3daea04).
+  - Il fonctionne avec un compte créé avant AVATAR-07, sans nouveau compte.
+  - Aucune condition ne bloque l'affichage, et le cache n'est pas en cause.
+  - Cause : le seul accès était une carte en bas du tableau de bord (environ 2,3 écrans à descendre sur ordinateur, 6 sur téléphone), sans aucun signal sur l'accueil.
+- **Correction (accord de l'enseignante) :**
+  - branche moteur `avatar/07-acces` (0269261), partie de la référence consolidée ;
+  - pastille et bouton « Créer mon avatar » sur l'accueil, sous « Bonjour … ! » ;
+  - carte « Mon avatar » juste après les indicateurs du tableau de bord.
+  - INFRA : branche `avatar/07-acces`, partie de e8ed2fd (manifeste épinglé, test adapté).
+- **Tests dans l'émulateur :** AVATAR-07 19/19, non-régression ERGO-03.2 38/38.
+- **Laboratoire :** rien n'est installé, l'installation attend l'accord de l'enseignante (règle de coordination). Aucune fusion, aucune mise en ligne.
+- **Reste à décider :** l'avatar dans le bandeau du compte (pont INFRA commun), qui demande une autorisation à part.
