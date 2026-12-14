@@ -503,7 +503,7 @@ La recette personnelle est à faire.
 - **Branches :** revisions `ergo/03-2-tableau-de-bord` `6f31c45` ; INFRA `ergo/03-2-tableau-de-bord` `ad9ed50`. Aucune fusion.
 - **Réserve ouverte :** recette technique de récupération des comptes au laboratoire.
 
-### ERGO-03.2 — Correction R50 : supprimer un parcours (installée au laboratoire, recette personnelle attendue)
+### ERGO-03.2 — Correction R50 : supprimer un parcours (validée et clôturée le 14 décembre 2026)
 
 - Demande de l'enseignante du 14 décembre 2026, rattachée au lot de corrections ERGO-03.2.
 - « Supprimer ce parcours », avec confirmation explicite, pour chaque parcours actif ou archivé.
@@ -516,6 +516,9 @@ La recette personnelle est à faire.
   - émulateur : 03.2 38/38, 03.1 26/26, 02B 25/25, 02C 20/20, 02A 18/18 ;
   - laboratoire : entrée 18/18, dont la suppression retrouvée après déconnexion et reconnexion, et exercices 21/21 ;
   - empreinte V7 conforme.
+- **Recette personnelle de l'enseignante :** les 11 contrôles personnels sont validés (« Tout fonctionne »). ERGO-R50 est définitivement clôturé dans ERGO-03.2. Les contrôles déjà réussis ne sont pas rejoués.
+- **Règle permanente confirmée :** supprimer un parcours ne doit jamais effacer les acquis de l'élève.
+- Aucune fusion ni mise en ligne à ce stade.
 
 ### Expression écrite (ERGO-R49) — inventaire
 
