@@ -5,7 +5,7 @@
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
   "dernier_lot": "EXP-00.A — inventaire documentaire initial et cartographie 40 compétences",
-  "prochain_lot": "EXP-00.B — audit détaillé des 10 exercices site / 80 questions et de la composition des catalogues, sélectionner premier manque réel; puis EXP-01 aperçu testable",
+  "prochain_lot": "EXP-00.B — terminer vérification ciblée des exercices existants du site, puis EXP-04.S1 — premier aperçu interactif site : repérer les ruptures de construction; validation et intégration site prioritaires avant déclinaisons.",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -20,7 +20,8 @@
     "Produire les deux jumeaux dans des fichiers distincts et des corpus distincts; jamais exposer corpus enseignant sur le site",
     "Priorité aux copies de commentaire et dissertation; correction automatique uniquement sur réponses fermées ou contraintes",
     "Réutiliser les composants réellement attestés et ne pas créer moteur ou stockage parallèle",
-    "Aucune validation, homologation ou mise en ligne implicite"
+    "Aucune validation, homologation ou mise en ligne implicite",
+    "14 décembre 2026 : priorité au site WordPress, sans séries. Les exercices du site validés constituent la référence pédagogique pour décliner ensuite les trois séries jumelles moteur/enseignant, avec corpus distincts sur les trois supports. Intégration rapide après validation explicite et contrôles applicables, sans déploiement implicite."
   ],
   "blocages": [
     "Fiche EXP antérieure non localisée sur main ; les branches et versions locales non auditées",
