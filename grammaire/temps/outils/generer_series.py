@@ -14,42 +14,28 @@ import hashlib, html, json, os, re, sys
 ICI = os.path.dirname(os.path.abspath(__file__))
 TEMPS_DIR = os.path.dirname(ICI)
 sys.path.insert(0, ICI)
-import temps03_source as S  # noqa: E402
-import temps03b_remplacements as RB  # noqa: E402
-import temps03c_cascade as RC  # noqa: E402
+import importlib  # noqa: E402
+
+LOT = os.environ.get("LOT", "03")  # « 03 » (présent) ou « 04 » (imparfait) ; usage : LOT=04 python3 generer_series.py
+CONF = importlib.import_module(f"conf_temps{LOT}")
+S = CONF.S
+RC = CONF.RC
+RB = getattr(CONF, "RB", None)
 
 # TEMPS-03b : 11 questions de l’espace enseignant remplacées (passages communs avec le moteur).
-for _serie, _nouv in (("verte", RB.VERTE_E_NOUV), ("violette", RB.VIOLETTE_E_NOUV)):
+for _serie, _nouv in ((("verte", RB.VERTE_E_NOUV), ("violette", RB.VIOLETTE_E_NOUV)) if RB else ()):
     _liste = S.SERIES["enseignant"][_serie]
     for _k, _x in enumerate(_liste):
         if _x["id"] in _nouv:
             _liste[_k] = _nouv[_x["id"]]
 
-VALEURS = [
-    ("enonciation", "Énonciation (au moment où l’on parle)"),
-    ("habitude", "Habitude (action répétée)"),
-    ("verite", "Vérité générale"),
-    ("proche", "Passé ou futur proche"),
-    ("narration", "Narration (récit de faits passés)"),
-]
-ERREUR_GENERIQUE = {
-    "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-    "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-    "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-    "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-    "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés.",
-}
-MEMO = {
-    "enonciation": "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
-    "habitude": "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais.",
-    "verite": "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur).",
-    "proche": "Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant).",
-    "narration": "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif.",
-}
+VALEURS = CONF.VALEURS
+ERREUR_GENERIQUE = CONF.ERREUR_GENERIQUE
+MEMO = CONF.MEMO
 EXPL_ROLE = {
     "obligatoire": "Indice décisif : il permet d’établir la valeur « {v} ».",
     "facultatif": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur.",
-    "non_pertinent": "C’est exact, mais cela ne permet pas de choisir la valeur du présent.",
+    "non_pertinent": "C’est exact, mais cela ne permet pas de choisir la valeur " + CONF.DU + ".",
     "incorrect": "Cette affirmation ne correspond pas au texte.",
 }
 LIB = dict(VALEURS)
@@ -156,7 +142,7 @@ def construire(question, support, serie):
     return d
 
 
-AIDE_TEMPS_PRESENT = "Observe la terminaison et remplace le verbe par la même personne à l’imparfait : lequel des deux temps est employé ?"
+AIDE_TEMPS_PRESENT = CONF.AIDE_TEMPS
 
 
 def cible_present(toks, forme, acc, ind, ev, aides, graine):
@@ -166,7 +152,7 @@ def cible_present(toks, forme, acc, ind, ev, aides, graine):
     for n, (txt, role, gr) in enumerate(ind, 1):
         v = " / ".join(LIB[g].split(" (")[0].lower() for g in gr) if gr else ""
         idx.append({"id": f"i{n}", "l": txt, "role": role, "groups": gr, "explanation": EXPL_ROLE[role].format(v=v)})
-    c = {"ks": [k], "temps": "Présent", "aideTemps": AIDE_TEMPS_PRESENT, "acceptees": acc, "indices": melange(idx, graine + forme),
+    c = {"ks": [k], "temps": CONF.TP, "aideTemps": AIDE_TEMPS_PRESENT, "acceptees": acc, "indices": melange(idx, graine + forme),
          "erreursValeur": {v: ev.get(v, ERREUR_GENERIQUE[v]) for v, _ in VALEURS if v not in union},
          "memo": [MEMO[v] for v in union], "aides": aides}
     part = {v: e for v, e in ev.items() if v in union}
@@ -195,7 +181,7 @@ def construire_cascade(question, support):
     if len({c["ks"][0] for c in cibles}) != len(cibles):
         raise ValueError(f"{support}/{question['id']} : verbe analysé deux fois")
     cibles.sort(key=lambda c: c["ks"][0])
-    mixte = any(c["temps"] != "Présent" for c in cibles)
+    mixte = any(c["temps"] != CONF.TP for c in cibles)
     for c in cibles:
         c["demanderTemps"] = mixte
     d["cibles"] = cibles
@@ -209,6 +195,8 @@ def html_serie(serie, questions):
     acc, pale, etoiles = COULEURS[serie]
     data = json.dumps({"serie": serie, "questions": questions}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     gab = GABARIT if serie != "violette" else gabarit_cascade()
+    for k, v in (("__TITRE__", CONF.TITRE), ("__DU__", CONF.DU), ("__AUTP__", CONF.AUTP), ("__CE__", CONF.CE), ("__PL__", CONF.PL), ("__TP__", CONF.TP)):
+        gab = gab.replace(k, v)
     return (gab.replace("__ACCENT__", acc).replace("__PALE__", pale)
             .replace("__SOUS_TITRE__", f"Série {serie} {etoiles}")
             .replace("__VALEURS__", json.dumps(VALEURS, ensure_ascii=False))
@@ -219,7 +207,7 @@ GABARIT = r"""<!doctype html>
 <html lang="fr">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Les valeurs du présent</title>
+<title>__TITRE__</title>
 <style>
 *{box-sizing:border-box}
 body{font:16px/1.55 system-ui,sans-serif;background:#f6f7fa;color:#263344;margin:0;--accent:__ACCENT__;--pale:__PALE__}
@@ -258,7 +246,7 @@ progress{width:100%;accent-color:var(--accent)}
 <main>
 <header>
   <small>🚀 Mission Bac Français · Grammaire</small>
-  <h1>Les valeurs du présent</h1>
+  <h1>__TITRE__</h1>
   <p class="serie">__SOUS_TITRE__</p>
 </header>
 <section id="app" aria-live="polite"></section>
@@ -344,7 +332,7 @@ function rendre(){
   const lock=s.etape==='correction'?'disabled':'';
   let n=2;
   if(q.temps)h+=`<div class="etape"><h3>${n++}. À quel temps est conjugué « ${esc(q.tokens[q.cible])} » ?</h3>`+TEMPS.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${s.temps===t?'checked':''} ${lock}> ${esc(t)}</label>`).join('')+'</div>';
-  h+=`<div class="etape"><h3>${n++}. Quelle est la valeur du présent « ${esc(q.tokens[q.cible])} » dans ce contexte ?</h3><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${s.valeurs.has(v.id)?'checked':''} ${lock}> ${esc(v.l)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>${n++}. Quelle est la valeur __DU__ « ${esc(q.tokens[q.cible])} » dans ce contexte ?</h3><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${s.valeurs.has(v.id)?'checked':''} ${lock}> ${esc(v.l)}</label>`).join('')+'</div>';
   h+=`<div class="etape"><h3>${n++}. Sélectionne uniquement les indices qui justifient ta réponse.</h3>`+q.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${s.indices.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';
   if(q.interpretation){h+=`<div class="etape"><h3>${n++}. ${esc(q.interpretation.question)}</h3><small>Une ou plusieurs réponses possibles.</small>`+q.interpretation.options.map(o=>`<label><input type="checkbox" name="interp" value="${o.id}" ${s.interp.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';}
   if(s.etape==='analyse'){
@@ -403,7 +391,7 @@ function correction(){
  let h='<h3>Correction</h3>';
  const vt=r.okVT;
  const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=>'« '+esc(q.tokens[k])+' »').join(', ')} pouvait être sélectionné ou non.`:'';
- h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>${q.temps?'Verbes et temps':'Verbes conjugués'}</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(q.tokens[q.cible])} » est au <b>présent</b>.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
+ h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>${q.temps?'Verbes et temps':'Verbes conjugués'}</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(q.tokens[q.cible])} » est __AUTP__.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
  const vals=[...s.valeurs];
  const legit=q.acceptees.map(a=>a.map(lib).join(' + ')).join(' ; ou ');
  h+=`<p class="${r.okVal?'good':'bad'}">${r.okVal?'✓':'✗'} <b>Valeur</b> — réponse${q.acceptees.length>1?'s':''} acceptée${q.acceptees.length>1?'s':''} : ${esc(legit)}.`;
@@ -488,7 +476,7 @@ function rendre(){
    const okT=rp.temps===c.temps;
    if(c.demanderTemps)h+=`<p class="${okT?'good':'bad'}">${okT?'✓':'✗'} « ${esc(nomC(c))} » est au <b>${esc(c.temps.toLowerCase())}</b>.${okT?'':` Tu as choisi : ${esc(rp.temps)}.`}</p>`;
    if(s.sous==='valeur'){
-    h+=`<p><b>${lettre()}. Quelle est la valeur de ce présent dans le contexte ?</b></p><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${rp.valeurs.has(v.id)?'checked':''}> ${esc(v.l)}</label>`).join('');
+    h+=`<p><b>${lettre()}. Quelle est la valeur de __CE__ dans le contexte ?</b></p><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${rp.valeurs.has(v.id)?'checked':''}> ${esc(v.l)}</label>`).join('');
     h+=`<p><b>${lettre()}. Sélectionne uniquement les indices qui justifient ta réponse.</b></p>`+c.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${rp.indices.has(o.id)?'checked':''}> ${esc(o.l)}</label>`).join('');
     h+=aidesC('analyse',c.aides);
     h+=`<div class="actions"><button id="valValeur" ${rp.valeurs.size&&rp.indices.size?'':'disabled'}>Valider la valeur</button></div>`;
@@ -514,18 +502,18 @@ function brancher(){
  app.querySelectorAll('input[name=temps]').forEach(r=>r.onchange=()=>{s.rep[s.c].temps=r.value;rendre();});
  [['valeur','valeurs'],['indice','indices']].forEach(([n,k])=>app.querySelectorAll(`input[name=${n}]`).forEach(c=>c.onchange=()=>{c.checked?s.rep[s.c][k].add(c.value):s.rep[s.c][k].delete(c.value);rendre();}));
  app.querySelectorAll('input[name=interp]').forEach(c=>c.onchange=()=>{c.checked?s.interp.add(c.value):s.interp.delete(c.value);rendre();});
- const vt=$('#valTemps');if(vt)vt.onclick=()=>{const c=s.q.cibles[s.c];s.sous=c.temps==='Présent'?'valeur':'fini';if(s.sous==='fini')noterCible();rendre();};
+ const vt=$('#valTemps');if(vt)vt.onclick=()=>{const c=s.q.cibles[s.c];s.sous=c.temps==='__TP__'?'valeur':'fini';if(s.sous==='fini')noterCible();rendre();};
  const vl=$('#valValeur');if(vl)vl.onclick=()=>{s.sous='fini';noterCible();rendre();};
  const cs=$('#cibleSuivante');if(cs)cs.onclick=()=>{s.c++;s.sous=s.c<s.q.cibles.length&&!s.q.cibles[s.c].demanderTemps?'valeur':'temps';if(s.c>=s.q.cibles.length)s.etape='interp';rendre();};
  const vi=$('#valInterp');if(vi)vi.onclick=()=>{s.etape='fin';noter();rendre();};
  const sv=$('#suivante');if(sv)sv.onclick=()=>{etat.i++;etat.i<QUESTIONS.length?nouvelleQuestion():bilan();};
 }
 function noterCible(){
- const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=c.temps==='Présent',r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
+ const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=c.temps==='__TP__',r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
  /* Le temps d’un présent est demandé (extrait mixte) mais n’est pas noté : seuls les autres temps rapportent 1 point. */
  if(!present)r.points+=r.temps?1:0;
  let h=!c.demanderTemps?'':`<p class="${r.temps?'good':'bad'}">${r.temps?'✓':'✗'} Temps : <b>${esc(c.temps.toLowerCase())}</b>${r.temps?'':` (tu as choisi : ${esc(rp.temps)})`}.</p>`;
- if(c.temps==='Présent'){
+ if(c.temps==='__TP__'){
   const vals=[...rp.valeurs],okVal=c.acceptees.some(a=>egalEns(a,vals));
   const j=evaluateJustification({policy:'couverture',options:c.indices,selected:[...rp.indices],groups:okVal?vals:c.acceptees[0]});
   r.valeur=okVal;r.justif=j.ok;r.points+=(okVal?1:0)+(j.ok?1:0);r.max+=2;
@@ -541,7 +529,7 @@ function noter(){
  const s=etat.q,q=s.q,it=[...s.interp];
  const okV=verbesOk(q,s.premierVerbes||new Set()),okI=q.interpretation.acceptees.some(a=>egalEns(a,it));
  const criteres=[{label:'Repérage des verbes conjugués',ok:okV}];
- s.res.forEach((r,n)=>{if(r.demande)criteres.push({label:'Temps des verbes analysés',ok:r.temps});if('valeur' in r){criteres.push({label:'Valeur des présents',ok:r.valeur});criteres.push({label:'Justification par les indices',ok:r.justif});}});
+ s.res.forEach((r,n)=>{if(r.demande)criteres.push({label:'Temps des verbes analysés',ok:r.temps});if('valeur' in r){criteres.push({label:'Valeur des __PL__',ok:r.valeur});criteres.push({label:'Justification par les indices',ok:r.justif});}});
  criteres.push({label:'Interprétation de l’effet',ok:okI});
  const pts=(okV?1:0)+s.res.reduce((a,r)=>a+r.points,0)+(okI?1:0),max=2+s.res.reduce((a,r)=>a+r.max,0);
  etat.res[etat.i]={criteres,points:pts,max,okI};
@@ -575,7 +563,7 @@ def apercu(fichiers):
         cadres.append(f'<iframe data-n="{n}" title="{lib}" srcdoc="{html.escape(contenu, quote=True)}"{"" if n == 0 else " hidden"}></iframe>')
     return f"""<!doctype html>
 <html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TEMPS-03 · aperçu de conception des 6 séries</title>
+<title>{CONF.LOT} · aperçu de conception des 6 séries</title>
 <style>body{{margin:0;font:15px system-ui,sans-serif;background:#eef1f5;color:#263344}}
 .barre{{position:sticky;top:0;background:#fff;border-bottom:1px solid #dce1e8;padding:10px 14px;z-index:2}}
 .barre p{{margin:0 0 8px;font-size:13px;background:#fff6dc;border:1px solid #e8d48a;border-radius:8px;padding:6px 10px}}
@@ -583,7 +571,7 @@ def apercu(fichiers):
 .barre button.on{{background:#263344;color:#fff}}
 #score{{font-size:13px;margin-left:8px}}
 iframe{{width:100%;height:calc(100vh - 110px);border:0;display:block}}iframe[hidden]{{display:none}}</style>
-<div class="barre"><p>Aperçu de conception TEMPS-03 (valeurs du présent), non validé. Conçu et testé automatiquement ; validation pédagogique (P4) à faire. Ce fichier n’est pas servi : il réunit les six séries pour la relecture.</p>
+<div class="barre"><p>Aperçu de conception {CONF.LOT} ({CONF.TITRE.lower()}), non validé. Conçu et testé automatiquement ; validation pédagogique (P4) à faire. Ce fichier n’est pas servi : il réunit les six séries pour la relecture.</p>
 {''.join(onglets)}<span id="score"></span></div>
 {''.join(cadres)}
 <script>
@@ -601,7 +589,7 @@ def ordre(serie):
     """Ordre mélangé des questions (demande du 14/12 : ne pas suivre l’ordre des valeurs).
     Même permutation pour les deux jumeaux ; jamais deux questions de suite avec la même valeur principale."""
     import random
-    rnd = random.Random("TEMPS-03-" + serie)
+    rnd = random.Random(CONF.LOT + "-" + serie)
     idx = list(range(12))
     for _ in range(10000):
         rnd.shuffle(idx)
@@ -611,7 +599,7 @@ def ordre(serie):
 
 
 def main():
-    donnees = {"lot": "TEMPS-03", "exercice": "Les valeurs du présent", "modele": "MOD-GRAM-007", "bareme": {"bleue": 36, "verte": 36, "violette": 48}, "supports": {}}
+    donnees = {"lot": CONF.LOT, "exercice": CONF.TITRE, "modele": "MOD-GRAM-007", "bareme": CONF.BAREME, "supports": {}}
     fichiers = []
     for sup in ("moteur", "enseignant"):
         os.makedirs(os.path.join(TEMPS_DIR, "jumeaux", sup), exist_ok=True)
@@ -625,13 +613,13 @@ def main():
             # Le fichier servi ne contient ni identifiant interne ni renvoi à la banque.
             servis = [{k: v for k, v in qq.items() if k != "id"} for qq in qs]
             contenu = html_serie(serie, servis)
-            chemin = os.path.join(TEMPS_DIR, "jumeaux", sup, f"TEMPS-03-{serie}.html")
+            chemin = os.path.join(TEMPS_DIR, "jumeaux", sup, f"{CONF.LOT}-{serie}.html")
             open(chemin, "w", encoding="utf-8").write(contenu)
             fichiers.append((sup, serie, contenu))
-    with open(os.path.join(TEMPS_DIR, "TEMPS-03-donnees.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(TEMPS_DIR, CONF.LOT + "-donnees.json"), "w", encoding="utf-8") as f:
         json.dump(donnees, f, ensure_ascii=False, indent=1)
         f.write("\n")
-    open(os.path.join(TEMPS_DIR, "TEMPS-03-apercu.html"), "w", encoding="utf-8").write(apercu(fichiers))
+    open(os.path.join(TEMPS_DIR, CONF.LOT + "-apercu.html"), "w", encoding="utf-8").write(apercu(fichiers))
     print("ok : 6 séries, données et aperçu écrits")
 
 

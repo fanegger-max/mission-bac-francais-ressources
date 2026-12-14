@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""Contrôles statiques de TEMPS-03 (données, parité des jumeaux, absence de mention technique côté moteur)."""
-import json, os, re, sys
+"""Contrôles statiques d’un lot TEMPS (données, parité des jumeaux, absence de mention technique côté moteur).
+Usage : LOT=04 python3 controler_temps03.py (défaut : 03)."""
+import json, os, re, sys, importlib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+LOT = os.environ.get("LOT", "03")
+CONF = importlib.import_module(f"conf_temps{LOT}")
+TP = CONF.TP
 ICI = os.path.dirname(os.path.abspath(__file__)); T = os.path.dirname(ICI)
-D = json.load(open(os.path.join(T, "TEMPS-03-donnees.json")))
+D = json.load(open(os.path.join(T, CONF.LOT + "-donnees.json")))
 err = []
 def e(m): err.append(m)
-VALS = {"enonciation", "habitude", "verite", "proche", "narration"}
+VALS = {v for v, _ in CONF.VALEURS}
 compte = {}
 totaux = {}
 for sup, series in D["supports"].items():
@@ -13,14 +18,14 @@ for sup, series in D["supports"].items():
         if len(qs) != 12: e(f"{sup}/{serie} : {len(qs)} questions")
         for q in qs:
             tag = f"{sup}/{serie}/{q['id']}"
-            cs = q.get("cibles") or [dict(q, temps="Présent")]
-            maxi = 2 + sum(2 if c["temps"] == "Présent" else 1 for c in cs) if "cibles" in q else (4 if "interpretation" in q else 3)
+            cs = q.get("cibles") or [dict(q, temps=TP)]
+            maxi = 2 + sum(2 if c["temps"] == TP else 1 for c in cs) if "cibles" in q else (4 if "interpretation" in q else 3)
             totaux[(sup, serie)] = totaux.get((sup, serie), 0) + maxi
             if "cibles" in q and len(cs) < 2: e(tag + " cascade : moins de 2 verbes")
-            if "cibles" in q and any(c["demanderTemps"] != any(x["temps"] != "Présent" for x in cs) for c in cs): e(tag + " règle du temps")
+            if "cibles" in q and any(c["demanderTemps"] != any(x["temps"] != TP for x in cs) for c in cs): e(tag + " règle du temps")
             if "cibles" not in q and q["temps"] is not None: e(tag + " question du temps avec un seul verbe")
             for c in cs:
-              if c["temps"] != "Présent": continue
+              if c["temps"] != TP: continue
               for a in c["acceptees"]:
                 if not set(a) <= VALS: e(tag + " valeur inconnue")
                 for v in a:
@@ -42,7 +47,7 @@ for sup, series in D["supports"].items():
             if serie != "bleue" and not (q["reference"] and q["cand"]): e(tag + " référence")
             if serie == "bleue" and (q["reference"] or q["cand"]): e(tag + " bleue référencée")
             for c in cs:
-                if c["temps"] != "Présent": continue
+                if c["temps"] != TP: continue
                 for v in {x for a in c["acceptees"] for x in a}:
                     compte.setdefault((sup, serie), {}).setdefault(v, 0); compte[(sup, serie)][v] += 1
 # parité

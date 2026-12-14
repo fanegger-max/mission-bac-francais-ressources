@@ -2,10 +2,10 @@
  "version": 1,
  "id": "TEMPS",
  "date": "2026-12-14",
- "statut": "TEMPS-03_concu_teste_non_valide",
+ "statut": "TEMPS-04_concu_teste_non_valide",
  "objectif": "Exercices de grammaire raisonnés sur les valeurs des temps (présent, imparfait, passé simple, temps composés, futur, conditionnel, articulation dans le récit, effets littéraires), en jumeaux moteur autonome / espace enseignant, trois séries bleue, verte, violette, à partir des modèles et composants existants.",
- "dernier_lot": "TEMPS-03d — question du temps posée seulement dans les extraits violets qui mêlent présent et autres temps ; barèmes 36/36/72 ; MOD-GRAM-007 v3. TEMPS-03 : conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
- "prochain_lot": "Validation P4 de TEMPS-03 par l’enseignante (aperçu des 6 séries), puis TEMPS-04 imparfait.",
+ "dernier_lot": "TEMPS-04 — valeurs de l’imparfait (second plan, habitude, description, fait ultérieur) : 72 questions, barèmes 36/36/79, 48 citations vérifiées sur Wikisource, remarques de TEMPS-03 reprises. Conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
+ "prochain_lot": "Validation P4 de TEMPS-04 (et de TEMPS-03 verte et violette) par l’enseignante, puis TEMPS-05 passé simple et imparfait.",
  "references": [
   {
    "path": "grammaire/temps/TEMPS-00-bilan-initial.md",
@@ -52,7 +52,8 @@
   "14/12/2026 : violette en cascade, présents et autres temps (carte de décision).",
   "14/12/2026 : question du temps seulement s’il y a plusieurs verbes analysés dont au moins un n’est pas au présent (message de l’enseignante).",
   "14/12/2026 : séries bleues (moteur et enseignant) validées par l’enseignante, sous réserve du mélange des questions ; ordre mélangé appliqué aux trois séries (même ordre pour les deux jumeaux, jamais deux valeurs principales identiques de suite).",
-  "14/12/2026 : verte moteur, question « oblige » (Le Chêne et le Roseau) jugée ambiguë par l’enseignante ; extrait allongé (citation 46, déjà vérifiée), chapeau précisé, indices et explication d’erreur revus."
+  "14/12/2026 : verte moteur, question « oblige » (Le Chêne et le Roseau) jugée ambiguë par l’enseignante ; extrait allongé (citation 46, déjà vérifiée), chapeau précisé, indices et explication d’erreur revus.",
+  "14/12/2026 : TEMPS-04 lancé à la demande de l’enseignante (« on continue sur les exos sur l'imparfait en conservant les remarques formulées sur les exos sur le présent ») ; valeurs du cours retenues en attendant sa réponse sur l’imparfait d’hypothèse et d’atténuation."
  ],
  "competences_proposees": [
   "grammaire.temps.reperer_verbe",
@@ -127,6 +128,12 @@
     "P5": "non_applicable"
    },
    "TEMPS-03b": "10 textes comparés mot pour mot aux pages Wikisource (API parse) le 14/12/2026 : 10/10 identiques"
+  },
+  "TEMPS-04": {
+   "statique": "LOT=04 outils/controler_temps03.py : 72 questions, 0 erreur ; barème 36/36/79 identique entre jumeaux ; 24 citations par support, aucune commune ; aucune mention technique côté moteur.",
+   "authenticite": "48 textes recomparés segment par segment aux pages Wikisource (API parse) : 48/48 conformes, écarts documentés dans la banque (graphie modernisée, lettrine, exposant perdu, coquille).",
+   "corpus": "LOT=04 outils/corpus_temps03.mjs : 72 textes contre 508 entrées, 0 correspondance ; aucune suite de 6 mots commune avec TEMPS-03.",
+   "navigateur": "LOT=04 outils/tester_temps03.cjs : 12 parcours OK (maxima 36/36/79, erreurs 28/28/79-78), points transmis = score affiché, 0 erreur JS ; aperçu 6 cadres. TEMPS-03 repassé : 12 parcours OK."
   }
  },
  "publication": "Branche chantier/temps (e513208 et suivants) ; aucune fusion, aucune PR, aucun déploiement.",

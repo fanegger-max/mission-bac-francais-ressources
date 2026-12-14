@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les valeurs de l’imparfait</title>
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.55 system-ui,sans-serif;background:#f6f7fa;color:#263344;margin:0;--accent:#50785b;--pale:#e5efe5}
+main{max-width:800px;margin:24px auto;padding:18px}
+header,section{background:#fff;border-radius:14px;padding:20px;margin-bottom:14px;border:1px solid #e0e4ea}
+h1{font-size:25px;margin:0}h2{font-size:19px;margin:0 0 8px}h3{font-size:16px;margin:18px 0 6px}
+button{font:inherit;border:0;border-radius:9px;padding:10px 16px;cursor:pointer;background:var(--accent);color:#fff}
+button.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,.tok:focus-visible,label:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+label{display:flex;gap:10px;align-items:flex-start;border:1px solid #dce1e8;border-radius:8px;padding:9px;margin:6px 0;cursor:pointer}
+input{accent-color:var(--accent);margin-top:5px}
+small{display:block;color:#526174}
+.serie{color:var(--accent);font-weight:600}
+.chapeau{font-style:italic;color:#3d4b5e;margin:0 0 8px}
+.texte{background:var(--pale);padding:16px;border-radius:10px;font-size:18px;line-height:2}
+.ref{font-size:14px;color:#526174;margin:6px 0 0;text-align:right}
+.tok{display:inline;border-radius:3px;padding:2px 0;cursor:pointer}
+.tok:hover{box-shadow:0 0 0 1px var(--accent)}
+.tok.sel{background:var(--accent);color:#fff;box-shadow:0 0 0 2px var(--accent)}
+.tok.cible{background:#fff;box-shadow:0 0 0 2px var(--accent);font-weight:600;cursor:default}
+.tok.fixe{cursor:default}.tok.fixe:hover{box-shadow:none}.tok.cible:hover{box-shadow:0 0 0 2px var(--accent)}
+.tok.ok{background:#cfe6cf;box-shadow:0 0 0 2px #cfe6cf}.tok.ko{background:#f2c9c9;box-shadow:0 0 0 2px #f2c9c9}.tok.manque{outline:2px dashed #b04a4a;outline-offset:1px}
+.etape{border-left:4px solid var(--accent);padding-left:12px;margin:16px 0}
+.etape.verrou{opacity:.55}
+.aide{background:#f3f0e6;border-radius:8px;padding:8px 12px;margin:6px 0;font-size:15px}
+.good{background:#dfeadf;border-radius:8px;padding:10px 12px;margin:6px 0}
+.bad{background:#f5dada;border-radius:8px;padding:10px 12px;margin:6px 0}
+.neutre{background:#eef1f5;border-radius:8px;padding:10px 12px;margin:6px 0}
+.memo{background:var(--pale);border-radius:10px;padding:12px 14px;margin-top:12px}
+.memo p{margin:6px 0 0}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+table{border-collapse:collapse;width:100%;margin-top:8px}td,th{border:1px solid #dce1e8;padding:6px 8px;text-align:left;font-size:15px;vertical-align:top}
+progress{width:100%;accent-color:var(--accent)}
+</style>
+<main>
+<header>
+  <small>🚀 Mission Bac Français · Grammaire</small>
+  <h1>Les valeurs de l’imparfait</h1>
+  <p class="serie">Série verte ★★</p>
+</header>
+<section id="app" aria-live="polite"></section>
+</main>
+<script>
+function evaluateJustification({policy,options,selected,groups=[]}) {
+ const policies=['exacte','souple','couverture'];
+ if(!policies.includes(policy)||!Array.isArray(options)||!Array.isArray(selected)||!Array.isArray(groups)) throw Error('Configuration invalide');
+ const roles=['obligatoire','facultatif','non_pertinent','incorrect'];
+ const ids=options.map(o=>o.id);
+ if(ids.some(id=>typeof id!=='string'||!id)||new Set(ids).size!==ids.length||options.some(o=>!roles.includes(o.role))) throw Error('Indices invalides');
+ if(new Set(selected).size!==selected.length||selected.some(id=>!ids.includes(id))) throw Error('Sélection invalide');
+ if(policy==='couverture'&&(!groups.length||new Set(groups).size!==groups.length||groups.some(g=>!options.some(o=>o.role==='obligatoire'&&Array.isArray(o.groups)&&o.groups.includes(g))))) throw Error('Couverture invalide');
+ if(policy!=='couverture'&&!options.some(o=>o.role==='obligatoire')) throw Error('Aucun indice obligatoire');
+ const chosen=new Set(selected);
+ const forbidden=options.filter(o=>chosen.has(o.id)&&(o.role==='incorrect'||o.role==='non_pertinent'||(policy==='exacte'&&o.role==='facultatif'))).map(o=>o.id);
+ const missing=policy==='couverture'?groups.filter(g=>!options.some(o=>chosen.has(o.id)&&o.role==='obligatoire'&&o.groups?.includes(g))):options.filter(o=>o.role==='obligatoire'&&!chosen.has(o.id)).map(o=>o.id);
+ const ok=missing.length===0&&forbidden.length===0;
+ return {ok,score:Number(ok),max:1,missing,forbidden,details:options.map(o=>({id:o.id,role:o.role,selected:chosen.has(o.id),explanation:o.explanation??null}))};
+}
+
+const VALEURS=[["second_plan", "Second plan (arrière-plan d’une action)"], ["habitude", "Habitude (action répétée)"], ["description", "Description (décor, portrait, atmosphère)"], ["ulterieur", "Fait ultérieur dans un récit au passé"]].map(([id,l])=>({id,l}));
+const DONNEES={"serie":"verte","questions":[{"chapeau":"Début de la fable « Le Savetier et le Financier » : le fabuliste présente le savetier, un cordonnier pauvre mais joyeux.","tokens":["Un","savetier","chantait","du","matin","jusqu’","au","soir",":","\n","C’","était","merveille","de","le","voir",",","\n","Merveille","de","l’","ouïr",";","il","faisait","des","passages",":","\n","Plus","content","qu’","aucun","des","sept","sages","."],"espaces":[0,1,1,1,1,1,0,1,1,0,1,0,1,1,1,1,0,0,1,1,1,0,1,1,1,1,1,1,0,1,1,1,0,1,1,1,0],"verbes":[[2],[11],[24]],"facultatifs":[],"cible":2,"temps":null,"acceptees":[["habitude"]],"erreursValeur":{"second_plan":"Rien ne vient interrompre ce chant : l’imparfait présente la manière de vivre du savetier.","description":"L’imparfait de description peint un décor, un personnage ou une atmosphère. Ici, le verbe décrit-il un état, ou présente-t-il une action ?","ulterieur":"L’imparfait de fait ultérieur présente un événement ponctuel, daté après le reste du récit (le lendemain, huit jours plus tard). Cherche une telle indication de temps."},"indices":[{"id":"i3","l":"« Plus content qu’aucun des sept sages » est une comparaison.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."},{"id":"i4","l":"Une action brève interrompt le chant du savetier.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"« il faisait des passages » : il enchaînait les airs, jour après jour.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i1","l":"« du matin jusqu’au soir » : le chant revient sans cesse, toute la journée.","role":"obligatoire","groups":["habitude"],"explanation":"Indice décisif : il permet d’établir la valeur « habitude »."}],"aides":{"verbes":["Il y a trois verbes conjugués.","« voir » et « ouïr » sont des infinitifs ; « C’était » contient un verbe."],"analyse":["Le savetier chante-t-il une fois ou continuellement ?","Que signifie « du matin jusqu’au soir » ?"]},"memo":["Imparfait d’habitude : il exprime une action répétée dans le passé. Il est souvent signalé par un complément : chaque matin, tous les soirs, souvent, parfois, du matin au soir."],"reference":"La Fontaine, Fables, livre VIII, 2, « Le Savetier et le Financier »"},{"chapeau":"Début de La Princesse de Clèves : la romancière présente la cour du roi Henri II.","tokens":["La","magnificence","et","la","galanterie","n’","ont","jamais","paru","en","France","avec","tant","d’","éclat","que","dans","les","dernières","années","du","règne","de","Henri","II",".","Ce","prince","était","galant",",","bien","fait",",","et","amoureux","[…]","."],"espaces":[0,1,1,1,1,1,0,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,1,0,1,1,1,0],"verbes":[[6,8],[28]],"facultatifs":[],"cible":28,"temps":null,"acceptees":[["description"]],"erreursValeur":{"second_plan":"Aucune action brève au passé simple ne vient se détacher sur cet imparfait.","habitude":"Aucun indice ne montre une répétition.","ulterieur":"L’imparfait de fait ultérieur présente un événement ponctuel, daté après le reste du récit (le lendemain, huit jours plus tard). Cherche une telle indication de temps."},"indices":[{"id":"i4","l":"Le roi était galant à certains moments seulement.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"La phrase commence un portrait.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i1","l":"Le verbe introduit les qualités du roi : « galant, bien fait, et amoureux ».","role":"obligatoire","groups":["description"],"explanation":"Indice décisif : il permet d’établir la valeur « description »."},{"id":"i3","l":"« Henri II » est le nom du roi.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."}],"aides":{"verbes":["Il y a deux verbes conjugués ; l’un est à un temps composé.","« bien fait » est ici un adjectif : il signifie « bien bâti »."],"analyse":["Le verbe raconte-t-il une action ou présente-t-il le roi ?","Que suivent les mots « Ce prince était » ?"]},"memo":["Imparfait de description : il peint un décor, un personnage ou une atmosphère dans un récit au passé (C’était à Mégara… ; Il neigeait). Le récit semble s’arrêter le temps du tableau."],"reference":"Madame de La Fayette, La Princesse de Clèves (1678), première partie"},{"chapeau":"Pendant la campagne de 1807, Napoléon embrasse le général d’Hautpoul devant ses cuirassiers, après une charge victorieuse. Le général s’écrie :","tokens":["«","Pour","me","montrer","digne","d’","un","tel","honneur",",","il","faut","que","je","me","fasse","tuer","pour","Votre","Majesté","!","…","»","Il","tint","parole",",","car","le","lendemain","il","mourait","sur","le","champ","de","bataille","d’","Eylau","."],"espaces":[0,1,1,1,1,1,0,1,1,0,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,0,0],"verbes":[[11],[15],[24],[31]],"facultatifs":[],"cible":31,"temps":null,"acceptees":[["ulterieur"]],"erreursValeur":{"second_plan":"La mort ne sert pas de toile de fond : elle suit la promesse, le lendemain.","habitude":"On ne meurt qu’une fois : ce n’est pas une habitude.","description":"L’imparfait de description peint un décor, un personnage ou une atmosphère. Ici, le verbe décrit-il un état, ou présente-t-il une action ?"},"indices":[{"id":"i4","l":"Le général mourait au cours de chaque bataille.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"« Il tint parole » : la mort accomplit la promesse, comme une conséquence.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i1","l":"« le lendemain » place la mort après la promesse.","role":"obligatoire","groups":["ulterieur"],"explanation":"Indice décisif : il permet d’établir la valeur « fait ultérieur dans un récit au passé »."},{"id":"i3","l":"« d’Eylau » est le nom de la bataille.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."}],"aides":{"verbes":["Il y a quatre verbes conjugués : deux dans les paroles du général, deux dans le récit.","« montrer » et « tuer » sont des infinitifs."],"analyse":["Que signifie « le lendemain » ?","La mort est-elle un fait unique ou une action qui dure ?"]},"memo":["Imparfait de fait ultérieur : accompagné d’une date postérieure (le lendemain, huit jours plus tard), il présente un événement ponctuel qui suit le récit, souvent comme une conséquence. Il met ce fait final en relief."],"reference":"Général de Marbot, Mémoires, tome I, chapitre XXXIII"},{"chapeau":"Première phrase du roman Salammbô : Flaubert ouvre le récit, dans la Carthage antique.","tokens":["C’","était","à","Mégara",",","faubourg","de","Carthage",",","dans","les","jardins","d’","Hamilcar","."],"espaces":[0,0,1,1,0,1,1,1,0,1,1,1,1,0,0],"verbes":[[1]],"facultatifs":[],"cible":1,"temps":null,"acceptees":[["description"]],"erreursValeur":{"second_plan":"Aucune action brève au passé simple ne vient se détacher sur cet imparfait.","habitude":"L’imparfait d’habitude suppose une action répétée dans le passé, souvent signalée par un complément (chaque, tous les, souvent, parfois). Cherche un tel indice.","ulterieur":"Aucune indication de temps ne place ce fait après le reste du récit."},"indices":[{"id":"i1","l":"La phrase pose le lieu de la scène : un faubourg, des jardins.","role":"obligatoire","groups":["description"],"explanation":"Indice décisif : il permet d’établir la valeur « description »."},{"id":"i2","l":"C’est la première phrase du roman : elle plante le décor avant l’action.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i4","l":"Une action brève vient interrompre la scène.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i3","l":"« Hamilcar » est un nom propre.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."}],"aides":{"verbes":["Il n’y a qu’un verbe conjugué.","« C’était » contient le verbe « être »."],"analyse":["Que nous apprend cette phrase : une action ou un lieu ?","Pourquoi commencer un roman ainsi ?"]},"memo":["Imparfait de description : il peint un décor, un personnage ou une atmosphère dans un récit au passé (C’était à Mégara… ; Il neigeait). Le récit semble s’arrêter le temps du tableau."],"reference":"Gustave Flaubert, Salammbô (1862), chapitre I, « Le Festin »"},{"chapeau":"Première phrase d’À la recherche du temps perdu : le narrateur se souvient de ses soirées d’enfant.","tokens":["Longtemps",",","je","me","suis","couché","de","bonne","heure",".","Parfois",",","à","peine","ma","bougie","éteinte",",","mes","yeux","se","fermaient","si","vite","que","je","n’","avais","pas","le","temps","de","me","dire",":","«","Je","m’","endors",".","»"],"espaces":[0,0,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,0,0,1],"verbes":[[4,5],[21],[27],[38]],"facultatifs":[],"cible":21,"temps":null,"acceptees":[["habitude"]],"erreursValeur":{"second_plan":"Aucune action brève au passé simple ne vient se détacher sur cet imparfait.","description":"Le verbe ne peint pas un décor : il rapporte un fait qui revenait certains soirs.","ulterieur":"L’imparfait de fait ultérieur présente un événement ponctuel, daté après le reste du récit (le lendemain, huit jours plus tard). Cherche une telle indication de temps."},"indices":[{"id":"i1","l":"« Parfois » : le fait se répète certains soirs.","role":"obligatoire","groups":["habitude"],"explanation":"Indice décisif : il permet d’établir la valeur « habitude »."},{"id":"i2","l":"« Longtemps » évoque une longue période de la vie du narrateur.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i3","l":"« ma bougie » est le sujet d’une proposition sans verbe conjugué.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."},{"id":"i4","l":"Les yeux se fermaient pendant une autre action, brève.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."}],"aides":{"verbes":["Il y a quatre verbes conjugués ; l’un est à un temps composé.","« éteinte » n’est pas conjugué ; « dire » est un infinitif."],"analyse":["Que signifie « Parfois » ?","Les yeux se ferment-ils un seul soir ou certains soirs ?"]},"memo":["Imparfait d’habitude : il exprime une action répétée dans le passé. Il est souvent signalé par un complément : chaque matin, tous les soirs, souvent, parfois, du matin au soir."],"reference":"Marcel Proust, Du côté de chez Swann (1913), première partie"},{"chapeau":"Un homme a été jugé à la place d’Arsène Lupin. On fouille les registres de la prison pour savoir qui il est.","tokens":["L’","enquête",",","tout","de","suite",",","établit","ce","fait","consigné","sur","le","registre","d’","écrou",":","huit","semaines","auparavant",",","un","nommé","Baudru","Désiré","avait","couché","au","Dépôt",".","Libéré","le","lendemain",",","il","quittait","le","Dépôt","à","deux","heures","de","l’","après-midi","."],"espaces":[0,0,0,1,1,1,0,1,1,1,1,1,1,1,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,0,1,1,1,0,1,1,1,1,1,1,1,1,1,0,0],"verbes":[[7],[25,26],[35]],"facultatifs":[],"cible":35,"temps":null,"acceptees":[["ulterieur"]],"erreursValeur":{"second_plan":"La sortie ne sert pas de toile de fond : elle suit la nuit au Dépôt.","habitude":"La date et l’heure désignent un seul jour : ce n’est pas une habitude.","description":"L’imparfait de description peint un décor, un personnage ou une atmosphère. Ici, le verbe décrit-il un état, ou présente-t-il une action ?"},"indices":[{"id":"i3","l":"« Libéré » est un participe passé.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."},{"id":"i1","l":"« le lendemain » : la sortie suit la nuit passée au Dépôt.","role":"obligatoire","groups":["ulterieur"],"explanation":"Indice décisif : il permet d’établir la valeur « fait ultérieur dans un récit au passé »."},{"id":"i2","l":"« à deux heures de l’après-midi » : l’heure précise date un fait unique.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i4","l":"Baudru Désiré quittait le Dépôt tous les après-midi.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."}],"aides":{"verbes":["Il y a trois verbes conjugués ; l’un est à un temps composé.","« consigné » et « Libéré » sont des participes passés."],"analyse":["Que signifie « Libéré le lendemain » ?","La sortie est-elle un fait unique ou une action qui dure ?"]},"memo":["Imparfait de fait ultérieur : accompagné d’une date postérieure (le lendemain, huit jours plus tard), il présente un événement ponctuel qui suit le récit, souvent comme une conséquence. Il met ce fait final en relief."],"reference":"Maurice Leblanc, Arsène Lupin gentleman-cambrioleur (1907), « L’Évasion d’Arsène Lupin »"},{"chapeau":"Candide vit au château du baron, où le philosophe Pangloss est son précepteur. Cunégonde, la fille du baron, se promène.","tokens":["Un","jour","Cunégonde",",","en","se","promenant","auprès","du","château",",","dans","le","petit","bois","qu’","on","appelait","parc",",","vit","entre","des","broussailles","le","docteur","Pangloss","qui","donnait","une","leçon","de","physique","expérimentale","à","la","femme","de","chambre","de","sa","mère",",","petite","brune","très","jolie","et","très","docile","."],"espaces":[0,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,0],"verbes":[[17],[20],[28]],"facultatifs":[],"cible":28,"temps":null,"acceptees":[["second_plan"]],"erreursValeur":{"habitude":"« Un jour » désigne un seul jour : la leçon est vue une fois, pendant qu’elle se déroule.","description":"L’imparfait de description peint un décor, un personnage ou une atmosphère. Ici, le verbe décrit-il un état, ou présente-t-il une action ?","ulterieur":"L’imparfait de fait ultérieur présente un événement ponctuel, daté après le reste du récit (le lendemain, huit jours plus tard). Cherche une telle indication de temps."},"indices":[{"id":"i1","l":"« Cunégonde […] vit » : une action brève, au passé simple, se détache sur la leçon en cours.","role":"obligatoire","groups":["second_plan"],"explanation":"Indice décisif : il permet d’établir la valeur « second plan »."},{"id":"i2","l":"La leçon a commencé avant que Cunégonde arrive.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i3","l":"« entre des broussailles » indique le lieu.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."},{"id":"i4","l":"« Un jour » montre que la leçon se répète.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."}],"aides":{"verbes":["Il y a trois verbes conjugués.","« promenant » est un participe présent."],"analyse":["Quelle action brève Cunégonde accomplit-elle ?","La leçon commence-t-elle au moment où elle arrive ?"]},"memo":["Imparfait de second plan : il présente une action en cours, sans début ni fin marqués, sur laquelle se détache une action brève au passé simple (Nous étions à l’étude, quand le Proviseur entra). Il forme l’arrière-plan du récit."],"reference":"Voltaire, Candide (1759), chapitre 1"},{"chapeau":"Début de la fable « Le Loup et le Chien » : le fabuliste présente le Loup.","tokens":["Un","loup","n’","avait","que","les","os","et","la","peau",",","\n","Tant","les","chiens","faisaient","bonne","garde","."],"espaces":[0,1,1,0,1,1,1,1,1,1,0,0,1,1,1,1,1,1,0],"verbes":[[3],[15]],"facultatifs":[],"cible":3,"temps":null,"acceptees":[["description"]],"erreursValeur":{"second_plan":"Aucune action brève au passé simple ne vient se détacher sur cet imparfait.","habitude":"« n’avoir que les os et la peau » est un état : c’est un portrait, pas une action répétée.","ulterieur":"L’imparfait de fait ultérieur présente un événement ponctuel, daté après le reste du récit (le lendemain, huit jours plus tard). Cherche une telle indication de temps."},"indices":[{"id":"i2","l":"C’est le début de la fable : le personnage est présenté avant l’action.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i1","l":"Le verbe fait le portrait du Loup : il est d’une maigreur extrême.","role":"obligatoire","groups":["description"],"explanation":"Indice décisif : il permet d’établir la valeur « description »."},{"id":"i4","l":"Une action brève vient interrompre la scène.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i3","l":"« Tant » introduit la cause de cette maigreur.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."}],"aides":{"verbes":["Il y a deux verbes conjugués.","« os » et « peau » sont des noms."],"analyse":["Le verbe raconte-t-il une action ou présente-t-il le Loup ?","Que signifie « n’avoir que les os et la peau » ?"]},"memo":["Imparfait de description : il peint un décor, un personnage ou une atmosphère dans un récit au passé (C’était à Mégara… ; Il neigeait). Le récit semble s’arrêter le temps du tableau."],"reference":"La Fontaine, Fables, livre I, 5, « Le Loup et le Chien »"},{"chapeau":"Mathilde, l’héroïne de « La Parure », est née dans une famille modeste et rêve d’une vie luxueuse.","tokens":["Elle","souffrait","sans","cesse",",","se","sentant","née","pour","toutes","les","délicatesses","et","tous","les","luxes","."],"espaces":[0,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,0],"verbes":[[1]],"facultatifs":[],"cible":1,"temps":null,"acceptees":[["habitude"],["description"],["habitude","description"]],"erreursValeur":{"second_plan":"Aucune action brève au passé simple ne vient se détacher sur cet imparfait.","ulterieur":"L’imparfait de fait ultérieur présente un événement ponctuel, daté après le reste du récit (le lendemain, huit jours plus tard). Cherche une telle indication de temps."},"indices":[{"id":"i3","l":"« se sentant » est un participe présent.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."},{"id":"i4","l":"Une action brève vient interrompre sa souffrance.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"La phrase fait le portrait moral de Mathilde.","role":"obligatoire","groups":["description"],"explanation":"Indice décisif : il permet d’établir la valeur « description »."},{"id":"i1","l":"« sans cesse » : la souffrance revient continuellement.","role":"obligatoire","groups":["habitude"],"explanation":"Indice décisif : il permet d’établir la valeur « habitude »."}],"aides":{"verbes":["Il n’y a qu’un verbe conjugué.","« sentant » est un participe présent ; « née » est un participe passé."],"analyse":["Que signifie « sans cesse » ?","La phrase raconte-t-elle un événement ou montre-t-elle qui est Mathilde ?"]},"memo":["Imparfait d’habitude : il exprime une action répétée dans le passé. Il est souvent signalé par un complément : chaque matin, tous les soirs, souvent, parfois, du matin au soir.","Imparfait de description : il peint un décor, un personnage ou une atmosphère dans un récit au passé (C’était à Mégara… ; Il neigeait). Le récit semble s’arrêter le temps du tableau."],"reference":"Guy de Maupassant, « La Parure », Contes du jour et de la nuit (1885)"},{"chapeau":"Première phrase de L’Éducation sentimentale : un bateau s’apprête à quitter Paris par la Seine.","tokens":["Le","15","septembre","1840",",","vers","six","heures","du","matin",",","la","Ville-de-Montereau",",","près","de","partir",",","fumait","à","gros","tourbillons","devant","le","quai","Saint-Bernard","."],"espaces":[0,1,1,1,0,1,1,1,1,1,0,1,1,0,1,1,1,0,1,1,1,1,1,1,1,1,0],"verbes":[[18]],"facultatifs":[],"cible":18,"temps":null,"acceptees":[["description"]],"erreursValeur":{"second_plan":"Aucune action brève au passé simple ne vient se détacher sur cet imparfait.","habitude":"La date précise désigne un seul matin : ce n’est pas une habitude.","ulterieur":"La fumée n’est pas un fait postérieur au récit : elle ouvre la scène."},"indices":[{"id":"i3","l":"« La Ville-de-Montereau » est le nom du bateau.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."},{"id":"i1","l":"« fumait à gros tourbillons » peint le navire et l’atmosphère du départ.","role":"obligatoire","groups":["description"],"explanation":"Indice décisif : il permet d’établir la valeur « description »."},{"id":"i2","l":"« près de partir » : la scène est saisie juste avant le départ.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i4","l":"Le bateau fumait chaque matin à six heures.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."}],"aides":{"verbes":["Il n’y a qu’un verbe conjugué.","« partir » est un infinitif."],"analyse":["Le verbe raconte-t-il une action brève ou installe-t-il une scène ?","Que va-t-il se passer ensuite ?"]},"memo":["Imparfait de description : il peint un décor, un personnage ou une atmosphère dans un récit au passé (C’était à Mégara… ; Il neigeait). Le récit semble s’arrêter le temps du tableau."],"reference":"Gustave Flaubert, L’Éducation sentimentale (1869), première partie, chapitre I"},{"chapeau":"Le Rat de ville a invité le Rat des champs à un festin chez lui. Les deux rats sont en plein repas.","tokens":["Le","régal","fut","fort","honnête",";","\n","Rien","ne","manquait","au","festin",":","\n","Mais","quelqu’","un","troubla","la","fête","\n","Pendant","qu’","ils","étaient","en","train","."],"espaces":[0,1,1,1,1,1,0,1,1,1,1,1,1,0,1,1,0,1,1,1,0,1,1,0,1,1,1,0],"verbes":[[2],[9],[17],[24]],"facultatifs":[],"cible":24,"temps":null,"acceptees":[["second_plan"]],"erreursValeur":{"habitude":"Rien n’indique une répétition : il s’agit de ce repas-là.","description":"L’imparfait de description peint un décor, un personnage ou une atmosphère. Ici, le verbe décrit-il un état, ou présente-t-il une action ?","ulterieur":"L’imparfait de fait ultérieur présente un événement ponctuel, daté après le reste du récit (le lendemain, huit jours plus tard). Cherche une telle indication de temps."},"indices":[{"id":"i3","l":"« Rien ne manquait au festin » décrit le repas.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."},{"id":"i2","l":"« Pendant qu’ils étaient en train » : le repas est en cours, il dure.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i1","l":"« quelqu’un troubla la fête » : une action brève, au passé simple, se produit pendant le repas.","role":"obligatoire","groups":["second_plan"],"explanation":"Indice décisif : il permet d’établir la valeur « second plan »."},{"id":"i4","l":"Les rats étaient en train de manger chaque fois qu’on les dérangeait.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."}],"aides":{"verbes":["Il y a quatre verbes conjugués.","« fut » et « troubla » sont au passé simple : ils comptent aussi."],"analyse":["Que se passe-t-il pendant que les rats mangent ?","Laquelle des deux actions dure, laquelle est brève ?"]},"memo":["Imparfait de second plan : il présente une action en cours, sans début ni fin marqués, sur laquelle se détache une action brève au passé simple (Nous étions à l’étude, quand le Proviseur entra). Il forme l’arrière-plan du récit."],"reference":"La Fontaine, Fables, livre I, 9, « Le Rat de ville et le Rat des champs »"},{"chapeau":"Au chapitre 3 de Candide, Voltaire décrit deux armées qui s’apprêtent à s’affronter.","tokens":["Rien","n’","était","si","beau",",","si","leste",",","si","brillant",",","si","bien","ordonné","que","les","deux","armées","."],"espaces":[0,1,0,1,1,0,1,1,0,1,1,0,1,1,1,1,1,1,1,0],"verbes":[[2]],"facultatifs":[],"cible":2,"temps":null,"acceptees":[["description"]],"erreursValeur":{"second_plan":"Aucune action brève au passé simple ne vient se détacher sur cet imparfait.","habitude":"Aucun indice ne montre une répétition.","ulterieur":"L’imparfait de fait ultérieur présente un événement ponctuel, daté après le reste du récit (le lendemain, huit jours plus tard). Cherche une telle indication de temps."},"indices":[{"id":"i2","l":"Le récit s’arrête le temps de peindre les armées.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i4","l":"Les armées étaient belles chaque jour de la guerre.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i1","l":"La phrase énumère des qualités : « beau, leste, brillant, bien ordonné ».","role":"obligatoire","groups":["description"],"explanation":"Indice décisif : il permet d’établir la valeur « description »."},{"id":"i3","l":"« Rien » est un pronom.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur de l’imparfait."}],"aides":{"verbes":["Il n’y a qu’un verbe conjugué.","« ordonné » est ici un participe employé comme adjectif."],"analyse":["Le verbe raconte-t-il une action ou présente-t-il les armées ?","Que fait le narrateur avant la bataille ?"]},"memo":["Imparfait de description : il peint un décor, un personnage ou une atmosphère dans un récit au passé (C’était à Mégara… ; Il neigeait). Le récit semble s’arrêter le temps du tableau."],"reference":"Voltaire, Candide (1759), chapitre 3"}]};
+const QUESTIONS=DONNEES.questions;
+const TEMPS=['Présent','Imparfait','Passé simple','Futur simple','Passé composé','Plus-que-parfait','Passé antérieur','Futur antérieur','Conditionnel présent','Conditionnel passé','Impératif présent'];
+const ROLES={obligatoire:'Indice discriminant',facultatif:'Indice complémentaire (facultatif)',non_pertinent:'Exact, mais ne justifie pas la valeur',incorrect:'Incorrect'};
+const PONCT=/^[.,;:!?…«»—–()\[\]"]$|^\[…\]$/;
+
+const etat={i:0,res:[],q:null};
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const egalEns=(a,b)=>a.length===b.length&&[...a].sort().join('|')===[...b].sort().join('|');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const lib=id=>VALEURS.find(v=>v.id===id).l;
+
+function verbesOk(q,sel){const att=q.verbes.flat(),opt=q.facultatifs;return att.every(k=>sel.has(k))&&[...sel].every(k=>att.includes(k)||opt.includes(k));}
+
+function nouvelleQuestion(){
+ const q=QUESTIONS[etat.i];
+ etat.q={q,etape:'verbes',sel:new Set(),premierVerbes:null,essais:0,aides:{verbes:0,analyse:0},temps:null,valeurs:new Set(),indices:new Set(),interp:new Set(),verbesRevele:false};
+ rendre();
+}
+
+function texte(mode){
+ const s=etat.q,q=s.q,attendus=new Set(q.verbes.flat());
+ let h='';
+ q.tokens.forEach((t,k)=>{
+  if(t==='\n'){h+='<br>';return;}
+  let sep=q.espaces[k]?' ':'';
+  if(sep&&/^[;:!?»]$/.test(t))sep='&nbsp;';
+  if(k>0&&q.tokens[k-1]==='«'&&q.espaces[k])sep='&nbsp;';
+  if(PONCT.test(t)){h+=sep+esc(t);return;}
+  let cls='tok';
+  if(mode==='verbes'){if(s.sel.has(k))cls+=' sel';}
+  else if(mode==='bilan'){cls+=' fixe';const p=s.premierVerbes;if(attendus.has(k))cls+=p&&p.has(k)?' ok':' manque';else if(p&&p.has(k)&&!q.facultatifs.includes(k))cls+=' ko';else if(p&&p.has(k))cls+=' ok';}
+  else{cls+=' fixe';if(q.cible===k)cls+=' cible';}
+  const attr=mode==='verbes'?` role="button" tabindex="0" aria-pressed="${s.sel.has(k)}" data-k="${k}"`:'';
+  h+=`${sep}<span class="${cls}"${attr}>${esc(t)}</span>`;
+ });
+ return h;
+}
+
+function blocAides(etape){
+ const s=etat.q,a=s.q.aides[etape];
+ let h=a.slice(0,s.aides[etape]).map((t,n)=>`<p class="aide">💡 Aide ${n+1} : ${esc(t)}</p>`).join('');
+ if(s.aides[etape]<a.length)h+=`<button class="secondary" data-aide="${etape}">Afficher une aide (${s.aides[etape]+1}/${a.length})</button>`;
+ return h;
+}
+
+function rendre(){
+ const s=etat.q,q=s.q;
+ let h=`<small>Question ${etat.i+1} / ${QUESTIONS.length}</small><progress value="${etat.i}" max="${QUESTIONS.length}"></progress>`;
+ h+=`<p class="chapeau">${esc(q.chapeau)}</p><div class="texte">${texte(s.etape==='verbes'?'verbes':(s.etape==='correction'?'bilan':'analyse'))}</div>`;
+ if(q.reference)h+=`<p class="ref">${esc(q.reference)}</p>`;
+ h+=`<div class="etape ${s.etape!=='verbes'?'verrou':''}"><h3>1. Clique sur tous les verbes conjugués.</h3><small>Sélectionne aussi le participe passé des formes composées, même séparé de son auxiliaire.</small>`;
+ if(s.etape==='verbes'){
+  if(s.essais>0)h+=`<p class="bad">${esc(s.msgVerbes)}</p>`;
+  h+=blocAides('verbes');
+  h+=`<div class="actions"><button id="valVerbes" ${s.sel.size?'':'disabled'}>Valider les verbes</button>${s.essais>0?'<button class="secondary" id="revVerbes">Afficher les verbes attendus</button>':''}</div>`;
+ } else h+= s.premierVerbes&&verbesOk(q,s.premierVerbes)?`<p class="good">✓ Verbes repérés du premier coup.</p>`:`<p class="neutre">Verbes rectifiés ${s.verbesRevele?'(affichés)':'après erreur'} : le premier résultat est conservé dans le bilan.</p>`;
+ h+='</div>';
+ if(s.etape==='analyse'||s.etape==='correction'){
+  const lock=s.etape==='correction'?'disabled':'';
+  let n=2;
+  if(q.temps)h+=`<div class="etape"><h3>${n++}. À quel temps est conjugué « ${esc(q.tokens[q.cible])} » ?</h3>`+TEMPS.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${s.temps===t?'checked':''} ${lock}> ${esc(t)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>${n++}. Quelle est la valeur de l’imparfait « ${esc(q.tokens[q.cible])} » dans ce contexte ?</h3><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${s.valeurs.has(v.id)?'checked':''} ${lock}> ${esc(v.l)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>${n++}. Sélectionne uniquement les indices qui justifient ta réponse.</h3>`+q.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${s.indices.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';
+  if(q.interpretation){h+=`<div class="etape"><h3>${n++}. ${esc(q.interpretation.question)}</h3><small>Une ou plusieurs réponses possibles.</small>`+q.interpretation.options.map(o=>`<label><input type="checkbox" name="interp" value="${o.id}" ${s.interp.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';}
+  if(s.etape==='analyse'){
+   h+=blocAides('analyse');
+   const pret=(s.temps||!q.temps)&&s.valeurs.size&&s.indices.size&&(!q.interpretation||s.interp.size);
+   h+=`<div class="actions"><button id="valAnalyse" ${pret?'':'disabled'}>Valider mes réponses</button></div>`;
+  } else h+=correction();
+ }
+ app.innerHTML=h;brancher();
+}
+
+function brancher(){
+ const s=etat.q;
+ app.querySelectorAll('.tok[data-k]').forEach(el=>{const f=()=>{const k=+el.dataset.k;s.sel.has(k)?s.sel.delete(k):s.sel.add(k);rendre();const n=app.querySelector(`.tok[data-k="${k}"]`);n&&n.focus();};el.onclick=f;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f();}};});
+ app.querySelectorAll('[data-aide]').forEach(b=>b.onclick=()=>{s.aides[b.dataset.aide]++;rendre();});
+ const vv=$('#valVerbes');if(vv)vv.onclick=validerVerbes;
+ const rv=$('#revVerbes');if(rv)rv.onclick=()=>{s.verbesRevele=true;s.etape='analyse';rendre();};
+ app.querySelectorAll('input[name=temps]').forEach(r=>r.onchange=()=>{s.temps=r.value;rendre();});
+ [['valeur','valeurs'],['indice','indices'],['interp','interp']].forEach(([n,k])=>app.querySelectorAll(`input[name=${n}]`).forEach(c=>c.onchange=()=>{c.checked?s[k].add(c.value):s[k].delete(c.value);rendre();}));
+ const va=$('#valAnalyse');if(va)va.onclick=()=>{s.etape='correction';noter();rendre();};
+ const sv=$('#suivante');if(sv)sv.onclick=()=>{etat.i++;etat.i<QUESTIONS.length?nouvelleQuestion():bilan();};
+}
+
+function validerVerbes(){
+ const s=etat.q,q=s.q,att=q.verbes.flat();
+ if(!s.premierVerbes)s.premierVerbes=new Set(s.sel);
+ if(verbesOk(q,s.sel)){s.etape='analyse';rendre();return;}
+ s.essais++;
+ const trop=[...s.sel].some(k=>!att.includes(k)&&!q.facultatifs.includes(k)),manque=att.some(k=>!s.sel.has(k));
+ s.msgVerbes=trop&&manque?'Ta sélection contient au moins un mot qui n’est pas un verbe conjugué, et il manque au moins un verbe.':trop?'Au moins un mot sélectionné n’est pas un verbe conjugué.':'Il manque au moins un verbe conjugué.';
+ s.msgVerbes+=' Rectifie ta sélection : ton premier résultat est conservé.';
+ rendre();
+}
+
+function noter(){
+ const s=etat.q,q=s.q,r={criteres:[]};
+ r.criteres.push({label:'Repérage des verbes conjugués',ok:verbesOk(q,s.premierVerbes||new Set())});
+ const okTemps=!q.temps||s.temps===q.temps;
+ if(q.temps)r.criteres.push({label:'Temps',ok:okTemps});
+ const vals=[...s.valeurs],okVal=q.acceptees.some(a=>egalEns(a,vals));
+ r.criteres.push({label:'Valeur en contexte',ok:okVal});r.okVal=okVal;
+ const groupes=okVal?vals:q.acceptees[0];
+ const j=evaluateJustification({policy:'couverture',options:q.indices,selected:[...s.indices],groups:groupes});
+ r.justif=j;
+ r.criteres.push({label:'Justification par les indices',ok:j.ok});
+ if(q.interpretation){const it=[...s.interp];r.okInterp=q.interpretation.acceptees.some(a=>egalEns(a,it));r.criteres.push({label:'Interprétation de l’effet',ok:r.okInterp});}
+ const vt=r.criteres[0].ok&&okTemps;r.okVT=vt;r.okTemps=okTemps;
+ r.points=(vt?1:0)+(okVal?1:0)+(j.ok?1:0)+(q.interpretation&&r.okInterp?1:0);
+ r.max=q.interpretation?4:3;
+ r.aides=s.aides.verbes+s.aides.analyse;
+ etat.res[etat.i]=r;
+}
+
+function correction(){
+ const s=etat.q,q=s.q,r=etat.res[etat.i];
+ let h='<h3>Correction</h3>';
+ const vt=r.okVT;
+ const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=>'« '+esc(q.tokens[k])+' »').join(', ')} pouvait être sélectionné ou non.`:'';
+ h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>${q.temps?'Verbes et temps':'Verbes conjugués'}</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(q.tokens[q.cible])} » est à l’<b>imparfait</b>.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
+ const vals=[...s.valeurs];
+ const legit=q.acceptees.map(a=>a.map(lib).join(' + ')).join(' ; ou ');
+ h+=`<p class="${r.okVal?'good':'bad'}">${r.okVal?'✓':'✗'} <b>Valeur</b> — réponse${q.acceptees.length>1?'s':''} acceptée${q.acceptees.length>1?'s':''} : ${esc(legit)}.`;
+ vals.filter(v=>q.erreursValeur[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(q.erreursValeur[v])}`);
+ if(!r.okVal&&q.erreursPartielles)vals.filter(v=>q.erreursPartielles[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(q.erreursPartielles[v])}`);
+ h+='</p>';
+ h+=`<p class="${r.justif.ok?'good':'bad'}">${r.justif.ok?'✓':'✗'} <b>Justification</b>${r.justif.missing.length?' — il manque un indice discriminant pour la valeur retenue.':''}${r.justif.forbidden.length?' — tu as retenu au moins un indice qui ne justifie pas la valeur.':''}</p>`;
+ h+='<table><tr><th>Indice</th><th>Statut</th><th>Ton choix</th></tr>'+r.justif.details.map(d=>{const o=q.indices.find(x=>x.id===d.id);return `<tr><td>${esc(o.l)}<br><small>${esc(o.explanation)}</small></td><td>${ROLES[d.role]}</td><td>${d.selected?'coché':'—'}</td></tr>`;}).join('')+'</table>';
+ if(q.interpretation){const ok=r.okInterp;h+=`<p class="${ok?'good':'bad'}">${ok?'✓':'✗'} <b>Interprétation</b> — ${esc(q.interpretation.correction)}`;[...s.interp].filter(x=>q.interpretation.erreurs[x]).forEach(x=>h+=`<br>${esc(q.interpretation.erreurs[x])}`);h+='</p>';}
+ h+=`<p class="neutre">Points : <b>${r.points} / ${r.max}</b>${r.aides?` · aides consultées : ${r.aides}`:''}</p>`;
+ h+=`<div class="memo"><b>À retenir</b>${q.memo.map(m=>`<p>${esc(m)}</p>`).join('')}</div>`;
+ h+=`<div class="actions"><button id="suivante">${etat.i+1<QUESTIONS.length?'Question suivante':'Voir mon bilan'}</button></div>`;
+ return h;
+}
+
+function bilan(){
+ const score=etat.res.reduce((n,r)=>n+r.points,0),max=etat.res.reduce((n,r)=>n+r.max,0);
+ const crit={};etat.res.forEach(r=>r.criteres.forEach(c=>{const a=crit[c.label]??={ok:0,n:0};a.ok+=c.ok;a.n++;}));
+ let h=`<h2>Bilan</h2><p class="neutre">Score : <b>${score} / ${max}</b></p><table><tr><th>Critère</th><th>Réussite</th></tr>`+Object.entries(crit).map(([l,a])=>`<tr><td>${esc(l)}</td><td>${a.ok} / ${a.n}</td></tr>`).join('')+'</table>';
+ h+='<div class="actions"><button id="recommencer">Recommencer</button></div>';
+ app.innerHTML=h;
+ $('#recommencer').onclick=()=>{etat.i=0;etat.res=[];nouvelleQuestion();};
+ window.MBFExercice?.terminer({points:score});
+}
+
+nouvelleQuestion();
+</script>
+</html>

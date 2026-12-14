@@ -1,6 +1,6 @@
 {
  "id": "MOD-GRAM-007",
- "version": 3,
+ "version": 4,
  "titre": "Valeurs des temps en contexte",
  "statut": "valide_pedagogiquement_apercu_conception",
  "chantier": "TEMPS",
@@ -47,9 +47,9 @@
    "id": "violette",
    "questions": 12,
    "corpus": "extraits littéraires plus longs, valeurs concurrentes",
-   "verbes_cibles": "2 ou 3 analysés en cascade (le verbe principal au présent + 1 ou 2 autres), tous repérés",
-   "points_par_question": "variable : 1 (verbes) + 2 par présent analysé (valeur, indices) + 1 par verbe à un autre temps (temps) + 1 (interprétation)",
-   "maximum": "fixé par série, identique entre jumeaux (TEMPS-03 : 72)"
+   "verbes_cibles": "2 ou 3 analysés en cascade (le verbe principal au temps étudié + 1 ou 2 autres), tous repérés",
+   "points_par_question": "variable : 1 (verbes) + 2 par verbe au temps étudié (valeur, indices) + 1 par verbe à un autre temps (temps) + 1 (interprétation)",
+   "maximum": "fixé par série, identique entre jumeaux (TEMPS-03 : 72 ; TEMPS-04 : 79)"
   }
  ],
  "consignes": [
@@ -61,13 +61,13 @@
  ],
  "interaction": {
   "verbes": "tokens cliquables, clavier Entrée/Espace ; validation séparée ; en cas d'erreur, message sans révéler les verbes (mot en trop / verbe manquant), rectification, aides, puis bouton d'affichage des verbes attendus",
-  "temps": "posée seulement quand plusieurs verbes sont analysés et qu’au moins l’un n’est pas au présent ; choix unique parmi les temps de l’indicatif, du conditionnel et l’impératif présent ; pour un verbe au présent, corrigée mais non notée",
+  "temps": "posée seulement quand plusieurs verbes sont analysés et qu’au moins l’un n’est pas au temps étudié ; choix unique parmi les temps de l’indicatif, du conditionnel et l’impératif présent ; pour un verbe au temps étudié, corrigée mais non notée",
   "valeur": "cases à cocher ; terminologie du cours du site (le-verbe-seconde)",
   "indices": "cases à cocher, quatre rôles",
   "interpretation": "cases à cocher, violette",
   "validation": "Valider mes réponses, puis verrouillage",
   "aides": "deux niveaux par étape (méthode, puis ciblage), à la demande, consignées sans pénalité",
-  "cascade_violette": "Après le repérage, chaque verbe analysé est traité l’un après l’autre : temps (validé et corrigé), puis, s’il est au présent, valeur et indices (validés et corrigés) ; les verbes déjà analysés restent soulignés et numérotés ; l’interprétation finale porte sur le contraste entre eux."
+  "cascade_violette": "Après le repérage, chaque verbe analysé est traité l’un après l’autre : temps (validé et corrigé), puis, s’il est au temps étudié, valeur et indices (validés et corrigés) ; les verbes déjà analysés restent soulignés et numérotés ; l’interprétation finale porte sur le contraste entre eux."
  },
  "correction": {
   "verbes_temps": "1 point si le premier repérage des verbes est exact ET le temps exact",
@@ -134,6 +134,12 @@
    "date": "2026-12-14",
    "changement": "Question du temps retirée quand elle n’apporte rien (un seul verbe, ou uniquement des présents) ; barème bleu et vert 3 points (verbes, valeur, indices) ; violette 72.",
    "preuve": "message de l’enseignante du 14/12/2026 : « elle n’est utile que s’il y a plusieurs verbes dont au moins l’un n’est pas au présent »"
+  },
+  {
+   "version": 4,
+   "date": "2026-12-14",
+   "changement": "Réemploi pour l’imparfait (TEMPS-04) : « présent » remplacé par « temps étudié » dans les règles de la cascade ; aucune autre règle modifiée. Barème TEMPS-04 : 36/36/79.",
+   "preuve": "demande de l’enseignante du 14/12/2026 : « on continue sur les exos sur l'imparfait en conservant les remarques formulées sur les exos sur le présent »"
   }
  ]
 }
