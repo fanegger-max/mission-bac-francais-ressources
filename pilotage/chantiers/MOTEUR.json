@@ -1,11 +1,11 @@
 {
   "version": 1,
   "id": "MOTEUR",
-  "date": "2026-12-13",
-  "statut": "ergo03_2_corrections_installees_laboratoire_recette_personnelle_attendue",
+  "date": "2026-12-14",
+  "statut": "homologation_versification_installee_laboratoire_recettes_personnelles_attendues",
   "objectif": "Finaliser l'ergonomie du moteur de révision (ERGO/NAV) et y raccorder les exercices interactifs complets, sans prototype concurrent ni refonte.",
   "dernier_lot": "ERGO-03.1 (lots H, A, B) : entrée directe dans le moteur après connexion, « Mon compte » depuis le pseudonyme, vue technique protégée ; accueil adaptatif (reprise, missions du jour, Ma séance, parcours, révision libre) ; parcours personnels multiples dans l'état existant du moteur",
-  "prochain_lot": "Recette personnelle des corrections d'ERGO-03.2 ; accord de l'enseignante sur les séries de versification à homologuer (priorité : homologation et enregistrement des exercices interactifs) ; puis ERGO-03.3. Réserve : recette technique de récupération à rejouer au laboratoire.",
+  "prochain_lot": "Recette personnelle des corrections d'ERGO-03.2, de la révision libre et des exercices homologués ; décision sur VERS-07 (deux séries validées, statut par exercice) ; puis ERGO-03.3. Réserve : recette technique de récupération à rejouer au laboratoire.",
   "references": [
     {
       "path": "exercices-interactifs/LISEZMOI.md"
@@ -38,7 +38,9 @@
     "ERGO-03.1 validé par l'enseignante (recette personnelle du 14 décembre 2026) et clôturé ; réserve maintenue sur la recette technique de récupération.",
     "ERGO-03.2 autorisé : tableau de bord unifié, recommandations uniques, maîtrise sur deux jours différents ; installé au laboratoire pour recette personnelle.",
     "ERGO-03.2 : principe validé ; corrections R36 à R48 installées au laboratoire pour recette personnelle.",
-    "Priorité ajoutée : homologation et enregistrement effectif des exercices interactifs, par le mécanisme d'ERGO-02B, procédure permanente ; aucune homologation sans accord explicite série par série."
+    "Priorité ajoutée : homologation et enregistrement effectif des exercices interactifs, par le mécanisme d'ERGO-02B, procédure permanente ; aucune homologation sans accord explicite série par série.",
+    "Règle permanente de l'enseignante (14 décembre 2026) : la création d'un parcours reste entièrement facultative. Toute notion se révise seule depuis le catalogue, la recherche, l'accueil ou le tableau de bord, avec toutes les fonctionnalités. La progression est attachée au compte et à la notion, jamais au parcours ; pas de résultats dupliqués ; ajouter ou retirer une notion n'efface aucun acquis ; le tableau de bord compte aussi les révisions libres. Principes : documentation/MOTEUR-principes-permanents.md (dépôt infrastructure).",
+    "Homologation des séries sans réserve (accord de l'enseignante du 14 décembre 2026) : VERS-01 à VERS-06 et VERS-08A publiés ; VERS-07, VERS-08B et VERS-09 en aperçu. Procédure permanente d'intégration et d'homologation : documentation/MOTEUR-principes-permanents.md, section 3."
   ],
   "blocages": [],
   "dependances": [
@@ -54,7 +56,8 @@
     "ergonomie": "émulateur ergo-02c-ergonomie 20/20 ; ERGO-02A, ERGO-02B 24/24, P5b, PERSIST-01 moteur réussis ; laboratoire P5d 25/25, ergo-02b-browser 20/20, empreinte V7 identique ; REV-COMPTES.08 non rejouée (dossier de lot antérieur requis)",
     "ergo03_1": "émulateur 26/26 ; non-régression 02C 20/20, 02A 19/19, 02B 25/25, P5b 25/25, moteur 11/11, pont 19/19 ; PHP 48/78/85 ; laboratoire entrée 16/16, P5d 25/25, 02B 20/20, récupération 32/32 (écart session_tokens administrateur accepté ; exclu de la seule comparaison finale de cette recette, sessions contrôlées une à une, règle vérifiée 6/6) ; V7 identique après installation",
     "ergo03_2": "Émulateur ERGO-03.2 22/22 ; rejoués : ERGO-03.1 26/26, 02A 18/18, 02C 20/20, 02B exercices 25/25 ; laboratoire : recette accueil 16/16, empreinte V7 conforme après installation et recette.",
-    "ergo03_2_corrections": "Émulateur ERGO-03.2 29/29 (nouvel élève, sans parcours, plusieurs parcours, hors parcours) ; rejoués : 03.1 26/26, 02A 18/18, 02C 20/20, 02B exercices 25/25 ; laboratoire : recette accueil 16/16 (second passage), empreinte V7 conforme."
+    "ergo03_2_corrections": "Émulateur ERGO-03.2 29/29 (nouvel élève, sans parcours, plusieurs parcours, hors parcours) ; rejoués : 03.1 26/26, 02A 18/18, 02C 20/20, 02B exercices 25/25 ; laboratoire : recette accueil 16/16 (second passage), empreinte V7 conforme.",
+    "homologation": "émulateur : tableau de bord 03.2 32/32, exercices 02B 25/25, 03.1 26/26, 02C 20/20, 02A 18/18 ; laboratoire : entrée 03.1 16/16, exercices 02B 21/21 (série VERS-04 enregistrée, retrouvée sur un second appareil) ; empreinte V7 identique"
   },
   "publication": "Branches dédiées sans fusion : revisions ergo/02-finalisation b9d5214 ; infrastructure ergo/02b-exercices-interactifs 06f03b3 ; ressources ergo/02b-exercices-interactifs f2ca088. Lexique : revisions ergo/02-finalisation 4b89ab8 ; infrastructure ergo/02-lexique-harmonise fe278dd. Versification : ressources ergo/02v-versification-jumeaux fa4256b ; infrastructure ergo/02v-versification 5f73439. ERGO-02C à 02F : revisions ergo/02-finalisation d4dbab8 ; infrastructure ergo/02c-02f-ergonomie c6fa00b. ERGO-03.1 : revisions ergo/03-1-entree-parcours 112fa14 ; infrastructure ergo/03-1-entree-parcours 4a003e9. ERGO-03.2 : revisions ergo/03-2-tableau-de-bord 4aaf5b6 ; infrastructure ergo/03-2-tableau-de-bord 4f7781c. Corrections ERGO-03.2 : revisions ergo/03-2-tableau-de-bord 6f31c45 ; infrastructure ergo/03-2-tableau-de-bord ad9ed50.",
   "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."

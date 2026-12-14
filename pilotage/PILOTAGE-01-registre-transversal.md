@@ -523,8 +523,28 @@ La recette personnelle est à faire.
 
 [Rapport ERGO-03](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/ad9ed50/documentation/ERGO-03-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
 
+### Homologation de la versification, révision libre (installées au laboratoire, recette personnelle attendue)
+
+- **Règle permanente de l'enseignante : le parcours est facultatif.**
+  - Toute notion se révise seule, depuis le catalogue, la recherche, l'accueil ou le tableau de bord, avec toutes les fonctionnalités : cours, vidéos, exercices, mini-tests, mémorisation, reprise, enregistrement, recommandations, trophées.
+  - La progression est attachée au compte et à la notion. Les résultats ne sont pas dupliqués entre parcours, et ajouter ou retirer une notion n'efface aucun acquis.
+  - Le tableau de bord compte tout le travail, révisions libres comprises.
+- **Écart corrigé :** ouvrir une notion hors parcours l'ajoutait au parcours actif, ou créait « Mon parcours ». Le même espace de travail s'ouvre désormais en mode « révision libre », sans parcours, et le catalogue propose « Réviser » sur chaque notion.
+- **Homologation (« Séries sans réserve »).**
+  - Publiés : VERS-01 à VERS-06 et VERS-08A.
+  - En aperçu : VERS-07, VERS-08B, VERS-09.
+  - Pour les exercices publiés : enregistrement réel dans le compte, retour après reconnexion et sur un autre appareil, bandeau retiré.
+  - Les résultats alimentent le tableau de bord (réussite aux exercices, distincte de la maîtrise), les activités, les recommandations et le trophée « Main à la pâte ».
+  - La procédure devient la procédure permanente pour tous les domaines.
+- **Contrôles :**
+  - émulateur : tableau de bord 32/32, exercices 25/25, 03.1 26/26, 02C 20/20, 02A 18/18 ;
+  - laboratoire, après sauvegarde complète : entrée 16/16, exercices 21/21 ;
+  - empreinte V7 identique.
+
+[Rapport ERGO-03](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/af0ab49/documentation/ERGO-03-resultats.md) · [Principes permanents du moteur](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/af0ab49/documentation/MOTEUR-principes-permanents.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
+
 **En attente :**
-- recette personnelle des corrections d'ERGO-03.2 ;
-- accord de l'enseignante sur les séries de versification à homologuer.
+- recette personnelle des corrections d'ERGO-03.2, de la révision libre et des exercices homologués ;
+- décision sur VERS-07 : deux séries sont validées, mais le statut couvre l'exercice entier.
 
 ERGO-03.3 suit la validation des corrections.
