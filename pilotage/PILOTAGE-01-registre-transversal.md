@@ -520,6 +520,13 @@ La recette personnelle est à faire.
 - **Règle permanente confirmée :** supprimer un parcours ne doit jamais effacer les acquis de l'élève.
 - Aucune fusion ni mise en ligne à ce stade.
 
+### ERGO-R51 (14 décembre 2026) — Guide intégré sur la branche ergo/r51-guide des dépôts révisions (290705f, base 0b450ca) et infrastructure (fc10bcb, base e803b2d). Prototype 73e23ec. Installation LocalWP en attente.
+
+- Accueil dans `js/application-memorisation-20261201.js`, référence dans `documentation/ERGO-02-engine-source.json`. Les deux actions ouvrent le catalogue libre ou la création existante. Message des missions corrigé.
+- Contrôles isolés sur le moteur source avec Chromium à 360, 768 et 1280 px pour la largeur. Actions et retour à l’accueil vérifiés sur ordinateur. Construction du moteur avec les exercices et 28 annexes réussie. Aucune recette personnelle rejouée.
+- Réduction conservée pendant la navigation interne, réinitialisée au rechargement. Préférence durable différée. Aucun changement de PERSIST ou V7.
+- Reprise Windows par Claude — vérifier les fichiers installés contre R50 et arrêter en cas de divergence. Sauvegarder le laboratoire avant installation. Vérifier les deux actions, le retour à l’accueil et la mention de sauvegarde en mode compte. La session Linux ne permettait ni vérification locale, ni sauvegarde, ni installation. Validation personnelle R51 en attente.
+
 ### Expression écrite (ERGO-R49) — inventaire
 
 - **Produite :** seule « Construire mes phrases » (10 exercices, 80 questions), dont la seule source est la page publique.
