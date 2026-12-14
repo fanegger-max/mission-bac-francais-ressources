@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-14",
   "statut": "initialisation_partielle",
   "regle": "Chaque chantier actualise sa propre fiche après vérification de main; les états externes restent à confirmer par leurs responsables.",
   "protocole": "pilotage/protocole-synchronisation-v1.json",
@@ -53,6 +53,12 @@
       "titre": "Analyse romanesque",
       "statut": "reprise_documentaire_prototypes_non_homologues",
       "fiche": "pilotage/chantiers/ROM.json"
+    },
+    {
+      "id": "TON-LYR",
+      "titre": "Tonalité lyrique",
+      "statut": "inventaire_initial_partiel_conception_non_validee",
+      "fiche": "pilotage/chantiers/TON-LYR.json"
     }
   ]
 }
