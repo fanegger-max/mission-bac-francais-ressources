@@ -411,3 +411,45 @@ La recette personnelle est à faire.
 - question de l'export et de l'import.
 
 [Rapport ERGO-02C à 02F](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/c6fa00b374b946e9aa1257ddbd0fe8c417a8b851/documentation/ERGO-02-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
+
+**ERGO-03.1 — entrée dans le moteur, accueil, parcours multiples (lots H, A, B ; installé au laboratoire) :**
+- **Organisation d'ERGO-03.** État des lieux et maquettes validés. L'ordre :
+  - 03.1 : H, A, B ;
+  - 03.2 : tableau de bord et données du lexique ;
+  - 03.3 : concentration et présentation du lexique ;
+  - 03.4 : grammaire ;
+  - 03.5 : expression écrite.
+- **H — connexion :**
+  - après connexion, l'élève arrive directement dans le moteur, et aussi quand il rouvre la page de connexion ;
+  - accueil personnalisé avec son pseudonyme ;
+  - « Mon compte » est atteint depuis le pseudonyme : mot de passe, suppression, déconnexion ;
+  - la déconnexion ramène à la page de connexion, harmonisée avec la charte.
+  - L'ancienne page intermédiaire ne subsiste que comme vue technique protégée du laboratoire (`&mbf_technique=1`), pour les recettes. Les résultats GRAM-04, la sécurité, la récupération et la création de compte sont inchangés.
+- **A — accueil adaptatif :**
+  - salutation selon l'état de l'élève (première connexion, révisions dues, retour) ;
+  - « Reprendre là où tu t'es arrêté » ;
+  - missions du jour, avec une puce colorée par type ;
+  - « Ma séance » pour un parcours ou laissée au moteur ;
+  - cartes des parcours ;
+  - révision libre.
+  - L'en-tête est compacté.
+- **B — parcours multiples dans l'état existant du moteur.** Même clé, aucun nouveau stockage, schéma V7 inchangé, résultats partagés par notion.
+  - Création, renommage, date objectif, réordonnancement, retrait, archivage et réactivation.
+  - États « terminée / en cours / à faire ».
+  - Reprise à la dernière notion de chaque parcours.
+  - Un lien enseignant crée un parcours à part.
+  - La sélection existante est migrée en « Mon parcours ».
+- **Tests :**
+  - émulateur : ERGO-03.1 26/26 ; non-régression ERGO-02C 20/20, 02A 19/19, 02B 25/25, P5b 25/25, moteur PERSIST-01 11/11, pont 19/19 ;
+  - PHP : changement de mot de passe 48, suppression 78, inscription 85 ;
+  - laboratoire, après sauvegarde complète : entrée élève 16/16, P5d 25/25, ERGO-02B 20/20, récupération INFRA-04.E 32/32 ;
+  - empreinte V7 identique après installation ;
+  - code d'inscription désactivé pendant les recettes, puis renouvelé.
+- **Procédures communes actualisées :**
+  - une recette qui a besoin de l'ancienne page de laboratoire l'ouvre par `/?mbf_fixture_login=1&mbf_technique=1` ;
+  - un élève connecté qui ouvre `/?mbf_fixture_login=1` est redirigé vers le moteur ;
+  - l'empreinte V7 se calcule avec `php tests/v7-regression-local.php baseline|verify <fichier>`, et non par `wp eval-file`, qui ne lui transmet pas ses arguments.
+- **Écart à décider.** La recette de récupération connecte l'administrateur. Son passage modifie une seule ligne : `session_tokens` de l'administrateur. Aucune donnée élève ni MBF n'est touchée, et rien n'a été corrigé.
+- **Branches :** revisions `ergo/03-1-entree-parcours` `112fa14` ; INFRA `ergo/03-1-entree-parcours` `9a45fb4`. Aucune fusion.
+
+[Rapport ERGO-03](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/9a45fb4/documentation/ERGO-03-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
