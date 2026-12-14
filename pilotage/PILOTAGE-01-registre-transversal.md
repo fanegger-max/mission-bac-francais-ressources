@@ -16,18 +16,18 @@ Avant toute demande Codex, consulter ce registre et la fiche du chantier concern
 
 ## Référence unique du moteur (commune à Claude et Codex)
 
-**Dernière version complète, installée au laboratoire le 14 décembre 2026 :**
-- moteur : branche `avatar/07-acces`, commit `0269261`. Elle part de `3daea04`, la consolidation ERGO-R53 sur `consolidation/moteur-20261214` ;
-- INFRA : branche `avatar/07-acces`, commit `547dc2d`, qui contient le manifeste du moteur et l'extension installée. Elle part de `e8ed2fd`, la correction de l'identifiant sur `rev-comptes/identifiant-connexion`, elle-même partie de `8e87e26`.
+**Dernière version complète, installée au laboratoire le 14 décembre 2026 à 16 h 31 (recette ergonomique, lot 1) :**
+- moteur : branche `ergo/recette-lot1`, commit `e8df356`. Elle part de `0269261` (accès à l'avatar), avec en plus le travail AVATAR-08 `c97ae00` ;
+- INFRA : branche `ergo/recette-lot1`, commit `eb135be`. Elle contient le manifeste du moteur, le pont commun et l'outil d'assemblage. Elle part de `547dc2d`.
 
-Tout travail suivant part de ces deux commits.
-
+Tout travail suivant part de ces deux commits. La branche `avatar/08-bandeau` est entièrement reprise dans ce lot : elle ne doit plus être installée seule.
 Elle contient :
 - ERGO-03.2 jusqu'à R50 ;
 - ERGO-R51, le guide de bienvenue (Codex) ;
 - ERGO-R52, l'harmonisation du Lexique ;
 - ERGO-R53, la consolidation ;
 - AVATAR-07, avec l'accès sur l'accueil et le tableau de bord ;
+- la recette ergonomique, lot 1 : charte des cinq espaces et avatar permanent (principes permanents, section 6) ;
 - la correction de l'identifiant de connexion.
 
 **Règles permanentes :** DEMARRER-ICI, section 4 bis.
@@ -668,7 +668,7 @@ Ordre déjà fixé par l'enseignante :
 - **Contrôle ciblé :** émulateur, 14/14. Installé au laboratoire le 14 décembre 2026 avec AVATAR-07 (voir « État du laboratoire ») ; recette personnelle attendue.
 - **Branches :** révisions `ergo/03-homologation-exercices` `3f9965f` ; INFRA `ergo/03-homologation-exercices` `dad6fd4`. Aucune fusion.
 
-## État du laboratoire — version installée (14 décembre 2026, après 12 h 15)
+## État du laboratoire — version installée (14 décembre 2026, après 16 h 31)
 
 Ce qui est installé au laboratoire correspond exactement à la « Référence unique du moteur » ci-dessous. Installations successives du 14 décembre 2026, chacune faite avec l'accord de l'enseignante, une seule à la fois, après vérification des modifications concurrentes et sauvegarde complète :
 
@@ -678,6 +678,7 @@ Ce qui est installé au laboratoire correspond exactement à la « Référence u
 | 2 | ERGO-R53, consolidation | moteur `3daea04`, qui réunit le guide de bienvenue R51 de Codex | `mbf-laboratoire-sauvegarde-r53-consolidation` |
 | 3 | REV-COMPTES, identifiant de connexion | INFRA `e8ed2fd`, deux fichiers de l'extension | `mbf-laboratoire-sauvegarde-rev-comptes-identifiant` |
 | 4 | AVATAR-07, accès | moteur `0269261` et INFRA `547dc2d` : pastille et bouton « Créer mon avatar » sur l'accueil, carte « Mon avatar » juste sous les indicateurs du tableau de bord ; 4 fichiers | `mbf-laboratoire-sauvegarde-avatar07-acces` |
+| 5 | Recette ergonomique, lot 1 | moteur `e8df356` et INFRA `eb135be` : charte des cinq espaces, guide aux cinq couleurs, en-têtes neutres, avatar permanent dans le bandeau (76/52 px, cliquable, toujours visible, actualisé immédiatement, compact en concentration, pages annexes), grand avatar du tableau de bord à 100-120 px ; 7 fichiers | `mbf-laboratoire-sauvegarde-recette-lot1` |
 
 - **Vérification croisée par la session de pilotage :**
   - `0269261` contient bien `3daea04` et ne modifie que 4 fichiers ;
@@ -686,7 +687,7 @@ Ce qui est installé au laboratoire correspond exactement à la « Référence u
   - le moteur assemblé contient les changements de `0269261`, ainsi que le guide R51, le Lexique R52 et R50.
 - **Contrôles de chaque installation :**
   - empreinte V7 conforme avant et après ;
-  - recettes réussies : consolidation 18/18 et 8/8, identifiant 9/9, accès à l'avatar 9/9 ;
+  - recettes réussies : consolidation 18/18 et 8/8, identifiant 9/9, accès à l'avatar 9/9, lot 1 avatar 10/10 et entrée 18/18. La recette d'entrée du lot 1 est réussie à la relance ; le premier passage avait dépassé le délai au premier chargement ;
   - nettoyage complet après chaque recette.
 - **Code d'inscription :** seul le dernier code généré est valable. Il est conservé hors dépôt.
 - **Aucune fusion, aucune mise en ligne.**
@@ -716,7 +717,14 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
   - oral ;
   - « Construire mes phrases ».
 
-**3. Connexion :** la connexion réelle avec le nouveau compte de l'enseignante reste à confirmer.
+**3. Recette ergonomique, lot 1** (aperçus validés, version installée à valider à l'usage)
+- Charte des cinq espaces.
+- Guide aux cinq couleurs.
+- En-têtes neutres.
+- Fiches en bleu ciel, y compris l'atelier de fiche.
+- Avatar permanent dans le bandeau et grand avatar du tableau de bord.
+
+**4. Connexion :** la connexion réelle avec le nouveau compte de l'enseignante reste à confirmer.
 
 **Toujours en aperçu, hors validation :** VERS-07, VERS-08B et VERS-09.
 
