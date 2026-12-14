@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.20 — modèle candidat documenté, consolidation des corpus encore ouverte",
-  "prochain_lot": "TH-03.B.21 — vérifier les extraits existants et corriger les paires avant aperçu global",
+  "dernier_lot": "TH-03.B.22 — cinq passages confrontés aux sources",
+  "prochain_lot": "TH-03.B.23 — appliquer les corrections dans les prototypes et contrôler les doublons",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1312,6 +1312,45 @@
       },
       "raccordement": "À instruire via PROTO-10 et exercices-interactifs/LISEZMOI.md; homologation, reprise, enregistrement V7, PERSIST, séparation des supports; aucun contrat nouveau.",
       "limites": "Maquette documentaire seulement. Corrections des corpus B.11–B.18 non appliquées ni sources revérifiées; modèle absent du catalogue consulté; aucune exécution applicative."
+    },
+    "TH_03_B_22": {
+      "statut": "verification_textuelle_partielle",
+      "references": {
+        "demarrer": "1789cb3f8e3b18439ce2cf7cfbf0362635e70f0d",
+        "protocole": "98d2f26e8733c30945dfb37e3f246276fae3df9e"
+      },
+      "sources": [
+        {
+          "oeuvre": "Le Jeu de l’amour et du hasard",
+          "localisation": "III, VIII",
+          "url": "https://fr.wikisource.org/wiki/Le_Jeu_de_l%E2%80%99amour_et_du_hasard/Acte_III",
+          "decision": "Extrait confirmé; sélectionner uniquement à part, harmoniser le jumeau sur une sélection."
+        },
+        {
+          "oeuvre": "Cosima",
+          "localisation": "scène V, acte à préciser",
+          "url": "https://fr.wikisource.org/wiki/Cosima",
+          "decision": "Extrait confirmé; contexte : empêcher la préparation du duel."
+        },
+        {
+          "oeuvre": "Un fil à la patte",
+          "localisation": "II, VI",
+          "url": "https://fr.wikisource.org/wiki/Page:Feydeau_-_Un_fil_%C3%A0_la_patte,_1903.djvu/140",
+          "decision": "Extrait confirmé; préciser que Fontanet ignore que Bois-d’Enghien s’est caché."
+        },
+        {
+          "oeuvre": "Molière (Goldoni)",
+          "localisation": "III, VI",
+          "url": "https://fr.wikisource.org/wiki/Moli%C3%A8re_(Goldoni)",
+          "decision": "Extrait confirmé; La Forêt participe à une ruse contre Pirlon."
+        },
+        {
+          "oeuvre": "Mauprat (Théâtre)",
+          "url": "https://fr.wikisource.org/wiki/Mauprat_(Th%C3%A9%C3%A2tre)",
+          "decision": "Extrait confirmé; séparer indication sonore et réaction d’Edmée en segments sélectionnables sans changer le texte."
+        }
+      ],
+      "limites": "Vérification des cinq passages dans les transcriptions web; trois vérifications B.21 à reprendre avec preuves. Aucun fichier exercice modifié, aucun contrôle corpus officiel ni test applicatif exécuté."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
