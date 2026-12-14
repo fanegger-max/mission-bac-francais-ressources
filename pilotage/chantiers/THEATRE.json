@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.18 — candidats sonores Goldoni/Sand, contrôle index partiel",
-  "prochain_lot": "TH-03.B.19 — consolidation des prototypes verts B.13–B.18 et contrôle des sources, parité et modèle",
+  "dernier_lot": "TH-03.B.19 — inventaire des corrections et maquette de navigation, consolidation non terminée",
+  "prochain_lot": "TH-03.B.20 — appliquer les corrections aux paires existantes, vérifier les sources et établir le modèle candidat",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1240,6 +1240,45 @@
         ]
       },
       "limites": "Comparaison simple inclusion, non exhaustive; localisation précise, modèle, catalogues et recette à vérifier. B.13–B.17 présentés en conversation mais non archivés; à consolider."
+    },
+    "TH_03_B_19": {
+      "statut": "consolidation_planifiee_non_terminee",
+      "references": {
+        "demarrer": "dc66bd25ecfe29f87016983348c2946df48e8ff3",
+        "protocole": "070b392757246d07f8a4e55fdfd7130fc16cd509",
+        "recette": "afd1e2ed76bc867b34314317b927cf188e40652b",
+        "catalogue_modeles": "3e302e9c0c6f9e146f5548ed2d4353f135d2a916"
+      },
+      "cible": {
+        "situations_par_support": 12,
+        "points_par_situation": 3,
+        "total": 36,
+        "interaction": "repérer, interpréter, justifier",
+        "navigation": "écran partagé et accès libre aux situations"
+      },
+      "anomalies": [
+        [
+          "B.11",
+          "Neutraliser chapeaux"
+        ],
+        [
+          "B.13–14",
+          "Vérifier continuité des extraits"
+        ],
+        [
+          "B.15–16",
+          "Harmoniser sélection"
+        ],
+        [
+          "B.17",
+          "Préciser références"
+        ],
+        [
+          "B.18",
+          "Distinguer son et mouvement"
+        ]
+      ],
+      "limites": "Inventaire des prototypes conversationnels et plan de correction seulement; aucun corpus supplémentaire vérifié, aucun test applicatif, aucun aperçu global fonctionnel, aucun archivage définitif. Références récupérées mais lecture exhaustive et modèle homologué non établis."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
