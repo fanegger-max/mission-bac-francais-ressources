@@ -7040,38 +7040,106 @@
    "verte": [
     {
      "id": "v01",
-     "chapeau": "Bérénice annonce sa décision devant Antiochus.",
+     "chapeau": "Rodrigue apprend qu’il doit venger son père en affrontant le père de Chimène, qu’il aime. Resté seul, il exprime son désarroi.",
      "tokens": [
+      "Percé",
+      "jusques",
+      "au",
+      "fond",
+      "du",
+      "cœur",
+      "\n",
+      "D’",
+      "une",
+      "atteinte",
+      "imprévue",
+      "aussi",
+      "bien",
+      "que",
+      "mortelle",
+      ",",
+      "\n",
+      "Misérable",
+      "vengeur",
+      "d’",
+      "une",
+      "juste",
+      "querelle",
+      ",",
+      "\n",
+      "Et",
+      "malheureux",
+      "objet",
+      "d’",
+      "une",
+      "injuste",
+      "rigueur",
+      ",",
+      "\n",
       "Je",
-      "l’",
-      "aime",
+      "demeure",
+      "immobile",
       ",",
-      "je",
-      "le",
-      "fuis",
-      ";",
-      "Titus",
-      "m’",
-      "aime",
-      ",",
-      "il",
+      "et",
+      "mon",
+      "âme",
+      "abattue",
+      "\n",
+      "Cède",
+      "au",
+      "coup",
+      "qui",
       "me",
-      "quitte",
+      "tue",
       "."
      ],
      "espaces": [
       0,
       1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
       0,
       0,
       1,
       1,
       1,
       1,
+      0,
       1,
       1,
       0,
       0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
       1,
       1,
       1,
@@ -7079,20 +7147,17 @@
      ],
      "verbes": [
       [
-       2
+       35
       ],
       [
-       6
+       43
       ],
       [
-       10
-      ],
-      [
-       14
+       48
       ]
      ],
      "facultatifs": [],
-     "cible": 6,
+     "cible": 35,
      "temps": "Présent",
      "acceptees": [
       [
@@ -7103,19 +7168,26 @@
       "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
       "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
       "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+      "narration": "Rodrigue ne raconte rien : il dit ce qu’il éprouve au moment où il parle."
      },
      "indices": [
       {
-       "id": "i3",
-       "l": "« Titus » est un nom propre.",
+       "id": "i4",
+       "l": "Rodrigue raconte une scène passée.",
+       "role": "incorrect",
+       "groups": [],
+       "explanation": "Cette affirmation ne correspond pas au texte."
+      },
+      {
+       "id": "i2",
+       "l": "« Percé jusques au fond du cœur » est une image de la douleur.",
        "role": "non_pertinent",
        "groups": [],
        "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
       },
       {
        "id": "i1",
-       "l": "Bérénice prononce ces mots au moment même où elle prend sa décision, sur scène.",
+       "l": "Rodrigue, seul en scène, décrit l’état où il se trouve au moment même où il parle.",
        "role": "obligatoire",
        "groups": [
         "enonciation"
@@ -7123,35 +7195,28 @@
        "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
       },
       {
-       "id": "i2",
-       "l": "Les propositions sont juxtaposées.",
+       "id": "i3",
+       "l": "« Misérable vengeur » et « malheureux objet » sont des apostrophes que Rodrigue s’adresse.",
        "role": "non_pertinent",
        "groups": [],
        "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i4",
-       "l": "Bérénice raconte une habitude ancienne.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
       }
      ],
      "aides": {
       "verbes": [
-       "Il y a quatre verbes conjugués.",
-       "Les pronoms « l’ », « le », « m’ », « me » ne sont pas des verbes."
+       "Il y a trois verbes conjugués, tous dans les deux derniers vers.",
+       "« Percé » est un participe passé employé seul : il qualifie Rodrigue."
       ],
       "analyse": [
-       "Quand Bérénice prend-elle sa décision ?",
-       "Parle-t-elle d’un fait passé ou de ce qui se passe maintenant ?"
+       "Quand Rodrigue est-il immobile ?",
+       "Raconte-t-il, ou dit-il ce qu’il ressent maintenant ?"
       ]
      },
      "memo": [
       "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."
      ],
-     "reference": "Jean Racine, Bérénice, acte V, scène 7",
-     "cand": "28"
+     "reference": "Pierre Corneille, Le Cid, acte I, scène 6",
+     "cand": "53"
     },
     {
      "id": "v02",
@@ -7373,28 +7438,86 @@
     },
     {
      "id": "v04",
-     "chapeau": "Au début de la comédie, Madame Pernelle, furieuse, quitte la maison de son fils.",
+     "chapeau": "Harpagon, un vieil avare, découvre que la cassette où il cachait son argent a disparu. Il entre en scène en criant.",
      "tokens": [
-      "Oui",
+      "Au",
+      "voleur",
+      "!",
+      "au",
+      "voleur",
+      "!",
+      "à",
+      "l’",
+      "assassin",
+      "!",
+      "au",
+      "meurtrier",
+      "!",
+      "Justice",
+      ",",
+      "juste",
+      "ciel",
+      "!",
+      "Je",
+      "suis",
+      "perdu",
       ",",
       "je",
-      "sors",
-      "de",
-      "chez",
-      "vous",
-      "fort",
-      "mal",
-      "édifiée",
+      "suis",
+      "assassiné",
+      ";",
+      "on",
+      "m’",
+      "a",
+      "coupé",
+      "la",
+      "gorge",
+      ":",
+      "on",
+      "m’",
+      "a",
+      "dérobé",
+      "mon",
+      "argent",
       "."
      ],
      "espaces": [
       0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
       0,
       1,
       1,
       1,
       1,
       1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
       1,
       1,
       1,
@@ -7402,49 +7525,48 @@
      ],
      "verbes": [
       [
-       3
+       19
+      ],
+      [
+       23
+      ],
+      [
+       28,
+       29
+      ],
+      [
+       35,
+       36
       ]
      ],
-     "facultatifs": [],
-     "cible": 3,
+     "facultatifs": [
+      20,
+      24
+     ],
+     "cible": 19,
      "temps": "Présent",
      "acceptees": [
       [
        "enonciation"
-      ],
-      [
-       "proche"
-      ],
-      [
-       "enonciation",
-       "proche"
       ]
      ],
      "erreursValeur": {
       "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
       "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
       "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
      },
      "indices": [
       {
-       "id": "i2",
-       "l": "Elle n’a pas encore franchi la porte : sa sortie est imminente.",
-       "role": "obligatoire",
-       "groups": [
-        "proche"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « passé ou futur proche »."
-      },
-      {
-       "id": "i4",
-       "l": "Elle sort de chez son fils chaque jour.",
-       "role": "incorrect",
+       "id": "i3",
+       "l": "« on m’a dérobé » est au passé composé.",
+       "role": "non_pertinent",
        "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
+       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
       },
       {
        "id": "i1",
-       "l": "Madame Pernelle est en train de partir : l’action accompagne sa parole.",
+       "l": "Harpagon crie sa détresse au moment même où il découvre le vol.",
        "role": "obligatoire",
        "groups": [
         "enonciation"
@@ -7452,106 +7574,15 @@
        "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
       },
       {
-       "id": "i3",
-       "l": "« fort » signifie « très ».",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      }
-     ],
-     "aides": {
-      "verbes": [
-       "Un seul verbe conjugué.",
-       "« édifiée » est un participe employé comme adjectif."
-      ],
-      "analyse": [
-       "Où se trouve Madame Pernelle quand elle parle ?",
-       "Ici, deux valeurs sont défendables : tu peux en cocher une ou deux, si tu les justifies."
-      ]
-     },
-     "memo": [
-      "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
-      "Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant)."
-     ],
-     "reference": "Molière, Tartuffe, acte I, scène 1",
-     "cand": "26"
-    },
-    {
-     "id": "v05",
-     "chapeau": "La fable commence au passé : six chevaux tiraient péniblement un coche sur un chemin montant.",
-     "tokens": [
-      "Une",
-      "mouche",
-      "survient",
-      ",",
-      "et",
-      "des",
-      "chevaux",
-      "s’",
-      "approche",
-      "."
-     ],
-     "espaces": [
-      0,
-      1,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      0,
-      0
-     ],
-     "verbes": [
-      [
-       2
-      ],
-      [
-       8
-      ]
-     ],
-     "facultatifs": [],
-     "cible": 2,
-     "temps": "Présent",
-     "acceptees": [
-      [
-       "narration"
-      ]
-     ],
-     "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
-      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
-     },
-     "indices": [
-      {
-       "id": "i3",
-       "l": "« des chevaux » est complément du verbe « s’approche ».",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
-       "id": "i1",
-       "l": "Le récit est installé au passé, et un événement nouveau surgit.",
-       "role": "obligatoire",
-       "groups": [
-        "narration"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
-      },
-      {
        "id": "i4",
-       "l": "La mouche s’approche des chevaux chaque jour.",
+       "l": "Harpagon est assassiné chaque jour.",
        "role": "incorrect",
        "groups": [],
        "explanation": "Cette affirmation ne correspond pas au texte."
       },
       {
        "id": "i2",
-       "l": "« survient » désigne une arrivée soudaine et unique.",
+       "l": "« Je suis perdu, je suis assassiné » est une exagération : personne ne l’a tué.",
        "role": "facultatif",
        "groups": [],
        "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
@@ -7559,19 +7590,149 @@
      ],
      "aides": {
       "verbes": [
-       "Il y a deux verbes conjugués.",
-       "Le pronom « s’ » accompagne le verbe : clique sur le verbe lui-même."
+       "Il y a quatre verbes conjugués, dont deux au passé composé.",
+       "« perdu » et « assassiné » peuvent être sélectionnés ou non ; au passé composé, sélectionne l’auxiliaire et le participe."
       ],
       "analyse": [
-       "À quel temps la fable a-t-elle commencé ?",
-       "Pourquoi l’arrivée de la mouche est-elle racontée au présent ?"
+       "Quand Harpagon prononce-t-il ces mots ?",
+       "Le vol est-il raconté ou découvert sous nos yeux ?"
+      ]
+     },
+     "memo": [
+      "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."
+     ],
+     "reference": "Molière, L’Avare, acte IV, scène 7",
+     "cand": "54"
+    },
+    {
+     "id": "v05",
+     "chapeau": "Le Rat de ville a invité le Rat des champs à un festin. Les deux rats mangent quand un bruit les dérange.",
+     "tokens": [
+      "À",
+      "la",
+      "porte",
+      "de",
+      "la",
+      "salle",
+      "\n",
+      "Ils",
+      "entendirent",
+      "du",
+      "bruit",
+      ":",
+      "\n",
+      "Le",
+      "rat",
+      "de",
+      "ville",
+      "détale",
+      ";",
+      "\n",
+      "Son",
+      "camarade",
+      "le",
+      "suit",
+      "."
+     ],
+     "espaces": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "verbes": [
+      [
+       8
+      ],
+      [
+       17
+      ],
+      [
+       23
+      ]
+     ],
+     "facultatifs": [],
+     "cible": 17,
+     "temps": "Présent",
+     "acceptees": [
+      [
+       "narration"
+      ]
+     ],
+     "erreursValeur": {
+      "enonciation": "La fuite appartient à l’histoire racontée au passé, pas au moment où l’on parle.",
+      "habitude": "Rien n’indique une répétition : la fuite a lieu une fois, ce soir-là.",
+      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
+      "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
+     },
+     "indices": [
+      {
+       "id": "i1",
+       "l": "Le récit est au passé simple (« entendirent ») puis passe au présent.",
+       "role": "obligatoire",
+       "groups": [
+        "narration"
+       ],
+       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+      },
+      {
+       "id": "i3",
+       "l": "« Son camarade » désigne le Rat des champs.",
+       "role": "non_pertinent",
+       "groups": [],
+       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+      },
+      {
+       "id": "i2",
+       "l": "La fuite est rapide et soudaine.",
+       "role": "facultatif",
+       "groups": [],
+       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+      },
+      {
+       "id": "i4",
+       "l": "Le Rat de ville détale chaque fois qu’il entend un bruit.",
+       "role": "incorrect",
+       "groups": [],
+       "explanation": "Cette affirmation ne correspond pas au texte."
+      }
+     ],
+     "aides": {
+      "verbes": [
+       "Il y a trois verbes conjugués, un au passé simple et deux au présent.",
+       "« porte » et « bruit » sont des noms ici."
+      ],
+      "analyse": [
+       "À quel temps est le premier verbe ?",
+       "Les rats fuient-ils au moment où l’on parle, ou dans l’histoire ?"
       ]
      },
      "memo": [
       "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
      ],
-     "reference": "La Fontaine, Fables, livre VII, 8, « Le Coche et la Mouche »",
-     "cand": "32"
+     "reference": "La Fontaine, Fables, livre I, 9, « Le Rat de ville et le Rat des champs »",
+     "cand": "55"
     },
     {
      "id": "v06",
@@ -7787,52 +7948,66 @@
     },
     {
      "id": "v08",
-     "chapeau": "Un voyageur persan décrit Paris dans une lettre à un ami.",
+     "chapeau": "Le poète évoque une femme qui lui apparaît en rêve.",
      "tokens": [
-      "Il",
-      "n’",
-      "y",
-      "a",
-      "point",
-      "de",
-      "gens",
-      "au",
-      "monde",
-      "qui",
-      "tirent",
-      "mieux",
-      "parti",
-      "de",
-      "leur",
-      "machine",
-      "que",
-      "les",
-      "Français",
-      ";",
-      "ils",
-      "courent",
+      "Je",
+      "fais",
+      "souvent",
+      "ce",
+      "rêve",
+      "étrange",
+      "et",
+      "pénétrant",
+      "\n",
+      "D’",
+      "une",
+      "femme",
+      "inconnue",
       ",",
-      "ils",
-      "volent",
+      "et",
+      "que",
+      "j’",
+      "aime",
+      ",",
+      "et",
+      "qui",
+      "m’",
+      "aime",
+      ",",
+      "\n",
+      "Et",
+      "qui",
+      "n’",
+      "est",
+      ",",
+      "chaque",
+      "fois",
+      ",",
+      "ni",
+      "tout",
+      "à",
+      "fait",
+      "la",
+      "même",
+      "\n",
+      "Ni",
+      "tout",
+      "à",
+      "fait",
+      "une",
+      "autre",
+      ",",
+      "et",
+      "m’",
+      "aime",
+      "et",
+      "me",
+      "comprend",
       "."
      ],
      "espaces": [
       0,
       1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
       1,
       1,
       1,
@@ -7840,64 +8015,106 @@
       1,
       1,
       0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
       1,
       1,
       0
      ],
      "verbes": [
       [
-       3
+       1
       ],
       [
-       10
+       17
       ],
       [
-       21
+       22
       ],
       [
-       24
+       28
+      ],
+      [
+       49
+      ],
+      [
+       52
       ]
      ],
      "facultatifs": [],
-     "cible": 21,
+     "cible": 1,
      "temps": "Présent",
      "acceptees": [
       [
        "habitude"
-      ],
-      [
-       "verite"
-      ],
-      [
-       "habitude",
-       "verite"
       ]
      ],
      "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+      "enonciation": "« souvent » montre que le rêve revient : il n’a pas lieu seulement au moment où le poète écrit.",
+      "verite": "Ce rêve est propre au poète : ce n’est pas un fait valable pour tous.",
       "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
       "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
      },
      "indices": [
       {
        "id": "i2",
-       "l": "« les Français » : la remarque est généralisée à tout un peuple.",
+       "l": "« chaque fois » confirme la répétition.",
        "role": "obligatoire",
        "groups": [
-        "verite"
+        "habitude"
        ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
+       "explanation": "Indice décisif : il permet d’établir la valeur « habitude »."
       },
       {
        "id": "i3",
-       "l": "« leur machine » désigne leur corps.",
+       "l": "« étrange et pénétrant » qualifie le rêve.",
        "role": "non_pertinent",
        "groups": [],
        "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
       },
       {
        "id": "i1",
-       "l": "Le voyageur décrit le comportement ordinaire des Parisiens.",
+       "l": "« souvent » indique que le rêve revient.",
        "role": "obligatoire",
        "groups": [
         "habitude"
@@ -7906,7 +8123,7 @@
       },
       {
        "id": "i4",
-       "l": "Les Français courent au moment précis où il écrit.",
+       "l": "Le poète fait ce rêve une seule fois, au moment où il écrit.",
        "role": "incorrect",
        "groups": [],
        "explanation": "Cette affirmation ne correspond pas au texte."
@@ -7914,58 +8131,48 @@
      ],
      "aides": {
       "verbes": [
-       "Il y a quatre verbes conjugués ; « Il n’y a » en contient un.",
-       "La relative « qui tirent… » contient un verbe."
+       "Il y a six verbes conjugués ; « aime » revient trois fois.",
+       "« inconnue » et « pénétrant » sont des adjectifs."
       ],
       "analyse": [
-       "Le voyageur décrit-il une scène précise ou un comportement ordinaire ?",
-       "Ici, deux valeurs sont défendables : tu peux en cocher une ou deux, si tu les justifies."
+       "Quel adverbe accompagne « fais » ?",
+       "Le rêve a-t-il lieu une fois ou plusieurs fois ?"
       ]
      },
      "memo": [
-      "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais.",
-      "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
+      "Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."
      ],
-     "reference": "Montesquieu, Lettres persanes, lettre XXIV",
-     "cand": "52"
+     "reference": "Paul Verlaine, Poèmes saturniens, « Mon rêve familier »",
+     "cand": "56"
     },
     {
      "id": "v09",
-     "chapeau": "Une pensée sur la condition humaine.",
+     "chapeau": "Une maxime sur les âges de la vie.",
      "tokens": [
-      "L’",
-      "homme",
-      "n’",
-      "est",
-      "qu’",
-      "un",
-      "roseau",
-      "le",
-      "plus",
-      "faible",
-      "de",
+      "La",
+      "jeunesse",
+      "change",
+      "ses",
+      "goûts",
+      "par",
+      "l’",
+      "ardeur",
+      "du",
+      "sang",
+      ",",
+      "et",
       "la",
-      "nature",
-      ";",
-      "mais",
-      "c’",
-      "est",
-      "un",
-      "roseau",
-      "pensant",
+      "vieillesse",
+      "conserve",
+      "les",
+      "siens",
+      "par",
+      "l’",
+      "accoutumance",
       "."
      ],
      "espaces": [
       0,
-      0,
-      1,
-      0,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
       1,
       1,
       1,
@@ -7975,19 +8182,28 @@
       0,
       1,
       1,
+      0,
       1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
       0
      ],
      "verbes": [
       [
-       3
+       2
       ],
       [
-       16
+       14
       ]
      ],
      "facultatifs": [],
-     "cible": 3,
+     "cible": 14,
      "temps": "Présent",
      "acceptees": [
       [
@@ -7996,28 +8212,28 @@
      ],
      "erreursValeur": {
       "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+      "habitude": "La phrase ne décrit pas une action répétée par une personne : elle énonce une règle générale sur un âge de la vie.",
       "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
       "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
      },
      "indices": [
       {
-       "id": "i3",
-       "l": "« pensant » est un participe employé comme adjectif.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
        "id": "i4",
-       "l": "Pascal parle d’un homme précis qu’il observe.",
+       "l": "Un vieillard précis conserve ses goûts au moment où l’auteur écrit.",
        "role": "incorrect",
        "groups": [],
        "explanation": "Cette affirmation ne correspond pas au texte."
       },
       {
+       "id": "i2",
+       "l": "La phrase oppose deux âges dans une construction symétrique.",
+       "role": "facultatif",
+       "groups": [],
+       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+      },
+      {
        "id": "i1",
-       "l": "« L’homme » désigne l’humanité entière.",
+       "l": "« La jeunesse » et « la vieillesse » désignent tous les jeunes et tous les vieux, pas des personnes précises.",
        "role": "obligatoire",
        "groups": [
         "verite"
@@ -8025,8 +8241,8 @@
        "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
       },
       {
-       "id": "i2",
-       "l": "« ne… que » exprime une restriction.",
+       "id": "i3",
+       "l": "« les siens » reprend « ses goûts ».",
        "role": "non_pertinent",
        "groups": [],
        "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
@@ -8034,19 +8250,19 @@
      ],
      "aides": {
       "verbes": [
-       "Il y a deux verbes conjugués : le même verbe, deux fois.",
-       "« pensant » n’est pas un verbe conjugué."
+       "Il y a deux verbes conjugués, un dans chaque proposition.",
+       "« ardeur » et « accoutumance » sont des noms."
       ],
       "analyse": [
-       "Qui désigne « L’homme » ?",
-       "L’idée est-elle liée à un moment précis ?"
+       "De quelle vieillesse parle-t-on ?",
+       "Ce constat vaut-il à un moment précis ?"
       ]
      },
      "memo": [
       "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
      ],
-     "reference": "Blaise Pascal, Pensées",
-     "cand": "23"
+     "reference": "La Rochefoucauld, Maximes, CIX",
+     "cand": "57"
     },
     {
      "id": "v10",
@@ -8251,25 +8467,41 @@
     },
     {
      "id": "v12",
-     "chapeau": "Première phrase d’un traité de philosophie.",
+     "chapeau": "Un poète donne des conseils à ceux qui veulent écrire.",
      "tokens": [
-      "Le",
-      "bon",
-      "sens",
-      "est",
-      "la",
-      "chose",
-      "du",
-      "monde",
-      "la",
-      "mieux",
-      "partagée",
+      "Ce",
+      "que",
+      "l’",
+      "on",
+      "conçoit",
+      "bien",
+      "s’",
+      "énonce",
+      "clairement",
+      ",",
+      "\n",
+      "Et",
+      "les",
+      "mots",
+      "pour",
+      "le",
+      "dire",
+      "arrivent",
+      "aisément",
       "."
      ],
      "espaces": [
       0,
       1,
       1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
       1,
       1,
       1,
@@ -8282,11 +8514,17 @@
      ],
      "verbes": [
       [
-       3
+       4
+      ],
+      [
+       7
+      ],
+      [
+       17
       ]
      ],
      "facultatifs": [],
-     "cible": 3,
+     "cible": 7,
      "temps": "Présent",
      "acceptees": [
       [
@@ -8302,7 +8540,7 @@
      "indices": [
       {
        "id": "i1",
-       "l": "« Le bon sens » et « du monde » : l’affirmation porte sur tous les hommes.",
+       "l": "« Ce que l’on conçoit » vaut pour toute pensée et pour tout écrivain.",
        "role": "obligatoire",
        "groups": [
         "verite"
@@ -8311,21 +8549,21 @@
       },
       {
        "id": "i2",
-       "l": "« la mieux partagée » est un superlatif.",
-       "role": "non_pertinent",
+       "l": "Le vers a la forme d’une règle à retenir.",
+       "role": "facultatif",
        "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
       },
       {
        "id": "i3",
-       "l": "La phrase ouvre l’ouvrage.",
+       "l": "« clairement » et « aisément » sont des adverbes.",
        "role": "non_pertinent",
        "groups": [],
        "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
       },
       {
        "id": "i4",
-       "l": "Descartes décrit ce qu’il ressent aujourd’hui.",
+       "l": "Le poète raconte comment il a écrit ce vers.",
        "role": "incorrect",
        "groups": [],
        "explanation": "Cette affirmation ne correspond pas au texte."
@@ -8333,107 +8571,105 @@
      ],
      "aides": {
       "verbes": [
-       "Un seul verbe conjugué.",
-       "« partagée » est un participe employé comme adjectif."
+       "Il y a trois verbes conjugués ; « dire » est un infinitif.",
+       "Dans « s’énonce », le pronom « s’ » n’est pas un verbe."
       ],
       "analyse": [
-       "De qui parle cette phrase ?",
-       "L’idée est-elle liée à un moment précis ?"
+       "Qui désigne le pronom « on » ?",
+       "Cette règle vaut-elle à un moment précis ?"
       ]
      },
      "memo": [
       "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
      ],
-     "reference": "René Descartes, Discours de la méthode, première partie",
-     "cand": "18"
+     "reference": "Nicolas Boileau, L’Art poétique, chant I",
+     "cand": "19"
     }
    ],
    "violette": [
     {
      "id": "w01",
-     "chapeau": "Dans cette satire, le poète interroge un ami qui arrive chez lui ; l’ami lui répond.",
+     "chapeau": "Début de la tragédie. Hippolyte, fils du roi Thésée, parle à son confident Théramène.",
      "tokens": [
-      "Répondez",
-      "donc",
-      "enfin",
-      ",",
-      "ou",
-      "bien",
+      "Le",
+      "dessein",
+      "en",
+      "est",
+      "pris",
+      ":",
       "je",
-      "me",
-      "retire",
+      "pars",
+      ",",
+      "cher",
+      "Théramène",
+      ",",
+      "\n",
+      "Et",
+      "quitte",
+      "le",
+      "séjour",
+      "de",
+      "l’",
+      "aimable",
+      "Trézène",
       ".",
       "\n",
-      "—",
-      "Ah",
-      "!",
-      "de",
-      "grâce",
-      ",",
-      "un",
-      "moment",
-      ",",
-      "souffrez",
-      "que",
+      "Dans",
+      "le",
+      "doute",
+      "mortel",
+      "dont",
       "je",
-      "respire",
-      ".",
+      "suis",
+      "agité",
+      ",",
       "\n",
       "Je",
-      "sors",
+      "commence",
+      "à",
+      "rougir",
       "de",
-      "chez",
-      "un",
-      "fat",
+      "mon",
+      "oisiveté",
+      ".",
+      "\n",
+      "Depuis",
+      "plus",
+      "de",
+      "six",
+      "mois",
+      "éloigné",
+      "de",
+      "mon",
+      "père",
+      ",",
+      "\n",
+      "J’",
+      "ignore",
+      "le",
+      "destin",
+      "d’",
+      "une",
+      "tête",
+      "si",
+      "chère",
+      ";",
+      "\n",
+      "J’",
+      "ignore",
+      "jusqu’",
+      "aux",
+      "lieux",
       "qui",
-      ",",
-      "pour",
-      "m’",
-      "empoisonner",
-      ",",
-      "\n",
-      "Je",
-      "pense",
-      ",",
-      "exprès",
-      "chez",
-      "lui",
-      "m’",
-      "a",
-      "forcé",
-      "de",
-      "dîner",
+      "le",
+      "peuvent",
+      "cacher",
       "."
      ],
      "espaces": [
       0,
       1,
       1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      1,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      0,
-      0,
-      1,
-      1,
       1,
       1,
       1,
@@ -8444,15 +8680,63 @@
       1,
       0,
       0,
-      0,
+      1,
+      1,
+      1,
+      1,
       1,
       1,
       0,
       1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
       1,
       1,
       1,
       0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
       1,
       1,
       1,
@@ -8460,30 +8744,35 @@
      ],
      "verbes": [
       [
-       0
+       3
       ],
       [
-       8
+       7
       ],
       [
-       20
+       14
       ],
       [
-       23
+       29
       ],
       [
-       27
+       34
       ],
       [
-       40
+       54
       ],
       [
-       46,
-       47
+       65
+      ],
+      [
+       71
       ]
      ],
-     "facultatifs": [],
-     "cible": 27,
+     "facultatifs": [
+      4,
+      30
+     ],
+     "cible": 7,
      "temps": "Présent",
      "acceptees": [
       [
@@ -8491,22 +8780,29 @@
       ]
      ],
      "erreursValeur": {
-      "enonciation": "« Je sors de chez » ne décrit pas une sortie en cours : l’ami est déjà arrivé chez le poète. L’action vient d’avoir lieu.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+      "enonciation": "Hippolyte n’est pas encore en route : il annonce un départ imminent, qui suit sa décision.",
+      "habitude": "Rien n’indique une répétition : le départ est unique.",
       "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
       "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
      },
      "indices": [
       {
        "id": "i4",
-       "l": "« Je sors » décrit une sortie qui se répète.",
+       "l": "Hippolyte part chaque année de Trézène.",
        "role": "incorrect",
        "groups": [],
        "explanation": "Cette affirmation ne correspond pas au texte."
       },
       {
+       "id": "i3",
+       "l": "« Depuis plus de six mois » indique la durée de l’absence de Thésée.",
+       "role": "non_pertinent",
+       "groups": [],
+       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+      },
+      {
        "id": "i1",
-       "l": "« m’a forcé de dîner » au passé composé : le repas est déjà fini.",
+       "l": "« Le dessein en est pris » : la décision est prise, le départ va suivre aussitôt.",
        "role": "obligatoire",
        "groups": [
         "proche"
@@ -8515,51 +8811,44 @@
       },
       {
        "id": "i2",
-       "l": "« souffrez que je respire » : l’ami reprend son souffle.",
+       "l": "« quitte » : le départ concerne un lieu qu’Hippolyte s’apprête à laisser.",
        "role": "facultatif",
        "groups": [],
        "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      },
-      {
-       "id": "i3",
-       "l": "« Répondez » est à l’impératif.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
       }
      ],
      "aides": {
       "verbes": [
-       "Il y a sept verbes conjugués, dont deux impératifs et un passé composé.",
-       "Au passé composé, sélectionne l’auxiliaire et le participe passé."
+       "Il y a huit verbes conjugués ; « J’ignore » revient deux fois.",
+       "« pris » et « agité » peuvent être sélectionnés ou non ; « rougir » et « cacher » sont des infinitifs."
       ],
       "analyse": [
-       "L’ami est-il encore chez le fat ?",
-       "Le repas a-t-il eu lieu il y a longtemps ?"
+       "Hippolyte est-il déjà parti ?",
+       "Que signifie « Le dessein en est pris » ?"
       ]
      },
      "memo": [
       "Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant)."
      ],
-     "reference": "Nicolas Boileau, Satires, III",
+     "reference": "Jean Racine, Phèdre, acte I, scène 1",
      "interpretation": {
-      "question": "Quel effet produit le présent « je sors » ?",
+      "question": "Quel effet produit l’emploi du présent dans ce passage ?",
       "options": [
        {
-        "id": "b",
-        "l": "Il prépare le récit comique du dîner, présenté comme une expérience encore brûlante."
+        "id": "d",
+        "l": "Le présent donne à ses paroles la valeur d’une vérité générale."
        },
        {
         "id": "c",
-        "l": "Il décrit une habitude de l’ami, qui dîne souvent chez ce fat."
+        "l": "Le présent montre qu’Hippolyte raconte un voyage déjà accompli."
        },
        {
-        "id": "d",
-        "l": "Il énonce une vérité générale sur les dîners."
+        "id": "b",
+        "l": "Les présents « je suis agité », « j’ignore » montrent l’inquiétude qui le pousse à partir."
        },
        {
         "id": "a",
-        "l": "Il montre que l’épreuve du repas est toute récente : l’ami est encore sous le choc."
+        "l": "Le présent « je pars » rend la décision ferme et le départ imminent : Hippolyte s’est déjà engagé."
        }
       ],
       "acceptees": [
@@ -8575,234 +8864,132 @@
        ]
       ],
       "erreurs": {
-       "c": "Aucun indice ne montre une répétition. Le dîner est un événement unique et récent.",
-       "d": "L’ami parle de son propre dîner, pas des dîners en général."
+       "c": "Le voyage n’a pas commencé : Hippolyte l’annonce.",
+       "d": "Hippolyte parle de sa propre situation, pas d’une règle valable pour tous."
       },
-      "correction": "Le présent à valeur de passé proche rend l’épreuve toute récente : l’indignation de l’ami lance le récit satirique du repas."
+      "correction": "Le présent « je pars » donne au départ l’allure d’un acte déjà engagé ; les présents d’énonciation (« je suis agité », « j’ignore ») expliquent ce départ par l’inquiétude du fils."
      },
-     "cand": "50"
+     "cand": "58"
     },
     {
      "id": "w02",
-     "chapeau": "Le poète raconte un épisode de guerre vécu par son père, un officier.",
+     "chapeau": "Une grenouille envieuse voit un bœuf et veut l’égaler.",
      "tokens": [
-      "C’",
-      "était",
+      "Une",
+      "grenouille",
+      "vit",
       "un",
-      "Espagnol",
-      "de",
-      "l’",
-      "armée",
-      "en",
-      "déroute",
+      "bœuf",
       "\n",
       "Qui",
-      "se",
-      "traînait",
-      "sanglant",
-      "sur",
-      "le",
-      "bord",
+      "lui",
+      "sembla",
       "de",
-      "la",
-      "route",
+      "belle",
+      "taille",
+      ".",
+      "\n",
+      "Elle",
+      ",",
+      "qui",
+      "n’",
+      "était",
+      "pas",
+      "grosse",
+      "en",
+      "tout",
+      "comme",
+      "un",
+      "œuf",
       ",",
       "\n",
-      "Râlant",
+      "Envieuse",
       ",",
-      "brisé",
-      ",",
-      "livide",
+      "s’",
+      "étend",
       ",",
       "et",
-      "mort",
-      "plus",
-      "qu’",
-      "à",
-      "moitié",
+      "s’",
+      "enfle",
       ",",
+      "et",
+      "se",
+      "travaille",
       "\n",
-      "Et",
-      "qui",
-      "disait",
-      ":",
-      "«",
-      "À",
-      "boire",
-      "!",
-      "à",
-      "boire",
-      "par",
-      "pitié",
-      "!",
-      "»",
-      "\n",
-      "Mon",
-      "père",
-      ",",
-      "ému",
-      ",",
-      "tendit",
-      "à",
-      "son",
-      "housard",
-      "fidèle",
-      "\n",
-      "Une",
-      "gourde",
-      "de",
-      "rhum",
-      "qui",
-      "pendait",
-      "à",
-      "sa",
-      "selle",
-      ",",
-      "\n",
-      "Et",
-      "dit",
-      ":",
-      "«",
-      "Tiens",
-      ",",
-      "donne",
-      "à",
-      "boire",
-      "à",
-      "ce",
-      "pauvre",
-      "blessé",
-      ".",
-      "»",
-      "\n",
-      "Tout",
-      "à",
-      "coup",
-      ",",
-      "au",
-      "moment",
-      "où",
-      "le",
-      "housard",
-      "baissé",
-      "\n",
-      "Se",
-      "penchait",
-      "vers",
-      "lui",
-      ",",
+      "Pour",
+      "égaler",
       "l’",
-      "homme",
-      ",",
-      "une",
-      "espèce",
-      "de",
-      "maure",
-      ",",
-      "\n",
-      "Saisit",
-      "un",
-      "pistolet",
-      "qu’",
-      "il",
-      "étreignait",
-      "encore",
-      ",",
-      "\n",
-      "Et",
-      "vise",
-      "au",
-      "front",
-      "mon",
-      "père",
+      "animal",
       "en",
-      "criant",
+      "grosseur",
+      ";",
+      "\n",
+      "Disant",
       ":",
-      "«",
-      "Caramba",
-      "!",
-      "»",
-      "\n",
-      "Le",
-      "coup",
-      "passa",
-      "si",
-      "près",
+      "Regardez",
+      "bien",
       ",",
-      "que",
-      "le",
-      "chapeau",
-      "tomba",
+      "ma",
+      "sœur",
+      ";",
       "\n",
-      "Et",
-      "que",
-      "le",
-      "cheval",
-      "fit",
-      "un",
-      "écart",
+      "Est",
+      "-ce",
+      "assez",
+      "?",
+      "dites",
+      "-moi",
+      ";",
+      "n’",
+      "y",
+      "suis",
+      "-je",
+      "point",
+      "encore",
+      "?",
+      "\n",
+      "—",
+      "Nenni",
+      ".",
+      "—",
+      "M’",
+      "y",
+      "voici",
+      "donc",
+      "?",
+      "—",
+      "Point",
+      "du",
+      "tout",
+      ".",
+      "—",
+      "M’",
+      "y",
+      "voilà",
+      "?",
+      "\n",
+      "—",
+      "Vous",
+      "n’",
       "en",
-      "arrière",
+      "approchez",
+      "point",
+      ".",
+      "La",
+      "chétive",
+      "pécore",
+      "\n",
+      "S’",
+      "enfla",
+      "si",
+      "bien",
+      "qu’",
+      "elle",
+      "creva",
       "."
      ],
      "espaces": [
       0,
-      0,
-      1,
-      1,
-      1,
-      1,
-      0,
-      1,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      0,
-      1,
-      0,
-      1,
-      0,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      0,
-      1,
-      0,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      1,
-      1,
-      0,
-      1,
-      0,
-      1,
       1,
       1,
       1,
@@ -8814,14 +9001,10 @@
       1,
       1,
       1,
-      1,
-      1,
-      1,
       0,
       0,
       1,
-      1,
-      1,
+      0,
       1,
       1,
       0,
@@ -8833,37 +9016,11 @@
       1,
       1,
       0,
-      1,
       0,
-      1,
-      1,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      1,
-      1,
-      1,
       1,
       0,
       1,
       0,
-      0,
-      1,
-      1,
-      1,
-      1,
-      0,
-      0,
-      1,
-      1,
-      1,
-      1,
       0,
       1,
       1,
@@ -8872,19 +9029,11 @@
       1,
       1,
       1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
-      1,
+      0,
       1,
       1,
       1,
       0,
-      1,
-      1,
       1,
       1,
       1,
@@ -8897,63 +9046,105 @@
       1,
       1,
       1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
       1,
       1,
       1,
       1,
       1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
       1,
       0
      ],
      "verbes": [
       [
-       1
+       2
       ],
       [
-       12
+       8
       ],
       [
-       38
+       18
       ],
       [
-       56
+       31
+      ],
+      [
+       35
+      ],
+      [
+       39
+      ],
+      [
+       51
+      ],
+      [
+       58
+      ],
+      [
+       62
       ],
       [
        67
       ],
       [
-       74
+       97
       ],
       [
-       77
+       105
       ],
       [
-       79
-      ],
-      [
-       101
-      ],
-      [
-       114
-      ],
-      [
-       119
-      ],
-      [
-       124
-      ],
-      [
-       139
-      ],
-      [
-       146
-      ],
-      [
-       152
+       110
       ]
      ],
      "facultatifs": [],
-     "cible": 124,
+     "cible": 31,
      "temps": "Présent",
      "acceptees": [
       [
@@ -8961,75 +9152,75 @@
       ]
      ],
      "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+      "enonciation": "Les efforts de la grenouille appartiennent au récit, encadré par des passés simples ; ce n’est pas le moment où le fabuliste parle.",
+      "habitude": "Rien n’indique une répétition : la scène a lieu une fois.",
       "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
       "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
      },
      "indices": [
       {
-       "id": "i1",
-       "l": "Le présent « vise » est entouré de passés simples (« tendit », « passa ») : le récit est passé.",
-       "role": "obligatoire",
-       "groups": [
-        "narration"
-       ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
-      },
-      {
-       "id": "i3",
-       "l": "« Caramba ! » est une interjection.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
        "id": "i4",
-       "l": "« vise » est au passé simple.",
+       "l": "La grenouille s’enfle chaque jour.",
        "role": "incorrect",
        "groups": [],
        "explanation": "Cette affirmation ne correspond pas au texte."
       },
       {
+       "id": "i3",
+       "l": "« Est-ce assez ? » est une question posée dans le dialogue.",
+       "role": "non_pertinent",
+       "groups": [],
+       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+      },
+      {
        "id": "i2",
-       "l": "« Tout à coup » annonce un événement brusque.",
+       "l": "Les trois verbes au présent, coordonnés par « et », s’accumulent.",
        "role": "facultatif",
        "groups": [],
        "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
+      },
+      {
+       "id": "i1",
+       "l": "Le récit, commencé au passé simple (« vit », « sembla »), passe au présent puis revient au passé simple (« S’enfla », « creva »).",
+       "role": "obligatoire",
+       "groups": [
+        "narration"
+       ],
+       "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
       }
      ],
      "aides": {
       "verbes": [
-       "Il y a quinze verbes conjugués, dont deux impératifs dans les paroles rapportées.",
-       "« Râlant », « brisé », « ému », « baissé » qualifient des personnes ; « Saisit » peut être un présent ou un passé simple, mais c’est bien un verbe conjugué."
+       "Il y a treize verbes conjugués, dont des impératifs dans le dialogue.",
+       "« Disant » est un participe présent ; « égaler » est un infinitif ; « voici » et « voilà » ne sont pas des verbes conjugués."
       ],
       "analyse": [
-       "À quel temps sont les verbes autour de « vise » ?",
-       "Pourquoi ce geste est-il le seul au présent ?"
+       "Entre quels temps se trouvent les verbes « s’étend, et s’enfle, et se travaille » ?",
+       "La grenouille s’enfle-t-elle au moment où le fabuliste écrit ?"
       ]
      },
      "memo": [
       "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
      ],
-     "reference": "Victor Hugo, La Légende des siècles, « Après la bataille »",
+     "reference": "La Fontaine, Fables, livre I, 3, « La Grenouille qui se veut faire aussi grosse que le Bœuf »",
      "interpretation": {
-      "question": "Quel effet produit le présent « vise » au milieu des passés simples ?",
+      "question": "Quel effet produit le passage au présent au vers 4 ?",
       "options": [
        {
-        "id": "a",
-        "l": "Il isole le geste le plus dangereux et le rend saisissant, comme en direct."
-       },
-       {
-        "id": "b",
-        "l": "Il crée une rupture brutale qui fait sentir la trahison du blessé."
+        "id": "c",
+        "l": "Le présent indique que la grenouille ne mourra pas."
        },
        {
         "id": "d",
-        "l": "Il montre que la scène se passe au moment où le poète écrit."
+        "l": "Le présent exprime une vérité générale sur les grenouilles."
        },
        {
-        "id": "c",
-        "l": "Il indique que l’homme vise le père chaque jour."
+        "id": "a",
+        "l": "Les efforts de la grenouille semblent se dérouler sous nos yeux : la scène devient vivante et comique."
+       },
+       {
+        "id": "b",
+        "l": "L’accumulation de trois verbes reliés par « et » montre un effort qui grandit jusqu’à l’excès."
        }
       ],
       "acceptees": [
@@ -9045,12 +9236,12 @@
        ]
       ],
       "erreurs": {
-       "c": "Aucun indice ne montre une répétition. Le geste est unique et soudain.",
-       "d": "Le présent de narration est un procédé de récit : la scène est passée."
+       "c": "Le retour au passé simple (« creva ») montre au contraire la fin brutale.",
+       "d": "La scène raconte l’histoire d’une seule grenouille ; la leçon générale vient après."
       },
-      "correction": "Le présent de narration détache le geste meurtrier du reste du récit au passé simple : la trahison surgit sous nos yeux."
+      "correction": "Le présent de narration met la scène sous nos yeux ; la triple coordination mime l’effort qui enfle, avant le retour au passé simple de la chute."
      },
-     "cand": "29"
+     "cand": "59"
     },
     {
      "id": "w03",
@@ -9315,69 +9506,73 @@
     },
     {
      "id": "w04",
-     "chapeau": "Le Renard flatte le Corbeau, perché sur un arbre avec un fromage dans le bec.",
+     "chapeau": "Théramène raconte à Thésée la mort de son fils Hippolyte, qui vient d’avoir lieu. Il a commencé son récit au passé composé (« le crin s’est hérissé »).",
      "tokens": [
-      "À",
-      "ces",
-      "mots",
+      "Cependant",
+      "sur",
       "le",
-      "Corbeau",
-      "ne",
-      "se",
-      "sent",
-      "pas",
+      "dos",
       "de",
-      "joie",
+      "la",
+      "plaine",
+      "liquide",
+      ",",
+      "\n",
+      "S’",
+      "élève",
+      "à",
+      "gros",
+      "bouillons",
+      "une",
+      "montagne",
+      "humide",
       ";",
       "\n",
-      "Et",
-      "pour",
-      "montrer",
-      "sa",
-      "belle",
-      "voix",
+      "L’",
+      "onde",
+      "approche",
       ",",
-      "\n",
-      "Il",
-      "ouvre",
-      "un",
-      "large",
-      "bec",
-      ",",
-      "laisse",
-      "tomber",
-      "sa",
-      "proie",
-      ".",
-      "\n",
-      "Le",
-      "Renard",
-      "s’",
-      "en",
-      "saisit",
+      "se",
+      "brise",
       ",",
       "et",
-      "dit",
-      ":",
-      "Mon",
-      "bon",
-      "Monsieur",
+      "vomit",
+      "à",
+      "nos",
+      "yeux",
       ",",
       "\n",
-      "Apprenez",
-      "que",
-      "tout",
-      "flatteur",
+      "Parmi",
+      "des",
+      "flots",
+      "d’",
+      "écume",
+      ",",
+      "un",
+      "monstre",
+      "furieux",
+      ".",
       "\n",
-      "Vit",
-      "aux",
-      "dépens",
+      "Son",
+      "front",
+      "large",
+      "est",
+      "armé",
       "de",
-      "celui",
-      "qui",
-      "l’",
-      "écoute",
-      "."
+      "cornes",
+      "menaçantes",
+      ";",
+      "\n",
+      "Tout",
+      "son",
+      "corps",
+      "est",
+      "couvert",
+      "d’",
+      "écailles",
+      "jaunissantes",
+      ";",
+      "[…]"
      ],
      "espaces": [
       0,
@@ -9388,9 +9583,8 @@
       1,
       1,
       1,
-      1,
-      1,
-      1,
+      0,
+      0,
       1,
       0,
       1,
@@ -9399,27 +9593,15 @@
       1,
       1,
       1,
-      0,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      0,
-      0,
-      1,
-      1,
       1,
       0,
       1,
       0,
       1,
+      0,
+      1,
+      1,
+      0,
       1,
       1,
       1,
@@ -9432,6 +9614,14 @@
       1,
       1,
       0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
       1,
       1,
       1,
@@ -9440,35 +9630,41 @@
       1,
       1,
       0,
-      0
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
      ],
      "verbes": [
       [
-       7
+       11
       ],
       [
        22
       ],
       [
-       27
+       25
       ],
       [
-       37
+       28
       ],
       [
-       40
+       48
       ],
       [
-       47
-      ],
-      [
-       52
-      ],
-      [
-       59
+       58
       ]
      ],
-     "facultatifs": [],
+     "facultatifs": [
+      49,
+      59
+     ],
      "cible": 22,
      "temps": "Présent",
      "acceptees": [
@@ -9477,75 +9673,75 @@
       ]
      ],
      "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
-      "verite": "« ouvre » raconte un geste unique du Corbeau ; c’est « Vit », plus loin, qui énonce une vérité générale.",
+      "enonciation": "La scène est terminée : Hippolyte est mort. Théramène la raconte comme si elle se déroulait encore.",
+      "habitude": "Rien n’indique une répétition : le monstre surgit une seule fois.",
+      "verite": "Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?",
       "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."
      },
      "indices": [
       {
-       "id": "i4",
-       "l": "« ouvre » exprime une vérité générale.",
-       "role": "incorrect",
-       "groups": [],
-       "explanation": "Cette affirmation ne correspond pas au texte."
-      },
-      {
-       "id": "i2",
-       "l": "« À ces mots » relie l’action aux paroles qui précèdent.",
-       "role": "facultatif",
-       "groups": [],
-       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
-      },
-      {
        "id": "i3",
-       "l": "« un large bec » est le complément d’objet du verbe.",
+       "l": "« la plaine liquide » désigne la mer.",
        "role": "non_pertinent",
        "groups": [],
        "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
       },
       {
        "id": "i1",
-       "l": "Les actions s’enchaînent une à une (« ouvre », « laisse tomber », « s’en saisit ») : c’est le récit de la fable.",
+       "l": "Le récit commence au passé composé, puis passe au présent pour des faits déjà accomplis.",
        "role": "obligatoire",
        "groups": [
         "narration"
        ],
        "explanation": "Indice décisif : il permet d’établir la valeur « narration »."
+      },
+      {
+       "id": "i4",
+       "l": "La mer approche au moment où Théramène parle à Thésée.",
+       "role": "incorrect",
+       "groups": [],
+       "explanation": "Cette affirmation ne correspond pas au texte."
+      },
+      {
+       "id": "i2",
+       "l": "« à nos yeux » : Théramène, témoin, revit la scène.",
+       "role": "facultatif",
+       "groups": [],
+       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
       }
      ],
      "aides": {
       "verbes": [
-       "Il y a huit verbes conjugués, dont un impératif.",
-       "« montrer » et « tomber » sont des infinitifs."
+       "Il y a six verbes conjugués ; le sujet de « S’élève » est placé après le verbe.",
+       "« armé » et « couvert » peuvent être sélectionnés ou non ; « menaçantes » et « jaunissantes » sont des adjectifs."
       ],
       "analyse": [
-       "Le Corbeau ouvre-t-il le bec une fois ou souvent ?",
-       "Compare « ouvre » et « Vit » : ont-ils la même valeur ?"
+       "La scène a-t-elle lieu pendant que Théramène parle ?",
+       "Quel temps emploie-t-il au début de son récit ?"
       ]
      },
      "memo": [
       "Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."
      ],
-     "reference": "La Fontaine, Fables, livre I, 2, « Le Corbeau et le Renard »",
+     "reference": "Jean Racine, Phèdre, acte V, scène 6",
      "interpretation": {
-      "question": "Quel effet produit le contraste entre « ouvre » et « Vit » ?",
+      "question": "Quel effet produit l’emploi du présent dans ce passage ?",
       "options": [
        {
         "id": "b",
-        "l": "Le présent de narration accélère la chute du fromage, puis le présent de vérité générale en tire la morale."
-       },
-       {
-        "id": "c",
-        "l": "Les deux présents ont la même valeur : ils racontent l’histoire."
+        "l": "Les trois verbes « approche, se brise, et vomit » font surgir le monstre en un seul mouvement rapide."
        },
        {
         "id": "d",
-        "l": "« Vit » décrit ce que fait le Renard au moment où il parle."
+        "l": "Le présent indique que le monstre va apparaître bientôt."
        },
        {
         "id": "a",
-        "l": "« ouvre » fait voir l’action comme en direct ; « Vit » énonce une leçon valable pour tous."
+        "l": "Le présent fait revivre la scène sous les yeux de Thésée et du spectateur : le récit devient spectaculaire."
+       },
+       {
+        "id": "c",
+        "l": "Le présent montre que le monstre apparaît chaque jour."
        }
       ],
       "acceptees": [
@@ -9561,113 +9757,55 @@
        ]
       ],
       "erreurs": {
-       "c": "« Vit » ne raconte rien : il énonce une leçon générale.",
-       "d": "« tout flatteur » désigne tous les flatteurs, pas seulement le Renard."
+       "c": "Le monstre surgit une seule fois.",
+       "d": "La scène est déjà passée : Hippolyte est mort."
       },
-      "correction": "Un même temps, deux valeurs : le présent de narration précipite l’action, le présent de vérité générale en tire la leçon."
+      "correction": "Le présent de narration rend présent un spectacle que la tragédie ne montre pas ; l’accumulation des verbes donne au surgissement du monstre sa violence."
      },
-     "cand": "09"
+     "cand": "60"
     },
     {
      "id": "w05",
-     "chapeau": "Le narrateur tient son journal ; il décrit le lieu où il vit.",
+     "chapeau": "Une remarque sur la condition humaine.",
      "tokens": [
-      "J’",
-      "aime",
-      "ce",
-      "pays",
-      ",",
-      "et",
-      "j’",
-      "aime",
+      "Il",
+      "n’",
       "y",
-      "vivre",
-      "parce",
-      "que",
-      "j’",
-      "y",
-      "ai",
-      "mes",
-      "racines",
-      ",",
-      "ces",
-      "profondes",
-      "et",
-      "délicates",
-      "racines",
-      ",",
-      "qui",
-      "attachent",
-      "un",
+      "a",
+      "pour",
+      "l’",
       "homme",
-      "à",
-      "la",
-      "terre",
-      "où",
-      "sont",
-      "nés",
+      "que",
+      "trois",
+      "événements",
+      ":",
+      "naître",
+      ",",
+      "vivre",
       "et",
-      "morts",
-      "ses",
-      "aïeux",
+      "mourir",
+      ";",
+      "il",
+      "ne",
+      "se",
+      "sent",
+      "pas",
+      "naître",
       ",",
-      "qui",
-      "l’",
-      "attachent",
+      "il",
+      "souffre",
       "à",
-      "ce",
-      "qu’",
-      "on",
-      "pense",
+      "mourir",
+      ",",
       "et",
-      "à",
-      "ce",
-      "qu’",
-      "on",
-      "mange",
-      ",",
-      "aux",
-      "usages",
-      "comme",
-      "aux",
-      "nourritures",
-      ",",
-      "aux",
-      "locutions",
-      "locales",
-      ",",
-      "aux",
-      "intonations",
-      "des",
-      "paysans",
-      ",",
-      "aux",
-      "odeurs",
-      "du",
-      "sol",
-      ",",
-      "des",
-      "villages",
-      "et",
+      "il",
+      "oublie",
       "de",
-      "l’",
-      "air",
-      "lui-même",
+      "vivre",
       "."
      ],
      "espaces": [
       0,
-      0,
-      1,
-      1,
-      0,
-      1,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
       1,
       0,
       1,
@@ -9690,35 +9828,6 @@
       1,
       1,
       1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      1,
-      1,
-      0,
-      1,
-      1,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      1,
-      1,
-      1,
       0,
       1,
       1,
@@ -9729,42 +9838,21 @@
       1,
       1,
       1,
-      0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
       1,
       0
      ],
      "verbes": [
       [
-       1
+       3
       ],
       [
-       7
-      ],
-      [
-       14
+       20
       ],
       [
        25
       ],
       [
-       32,
-       33,
-       35
-      ],
-      [
-       41
-      ],
-      [
-       46
-      ],
-      [
-       52
+       31
       ]
      ],
      "facultatifs": [],
@@ -9776,29 +9864,22 @@
       ]
      ],
      "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
-      "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
+      "enonciation": "La phrase ne décrit pas ce qui se passe au moment où l’auteur écrit : elle vaut en tout temps.",
+      "habitude": "Mourir n’est pas une action répétée : la phrase énonce une règle valable pour tout homme.",
       "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
       "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
      },
      "indices": [
       {
-       "id": "i3",
-       "l": "« locales » est un adjectif.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
        "id": "i4",
-       "l": "« attachent » décrit ce que le narrateur fait à l’instant.",
+       "l": "« il » désigne un personnage que l’auteur observe en ce moment.",
        "role": "incorrect",
        "groups": [],
        "explanation": "Cette affirmation ne correspond pas au texte."
       },
       {
        "id": "i1",
-       "l": "« un homme » : il ne s’agit plus du narrateur mais de tout homme.",
+       "l": "« l’homme » désigne tout être humain, pas un homme en particulier.",
        "role": "obligatoire",
        "groups": [
         "verite"
@@ -9806,45 +9887,52 @@
        "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
       },
       {
-       "id": "i2",
-       "l": "« ces profondes et délicates racines » reprend « mes racines ».",
+       "id": "i3",
+       "l": "« naître », « vivre » et « mourir » sont des infinitifs.",
        "role": "non_pertinent",
        "groups": [],
        "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+      },
+      {
+       "id": "i2",
+       "l": "La phrase énumère les trois étapes de toute vie.",
+       "role": "facultatif",
+       "groups": [],
+       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
       }
      ],
      "aides": {
       "verbes": [
-       "Il y a huit verbes conjugués, dont un passé composé à deux participes.",
-       "Dans « où sont nés et morts », l’auxiliaire sert aux deux participes : sélectionne les trois mots."
+       "Il y a quatre verbes conjugués ; « Il n’y a » en contient un.",
+       "Les infinitifs ne se conjuguent pas : « naître », « vivre », « mourir » ne comptent pas."
       ],
       "analyse": [
-       "Le verbe analysé est le premier « attachent ». De qui parle cette relative ?",
-       "La phrase passe-t-elle du narrateur à tous les hommes ?"
+       "Qui est « il » dans « il souffre » ?",
+       "Ce constat vaut-il pour une personne ou pour tous ?"
       ]
      },
      "memo": [
       "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
      ],
-     "reference": "Guy de Maupassant, « Le Horla »",
+     "reference": "Jean de La Bruyère, Les Caractères, « De l’homme »",
      "interpretation": {
-      "question": "Quel effet produit le passage de « J’aime » à « qui attachent un homme » ?",
+      "question": "Quel effet produit l’emploi du présent dans ce passage ?",
       "options": [
        {
-        "id": "b",
-        "l": "Le présent installe un cadre paisible et rassurant au début du récit."
-       },
-       {
         "id": "a",
-        "l": "Le narrateur passe de son sentiment personnel à une vérité générale sur l’attachement à la terre."
-       },
-       {
-        "id": "c",
-        "l": "Le présent raconte un souvenir d’enfance."
+        "l": "Le présent de vérité générale donne au constat la force d’une loi qui s’applique à chacun."
        },
        {
         "id": "d",
-        "l": "Le présent annonce un départ imminent."
+        "l": "Le présent exprime une habitude de l’auteur."
+       },
+       {
+        "id": "c",
+        "l": "Le présent montre que l’auteur raconte la mort d’un homme précis."
+       },
+       {
+        "id": "b",
+        "l": "Le parallélisme des trois propositions fait ressortir la chute : « il oublie de vivre »."
        }
       ],
       "acceptees": [
@@ -9860,67 +9948,87 @@
        ]
       ],
       "erreurs": {
-       "c": "Le narrateur décrit ce qu’il éprouve et ce qui vaut pour tous, pas un souvenir.",
-       "d": "Rien n’annonce un départ."
+       "c": "Aucun homme précis n’est nommé : « l’homme » désigne l’humanité.",
+       "d": "L’auteur ne parle pas de lui-même."
       },
-      "correction": "Du présent d’énonciation au présent de vérité générale, le narrateur fonde son bonheur sur des liens solides ; ce calme initial rendra le trouble à venir plus inquiétant."
+      "correction": "Le présent de vérité générale fait de la remarque une loi universelle ; la construction en trois temps réserve la surprise pour la fin : l’homme oublie de vivre."
      },
-     "cand": "43"
+     "cand": "61"
     },
     {
      "id": "w06",
-     "chapeau": "Début de la fable « Le Chêne et le Roseau ».",
+     "chapeau": "Un pauvre bûcheron, accablé de misère, a posé son fagot.",
      "tokens": [
-      "Le",
-      "Chêne",
-      "un",
-      "jour",
+      "Il",
+      "appelle",
+      "la",
+      "Mort",
+      ".",
+      "Elle",
+      "vient",
+      "sans",
+      "tarder",
+      ",",
+      "\n",
+      "Lui",
+      "demande",
+      "ce",
+      "qu’",
+      "il",
+      "faut",
+      "faire",
+      ".",
+      "\n",
+      "C’",
+      "est",
+      ",",
       "dit",
-      "au",
-      "Roseau",
+      "-il",
+      ",",
+      "afin",
+      "de",
+      "m’",
+      "aider",
+      "\n",
+      "À",
+      "recharger",
+      "ce",
+      "bois",
+      ";",
+      "tu",
+      "ne",
+      "tarderas",
+      "guère",
+      ".",
+      "\n",
+      "Le",
+      "trépas",
+      "vient",
+      "tout",
+      "guérir",
+      ";",
+      "\n",
+      "Mais",
+      "ne",
+      "bougeons",
+      "d’",
+      "où",
+      "nous",
+      "sommes",
       ":",
       "\n",
-      "Vous",
-      "avez",
-      "bien",
-      "sujet",
-      "d’",
-      "accuser",
-      "la",
-      "Nature",
-      ".",
+      "Plutôt",
+      "souffrir",
+      "que",
+      "mourir",
+      ",",
       "\n",
-      "Un",
-      "roitelet",
-      "pour",
-      "vous",
+      "C’",
       "est",
-      "un",
-      "pesant",
-      "fardeau",
-      ".",
-      "\n",
-      "Le",
-      "moindre",
-      "vent",
-      "qui",
-      "d’",
-      "aventure",
-      "\n",
-      "Fait",
-      "rider",
       "la",
-      "face",
-      "de",
-      "l’",
-      "eau",
-      "\n",
-      "Vous",
-      "oblige",
-      "à",
-      "baisser",
-      "la",
-      "tête",
+      "devise",
+      "des",
+      "hommes",
       "."
      ],
      "espaces": [
@@ -9928,17 +10036,9 @@
       1,
       1,
       1,
-      1,
-      1,
-      1,
-      1,
       0,
       1,
       1,
-      1,
-      1,
-      1,
-      0,
       1,
       1,
       0,
@@ -9947,14 +10047,17 @@
       1,
       1,
       1,
-      1,
-      1,
+      0,
       1,
       1,
       0,
       0,
       1,
+      0,
+      0,
       1,
+      0,
+      0,
       1,
       1,
       1,
@@ -9966,10 +10069,35 @@
       1,
       1,
       1,
+      1,
+      1,
+      1,
       0,
       0,
       1,
       1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
       1,
       1,
       1,
@@ -9978,45 +10106,57 @@
      ],
      "verbes": [
       [
-       4
+       1
       ],
       [
-       10
+       6
+      ],
+      [
+       12
+      ],
+      [
+       16
+      ],
+      [
+       21
       ],
       [
        23
       ],
       [
-       36
+       38
       ],
       [
-       45
+       44
+      ],
+      [
+       51
+      ],
+      [
+       55
+      ],
+      [
+       65
       ]
      ],
      "facultatifs": [],
-     "cible": 23,
+     "cible": 44,
      "temps": "Présent",
      "acceptees": [
       [
        "verite"
-      ],
-      [
-       "enonciation"
-      ],
-      [
-       "verite",
-       "enonciation"
       ]
      ],
      "erreursValeur": {
+      "enonciation": "La morale ne décrit pas ce qui se passe au moment où l’on parle : elle vaut en tout temps.",
       "habitude": "Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.",
       "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
-      "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
+      "narration": "Le second « vient » n’appartient plus au récit : il ouvre la morale. Seul le premier « vient » raconte."
      },
      "indices": [
       {
        "id": "i1",
-       "l": "Le Chêne présente la faiblesse du Roseau comme permanente.",
+       "l": "Le récit est terminé : le fabuliste tire une leçon qui vaut pour tous.",
        "role": "obligatoire",
        "groups": [
         "verite"
@@ -10024,62 +10164,61 @@
        "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
       },
       {
-       "id": "i3",
-       "l": "« Un roitelet » est un petit oiseau.",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
-      },
-      {
        "id": "i2",
-       "l": "Les paroles sont adressées directement au Roseau (« vous »).",
+       "l": "« la devise des hommes » : la leçon concerne l’humanité entière.",
        "role": "obligatoire",
        "groups": [
-        "enonciation"
+        "verite"
        ],
-       "explanation": "Indice décisif : il permet d’établir la valeur « énonciation »."
+       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale »."
       },
       {
        "id": "i4",
-       "l": "« est » est au passé simple.",
+       "l": "La Mort vient une seconde fois chercher le bûcheron.",
        "role": "incorrect",
        "groups": [],
        "explanation": "Cette affirmation ne correspond pas au texte."
+      },
+      {
+       "id": "i3",
+       "l": "« ne bougeons » est un impératif.",
+       "role": "non_pertinent",
+       "groups": [],
+       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
       }
      ],
      "aides": {
       "verbes": [
-       "Il y a cinq verbes conjugués : le premier appartient au récit, les autres aux paroles du Chêne.",
-       "« accuser », « rider » et « baisser » sont des infinitifs."
+       "Il y a onze verbes conjugués ; « C’est » revient deux fois.",
+       "« tarder », « faire », « aider », « recharger », « guérir », « souffrir » et « mourir » sont des infinitifs ; « dit-il » contient un verbe."
       ],
       "analyse": [
-       "Le Chêne décrit-il un moment précis ou la condition du Roseau ?",
-       "Ici, deux valeurs sont défendables : tu peux en cocher une ou deux, si tu les justifies."
+       "Le second « vient » appartient-il encore au récit ?",
+       "De qui parle la dernière phrase ?"
       ]
      },
      "memo": [
-      "Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue.",
       "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
      ],
-     "reference": "La Fontaine, Fables, livre I, 22, « Le Chêne et le Roseau »",
+     "reference": "La Fontaine, Fables, livre I, 16, « La Mort et le Bûcheron »",
      "interpretation": {
-      "question": "Quel effet produit le passage du passé simple (« dit ») aux présents du discours du Chêne ?",
+      "question": "Quel effet produit le passage du récit à la morale, tous deux au présent ?",
       "options": [
        {
         "id": "b",
-        "l": "Les présents du Chêne présentent la faiblesse du Roseau comme une vérité permanente, ce qui trahit son orgueil."
+        "l": "La morale prend la forme d’une maxime brève et facile à retenir."
        },
        {
         "id": "d",
-        "l": "Le passé simple « dit » montre que le Chêne parle tous les jours."
-       },
-       {
-        "id": "c",
-        "l": "Les présents racontent la tempête de la fin."
+        "l": "Le présent indique que la Mort viendra bientôt chercher le lecteur."
        },
        {
         "id": "a",
-        "l": "On passe du récit aux paroles rapportées : le Chêne s’exprime au moment où il parle au Roseau."
+        "l": "Le même temps relie l’histoire et la leçon : l’anecdote devient un exemple de ce que vivent tous les hommes."
+       },
+       {
+        "id": "c",
+        "l": "Le présent montre que le bûcheron meurt à la fin."
        }
       ],
       "acceptees": [
@@ -10095,12 +10234,12 @@
        ]
       ],
       "erreurs": {
-       "c": "La tempête n’est pas encore arrivée : le Chêne décrit le Roseau.",
-       "d": "« un jour » désigne un moment unique."
+       "c": "Le bûcheron ne meurt pas : il demande à la Mort de l’aider à recharger son bois.",
+       "d": "La morale n’annonce rien : elle énonce une vérité générale."
       },
-      "correction": "Le passage au discours direct fait entendre le Chêne ; ses présents à valeur permanente figent la faiblesse du Roseau, ce que la fin de la fable démentira."
+      "correction": "Le présent de narration du récit et le présent de vérité générale de la morale se succèdent : l’histoire d’un seul bûcheron illustre une leçon brève, valable pour tous."
      },
-     "cand": "46"
+     "cand": "62"
     },
     {
      "id": "w07",

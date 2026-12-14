@@ -304,6 +304,7 @@ VERTE_M = [
    ref="Jean Racine, Phèdre, acte I, scène 3", cand="14"),
 ]
 # ---------------------------------------------------------------- VERTE ENSEIGNANT
+# v01, v04, v05, v08, v09, v12 : remplacées en TEMPS-03b (temps03b_remplacements.py), conservées ici pour l’historique.
 VERTE_E = [
  q("v01", "Bérénice annonce sa décision devant Antiochus.", "Je l’aime, je le fuis ; Titus m’aime, il me quitte.", [["aime"], ["fuis"], ["aime#2"], ["quitte"]], "fuis", [[E]],
    [("Bérénice prononce ces mots au moment même où elle prend sa décision, sur scène.", O, [E]),
@@ -630,6 +631,7 @@ VIOLETTE_M = [
    ref=LF+"livre VI, 10, « Le Lièvre et la Tortue »", cand="05"),
 ]
 # ---------------------------------------------------------------- VIOLETTE ENSEIGNANT
+# w01, w02, w04, w05, w06 : remplacées en TEMPS-03b (temps03b_remplacements.py), conservées ici pour l’historique.
 VIOLETTE_E = [
  q("w01", "Dans cette satire, le poète interroge un ami qui arrive chez lui ; l’ami lui répond.",
    "Répondez donc enfin, ou bien je me retire. / — Ah ! de grâce, un moment, souffrez que je respire. / Je sors de chez un fat qui, pour m’empoisonner, / Je pense, exprès chez lui m’a forcé de dîner.",

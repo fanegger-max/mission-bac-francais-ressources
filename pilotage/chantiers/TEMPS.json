@@ -4,8 +4,8 @@
  "date": "2026-12-14",
  "statut": "TEMPS-03_concu_teste_non_valide",
  "objectif": "Exercices de grammaire raisonnés sur les valeurs des temps (présent, imparfait, passé simple, temps composés, futur, conditionnel, articulation dans le récit, effets littéraires), en jumeaux moteur autonome / espace enseignant, trois séries bleue, verte, violette, à partir des modèles et composants existants.",
- "dernier_lot": "TEMPS-03 — valeurs du présent : 72 questions (6 séries jumelles, 12 questions chacune, barème 36/36/48), fichiers moteur et enseignant séparés, aperçu de conception des 6 séries. État : conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
- "prochain_lot": "TEMPS-03b selon décision : remplacer dans l’espace enseignant les 11 passages qui recoupent un passage du moteur, puis validation P4 de TEMPS-03 ; ensuite TEMPS-04 imparfait.",
+ "dernier_lot": "TEMPS-03b — 11 passages de l’espace enseignant remplacés (10 nouvelles citations vérifiées, 53 à 62, + 19) : plus aucun texte commun entre moteur et enseignant. TEMPS-03 : conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
+ "prochain_lot": "Validation P4 de TEMPS-03 par l’enseignante (aperçu des 6 séries), puis TEMPS-04 imparfait.",
  "references": [
   {
    "path": "grammaire/temps/TEMPS-00-bilan-initial.md",
@@ -99,8 +99,7 @@
   "index-chantiers-v1.json non modifié : ajout de TEMPS à coordonner.",
   "Espace enseignant inaccessible : existant non vérifié.",
   "Lacunes du cours à arbitrer (imparfait hypothétique et d'atténuation, conditionnel d'information non confirmée, récit/discours en vidéo seulement).",
-  "Anomalie signalée au moteur : VEA11 (forme impersonnelle absente).",
-  "TEMPS-03 R1 : 11 passages de l’espace enseignant recoupent un passage du moteur (sous-extrait / extrait long), contraire à « phrases et citations différentes ». Décision demandée."
+  "Anomalie signalée au moteur : VEA11 (forme impersonnelle absente)."
  ],
  "tests": {
   "TEMPS-01_apercu": "Chrome sans interface, Playwright 390x844 : parcours des 3 questions, rectification des verbes, valeurs multiples, indice complémentaire seul refusé, terminer({points}) = score affiché (8/10 sur le scénario), 0 erreur JS",
@@ -115,14 +114,15 @@
   "TEMPS-02_corpus": "verifier-corpus-v1.mjs sur 51 candidats contre index (338) + liste locale (170) : 14 inclusions, aucun doublon exact ; sources lues une à une sur Wikisource le 14/12/2026",
   "TEMPS-03": {
    "statique": "outils/controler_temps03.py : 72 questions, verbes et cible résolus, chaque valeur acceptée couverte par un indice obligatoire, au moins un distracteur par question, 2+2 aides, interprétation en violette seulement, parité des jumeaux, aucune mention technique dans les 3 fichiers moteur : 0 erreur",
-   "corpus": "outils/corpus_temps03.mjs (verifier-corpus-v1.mjs inchangé) : 72 textes contre 508 entrées, 0 doublon exact ; 11 inclusions entre moteur et enseignant (réserve R1) ; GRAM-04 : « Vois-tu, je sais que tu m’attends » (enseignant verte 10, réserve connue) ; 1 faux positif (« Cours ! »)",
+   "corpus": "outils/corpus_temps03.mjs (verifier-corpus-v1.mjs inchangé) : 72 textes contre 508 entrées, 0 doublon exact, 0 recoupement entre moteur et enseignant ; GRAM-04 : « Vois-tu, je sais que tu m’attends » (enseignant verte 10, réserve connue) ; 1 faux positif (« Cours ! »). Pascal « Le cœur a ses raisons » écarté (présent dans GRAM-04).",
    "navigateur": "outils/tester_temps03.cjs, Chrome sans interface 390x844 : 12 parcours (6 séries × réponses justes / erreurs). Maximum atteint 36/36/48 ; avec erreurs 28/28/40 ; terminer({points}) = score affiché dans les 12 cas ; 0 erreur JS ; aperçu : 6 cadres, 0 erreur JS",
    "portes": {
-    "P1": "reussi avec réserve R1",
+    "P1": "reussi (réserve GRAM-04 documentée)",
     "P2": "reussi (tests automatiques)",
     "P4": "non_teste (relecture enseignante à faire)",
     "P5": "non_applicable"
-   }
+   },
+   "TEMPS-03b": "10 textes comparés mot pour mot aux pages Wikisource (API parse) le 14/12/2026 : 10/10 identiques"
   }
  },
  "publication": "Branche chantier/temps (e513208 et suivants) ; aucune fusion, aucune PR, aucun déploiement.",

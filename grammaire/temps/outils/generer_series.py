@@ -15,6 +15,14 @@ ICI = os.path.dirname(os.path.abspath(__file__))
 TEMPS_DIR = os.path.dirname(ICI)
 sys.path.insert(0, ICI)
 import temps03_source as S  # noqa: E402
+import temps03b_remplacements as RB  # noqa: E402
+
+# TEMPS-03b : 11 questions de l’espace enseignant remplacées (passages communs avec le moteur).
+for _serie, _nouv in (("verte", RB.VERTE_E_NOUV), ("violette", RB.VIOLETTE_E_NOUV)):
+    _liste = S.SERIES["enseignant"][_serie]
+    for _k, _x in enumerate(_liste):
+        if _x["id"] in _nouv:
+            _liste[_k] = _nouv[_x["id"]]
 
 VALEURS = [
     ("enonciation", "Énonciation (au moment où l’on parle)"),
