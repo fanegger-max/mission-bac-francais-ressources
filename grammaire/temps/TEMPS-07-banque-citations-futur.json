@@ -1,0 +1,990 @@
+{
+ "version": 1,
+ "lot": "TEMPS-07",
+ "date": "2026-12-14",
+ "statut": "banque_employee",
+ "exercice": "TEMPS-07 valeurs du futur et du futur antérieur",
+ "regles": [
+  "Aucune citation fabriquée : chaque texte est lu sur la page Wikisource indiquée.",
+  "« […] » marque une coupe ; « / » un retour au vers.",
+  "Graphie modernisée à l’affichage, graphie d’origine dans texte_source.",
+  "Aucun texte commun aux deux supports."
+ ],
+ "candidats": [
+  {
+   "id": "temps-cand-fu-01",
+   "texte": "— Bien, dit le prisonnier ; vous mettrez aussi un peu de paille sur votre litière, pour que je sois plus commodément.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "mettrez",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "ordre"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-02",
+   "texte": "Je vous donne pour don, poursuivit la fée, qu’à chaque parole que vous direz, il vous sortira de la bouche ou une fleur, ou une pierre précieuse.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Les Fées », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Les Fées",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Les_Fées",
+   "verbe_cible": "sortira",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-03",
+   "texte": "Il est bien sûr que les loups de la forêt ne manqueront pas de nous manger cette nuit si vous ne voulez pas nous retirer chez vous",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Le Petit Poucet », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Le Petit Poucet",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Le_Petit_Poucet",
+   "verbe_cible": "manqueront",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "hypothese"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-04",
+   "texte": "— Nous serons sur la route, et nous verrons sur le visage de Dantès ce qui se sera passé.",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 2",
+   "page": "Le Comte de Monte-Cristo/Chapitre 2",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_2",
+   "verbe_cible": "sera",
+   "temps_cible": "Futur antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-05",
+   "texte": "— Je vous avouerai franchement, répondit la princesse, que je n’ai pas encore pris ma résolution là-dessus, et que je ne crois pas pouvoir jamais la prendre telle que vous la souhaitez.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Riquet à la Houppe », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Riquet à la Houppe",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Riquet_à_la_Houppe",
+   "verbe_cible": "avouerai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "attenuation"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-06",
+   "texte": "La mère, qui s’était fixée, comme on le verra plus tard, à Montreuil-sur-mer, écrivait, ou, pour mieux dire, faisait écrire tous les mois afin d’avoir des nouvelles de son enfant.",
+   "texte_source": "(identique)",
+   "reference": "Victor Hugo, Les Misérables (1862), tome I, livre IV, chapitre 3",
+   "page": "Les Misérables/Tome 1/Livre 4/03",
+   "url": "https://fr.wikisource.org/wiki/Les_Misérables/Tome_1/Livre_4/03",
+   "verbe_cible": "verra",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "anticipation"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-07",
+   "texte": "— J’aime Edmond Dantès, dit froidement la jeune fille, et nul autre qu’Edmond ne sera mon époux.",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 3",
+   "page": "Le Comte de Monte-Cristo/Chapitre 3",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_3",
+   "verbe_cible": "sera",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-08",
+   "texte": "Il ne tiendra qu’à vous, beau sire, / D’être aussi gras que moi, lui repartit le chien. / Quittez les bois, vous ferez bien : / Vos pareils y sont misérables",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre I, 5, « Le Loup et le Chien »",
+   "page": "Fables de La Fontaine (éd. 1874)/Le Loup et le Chien",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Loup_et_le_Chien",
+   "verbe_cible": "ferez",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "ordre"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-09",
+   "texte": "— Mais s’il est mort ? / — S’il est mort, je mourrai.",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 3",
+   "page": "Le Comte de Monte-Cristo/Chapitre 3",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_3",
+   "verbe_cible": "mourrai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "hypothese"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-10",
+   "texte": "— Monsieur, dit-il, tranquillisez-vous ; […] selon toute probabilité, lorsqu’on aura reçu de lui les renseignements qu’on désire en tirer, il sera remis en liberté.",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 5",
+   "page": "Le Comte de Monte-Cristo/Chapitre 5",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_5",
+   "verbe_cible": "aura",
+   "temps_cible": "Futur antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [
+    "Coupe « […] » : la proposition « peut-être votre fils a-t-il négligé quelque formalité de douane ou de santé, et, » est omise."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-11",
+   "texte": "— Nous désirons partir, Monsieur. / — Non. / — Oserai-je vous demander la cause de ce refus ?",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "Oserai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "attenuation"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-12",
+   "texte": "Aurélie avait accepté le rôle principal dans le drame que je rapportais d’Allemagne. Je n’oublierai jamais le jour où elle me permit de lui lire la pièce.",
+   "texte_source": "(identique)",
+   "reference": "Gérard de Nerval, « Sylvie », Les Filles du feu (1854), chapitre XIII",
+   "page": "Les Filles du feu/Sylvie",
+   "url": "https://fr.wikisource.org/wiki/Les_Filles_du_feu/Sylvie",
+   "verbe_cible": "oublierai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-13",
+   "texte": "Mais je reviendrai de bonne heure, tu descendras chercher du pain et des côtelettes panées, pendant que je ne serai pas là, et nous déjeunerons… Monte aussi un litre de vin.",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "descendras",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "ordre"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-14",
+   "texte": "« Ne vous affligez point tant, madame, lui dit la fée, votre fille sera récompensée d’ailleurs, et elle aura tant d’esprit, qu’on ne s’apercevra presque pas qu’il lui manque de la beauté.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Riquet à la Houppe », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Riquet à la Houppe",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Riquet_à_la_Houppe",
+   "verbe_cible": "aura",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-15",
+   "texte": "Si tu te mets avec ton ami de la Glacière, nous reviendrons sur l’eau avant six mois, le temps de nous nipper et de louer un trou quelque part, où nous serons chez nous…",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "reviendrons",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "hypothese"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-16",
+   "texte": "— Belle demoiselle, je vous délivrerai, quand vous m’aurez juré d’être ma femme.",
+   "texte_source": "(identique)",
+   "reference": "Jean-François Bladé, « La Besace », Contes populaires de la Gascogne (1886)",
+   "page": "Contes populaires de la Gascogne/La Besace",
+   "url": "https://fr.wikisource.org/wiki/Contes_populaires_de_la_Gascogne/La_Besace",
+   "verbe_cible": "aurez",
+   "temps_cible": "Futur antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-17",
+   "texte": "— Je vous ferai respectueusement observer, Monsieur, que votre général en chef nous a délivré une permission de départ pour gagner Dieppe",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "ferai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "attenuation"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-18",
+   "texte": "Il n’y eut, pendant la fin de l’hiver, de fait remarquable que la prise de la place forte de Danzig par les Français. Les hostilités en rase campagne ne recommencèrent qu’au mois de juin, ainsi que nous le verrons plus loin.",
+   "texte_source": "(identique)",
+   "reference": "Général de Marbot, Mémoires, tome I, chapitre XXXIII",
+   "page": "Mémoires du Général Baron de Marbot/Tome 1/Chapitre XXXIII",
+   "url": "https://fr.wikisource.org/wiki/Mémoires_du_Général_Baron_de_Marbot/Tome_1/Chapitre_XXXIII",
+   "verbe_cible": "verrons",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "anticipation"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-19",
+   "texte": "On voyait qu’il s’appliquait, lui aussi ; sa voix tremblait d’émotion, et c’était si drôle de l’entendre, que nous avions tous envie de rire et de pleurer. Ah ! je m’en souviendrai de cette dernière classe…",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, « La Dernière Classe », Contes du lundi (1873)",
+   "page": "Les Contes du lundi/La Dernière classe",
+   "url": "https://fr.wikisource.org/wiki/Les_Contes_du_lundi/La_Dernière_classe",
+   "verbe_cible": "souviendrai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-20",
+   "texte": "Il lui cria : « Tu placeras mon lait de poule devant le feu, » et se remit à sa partie.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "placeras",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "ordre"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-21",
+   "texte": "Cependant la Barbe Bleue, tenant un grand coutelas à sa main, criait de toute sa force à sa femme : Descends vite, ou je monterai là-haut.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « La Barbe bleue », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/La Barbe-Bleue",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/La_Barbe-Bleue",
+   "verbe_cible": "monterai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "hypothese"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-22",
+   "texte": "— Mais, quand mon cousin sera revenu, je lui conterai l’affaire, et, pour ta peine d’avoir menti, il te donnera le fouet jusqu’au sang.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "sera",
+   "temps_cible": "Futur antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-23",
+   "texte": "— Il lui eût été impossible d’écrire, Monsieur ; mais cela me rappelle que j’aurai un congé de quinze jours à vous demander.",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 1",
+   "page": "Le Comte de Monte-Cristo/Chapitre 1",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_1",
+   "verbe_cible": "aurai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "attenuation"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-24",
+   "texte": "Je continue à dire « chez nous », bien que la maison ne nous appartienne plus. Nous avons quitté le pays depuis bientôt quinze ans et nous n’y reviendrons certainement jamais.",
+   "texte_source": "(identique)",
+   "reference": "Alain-Fournier, Le Grand Meaulnes (1913), première partie, chapitre 1",
+   "page": "Le Grand Meaulnes/I/01",
+   "url": "https://fr.wikisource.org/wiki/Le_Grand_Meaulnes/I/01",
+   "verbe_cible": "reviendrons",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-25",
+   "texte": "Un certain jour d’automne, Mateo sortit de bonne heure avec sa femme pour aller visiter un de ses troupeaux dans une clairière du mâquis. Le petit Fortunato voulait l’accompagner, mais la clairière était trop loin ; d’ailleurs, il fallait bien que quelqu’un restât pour garder la maison ; le père refusa donc : on verra s’il n’eut pas lieu de s’en repentir.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "verra",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "anticipation"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-26",
+   "texte": "Rassurez-vous, roi et reine, votre fille n’en mourra point ; il est vrai que je n’ai pas assez de puissance pour défaire entièrement ce que mon ancienne a fait ; la princesse se percera la main d’un fuseau ; mais, au lieu d’en mourir, elle tombera seulement dans un profond sommeil, qui durera cent ans, au bout desquels le fils d’un roi viendra la réveiller.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « La Belle au bois dormant », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/La Belle au Bois dormant",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/La_Belle_au_Bois_dormant",
+   "verbe_cible": "tombera",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-27",
+   "texte": "« Mes frères, disait-il, pourront gagner leur vie honnêtement en se mettant ensemble ; pour moi, lorsque j’aurai mangé mon chat, et que je me serai fait un manchon de sa peau, il faudra que je meure de faim. »",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Le Maître Chat ou le Chat botté », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Le maître Chat ou le Chat botté",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Le_maître_Chat_ou_le_Chat_botté",
+   "verbe_cible": "aurai",
+   "temps_cible": "Futur antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-28",
+   "texte": "Il dit : Ne pleurez point ; / Trois jours au plus rendront mon âme satisfaite : / Je reviendrai dans peu conter de point en point / Mes aventures à mon frère ; / Je le désennuierai. Quiconque ne voit guère / N’a guère à dire aussi. Mon voyage dépeint / Vous sera d’un plaisir extrême.",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre IX, 2, « Les Deux Pigeons »",
+   "page": "Fables de La Fontaine (éd. 1874)/Les deux Pigeons",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Les_deux_Pigeons",
+   "verbe_cible": "reviendrai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-29",
+   "texte": "Si l’on n’est plus que mille, eh bien, j’en suis ! Si même / Ils ne sont plus que cent, je brave encor Sylla ; / S’il en demeure dix, je serai le dixième ; / Et s’il n’en reste qu’un, je serai celui-là !",
+   "texte_source": "(identique)",
+   "reference": "Victor Hugo, « Ultima verba », Les Châtiments (1853)",
+   "page": "Ultima verba (Hugo)",
+   "url": "https://fr.wikisource.org/wiki/Ultima_verba_(Hugo)",
+   "verbe_cible": "serai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "hypothese"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-30",
+   "texte": "Croyez-moi, chercher querelle à un homme est un mauvais moyen de plaire à la femme qui aime cet homme. Non, Fernand, vous ne vous laisserez point aller ainsi à vos mauvaises pensées. Ne pouvant m’avoir pour femme, vous vous contenterez de m’avoir pour amie et pour sœur",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 3",
+   "page": "Le Comte de Monte-Cristo/Chapitre 3",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_3",
+   "verbe_cible": "contenterez",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "ordre"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-31",
+   "texte": "— Tant mieux, tant mieux ! cela fera plaisir à tous les anciens amis, et je sais quelqu’un là-bas, derrière la citadelle de Saint-Nicolas, qui n’en sera pas fâché. / — Mercédès ? dit le vieillard. / — Oui, mon père, reprit Dantès, et, avec votre permission, maintenant que je vous ai vu, maintenant que je sais que vous vous portez bien et que vous avez tout ce qu’il vous faut, je vous demanderai la permission d’aller faire visite aux Catalans.",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 2",
+   "page": "Le Comte de Monte-Cristo/Chapitre 2",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_2",
+   "verbe_cible": "demanderai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "attenuation"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-32",
+   "texte": "Fais-toi donc chroniqueur, imbécile ! fais-toi chroniqueur ! Tu gagneras de beaux écus à la rose, tu auras ton couvert chez Brébant, et tu pourras te montrer les jours de première avec une plume neuve à ta barrette…",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, « La Chèvre de monsieur Seguin », Lettres de mon moulin (1869)",
+   "page": "Lettres de mon moulin/La chèvre de monsieur Seguin",
+   "url": "https://fr.wikisource.org/wiki/Lettres_de_mon_moulin/La_chèvre_de_monsieur_Seguin",
+   "verbe_cible": "gagneras",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ],
+    [
+     "hypothese"
+    ],
+    [
+     "avenir",
+     "hypothese"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-33",
+   "texte": "Par les soirs bleus d’été, j’irai dans les sentiers, / Picoté par les blés, fouler l’herbe menue : / Rêveur, j’en sentirai la fraîcheur à mes pieds. / Je laisserai le vent baigner ma tête nue.",
+   "texte_source": "(identique)",
+   "reference": "Arthur Rimbaud, « Sensation » (1870), Poésies",
+   "page": "Sensation/Édition Vanier 1895",
+   "url": "https://fr.wikisource.org/wiki/Sensation/Édition_Vanier_1895",
+   "verbe_cible": "irai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-34",
+   "texte": "Comme dix heures sonnaient, M. Follenvie parut. On l’interrogea bien vite ; mais il ne put que répéter deux ou trois fois, sans une variante, ces paroles : L’officier m’a dit comme ça : « Monsieur Follenvie, vous défendrez qu’on attelle demain la voiture de ces voyageurs. Je ne veux pas qu’ils partent sans mon ordre. Vous entendez. Ça suffit. »",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "défendrez",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "ordre"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-35",
+   "texte": "— […] Oh ! je n’en ai pas pour longtemps. Boche ne salit presque pas son linge… Et vous ? ça ne va pas traîner non plus, hein ? Il est tout petit, votre paquet. Avant midi, nous aurons expédié ça, et nous pourrons aller déjeuner…",
+   "texte_source": "— […] Oh ! je n’en ai pas pour longtemps. Boche ne salit presque pas son linge… Et vous ? ça ne va pas traîner non plus, hein ? Il est tout petit, votre paquet. Avant midi, nous aurons expédié çà, et nous pourrons aller déjeuner…",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "aurons",
+   "temps_cible": "Futur antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [
+    "Coupe « […] » au début : « Mettez-vous là, je vous ai gardé votre place… » (déjà cité en TEMPS-06) est omis ; « çà » modernisé en « ça »."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-36",
+   "texte": "— Monsieur Roger, lui dit-il à demi-voix, voici un élève que je vous recommande, il entre en cinquième. Si son travail et sa conduite sont méritoires, il passera dans les grands, où l’appelle son âge.",
+   "texte_source": "(identique)",
+   "reference": "Gustave Flaubert, Madame Bovary (1857), première partie, chapitre I",
+   "page": "Madame Bovary/Première partie/1",
+   "url": "https://fr.wikisource.org/wiki/Madame_Bovary/Première_partie/1",
+   "verbe_cible": "passera",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "hypothese"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-37",
+   "texte": "« Ne vous affligez point, mon maître ; vous n’avez qu’à me donner un sac et me faire faire une paire de bottes pour aller dans les broussailles, et vous verrez que vous n’êtes pas si mal partagé que vous croyez. »",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Le Maître Chat ou le Chat botté », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Le maître Chat ou le Chat botté",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Le_maître_Chat_ou_le_Chat_botté",
+   "verbe_cible": "verrez",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "hypothese"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-38",
+   "texte": "« Voici, poursuivit-elle, une grande cassette / Où nous mettrons tous vos habits. / Votre miroir, votre toilette, / Vos diamants et vos rubis. / Je vous donne encor ma baguette ; / En la tenant en votre main, / La cassette suivra votre même chemin, / Toujours sous la terre cachée ; / Et, lorsque vous voudrez l’ouvrir, / À peine mon bâton la terre aura touchée, / Qu’aussitôt à vos yeux elle viendra s’offrir.",
+   "texte_source": "« Voici, poursuivit-elle, une grande cassette / Où nous mettrons tous vos habits. / Votre miroir, votre toilette, / Vos diamants et vos rubis. / Je vous donne encor ma baguette ; / En la tenant en votre main, / La cassette suivra votre même chemin, / Toujours sous la terre cachée ; / Et, lorsque vous voudrez l’ouvrir, / A peine mon bâton la terre aura touchée, / Qu’aussitôt à vos yeux elle viendra s’offrir.",
+   "reference": "Charles Perrault, « Peau d’Âne » (1694)",
+   "page": "Contes de Perrault (éd. 1902)/Peau d’Âne",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Peau_d’Âne",
+   "verbe_cible": "aura",
+   "temps_cible": "Futur antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [
+    "« A peine » (majuscule sans accent de l’édition) modernisé en « À peine »."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-39",
+   "texte": "— Vaurien ! dit l’adjudant Gamba en le prenant par l’oreille, sais-tu qu’il ne tient qu’à moi de te faire changer de note ? Peut-être qu’en te donnant une vingtaine de coups de plat de sabre tu parleras enfin. / Et Fortunato ricanait toujours. / — Mon père est Mateo Falcone ! dit-il avec emphase. / — Sais-tu bien, petit drôle, que je puis t’emmener à Corte ou à Bastia. Je te ferai coucher dans un cachot, sur la paille, les fers aux pieds, et je te ferai guillotiner si tu ne dis où est Gianetto Sanpiero.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "ferai#2",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "hypothese"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-40",
+   "texte": "— Je veux aller dans la montagne, monsieur Seguin. / — Mais, malheureuse, tu ne sais pas qu’il y a le loup dans la montagne… Que feras-tu quand il viendra ?… / — Je lui donnerai des coups de corne, monsieur Seguin.",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, « La Chèvre de monsieur Seguin », Lettres de mon moulin (1869)",
+   "page": "Lettres de mon moulin/La chèvre de monsieur Seguin",
+   "url": "https://fr.wikisource.org/wiki/Lettres_de_mon_moulin/La_chèvre_de_monsieur_Seguin",
+   "verbe_cible": "donnerai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-41",
+   "texte": "— Cela m’ennuie de n’avoir pas un bijou, pas une pierre, rien à mettre sur moi. J’aurai l’air misère comme tout. J’aimerais presque mieux ne pas aller à cette soirée. / Il reprit : / — Tu mettras des fleurs naturelles. C’est très chic en cette saison-ci. Pour dix francs tu auras deux ou trois roses magnifiques.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « La Parure », Contes du jour et de la nuit (1885)",
+   "page": "Contes du jour et de la nuit (éd. Flammarion, 1885)/La Parure",
+   "url": "https://fr.wikisource.org/wiki/Contes_du_jour_et_de_la_nuit_(éd._Flammarion,_1885)/La_Parure",
+   "verbe_cible": "mettras",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "ordre"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-42",
+   "texte": "— Il faut que j’aille chercher mon eau chaude, murmura-t-elle. / Mais madame Boche, très contrariée de cet arrêt dans les confidences, appela le garçon du lavoir qui passait. / — Mon petit Charles, vous serez bien gentil, allez donc chercher un seau d’eau chaude à madame, qui est pressée.",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "serez",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "attenuation"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-43",
+   "texte": "— Aussi je veux que du premier argent que je toucherai vous ayez une petite maison, avec un jardin pour planter vos clématites, vos capucines et vos chèvrefeuilles… Mais qu’as-tu donc, père, on dirait que tu te trouves mal ? / — Patience, patience ! ce ne sera rien.",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 2",
+   "page": "Le Comte de Monte-Cristo/Chapitre 2",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_2",
+   "verbe_cible": "toucherai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-44",
+   "texte": "Mais deux hommes se reconnurent, un troisième les aborda, ils causèrent : — « J’emmène ma femme, » — dit l’un. — « J’en fais autant. » — « Et moi aussi. » — Le premier ajouta : — « Nous ne reviendrons pas à Rouen, et si les Prussiens approchent du Havre nous gagnerons l’Angleterre. »",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "gagnerons",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "hypothese"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-45",
+   "texte": "On ne parlait que de la manière dont on s’habillerait. — Moi, dit l’aînée, je mettrai mon habit de velours rouge et ma garniture d’Angleterre. — Moi, dit la cadette, je n’aurai que ma jupe ordinaire ; mais, en récompense, je mettrai mon manteau à fleurs d’or et ma barrière de diamants, qui n’est pas des plus indifférentes.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Cendrillon ou la petite Pantoufle de verre », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Cendrillon ou la petite Pantoufle de verre",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Cendrillon_ou_la_petite_Pantoufle_de_verre",
+   "verbe_cible": "mettrai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-46",
+   "texte": "— Je n’en sais rien, répondit la pauvre femme, plus pâle que la mort. — Vous n’en savez rien ! reprit la Barbe-Bleue ; je le sais bien, moi. Vous avez voulu entrer dans le cabinet ! Eh bien, madame, vous y entrerez et irez prendre votre place auprès des dames que vous y avez vues.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « La Barbe bleue », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/La Barbe-Bleue",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/La_Barbe-Bleue",
+   "verbe_cible": "entrerez",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "ordre"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-47",
+   "texte": "— Le mari, le mari, dit Caderousse en riant, pas encore, mon capitaine ; essaye un peu de faire le mari, et tu verras comme tu seras reçu ! / Mercédès rougit. / […] — Ma foi, dit Dantès, voisin Caderousse, ce n’est point la peine de me démentir pour si peu. Mercédès n’est point encore ma femme, c’est vrai… (Il tira sa montre.) Mais, dans une heure et demie elle le sera !",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 5",
+   "page": "Le Comte de Monte-Cristo/Chapitre 5",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_5",
+   "verbe_cible": "sera",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "avenir"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [
+    "Coupe « […] » : trois phrases (Mercédès rougit… Fernand se tourmentait…) entre les deux répliques ; seule « Mercédès rougit. » est gardée avant la coupe."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-fu-48",
+   "texte": "— Fernand, s’écria Mercédès, je vous croyais bon et je me trompais ! Fernand, vous êtes un mauvais cœur d’appeler à l’aide de votre jalousie les colères de Dieu ! Eh bien, oui, je ne m’en cache pas, j’attends et j’aime celui que vous dites, et s’il ne revient pas, au lieu d’accuser cette inconstance que vous invoquez, vous, je dirai qu’il est mort en m’aimant.",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 3",
+   "page": "Le Comte de Monte-Cristo/Chapitre 3",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_3",
+   "verbe_cible": "dirai",
+   "temps_cible": "Futur simple",
+   "valeurs_acceptees": [
+    [
+     "hypothese"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  }
+ ]
+}

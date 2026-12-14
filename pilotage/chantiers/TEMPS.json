@@ -2,10 +2,10 @@
  "version": 1,
  "id": "TEMPS",
  "date": "2026-12-14",
- "statut": "TEMPS-06_concu_teste_non_valide",
+ "statut": "TEMPS-07_concu_teste_non_valide",
  "objectif": "Exercices de grammaire raisonnés sur les valeurs des temps (présent, imparfait, passé simple, temps composés, futur, conditionnel, articulation dans le récit, effets littéraires), en jumeaux moteur autonome / espace enseignant, trois séries bleue, verte, violette, à partir des modèles et composants existants.",
- "dernier_lot": "TEMPS-06 — valeurs des temps composés (antériorité, état résultant) : 72 questions, barèmes 48/48/102 (question « quel temps composé ? » notée, demande du 14/12), 48 citations vérifiées sur Wikisource. Conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
- "prochain_lot": "TEMPS-07 futur et futur antérieur, enchaîné sans attendre la validation (consigne du 14/12) ; validation P4 de TEMPS-03 (verte, violette) à TEMPS-06 à la fin par l’enseignante.",
+ "dernier_lot": "TEMPS-07 — valeurs du futur et du futur antérieur (à venir, anticipation, ordre, atténuation, hypothèse, antériorité) : 72 questions, barèmes 48/48/102, question notée du temps avec leurres conditionnel présent et passé, 48 citations vérifiées sur Wikisource. Conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
+ "prochain_lot": "TEMPS-08 conditionnel : à lancer seulement avec l’accord de l’enseignante (consigne du 14/12 sur le quota de crédits du projet) ; validation P4 de TEMPS-03 (verte, violette) à TEMPS-07 à la fin.",
  "references": [
   {
    "path": "grammaire/temps/TEMPS-00-bilan-initial.md",
@@ -55,6 +55,14 @@
   {
    "path": "grammaire/temps/TEMPS-06-banque-citations-temps-composes.json",
    "statut": "banque_employee"
+  },
+  {
+   "path": "grammaire/temps/TEMPS-07-bilan.md",
+   "statut": "bilan_presente"
+  },
+  {
+   "path": "grammaire/temps/TEMPS-07-banque-citations-futur.json",
+   "statut": "banque_employee"
   }
  ],
  "decisions": [
@@ -74,7 +82,9 @@
   "14/12/2026 : fr.wikisource.org ajouté à la liste d’accès réseau de l’environnement (accord de l’enseignante) ; vérification des citations par outils/wikisource.py (pages rendues, comparaison segment par segment).",
   "14/12/2026 : demande de l’enseignante pour TEMPS-05 : « il peut être intéressant de demander aux élèves de distinguer ces deux temps et donc de rajouter une question passé simple/ imparfait » ; question du temps posée et notée pour chaque verbe analysé (bleue et verte : choix passé simple / imparfait), barème 48/48/114 ; exception limitée à TEMPS-05.",
   "14/12/2026 : TEMPS-06 : deux valeurs du cours seulement (antériorité, état résultant) ; ordre des questions : au plus deux valeurs principales identiques de suite (une alternance stricte rendrait la réponse prévisible) ; à soumettre à l’enseignante lors de la validation.",
-  "14/12/2026 : TEMPS-06 : à la demande de l’enseignante, question notée d’identification du temps composé (passé composé, plus-que-parfait, passé antérieur) pour chaque verbe analysé ; barèmes 48/48/102. Même principe pour TEMPS-07 : futur / futur antérieur, avec leurres conditionnel présent et passé."
+  "14/12/2026 : TEMPS-06 : à la demande de l’enseignante, question notée d’identification du temps composé (passé composé, plus-que-parfait, passé antérieur) pour chaque verbe analysé ; barèmes 48/48/102. Même principe pour TEMPS-07 : futur / futur antérieur, avec leurres conditionnel présent et passé.",
+  "14/12/2026 : TEMPS-07 : demande de l’enseignante : question notée d’identification du temps (futur simple / futur antérieur) avec leurres conditionnel présent et passé ; antériorité du futur antérieur évaluée (système des temps), à valider.",
+  "14/12/2026 : consigne de l’enseignante : travailler sur le quota de crédits du projet et s’arrêter quand il n’est plus accessible ; arrêt après TEMPS-07, TEMPS-08 non lancé."
  ],
  "competences_proposees": [
   "grammaire.temps.reperer_verbe",
@@ -167,6 +177,12 @@
    "authenticite": "outils/banque_temps06.py : 48 textes comparés segment par segment aux pages Wikisource : 48/48 conformes.",
    "corpus": "LOT=06 outils/corpus_temps03.mjs : 72 textes contre 508 entrées, 0 correspondance ; aucune suite de 6 mots commune avec TEMPS-03, 04, 05.",
    "navigateur": "LOT=06 outils/tester_temps03.cjs : 12 parcours OK (maxima 48/48/102, erreurs 40/40/98), points transmis = score affiché, 0 erreur JS ; aperçu 6 cadres."
+  },
+  "TEMPS-07": {
+   "statique": "LOT=07 outils/controler_temps03.py : 72 questions, 0 erreur ; barème 48/48/102 identique entre jumeaux et égal au barème annoncé ; 24 citations par support, aucune commune ; aucune mention technique côté moteur.",
+   "authenticite": "outils/banque_temps07.py : 48 textes comparés segment par segment aux pages Wikisource : 48/48 conformes ; écarts documentés : « çà » → « ça », « A peine » → « À peine ».",
+   "corpus": "LOT=07 outils/corpus_temps03.mjs : 0 correspondance ; aucune suite de 6 mots commune avec TEMPS-03 à 06 ni entre jumeaux.",
+   "navigateur": "LOT=07 outils/tester_temps03.cjs : 12 parcours OK (maxima 48/48/102, erreurs 40/40/98), points transmis = score affiché, 0 erreur JS ; aperçu 6 cadres."
   }
  },
  "publication": "Branche chantier/temps (e513208 et suivants) ; aucune fusion, aucune PR, aucun déploiement.",

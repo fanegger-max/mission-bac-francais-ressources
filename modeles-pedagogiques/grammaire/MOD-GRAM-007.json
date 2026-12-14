@@ -1,6 +1,6 @@
 {
  "id": "MOD-GRAM-007",
- "version": 8,
+ "version": 9,
  "titre": "Valeurs des temps en contexte",
  "statut": "valide_pedagogiquement_apercu_conception",
  "chantier": "TEMPS",
@@ -49,7 +49,7 @@
    "corpus": "extraits littéraires plus longs, valeurs concurrentes",
    "verbes_cibles": "2 à 4 analysés en cascade (le verbe principal au temps étudié + 1 à 3 autres), tous repérés ; quand le lot porte sur deux temps (TEMPS-05 : passé simple et imparfait), un verbe de chacun peut recevoir une analyse de valeur",
    "points_par_question": "variable : 1 (verbes) + 2 par verbe analysé avec sa valeur (valeur, indices) + 1 par verbe analysé sans valeur (temps) + 1 (interprétation) ; la question du temps n’est posée que si les verbes analysés mêlent plusieurs temps, et n’est notée que pour les verbes sans analyse de valeur",
-   "maximum": "fixé par série, identique entre jumeaux (TEMPS-03 : 72 ; TEMPS-04 : 79 ; TEMPS-05 : 114 ; TEMPS-06 : 102)"
+   "maximum": "fixé par série, identique entre jumeaux (TEMPS-03 : 72 ; TEMPS-04 : 79 ; TEMPS-05 : 114 ; TEMPS-06 : 102 ; TEMPS-07 : 102)"
   }
  ],
  "consignes": [
@@ -164,6 +164,12 @@
    "date": "2026-12-14",
    "changement": "Temps composés : question notée « à quel temps composé ? » (passé composé, plus-que-parfait, passé antérieur) pour chaque verbe analysé, par l’option QUESTION_TEMPS. Barème TEMPS-06 : 48/48/102. Pour les lots suivants, la question d’identification du temps peut proposer des leurres (CHOIX_TEMPS).",
    "preuve": "demande de l’enseignante du 14/12/2026 : « il faut une question pour les obliger à identifier de quel temps composé il s'agit »"
+  },
+  {
+   "version": 9,
+   "date": "2026-12-14",
+   "changement": "Réemploi pour le futur et le futur antérieur (TEMPS-07) : six valeurs, question du temps notée avec leurres (CHOIX_TEMPS : futur simple, futur antérieur, conditionnel présent, conditionnel passé) ; un extrait dont tous les verbes sont au même temps est accepté quand la question du temps est notée. Barème TEMPS-07 : 48/48/102.",
+   "preuve": "demande de l’enseignante du 14/12/2026 : « ajouter des questions sur l'identification des temps futur futur antérieur et d'ajouter un ou deux leurres, notamment conditionnel présent et passé »"
   }
  ]
 }

@@ -192,7 +192,7 @@ def construire_cascade(question, support):
         c["demanderTemps"] = mixte or getattr(CONF, "QUESTION_TEMPS", False)
         if getattr(CONF, "QUESTION_TEMPS", False) and "acceptees" in c:
             c["noterTemps"] = True
-        if not mixte and "acceptees" not in c:
+        if not c["demanderTemps"] and "acceptees" not in c:
             raise ValueError(f"{support}/{question['id']} : verbe sans valeur ni question de temps (aucun mélange de temps)")
     d["cibles"] = cibles
     for cle in ("cible", "temps", "acceptees", "erreursValeur", "erreursPartielles", "indices", "memo"):
