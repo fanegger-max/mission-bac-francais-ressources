@@ -1,6 +1,6 @@
 # AVATAR — Personnalisation et motivation pédagogique
 Date : 14 décembre 2026.
-Statut : AVATAR-01 ouvert le 14 décembre 2026 à 9 h 11, sur autorisation explicite de l'utilisatrice (démarrage différé). Conception et aperçu seulement, dans la branche dédiée `avatar/01-createur` ; aucune intégration. Les autres lots restent soumis à demande explicite.
+Statut : AVATAR-01 terminé (style A retenu) ; AVATAR-02 autorisé le 14 décembre 2026, en aperçu interactif dans la branche dédiée `avatar/02-createur-integrable` ; aucune intégration. Les lots suivants restent soumis à demande explicite.
 Priorité actuelle : finalisation ergonomique et pédagogique du moteur.
 
 ## Objectifs
@@ -41,3 +41,23 @@ Reprise uniquement sur demande explicite, après les priorités actuelles. Aucun
 - **Tests techniques :** Edge isolé (INFRA-TEST-NAV-01), fichier local, requêtes extérieures bloquées : 11/11 réussis.
 - **Intégration :** aucune. Composants communs, trophées existants, stockage et moteur non modifiés. Aucun enregistrement, aucune fusion, aucune mise en ligne.
 - **Prochain lot (sur demande explicite) :** AVATAR-02, créateur d'avatar, dans le style A.
+
+### AVATAR-02 — créateur d'avatar intégrable (14 décembre 2026, aperçu avant intégration)
+
+- **Décisions de l'enseignante :** style A pastel doux confirmé ; le nombre actuel d'options suffit pour une première version évolutive ; AVATAR-02 autorisé.
+- **Résultat :** composant réutilisable dans `composants/experimental/avatar/avatar-02/` (branche `avatar/02-createur-integrable`) :
+  - catalogue déclaratif ;
+  - rendu SVG par calques ;
+  - éditeur `createEditor` ;
+  - styles préfixés `.mbfa` ;
+  - page d'aperçu montrant l'avatar dans le bandeau du compte (32 px), le tableau de bord (56 px) et la future carte de profil (120 px).
+- **Interface :**
+  - sept onglets (Visage, Cheveux, Yeux et lunettes, Tenue, Accessoires, Décor, Ma garde-robe), avec un aperçu permanent ;
+  - avatar facultatif, modifiable à tout moment ;
+  - « Ne plus afficher d'avatar » conserve la garde-robe.
+- **Garde-robe anticipée :** éléments disponibles et à débloquer par emplacement, nombre de récompenses obtenues. Une récompense obtenue n'est jamais perdue ; aucun achat ; aucun avantage pédagogique.
+- **Récompenses :** intitulés, familles, niveaux et conditions provisoires, à valider en AVATAR-03 et AVATAR-04.
+- **Validation pédagogique :** aperçu interactif à valider par l'enseignante avant toute intégration.
+- **Tests techniques :** Edge isolé (INFRA-TEST-NAV-01), fichiers locaux, requêtes extérieures bloquées : 19/19 sur les nouveautés. Le contrôle d'AVATAR-01 (11/11) n'est pas rejoué : son prototype est inchangé.
+- **Intégration :** aucune. Le moteur actif, les trophées existants et PERSIST ne sont pas modifiés ; aucune fusion, aucune mise en ligne.
+- **Prochains lots (sur demande explicite) :** AVATAR-03, familles et sous-catégories de trophées ; AVATAR-04, règles de déblocage ; intégration et persistance en AVATAR-07.
