@@ -733,6 +733,21 @@
    ],
    "statut": "source_verifiee_texte_exact",
    "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-52",
+   "texte": "Il n’y a point de gens au monde qui tirent mieux parti de leur machine que les Français ; ils courent, ils volent.",
+   "texte_source": "(identique ; sous-extrait de temps-cand-pres-35)",
+   "reference": "Montesquieu, Lettres persanes, lettre XXIV (Rica à Ibben), éd. A. Lefèvre, Lemerre, 1873, p. 52",
+   "url": "https://fr.wikisource.org/wiki/Lettres_persanes/Lettre_24",
+   "verbe_cible": "courent",
+   "valeur_pressentie": "habitude ou vérité générale (portrait collectif)",
+   "serie_pressentie": "verte",
+   "remarques": [
+    "Ajouté au lot TEMPS-03 : sous-extrait de 35, pour la verte de l’espace enseignant ; 35 est employé en violette du moteur (supports distincts)."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, texte contenu mot pour mot dans 35, vérifié sur Wikisource (API parse)"
   }
  ],
  "controle_corpus": {
@@ -742,7 +757,7 @@
   "limites": "index partiel ; autres modules du moteur (lyrisme, figures) non indexés ; quasi-doublons non détectés"
  },
  "bilan": {
-  "verte": 27,
+  "verte": 28,
   "violette": 24,
   "besoin": "24 verte + 24 violette (deux supports)",
   "reserve": [

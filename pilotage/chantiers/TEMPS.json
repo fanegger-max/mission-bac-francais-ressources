@@ -1,118 +1,130 @@
 {
-  "version": 1,
-  "id": "TEMPS",
-  "date": "2026-12-14",
-  "statut": "corpus_present_pret",
-  "objectif": "Exercices de grammaire raisonnés sur les valeurs des temps (présent, imparfait, passé simple, temps composés, futur, conditionnel, articulation dans le récit, effets littéraires), en jumeaux moteur autonome / espace enseignant, trois séries bleue, verte, violette, à partir des modèles et composants existants.",
-  "dernier_lot": "TEMPS-02 — liste locale de contrôle (170 phrases), banque de 51 citations vérifiées pour le présent (27 vertes, 24 violettes), contrôle corpus exécuté (14 inclusions toutes intentionnelles et documentées).",
-  "prochain_lot": "TEMPS-03 — exercice « valeurs du présent » : répartition des citations entre jumeaux, rédaction des 6 séries (bleue construite), aperçus séparés moteur/enseignant. Les banques de citations des exercices suivants sont constituées au début de chaque lot.",
-  "references": [
-    {
-      "path": "grammaire/temps/TEMPS-00-bilan-initial.md",
-      "statut": "bilan_presente"
-    },
-    {
-      "path": "modeles-pedagogiques/grammaire/MOD-GRAM-007.json",
-      "statut": "candidat_a_valider"
-    },
-    {
-      "path": "grammaire/temps/TEMPS-01-apercu-modele.html",
-      "statut": "apercu_conception_non_servi"
-    },
-    {
-      "path": "pilotage/DEMARRER-ICI.md",
-      "commit": "2c844c4"
-    },
-    {
-      "path": "modeles-pedagogiques/protocole-production-general.md",
-      "commit": "2c844c4",
-      "note": "PROTO-09 jumeaux séparés lu"
-    },
-    {
-      "depot": "mission-bac-exercices",
-      "path": "verbe/index.html",
-      "commit": "a6645f0",
-      "role": "existant, reconnaissance (100 QCM)"
-    },
-    {
-      "depot": "mission-bac-francais-revisions",
-      "path": "preparation/verbe-differencie.json",
-      "commit": "bb2f581",
-      "role": "existant, module le-verbe"
-    }
-  ],
-  "decisions": [
-    "2026-12-14 : identifiants validés par l'enseignante (carte de décision) : chantier TEMPS, lots TEMPS-xx, modèle MOD-GRAM-007, compétences grammaire.temps.*.",
-    "Les ressources existantes (cours, 100 QCM du site, module le-verbe) ne sont ni remplacées ni recréées ; le chantier couvre le raisonnement (indices, valeurs concurrentes, effets) et le corpus littéraire.",
-    "Terminologie des valeurs : celle du cours le-verbe-seconde.",
-    "Jumeaux livrés en fichiers séparés par série et par support (PROTO-09).",
-    "2026-12-14 : aperçu TEMPS-01 et barème MOD-GRAM-007 validés par l'enseignante (« je valide les deux »).",
-    "2026-12-14 : graphie modernisée affichée aux élèves pour les éditions anciennes, graphie d'origine conservée dans la banque (texte_source).",
-    "2026-12-14 : autorisation permanente de pousser sur la branche chantier/temps à la fin de chaque lot ; toujours ni fusion ni PR."
-  ],
-  "competences_proposees": [
-    "grammaire.temps.reperer_verbe",
-    "grammaire.temps.identifier_temps",
-    "grammaire.temps.aspect",
-    "grammaire.temps.valeur_present",
-    "grammaire.temps.valeur_imparfait",
-    "grammaire.temps.valeur_passe_simple",
-    "grammaire.temps.valeur_temps_composes",
-    "grammaire.temps.valeur_futur",
-    "grammaire.temps.valeur_conditionnel",
-    "grammaire.temps.justifier_indices",
-    "grammaire.temps.articulation_recit",
-    "grammaire.temps.effets_litteraires"
-  ],
-  "plan": [
-    "TEMPS-00 bilan",
-    "TEMPS-01 modèle et aperçu",
-    "TEMPS-02 corpus et doublons",
-    "TEMPS-03 présent",
-    "TEMPS-04 imparfait",
-    "TEMPS-05 passé simple et imparfait",
-    "TEMPS-06 temps composés",
-    "TEMPS-07 futur et futur antérieur",
-    "TEMPS-08 conditionnel",
-    "TEMPS-09 articulation dans le récit",
-    "TEMPS-10 effets littéraires",
-    "TEMPS-11 archivage et index"
-  ],
-  "raccordement_p3a": {
-    "modele": "MOD-GRAM-007 v1 (candidat)",
-    "destination": "exercices-interactifs (déclaration mbf-exercice-interactif-v1), notion_id candidate : le-verbe ; statut apercu tant que non homologué",
-    "emission": "window.MBFExercice?.terminer({points}) au bilan, adaptateur null",
-    "maxima": {
-      "bleue": 36,
-      "verte": 36,
-      "violette": 48
-    },
-    "identifiants_series": "TEMPS-0x-<serie> par support, fichiers séparés moteur/ et enseignant/",
-    "manquants": [
-      "registre de compétences (P3a bloqué)",
-      "détail par compétence non transmis par le contrat actuel (points agrégés par série)",
-      "format de l'espace enseignant non vérifié (dépôt privé)"
-    ]
+ "version": 1,
+ "id": "TEMPS",
+ "date": "2026-12-14",
+ "statut": "TEMPS-03_concu_teste_non_valide",
+ "objectif": "Exercices de grammaire raisonnés sur les valeurs des temps (présent, imparfait, passé simple, temps composés, futur, conditionnel, articulation dans le récit, effets littéraires), en jumeaux moteur autonome / espace enseignant, trois séries bleue, verte, violette, à partir des modèles et composants existants.",
+ "dernier_lot": "TEMPS-03 — valeurs du présent : 72 questions (6 séries jumelles, 12 questions chacune, barème 36/36/48), fichiers moteur et enseignant séparés, aperçu de conception des 6 séries. État : conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
+ "prochain_lot": "TEMPS-03b selon décision : remplacer dans l’espace enseignant les 11 passages qui recoupent un passage du moteur, puis validation P4 de TEMPS-03 ; ensuite TEMPS-04 imparfait.",
+ "references": [
+  {
+   "path": "grammaire/temps/TEMPS-00-bilan-initial.md",
+   "statut": "bilan_presente"
   },
-  "blocages": [
-    "Index central : aucune entrée sur les temps ; import à coordonner avec INDEX (fichier partagé).",
-    "index-chantiers-v1.json non modifié : ajout de TEMPS à coordonner.",
-    "Espace enseignant inaccessible : existant non vérifié.",
-    "Lacunes du cours à arbitrer (imparfait hypothétique et d'atténuation, conditionnel d'information non confirmée, récit/discours en vidéo seulement).",
-    "Anomalie signalée au moteur : VEA11 (forme impersonnelle absente)."
-  ],
-  "tests": {
-    "TEMPS-01_apercu": "Chrome sans interface, Playwright 390x844 : parcours des 3 questions, rectification des verbes, valeurs multiples, indice complémentaire seul refusé, terminer({points}) = score affiché (8/10 sur le scénario), 0 erreur JS",
-    "portes": {
-      "P0": "reussi avec limites",
-      "P1": "non_applicable (aucun corpus réel)",
-      "P2": "non_teste (modèle seul)",
-      "P3a": "bloque (registre)",
-      "P4": "reussi pour le modèle (aperçu et barème validés le 14/12/2026)",
-      "P5": "non_applicable"
-    },
-    "TEMPS-02_corpus": "verifier-corpus-v1.mjs sur 51 candidats contre index (338) + liste locale (170) : 14 inclusions, aucun doublon exact ; sources lues une à une sur Wikisource le 14/12/2026"
+  {
+   "path": "modeles-pedagogiques/grammaire/MOD-GRAM-007.json",
+   "statut": "candidat_a_valider"
   },
-  "publication": "Branche chantier/temps (e513208 et suivants) ; aucune fusion, aucune PR, aucun déploiement.",
-  "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
+  {
+   "path": "grammaire/temps/TEMPS-01-apercu-modele.html",
+   "statut": "apercu_conception_non_servi"
+  },
+  {
+   "path": "pilotage/DEMARRER-ICI.md",
+   "commit": "2c844c4"
+  },
+  {
+   "path": "modeles-pedagogiques/protocole-production-general.md",
+   "commit": "2c844c4",
+   "note": "PROTO-09 jumeaux séparés lu"
+  },
+  {
+   "depot": "mission-bac-exercices",
+   "path": "verbe/index.html",
+   "commit": "a6645f0",
+   "role": "existant, reconnaissance (100 QCM)"
+  },
+  {
+   "depot": "mission-bac-francais-revisions",
+   "path": "preparation/verbe-differencie.json",
+   "commit": "bb2f581",
+   "role": "existant, module le-verbe"
+  }
+ ],
+ "decisions": [
+  "2026-12-14 : identifiants validés par l'enseignante (carte de décision) : chantier TEMPS, lots TEMPS-xx, modèle MOD-GRAM-007, compétences grammaire.temps.*.",
+  "Les ressources existantes (cours, 100 QCM du site, module le-verbe) ne sont ni remplacées ni recréées ; le chantier couvre le raisonnement (indices, valeurs concurrentes, effets) et le corpus littéraire.",
+  "Terminologie des valeurs : celle du cours le-verbe-seconde.",
+  "Jumeaux livrés en fichiers séparés par série et par support (PROTO-09).",
+  "2026-12-14 : aperçu TEMPS-01 et barème MOD-GRAM-007 validés par l'enseignante (« je valide les deux »).",
+  "2026-12-14 : graphie modernisée affichée aux élèves pour les éditions anciennes, graphie d'origine conservée dans la banque (texte_source).",
+  "2026-12-14 : autorisation permanente de pousser sur la branche chantier/temps à la fin de chaque lot ; toujours ni fusion ni PR."
+ ],
+ "competences_proposees": [
+  "grammaire.temps.reperer_verbe",
+  "grammaire.temps.identifier_temps",
+  "grammaire.temps.aspect",
+  "grammaire.temps.valeur_present",
+  "grammaire.temps.valeur_imparfait",
+  "grammaire.temps.valeur_passe_simple",
+  "grammaire.temps.valeur_temps_composes",
+  "grammaire.temps.valeur_futur",
+  "grammaire.temps.valeur_conditionnel",
+  "grammaire.temps.justifier_indices",
+  "grammaire.temps.articulation_recit",
+  "grammaire.temps.effets_litteraires"
+ ],
+ "plan": [
+  "TEMPS-00 bilan",
+  "TEMPS-01 modèle et aperçu",
+  "TEMPS-02 corpus et doublons",
+  "TEMPS-03 présent",
+  "TEMPS-04 imparfait",
+  "TEMPS-05 passé simple et imparfait",
+  "TEMPS-06 temps composés",
+  "TEMPS-07 futur et futur antérieur",
+  "TEMPS-08 conditionnel",
+  "TEMPS-09 articulation dans le récit",
+  "TEMPS-10 effets littéraires",
+  "TEMPS-11 archivage et index"
+ ],
+ "raccordement_p3a": {
+  "modele": "MOD-GRAM-007 v1 (candidat)",
+  "destination": "exercices-interactifs (déclaration mbf-exercice-interactif-v1), notion_id candidate : le-verbe ; statut apercu tant que non homologué",
+  "emission": "window.MBFExercice?.terminer({points}) au bilan, adaptateur null",
+  "maxima": {
+   "bleue": 36,
+   "verte": 36,
+   "violette": 48
+  },
+  "identifiants_series": "TEMPS-0x-<serie> par support, fichiers séparés moteur/ et enseignant/",
+  "manquants": [
+   "registre de compétences (P3a bloqué)",
+   "détail par compétence non transmis par le contrat actuel (points agrégés par série)",
+   "format de l'espace enseignant non vérifié (dépôt privé)"
+  ]
+ },
+ "blocages": [
+  "Index central : aucune entrée sur les temps ; import à coordonner avec INDEX (fichier partagé).",
+  "index-chantiers-v1.json non modifié : ajout de TEMPS à coordonner.",
+  "Espace enseignant inaccessible : existant non vérifié.",
+  "Lacunes du cours à arbitrer (imparfait hypothétique et d'atténuation, conditionnel d'information non confirmée, récit/discours en vidéo seulement).",
+  "Anomalie signalée au moteur : VEA11 (forme impersonnelle absente).",
+  "TEMPS-03 R1 : 11 passages de l’espace enseignant recoupent un passage du moteur (sous-extrait / extrait long), contraire à « phrases et citations différentes ». Décision demandée."
+ ],
+ "tests": {
+  "TEMPS-01_apercu": "Chrome sans interface, Playwright 390x844 : parcours des 3 questions, rectification des verbes, valeurs multiples, indice complémentaire seul refusé, terminer({points}) = score affiché (8/10 sur le scénario), 0 erreur JS",
+  "portes": {
+   "P0": "reussi avec limites",
+   "P1": "non_applicable (aucun corpus réel)",
+   "P2": "non_teste (modèle seul)",
+   "P3a": "bloque (registre)",
+   "P4": "reussi pour le modèle (aperçu et barème validés le 14/12/2026)",
+   "P5": "non_applicable"
+  },
+  "TEMPS-02_corpus": "verifier-corpus-v1.mjs sur 51 candidats contre index (338) + liste locale (170) : 14 inclusions, aucun doublon exact ; sources lues une à une sur Wikisource le 14/12/2026",
+  "TEMPS-03": {
+   "statique": "outils/controler_temps03.py : 72 questions, verbes et cible résolus, chaque valeur acceptée couverte par un indice obligatoire, au moins un distracteur par question, 2+2 aides, interprétation en violette seulement, parité des jumeaux, aucune mention technique dans les 3 fichiers moteur : 0 erreur",
+   "corpus": "outils/corpus_temps03.mjs (verifier-corpus-v1.mjs inchangé) : 72 textes contre 508 entrées, 0 doublon exact ; 11 inclusions entre moteur et enseignant (réserve R1) ; GRAM-04 : « Vois-tu, je sais que tu m’attends » (enseignant verte 10, réserve connue) ; 1 faux positif (« Cours ! »)",
+   "navigateur": "outils/tester_temps03.cjs, Chrome sans interface 390x844 : 12 parcours (6 séries × réponses justes / erreurs). Maximum atteint 36/36/48 ; avec erreurs 28/28/40 ; terminer({points}) = score affiché dans les 12 cas ; 0 erreur JS ; aperçu : 6 cadres, 0 erreur JS",
+   "portes": {
+    "P1": "reussi avec réserve R1",
+    "P2": "reussi (tests automatiques)",
+    "P4": "non_teste (relecture enseignante à faire)",
+    "P5": "non_applicable"
+   }
+  }
+ },
+ "publication": "Branche chantier/temps (e513208 et suivants) ; aucune fusion, aucune PR, aucun déploiement.",
+ "regle": "Renseigner uniquement des faits vérifiés; conserver les décisions antérieures et les identifiants; ne pas inclure de données personnelles."
 }

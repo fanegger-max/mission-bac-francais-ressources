@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""Contrôles statiques de TEMPS-03 (données, parité des jumeaux, absence de mention technique côté moteur)."""
+import json, os, re, sys
+ICI = os.path.dirname(os.path.abspath(__file__)); T = os.path.dirname(ICI)
+D = json.load(open(os.path.join(T, "TEMPS-03-donnees.json")))
+err = []
+def e(m): err.append(m)
+VALS = {"enonciation", "habitude", "verite", "proche", "narration"}
+compte = {}
+for sup, series in D["supports"].items():
+    for serie, qs in series.items():
+        if len(qs) != 12: e(f"{sup}/{serie} : {len(qs)} questions")
+        for q in qs:
+            tag = f"{sup}/{serie}/{q['id']}"
+            if q["tokens"][q["cible"]] in (".", ","): e(tag + " cible")
+            for a in q["acceptees"]:
+                if not set(a) <= VALS: e(tag + " valeur inconnue")
+                for v in a:
+                    if not any(i["role"] == "obligatoire" and v in i["groups"] for i in q["indices"]): e(f"{tag} : valeur {v} sans indice obligatoire")
+            roles = [i["role"] for i in q["indices"]]
+            if "non_pertinent" not in roles and "incorrect" not in roles: e(tag + " aucun distracteur")
+            if len(q["aides"]["verbes"]) != 2 or len(q["aides"]["analyse"]) != 2: e(tag + " aides")
+            if (serie == "violette") != ("interpretation" in q): e(tag + " interprétation")
+            if "interpretation" in q:
+                it = q["interpretation"]; ids = {o["id"] for o in it["options"]}
+                ok = {x for a in it["acceptees"] for x in a}
+                if not ok <= ids: e(tag + " interp acceptées")
+                if set(it["erreurs"]) != ids - ok: e(tag + f" interp erreurs {sorted(it['erreurs'])} vs {sorted(ids-ok)}")
+            if serie != "bleue" and not (q["reference"] and q["cand"]): e(tag + " référence")
+            if serie == "bleue" and (q["reference"] or q["cand"]): e(tag + " bleue référencée")
+            for a in q["acceptees"]:
+                for v in a: compte.setdefault((sup, serie), {}).setdefault(v, 0)
+            for v in {x for a in q["acceptees"] for x in a}: compte[(sup, serie)][v] += 1
+# parité
+for serie in ("bleue", "verte", "violette"):
+    m, n = D["supports"]["moteur"][serie], D["supports"]["enseignant"][serie]
+    for a, b in zip(m, n):
+        if len(a["indices"]) != len(b["indices"]): e(f"parité {serie}/{a['id']} indices")
+        if ("interpretation" in a) != ("interpretation" in b): e(f"parité {serie}/{a['id']} interp")
+# textes partagés entre supports
+tm = {q["cand"] for s in D["supports"]["moteur"].values() for q in s if q["cand"]}
+te = {q["cand"] for s in D["supports"]["enseignant"].values() for q in s if q["cand"]}
+if tm & te: e(f"citations communes aux deux supports : {sorted(tm & te)}")
+# mentions techniques dans les fichiers moteur
+INTERDIT = re.compile(r"prototype|aper[çc]u|jumeau|jumelle|enseignant|TEMPS-|MOD-GRAM|temps-cand|version|à valider|candidat|\bcand\b|lot ", re.I)
+for f in sorted(os.listdir(os.path.join(T, "jumeaux", "moteur"))):
+    txt = open(os.path.join(T, "jumeaux", "moteur", f), encoding="utf-8").read()
+    for m in INTERDIT.finditer(txt): e(f"moteur/{f} : mention « {txt[max(0,m.start()-30):m.end()+30]} »")
+    if "MBFExercice?.terminer" not in txt: e(f"moteur/{f} : terminer absent")
+for k, v in sorted(compte.items()): print(k, v)
+print("Citations moteur", len(tm), "enseignant", len(te))
+print("ERREURS :", len(err)); [print(" -", x) for x in err]
+sys.exit(1 if err else 0)

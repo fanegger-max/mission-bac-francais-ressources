@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Les valeurs du présent</title>
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.55 system-ui,sans-serif;background:#f6f7fa;color:#263344;margin:0;--accent:#476b9d;--pale:#e7eff9}
+main{max-width:800px;margin:24px auto;padding:18px}
+header,section{background:#fff;border-radius:14px;padding:20px;margin-bottom:14px;border:1px solid #e0e4ea}
+h1{font-size:25px;margin:0}h2{font-size:19px;margin:0 0 8px}h3{font-size:16px;margin:18px 0 6px}
+button{font:inherit;border:0;border-radius:9px;padding:10px 16px;cursor:pointer;background:var(--accent);color:#fff}
+button.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,.tok:focus-visible,label:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+label{display:flex;gap:10px;align-items:flex-start;border:1px solid #dce1e8;border-radius:8px;padding:9px;margin:6px 0;cursor:pointer}
+input{accent-color:var(--accent);margin-top:5px}
+small{display:block;color:#526174}
+.serie{color:var(--accent);font-weight:600}
+.chapeau{font-style:italic;color:#3d4b5e;margin:0 0 8px}
+.texte{background:var(--pale);padding:16px;border-radius:10px;font-size:18px;line-height:2}
+.ref{font-size:14px;color:#526174;margin:6px 0 0;text-align:right}
+.tok{display:inline;border-radius:3px;padding:2px 0;cursor:pointer}
+.tok:hover{box-shadow:0 0 0 1px var(--accent)}
+.tok.sel{background:var(--accent);color:#fff;box-shadow:0 0 0 2px var(--accent)}
+.tok.cible{background:#fff;box-shadow:0 0 0 2px var(--accent);font-weight:600;cursor:default}
+.tok.fixe{cursor:default}.tok.fixe:hover{box-shadow:none}.tok.cible:hover{box-shadow:0 0 0 2px var(--accent)}
+.tok.ok{background:#cfe6cf;box-shadow:0 0 0 2px #cfe6cf}.tok.ko{background:#f2c9c9;box-shadow:0 0 0 2px #f2c9c9}.tok.manque{outline:2px dashed #b04a4a;outline-offset:1px}
+.etape{border-left:4px solid var(--accent);padding-left:12px;margin:16px 0}
+.etape.verrou{opacity:.55}
+.aide{background:#f3f0e6;border-radius:8px;padding:8px 12px;margin:6px 0;font-size:15px}
+.good{background:#dfeadf;border-radius:8px;padding:10px 12px;margin:6px 0}
+.bad{background:#f5dada;border-radius:8px;padding:10px 12px;margin:6px 0}
+.neutre{background:#eef1f5;border-radius:8px;padding:10px 12px;margin:6px 0}
+.memo{background:var(--pale);border-radius:10px;padding:12px 14px;margin-top:12px}
+.memo p{margin:6px 0 0}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+table{border-collapse:collapse;width:100%;margin-top:8px}td,th{border:1px solid #dce1e8;padding:6px 8px;text-align:left;font-size:15px;vertical-align:top}
+progress{width:100%;accent-color:var(--accent)}
+</style>
+<main>
+<header>
+  <small>🚀 Mission Bac Français · Grammaire</small>
+  <h1>Les valeurs du présent</h1>
+  <p class="serie">Série bleue ★</p>
+</header>
+<section id="app" aria-live="polite"></section>
+</main>
+<script>
+function evaluateJustification({policy,options,selected,groups=[]}) {
+ const policies=['exacte','souple','couverture'];
+ if(!policies.includes(policy)||!Array.isArray(options)||!Array.isArray(selected)||!Array.isArray(groups)) throw Error('Configuration invalide');
+ const roles=['obligatoire','facultatif','non_pertinent','incorrect'];
+ const ids=options.map(o=>o.id);
+ if(ids.some(id=>typeof id!=='string'||!id)||new Set(ids).size!==ids.length||options.some(o=>!roles.includes(o.role))) throw Error('Indices invalides');
+ if(new Set(selected).size!==selected.length||selected.some(id=>!ids.includes(id))) throw Error('Sélection invalide');
+ if(policy==='couverture'&&(!groups.length||new Set(groups).size!==groups.length||groups.some(g=>!options.some(o=>o.role==='obligatoire'&&Array.isArray(o.groups)&&o.groups.includes(g))))) throw Error('Couverture invalide');
+ if(policy!=='couverture'&&!options.some(o=>o.role==='obligatoire')) throw Error('Aucun indice obligatoire');
+ const chosen=new Set(selected);
+ const forbidden=options.filter(o=>chosen.has(o.id)&&(o.role==='incorrect'||o.role==='non_pertinent'||(policy==='exacte'&&o.role==='facultatif'))).map(o=>o.id);
+ const missing=policy==='couverture'?groups.filter(g=>!options.some(o=>chosen.has(o.id)&&o.role==='obligatoire'&&o.groups?.includes(g))):options.filter(o=>o.role==='obligatoire'&&!chosen.has(o.id)).map(o=>o.id);
+ const ok=missing.length===0&&forbidden.length===0;
+ return {ok,score:Number(ok),max:1,missing,forbidden,details:options.map(o=>({id:o.id,role:o.role,selected:chosen.has(o.id),explanation:o.explanation??null}))};
+}
+
+const VALEURS=[["enonciation", "Énonciation (au moment où l’on parle)"], ["habitude", "Habitude (action répétée)"], ["verite", "Vérité générale"], ["proche", "Passé ou futur proche"], ["narration", "Narration (récit de faits passés)"]].map(([id,l])=>({id,l}));
+const DONNEES={"serie":"bleue","questions":[{"chapeau":"Dans le salon, le soir.","tokens":["Écoute",":","quelqu’","un","frappe","à","la","porte","."],"espaces":[0,1,1,0,1,1,1,1,0],"verbes":[[0],[4]],"facultatifs":[],"cible":4,"temps":"Présent","acceptees":[["enonciation"]],"erreursValeur":{"habitude":"Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.","verite":"Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?","proche":"Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.","narration":"Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."},"indices":[{"id":"i3","l":"« quelqu’un » est un pronom indéfini.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i2","l":"« à la porte » indique le lieu.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i4","l":"Quelqu’un frappe à cette porte tous les soirs.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i1","l":"« Écoute : » attire l’attention sur un bruit au moment où l’on parle.","role":"obligatoire","groups":["enonciation"],"explanation":"Indice décisif : il permet d’établir la valeur « énonciation »."}],"aides":{"verbes":["L’impératif compte parmi les verbes conjugués.","« quelqu’un » est un pronom."],"analyse":["Pourquoi dit-on « Écoute » ?","Le bruit se produit-il en ce moment ?"]},"memo":["Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."],"reference":null},{"chapeau":"Une habitude de vacances.","tokens":["Chaque","été",",","ma","tante","cueille","des","abricots","dans","son","verger","."],"espaces":[0,1,0,1,1,1,1,1,1,1,1,0],"verbes":[[5]],"facultatifs":[],"cible":5,"temps":"Présent","acceptees":[["habitude"]],"erreursValeur":{"enonciation":"Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.","verite":"Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?","proche":"« Chaque été » désigne tous les étés, pas un moment proche.","narration":"Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."},"indices":[{"id":"i3","l":"« des abricots » est le complément d’objet du verbe.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i1","l":"« Chaque été » indique une répétition.","role":"obligatoire","groups":["habitude"],"explanation":"Indice décisif : il permet d’établir la valeur « habitude »."},{"id":"i2","l":"« dans son verger » indique le lieu.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i4","l":"L’action a lieu une seule fois, l’été prochain.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."}],"aides":{"verbes":["Il n’y a qu’un verbe conjugué.","Mets la phrase à l’imparfait : quel mot change ?"],"analyse":["Quel mot indique combien de fois l’action a lieu ?","L’action revient-elle chaque année ?"]},"memo":["Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."],"reference":null},{"chapeau":"Une leçon de chimie.","tokens":["Le","fer","rouille","au","contact","de","l’","humidité","."],"espaces":[0,1,1,1,1,1,1,0,0],"verbes":[[2]],"facultatifs":[],"cible":2,"temps":"Présent","acceptees":[["verite"]],"erreursValeur":{"enonciation":"Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.","habitude":"Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.","proche":"Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.","narration":"Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."},"indices":[{"id":"i4","l":"L’action se déroule au moment où l’on parle.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i3","l":"« rouiller » est un verbe du premier groupe.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i1","l":"« au contact de l’humidité » : la condition vaut en tout temps.","role":"obligatoire","groups":["verite"],"explanation":"Indice décisif : il permet d’établir la valeur « vérité générale »."},{"id":"i2","l":"« Le fer » désigne le métal en général, pas un objet précis.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."}],"aides":{"verbes":["Un seul verbe conjugué.","« contact » et « humidité » sont des noms."],"analyse":["Ce fait dépend-il d’un moment précis ?","Pourrait-on ajouter « toujours » sans changer le sens ?"]},"memo":["Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."],"reference":null},{"chapeau":"Un père appelle depuis la cuisine.","tokens":["Ne","bouge","pas",",","j’","arrive","tout","de","suite","!"],"espaces":[0,1,1,0,1,0,1,1,1,1],"verbes":[[1],[5]],"facultatifs":[],"cible":5,"temps":"Présent","acceptees":[["proche"]],"erreursValeur":{"enonciation":"Le père n’est pas encore arrivé : « tout de suite » place l’action juste après le moment où il parle.","habitude":"Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.","verite":"Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?","narration":"Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."},"indices":[{"id":"i1","l":"« tout de suite » situe l’arrivée juste après le moment où l’on parle.","role":"obligatoire","groups":["proche"],"explanation":"Indice décisif : il permet d’établir la valeur « passé ou futur proche »."},{"id":"i3","l":"« j’ » désigne la personne qui parle.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i2","l":"« Ne bouge pas » est à l’impératif.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i4","l":"« arrive » décrit une habitude.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."}],"aides":{"verbes":["L’impératif à la forme négative compte aussi.","« ne… pas » encadre un verbe."],"analyse":["Le père est-il déjà arrivé ?","Que précise « tout de suite » ?"]},"memo":["Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant)."],"reference":null},{"chapeau":"Une famille ouvre la porte de la maison.","tokens":["Nous","rentrons","à","peine","de","vacances",":","les","valises","sont","encore","pleines","."],"espaces":[0,1,1,1,1,1,1,1,1,1,1,1,0],"verbes":[[1],[9]],"facultatifs":[],"cible":1,"temps":"Présent","acceptees":[["proche"]],"erreursValeur":{"enonciation":"Le retour est déjà accompli : il vient d’avoir lieu. Le présent exprime un passé tout proche.","habitude":"Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.","verite":"Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?","narration":"Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."},"indices":[{"id":"i4","l":"La famille rentre de vacances chaque semaine.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"« les valises sont encore pleines » confirme que le retour est tout récent.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i3","l":"« de vacances » indique d’où l’on vient.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i1","l":"« à peine » indique une action qui vient juste de se terminer.","role":"obligatoire","groups":["proche"],"explanation":"Indice décisif : il permet d’établir la valeur « passé ou futur proche »."}],"aides":{"verbes":["Il y a deux verbes conjugués, un dans chaque proposition.","« pleines » est un adjectif."],"analyse":["La famille est-elle encore en vacances ?","Que signifie « à peine » ?"]},"memo":["Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant)."],"reference":null},{"chapeau":"Un fait historique.","tokens":["En","1789",",","les","Parisiens","prennent","la","Bastille","."],"espaces":[0,1,0,1,1,1,1,1,0],"verbes":[[5]],"facultatifs":[],"cible":5,"temps":"Présent","acceptees":[["narration"]],"erreursValeur":{"enonciation":"Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.","habitude":"Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.","verite":"Ce fait est daté et unique : ce n’est pas une vérité valable en tout temps.","proche":"Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."},"indices":[{"id":"i4","l":"L’action se répète chaque année.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"« la Bastille » désigne une forteresse.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i3","l":"« les Parisiens » est le sujet.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i1","l":"« En 1789 » situe l’action dans le passé.","role":"obligatoire","groups":["narration"],"explanation":"Indice décisif : il permet d’établir la valeur « narration »."}],"aides":{"verbes":["Un seul verbe conjugué.","« Parisiens » est un nom."],"analyse":["À quelle époque se passe l’action ?","Pourquoi raconter au présent un fait daté du passé ?"]},"memo":["Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."],"reference":null},{"chapeau":"Une enfant à la fenêtre.","tokens":["Vois",":","le","facteur","dépose","une","lettre","dans","la","boîte","."],"espaces":[0,1,1,1,1,1,1,1,1,1,0],"verbes":[[0],[4]],"facultatifs":[],"cible":4,"temps":"Présent","acceptees":[["enonciation"]],"erreursValeur":{"habitude":"Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.","verite":"Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?","proche":"Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.","narration":"Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."},"indices":[{"id":"i1","l":"« Vois : » invite à observer la scène au moment où l’on parle.","role":"obligatoire","groups":["enonciation"],"explanation":"Indice décisif : il permet d’établir la valeur « énonciation »."},{"id":"i3","l":"« une lettre » est le complément d’objet du verbe.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i4","l":"« dépose » exprime une vérité valable en tout temps.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"« dans la boîte » indique le lieu.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."}],"aides":{"verbes":["L’impératif compte parmi les verbes conjugués.","Il y a deux verbes conjugués."],"analyse":["Que demande l’enfant ?","Le facteur dépose-t-il la lettre au moment où elle parle ?"]},"memo":["Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."],"reference":null},{"chapeau":"La semaine de Sami.","tokens":["Le","mardi",",","Sami","s’","entraîne","au","judo","après","les","cours","."],"espaces":[0,1,0,1,1,0,1,1,1,1,1,0],"verbes":[[5]],"facultatifs":[],"cible":5,"temps":"Présent","acceptees":[["habitude"]],"erreursValeur":{"enonciation":"Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.","verite":"Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?","proche":"Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.","narration":"Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."},"indices":[{"id":"i1","l":"« Le mardi », avec l’article, signifie « tous les mardis ».","role":"obligatoire","groups":["habitude"],"explanation":"Indice décisif : il permet d’établir la valeur « habitude »."},{"id":"i4","l":"Sami s’entraîne au moment précis où l’on parle.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"« après les cours » situe l’action dans la journée.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i3","l":"« au judo » indique l’activité.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."}],"aides":{"verbes":["Le pronom « s’ » accompagne le verbe : clique sur le verbe lui-même.","Cherche le verbe qui a pour sujet « Sami »."],"analyse":["Compare « Le mardi » et « Mardi » : lequel indique une répétition ?","L’action revient-elle chaque semaine ?"]},"memo":["Présent d’habitude : l’action se répète. Il est souvent signalé par un complément : chaque jour, souvent, tous les soirs, le dimanche, jamais."],"reference":null},{"chapeau":"Une leçon sur les animaux.","tokens":["Les","chats","voient","mieux","que","nous","dans","l’","obscurité","."],"espaces":[0,1,1,1,1,1,1,1,0,0],"verbes":[[2]],"facultatifs":[],"cible":2,"temps":"Présent","acceptees":[["verite"]],"erreursValeur":{"enonciation":"Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.","habitude":"Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.","proche":"Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.","narration":"Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."},"indices":[{"id":"i1","l":"« Les chats » désigne tous les chats, pas des chats précis.","role":"obligatoire","groups":["verite"],"explanation":"Indice décisif : il permet d’établir la valeur « vérité générale »."},{"id":"i2","l":"Le fait reste vrai quelle que soit l’époque.","role":"obligatoire","groups":["verite"],"explanation":"Indice décisif : il permet d’établir la valeur « vérité générale »."},{"id":"i4","l":"Un complément situe l’action hier.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i3","l":"« dans l’obscurité » indique la circonstance.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."}],"aides":{"verbes":["Un seul verbe conjugué.","« mieux » est un adverbe."],"analyse":["De quels chats parle-t-on ?","Ce fait est-il vrai seulement aujourd’hui ?"]},"memo":["Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."],"reference":null},{"chapeau":"Au théâtre, une voix annonce :","tokens":["Le","spectacle","commence","dans","deux","minutes",":","éteignez","vos","téléphones","."],"espaces":[0,1,1,1,1,1,1,1,1,1,0],"verbes":[[2],[7]],"facultatifs":[],"cible":2,"temps":"Présent","acceptees":[["proche"]],"erreursValeur":{"enonciation":"Le spectacle n’a pas encore commencé : il commencera dans deux minutes. C’est un futur proche.","habitude":"Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.","verite":"Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?","narration":"Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."},"indices":[{"id":"i2","l":"« éteignez vos téléphones » montre que le moment est proche.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i3","l":"« Le spectacle » est le sujet.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i4","l":"Le spectacle a commencé hier.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i1","l":"« dans deux minutes » situe le début juste après le moment présent.","role":"obligatoire","groups":["proche"],"explanation":"Indice décisif : il permet d’établir la valeur « passé ou futur proche »."}],"aides":{"verbes":["L’impératif compte parmi les verbes conjugués.","Il y a deux verbes conjugués."],"analyse":["Le spectacle a-t-il commencé ?","Que précise « dans deux minutes » ?"]},"memo":["Présent de passé ou de futur proche : l’action vient de se produire ou va se produire juste après le moment où l’on parle (je sors de…, à l’instant, je pars demain, dans un instant)."],"reference":null},{"chapeau":"Un épisode de l’histoire des sciences.","tokens":["Louis","Pasteur","vaccine","le","jeune","Joseph","Meister","en","juillet","1885",";","l’","enfant","survit","."],"espaces":[0,1,1,1,1,1,1,1,1,1,1,1,0,1,0],"verbes":[[2],[13]],"facultatifs":[],"cible":2,"temps":"Présent","acceptees":[["narration"]],"erreursValeur":{"enonciation":"Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.","habitude":"Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.","verite":"Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?","proche":"Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe."},"indices":[{"id":"i1","l":"« en juillet 1885 » date un événement passé.","role":"obligatoire","groups":["narration"],"explanation":"Indice décisif : il permet d’établir la valeur « narration »."},{"id":"i4","l":"Pasteur vaccine l’enfant au moment où l’on parle.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"Le point-virgule enchaîne les événements comme dans un récit.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i3","l":"« le jeune Joseph Meister » est le complément d’objet.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."}],"aides":{"verbes":["Il y a deux verbes conjugués, de part et d’autre du point-virgule.","« jeune » est un adjectif."],"analyse":["Quand l’action a-t-elle eu lieu ?","Pourquoi le récit est-il au présent ?"]},"memo":["Présent de narration : il raconte des faits passés comme s’ils se déroulaient sous nos yeux. On le repère dans un récit daté, après des imparfaits ou entre des passés simples ; il rend l’action vivante et met en relief un moment décisif."],"reference":null},{"chapeau":"La présidente d’une assemblée prend la parole.","tokens":["Je","déclare","la","séance","ouverte","."],"espaces":[0,1,1,1,1,0],"verbes":[[1]],"facultatifs":[],"cible":1,"temps":"Présent","acceptees":[["enonciation"]],"erreursValeur":{"habitude":"Le présent d’habitude suppose une action répétée, souvent signalée par un complément (chaque, souvent, tous les…). Cherche un tel indice dans le texte.","verite":"Le présent de vérité générale énonce un fait valable pour tous et en tout temps. Ici, l’action dépend-elle d’une personne ou d’un moment précis ?","proche":"Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.","narration":"Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."},"indices":[{"id":"i1","l":"Dire « je déclare la séance ouverte », c’est l’ouvrir : l’action se réalise au moment où elle est dite.","role":"obligatoire","groups":["enonciation"],"explanation":"Indice décisif : il permet d’établir la valeur « énonciation »."},{"id":"i3","l":"« Je » désigne la présidente.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."},{"id":"i4","l":"« déclare » exprime une habitude.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"« ouverte » est un adjectif attribut.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du présent."}],"aides":{"verbes":["Un seul verbe conjugué.","« ouverte » est un participe employé comme adjectif."],"analyse":["Quand la séance est-elle ouverte ?","Que se passe-t-il quand la présidente dit ces mots ?"]},"memo":["Présent d’énonciation : l’action a lieu au moment où l’on parle (Regarde : il neige). Il comprend les énoncés qui accomplissent l’action en la disant : je promets, j’accuse, je vous salue."],"reference":null}]};
+const QUESTIONS=DONNEES.questions;
+const TEMPS=['Présent','Imparfait','Passé simple','Futur simple','Passé composé','Plus-que-parfait','Passé antérieur','Futur antérieur','Conditionnel présent','Conditionnel passé'];
+const ROLES={obligatoire:'Indice discriminant',facultatif:'Indice complémentaire (facultatif)',non_pertinent:'Exact, mais ne justifie pas la valeur',incorrect:'Incorrect'};
+const PONCT=/^[.,;:!?…«»—–()\[\]"]$|^\[…\]$/;
+
+const etat={i:0,res:[],q:null};
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const egalEns=(a,b)=>a.length===b.length&&[...a].sort().join('|')===[...b].sort().join('|');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const lib=id=>VALEURS.find(v=>v.id===id).l;
+
+function verbesOk(q,sel){const att=q.verbes.flat(),opt=q.facultatifs;return att.every(k=>sel.has(k))&&[...sel].every(k=>att.includes(k)||opt.includes(k));}
+
+function nouvelleQuestion(){
+ const q=QUESTIONS[etat.i];
+ etat.q={q,etape:'verbes',sel:new Set(),premierVerbes:null,essais:0,aides:{verbes:0,analyse:0},temps:null,valeurs:new Set(),indices:new Set(),interp:new Set(),verbesRevele:false};
+ rendre();
+}
+
+function texte(mode){
+ const s=etat.q,q=s.q,attendus=new Set(q.verbes.flat());
+ let h='';
+ q.tokens.forEach((t,k)=>{
+  if(t==='\n'){h+='<br>';return;}
+  let sep=q.espaces[k]?' ':'';
+  if(sep&&/^[;:!?»]$/.test(t))sep='&nbsp;';
+  if(k>0&&q.tokens[k-1]==='«'&&q.espaces[k])sep='&nbsp;';
+  if(PONCT.test(t)){h+=sep+esc(t);return;}
+  let cls='tok';
+  if(mode==='verbes'){if(s.sel.has(k))cls+=' sel';}
+  else if(mode==='bilan'){cls+=' fixe';const p=s.premierVerbes;if(attendus.has(k))cls+=p&&p.has(k)?' ok':' manque';else if(p&&p.has(k)&&!q.facultatifs.includes(k))cls+=' ko';else if(p&&p.has(k))cls+=' ok';}
+  else{cls+=' fixe';if(q.cible===k)cls+=' cible';}
+  const attr=mode==='verbes'?` role="button" tabindex="0" aria-pressed="${s.sel.has(k)}" data-k="${k}"`:'';
+  h+=`${sep}<span class="${cls}"${attr}>${esc(t)}</span>`;
+ });
+ return h;
+}
+
+function blocAides(etape){
+ const s=etat.q,a=s.q.aides[etape];
+ let h=a.slice(0,s.aides[etape]).map((t,n)=>`<p class="aide">💡 Aide ${n+1} : ${esc(t)}</p>`).join('');
+ if(s.aides[etape]<a.length)h+=`<button class="secondary" data-aide="${etape}">Afficher une aide (${s.aides[etape]+1}/${a.length})</button>`;
+ return h;
+}
+
+function rendre(){
+ const s=etat.q,q=s.q;
+ let h=`<small>Question ${etat.i+1} / ${QUESTIONS.length}</small><progress value="${etat.i}" max="${QUESTIONS.length}"></progress>`;
+ h+=`<p class="chapeau">${esc(q.chapeau)}</p><div class="texte">${texte(s.etape==='verbes'?'verbes':(s.etape==='correction'?'bilan':'analyse'))}</div>`;
+ if(q.reference)h+=`<p class="ref">${esc(q.reference)}</p>`;
+ h+=`<div class="etape ${s.etape!=='verbes'?'verrou':''}"><h3>1. Clique sur tous les verbes conjugués.</h3><small>Sélectionne aussi le participe passé des formes composées, même séparé de son auxiliaire.</small>`;
+ if(s.etape==='verbes'){
+  if(s.essais>0)h+=`<p class="bad">${esc(s.msgVerbes)}</p>`;
+  h+=blocAides('verbes');
+  h+=`<div class="actions"><button id="valVerbes" ${s.sel.size?'':'disabled'}>Valider les verbes</button>${s.essais>0?'<button class="secondary" id="revVerbes">Afficher les verbes attendus</button>':''}</div>`;
+ } else h+= s.premierVerbes&&verbesOk(q,s.premierVerbes)?`<p class="good">✓ Verbes repérés du premier coup.</p>`:`<p class="neutre">Verbes rectifiés ${s.verbesRevele?'(affichés)':'après erreur'} : le premier résultat est conservé dans le bilan.</p>`;
+ h+='</div>';
+ if(s.etape==='analyse'||s.etape==='correction'){
+  const lock=s.etape==='correction'?'disabled':'';
+  h+=`<div class="etape"><h3>2. À quel temps est conjugué « ${esc(q.tokens[q.cible])} » ?</h3>`+TEMPS.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${s.temps===t?'checked':''} ${lock}> ${esc(t)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>3. Quelle est sa valeur dans ce contexte ?</h3><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${s.valeurs.has(v.id)?'checked':''} ${lock}> ${esc(v.l)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>4. Sélectionne uniquement les indices qui justifient ta réponse.</h3>`+q.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${s.indices.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';
+  if(q.interpretation){h+=`<div class="etape"><h3>5. ${esc(q.interpretation.question)}</h3><small>Une ou plusieurs réponses possibles.</small>`+q.interpretation.options.map(o=>`<label><input type="checkbox" name="interp" value="${o.id}" ${s.interp.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';}
+  if(s.etape==='analyse'){
+   h+=blocAides('analyse');
+   const pret=s.temps&&s.valeurs.size&&s.indices.size&&(!q.interpretation||s.interp.size);
+   h+=`<div class="actions"><button id="valAnalyse" ${pret?'':'disabled'}>Valider mes réponses</button></div>`;
+  } else h+=correction();
+ }
+ app.innerHTML=h;brancher();
+}
+
+function brancher(){
+ const s=etat.q;
+ app.querySelectorAll('.tok[data-k]').forEach(el=>{const f=()=>{const k=+el.dataset.k;s.sel.has(k)?s.sel.delete(k):s.sel.add(k);rendre();const n=app.querySelector(`.tok[data-k="${k}"]`);n&&n.focus();};el.onclick=f;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f();}};});
+ app.querySelectorAll('[data-aide]').forEach(b=>b.onclick=()=>{s.aides[b.dataset.aide]++;rendre();});
+ const vv=$('#valVerbes');if(vv)vv.onclick=validerVerbes;
+ const rv=$('#revVerbes');if(rv)rv.onclick=()=>{s.verbesRevele=true;s.etape='analyse';rendre();};
+ app.querySelectorAll('input[name=temps]').forEach(r=>r.onchange=()=>{s.temps=r.value;rendre();});
+ [['valeur','valeurs'],['indice','indices'],['interp','interp']].forEach(([n,k])=>app.querySelectorAll(`input[name=${n}]`).forEach(c=>c.onchange=()=>{c.checked?s[k].add(c.value):s[k].delete(c.value);rendre();}));
+ const va=$('#valAnalyse');if(va)va.onclick=()=>{s.etape='correction';noter();rendre();};
+ const sv=$('#suivante');if(sv)sv.onclick=()=>{etat.i++;etat.i<QUESTIONS.length?nouvelleQuestion():bilan();};
+}
+
+function validerVerbes(){
+ const s=etat.q,q=s.q,att=q.verbes.flat();
+ if(!s.premierVerbes)s.premierVerbes=new Set(s.sel);
+ if(verbesOk(q,s.sel)){s.etape='analyse';rendre();return;}
+ s.essais++;
+ const trop=[...s.sel].some(k=>!att.includes(k)&&!q.facultatifs.includes(k)),manque=att.some(k=>!s.sel.has(k));
+ s.msgVerbes=trop&&manque?'Ta sélection contient au moins un mot qui n’est pas un verbe conjugué, et il manque au moins un verbe.':trop?'Au moins un mot sélectionné n’est pas un verbe conjugué.':'Il manque au moins un verbe conjugué.';
+ s.msgVerbes+=' Rectifie ta sélection : ton premier résultat est conservé.';
+ rendre();
+}
+
+function noter(){
+ const s=etat.q,q=s.q,r={criteres:[]};
+ r.criteres.push({label:'Repérage des verbes conjugués',ok:verbesOk(q,s.premierVerbes||new Set())});
+ const okTemps=s.temps===q.temps;
+ r.criteres.push({label:'Temps',ok:okTemps});
+ const vals=[...s.valeurs],okVal=q.acceptees.some(a=>egalEns(a,vals));
+ r.criteres.push({label:'Valeur en contexte',ok:okVal});
+ const groupes=okVal?vals:q.acceptees[0];
+ const j=evaluateJustification({policy:'couverture',options:q.indices,selected:[...s.indices],groups:groupes});
+ r.justif=j;
+ r.criteres.push({label:'Justification par les indices',ok:j.ok});
+ if(q.interpretation){const it=[...s.interp];r.criteres.push({label:'Interprétation de l’effet',ok:q.interpretation.acceptees.some(a=>egalEns(a,it))});}
+ const vt=r.criteres[0].ok&&okTemps;
+ r.points=(vt?1:0)+(okVal?1:0)+(j.ok?1:0)+(q.interpretation&&r.criteres[4].ok?1:0);
+ r.max=q.interpretation?4:3;
+ r.aides=s.aides.verbes+s.aides.analyse;
+ etat.res[etat.i]=r;
+}
+
+function correction(){
+ const s=etat.q,q=s.q,r=etat.res[etat.i];
+ let h='<h3>Correction</h3>';
+ const vt=r.criteres[0].ok&&r.criteres[1].ok;
+ const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=>'« '+esc(q.tokens[k])+' »').join(', ')} pouvait être sélectionné ou non.`:'';
+ h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>Verbes et temps</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(q.tokens[q.cible])} » est au <b>présent</b>.${!r.criteres[1].ok?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
+ const vals=[...s.valeurs];
+ const legit=q.acceptees.map(a=>a.map(lib).join(' + ')).join(' ; ou ');
+ h+=`<p class="${r.criteres[2].ok?'good':'bad'}">${r.criteres[2].ok?'✓':'✗'} <b>Valeur</b> — réponse${q.acceptees.length>1?'s':''} acceptée${q.acceptees.length>1?'s':''} : ${esc(legit)}.`;
+ vals.filter(v=>q.erreursValeur[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(q.erreursValeur[v])}`);
+ if(!r.criteres[2].ok&&q.erreursPartielles)vals.filter(v=>q.erreursPartielles[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(q.erreursPartielles[v])}`);
+ h+='</p>';
+ h+=`<p class="${r.justif.ok?'good':'bad'}">${r.justif.ok?'✓':'✗'} <b>Justification</b>${r.justif.missing.length?' — il manque un indice discriminant pour la valeur retenue.':''}${r.justif.forbidden.length?' — tu as retenu au moins un indice qui ne justifie pas la valeur.':''}</p>`;
+ h+='<table><tr><th>Indice</th><th>Statut</th><th>Ton choix</th></tr>'+r.justif.details.map(d=>{const o=q.indices.find(x=>x.id===d.id);return `<tr><td>${esc(o.l)}<br><small>${esc(o.explanation)}</small></td><td>${ROLES[d.role]}</td><td>${d.selected?'coché':'—'}</td></tr>`;}).join('')+'</table>';
+ if(q.interpretation){const ok=r.criteres[4].ok;h+=`<p class="${ok?'good':'bad'}">${ok?'✓':'✗'} <b>Interprétation</b> — ${esc(q.interpretation.correction)}`;[...s.interp].filter(x=>q.interpretation.erreurs[x]).forEach(x=>h+=`<br>${esc(q.interpretation.erreurs[x])}`);h+='</p>';}
+ h+=`<p class="neutre">Points : <b>${r.points} / ${r.max}</b>${r.aides?` · aides consultées : ${r.aides}`:''}</p>`;
+ h+=`<div class="memo"><b>À retenir</b>${q.memo.map(m=>`<p>${esc(m)}</p>`).join('')}</div>`;
+ h+=`<div class="actions"><button id="suivante">${etat.i+1<QUESTIONS.length?'Question suivante':'Voir mon bilan'}</button></div>`;
+ return h;
+}
+
+function bilan(){
+ const score=etat.res.reduce((n,r)=>n+r.points,0),max=etat.res.reduce((n,r)=>n+r.max,0);
+ const crit={};etat.res.forEach(r=>r.criteres.forEach(c=>{const a=crit[c.label]??={ok:0,n:0};a.ok+=c.ok;a.n++;}));
+ let h=`<h2>Bilan</h2><p class="neutre">Score : <b>${score} / ${max}</b></p><table><tr><th>Critère</th><th>Réussite</th></tr>`+Object.entries(crit).map(([l,a])=>`<tr><td>${esc(l)}</td><td>${a.ok} / ${a.n}</td></tr>`).join('')+'</table>';
+ h+='<div class="actions"><button id="recommencer">Recommencer</button></div>';
+ app.innerHTML=h;
+ $('#recommencer').onclick=()=>{etat.i=0;etat.res=[];nouvelleQuestion();};
+ window.MBFExercice?.terminer({points:score});
+}
+
+nouvelleQuestion();
+</script>
+</html>
