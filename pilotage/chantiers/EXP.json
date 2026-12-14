@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-SITE.03 — EXP-04.S1 publié dans ruptures; 6 exercices / 50 questions",
-  "prochain_lot": "EXP-LEX.01 — finaliser le premier exercice site sur les impropriétés lexicales (citer, évoquer, mentionner, décrire, employer), vérifier les corpus et soumettre à validation avant publication. LEX distinct à préparer ultérieurement.",
+  "dernier_lot": "EXP-LEX.01.A — exercice citer validé et publié, page vocabulaire 2759 créée et reliée à 2668",
+  "prochain_lot": "EXP-LEX.01.B — choisir le verbe précis, aperçu site",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -99,7 +99,18 @@
       "wordpress": "pages 2668 et 2669 relues identiques",
       "navigateur": "non exécuté",
       "reserve": "leurre Q4 ajusté; audit corpus exhaustif non exécuté"
+    },
+    "EXP-LEX.01.A": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-LEX-01-A-site.json",
+      "wordpress": [
+        2759,
+        2668
+      ],
+      "relecture": "exacte",
+      "statique": "syntaxe JS compilée, 10 questions, 15 points; recherche exacte normalisée dans index sans correspondance",
+      "limites": "variantes proches et navigateur non testés; jumeaux différés"
     }
   },
-  "publication": "Réorganisation des deux pages WordPress publiée le 14 décembre 2026; aucun nouvel exercice publié, aucun changement moteur/enseignant."
+  "publication": "Pages syntaxe et vocabulaire publiées; 7 exercices / 60 questions au total; aucun changement moteur/enseignant."
 }
