@@ -1,0 +1,108 @@
+{
+  "id": "EXP-LEX.01.A",
+  "validation": "enseignante validé 14 décembre 2026",
+  "questions": [
+    [
+      "Le romancier cite les caractéristiques physiques du héros afin que le lecteur puisse se le représenter.",
+      false,
+      [
+        "décrit",
+        "réfute",
+        "exprime"
+      ],
+      0,
+      [
+        "Décrire permet de présenter les caractéristiques physiques d’un personnage.",
+        "Réfuter signifie contester une affirmation par des arguments.",
+        "Exprimer convient notamment à un sentiment ou à une pensée."
+      ]
+    ],
+    [
+      "Dans sa préface, l’écrivain cite deux vers de Virgile, qu’il reproduit entre guillemets.",
+      true,
+      "L’écrivain reproduit les mots d’un autre auteur : le verbe citer convient."
+    ],
+    [
+      "Pour justifier son interprétation, l’élève cite une phrase du roman.",
+      true,
+      "L’élève reproduit les mots du texte pour appuyer son analyse."
+    ],
+    [
+      "Le poète cite sa nostalgie en évoquant le temps passé.",
+      false,
+      [
+        "relate",
+        "exprime",
+        "énumère"
+      ],
+      1,
+      [
+        "Relater signifie raconter des événements.",
+        "Exprimer permet de manifester un sentiment.",
+        "Énumérer signifie présenter successivement plusieurs éléments."
+      ]
+    ],
+    [
+      "Le dramaturge cite une comparaison pour rapprocher les deux personnages.",
+      false,
+      [
+        "raconte",
+        "réfute",
+        "emploie"
+      ],
+      2,
+      [
+        "Raconter s’applique à des événements ou à une histoire.",
+        "Réfuter signifie contester une affirmation.",
+        "Employer convient lorsqu’un auteur utilise un procédé littéraire."
+      ]
+    ],
+    [
+      "Le narrateur cite les aventures du héros en les racontant dans le détail.",
+      false,
+      [
+        "relate",
+        "démontre",
+        "suscite"
+      ],
+      0,
+      [
+        "Relater signifie raconter des événements.",
+        "Démontrer signifie établir la vérité d’une affirmation.",
+        "Susciter signifie faire naître une réaction ou un sentiment."
+      ]
+    ],
+    [
+      "Dans son discours, l’orateur cite les noms de trois philosophes.",
+      true,
+      "Citer peut aussi signifier mentionner ou nommer des personnes."
+    ],
+    [
+      "Le poète cite son indignation en dénonçant violemment les injustices.",
+      false,
+      [
+        "illustre",
+        "décrit",
+        "manifeste"
+      ],
+      2,
+      [
+        "Illustrer signifie rendre une idée plus claire par un exemple.",
+        "Décrire consiste à présenter des caractéristiques ; ici, le poète extériorise son indignation.",
+        "Manifester signifie rendre perceptible un sentiment ou une réaction."
+      ]
+    ],
+    [
+      "L’essayiste cite un proverbe dont il reprend exactement les mots.",
+      true,
+      "La reproduction fidèle du proverbe constitue une citation."
+    ],
+    [
+      "Ce texte cite un passage de la Déclaration des droits de l’homme et du citoyen.",
+      true,
+      "Un texte peut effectivement citer un autre texte."
+    ]
+  ],
+  "maximum": 15,
+  "html": "<section id=\"mbf-exp-lex01a\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 1 – Employer correctement le verbe « citer »</h3><p>Repère les emplois maladroits puis choisis un verbe plus précis.</p><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-lex01a');if(!r)return;const q=[[\"Le romancier cite les caractéristiques physiques du héros afin que le lecteur puisse se le représenter.\",false,[\"décrit\",\"réfute\",\"exprime\"],0,[\"Décrire permet de présenter les caractéristiques physiques d’un personnage.\",\"Réfuter signifie contester une affirmation par des arguments.\",\"Exprimer convient notamment à un sentiment ou à une pensée.\"]],[\"Dans sa préface, l’écrivain cite deux vers de Virgile, qu’il reproduit entre guillemets.\",true,\"L’écrivain reproduit les mots d’un autre auteur : le verbe citer convient.\"],[\"Pour justifier son interprétation, l’élève cite une phrase du roman.\",true,\"L’élève reproduit les mots du texte pour appuyer son analyse.\"],[\"Le poète cite sa nostalgie en évoquant le temps passé.\",false,[\"relate\",\"exprime\",\"énumère\"],1,[\"Relater signifie raconter des événements.\",\"Exprimer permet de manifester un sentiment.\",\"Énumérer signifie présenter successivement plusieurs éléments.\"]],[\"Le dramaturge cite une comparaison pour rapprocher les deux personnages.\",false,[\"raconte\",\"réfute\",\"emploie\"],2,[\"Raconter s’applique à des événements ou à une histoire.\",\"Réfuter signifie contester une affirmation.\",\"Employer convient lorsqu’un auteur utilise un procédé littéraire.\"]],[\"Le narrateur cite les aventures du héros en les racontant dans le détail.\",false,[\"relate\",\"démontre\",\"suscite\"],0,[\"Relater signifie raconter des événements.\",\"Démontrer signifie établir la vérité d’une affirmation.\",\"Susciter signifie faire naître une réaction ou un sentiment.\"]],[\"Dans son discours, l’orateur cite les noms de trois philosophes.\",true,\"Citer peut aussi signifier mentionner ou nommer des personnes.\"],[\"Le poète cite son indignation en dénonçant violemment les injustices.\",false,[\"illustre\",\"décrit\",\"manifeste\"],2,[\"Illustrer signifie rendre une idée plus claire par un exemple.\",\"Décrire consiste à présenter des caractéristiques ; ici, le poète extériorise son indignation.\",\"Manifester signifie rendre perceptible un sentiment ou une réaction.\"]],[\"L’essayiste cite un proverbe dont il reprend exactement les mots.\",true,\"La reproduction fidèle du proverbe constitue une citation.\"],[\"Ce texte cite un passage de la Déclaration des droits de l’homme et du citoyen.\",true,\"Un texte peut effectivement citer un autre texte.\"]];let i=0,s1=0,s2=0;const stage=r.querySelector('[data-stage]');function el(t,s,p){const e=document.createElement(t);e.textContent=s;p.appendChild(e);return e;}function btn(t,p,fn){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:10px;padding:10px 16px;margin:8px 0';b.onclick=fn;return b;}function phrase(p,x,word){const d=el('p','',p);const k=x.indexOf('cite');d.append(document.createTextNode(x.slice(0,k)));el('strong',word,d);d.append(document.createTextNode(x.slice(k+4)));}function choices(p,opts,name,callback){const fs=el('fieldset','',p);el('legend','Choisis une réponse',fs);const labels=opts.map((o,j)=>{const l=el('label','',fs);l.style.display='block';const a=el('input','',l);a.type='radio';a.name=name;a.value=j;l.append(document.createTextNode(' '+o));return l;});const b=btn('Vérifier',p,()=>{const a=fs.querySelector('input:checked');if(!a||b.disabled)return;b.disabled=true;fs.disabled=true;callback(Number(a.value),labels);});b.disabled=true;fs.onchange=()=>{if(!fs.disabled)b.disabled=false;};}function mark(l,ok,t){const p=el('p',(ok?'✓ ':'✗ ')+t,l);p.style.color=ok?'#166534':'#991b1b';}function next(){btn(i===9?'Voir mon bilan':'Question suivante',stage,()=>{i++;show();});}function show(){stage.replaceChildren();if(i===q.length){el('h4','Bilan : '+(s1+s2)+' / 15',stage);el('p','Repérer : '+s1+' / 10 — Corriger : '+s2+' / 5',stage);q.filter(x=>!x[1]).forEach(x=>el('p',x[2][x[3]]+' : '+x[4][x[3]],stage));return;}const x=q[i];el('p','Question '+(i+1)+' / 10 — Points : '+(s1+s2)+' / 15',stage);el('h4','Étape 1 — Repérer',stage);el('p','Le verbe « citer » est-il employé correctement ?',stage);phrase(stage,x[0],'cite');choices(stage,['Oui, le verbe convient.','Non, un autre verbe serait plus adapté.'],'mbf-lex-a', (j,labels)=>{const correct=x[1]?0:1;s1+=Number(j===correct);mark(labels[correct],true,'Réponse attendue');if(j!==correct)mark(labels[j],false,'Réponse incorrecte');if(x[1]){el('p',x[2],stage);next();return;}el('h4','Étape 2 — Corriger',stage);el('p','Choisis le verbe le plus adapté pour remplacer « citer ».',stage);phrase(stage,x[0],'________');choices(stage,x[2],'mbf-lex-b',(k,ls)=>{s2+=Number(k===x[3]);ls.forEach((l,z)=>mark(l,z===x[3],x[4][z]));el('h4','Formulation préférable',stage);phrase(stage,x[0],x[2][x[3]]);next();});});}r.querySelector('[data-reset]').onclick=()=>{i=0;s1=0;s2=0;show();};show();})();</script></section>"
+}
