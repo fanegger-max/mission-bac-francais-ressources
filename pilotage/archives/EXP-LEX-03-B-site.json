@@ -1,0 +1,308 @@
+{
+  "id": "EXP-LEX.03.B",
+  "validation": "explicite",
+  "questions": [
+    {
+      "word": "pathétique",
+      "prompt": "Sa tentative de rejeter la faute sur ses collègues était pathétique.",
+      "options": [
+        "admirable",
+        "lamentable",
+        "courageuse"
+      ],
+      "correct": 1,
+      "type": "courant",
+      "defs": [
+        "Pitoyable, lamentable, dans un emploi péjoratif.",
+        "Qui cherche à susciter la compassion ou la pitié."
+      ]
+    },
+    {
+      "word": "absurde",
+      "prompt": "Il serait absurde de jeter ces aliments encore consommables.",
+      "options": [
+        "prudent",
+        "insensé",
+        "courageux"
+      ],
+      "correct": 1,
+      "type": "courant",
+      "defs": [
+        "Contraire au bon sens.",
+        "Qui interroge notamment l’absence de sens de l’existence et les limites de la communication."
+      ]
+    },
+    {
+      "word": "romantique",
+      "prompt": "Par son refus des conventions esthétiques anciennes, la préface de Cromwell défend une conception romantique du théâtre.",
+      "options": [
+        "exclusivement amoureuse",
+        "caractéristique du romantisme",
+        "conforme à la tradition classique"
+      ],
+      "correct": 1,
+      "type": "littéraire",
+      "defs": [
+        "Qui évoque l’amour.",
+        "Qui se rattache au romantisme."
+      ]
+    },
+    {
+      "word": "romantique",
+      "prompt": "Elle trouve très romantique qu’il lui écrive des lettres d’amour.",
+      "options": [
+        "nostalgique",
+        "héroïque",
+        "empreint de tendresse amoureuse"
+      ],
+      "correct": 2,
+      "type": "courant",
+      "defs": [
+        "Qui évoque l’amour.",
+        "Qui se rattache au romantisme."
+      ]
+    },
+    {
+      "word": "merveilleuse",
+      "prompt": "Quelle merveilleuse surprise de te retrouver ici !",
+      "options": [
+        "étrange",
+        "agréable",
+        "magique au sens propre"
+      ],
+      "correct": 1,
+      "type": "courant",
+      "defs": [
+        "Admirable, exceptionnellement agréable.",
+        "Qui présente un univers où le surnaturel est admis."
+      ]
+    },
+    {
+      "word": "merveilleux",
+      "prompt": "Dans les récits arthuriens, l’intervention de l’enchanteur Merlin relève du merveilleux.",
+      "options": [
+        "réalisme historique",
+        "comique",
+        "surnaturel admis"
+      ],
+      "correct": 2,
+      "type": "littéraire",
+      "defs": [
+        "Admirable, exceptionnellement agréable.",
+        "Qui présente un univers où le surnaturel est admis."
+      ]
+    },
+    {
+      "word": "épique",
+      "prompt": "Après trois prolongations, cette finale restera épique dans la mémoire des supporters.",
+      "options": [
+        "banale",
+        "désagréable",
+        "mémorable"
+      ],
+      "correct": 2,
+      "type": "courant",
+      "defs": [
+        "Mémorable, spectaculaire.",
+        "Qui célèbre ou amplifie des exploits héroïques."
+      ]
+    },
+    {
+      "word": "tragiques",
+      "prompt": "Les inondations ont eu des conséquences tragiques pour les habitants.",
+      "options": [
+        "très graves",
+        "surprenantes",
+        "inévitables"
+      ],
+      "correct": 0,
+      "type": "courant",
+      "defs": [
+        "Très grave ou douloureux.",
+        "Qui met en scène l’impuissance face à un destin ou à un conflit sans issue heureuse."
+      ]
+    },
+    {
+      "word": "réaliste",
+      "prompt": "Dans Le Père Goriot, la représentation de la pension Vauquer témoigne d’une démarche réaliste.",
+      "options": [
+        "soucieuse de représenter le réel",
+        "idéalisée",
+        "autobiographique"
+      ],
+      "correct": 0,
+      "type": "littéraire",
+      "defs": [
+        "Réalisable, adapté aux contraintes.",
+        "Qui cherche à représenter le réel de manière vraisemblable."
+      ]
+    },
+    {
+      "word": "lyrique",
+      "prompt": "Le critique gastronomique devient lyrique en évoquant les saveurs de ce dessert.",
+      "options": [
+        "exalté",
+        "objectif",
+        "hostile"
+      ],
+      "correct": 0,
+      "type": "courant",
+      "defs": [
+        "Enthousiaste, exalté.",
+        "Qui exprime de manière sensible des émotions ou sentiments personnels."
+      ]
+    },
+    {
+      "word": "pathétique",
+      "prompt": "Dans Les Misérables, la mort de Fantine possède une dimension pathétique.",
+      "options": [
+        "méprisable",
+        "humoristique",
+        "propre à susciter la pitié"
+      ],
+      "correct": 2,
+      "type": "littéraire",
+      "defs": [
+        "Pitoyable, lamentable, dans un emploi péjoratif.",
+        "Qui cherche à susciter la compassion ou la pitié."
+      ]
+    },
+    {
+      "word": "réaliste",
+      "prompt": "Avec les économies dont nous disposons, acheter cette maison ne semble pas réaliste.",
+      "options": [
+        "original",
+        "sincère",
+        "réalisable"
+      ],
+      "correct": 2,
+      "type": "courant",
+      "defs": [
+        "Réalisable, adapté aux contraintes.",
+        "Qui cherche à représenter le réel de manière vraisemblable."
+      ]
+    },
+    {
+      "word": "absurde",
+      "prompt": "Dans En attendant Godot, l’attente interminable et sans résultat des personnages participe à l’esthétique de l’absurde.",
+      "options": [
+        "non-sens existentiel",
+        "héroïsme",
+        "enchantement"
+      ],
+      "correct": 0,
+      "type": "littéraire",
+      "defs": [
+        "Contraire au bon sens.",
+        "Qui interroge notamment l’absence de sens de l’existence et les limites de la communication."
+      ]
+    },
+    {
+      "word": "épique",
+      "prompt": "Dans La Chanson de Roland, la puissance exceptionnelle du héros contribue au caractère épique du récit.",
+      "options": [
+        "héroïque",
+        "sentimental",
+        "satirique"
+      ],
+      "correct": 0,
+      "type": "littéraire",
+      "defs": [
+        "Mémorable, spectaculaire.",
+        "Qui célèbre ou amplifie des exploits héroïques."
+      ]
+    },
+    {
+      "word": "fantastique",
+      "prompt": "Cette nouvelle est fantastique : notre équipe a remporté le championnat !",
+      "options": [
+        "formidable",
+        "effrayante",
+        "mensongère"
+      ],
+      "correct": 0,
+      "type": "courant",
+      "defs": [
+        "Extraordinaire, formidable.",
+        "Qui fait surgir l’étrange et peut susciter une hésitation entre naturel et surnaturel."
+      ]
+    },
+    {
+      "word": "classique",
+      "prompt": "La recherche de mesure et d’équilibre dans les œuvres de La Fontaine s’inscrit dans une esthétique classique.",
+      "options": [
+        "novatrice et expérimentale",
+        "caractéristique du classicisme",
+        "propre au surréalisme"
+      ],
+      "correct": 1,
+      "type": "littéraire",
+      "defs": [
+        "Traditionnel, habituel.",
+        "Qui se rattache au classicisme."
+      ]
+    },
+    {
+      "word": "classique",
+      "prompt": "Pour préparer cette tarte, il a suivi une recette classique.",
+      "options": [
+        "traditionnelle",
+        "savante",
+        "innovante"
+      ],
+      "correct": 0,
+      "type": "courant",
+      "defs": [
+        "Traditionnel, habituel.",
+        "Qui se rattache au classicisme."
+      ]
+    },
+    {
+      "word": "tragique",
+      "prompt": "Dans Œdipe roi, les efforts du héros pour échapper à la prophétie ne font que contribuer à sa réalisation. Cette situation est tragique.",
+      "options": [
+        "particulièrement émouvante",
+        "marquée par un destin auquel le héros ne peut échapper",
+        "simplement inquiétante"
+      ],
+      "correct": 1,
+      "type": "littéraire",
+      "defs": [
+        "Très grave ou douloureux.",
+        "Qui met en scène l’impuissance face à un destin ou à un conflit sans issue heureuse."
+      ]
+    },
+    {
+      "word": "lyrique",
+      "prompt": "Dans « Le Lac » de Lamartine, l’adresse à la nature participe à l’expression lyrique du regret.",
+      "options": [
+        "scientifique",
+        "ironique",
+        "personnelle et émotive"
+      ],
+      "correct": 2,
+      "type": "littéraire",
+      "defs": [
+        "Enthousiaste, exalté.",
+        "Qui exprime de manière sensible des émotions ou sentiments personnels."
+      ]
+    },
+    {
+      "word": "fantastique",
+      "prompt": "Dans Le Horla, l’incertitude du narrateur sur la présence d’un être invisible relève du registre fantastique.",
+      "options": [
+        "comique",
+        "merveilleux",
+        "marqué par l’irruption inquiétante de l’étrange"
+      ],
+      "correct": 2,
+      "type": "littéraire",
+      "defs": [
+        "Extraordinaire, formidable.",
+        "Qui fait surgir l’étrange et peut susciter une hésitation entre naturel et surnaturel."
+      ]
+    }
+  ],
+  "maximum": 20,
+  "html": "<section id=\"mbf-exp-lex03b\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 5 – Trouver le bon synonyme</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (20 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-lex03b');if(!r)return;const q=[{\"word\":\"pathétique\",\"prompt\":\"Sa tentative de rejeter la faute sur ses collègues était pathétique.\",\"options\":[\"admirable\",\"lamentable\",\"courageuse\"],\"correct\":1,\"type\":\"courant\",\"defs\":[\"Pitoyable, lamentable, dans un emploi péjoratif.\",\"Qui cherche à susciter la compassion ou la pitié.\"]},{\"word\":\"absurde\",\"prompt\":\"Il serait absurde de jeter ces aliments encore consommables.\",\"options\":[\"prudent\",\"insensé\",\"courageux\"],\"correct\":1,\"type\":\"courant\",\"defs\":[\"Contraire au bon sens.\",\"Qui interroge notamment l’absence de sens de l’existence et les limites de la communication.\"]},{\"word\":\"romantique\",\"prompt\":\"Par son refus des conventions esthétiques anciennes, la préface de Cromwell défend une conception romantique du théâtre.\",\"options\":[\"exclusivement amoureuse\",\"caractéristique du romantisme\",\"conforme à la tradition classique\"],\"correct\":1,\"type\":\"littéraire\",\"defs\":[\"Qui évoque l’amour.\",\"Qui se rattache au romantisme.\"]},{\"word\":\"romantique\",\"prompt\":\"Elle trouve très romantique qu’il lui écrive des lettres d’amour.\",\"options\":[\"nostalgique\",\"héroïque\",\"empreint de tendresse amoureuse\"],\"correct\":2,\"type\":\"courant\",\"defs\":[\"Qui évoque l’amour.\",\"Qui se rattache au romantisme.\"]},{\"word\":\"merveilleuse\",\"prompt\":\"Quelle merveilleuse surprise de te retrouver ici !\",\"options\":[\"étrange\",\"agréable\",\"magique au sens propre\"],\"correct\":1,\"type\":\"courant\",\"defs\":[\"Admirable, exceptionnellement agréable.\",\"Qui présente un univers où le surnaturel est admis.\"]},{\"word\":\"merveilleux\",\"prompt\":\"Dans les récits arthuriens, l’intervention de l’enchanteur Merlin relève du merveilleux.\",\"options\":[\"réalisme historique\",\"comique\",\"surnaturel admis\"],\"correct\":2,\"type\":\"littéraire\",\"defs\":[\"Admirable, exceptionnellement agréable.\",\"Qui présente un univers où le surnaturel est admis.\"]},{\"word\":\"épique\",\"prompt\":\"Après trois prolongations, cette finale restera épique dans la mémoire des supporters.\",\"options\":[\"banale\",\"désagréable\",\"mémorable\"],\"correct\":2,\"type\":\"courant\",\"defs\":[\"Mémorable, spectaculaire.\",\"Qui célèbre ou amplifie des exploits héroïques.\"]},{\"word\":\"tragiques\",\"prompt\":\"Les inondations ont eu des conséquences tragiques pour les habitants.\",\"options\":[\"très graves\",\"surprenantes\",\"inévitables\"],\"correct\":0,\"type\":\"courant\",\"defs\":[\"Très grave ou douloureux.\",\"Qui met en scène l’impuissance face à un destin ou à un conflit sans issue heureuse.\"]},{\"word\":\"réaliste\",\"prompt\":\"Dans Le Père Goriot, la représentation de la pension Vauquer témoigne d’une démarche réaliste.\",\"options\":[\"soucieuse de représenter le réel\",\"idéalisée\",\"autobiographique\"],\"correct\":0,\"type\":\"littéraire\",\"defs\":[\"Réalisable, adapté aux contraintes.\",\"Qui cherche à représenter le réel de manière vraisemblable.\"]},{\"word\":\"lyrique\",\"prompt\":\"Le critique gastronomique devient lyrique en évoquant les saveurs de ce dessert.\",\"options\":[\"exalté\",\"objectif\",\"hostile\"],\"correct\":0,\"type\":\"courant\",\"defs\":[\"Enthousiaste, exalté.\",\"Qui exprime de manière sensible des émotions ou sentiments personnels.\"]},{\"word\":\"pathétique\",\"prompt\":\"Dans Les Misérables, la mort de Fantine possède une dimension pathétique.\",\"options\":[\"méprisable\",\"humoristique\",\"propre à susciter la pitié\"],\"correct\":2,\"type\":\"littéraire\",\"defs\":[\"Pitoyable, lamentable, dans un emploi péjoratif.\",\"Qui cherche à susciter la compassion ou la pitié.\"]},{\"word\":\"réaliste\",\"prompt\":\"Avec les économies dont nous disposons, acheter cette maison ne semble pas réaliste.\",\"options\":[\"original\",\"sincère\",\"réalisable\"],\"correct\":2,\"type\":\"courant\",\"defs\":[\"Réalisable, adapté aux contraintes.\",\"Qui cherche à représenter le réel de manière vraisemblable.\"]},{\"word\":\"absurde\",\"prompt\":\"Dans En attendant Godot, l’attente interminable et sans résultat des personnages participe à l’esthétique de l’absurde.\",\"options\":[\"non-sens existentiel\",\"héroïsme\",\"enchantement\"],\"correct\":0,\"type\":\"littéraire\",\"defs\":[\"Contraire au bon sens.\",\"Qui interroge notamment l’absence de sens de l’existence et les limites de la communication.\"]},{\"word\":\"épique\",\"prompt\":\"Dans La Chanson de Roland, la puissance exceptionnelle du héros contribue au caractère épique du récit.\",\"options\":[\"héroïque\",\"sentimental\",\"satirique\"],\"correct\":0,\"type\":\"littéraire\",\"defs\":[\"Mémorable, spectaculaire.\",\"Qui célèbre ou amplifie des exploits héroïques.\"]},{\"word\":\"fantastique\",\"prompt\":\"Cette nouvelle est fantastique : notre équipe a remporté le championnat !\",\"options\":[\"formidable\",\"effrayante\",\"mensongère\"],\"correct\":0,\"type\":\"courant\",\"defs\":[\"Extraordinaire, formidable.\",\"Qui fait surgir l’étrange et peut susciter une hésitation entre naturel et surnaturel.\"]},{\"word\":\"classique\",\"prompt\":\"La recherche de mesure et d’équilibre dans les œuvres de La Fontaine s’inscrit dans une esthétique classique.\",\"options\":[\"novatrice et expérimentale\",\"caractéristique du classicisme\",\"propre au surréalisme\"],\"correct\":1,\"type\":\"littéraire\",\"defs\":[\"Traditionnel, habituel.\",\"Qui se rattache au classicisme.\"]},{\"word\":\"classique\",\"prompt\":\"Pour préparer cette tarte, il a suivi une recette classique.\",\"options\":[\"traditionnelle\",\"savante\",\"innovante\"],\"correct\":0,\"type\":\"courant\",\"defs\":[\"Traditionnel, habituel.\",\"Qui se rattache au classicisme.\"]},{\"word\":\"tragique\",\"prompt\":\"Dans Œdipe roi, les efforts du héros pour échapper à la prophétie ne font que contribuer à sa réalisation. Cette situation est tragique.\",\"options\":[\"particulièrement émouvante\",\"marquée par un destin auquel le héros ne peut échapper\",\"simplement inquiétante\"],\"correct\":1,\"type\":\"littéraire\",\"defs\":[\"Très grave ou douloureux.\",\"Qui met en scène l’impuissance face à un destin ou à un conflit sans issue heureuse.\"]},{\"word\":\"lyrique\",\"prompt\":\"Dans « Le Lac » de Lamartine, l’adresse à la nature participe à l’expression lyrique du regret.\",\"options\":[\"scientifique\",\"ironique\",\"personnelle et émotive\"],\"correct\":2,\"type\":\"littéraire\",\"defs\":[\"Enthousiaste, exalté.\",\"Qui exprime de manière sensible des émotions ou sentiments personnels.\"]},{\"word\":\"fantastique\",\"prompt\":\"Dans Le Horla, l’incertitude du narrateur sur la présence d’un être invisible relève du registre fantastique.\",\"options\":[\"comique\",\"merveilleux\",\"marqué par l’irruption inquiétante de l’étrange\"],\"correct\":2,\"type\":\"littéraire\",\"defs\":[\"Extraordinaire, formidable.\",\"Qui fait surgir l’étrange et peut susciter une hésitation entre naturel et surnaturel.\"]}],defs=[[\"Pathétique\",\"Pitoyable, lamentable, dans un emploi péjoratif.\",\"Qui cherche à susciter la compassion ou la pitié.\"],[\"Romantique\",\"Qui évoque l’amour.\",\"Qui se rattache au romantisme.\"],[\"Tragique\",\"Très grave ou douloureux.\",\"Qui met en scène l’impuissance face à un destin ou à un conflit sans issue heureuse.\"],[\"Fantastique\",\"Extraordinaire, formidable.\",\"Qui fait surgir l’étrange et peut susciter une hésitation entre naturel et surnaturel.\"],[\"Merveilleux\",\"Admirable, exceptionnellement agréable.\",\"Qui présente un univers où le surnaturel est admis.\"],[\"Réaliste\",\"Réalisable, adapté aux contraintes.\",\"Qui cherche à représenter le réel de manière vraisemblable.\"],[\"Classique\",\"Traditionnel, habituel.\",\"Qui se rattache au classicisme.\"],[\"Épique\",\"Mémorable, spectaculaire.\",\"Qui célèbre ou amplifie des exploits héroïques.\"],[\"Lyrique\",\"Enthousiaste, exalté.\",\"Qui exprime de manière sensible des émotions ou sentiments personnels.\"],[\"Absurde\",\"Contraire au bon sens.\",\"Qui interroge notamment l’absence de sens de l’existence et les limites de la communication.\"]],mode='B';let i=0,s=0,c=0,l=0;const stage=r.querySelector('[data-stage]');function el(t,s,p){const e=document.createElement(t);e.textContent=s;p.appendChild(e);return e;}function btn(t,p,fn){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px 14px;margin:6px 3px';b.onclick=fn;return b;}function marked(p,t,w){const k=t.toLowerCase().indexOf(w.toLowerCase());if(k<0){p.textContent=t;return;}p.append(document.createTextNode(t.slice(0,k)));const m=el('strong',t.slice(k,k+w.length),p);m.style.cssText='color:#285c98;background:#dce8f8';p.append(document.createTextNode(t.slice(k+w.length)));}function show(){stage.replaceChildren();if(i===q.length){el('h4','Bilan : '+s+' / '+q.length,stage);if(mode==='B')el('p','Sens courant : '+c+' / 10 — Sens littéraire : '+l+' / 10',stage);defs.forEach(d=>{el('h4',d[0],stage);el('p','Sens courant : '+d[1],stage);el('p','Sens littéraire : '+d[2],stage);});return;}const x=q[i];el('p','Question '+(i+1)+' / '+q.length+' — Score : '+s+' / '+i,stage);const progress=el('progress','',stage);progress.max=q.length;progress.value=i;if(mode==='A')el('h4',x.word,stage);const p=el('p','',stage);marked(p,x.prompt,x.word);const fs=el('fieldset','',stage);el('legend',mode==='A'?'Choisis la phrase':'Choisis le synonyme ou l’expression équivalente',fs);const labels=x.options.map((o,j)=>{const lab=el('label','',fs);lab.style.cssText='display:block;padding:8px';const a=el('input','',lab);a.type='radio';a.name='mbf-exp-lex03b-choice';a.value=j;const span=el('span','',lab);marked(span,' '+o,x.word);return lab;});const b=btn('Vérifier',stage,()=>{const a=fs.querySelector('input:checked');if(!a||b.disabled)return;b.disabled=true;fs.disabled=true;const j=Number(a.value),ok=j===x.correct;s+=Number(ok);if(ok&&x.type==='courant')c++;if(ok&&x.type==='littéraire')l++;progress.value=i+1;labels.forEach((lab,k)=>{if(k===x.correct||k===j)lab.style.background=k===x.correct?'#dcfce7':'#fee2e2';if(mode==='A')el('span',k===x.correct?' — Sens littéraire':' — Sens courant',lab);});el('p',ok?'Bonne réponse !':'Observe la différence de sens.',stage);if(mode==='B')el('p',x.word+' → '+x.options[x.correct]+' (sens '+x.type+')',stage);el('p','Sens courant : '+x.defs[0],stage);el('p','Sens littéraire : '+x.defs[1],stage);btn(i===q.length-1?'Voir mon bilan':'Question suivante',stage,()=>{i++;show();});});b.disabled=true;fs.onchange=()=>{if(!fs.disabled)b.disabled=false;};}r.querySelector('[data-reset]').onclick=()=>{i=0;s=0;c=0;l=0;show();};show();})();</script></section>"
+}
