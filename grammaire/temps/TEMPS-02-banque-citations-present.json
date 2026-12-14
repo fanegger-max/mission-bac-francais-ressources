@@ -2,7 +2,7 @@
  "version": 1,
  "lot": "TEMPS-02",
  "date": "2026-12-14",
- "statut": "banque_partielle",
+ "statut": "banque_complete_a_repartir",
  "exercice": "TEMPS-03 valeurs du présent",
  "regles": [
   "Graphie modernisée pour les éditions anciennes (à valider) ; texte_source conservé.",
@@ -402,6 +402,337 @@
    "remarques": [],
    "statut": "source_verifiee_texte_exact",
    "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-29",
+   "texte": "C’était un Espagnol de l’armée en déroute / Qui se traînait sanglant sur le bord de la route, / Râlant, brisé, livide, et mort plus qu’à moitié, / Et qui disait : « À boire ! à boire par pitié ! » / Mon père, ému, tendit à son housard fidèle / Une gourde de rhum qui pendait à sa selle, / Et dit : « Tiens, donne à boire à ce pauvre blessé. » / Tout à coup, au moment où le housard baissé / Se penchait vers lui, l’homme, une espèce de maure, / Saisit un pistolet qu’il étreignait encore, / Et vise au front mon père en criant : « Caramba ! » / Le coup passa si près, que le chapeau tomba / Et que le cheval fit un écart en arrière.",
+   "texte_source": "(identique)",
+   "reference": "Victor Hugo, La Légende des siècles, « Après la bataille », Hetzel, 1859, t. 2, p. 173-174",
+   "url": "https://fr.wikisource.org/wiki/La_Légende_des_siècles/Après_la_bataille",
+   "verbe_cible": "vise",
+   "valeur_pressentie": "narration au milieu de passés simples ; « Saisit » ambigu (présent ou passé simple)",
+   "serie_pressentie": "violette",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-30",
+   "texte": "Et vise au front mon père en criant : « Caramba ! »",
+   "texte_source": "(identique)",
+   "reference": "Victor Hugo, La Légende des siècles, « Après la bataille », Hetzel, 1859, t. 2, p. 174",
+   "url": "https://fr.wikisource.org/wiki/La_Légende_des_siècles/Après_la_bataille",
+   "verbe_cible": "vise",
+   "valeur_pressentie": "narration",
+   "serie_pressentie": "verte",
+   "remarques": [
+    "sous-extrait de 29 : autre support ; chapeau à rédiger : récit au passé"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-31",
+   "texte": "Dans un chemin montant, sablonneux, malaisé, / Et de tous les côtés au soleil exposé, / Six forts chevaux tiraient un coche. / Femmes, moine, vieillards, tout était descendu. / L’attelage suait, soufflait, était rendu. / Une mouche survient, et des chevaux s’approche ; / Prétend les animer par son bourdonnement ; / Pique l’un, pique l’autre, et pense à tout moment / Qu’elle fait aller la machine.",
+   "texte_source": "DAns un chemin montant, ſablonneux, mal-aiſé, / Et de tous les cotez au Soleil expoſé, / Six forts chevaux tiroient un Coche. / Femmes, Moine, vieillards, tout eſtoit deſcendu. / L’attelage ſuoit, ſouffloit, eſtoit rendu. / Une Mouche ſurvient, & des chevaux s’approche ; / Prétend les animer par ſon bourdonnement ; / Pique l’un, pique l’autre, & penſe à tout moment / Qu’elle fait aller la machine,",
+   "reference": "Jean de La Fontaine, Fables choisies, Denys Thierry et Claude Barbin, 1678, Troisième partie, livre VII, fable VIII « Le Coche et la Mouche », p. 45-46",
+   "url": "https://fr.wikisource.org/wiki/Le_Coche_et_la_Mouche",
+   "verbe_cible": "survient / pique",
+   "valeur_pressentie": "narration après imparfait de description",
+   "serie_pressentie": "violette",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-32",
+   "texte": "Une mouche survient, et des chevaux s’approche.",
+   "texte_source": "Une Mouche ſurvient, & des chevaux s’approche ;",
+   "reference": "Jean de La Fontaine, Fables choisies, Denys Thierry et Claude Barbin, 1678, Troisième partie, livre VII, fable VIII, p. 45",
+   "url": "https://fr.wikisource.org/wiki/Le_Coche_et_la_Mouche",
+   "verbe_cible": "survient",
+   "valeur_pressentie": "narration",
+   "serie_pressentie": "verte",
+   "remarques": [
+    "sous-extrait de 31 : autre support"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-33",
+   "texte": "Comment s’étaient-ils rencontrés ? Par hasard, comme tout le monde. Comment s’appelaient-ils ? Que vous importe ? D’où venaient-ils ? Du lieu le plus prochain. Où allaient-ils ? Est-ce que l’on sait où l’on va ? Que disaient-ils ? Le maître ne disait rien ; et Jacques disait que son capitaine disait que tout ce qui nous arrive de bien et de mal ici-bas était écrit là-haut.",
+   "texte_source": "(identique)",
+   "reference": "Denis Diderot, Jacques le Fataliste et son maître, incipit, éd. J. Assézat et M. Tourneux, Garnier, 1875, t. VI, p. 9",
+   "url": "https://fr.wikisource.org/wiki/Jacques_le_Fataliste_et_son_maître",
+   "verbe_cible": "importe / sait / arrive",
+   "valeur_pressentie": "énonciation (dialogue avec le lecteur) et vérité générale, sur fond d’imparfait",
+   "serie_pressentie": "violette",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-34",
+   "texte": "J’aime ce pays, et j’aime y vivre parce que j’y ai mes racines.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Le Horla », Le Horla, P. Ollendorff, 1895, p. 3",
+   "url": "https://fr.wikisource.org/wiki/Le_Horla_(recueil,_Ollendorff_1895)/Le_Horla",
+   "verbe_cible": "aime",
+   "valeur_pressentie": "enonciation (état qui dure au moment de l’écriture)",
+   "serie_pressentie": "verte",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-35",
+   "texte": "Tu ne le croirois pas peut-être, depuis un mois que je suis ici, je n’y ai encore vu marcher personne. Il n’y a point de gens au monde qui tirent mieux parti de leur machine que les Français ; ils courent, ils volent : les voitures lentes d’Asie, le pas réglé de nos chameaux, les feroient tomber en syncope. Pour moi, qui ne suis point fait à ce train, et qui vais souvent à pied sans changer d’allure, j’enrage quelquefois comme un chrétien.",
+   "texte_source": "(identique, graphie « croirois », « feroient » à moderniser)",
+   "reference": "Montesquieu, Lettres persanes, lettre XXIV (Rica à Ibben), éd. A. Lefèvre, Lemerre, 1873, p. 52",
+   "url": "https://fr.wikisource.org/wiki/Lettres_persanes/Lettre_24",
+   "verbe_cible": "courent / vais / enrage",
+   "valeur_pressentie": "habitude, énonciation et vérité générale à distinguer",
+   "serie_pressentie": "violette",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-36",
+   "texte": "Où vont tous ces enfants dont pas un seul ne rit ? / Ces doux êtres pensifs que la fièvre maigrit ? / Ces filles de huit ans qu’on voit cheminer seules ? / Ils s’en vont travailler quinze heures sous des meules ; / Ils vont, de l’aube au soir, faire éternellement / Dans la même prison le même mouvement.",
+   "texte_source": "(identique)",
+   "reference": "Victor Hugo, Les Contemplations, III, 2 « Melancholia », Nelson, 1911, p. 132-133",
+   "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Melancholia",
+   "verbe_cible": "vont",
+   "valeur_pressentie": "habitude ; effet de dénonciation (généralisation)",
+   "serie_pressentie": "violette",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-37",
+   "texte": "Jamais on ne s’arrête et jamais on ne joue.",
+   "texte_source": "(identique)",
+   "reference": "Victor Hugo, Les Contemplations, III, 2 « Melancholia », Nelson, 1911, p. 133",
+   "url": "https://fr.wikisource.org/wiki/Les_Contemplations/Melancholia",
+   "verbe_cible": "s’arrête",
+   "valeur_pressentie": "habitude",
+   "serie_pressentie": "verte",
+   "remarques": [
+    "même poème que 36 : autre support"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-38",
+   "texte": "Je vis, je meurs : je me brûle et me noie. / J’ai chaud extrême en endurant froidure : / La vie m’est et trop molle et trop dure. / J’ai grands ennuis entremêlés de joie.",
+   "texte_source": "Ie vis, ie meurs : ie me brule et me noye. / I’ay chaut estreme en endurant froidure : / La vie m’est et trop molle et trop dure. / I’ay grans ennuis entremeslez de ioye :",
+   "reference": "Louise Labé, Sonnets, VIII, Élégies et Sonnets, éd. T. de Visan, Sansot, 1910, p. 72",
+   "url": "https://fr.wikisource.org/wiki/Élégies_et_Sonnets/Ie_vis,_ie_meurs_:_ie_me_brule_et_me_noye…",
+   "verbe_cible": "vis / meurs",
+   "valeur_pressentie": "énonciation ; lecture « habitude » ou « vérité de l’état amoureux » défendable",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "œuvre du programme : le moteur contient un module Louise Labé (lecture), compétence distincte"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-39",
+   "texte": "J’accuse le général Mercier de s’être rendu complice, tout au moins par faiblesse d’esprit, d’une des plus grandes iniquités du siècle.",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, « J’accuse… ! », L’Aurore, 13 janvier 1898",
+   "url": "https://fr.wikisource.org/wiki/J’accuse…!",
+   "verbe_cible": "accuse",
+   "valeur_pressentie": "enonciation (l’action s’accomplit en étant dite)",
+   "serie_pressentie": "verte",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-40",
+   "texte": "Souvent, pour s’amuser, les hommes d’équipage / Prennent des albatros, vastes oiseaux des mers.",
+   "texte_source": "(identique)",
+   "reference": "Charles Baudelaire, Les Fleurs du mal, « L’Albatros », Poulet-Malassis et de Broise, 1861, p. 11",
+   "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Albatros",
+   "verbe_cible": "Prennent",
+   "valeur_pressentie": "habitude",
+   "serie_pressentie": "verte",
+   "remarques": [
+    "poème employé en versification (espace enseignant) : compétence distincte"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-41",
+   "texte": "Phédon a les yeux creux, le teint échauffé, le corps sec et le visage maigre ; il dort peu et d’un sommeil fort léger ; il est abstrait, rêveur, et il a avec de l’esprit l’air d’un stupide ; il oublie de dire ce qu’il sait, ou de parler d’événements qui lui sont connus, et, s’il le fait quelquefois, il s’en tire mal. […] il marche doucement et légèrement, il semble craindre de fouler la terre ; il marche les yeux baissés, et il n’ose les lever sur ceux qui passent.",
+   "texte_source": "(identique, coupure signalée)",
+   "reference": "La Bruyère, Les Caractères, « Des biens de fortune », 83, Flammarion, 1880",
+   "url": "https://fr.wikisource.org/wiki/Les_Caractères/Édition_Flammarion_1880/Des_Biens_de_fortune",
+   "verbe_cible": "dort / marche",
+   "valeur_pressentie": "habitude (portrait) ; jumeau naturel de 24 (Giton)",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "24 et 41 dans deux supports différents"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-42",
+   "texte": "Me voilà enfin tranquille à Bruxelles, et je profite de ce petit moment de loisir pour m’entretenir avec vous. Je pars demain pour aller trouver à Aix-la-Chapelle le roi qui a changé deux fois le système de l’Europe.",
+   "texte_source": "(identique)",
+   "reference": "Voltaire, Correspondance, 1742, lettre 1527, Garnier, t. 36, p. 154",
+   "url": "https://fr.wikisource.org/wiki/Correspondance_de_Voltaire/1742/Lettre_1527",
+   "verbe_cible": "profite / pars",
+   "valeur_pressentie": "énonciation et futur proche à distinguer",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "27 est un sous-extrait : autre support"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-43",
+   "texte": "J’aime ce pays, et j’aime y vivre parce que j’y ai mes racines, ces profondes et délicates racines, qui attachent un homme à la terre où sont nés et morts ses aïeux, qui l’attachent à ce qu’on pense et à ce qu’on mange, aux usages comme aux nourritures, aux locutions locales, aux intonations des paysans, aux odeurs du sol, des villages et de l’air lui-même.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Le Horla », Ollendorff, 1895, p. 3-4",
+   "url": "https://fr.wikisource.org/wiki/Le_Horla_(recueil,_Ollendorff_1895)/Le_Horla",
+   "verbe_cible": "aime / attachent",
+   "valeur_pressentie": "énonciation puis vérité générale",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "34 est un sous-extrait : autre support"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-44",
+   "texte": "L’homme n’est qu’un roseau le plus faible de la nature ; mais c’est un roseau pensant. Il ne faut pas que l’univers entier s’arme pour l’écraser. Une vapeur, une goutte d’eau suffit pour le tuer. Mais quand l’univers l’écraserait, l’homme serait encore plus noble que ce qui le tue ; parce qu’il sait qu’il meurt ; et l’avantage que l’univers a sur lui, l’univers n’en sait rien.",
+   "texte_source": "(identique)",
+   "reference": "Blaise Pascal, Pensées, XXIII, 2e éd., Guillaume Desprez, 1670, p. 176",
+   "url": "https://fr.wikisource.org/wiki/Pensées_(Pascal)/2e_éd._Desprez/XXIII",
+   "verbe_cible": "suffit / sait",
+   "valeur_pressentie": "vérité générale, avec conditionnel d’hypothèse en contraste",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "23 est un sous-extrait : autre support"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-45",
+   "texte": "Le bon sens est la chose du monde la mieux partagée ; car chacun pense en être si bien pourvu, que ceux même qui sont les plus difficiles à contenter en toute autre chose n’ont point coutume d’en désirer plus qu’ils en ont.",
+   "texte_source": "(identique)",
+   "reference": "René Descartes, Discours de la méthode, I, éd. V. Cousin, Levrault, 1824, t. I, p. 121",
+   "url": "https://fr.wikisource.org/wiki/Discours_de_la_méthode_(éd._Cousin)/Première_partie",
+   "verbe_cible": "pense / ont coutume",
+   "valeur_pressentie": "vérité générale et habitude ; effet d’ironie possible",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "18 est un sous-extrait : autre support"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-46",
+   "texte": "Le Chêne un jour dit au Roseau : / Vous avez bien sujet d’accuser la Nature. / Un roitelet pour vous est un pesant fardeau. / Le moindre vent qui d’aventure / Fait rider la face de l’eau / Vous oblige à baisser la tête.",
+   "texte_source": "LE Cheſne un jour dit au Rozeau : / Vous avez bien ſujet d’accuſer la Nature. / Un Roitelet pour vous eſt un peſant fardeau. / Le moindre vent qui d’aventure / Fait rider la face de l’eau / Vous oblige à baiſſer la teſte",
+   "reference": "Jean de La Fontaine, Fables choisies, Denys Thierry et Claude Barbin, 1678, t. I, livre I, fable XXII, p. 67",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._Barbin)/1/Le_Chêne_et_le_Roseau",
+   "verbe_cible": "avez / est / oblige",
+   "valeur_pressentie": "énonciation, puis vérité générale ou habitude",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "07 sous-extrait ; 08 même fable : répartir entre supports"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-47",
+   "texte": "Oui, je sors de chez vous fort mal édifiée : / Dans toutes mes leçons j’y suis contrariée ; / On n’y respecte rien, chacun y parle haut, / Et c’est tout justement la cour du roi Pétaud.",
+   "texte_source": "(identique)",
+   "reference": "Molière, Tartuffe, I, 1, v. 9-12, éd. Ch. Louandre, Charpentier, 1910",
+   "url": "https://fr.wikisource.org/wiki/Tartuffe_ou_l’Imposteur/Édition_Louandre,_1910/Texte_entier",
+   "verbe_cible": "sors / parle",
+   "valeur_pressentie": "passé proche puis habitude",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "26 sous-extrait : autre support"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-48",
+   "texte": "Je trône dans l’azur comme un sphinx incompris ; / J’unis un cœur de neige à la blancheur des cygnes ; / Je hais le mouvement qui déplace les lignes, / Et jamais je ne pleure et jamais je ne ris.",
+   "texte_source": "(identique)",
+   "reference": "Charles Baudelaire, Les Fleurs du mal, « La Beauté », 1857, p. 46-47",
+   "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(éd._1857)/La_Beauté",
+   "verbe_cible": "trône / hais",
+   "valeur_pressentie": "énonciation (caractérisation) ou vérité générale",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "dernier vers vérifié le 14/12/2026"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-49",
+   "texte": "Que je ne consens pas de quitter ce que j’aime / Pour aller loin de Rome écouter d’autres vœux. / Vivez, et faites-vous un effort généreux. / Sur Titus et sur moi réglez votre conduite : / Je l’aime, je le fuis ; Titus m’aime, il me quitte ; / Portez loin de mes yeux vos soupirs et vos fers.",
+   "texte_source": "voir page source",
+   "reference": "Jean Racine, Bérénice, V, 7, Firmin-Didot, 1854",
+   "url": "https://fr.wikisource.org/wiki/Bérénice_(éditions_Didot,_1854)",
+   "verbe_cible": "consens / fuis",
+   "valeur_pressentie": "énonciation ; paradoxe produit par les présents juxtaposés",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "28 sous-extrait : autre support ; début de phrase tronqué (« Que… ») : prévoir un chapeau"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-50",
+   "texte": "Répondez donc enfin, ou bien je me retire. / — Ah ! de grâce, un moment, souffrez que je respire. / Je sors de chez un fat qui, pour m’empoisonner, / Je pense, exprès chez lui m’a forcé de dîner.",
+   "texte_source": "voir page source",
+   "reference": "Nicolas Boileau, Satires, III, Œuvres poétiques, Imprimerie générale, 1872",
+   "url": "https://fr.wikisource.org/wiki/Boileau_-_Œuvres_poétiques/Satires/Satire_III",
+   "verbe_cible": "retire / sors",
+   "valeur_pressentie": "futur proche (« je me retire ») et passé proche (« je sors »)",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "25 sous-extrait : autre support ; tiret ajouté pour marquer le changement de locuteur (l’édition porte « RéP. »)"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
+  },
+  {
+   "id": "temps-cand-pres-51",
+   "texte": "Il faut autant qu’on peut obliger tout le monde. / On a souvent besoin d’un plus petit que soi. / De cette vérité deux fables feront foi, / Tant la chose en preuves abonde.",
+   "texte_source": "voir page source",
+   "reference": "Jean de La Fontaine, Fables choisies, Barbin, 1678, t. I, livre II, fable XI « Le Lion et le Rat », p. 109",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._Barbin)/1/Le_Lion_et_le_Rat",
+   "verbe_cible": "faut / a / abonde",
+   "valeur_pressentie": "vérité générale, avec futur d’annonce",
+   "serie_pressentie": "violette",
+   "remarques": [
+    "01 sous-extrait : autre support"
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (API parse), texte comparé"
   }
  ],
  "controle_corpus": {
@@ -409,5 +740,16 @@
   "base": "corpus/index.json (338 entrées) + TEMPS-02-controle-doublons.json (170)",
   "resultat": "3 rapprochements : 09/10 inclusion interne connue ; 15 et 16 inclusions dans GRAM-04 (compétence distincte)",
   "limites": "index partiel ; autres modules du moteur (lyrisme, figures) non indexés ; quasi-doublons non détectés"
+ },
+ "bilan": {
+  "verte": 27,
+  "violette": 24,
+  "besoin": "24 verte + 24 violette (deux supports)",
+  "reserve": [
+   "15",
+   "16 (réemploi GRAM-04)"
+  ],
+  "equilibre_valeurs_verte": "vérité générale 10, énonciation 8, habitude 4, passé proche 2, futur proche 1, narration 2 ; à rééquilibrer à la répartition (la bleue compensera passé/futur proche)",
+  "auteurs": "La Fontaine, Corneille, Racine, Molière, Boileau, Pascal, Descartes, La Rochefoucauld, La Bruyère, Montaigne, Labé, Montesquieu, Voltaire, Diderot, Hugo, Baudelaire, Maupassant, Zola"
  }
 }
