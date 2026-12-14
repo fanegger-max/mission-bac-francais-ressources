@@ -18,7 +18,8 @@ Avant toute demande Codex, consulter ce registre et la fiche du chantier concern
 
 **Dernière version complète, installée au laboratoire le 14 décembre 2026 (ERGO-R53) :**
 - moteur : branche `consolidation/moteur-20261214`, commit `3daea04` ;
-- manifeste INFRA : branche `consolidation/moteur-20261214`, commit `8e87e26`.
+- manifeste INFRA : branche `consolidation/moteur-20261214`, commit `8e87e26` ;
+- extension INFRA installée : cette base, avec en plus la correction de l'identifiant de connexion, branche `rev-comptes/identifiant-connexion`, commit `e8ed2fd`. Elle a été installée le 14 décembre 2026 et ne touche que deux fichiers. La prochaine installation INFRA part de cette branche.
 
 Elle contient :
 - ERGO-03.2 jusqu'à R50 ;
@@ -780,7 +781,7 @@ Ces validations se font séparément.
 2. **Système d'avatars :** AVATAR-07.
 
 **Toujours ouvert :**
-- connexion avec le nouveau compte de l'enseignante : diagnostiquée, ce n'est pas une régression. Le préfixe `mbf_test_` a été tapé dans le choix d'identifiant et s'est donc retrouvé doublé ; le compte est intact. La correction est préparée sur la branche INFRA `rev-comptes/identifiant-connexion` (`47c2652`). Elle est testée hors laboratoire et n'est pas installée ;
+- connexion avec le nouveau compte de l'enseignante : diagnostiquée, ce n'est pas une régression. Le préfixe `mbf_test_` a été tapé dans le choix d'identifiant et s'est donc retrouvé doublé ; le compte est intact. La correction (branche INFRA `rev-comptes/identifiant-connexion`, `e8ed2fd`) a été installée au laboratoire après accord, vérification des modifications concurrentes et sauvegarde complète `mbf-laboratoire-sauvegarde-rev-comptes-identifiant`. La recette réussit à 9/9 et l'empreinte V7 est conforme. Le compte est joignable par l'identifiant tapé à l'inscription comme par l'identifiant complet. La connexion réelle reste à confirmer par l'enseignante ;
 - réserve sur la récupération des comptes ;
 - VERS-07, VERS-08B et VERS-09 en aperçu.
 
