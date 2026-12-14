@@ -1,6 +1,6 @@
 # AVATAR — Personnalisation et motivation pédagogique
 Date : 14 décembre 2026.
-Statut : AVATAR-01 terminé (style A) ; AVATAR-02, AVATAR-03 et AVATAR-04 validés le 14 décembre 2026 ; AVATAR-07 lancé le même jour : intégration au moteur dans la branche dédiée `avatar/07-integration` du dépôt moteur, testée dans l'émulateur. Elle n'est pas installée au laboratoire (en attente d'accord) ; aucune fusion, aucune mise en ligne.
+Statut : AVATAR-01 terminé (style A) ; AVATAR-02, AVATAR-03 et AVATAR-04 validés le 14 décembre 2026 ; AVATAR-07 installé au laboratoire le 14 décembre 2026 (moteur `avatar/07-integration-r51`, INFRA `avatar/07-integration`), en attente de la recette personnelle de l'enseignante ; aucune fusion, aucune mise en ligne.
 Priorité actuelle : finalisation ergonomique et pédagogique du moteur.
 
 ## Objectifs
@@ -122,3 +122,20 @@ Aucune intégration n'est faite et aucune fusion n'a lieu.
 - **Intégration publique :** aucune fusion, aucune mise en ligne.
 
 **Décision de l'enseignante (14 décembre 2026) :** AVATAR-07 sera installé au laboratoire **après** sa recette personnelle d'ERGO-03.2. D'ici là, rien n'est installé et le manifeste INFRA n'est pas modifié.
+
+**Nouvelle décision de l'enseignante (14 décembre 2026) :** finalement, installation d'AVATAR-07 tout de suite, sans attendre la recette ERGO-03.2.
+
+### AVATAR-07 — installation au laboratoire (14 décembre 2026)
+
+- **Écart constaté et corrigé avant l'installation :** ERGO-R51 (catalogue Lexique, moteur 3f9965f) avait été installé au laboratoire entre-temps. Installer la branche `avatar/07-integration`, construite sur 0b450ca, aurait retiré R51. AVATAR-07 a donc été reporté sur R51 dans une nouvelle branche `avatar/07-integration-r51` (2377c76). Le seul conflit, la version des scripts dans `index.html`, a été résolu en gardant R51. L'ancienne branche reste en place.
+- **INFRA :** branche dédiée `avatar/07-integration`, partie de dad6fd4 (le moteur y est épinglé, avec les tests et les résultats). La branche ERGO d'INFRA n'est pas modifiée.
+- **Émulateur, moteur combiné :** AVATAR-07 16/16 ; non-régression ERGO-03.2 38/38 et ERGO-R51 14/14.
+- **Laboratoire :**
+  - code d'inscription désactivé ;
+  - sauvegarde complète `mbf-laboratoire-sauvegarde-avatar07` ;
+  - seuls les 9 fichiers d'AVATAR-07 ont été installés ;
+  - vérification V7 réussie avant et après la recette ;
+  - recette ciblée 8/8 (création, déconnexion puis reconnexion, retrait de l'avatar, téléphone, suppression du compte), nettoyage complet ;
+  - nouveau code d'inscription généré, transmis hors du dépôt.
+- **Effet sur la recette ERGO-03.2 :** le laboratoire porte désormais ERGO-03.2, R51 et AVATAR-07. La carte « Mon avatar » apparaît sous le tableau de bord.
+- **Prochaine étape :** recette personnelle de l'enseignante.
