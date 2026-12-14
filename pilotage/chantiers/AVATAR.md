@@ -1,6 +1,6 @@
 # AVATAR — Personnalisation et motivation pédagogique
 Date : 14 décembre 2026.
-Statut : idée archivée, non prioritaire, aucun développement autorisé.
+Statut : AVATAR-01 ouvert le 14 décembre 2026 à 9 h 11, sur autorisation explicite de l'utilisatrice (démarrage différé). Conception et aperçu seulement, dans la branche dédiée `avatar/01-createur` ; aucune intégration. Les autres lots restent soumis à demande explicite.
 Priorité actuelle : finalisation ergonomique et pédagogique du moteur.
 
 ## Objectifs
@@ -26,3 +26,17 @@ Aucun achat, aucune pénalité d'inactivité, aucune obligation quotidienne, auc
 - AVATAR-08 : étude d'équité et de confidentialité des ligues et défis coopératifs, puis expérimentation seulement après accord.
 
 Reprise uniquement sur demande explicite, après les priorités actuelles. Aucun changement technique, aucune installation ni mise en production. Les nombres d'options, noms de ligues et conditions de récompenses restent à définir et valider.
+
+## Suivi des lots
+
+### AVATAR-01 — charte graphique et calques (14 décembre 2026, aperçu de conception)
+
+- **Résultat :** prototype interactif autonome du créateur d'avatar, dans la branche `avatar/01-createur` : `composants/experimental/avatar/AVATAR-01-createur.html`, avec sa note `README.md`.
+- **Choix proposés :** visage, peau, sourcils, expression, coiffure, couleurs des cheveux et des yeux, lunettes, couvre-chef dont un foulard, tenues de base, accessoires, décors.
+- **Trois propositions graphiques sur les mêmes calques :** A pastel doux (charte du moteur), B trait encré, C nuit néon.
+- **Récompenses à venir :** visibles et verrouillées, avec leur famille de trophées et un niveau indicatif. Les neuf familles sont représentées. Les conditions ne sont pas définies (AVATAR-04).
+- **Architecture :** catalogue déclaratif, rendu SVG par calques dans un ordre fixe, trois emplacements d'accessoires, données `mbf-avatar/1` validées par `validateAvatar`.
+- **Validation pédagogique :** en attente. Choix du style, nombre d'options, intitulés et familles des récompenses à valider par l'enseignante.
+- **Tests techniques :** Edge isolé (INFRA-TEST-NAV-01), fichier local, requêtes extérieures bloquées : 11/11 réussis.
+- **Intégration :** aucune. Composants communs, trophées existants, stockage et moteur non modifiés. Aucun enregistrement, aucune fusion, aucune mise en ligne.
+- **Prochain lot (sur demande) :** AVATAR-02, créateur d'avatar, après le choix du style.
