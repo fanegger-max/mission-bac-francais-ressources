@@ -81,8 +81,8 @@ Date : 14 décembre 2026. Branche dédiée : `avatar/01-createur`. Statut : **ap
 
 - **Rien n'est enregistré.** La persistance passera par le mécanisme existant du compte (PERSIST), sans nouveau stockage. C'est l'objet d'AVATAR-07, après vérification des contrats et de la suppression du compte.
 - **Rien n'est modifié** : composants communs, trophées existants, stockage et moteur restent intacts.
+- **Style retenu par l'enseignante (14 décembre 2026) :** A · Pastel doux. Les styles B et C restent dans le prototype seulement comme trace de la comparaison.
 - **À valider par l'enseignante :**
-  - le style graphique (A, B ou C, ou un mélange) ;
   - le nombre et la nature des options ;
   - les intitulés des récompenses et leurs familles ;
   - les niveaux indicatifs.
