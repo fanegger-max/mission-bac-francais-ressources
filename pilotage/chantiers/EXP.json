@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-LEX.03.A/B — sens courant/littéraire et synonymes validés et publiés",
-  "prochain_lot": "EXP-LEX.03.C — employer les termes littéraires en contexte inédit, aperçu site",
+  "dernier_lot": "EXP-LEX.04.A — réel, réaliste, fictif, vraisemblable validé et publié",
+  "prochain_lot": "EXP-LEX.04.B — irréaliste, irréel, surréaliste, surnaturel, onirique : aperçu site",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -147,7 +147,21 @@
       "relecture": "exacte",
       "limites": "navigateur et variantes proches non testés",
       "regles": "contextes renouvelés; synonymes accessibles; tragique courant gravité, littéraire impuissance"
+    },
+    "EXP-LEX.04.A": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-LEX-04-A-site.json",
+      "wordpress": [
+        2759,
+        2668
+      ],
+      "statique": "JS compilé, 10 questions, aucun doublon exact index",
+      "relecture": "exacte",
+      "limites": "navigateur et variantes proches non testés; schéma adapté en HTML"
+    },
+    "EXP-LEX.03.C": {
+      "statut": "abandonné sur décision pédagogique : éviter duplication tonalités"
     }
   },
-  "publication": "11 exercices / 110 questions sur site, dont 5 / 60 vocabulaire; moteur et enseignant inchangés"
+  "publication": "12 exercices / 120 questions sur site, dont 6 / 70 vocabulaire; moteur et enseignant inchangés"
 }
