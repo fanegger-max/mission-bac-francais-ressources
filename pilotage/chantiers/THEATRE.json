@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.32 — dixième paire candidate silences",
-  "prochain_lot": "TH-03.B.33 — deuxième paire indications sonores",
+  "dernier_lot": "TH-03.B.33 — onzième paire candidate sonore",
+  "prochain_lot": "TH-03.B.34 — dernière paire rapports de force",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1528,6 +1528,32 @@
       },
       "source_verification": "Passages visibles dans les transcriptions Wikisource, pages numérisées 78 et 152. Titre précis Bataille à identifier.",
       "limites": "Pas de fac-similé, variantes proches, exclusions, catalogues, ni recette applicative. Aperçu conversationnel, validation globale en attente."
+    },
+    "TH_03_B_33": {
+      "statut": "paire_candidate_apercu",
+      "corpus_candidats": [
+        {
+          "id": "TH-03-B-11-M",
+          "texte": "Bruit de cloches au loin. Doña Sol, se levant effarée. Le tocsin ! Entends-tu ? le tocsin !",
+          "source": "https://fr.wikisource.org/wiki/Hernani_(Hetzel,_1889)/Texte_entier"
+        },
+        {
+          "id": "TH-03-B-11-E",
+          "texte": "(On entend un bruit de chevaux.) La Gouvernante. Voilà des chevaux qui passent ; c’est le roi en personne.",
+          "source": "https://fr.wikisource.org/wiki/Page:Musset_-_On_ne_badine_pas_avec_l%27amour,_1884.djvu/141"
+        }
+      ],
+      "controle": {
+        "index_sha": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "textes_comparables": 338,
+        "matches": [
+          [],
+          []
+        ],
+        "methode": "inclusion normalisée simple"
+      },
+      "source_verification": "Passages visibles dans les résultats Wikisource; Hernani transcription avec répétition de vers liée au rendu, mise en page à vérifier; Fantasio page 141 conforme au fac-similé selon Wikisource.",
+      "limites": "Localisation acte/scène à compléter, variantes, exclusions, catalogues et recette non contrôlés; difficulté du repérage Fantasio à renforcer; aperçu uniquement."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
