@@ -38,11 +38,14 @@ const LOT=process.env.LOT||'03';const DON=JSON.parse(require('fs').readFileSync(
      await p.click('#valVerbes');await p.click('#revVerbes');
    } else {for(const k of verbes)await p.click(`.tok[data-k="${k}"]`);await p.click('#valVerbes');}
    if(q.temps)await p.click(`input[name=temps][value="${q.temps}"]`);
-   const vals=err?VALS.filter(v=>!q.acceptees.flat().includes(v)).slice(0,1):q.acceptees[q.acceptees.length-1];
+   let vals=err?VALS.filter(v=>!q.acceptees.flat().includes(v)).slice(0,1):q.acceptees[q.acceptees.length-1];
+   // toutes les valeurs acceptées (deux lectures) : l’erreur porte sur les indices (un indice incorrect seul)
+   const sansFaux=err&&!vals.length;if(sansFaux)vals=q.acceptees[0];
    for(const v of vals)await p.click(`input[name=valeur][value="${v}"]`);
    const groupes=err?q.acceptees[0]:vals;
    const ind=q.indices.filter(o=>o.role==='obligatoire'&&o.groups.some(g=>groupes.includes(g)));
    const pris=[];for(const g of groupes){const o=ind.find(o=>o.groups.includes(g));if(o&&!pris.includes(o.id))pris.push(o.id);}
+   if(sansFaux)pris.splice(0,pris.length,q.indices.find(o=>o.role==='incorrect').id);
    for(const id of pris)await p.click(`input[name=indice][value="${id}"]`);
    if(q.interpretation){const a=q.interpretation.acceptees[q.interpretation.acceptees.length-1];for(const id of a)await p.click(`input[name=interp][value="${id}"]`);}
    await p.click('#valAnalyse');

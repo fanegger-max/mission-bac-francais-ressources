@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Temps composés : antériorité, état résultant</title>
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.55 system-ui,sans-serif;background:#f6f7fa;color:#263344;margin:0;--accent:#50785b;--pale:#e5efe5}
+main{max-width:800px;margin:24px auto;padding:18px}
+header,section{background:#fff;border-radius:14px;padding:20px;margin-bottom:14px;border:1px solid #e0e4ea}
+h1{font-size:25px;margin:0}h2{font-size:19px;margin:0 0 8px}h3{font-size:16px;margin:18px 0 6px}
+button{font:inherit;border:0;border-radius:9px;padding:10px 16px;cursor:pointer;background:var(--accent);color:#fff}
+button.secondary{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,.tok:focus-visible,label:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+label{display:flex;gap:10px;align-items:flex-start;border:1px solid #dce1e8;border-radius:8px;padding:9px;margin:6px 0;cursor:pointer}
+input{accent-color:var(--accent);margin-top:5px}
+small{display:block;color:#526174}
+.serie{color:var(--accent);font-weight:600}
+.chapeau{font-style:italic;color:#3d4b5e;margin:0 0 8px}
+.texte{background:var(--pale);padding:16px;border-radius:10px;font-size:18px;line-height:2}
+.ref{font-size:14px;color:#526174;margin:6px 0 0;text-align:right}
+.tok{display:inline;border-radius:3px;padding:2px 0;cursor:pointer}
+.tok:hover{box-shadow:0 0 0 1px var(--accent)}
+.tok.sel{background:var(--accent);color:#fff;box-shadow:0 0 0 2px var(--accent)}
+.tok.cible{background:#fff;box-shadow:0 0 0 2px var(--accent);font-weight:600;cursor:default}
+.tok.fixe{cursor:default}.tok.fixe:hover{box-shadow:none}.tok.cible:hover{box-shadow:0 0 0 2px var(--accent)}
+.tok.ok{background:#cfe6cf;box-shadow:0 0 0 2px #cfe6cf}.tok.ko{background:#f2c9c9;box-shadow:0 0 0 2px #f2c9c9}.tok.manque{outline:2px dashed #b04a4a;outline-offset:1px}
+.etape{border-left:4px solid var(--accent);padding-left:12px;margin:16px 0}
+.etape.verrou{opacity:.55}
+.aide{background:#f3f0e6;border-radius:8px;padding:8px 12px;margin:6px 0;font-size:15px}
+.good{background:#dfeadf;border-radius:8px;padding:10px 12px;margin:6px 0}
+.bad{background:#f5dada;border-radius:8px;padding:10px 12px;margin:6px 0}
+.neutre{background:#eef1f5;border-radius:8px;padding:10px 12px;margin:6px 0}
+.memo{background:var(--pale);border-radius:10px;padding:12px 14px;margin-top:12px}
+.memo p{margin:6px 0 0}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+table{border-collapse:collapse;width:100%;margin-top:8px}td,th{border:1px solid #dce1e8;padding:6px 8px;text-align:left;font-size:15px;vertical-align:top}
+progress{width:100%;accent-color:var(--accent)}
+</style>
+<main>
+<header>
+  <small>🚀 Mission Bac Français · Grammaire</small>
+  <h1>Temps composés : antériorité, état résultant</h1>
+  <p class="serie">Série verte ★★</p>
+</header>
+<section id="app" aria-live="polite"></section>
+</main>
+<script>
+function evaluateJustification({policy,options,selected,groups=[]}) {
+ const policies=['exacte','souple','couverture'];
+ if(!policies.includes(policy)||!Array.isArray(options)||!Array.isArray(selected)||!Array.isArray(groups)) throw Error('Configuration invalide');
+ const roles=['obligatoire','facultatif','non_pertinent','incorrect'];
+ const ids=options.map(o=>o.id);
+ if(ids.some(id=>typeof id!=='string'||!id)||new Set(ids).size!==ids.length||options.some(o=>!roles.includes(o.role))) throw Error('Indices invalides');
+ if(new Set(selected).size!==selected.length||selected.some(id=>!ids.includes(id))) throw Error('Sélection invalide');
+ if(policy==='couverture'&&(!groups.length||new Set(groups).size!==groups.length||groups.some(g=>!options.some(o=>o.role==='obligatoire'&&Array.isArray(o.groups)&&o.groups.includes(g))))) throw Error('Couverture invalide');
+ if(policy!=='couverture'&&!options.some(o=>o.role==='obligatoire')) throw Error('Aucun indice obligatoire');
+ const chosen=new Set(selected);
+ const forbidden=options.filter(o=>chosen.has(o.id)&&(o.role==='incorrect'||o.role==='non_pertinent'||(policy==='exacte'&&o.role==='facultatif'))).map(o=>o.id);
+ const missing=policy==='couverture'?groups.filter(g=>!options.some(o=>chosen.has(o.id)&&o.role==='obligatoire'&&o.groups?.includes(g))):options.filter(o=>o.role==='obligatoire'&&!chosen.has(o.id)).map(o=>o.id);
+ const ok=missing.length===0&&forbidden.length===0;
+ return {ok,score:Number(ok),max:1,missing,forbidden,details:options.map(o=>({id:o.id,role:o.role,selected:chosen.has(o.id),explanation:o.explanation??null}))};
+}
+
+const VALEURS=[["anteriorite", "Antériorité (action achevée avant une autre)"], ["etat_resultant", "État résultant (situation laissée par l’action achevée)"]].map(([id,l])=>({id,l}));
+const DONNEES={"serie":"verte","questions":[{"chapeau":"Les voyageurs ont partagé le repas de Boule de Suif dans la diligence. La nuit tombe.","tokens":["La","conversation","continua","quelque","temps",",","un","peu","refroidie","néanmoins","depuis","qu’","on","avait","fini","de","manger","."],"espaces":[0,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,0],"verbes":[[2],[13,14]],"facultatifs":[],"cible":13,"cibleKs":[13,14],"temps":null,"acceptees":[["anteriorite"],["etat_resultant"],["anteriorite","etat_resultant"]],"erreursValeur":{},"indices":[{"id":"i2","l":"« un peu refroidie » : le texte décrit l’ambiance qui résulte de la fin du repas.","role":"obligatoire","groups":["etat_resultant"],"explanation":"Indice décisif : il permet d’établir la valeur « état résultant »."},{"id":"i3","l":"« quelque temps » indique la durée.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i1","l":"« depuis qu’ » : le repas est fini avant le moment où la conversation se refroidit.","role":"obligatoire","groups":["anteriorite"],"explanation":"Indice décisif : il permet d’établir la valeur « antériorité »."},{"id":"i4","l":"On finit de manger après la conversation.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."}],"aides":{"verbes":["Il y a deux verbes conjugués ; l’un est à un temps composé.","« refroidie » est un participe employé comme adjectif ; « manger » est un infinitif."],"analyse":["Quelle action a lieu en premier ?","Quelle est l’ambiance dans la voiture après le repas ?"]},"memo":["Temps composé d’antériorité : l’action est achevée avant une autre action ou un autre moment, exprimé par le temps simple correspondant (passé composé et présent, plus-que-parfait et imparfait ou passé simple, passé antérieur et passé simple). Indices : quand, lorsque, dès que, après que, aussitôt que, déjà.","Temps composé d’état résultant : l’action est achevée et le texte en montre le résultat, la situation qu’elle a laissée au moment dont on parle (Il a vieilli : il marche avec une canne). Indices : maintenant, déjà, la description de l’état obtenu."],"reference":"Guy de Maupassant, « Boule de suif » (1880)","autp":"au <b>plus-que-parfait<\/b>"},{"chapeau":"Fin d’un poème écrit en prison. Le poète entend, par la fenêtre, la vie paisible de la ville, puis s’adresse à lui-même.","tokens":["—","Qu’","as","-tu","fait",",","ô","toi","que","voilà","\n","Pleurant","sans","cesse",",","\n","Dis",",","qu’","as","-tu","fait",",","toi","que","voilà",",","\n","De","ta","jeunesse","?"],"espaces":[0,1,0,0,1,0,1,1,1,1,0,1,1,1,0,0,1,0,1,0,0,1,0,1,1,1,0,0,1,1,1,1],"verbes":[[2,4],[16],[19,21]],"facultatifs":[],"cible":2,"cibleKs":[2,4],"temps":null,"acceptees":[["etat_resultant"]],"erreursValeur":{"anteriorite":"Aucune action n’est présentée comme venant après celle-ci : le texte montre la situation qu’elle a laissée."},"indices":[{"id":"i4","l":"Le poète parle de ce qu’il fera de sa jeunesse.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i3","l":"« Dis » est à l’impératif.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i2","l":"« ô toi que voilà » montre le poète tel qu’il est au moment où il parle.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i1","l":"« Pleurant sans cesse » : le poète constate ce qu’il est devenu et ce qui reste de sa jeunesse.","role":"obligatoire","groups":["etat_resultant"],"explanation":"Indice décisif : il permet d’établir la valeur « état résultant »."}],"aides":{"verbes":["Il y a trois verbes conjugués ; l’un est à l’impératif.","« -tu » est le sujet inversé ; « voilà » n’est pas un verbe conjugué."],"analyse":["Où en est le poète au moment où il parle ?","La question porte-t-elle sur l’ordre des actions ou sur leur résultat ?"]},"memo":["Temps composé d’état résultant : l’action est achevée et le texte en montre le résultat, la situation qu’elle a laissée au moment dont on parle (Il a vieilli : il marche avec une canne). Indices : maintenant, déjà, la description de l’état obtenu."],"reference":"Paul Verlaine, « Le ciel est, par-dessus le toit… », Sagesse (1881)","autp":"au <b>passé composé<\/b>"},{"chapeau":"Fortunato, dix ans, a livré aux soldats le bandit Gianetto, qu’il avait d’abord caché, en échange d’une montre. Le bandit vient d’être capturé.","tokens":["Gianetto",",","couché","par","terre","et","lié","comme","un","fagot",",","tourna","la","tête","vers","Fortunato","qui","s’","était","rapproché","."],"espaces":[0,0,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,0,1,0],"verbes":[[11],[18,19]],"facultatifs":[],"cible":18,"cibleKs":[18,19],"temps":null,"acceptees":[["anteriorite"]],"erreursValeur":{"etat_resultant":"Le texte ne s’arrête pas sur une situation obtenue : il situe cette action avant une autre."},"indices":[{"id":"i4","l":"Fortunato s’approche après que le bandit a tourné la tête.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i3","l":"« comme un fagot » est une comparaison.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i1","l":"L’enfant s’est approché avant que le bandit tourne la tête vers lui.","role":"obligatoire","groups":["anteriorite"],"explanation":"Indice décisif : il permet d’établir la valeur « antériorité »."},{"id":"i2","l":"« tourna » est au passé simple : c’est l’action de référence.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."}],"aides":{"verbes":["Il y a deux verbes conjugués ; l’un est à un temps composé.","« couché » et « lié » sont des participes sans auxiliaire."],"analyse":["Quelle action a lieu en premier ?","Pourquoi le bandit peut-il voir l’enfant ?"]},"memo":["Temps composé d’antériorité : l’action est achevée avant une autre action ou un autre moment, exprimé par le temps simple correspondant (passé composé et présent, plus-que-parfait et imparfait ou passé simple, passé antérieur et passé simple). Indices : quand, lorsque, dès que, après que, aussitôt que, déjà."],"reference":"Prosper Mérimée, « Mateo Falcone » (1829)","autp":"au <b>plus-que-parfait<\/b>"},{"chapeau":"Gervaise attend Lantier à sa fenêtre. Son voisin Coupeau, un ouvrier, est venu lui parler, puis il est parti.","tokens":["Gervaise",",","dès","qu’","il","se","fut","éloigné",",","se","remit","à","la","fenêtre","."],"espaces":[0,0,1,1,0,1,1,1,0,1,1,1,1,1,0],"verbes":[[6,7],[10]],"facultatifs":[],"cible":6,"cibleKs":[6,7],"temps":null,"acceptees":[["anteriorite"]],"erreursValeur":{"etat_resultant":"Le passé antérieur ne décrit pas une situation : il marque une action achevée juste avant une autre, au passé simple."},"indices":[{"id":"i1","l":"« dès qu’ » : Coupeau s’éloigne juste avant que Gervaise retourne à la fenêtre.","role":"obligatoire","groups":["anteriorite"],"explanation":"Indice décisif : il permet d’établir la valeur « antériorité »."},{"id":"i2","l":"« se remit » est au passé simple : c’est l’action de référence.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i3","l":"« à la fenêtre » indique le lieu.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i4","l":"Gervaise se remet à la fenêtre avant le départ de Coupeau.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."}],"aides":{"verbes":["Il y a deux verbes conjugués ; l’un est à un temps composé.","« se » fait partie du verbe pronominal « s’éloigner »."],"analyse":["Quelle action vient en premier ?","Que signifie « dès que » ?"]},"memo":["Temps composé d’antériorité : l’action est achevée avant une autre action ou un autre moment, exprimé par le temps simple correspondant (passé composé et présent, plus-que-parfait et imparfait ou passé simple, passé antérieur et passé simple). Indices : quand, lorsque, dès que, après que, aussitôt que, déjà."],"reference":"Émile Zola, L’Assommoir (1877), chapitre I","autp":"au <b>passé antérieur<\/b>"},{"chapeau":"La diligence des voyageurs avance dans la neige. La nuit est tombée.","tokens":["Le","cocher","avait","allumé","ses","lanternes",".","Elles","éclairaient","d’","une","lueur","vive","un","nuage","de","buée","au-dessus","de","la","croupe","en","sueur","des","timoniers",",","et",",","des","deux","côtés","de","la","route",",","la","neige","qui","semblait","se","dérouler","sous","le","reflet","mobile","des","lumières","."],"espaces":[0,1,1,1,1,1,0,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,0,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,0],"verbes":[[2,3],[8],[38]],"facultatifs":[],"cible":2,"cibleKs":[2,3],"temps":null,"acceptees":[["etat_resultant"]],"erreursValeur":{"anteriorite":"Aucune action n’est présentée comme venant après celle-ci : le texte montre la situation qu’elle a laissée."},"indices":[{"id":"i1","l":"« Elles éclairaient » : le texte décrit les lanternes allumées et la lumière qu’elles répandent.","role":"obligatoire","groups":["etat_resultant"],"explanation":"Indice décisif : il permet d’établir la valeur « état résultant »."},{"id":"i3","l":"« les timoniers » désigne les chevaux attelés près du timon.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i4","l":"Le cocher allume ses lanternes après qu’elles ont éclairé la route.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"Le tableau qui suit est à l’imparfait de description.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."}],"aides":{"verbes":["Il y a trois verbes conjugués ; l’un est à un temps composé.","« se dérouler » est un infinitif."],"analyse":["Que voit-on sur la route au moment décrit ?","Le verbe situe-t-il une action avant une autre ou installe-t-il une situation ?"]},"memo":["Temps composé d’état résultant : l’action est achevée et le texte en montre le résultat, la situation qu’elle a laissée au moment dont on parle (Il a vieilli : il marche avec une canne). Indices : maintenant, déjà, la description de l’état obtenu."],"reference":"Guy de Maupassant, « Boule de suif » (1880)","autp":"au <b>plus-que-parfait<\/b>"},{"chapeau":"Au lavoir, Gervaise voit entrer Virginie, une femme qu’elle soupçonne d’être liée à Lantier, son compagnon. Virginie cherche quelqu’un des yeux.","tokens":["[…]","quand","elle","eut","aperçu","Gervaise",",","elle","vint","passer","près","d’","elle",",","raide",",","insolente",",","balançant","ses","hanches",",","et","s’","installa","sur","la","même","rangée",",","à","cinq","baquets","de","distance","."],"espaces":[0,1,1,1,1,1,0,1,1,1,1,1,0,0,1,0,1,0,1,1,1,0,1,1,0,1,1,1,1,0,1,1,1,1,1,0],"verbes":[[3,4],[8],[24]],"facultatifs":[],"cible":3,"cibleKs":[3,4],"temps":null,"acceptees":[["anteriorite"]],"erreursValeur":{"etat_resultant":"Le passé antérieur ne décrit pas une situation : il marque une action achevée juste avant une autre, au passé simple."},"indices":[{"id":"i2","l":"« vint » et « s’installa » sont au passé simple : ce sont les actions de référence.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i3","l":"« raide, insolente » sont des adjectifs.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i4","l":"Virginie aperçoit Gervaise après s’être installée.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i1","l":"« quand elle eut aperçu » : Virginie voit Gervaise juste avant de venir passer près d’elle.","role":"obligatoire","groups":["anteriorite"],"explanation":"Indice décisif : il permet d’établir la valeur « antériorité »."}],"aides":{"verbes":["Il y a trois verbes conjugués ; l’un est à un temps composé.","« balançant » est un participe présent ; « passer » est un infinitif."],"analyse":["Quelle action vient en premier ?","Quel mot relie les actions ?"]},"memo":["Temps composé d’antériorité : l’action est achevée avant une autre action ou un autre moment, exprimé par le temps simple correspondant (passé composé et présent, plus-que-parfait et imparfait ou passé simple, passé antérieur et passé simple). Indices : quand, lorsque, dès que, après que, aussitôt que, déjà."],"reference":"Émile Zola, L’Assommoir (1877), chapitre I","autp":"au <b>passé antérieur<\/b>"},{"chapeau":"Le baron a surpris Candide en train d’embrasser sa fille Cunégonde et l’a chassé du château.","tokens":["Cunégonde","s’","évanouit",":","elle","fut","souffletée","par","madame","la","baronne","dès","qu’","elle","fut","revenue","à","elle-même",";"],"espaces":[0,1,0,1,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1],"verbes":[[2],[5,6],[14,15]],"facultatifs":[],"cible":14,"cibleKs":[14,15],"temps":null,"acceptees":[["anteriorite"]],"erreursValeur":{"etat_resultant":"Le passé antérieur ne décrit pas une situation : il marque une action achevée juste avant une autre, au passé simple."},"indices":[{"id":"i4","l":"Cunégonde reprend connaissance après la gifle.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i3","l":"« madame la baronne » est la mère de Cunégonde.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i2","l":"« fut souffletée » est au passé simple, à la voix passive : c’est l’action de référence.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i1","l":"« dès qu’ » : Cunégonde reprend connaissance juste avant d’être giflée.","role":"obligatoire","groups":["anteriorite"],"explanation":"Indice décisif : il permet d’établir la valeur « antériorité »."}],"aides":{"verbes":["Il y a trois verbes conjugués ; deux associent « fut » et un participe.","« fut souffletée » est une forme passive ; « fut revenue » est un temps composé de « revenir »."],"analyse":["Quelle action vient en premier ?","Que signifie « dès que » ?"]},"memo":["Temps composé d’antériorité : l’action est achevée avant une autre action ou un autre moment, exprimé par le temps simple correspondant (passé composé et présent, plus-que-parfait et imparfait ou passé simple, passé antérieur et passé simple). Indices : quand, lorsque, dès que, après que, aussitôt que, déjà."],"reference":"Voltaire, Candide (1759), chapitre 1","autp":"au <b>passé antérieur<\/b>"},{"chapeau":"Début d’un poème où le poète fait le bilan de sa vie.","tokens":["J’","ai","perdu","ma","force","et","ma","vie",",","\n","Et","mes","amis",",","et","ma","gaieté",";","\n","J’","ai","perdu","jusqu’","à","la","fierté","\n","Qui","faisait","croire","à","mon","génie","."],"espaces":[0,0,1,1,1,1,1,1,0,0,1,1,1,0,1,1,1,1,0,1,0,1,1,0,1,1,0,1,1,1,1,1,1,0],"verbes":[[1,2],[20,21],[28]],"facultatifs":[],"cible":1,"cibleKs":[1,2],"temps":null,"acceptees":[["etat_resultant"]],"erreursValeur":{"anteriorite":"Aucune action n’est présentée comme venant après celle-ci : le texte montre la situation qu’elle a laissée."},"indices":[{"id":"i2","l":"La répétition de « J’ai perdu » insiste sur ce qui manque désormais.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i4","l":"Le poète perdra ses amis plus tard.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i3","l":"« ma gaieté » est un nom.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i1","l":"La liste de ce qui est perdu dresse le bilan de la situation présente du poète.","role":"obligatoire","groups":["etat_resultant"],"explanation":"Indice décisif : il permet d’établir la valeur « état résultant »."}],"aides":{"verbes":["Il y a trois verbes conjugués ; deux sont à un temps composé.","« croire » est un infinitif."],"analyse":["Qu’est-ce qui reste au poète au moment où il écrit ?","Le poète raconte-t-il des événements ou dresse-t-il un bilan ?"]},"memo":["Temps composé d’état résultant : l’action est achevée et le texte en montre le résultat, la situation qu’elle a laissée au moment dont on parle (Il a vieilli : il marche avec une canne). Indices : maintenant, déjà, la description de l’état obtenu."],"reference":"Alfred de Musset, « Tristesse » (1840), Poésies nouvelles","autp":"au <b>passé composé<\/b>"},{"chapeau":"Début d’un sonnet où le poète, devenu adulte, regarde sa jeunesse comme un jardin.","tokens":["Ma","jeunesse","ne","fut","qu’","un","ténébreux","orage",",","\n","Traversé","çà","et","là","par","de","brillants","soleils",";","\n","Le","tonnerre","et","la","pluie","ont","fait","un","tel","ravage",",","\n","Qu’","il","reste","en","mon","jardin","bien","peu","de","fruits","vermeils","."],"espaces":[0,1,1,1,1,0,1,1,0,0,1,1,1,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,0,0,1,0,1,1,1,1,1,1,1,1,1,0],"verbes":[[3],[25,26],[34]],"facultatifs":[],"cible":25,"cibleKs":[25,26],"temps":null,"acceptees":[["etat_resultant"]],"erreursValeur":{"anteriorite":"Aucune action n’est présentée comme venant après celle-ci : le texte montre la situation qu’elle a laissée."},"indices":[{"id":"i4","l":"L’orage ravagera le jardin plus tard.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i1","l":"« Qu’il reste en mon jardin bien peu de fruits vermeils » : le poète constate le résultat du ravage.","role":"obligatoire","groups":["etat_resultant"],"explanation":"Indice décisif : il permet d’établir la valeur « état résultant »."},{"id":"i3","l":"« vermeils » signifie « rouge vif ».","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i2","l":"« reste » est au présent : c’est le moment où le poète parle.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."}],"aides":{"verbes":["Il y a trois verbes conjugués ; l’un est à un temps composé.","« Traversé » est un participe sans auxiliaire."],"analyse":["Qu’y a-t-il dans le jardin au moment où le poète parle ?","Le poète insiste-t-il sur l’ordre des événements ou sur leur résultat ?"]},"memo":["Temps composé d’état résultant : l’action est achevée et le texte en montre le résultat, la situation qu’elle a laissée au moment dont on parle (Il a vieilli : il marche avec une canne). Indices : maintenant, déjà, la description de l’état obtenu."],"reference":"Charles Baudelaire, « L’Ennemi », Les Fleurs du mal (1857)","autp":"au <b>passé composé<\/b>"},{"chapeau":"Des voyageurs fuyant Rouen ont passé la nuit dans une auberge de Tôtes.","tokens":["Comme","on","avait","décidé","qu’","on","partirait","à","huit","heures","le","lendemain",",","tout","le","monde","se","trouva","dans","la","cuisine",";"],"espaces":[0,1,1,1,1,0,1,1,1,1,1,1,0,1,1,1,1,1,1,1,1,1],"verbes":[[2,3],[6],[17]],"facultatifs":[],"cible":2,"cibleKs":[2,3],"temps":null,"acceptees":[["anteriorite"]],"erreursValeur":{"etat_resultant":"Le texte ne s’arrête pas sur une situation obtenue : il situe cette action avant une autre."},"indices":[{"id":"i2","l":"« se trouva » est au passé simple : c’est l’action de référence.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i3","l":"« à huit heures » indique l’heure.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i4","l":"Les voyageurs décident de l’heure du départ une fois dans la cuisine.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i1","l":"« Comme » : la décision, prise la veille, explique la présence de tous dans la cuisine.","role":"obligatoire","groups":["anteriorite"],"explanation":"Indice décisif : il permet d’établir la valeur « antériorité »."}],"aides":{"verbes":["Il y a trois verbes conjugués ; l’un est à un temps composé.","« partirait » est au conditionnel."],"analyse":["Quand la décision a-t-elle été prise ?","Quelle action a lieu en premier ?"]},"memo":["Temps composé d’antériorité : l’action est achevée avant une autre action ou un autre moment, exprimé par le temps simple correspondant (passé composé et présent, plus-que-parfait et imparfait ou passé simple, passé antérieur et passé simple). Indices : quand, lorsque, dès que, après que, aussitôt que, déjà."],"reference":"Guy de Maupassant, « Boule de suif » (1880)","autp":"au <b>plus-que-parfait<\/b>"},{"chapeau":"Des soldats arrivent chez Mateo Falcone, à la recherche d’un bandit. Leur chef est un parent de la famille.","tokens":["Il","se","nommait","Tiodoro","Gamba",":","c’","était","un","homme","actif",",","fort","redouté","des","bandits","dont","il","avait","déjà","traqué","plusieurs","."],"espaces":[0,1,1,1,1,1,1,0,1,1,1,0,1,1,1,1,1,1,1,1,1,1,0],"verbes":[[2],[7],[18,20]],"facultatifs":[],"cible":18,"cibleKs":[18,20],"temps":null,"acceptees":[["anteriorite"]],"erreursValeur":{"etat_resultant":"Le texte ne s’arrête pas sur une situation obtenue : il situe cette action avant une autre."},"indices":[{"id":"i3","l":"« actif » est un adjectif.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."},{"id":"i1","l":"« déjà » : les traques ont eu lieu avant le moment du récit.","role":"obligatoire","groups":["anteriorite"],"explanation":"Indice décisif : il permet d’établir la valeur « antériorité »."},{"id":"i4","l":"Gamba traquera des bandits plus tard.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i2","l":"« fort redouté » : la réputation de Gamba s’explique par ses actions passées.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."}],"aides":{"verbes":["Il y a trois verbes conjugués ; l’un est à un temps composé.","« redouté » est un participe sans auxiliaire."],"analyse":["Quand Gamba a-t-il traqué des bandits ?","Quel adverbe situe ces actions ?"]},"memo":["Temps composé d’antériorité : l’action est achevée avant une autre action ou un autre moment, exprimé par le temps simple correspondant (passé composé et présent, plus-que-parfait et imparfait ou passé simple, passé antérieur et passé simple). Indices : quand, lorsque, dès que, après que, aussitôt que, déjà."],"reference":"Prosper Mérimée, « Mateo Falcone » (1829)","autp":"au <b>plus-que-parfait<\/b>"},{"chapeau":"Pendant la guerre de 1870, l’armée française a quitté Rouen. La garde nationale de la ville, qui faisait des patrouilles prudentes, est rentrée chez elle.","tokens":["Ses","armes",",","ses","uniformes",",","tout","son","attirail","meurtrier",",","dont","elle","épouvantait","naguère","les","bornes","des","routes","nationales","à","trois","lieues","à","la","ronde",",","avaient","subitement","disparu","."],"espaces":[0,1,0,1,1,0,1,1,1,1,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,1,1,1,0],"verbes":[[13],[27,29]],"facultatifs":[],"cible":27,"cibleKs":[27,29],"temps":null,"acceptees":[["etat_resultant"]],"erreursValeur":{"anteriorite":"Aucune action n’est présentée comme venant après celle-ci : le texte montre la situation qu’elle a laissée."},"indices":[{"id":"i2","l":"« subitement » souligne que le changement est soudain.","role":"facultatif","groups":[],"explanation":"Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."},{"id":"i1","l":"« naguère » oppose le passé à la situation présente : il n’y a plus d’armes ni d’uniformes en ville.","role":"obligatoire","groups":["etat_resultant"],"explanation":"Indice décisif : il permet d’établir la valeur « état résultant »."},{"id":"i4","l":"Les armes disparaissent avant que la garde nationale les porte.","role":"incorrect","groups":[],"explanation":"Cette affirmation ne correspond pas au texte."},{"id":"i3","l":"« meurtrier » est un adjectif ironique.","role":"non_pertinent","groups":[],"explanation":"C’est exact, mais cela ne permet pas de choisir la valeur du verbe."}],"aides":{"verbes":["Il y a deux verbes conjugués ; l’un est à un temps composé.","« dont » est un pronom relatif."],"analyse":["Que reste-t-il de la garde nationale au moment décrit ?","Le verbe situe-t-il une action avant une autre ou constate-t-il une situation ?"]},"memo":["Temps composé d’état résultant : l’action est achevée et le texte en montre le résultat, la situation qu’elle a laissée au moment dont on parle (Il a vieilli : il marche avec une canne). Indices : maintenant, déjà, la description de l’état obtenu."],"reference":"Guy de Maupassant, « Boule de suif » (1880)","autp":"au <b>plus-que-parfait<\/b>"}]};
+const QUESTIONS=DONNEES.questions;
+const TEMPS=['Présent','Imparfait','Passé simple','Futur simple','Passé composé','Plus-que-parfait','Passé antérieur','Futur antérieur','Conditionnel présent','Conditionnel passé','Impératif présent'];
+const TEMPS_Q=null||TEMPS;
+const ROLES={obligatoire:'Indice discriminant',facultatif:'Indice complémentaire (facultatif)',non_pertinent:'Exact, mais ne justifie pas la valeur',incorrect:'Incorrect'};
+const PONCT=/^[.,;:!?…«»—–()\[\]"]$|^\[…\]$/;
+
+const etat={i:0,res:[],q:null};
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const egalEns=(a,b)=>a.length===b.length&&[...a].sort().join('|')===[...b].sort().join('|');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const lib=id=>VALEURS.find(v=>v.id===id).l;
+
+function verbesOk(q,sel){const att=q.verbes.flat(),opt=q.facultatifs;return att.every(k=>sel.has(k))&&[...sel].every(k=>att.includes(k)||opt.includes(k));}
+
+function nouvelleQuestion(){
+ const q=QUESTIONS[etat.i];
+ etat.q={q,etape:'verbes',sel:new Set(),premierVerbes:null,essais:0,aides:{verbes:0,analyse:0},temps:null,valeurs:new Set(),indices:new Set(),interp:new Set(),verbesRevele:false};
+ rendre();
+}
+
+function nomQ(q){const g=q.cibleKs||[q.cible];return g.map((k,i)=>(i&&k!==g[i-1]+1?' … ':(i?' ':''))+q.tokens[k]).join('');}
+function texte(mode){
+ const s=etat.q,q=s.q,attendus=new Set(q.verbes.flat());
+ let h='';
+ q.tokens.forEach((t,k)=>{
+  if(t==='\n'){h+='<br>';return;}
+  let sep=q.espaces[k]?' ':'';
+  if(sep&&/^[;:!?»]$/.test(t))sep='&nbsp;';
+  if(k>0&&q.tokens[k-1]==='«'&&q.espaces[k])sep='&nbsp;';
+  if(PONCT.test(t)){h+=sep+esc(t);return;}
+  let cls='tok';
+  if(mode==='verbes'){if(s.sel.has(k))cls+=' sel';}
+  else if(mode==='bilan'){cls+=' fixe';const p=s.premierVerbes;if(attendus.has(k))cls+=p&&p.has(k)?' ok':' manque';else if(p&&p.has(k)&&!q.facultatifs.includes(k))cls+=' ko';else if(p&&p.has(k))cls+=' ok';}
+  else{cls+=' fixe';if((q.cibleKs||[q.cible]).includes(k))cls+=' cible';}
+  const attr=mode==='verbes'?` role="button" tabindex="0" aria-pressed="${s.sel.has(k)}" data-k="${k}"`:'';
+  h+=`${sep}<span class="${cls}"${attr}>${esc(t)}</span>`;
+ });
+ return h;
+}
+
+function blocAides(etape){
+ const s=etat.q,a=s.q.aides[etape];
+ let h=a.slice(0,s.aides[etape]).map((t,n)=>`<p class="aide">💡 Aide ${n+1} : ${esc(t)}</p>`).join('');
+ if(s.aides[etape]<a.length)h+=`<button class="secondary" data-aide="${etape}">Afficher une aide (${s.aides[etape]+1}/${a.length})</button>`;
+ return h;
+}
+
+function rendre(){
+ const s=etat.q,q=s.q;
+ let h=`<small>Question ${etat.i+1} / ${QUESTIONS.length}</small><progress value="${etat.i}" max="${QUESTIONS.length}"></progress>`;
+ h+=`<p class="chapeau">${esc(q.chapeau)}</p><div class="texte">${texte(s.etape==='verbes'?'verbes':(s.etape==='correction'?'bilan':'analyse'))}</div>`;
+ if(q.reference)h+=`<p class="ref">${esc(q.reference)}</p>`;
+ h+=`<div class="etape ${s.etape!=='verbes'?'verrou':''}"><h3>1. Clique sur tous les verbes conjugués.</h3><small>Sélectionne aussi le participe passé des formes composées, même séparé de son auxiliaire.</small>`;
+ if(s.etape==='verbes'){
+  if(s.essais>0)h+=`<p class="bad">${esc(s.msgVerbes)}</p>`;
+  h+=blocAides('verbes');
+  h+=`<div class="actions"><button id="valVerbes" ${s.sel.size?'':'disabled'}>Valider les verbes</button>${s.essais>0?'<button class="secondary" id="revVerbes">Afficher les verbes attendus</button>':''}</div>`;
+ } else h+= s.premierVerbes&&verbesOk(q,s.premierVerbes)?`<p class="good">✓ Verbes repérés du premier coup.</p>`:`<p class="neutre">Verbes rectifiés ${s.verbesRevele?'(affichés)':'après erreur'} : le premier résultat est conservé dans le bilan.</p>`;
+ h+='</div>';
+ if(s.etape==='analyse'||s.etape==='correction'){
+  const lock=s.etape==='correction'?'disabled':'';
+  let n=2;
+  if(q.temps)h+=`<div class="etape"><h3>${n++}. À quel temps est conjugué « ${esc(nomQ(q))} » ?</h3>`+TEMPS_Q.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${s.temps===t?'checked':''} ${lock}> ${esc(t)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>${n++}. Quelle est la valeur du verbe « ${esc(nomQ(q))} » dans ce contexte ?</h3><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${s.valeurs.has(v.id)?'checked':''} ${lock}> ${esc(v.l)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>${n++}. Sélectionne uniquement les indices qui justifient ta réponse.</h3>`+q.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${s.indices.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';
+  if(q.interpretation){h+=`<div class="etape"><h3>${n++}. ${esc(q.interpretation.question)}</h3><small>Une ou plusieurs réponses possibles.</small>`+q.interpretation.options.map(o=>`<label><input type="checkbox" name="interp" value="${o.id}" ${s.interp.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';}
+  if(s.etape==='analyse'){
+   h+=blocAides('analyse');
+   const pret=(s.temps||!q.temps)&&s.valeurs.size&&s.indices.size&&(!q.interpretation||s.interp.size);
+   h+=`<div class="actions"><button id="valAnalyse" ${pret?'':'disabled'}>Valider mes réponses</button></div>`;
+  } else h+=correction();
+ }
+ app.innerHTML=h;brancher();
+}
+
+function brancher(){
+ const s=etat.q;
+ app.querySelectorAll('.tok[data-k]').forEach(el=>{const f=()=>{const k=+el.dataset.k;s.sel.has(k)?s.sel.delete(k):s.sel.add(k);rendre();const n=app.querySelector(`.tok[data-k="${k}"]`);n&&n.focus();};el.onclick=f;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f();}};});
+ app.querySelectorAll('[data-aide]').forEach(b=>b.onclick=()=>{s.aides[b.dataset.aide]++;rendre();});
+ const vv=$('#valVerbes');if(vv)vv.onclick=validerVerbes;
+ const rv=$('#revVerbes');if(rv)rv.onclick=()=>{s.verbesRevele=true;s.etape='analyse';rendre();};
+ app.querySelectorAll('input[name=temps]').forEach(r=>r.onchange=()=>{s.temps=r.value;rendre();});
+ [['valeur','valeurs'],['indice','indices'],['interp','interp']].forEach(([n,k])=>app.querySelectorAll(`input[name=${n}]`).forEach(c=>c.onchange=()=>{c.checked?s[k].add(c.value):s[k].delete(c.value);rendre();}));
+ const va=$('#valAnalyse');if(va)va.onclick=()=>{s.etape='correction';noter();rendre();};
+ const sv=$('#suivante');if(sv)sv.onclick=()=>{etat.i++;etat.i<QUESTIONS.length?nouvelleQuestion():bilan();};
+}
+
+function validerVerbes(){
+ const s=etat.q,q=s.q,att=q.verbes.flat();
+ if(!s.premierVerbes)s.premierVerbes=new Set(s.sel);
+ if(verbesOk(q,s.sel)){s.etape='analyse';rendre();return;}
+ s.essais++;
+ const trop=[...s.sel].some(k=>!att.includes(k)&&!q.facultatifs.includes(k)),manque=att.some(k=>!s.sel.has(k));
+ s.msgVerbes=trop&&manque?'Ta sélection contient au moins un mot qui n’est pas un verbe conjugué, et il manque au moins un verbe.':trop?'Au moins un mot sélectionné n’est pas un verbe conjugué.':'Il manque au moins un verbe conjugué.';
+ s.msgVerbes+=' Rectifie ta sélection : ton premier résultat est conservé.';
+ rendre();
+}
+
+function noter(){
+ const s=etat.q,q=s.q,r={criteres:[]};
+ r.criteres.push({label:'Repérage des verbes conjugués',ok:verbesOk(q,s.premierVerbes||new Set())});
+ const okTemps=!q.temps||s.temps===q.temps;
+ if(q.temps)r.criteres.push({label:'Temps',ok:okTemps});
+ const vals=[...s.valeurs],okVal=q.acceptees.some(a=>egalEns(a,vals));
+ r.criteres.push({label:'Valeur en contexte',ok:okVal});r.okVal=okVal;
+ const groupes=okVal?vals:q.acceptees[0];
+ const j=evaluateJustification({policy:'couverture',options:q.indices,selected:[...s.indices],groups:groupes});
+ r.justif=j;
+ r.criteres.push({label:'Justification par les indices',ok:j.ok});
+ if(q.interpretation){const it=[...s.interp];r.okInterp=q.interpretation.acceptees.some(a=>egalEns(a,it));r.criteres.push({label:'Interprétation de l’effet',ok:r.okInterp});}
+ const vt=r.criteres[0].ok&&okTemps;r.okVT=vt;r.okTemps=okTemps;
+ r.points=(r.criteres[0].ok?1:0)+(q.temps&&okTemps?1:0)+(okVal?1:0)+(j.ok?1:0)+(q.interpretation&&r.okInterp?1:0);
+ r.max=3+(q.temps?1:0)+(q.interpretation?1:0);
+ r.aides=s.aides.verbes+s.aides.analyse;
+ etat.res[etat.i]=r;
+}
+
+function correction(){
+ const s=etat.q,q=s.q,r=etat.res[etat.i];
+ let h='<h3>Correction</h3>';
+ const vt=r.okVT;
+ const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=>'« '+esc(q.tokens[k])+' »').join(', ')} pouvait être sélectionné ou non.`:'';
+ h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>${q.temps?'Verbes et temps':'Verbes conjugués'}</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(nomQ(q))} » est ${q.autp||'à un <b>temps composé</b>'}.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
+ const vals=[...s.valeurs];
+ const legit=q.acceptees.map(a=>a.map(lib).join(' + ')).join(' ; ou ');
+ h+=`<p class="${r.okVal?'good':'bad'}">${r.okVal?'✓':'✗'} <b>Valeur</b> — réponse${q.acceptees.length>1?'s':''} acceptée${q.acceptees.length>1?'s':''} : ${esc(legit)}.`;
+ vals.filter(v=>q.erreursValeur[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(q.erreursValeur[v])}`);
+ if(!r.okVal&&q.erreursPartielles)vals.filter(v=>q.erreursPartielles[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(q.erreursPartielles[v])}`);
+ h+='</p>';
+ h+=`<p class="${r.justif.ok?'good':'bad'}">${r.justif.ok?'✓':'✗'} <b>Justification</b>${r.justif.missing.length?' — il manque un indice discriminant pour la valeur retenue.':''}${r.justif.forbidden.length?' — tu as retenu au moins un indice qui ne justifie pas la valeur.':''}</p>`;
+ h+='<table><tr><th>Indice</th><th>Statut</th><th>Ton choix</th></tr>'+r.justif.details.map(d=>{const o=q.indices.find(x=>x.id===d.id);return `<tr><td>${esc(o.l)}<br><small>${esc(o.explanation)}</small></td><td>${ROLES[d.role]}</td><td>${d.selected?'coché':'—'}</td></tr>`;}).join('')+'</table>';
+ if(q.interpretation){const ok=r.okInterp;h+=`<p class="${ok?'good':'bad'}">${ok?'✓':'✗'} <b>Interprétation</b> — ${esc(q.interpretation.correction)}`;[...s.interp].filter(x=>q.interpretation.erreurs[x]).forEach(x=>h+=`<br>${esc(q.interpretation.erreurs[x])}`);h+='</p>';}
+ h+=`<p class="neutre">Points : <b>${r.points} / ${r.max}</b>${r.aides?` · aides consultées : ${r.aides}`:''}</p>`;
+ h+=`<div class="memo"><b>À retenir</b>${q.memo.map(m=>`<p>${esc(m)}</p>`).join('')}</div>`;
+ h+=`<div class="actions"><button id="suivante">${etat.i+1<QUESTIONS.length?'Question suivante':'Voir mon bilan'}</button></div>`;
+ return h;
+}
+
+function bilan(){
+ const score=etat.res.reduce((n,r)=>n+r.points,0),max=etat.res.reduce((n,r)=>n+r.max,0);
+ const crit={};etat.res.forEach(r=>r.criteres.forEach(c=>{const a=crit[c.label]??={ok:0,n:0};a.ok+=c.ok;a.n++;}));
+ let h=`<h2>Bilan</h2><p class="neutre">Score : <b>${score} / ${max}</b></p><table><tr><th>Critère</th><th>Réussite</th></tr>`+Object.entries(crit).map(([l,a])=>`<tr><td>${esc(l)}</td><td>${a.ok} / ${a.n}</td></tr>`).join('')+'</table>';
+ h+='<div class="actions"><button id="recommencer">Recommencer</button></div>';
+ app.innerHTML=h;
+ $('#recommencer').onclick=()=>{etat.i=0;etat.res=[];nouvelleQuestion();};
+ window.MBFExercice?.terminer({points:score});
+}
+
+nouvelleQuestion();
+</script>
+</html>

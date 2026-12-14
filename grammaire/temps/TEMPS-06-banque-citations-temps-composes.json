@@ -1,0 +1,1004 @@
+{
+ "version": 1,
+ "lot": "TEMPS-06",
+ "date": "2026-12-14",
+ "statut": "banque_employee",
+ "exercice": "TEMPS-06 valeurs des temps composés",
+ "regles": [
+  "Aucune citation fabriquée : chaque texte est lu sur la page Wikisource indiquée.",
+  "« […] » marque une coupe ; « / » un retour au vers.",
+  "Graphie modernisée à l’affichage, graphie d’origine dans texte_source.",
+  "Aucun texte commun aux deux supports."
+ ],
+ "candidats": [
+  {
+   "id": "temps-cand-tc-01",
+   "texte": "Tout d’un coup la jeune femme du manufacturier poussa un soupir qui fit retourner les têtes ; elle était aussi blanche que la neige du dehors ; ses yeux se fermèrent, son front tomba : elle avait perdu connaissance.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-02",
+   "texte": "Un embarras se produisit lorsqu’on eut débouché la première bouteille de bordeaux : il n’y avait qu’une timbale.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "eut",
+   "temps_cible": "Passé antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-03",
+   "texte": "Lorsqu’elle avait fait son ouvrage, elle s’allait mettre au coin de la cheminée, et s’asseoir dans les cendres, ce qui faisait qu’on l’appelait communément dans le logis Cendrillon.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Cendrillon ou la petite Pantoufle de verre », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Cendrillon ou la petite Pantoufle de verre",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Cendrillon_ou_la_petite_Pantoufle_de_verre",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-04",
+   "texte": "Après bien du travail, le coche arrive au haut. / Respirons maintenant ! dit la mouche aussitôt : / J’ai tant fait que nos gens sont enfin dans la plaine.",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre VII, 9, « Le Coche et la Mouche »",
+   "page": "Fables de La Fontaine (éd. 1874)/Le Coche et la Mouche",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Coche_et_la_Mouche",
+   "verbe_cible": "ai",
+   "temps_cible": "Passé composé",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-05",
+   "texte": "Il passa par-dessus des tas de morts et de mourants, et gagna d’abord un village voisin ; il était en cendres : c’était un village abare que les Bulgares avaient brûlé, selon les lois du droit public.",
+   "texte_source": "(identique)",
+   "reference": "Voltaire, Candide (1759), chapitre 3",
+   "page": "Candide, ou l’Optimisme/Beuchot 1829/Chapitre 3",
+   "url": "https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Beuchot_1829/Chapitre_3",
+   "verbe_cible": "avaient",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ],
+    [
+     "etat_resultant"
+    ],
+    [
+     "anteriorite",
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-06",
+   "texte": "Cependant, Gervaise lavait son linge de couleur dans l’eau chaude, grasse de savon, qu’elle avait conservée. Quand elle eut fini, elle approcha un tréteau, jeta en travers toutes les pièces, qui faisaient à terre des mares bleuâtres.",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "eut",
+   "temps_cible": "Passé antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-07",
+   "texte": "— Mettez-vous là, je vous ai gardé votre place…",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "ai",
+   "temps_cible": "Passé composé",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-08",
+   "texte": "Le bandit fouilla dans une poche de cuir qui pendait à sa ceinture, et il en tira une pièce de cinq francs qu’il avait réservée sans doute pour acheter de la poudre.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-09",
+   "texte": "Tout le monde souffrait comme lui depuis longtemps ; et le violent besoin de manger, augmentant toujours, avait tué les conversations.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-10",
+   "texte": "Dès qu’elle fut arrivée, elle alla trouver sa marraine, et, après l’avoir remerciée, elle lui dit qu’elle souhaiterait bien aller encore le lendemain au bal.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Cendrillon ou la petite Pantoufle de verre », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Cendrillon ou la petite Pantoufle de verre",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Cendrillon_ou_la_petite_Pantoufle_de_verre",
+   "verbe_cible": "fut",
+   "temps_cible": "Passé antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-11",
+   "texte": "— Tu ne dormais pas, vaurien ; les coups de fusil t’ont réveillé.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "ont",
+   "temps_cible": "Passé composé",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-12",
+   "texte": "Il avait fait à peine quelques pas qu’il rencontra Giuseppa, qui accourait alarmée du coup de feu.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-13",
+   "texte": "Ses armes, ses uniformes, tout son attirail meurtrier, dont elle épouvantait naguère les bornes des routes nationales à trois lieues à la ronde, avaient subitement disparu.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "avaient",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-14",
+   "texte": "Gervaise, dès qu’il se fut éloigné, se remit à la fenêtre.",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "fut",
+   "temps_cible": "Passé antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-15",
+   "texte": "Comme on avait décidé qu’on partirait à huit heures le lendemain, tout le monde se trouva dans la cuisine ;",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-16",
+   "texte": "J’ai perdu ma force et ma vie, / Et mes amis, et ma gaieté ; / J’ai perdu jusqu’à la fierté / Qui faisait croire à mon génie.",
+   "texte_source": "(identique)",
+   "reference": "Alfred de Musset, « Tristesse » (1840), Poésies nouvelles",
+   "page": "Tristesse (Musset)",
+   "url": "https://fr.wikisource.org/wiki/Tristesse_(Musset)",
+   "verbe_cible": "ai",
+   "temps_cible": "Passé composé",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-17",
+   "texte": "La conversation continua quelque temps, un peu refroidie néanmoins depuis qu’on avait fini de manger.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ],
+    [
+     "etat_resultant"
+    ],
+    [
+     "anteriorite",
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-18",
+   "texte": "[…] quand elle eut aperçu Gervaise, elle vint passer près d’elle, raide, insolente, balançant ses hanches, et s’installa sur la même rangée, à cinq baquets de distance.",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "eut",
+   "temps_cible": "Passé antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [
+    "Début de phrase coupé (« […] ») : la phrase commence par « Un instant, au milieu de l’allée centrale… puis, »."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-19",
+   "texte": "— Qu’as-tu fait, ô toi que voilà / Pleurant sans cesse, / Dis, qu’as-tu fait, toi que voilà, / De ta jeunesse ?",
+   "texte_source": "(identique)",
+   "reference": "Paul Verlaine, « Le ciel est, par-dessus le toit… », Sagesse (1881)",
+   "page": "Sagesse/« Le ciel est, par-dessus le toit »",
+   "url": "https://fr.wikisource.org/wiki/Sagesse/«_Le_ciel_est,_par-dessus_le_toit_»",
+   "verbe_cible": "as",
+   "temps_cible": "Passé composé",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-20",
+   "texte": "Gianetto, couché par terre et lié comme un fagot, tourna la tête vers Fortunato qui s’était rapproché.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "était",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-21",
+   "texte": "Le cocher avait allumé ses lanternes. Elles éclairaient d’une lueur vive un nuage de buée au-dessus de la croupe en sueur des timoniers, et, des deux côtés de la route, la neige qui semblait se dérouler sous le reflet mobile des lumières.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-22",
+   "texte": "Cunégonde s’évanouit : elle fut souffletée par madame la baronne dès qu’elle fut revenue à elle-même ;",
+   "texte_source": "(identique)",
+   "reference": "Voltaire, Candide (1759), chapitre 1",
+   "page": "Candide, ou l’Optimisme/Beuchot 1829/Chapitre 1",
+   "url": "https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Beuchot_1829/Chapitre_1",
+   "verbe_cible": "fut#2",
+   "temps_cible": "Passé antérieur",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-23",
+   "texte": "Ma jeunesse ne fut qu’un ténébreux orage, / Traversé çà et là par de brillants soleils ; / Le tonnerre et la pluie ont fait un tel ravage, / Qu’il reste en mon jardin bien peu de fruits vermeils.",
+   "texte_source": "(identique)",
+   "reference": "Charles Baudelaire, « L’Ennemi », Les Fleurs du mal (1857)",
+   "page": "Les Fleurs du mal (1868)/L’Ennemi",
+   "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1868)/L’Ennemi",
+   "verbe_cible": "ont",
+   "temps_cible": "Passé composé",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-24",
+   "texte": "Il se nommait Tiodoro Gamba : c’était un homme actif, fort redouté des bandits dont il avait déjà traqué plusieurs.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-25",
+   "texte": "Cet homme était un bandit, qui, étant parti de nuit pour aller chercher de la poudre à la ville, était tombé en route dans une embuscade de voltigeurs corses. Après une vigoureuse défense, il était parvenu à faire sa retraite, vivement poursuivi et tiraillant de rocher en rocher. Mais il avait peu d’avance sur les soldats et sa blessure le mettait hors d’état de gagner le mâquis avant d’être rejoint.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "était#2",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-26",
+   "texte": "Pensez ! depuis quarante ans, il était là, à la même place, avec sa cour en face de lui et sa classe toute pareille. Seulement les bancs, les pupitres s’étaient polis, frottés par l’usage ; les noyers de la cour avaient grandi, et le houblon qu’il avait planté lui-même enguirlandait maintenant les fenêtres jusqu’au toit.",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, « La Dernière Classe », Contes du lundi (1873)",
+   "page": "Les Contes du lundi/La Dernière classe",
+   "url": "https://fr.wikisource.org/wiki/Les_Contes_du_lundi/La_Dernière_classe",
+   "verbe_cible": "avaient",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-27",
+   "texte": "Alors ses deux sœurs la reconnurent pour la personne qu’elles avaient vue au bal. Elles se jetèrent à ses pieds pour lui demander pardon de tous les mauvais traitements qu’elles lui avaient fait souffrir.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Cendrillon ou la petite Pantoufle de verre », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Cendrillon ou la petite Pantoufle de verre",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Cendrillon_ou_la_petite_Pantoufle_de_verre",
+   "verbe_cible": "avaient",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-28",
+   "texte": "Je l’admirai cette fois sans partage, elle était devenue si belle ! Ce n’était plus cette petite fille de village que j’avais dédaignée pour une plus grande et plus faite aux grâces du monde. Tout en elle avait gagné : le charme de ses yeux noirs, si séduisants dès son enfance, était devenu irrésistible ; sous l’orbite arquée de ses sourcils, son sourire, éclairant tout à coup des traits réguliers et placides, avait quelque chose d’athénien.",
+   "texte_source": "(identique)",
+   "reference": "Gérard de Nerval, « Sylvie », Les Filles du feu (1854), chapitre IV",
+   "page": "Les Filles du feu/Sylvie",
+   "url": "https://fr.wikisource.org/wiki/Les_Filles_du_feu/Sylvie",
+   "verbe_cible": "était",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-29",
+   "texte": "Il se jeta sur la bonne femme, et la dévora en moins de rien, car il y avait plus de trois jours qu’il n’avait mangé. Ensuite il ferma la porte, et s’alla coucher dans le lit de la mère-grand, en attendant le petit Chaperon rouge, qui, quelque temps après, vint heurter à la porte",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Le Petit Chaperon rouge », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Le petit Chaperon rouge",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Le_petit_Chaperon_rouge",
+   "verbe_cible": "avait#2",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-30",
+   "texte": "Voilà que j’ai touché l’automne des idées, / Et qu’il faut employer la pelle et les râteaux / Pour rassembler à neuf les terres inondées, / Où l’eau creuse des trous grands comme des tombeaux. / Et qui sait si les fleurs nouvelles que je rêve / Trouveront dans ce sol lavé comme une grève / Le mystique aliment qui ferait leur vigueur ?",
+   "texte_source": "(identique)",
+   "reference": "Charles Baudelaire, « L’Ennemi », Les Fleurs du mal (1857)",
+   "page": "Les Fleurs du mal (1868)/L’Ennemi",
+   "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1868)/L’Ennemi",
+   "verbe_cible": "ai",
+   "temps_cible": "Passé composé",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-31",
+   "texte": "Cependant ce bâtiment s’avançait ; il avait heureusement franchi le détroit que quelque secousse volcanique a creusé entre l’île de Calasareigne et l’île de Jaros ; il avait doublé Pomègue, et il s’avançait sous ses trois huniers, son grand foc et sa brigantine, mais si lentement et d’une allure si triste, que les curieux, avec cet instinct qui pressent un malheur, se demandaient quel accident pouvait être arrivé à bord.",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 1",
+   "page": "Le Comte de Monte-Cristo/Chapitre 1",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_1",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-32",
+   "texte": "Au bout de dix ans, ils avaient tout restitué, tout, avec le taux de l’usure, et l’accumulation des intérêts superposés. / Mme Loisel semblait vieille, maintenant. Elle était devenue la femme forte, et dure, et rude, des ménages pauvres.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « La Parure », Contes du jour et de la nuit (1885)",
+   "page": "Contes du jour et de la nuit (éd. Flammarion, 1885)/La Parure",
+   "url": "https://fr.wikisource.org/wiki/Contes_du_jour_et_de_la_nuit_(éd._Flammarion,_1885)/La_Parure",
+   "verbe_cible": "était",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [
+    "« Mme » : abréviation avec exposant sur la page (M<sup>me</sup>)."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-33",
+   "texte": "Le hasard des « changements », une décision d’inspecteur ou de préfet nous avaient conduits là. Vers la fin des vacances, il y a bien longtemps, une voiture de paysan, qui précédait notre ménage, nous avait déposés, ma mère et moi, devant la petite grille rouillée. Des gamins qui volaient des pêches dans le jardin s’étaient enfuis silencieusement par les trous de la haie…",
+   "texte_source": "(identique)",
+   "reference": "Alain-Fournier, Le Grand Meaulnes (1913), première partie, chapitre 1",
+   "page": "Le Grand Meaulnes/I/01",
+   "url": "https://fr.wikisource.org/wiki/Le_Grand_Meaulnes/I/01",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-34",
+   "texte": "Quand j’ai connu la Vérité, / J’ai cru que c’était une amie ; / Quand je l’ai comprise et sentie, / J’en étais déjà dégoûté. / Et pourtant elle est éternelle, / Et ceux qui se sont passés d’elle / Ici-bas ont tout ignoré.",
+   "texte_source": "(identique)",
+   "reference": "Alfred de Musset, « Tristesse » (1840), Poésies nouvelles",
+   "page": "Tristesse (Musset)",
+   "url": "https://fr.wikisource.org/wiki/Tristesse_(Musset)",
+   "verbe_cible": "ont",
+   "temps_cible": "Passé composé",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-35",
+   "texte": "Quand les deux sœurs revinrent du bal, Cendrillon leur demanda si elles s’étaient encore bien diverties, et si la belle dame y avait été ; elles lui dirent que oui, mais qu’elle s’était enfuie, lorsque minuit avait sonné, et si promptement qu’elle avait laissé tomber une de ses petites pantoufles de verre, la plus jolie du monde ; que le fils du roi l’avait ramassée, et qu’assurément il était fort désireux de connaître la personne à qui appartenait la petite pantoufle.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Cendrillon ou la petite Pantoufle de verre », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Cendrillon ou la petite Pantoufle de verre",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Cendrillon_ou_la_petite_Pantoufle_de_verre",
+   "verbe_cible": "avait#3",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-36",
+   "texte": "Quelques années s’étaient écoulées : l’époque où j’avais rencontré Adrienne devant le château n’était plus déjà qu’un souvenir d’enfance. Je me retrouvai à Loisy au moment de la fête patronale.",
+   "texte_source": "(identique)",
+   "reference": "Gérard de Nerval, « Sylvie », Les Filles du feu (1854), chapitre IV",
+   "page": "Les Filles du feu/Sylvie",
+   "url": "https://fr.wikisource.org/wiki/Les_Filles_du_feu/Sylvie",
+   "verbe_cible": "étaient",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-37",
+   "texte": "M. Hamel était monté dans sa chaire, et de la même voix douce et grave dont il m’avait reçu, il nous dit : / « Mes enfants, c’est la dernière fois que je vous fais la classe. L’ordre est venu de Berlin de ne plus enseigner que l’allemand dans les écoles de l’Alsace et de la Lorraine… Le nouveau maître arrive demain. Aujourd’hui, c’est votre dernière leçon de français. Je vous prie d’être bien attentifs.",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, « La Dernière Classe », Contes du lundi (1873)",
+   "page": "Les Contes du lundi/La Dernière classe",
+   "url": "https://fr.wikisource.org/wiki/Les_Contes_du_lundi/La_Dernière_classe",
+   "verbe_cible": "était",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [
+    "« M. Hamel » : abréviation de la page conservée."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-38",
+   "texte": "Et il n’avait rien oublié, le coin occupé jusque-là par la malle paraissait à Gervaise faire un trou immense. Elle ne retrouva même pas le petit miroir rond, accroché à l’espagnolette. Alors, elle eut un pressentiment, elle regarda sur la cheminée : Lantier avait emporté les reconnaissances, le paquet rose tendre n’était plus là, entre les flambeaux de zinc dépareillés.",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "avait#2",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-39",
+   "texte": "Ce qui les dégoûtait encore, c’est qu’il avait déjà épousé plusieurs femmes, et qu’on ne savait ce que ces femmes étaient devenues.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « La Barbe bleue », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/La Barbe-Bleue",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/La_Barbe-Bleue",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-40",
+   "texte": "Les boutiques s’étaient ouvertes. Le flot de blouses descendant des hauteurs avait cessé ; et seuls quelques retardataires franchissaient la barrière à grandes enjambées. Chez les marchands de vin, les mêmes hommes, debout, continuaient à boire, à tousser et à cracher.",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-41",
+   "texte": "Candide s’enfuit au plus vite dans un autre village : il appartenait à des Bulgares, et les héros abares l’avaient traité de même. Candide, toujours marchant sur des membres palpitants ou à travers des ruines, arriva enfin hors du théâtre de la guerre, portant quelques petites provisions dans son bissac, et n’oubliant jamais mademoiselle Cunégonde.",
+   "texte_source": "(identique)",
+   "reference": "Voltaire, Candide (1759), chapitre 3",
+   "page": "Candide, ou l’Optimisme/Beuchot 1829/Chapitre 3",
+   "url": "https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Beuchot_1829/Chapitre_3",
+   "verbe_cible": "avaient",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ],
+    [
+     "etat_resultant"
+    ],
+    [
+     "anteriorite",
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-42",
+   "texte": "Ce dimanche-là, quelque animation devant l’église me retint dehors après vêpres. Un baptême, sous le porche, avait attroupé des gamins. Sur la place, plusieurs hommes du bourg avaient revêtu leurs vareuses de pompiers ; et, les faisceaux formés, transis et battant la semelle, ils écoutaient Boujardon, le brigadier, s’embrouiller dans la théorie…",
+   "texte_source": "(identique)",
+   "reference": "Alain-Fournier, Le Grand Meaulnes (1913), première partie, chapitre 1",
+   "page": "Le Grand Meaulnes/I/01",
+   "url": "https://fr.wikisource.org/wiki/Le_Grand_Meaulnes/I/01",
+   "verbe_cible": "avaient",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-43",
+   "texte": "Toute la journée, Millie avait attendu une voiture de La Gare qui devait lui apporter un chapeau pour la mauvaise saison. Le matin, elle avait manqué la messe ; et jusqu’au sermon, assis dans le chœur avec les autres enfants, j’avais regardé anxieusement du côté des cloches, pour la voir entrer avec son chapeau neuf.",
+   "texte_source": "(identique)",
+   "reference": "Alain-Fournier, Le Grand Meaulnes (1913), première partie, chapitre 1",
+   "page": "Le Grand Meaulnes/I/01",
+   "url": "https://fr.wikisource.org/wiki/Le_Grand_Meaulnes/I/01",
+   "verbe_cible": "avait#2",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-44",
+   "texte": "Loisel revint le soir, avec la figure creusée, pâlie ; il n’avait rien découvert. […] Au bout d’une semaine, ils avaient perdu toute espérance. / Et Loisel, vieilli de cinq ans, déclara : / — Il faut aviser à remplacer ce bijou.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « La Parure », Contes du jour et de la nuit (1885)",
+   "page": "Contes du jour et de la nuit (éd. Flammarion, 1885)/La Parure",
+   "url": "https://fr.wikisource.org/wiki/Contes_du_jour_et_de_la_nuit_(éd._Flammarion,_1885)/La_Parure",
+   "verbe_cible": "avaient",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [
+    "Coupe « […] » : un astérisme (⁂) et deux phrases omis entre le retour de Loisel et « Au bout d’une semaine »."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-45",
+   "texte": "Fortunato était entré dans la maison en voyant arriver son père. Il reparut bientôt avec une jatte de lait, qu’il présenta les yeux baissés à Gianetto. — « Loin de moi ! » lui cria le proscrit d’une voix foudroyante.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "était",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-46",
+   "texte": "Les petits, calmés tout d’un coup, riant sur l’oreiller, s’amusèrent à se pincer. Cependant, le père, sans même retirer ses bottes, s’était jeté sur le lit, l’air éreinté, la face marbrée par une nuit blanche. Il ne s’endormit pas, il resta les yeux grands ouverts, à faire le tour de la chambre.",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "était",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-47",
+   "texte": "— Dantès a fait le sien, répondit l’armateur, et il n’y a rien à dire. C’était le capitaine Leclère qui lui avait ordonné cette relâche.",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 1",
+   "page": "Le Comte de Monte-Cristo/Chapitre 1",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_1",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "anteriorite"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-tc-48",
+   "texte": "Le nimbe de carton doré qui ceignait sa tête angélique nous paraissait bien naturellement un cercle de lumière ; sa voix avait gagné en force et en étendue, et les fioritures infinies du chant italien brodaient de leurs gazouillements d’oiseau les phrases sévères d’un récitatif pompeux.",
+   "texte_source": "(identique)",
+   "reference": "Gérard de Nerval, « Sylvie », Les Filles du feu (1854), chapitre VII",
+   "page": "Les Filles du feu/Sylvie",
+   "url": "https://fr.wikisource.org/wiki/Les_Filles_du_feu/Sylvie",
+   "verbe_cible": "avait",
+   "temps_cible": "Plus-que-parfait",
+   "valeurs_acceptees": [
+    [
+     "etat_resultant"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  }
+ ]
+}

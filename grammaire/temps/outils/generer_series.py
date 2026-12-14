@@ -597,6 +597,15 @@ def valeur_principale(x):
     return x["acc"][0][0]
 
 
+def suite_max(vals):
+    """Plus longue suite de valeurs principales identiques."""
+    m = n = 1
+    for a, b in zip(vals, vals[1:]):
+        n = n + 1 if a == b else 1
+        m = max(m, n)
+    return m
+
+
 def ordre(serie):
     """Ordre mélangé des questions (demande du 14/12 : ne pas suivre l’ordre des valeurs).
     Même permutation pour les deux jumeaux ; jamais deux questions de suite avec la même valeur principale."""
@@ -605,7 +614,7 @@ def ordre(serie):
     idx = list(range(12))
     for _ in range(10000):
         rnd.shuffle(idx)
-        if all(all(valeur_principale(S.SERIES[s][serie][a]) != valeur_principale(S.SERIES[s][serie][b]) for a, b in zip(idx, idx[1:])) for s in ("moteur", "enseignant")):
+        if all(suite_max([valeur_principale(S.SERIES[s][serie][k]) for k in idx]) <= getattr(CONF, "SUITE_MAX", 1) for s in ("moteur", "enseignant")):
             return list(idx)
     raise ValueError("aucun ordre valable pour " + serie)
 
