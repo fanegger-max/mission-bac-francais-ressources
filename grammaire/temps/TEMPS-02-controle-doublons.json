@@ -1,0 +1,1200 @@
+{
+ "version": 1,
+ "lot": "TEMPS-02",
+ "date": "2026-12-14",
+ "statut": "liste_locale_de_controle",
+ "role": "Compléter le contrôle P1 tant que ces phrases ne sont pas dans corpus/index.json. Ne remplace pas l'index central ; import à coordonner avec INDEX.",
+ "normalisation": "identique à validation/verifier-corpus-v1.mjs (NFKC, minuscules, ponctuation et espaces normalisés, accents conservés)",
+ "entrees": [
+  {
+   "id": "existant-site-verbe-01-01",
+   "texte": "Je constate qu’il pleut.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les modes",
+   "reponse": "Indicatif"
+  },
+  {
+   "id": "existant-site-verbe-01-02",
+   "texte": "Il faut que tu partes.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les modes",
+   "reponse": "Subjonctif"
+  },
+  {
+   "id": "existant-site-verbe-01-03",
+   "texte": "Fermez la porte !",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les modes",
+   "reponse": "Impératif"
+  },
+  {
+   "id": "existant-site-verbe-01-04",
+   "texte": "Elle souhaite apprendre.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les modes",
+   "reponse": "Infinitif"
+  },
+  {
+   "id": "existant-site-verbe-01-05",
+   "texte": "Souriant, il entra.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les modes",
+   "reponse": "Participe"
+  },
+  {
+   "id": "existant-site-verbe-01-06",
+   "texte": "Nous avons gagné.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les modes",
+   "reponse": "Indicatif"
+  },
+  {
+   "id": "existant-site-verbe-01-07",
+   "texte": "Pourvu qu’il réussisse !",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les modes",
+   "reponse": "Subjonctif"
+  },
+  {
+   "id": "existant-site-verbe-01-08",
+   "texte": "Soyez prudents !",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les modes",
+   "reponse": "Impératif"
+  },
+  {
+   "id": "existant-site-verbe-01-09",
+   "texte": "Avoir terminé serait idéal.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les modes",
+   "reponse": "Infinitif"
+  },
+  {
+   "id": "existant-site-verbe-01-10",
+   "texte": "Ayant compris, elle répondit.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les modes",
+   "reponse": "Participe"
+  },
+  {
+   "id": "existant-site-verbe-02-01",
+   "texte": "Il dessine.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les temps de l’indicatif",
+   "reponse": "Présent"
+  },
+  {
+   "id": "existant-site-verbe-02-02",
+   "texte": "Il dessinait.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les temps de l’indicatif",
+   "reponse": "Imparfait"
+  },
+  {
+   "id": "existant-site-verbe-02-03",
+   "texte": "Il dessina.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les temps de l’indicatif",
+   "reponse": "Passé simple"
+  },
+  {
+   "id": "existant-site-verbe-02-04",
+   "texte": "Il dessinera.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les temps de l’indicatif",
+   "reponse": "Futur"
+  },
+  {
+   "id": "existant-site-verbe-02-05",
+   "texte": "Il dessinerait.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les temps de l’indicatif",
+   "reponse": "Conditionnel présent"
+  },
+  {
+   "id": "existant-site-verbe-02-06",
+   "texte": "Il a dessiné.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les temps de l’indicatif",
+   "reponse": "Passé composé"
+  },
+  {
+   "id": "existant-site-verbe-02-07",
+   "texte": "Il avait dessiné.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les temps de l’indicatif",
+   "reponse": "Plus-que-parfait"
+  },
+  {
+   "id": "existant-site-verbe-02-08",
+   "texte": "Il eut dessiné.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les temps de l’indicatif",
+   "reponse": "Passé antérieur"
+  },
+  {
+   "id": "existant-site-verbe-02-09",
+   "texte": "Il aura dessiné.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les temps de l’indicatif",
+   "reponse": "Futur antérieur"
+  },
+  {
+   "id": "existant-site-verbe-02-10",
+   "texte": "Il aurait dessiné.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Identifier les temps de l’indicatif",
+   "reponse": "Conditionnel passé"
+  },
+  {
+   "id": "existant-site-verbe-03-01",
+   "texte": "Il court.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Associer temps simples et composés",
+   "reponse": "Passé composé"
+  },
+  {
+   "id": "existant-site-verbe-03-02",
+   "texte": "Il courait.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Associer temps simples et composés",
+   "reponse": "Plus-que-parfait"
+  },
+  {
+   "id": "existant-site-verbe-03-03",
+   "texte": "Il courut.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Associer temps simples et composés",
+   "reponse": "Passé antérieur"
+  },
+  {
+   "id": "existant-site-verbe-03-04",
+   "texte": "Il courra.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Associer temps simples et composés",
+   "reponse": "Futur antérieur"
+  },
+  {
+   "id": "existant-site-verbe-03-05",
+   "texte": "Il courrait.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Associer temps simples et composés",
+   "reponse": "Conditionnel passé"
+  },
+  {
+   "id": "existant-site-verbe-03-06",
+   "texte": "Qu’il coure !",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Associer temps simples et composés",
+   "reponse": "Subjonctif passé"
+  },
+  {
+   "id": "existant-site-verbe-03-07",
+   "texte": "Qu’il courût.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Associer temps simples et composés",
+   "reponse": "Subjonctif plus-que-parfait"
+  },
+  {
+   "id": "existant-site-verbe-03-08",
+   "texte": "Cours !",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Associer temps simples et composés",
+   "reponse": "Impératif passé"
+  },
+  {
+   "id": "existant-site-verbe-04-01",
+   "texte": "Elle préparait le repas.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Aspect verbal",
+   "reponse": "Inaccompli"
+  },
+  {
+   "id": "existant-site-verbe-04-02",
+   "texte": "Elle avait préparé le repas.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Aspect verbal",
+   "reponse": "Accompli"
+  },
+  {
+   "id": "existant-site-verbe-04-03",
+   "texte": "Nous observons les oiseaux.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Aspect verbal",
+   "reponse": "Inaccompli"
+  },
+  {
+   "id": "existant-site-verbe-04-04",
+   "texte": "Nous avons observé les oiseaux.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Aspect verbal",
+   "reponse": "Accompli"
+  },
+  {
+   "id": "existant-site-verbe-04-05",
+   "texte": "Il attendra.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Aspect verbal",
+   "reponse": "Inaccompli"
+  },
+  {
+   "id": "existant-site-verbe-04-06",
+   "texte": "Il aura attendu.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Aspect verbal",
+   "reponse": "Accompli"
+  },
+  {
+   "id": "existant-site-verbe-05-01",
+   "texte": "Elle relit le courrier qu’elle a ouvert hier.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Système des temps",
+   "reponse": "Antériorité"
+  },
+  {
+   "id": "existant-site-verbe-05-02",
+   "texte": "Il a cassé ses lunettes : il ne voit plus correctement.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Système des temps",
+   "reponse": "État résultant"
+  },
+  {
+   "id": "existant-site-verbe-05-03",
+   "texte": "Il reconnut la chanson qu’il avait entendue la veille.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Système des temps",
+   "reponse": "Antériorité"
+  },
+  {
+   "id": "existant-site-verbe-05-04",
+   "texte": "La neige avait fondu : le sol était détrempé.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Système des temps",
+   "reponse": "État résultant"
+  },
+  {
+   "id": "existant-site-verbe-05-05",
+   "texte": "Quand tu auras fini, tu sortiras.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Système des temps",
+   "reponse": "Antériorité"
+  },
+  {
+   "id": "existant-site-verbe-05-06",
+   "texte": "Elle a perdu sa clé : elle ne peut plus entrer.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Système des temps",
+   "reponse": "État résultant"
+  },
+  {
+   "id": "existant-site-verbe-06-01",
+   "texte": "Je vous remercie de votre aide.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs du présent",
+   "reponse": "Énonciation"
+  },
+  {
+   "id": "existant-site-verbe-06-02",
+   "texte": "Tous les étés, nous séjournons en Bretagne.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs du présent",
+   "reponse": "Habitude"
+  },
+  {
+   "id": "existant-site-verbe-06-03",
+   "texte": "Le triangle possède trois côtés.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs du présent",
+   "reponse": "Vérité générale"
+  },
+  {
+   "id": "existant-site-verbe-06-04",
+   "texte": "Il vient de rentrer.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs du présent",
+   "reponse": "Passé proche"
+  },
+  {
+   "id": "existant-site-verbe-06-05",
+   "texte": "Nous embarquons dans une heure.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs du présent",
+   "reponse": "Futur proche"
+  },
+  {
+   "id": "existant-site-verbe-06-06",
+   "texte": "En 1789, les révolutionnaires prennent la Bastille.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs du présent",
+   "reponse": "Narration"
+  },
+  {
+   "id": "existant-site-verbe-06-07",
+   "texte": "Je vous annonce une bonne nouvelle.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs du présent",
+   "reponse": "Énonciation"
+  },
+  {
+   "id": "existant-site-verbe-06-08",
+   "texte": "Chaque soir, le chat réclame sa pâtée.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs du présent",
+   "reponse": "Habitude"
+  },
+  {
+   "id": "existant-site-verbe-06-09",
+   "texte": "La Terre tourne autour du Soleil.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs du présent",
+   "reponse": "Vérité générale"
+  },
+  {
+   "id": "existant-site-verbe-06-10",
+   "texte": "Le chevalier avançait dans la forêt. Soudain, il dégaine son épée.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs du présent",
+   "reponse": "Narration"
+  },
+  {
+   "id": "existant-site-verbe-07-01",
+   "texte": "Elle lisait quand le téléphone sonna.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs de l’imparfait",
+   "reponse": "Second plan"
+  },
+  {
+   "id": "existant-site-verbe-07-02",
+   "texte": "Chaque lundi, il nageait.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs de l’imparfait",
+   "reponse": "Habitude"
+  },
+  {
+   "id": "existant-site-verbe-07-03",
+   "texte": "La pièce était sombre et étroite.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs de l’imparfait",
+   "reponse": "Description"
+  },
+  {
+   "id": "existant-site-verbe-07-04",
+   "texte": "Il signa le contrat. Trois jours plus tard, il quittait le pays.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs de l’imparfait",
+   "reponse": "Fait ultérieur dans un récit au passé"
+  },
+  {
+   "id": "existant-site-verbe-07-05",
+   "texte": "Les enfants dormaient quand le tonnerre gronda.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs de l’imparfait",
+   "reponse": "Second plan"
+  },
+  {
+   "id": "existant-site-verbe-07-06",
+   "texte": "Tous les hivers, le lac gelait.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs de l’imparfait",
+   "reponse": "Habitude"
+  },
+  {
+   "id": "existant-site-verbe-07-07",
+   "texte": "Ses cheveux étaient noirs.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs de l’imparfait",
+   "reponse": "Description"
+  },
+  {
+   "id": "existant-site-verbe-07-08",
+   "texte": "Elle obtint son diplôme. Un mois plus tard, elle entrait dans la vie active.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Valeurs de l’imparfait",
+   "reponse": "Fait ultérieur dans un récit au passé"
+  },
+  {
+   "id": "existant-site-verbe-08-01",
+   "texte": "Le vent soufflait quand la branche céda.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Imparfait et passé simple",
+   "reponse": "Second plan"
+  },
+  {
+   "id": "existant-site-verbe-08-02",
+   "texte": "Le vent soufflait quand la branche céda.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Imparfait et passé simple",
+   "reponse": "Action délimitée de premier plan"
+  },
+  {
+   "id": "existant-site-verbe-08-03",
+   "texte": "Il ouvrit le coffre, prit la lettre et sortit.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Imparfait et passé simple",
+   "reponse": "Succession d’actions"
+  },
+  {
+   "id": "existant-site-verbe-08-04",
+   "texte": "La forêt était dense.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Imparfait et passé simple",
+   "reponse": "Description"
+  },
+  {
+   "id": "existant-site-verbe-08-05",
+   "texte": "Chaque matin, elle traversait le pont.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Imparfait et passé simple",
+   "reponse": "Habitude"
+  },
+  {
+   "id": "existant-site-verbe-08-06",
+   "texte": "Il travaillait lorsque la lampe s’éteignit.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Imparfait et passé simple",
+   "reponse": "Action délimitée de premier plan"
+  },
+  {
+   "id": "existant-site-verbe-08-07",
+   "texte": "Il descendit, courut et sauta.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Imparfait et passé simple",
+   "reponse": "Succession d’actions"
+  },
+  {
+   "id": "existant-site-verbe-08-08",
+   "texte": "La foule attendait quand le spectacle commença.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Imparfait et passé simple",
+   "reponse": "Second plan"
+  },
+  {
+   "id": "existant-site-verbe-09-01",
+   "texte": "Nous arriverons samedi.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Futur et futur antérieur",
+   "reponse": "Action à venir"
+  },
+  {
+   "id": "existant-site-verbe-09-02",
+   "texte": "Il naquit en 1850 et deviendra médecin.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Futur et futur antérieur",
+   "reponse": "Anticipation dans un récit au passé"
+  },
+  {
+   "id": "existant-site-verbe-09-03",
+   "texte": "Le père ordonne : « Tu fermeras la fenêtre avant de partir ! »",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Futur et futur antérieur",
+   "reponse": "Ordre ou conseil"
+  },
+  {
+   "id": "existant-site-verbe-09-04",
+   "texte": "Je vous dirai que votre proposition me paraît délicate.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Futur et futur antérieur",
+   "reponse": "Atténuation"
+  },
+  {
+   "id": "existant-site-verbe-09-05",
+   "texte": "On frappe : ce sera le livreur.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Futur et futur antérieur",
+   "reponse": "Hypothèse"
+  },
+  {
+   "id": "existant-site-verbe-09-06",
+   "texte": "Vous aurez rangé vos affaires avant midi !",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Futur et futur antérieur",
+   "reponse": "Ordre ou conseil"
+  },
+  {
+   "id": "existant-site-verbe-09-07",
+   "texte": "Demain, le magasin ouvrira à neuf heures.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Futur et futur antérieur",
+   "reponse": "Action à venir"
+  },
+  {
+   "id": "existant-site-verbe-09-08",
+   "texte": "Ce bruit ? Ce sera le vent.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Futur et futur antérieur",
+   "reponse": "Hypothèse"
+  },
+  {
+   "id": "existant-site-verbe-10-01",
+   "texte": "Elle promit qu’elle écrirait.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Conditionnel",
+   "reponse": "Futur dans le passé"
+  },
+  {
+   "id": "existant-site-verbe-10-02",
+   "texte": "Si j’avais le temps, je jardinerais.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Conditionnel",
+   "reponse": "Hypothèse"
+  },
+  {
+   "id": "existant-site-verbe-10-03",
+   "texte": "J’aimerais découvrir le Japon.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Conditionnel",
+   "reponse": "Souhait"
+  },
+  {
+   "id": "existant-site-verbe-10-04",
+   "texte": "Pourriez-vous fermer la porte ?",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Conditionnel",
+   "reponse": "Demande polie"
+  },
+  {
+   "id": "existant-site-verbe-10-05",
+   "texte": "J’aurais préféré partir plus tôt.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Conditionnel",
+   "reponse": "Regret ou fait possible non réalisé"
+  },
+  {
+   "id": "existant-site-verbe-10-06",
+   "texte": "Il pensait que nous gagnerions.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Conditionnel",
+   "reponse": "Futur dans le passé"
+  },
+  {
+   "id": "existant-site-verbe-10-07",
+   "texte": "Sans ce retard, nous aurions gagné.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Conditionnel",
+   "reponse": "Regret ou fait possible non réalisé"
+  },
+  {
+   "id": "existant-site-verbe-10-08",
+   "texte": "À l’accueil : « J’aurais souhaité obtenir un rendez-vous, s’il vous plaît. »",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Conditionnel",
+   "reponse": "Demande polie"
+  },
+  {
+   "id": "existant-site-verbe-11-01",
+   "texte": "Je sais qu’il viendra.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Indicatif ou subjonctif",
+   "reponse": "Indicatif"
+  },
+  {
+   "id": "existant-site-verbe-11-02",
+   "texte": "Je souhaite qu’il vienne.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Indicatif ou subjonctif",
+   "reponse": "Subjonctif"
+  },
+  {
+   "id": "existant-site-verbe-11-03",
+   "texte": "Il est possible qu’elle soit absente.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Indicatif ou subjonctif",
+   "reponse": "Subjonctif"
+  },
+  {
+   "id": "existant-site-verbe-11-04",
+   "texte": "Je constate qu’elle est absente.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Indicatif ou subjonctif",
+   "reponse": "Indicatif"
+  },
+  {
+   "id": "existant-site-verbe-11-05",
+   "texte": "Nous exigeons que vous répondiez.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Indicatif ou subjonctif",
+   "reponse": "Subjonctif"
+  },
+  {
+   "id": "existant-site-verbe-11-06",
+   "texte": "Je suis certain qu’il réussira.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Indicatif ou subjonctif",
+   "reponse": "Indicatif"
+  },
+  {
+   "id": "existant-site-verbe-11-07",
+   "texte": "Elle doute qu’il puisse venir.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Indicatif ou subjonctif",
+   "reponse": "Subjonctif"
+  },
+  {
+   "id": "existant-site-verbe-11-08",
+   "texte": "Il affirme qu’il peut venir.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Indicatif ou subjonctif",
+   "reponse": "Indicatif"
+  },
+  {
+   "id": "existant-site-verbe-11-09",
+   "texte": "Je veux que tu fasses attention.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Indicatif ou subjonctif",
+   "reponse": "Subjonctif"
+  },
+  {
+   "id": "existant-site-verbe-11-10",
+   "texte": "Je remarque que tu fais attention.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Indicatif ou subjonctif",
+   "reponse": "Indicatif"
+  },
+  {
+   "id": "existant-site-verbe-12-01",
+   "texte": "Il avait quitté la maison.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Bilan",
+   "reponse": "Indicatif plus-que-parfait"
+  },
+  {
+   "id": "existant-site-verbe-12-02",
+   "texte": "Je souhaite que tu comprennes.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Bilan",
+   "reponse": "Subjonctif présent"
+  },
+  {
+   "id": "existant-site-verbe-12-03",
+   "texte": "Écoute attentivement !",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Bilan",
+   "reponse": "Impératif présent"
+  },
+  {
+   "id": "existant-site-verbe-12-04",
+   "texte": "Il annonça qu’il partirait.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Bilan",
+   "reponse": "Conditionnel présent : futur dans le passé"
+  },
+  {
+   "id": "existant-site-verbe-12-05",
+   "texte": "Chaque jour, elle écrit.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Bilan",
+   "reponse": "Présent : habitude"
+  },
+  {
+   "id": "existant-site-verbe-12-06",
+   "texte": "Soudain, la vitre éclata.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Bilan",
+   "reponse": "Passé simple : premier plan"
+  },
+  {
+   "id": "existant-site-verbe-12-07",
+   "texte": "Après avoir marché, il se reposa.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Bilan",
+   "reponse": "Infinitif passé"
+  },
+  {
+   "id": "existant-site-verbe-12-08",
+   "texte": "Tremblant de froid, il entra.",
+   "origine": "mission-bac-exercices/verbe (a6645f0)",
+   "partie": "Bilan",
+   "reponse": "Participe présent"
+  },
+  {
+   "id": "existant-moteur-VEG1",
+   "texte": "Je doute qu’il sache la réponse.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Subjonctif"
+  },
+  {
+   "id": "existant-moteur-VEG2",
+   "texte": "Prenez vos manteaux !",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Impératif"
+  },
+  {
+   "id": "existant-moteur-VEG3",
+   "texte": "Ayant perdu son billet, il attendit.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Participe composé"
+  },
+  {
+   "id": "existant-moteur-VEG4",
+   "texte": "Elle aurait compris.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Conditionnel passé"
+  },
+  {
+   "id": "existant-moteur-VEG5",
+   "texte": "Il eut terminé son ouvrage.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Passé antérieur"
+  },
+  {
+   "id": "existant-moteur-VEG6",
+   "texte": "Qu’il ait raison ou non, écoute-le.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Subjonctif"
+  },
+  {
+   "id": "existant-moteur-VEG7",
+   "texte": "Elle avait cousu le costume.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Accompli"
+  },
+  {
+   "id": "existant-moteur-VEG8",
+   "texte": "Il construisait une cabane.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Inaccompli"
+  },
+  {
+   "id": "existant-moteur-VEG9",
+   "texte": "Elle retrouva le bracelet qu’elle avait égaré.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Antériorité"
+  },
+  {
+   "id": "existant-moteur-VEG10",
+   "texte": "Il a peint le mur : celui-ci est encore humide.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "État résultant"
+  },
+  {
+   "id": "existant-moteur-VEG11",
+   "texte": "Je vous félicite pour ce travail.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Énonciation"
+  },
+  {
+   "id": "existant-moteur-VEG12",
+   "texte": "Chaque mercredi, elle répète au théâtre.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Habitude"
+  },
+  {
+   "id": "existant-moteur-VEG13",
+   "texte": "Un carré possède quatre angles droits.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Vérité générale"
+  },
+  {
+   "id": "existant-moteur-VEG14",
+   "texte": "En 1492, Colomb atteint les Caraïbes.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Narration"
+  },
+  {
+   "id": "existant-moteur-VEG15",
+   "texte": "La mer était grise et agitée.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Description"
+  },
+  {
+   "id": "existant-moteur-VEG16",
+   "texte": "Le voyageur marchait lorsqu’un orage éclata.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Action délimitée de premier plan"
+  },
+  {
+   "id": "existant-moteur-VEG17",
+   "texte": "On sonne : ce sera notre voisin.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Hypothèse"
+  },
+  {
+   "id": "existant-moteur-VEG18",
+   "texte": "Vous aurez remis vos copies avant onze heures !",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Ordre ou conseil"
+  },
+  {
+   "id": "existant-moteur-VEG19",
+   "texte": "Il assurait qu’il reviendrait bientôt.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Futur dans le passé"
+  },
+  {
+   "id": "existant-moteur-VEG20",
+   "texte": "Sans ton aide, j’aurais échoué.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "guided",
+   "reponse": "Fait possible non réalisé"
+  },
+  {
+   "id": "existant-moteur-VEI1",
+   "texte": "Je crains qu’elle ne perde son chemin.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI2",
+   "texte": "Finis ton dessin !",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI3",
+   "texte": "Après avoir rangé, elle sortit.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI4",
+   "texte": "Il aura réparé la bicyclette.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI5",
+   "texte": "Qu’il eût compris semblait improbable.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI6",
+   "texte": "Elle chantait. Elle avait chanté.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI7",
+   "texte": "Le gardien avait fermé les grilles lorsque les visiteurs arrivèrent.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI8",
+   "texte": "Le vase est tombé : il est en morceaux.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI9",
+   "texte": "Nous déménageons lundi prochain.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI10",
+   "texte": "Je viens de recevoir ton message.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI11",
+   "texte": "À cette époque, elle prenait le tram chaque matin.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI12",
+   "texte": "Le train roulait quand un signal retentit.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI13",
+   "texte": "Il obtint son brevet. Deux mois plus tard, il entrait au lycée.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI14",
+   "texte": "Elle naquit en 1920 et deviendra architecte.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI15",
+   "texte": "Je vous dirai que cette décision me surprend.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI16",
+   "texte": "Si nous avions une carte, nous trouverions le chemin.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI17",
+   "texte": "Je souhaiterais apprendre le violon.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI18",
+   "texte": "Auriez-vous l’amabilité de patienter ?",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI19",
+   "texte": "Je regrette qu’il soit parti.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEI20",
+   "texte": "Je constate qu’elle comprend ; je souhaite qu’elle progresse.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "intermediate",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA1",
+   "texte": "Chaque hiver, les habitants quittaient le village. Cette année-là, ils décidèrent de rester. Ils espéraient que le temps s’améliorerait.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA2",
+   "texte": "Le ciel était couvert. Une rafale souleva les feuilles, brisa une branche et disparut.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA3",
+   "texte": "Elle ouvrit le paquet qu’elle avait reçu la veille. Elle souriait.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA4",
+   "texte": "Le boulanger pétrit la pâte chaque nuit. Demain, il ferme exceptionnellement sa boutique.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA5",
+   "texte": "Je t’annonce que nous partons ce soir. Prépare ta valise !",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA6",
+   "texte": "Il a oublié son parapluie : il est trempé. Il avait pourtant consulté la météo avant de sortir.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA7",
+   "texte": "Le professeur donne ses consignes : « Quand vous aurez terminé, vous déposerez vos dossiers sur mon bureau. »",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA8",
+   "texte": "Il naquit à Rouen. Il deviendra un écrivain célèbre. À quinze ans, il écrivait déjà des poèmes.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA9",
+   "texte": "Si elle connaissait le chemin, elle arriverait plus vite. Elle aurait préféré prendre le bus.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA10",
+   "texte": "Je sais que vous êtes disponibles, mais je voudrais que vous veniez demain.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA11",
+   "texte": "Ayant terminé son repas, elle se leva et sortit.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA12",
+   "texte": "Il faut que tu sois prêt lorsque le taxi arrivera.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA13",
+   "texte": "La glace fond à température ambiante. Regarde : elle fond déjà !",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA14",
+   "texte": "Le public attendait. Soudain, le rideau se lève et les acteurs apparaissent.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA15",
+   "texte": "Il affirma qu’il aurait fini avant notre arrivée.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA16",
+   "texte": "Pourvu qu’elle ait reçu notre lettre ! Nous espérons qu’elle répondra.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA17",
+   "texte": "Il pleuvait depuis l’aube lorsque la rivière déborda. Par précaution, les habitants avaient quitté les maisons avant la crue.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA18",
+   "texte": "Vous pourriez me renseigner ? Je cherche un ouvrage que j’ai réservé.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA19",
+   "texte": "Ne touche pas à ce tableau ! Il se peut que la peinture soit encore fraîche.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-VEA20",
+   "texte": "Après avoir franchi le col, les marcheurs aperçurent le refuge. Ils savaient qu’ils y dormiraient.",
+   "origine": "mission-bac-francais-revisions/preparation/verbe-differencie.json (bb2f581)",
+   "partie": "autonomous",
+   "reponse": null
+  },
+  {
+   "id": "existant-moteur-minitest-VER-T1",
+   "texte": "Quel est le mode de « Attendez ! » ?",
+   "origine": "mission-bac-francais-revisions/data/catalogue.json le-verbe (bb2f581)",
+   "partie": "mini-test",
+   "reponse": "Impératif"
+  },
+  {
+   "id": "existant-moteur-minitest-VER-T2",
+   "texte": "Quel est le temps de « nous eûmes compris » ?",
+   "origine": "mission-bac-francais-revisions/data/catalogue.json le-verbe (bb2f581)",
+   "partie": "mini-test",
+   "reponse": "Passé antérieur"
+  },
+  {
+   "id": "existant-moteur-minitest-VER-T3",
+   "texte": "Quel aspect marque « elle avait dormi » ?",
+   "origine": "mission-bac-francais-revisions/data/catalogue.json le-verbe (bb2f581)",
+   "partie": "mini-test",
+   "reponse": "Accompli"
+  },
+  {
+   "id": "existant-moteur-minitest-VER-T4",
+   "texte": "Dans « Il reconnut le village où il avait grandi », quelle valeur exprime « avait grandi » ?",
+   "origine": "mission-bac-francais-revisions/data/catalogue.json le-verbe (bb2f581)",
+   "partie": "mini-test",
+   "reponse": "Antériorité"
+  },
+  {
+   "id": "existant-moteur-minitest-VER-T5",
+   "texte": "Dans « Tous les matins, il nourrit ses poules », quelle est la valeur du présent ?",
+   "origine": "mission-bac-francais-revisions/data/catalogue.json le-verbe (bb2f581)",
+   "partie": "mini-test",
+   "reponse": "Habitude"
+  },
+  {
+   "id": "existant-moteur-minitest-VER-T6",
+   "texte": "Dans « La neige tombait quand le car dérapa », quelle est la valeur de « tombait » ?",
+   "origine": "mission-bac-francais-revisions/data/catalogue.json le-verbe (bb2f581)",
+   "partie": "mini-test",
+   "reponse": "Second plan"
+  },
+  {
+   "id": "existant-moteur-minitest-VER-T7",
+   "texte": "Dans « Il saisit son manteau, ouvrit la porte et sortit », quelle valeur domine ?",
+   "origine": "mission-bac-francais-revisions/data/catalogue.json le-verbe (bb2f581)",
+   "partie": "mini-test",
+   "reponse": "Succession d’actions"
+  },
+  {
+   "id": "existant-moteur-minitest-VER-T8",
+   "texte": "Dans « Quelqu’un appelle : ce sera ma sœur », quelle est la valeur du futur ?",
+   "origine": "mission-bac-francais-revisions/data/catalogue.json le-verbe (bb2f581)",
+   "partie": "mini-test",
+   "reponse": "Hypothèse"
+  },
+  {
+   "id": "existant-moteur-minitest-VER-T9",
+   "texte": "Dans « Elle annonça qu’elle reviendrait », quelle est la valeur du conditionnel ?",
+   "origine": "mission-bac-francais-revisions/data/catalogue.json le-verbe (bb2f581)",
+   "partie": "mini-test",
+   "reponse": "Futur dans le passé"
+  },
+  {
+   "id": "existant-moteur-minitest-VER-T10",
+   "texte": "Pourquoi le subjonctif dans « Je souhaite qu’il guérisse » ?",
+   "origine": "mission-bac-francais-revisions/data/catalogue.json le-verbe (bb2f581)",
+   "partie": "mini-test",
+   "reponse": "Expression d’un souhait"
+  }
+ ]
+}
