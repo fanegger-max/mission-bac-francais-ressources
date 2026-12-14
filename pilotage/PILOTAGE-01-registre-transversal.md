@@ -520,12 +520,21 @@ La recette personnelle est à faire.
 - **Règle permanente confirmée :** supprimer un parcours ne doit jamais effacer les acquis de l'élève.
 - Aucune fusion ni mise en ligne à ce stade.
 
-### ERGO-R51 (14 décembre 2026) — Guide intégré sur la branche ergo/r51-guide des dépôts révisions (290705f, base 0b450ca) et infrastructure (fc10bcb, base e803b2d). Prototype 73e23ec. Installation LocalWP en attente.
+### ERGO-R51 (14 décembre 2026) — Guide installé dans le laboratoire Windows par Codex depuis révisions 290705f et infrastructure fc10bcb. Compatibilité R50 exacte après adaptation officielle aux comptes. Sauvegardes fichiers et SQL réalisées avant installation ; contrôles locaux ciblés réussis. Recette personnelle attendue. Fermeture durable différée. Aucune fusion ni mise en ligne publique.
 
 - Accueil dans `js/application-memorisation-20261201.js`, référence dans `documentation/ERGO-02-engine-source.json`. Les deux actions ouvrent le catalogue libre ou la création existante. Message des missions corrigé.
 - Contrôles isolés sur le moteur source avec Chromium à 360, 768 et 1280 px pour la largeur. Actions et retour à l’accueil vérifiés sur ordinateur. Construction du moteur avec les exercices et 28 annexes réussie. Aucune recette personnelle rejouée.
 - Réduction conservée pendant la navigation interne, réinitialisée au rechargement. Préférence durable différée. Aucun changement de PERSIST ou V7.
 - Reprise Windows par Claude — vérifier les fichiers installés contre R50 et arrêter en cas de divergence. Sauvegarder le laboratoire avant installation. Vérifier les deux actions, le retour à l’accueil et la mention de sauvegarde en mode compte. La session Linux ne permettait ni vérification locale, ni sauvegarde, ni installation. Validation personnelle R51 en attente.
+
+#### Installation locale R51 — 14 décembre 2026, Codex Windows
+
+- Accès local vérifié. Le fichier installé R50 correspond exactement à la transformation compte officielle (blob af00182675f440c4c74f3d4be3ee498533399b09). Aucun écart local à écraser.
+- Seul revision-engine/js/application-memorisation-20261201.js remplacé, à partir de 290705f avec les adaptations existantes du constructeur fc10bcb. SHA-256 installé : BAB3734290FE0189653FBE5FD9F53D3AED77395D27FA61045663A959E9E359ED. Syntaxe Node et égalité copie/candidat vérifiées.
+- Sauvegarde privée locale : archive app + conf (4 973 entrées), export SQL cohérent complet avant installation ; archives conservées hors Git. Extraction du fichier antérieur vérifiée contre son blob. Aucun changement de schéma, PERSIST, V7, PHP, annexe, exercice ou contenu.
+- Contrôles dans la session Edge du laboratoire : guide chargé, Réviser librement ouvre le catalogue, retour accueil, Créer un parcours ouvre la création existante, mention de sauvegarde dans le compte affichée. Le contrôle de création a produit un parcours vide : seul l'état moteur du compte de test a été restauré depuis la sauvegarde, égalité binaire SQL vérifiée ; rechargement final avec le parcours initial conservé.
+- Les huit contrôles ergonomiques et les tests Cloud validés n'ont pas été rejoués. Recette personnelle R51 toujours attendue. Fermeture durable différée.
+- Test : https://mbf-laboratoire.local/?mbf_revision=engine . Retour arrière du code : rétablir uniquement le fichier JavaScript depuis l'archive privée ; la base n'a pas à être restaurée pour annuler le guide. Aucune fusion ni publication publique.
 
 ### Expression écrite (ERGO-R49) — inventaire
 
