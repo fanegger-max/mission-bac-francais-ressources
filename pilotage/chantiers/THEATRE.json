@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.28 — huitième paire candidate assemblée",
-  "prochain_lot": "TH-03.B.29 — deuxième paire sur l’espace scénique, reprendre Eugénie et Hernani si équivalents",
+  "dernier_lot": "TH-03.B.31 — neuvième paire candidate consignée",
+  "prochain_lot": "TH-03.B.32 — deuxième paire silences et jeu muet",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1476,6 +1476,32 @@
       },
       "parite": "sélection unique, interprétation, justification /3; distinguer dissimulation et intention secrète",
       "limites": "Variantes, exclusions, catalogues, parité de difficulté et recette non contrôlés; aperçu conversationnel uniquement."
+    },
+    "TH_03_B_31": {
+      "statut": "paire_candidate_assemblee",
+      "corpus_candidats": [
+        {
+          "id": "TH-03-B-09-M",
+          "texte": "Madame Murer, fortement, aux valets. Saisissez-le. Sir Charles. Charles se jette entre le comte et les valets. Arrêtez !",
+          "oeuvre": "Eugénie"
+        },
+        {
+          "id": "TH-03-B-09-E",
+          "texte": "Chérubin revient. Elle donne sur la melonnière : quitte à gâter une couche ou deux. Suzanne le retient et s’écrie : Il va se tuer !",
+          "oeuvre": "Le Mariage de Figaro"
+        }
+      ],
+      "controle": {
+        "index_sha": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "textes_comparables": 338,
+        "matches": [
+          [],
+          []
+        ],
+        "methode": "inclusion normalisée simple"
+      },
+      "parite": "interposition physique, sélection unique, interprétation, justification /3",
+      "limites": "Transcriptions reprises des aperçus B.29–30, non revérifiées dans ce lot. Même auteur, œuvres distinctes; validation globale, variantes, exclusions, catalogues et recette en attente."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
