@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-SITE.01/02 — réorganisation publiée des pages 2668 et 2669, relecture brute exacte",
-  "prochain_lot": "EXP-SITE.03 — vérifier interactions navigateur des dix exercices, contrôler doublons et valider EXP-04.S1.B avant intégration du nouvel exercice",
+  "dernier_lot": "EXP-SITE.02B — archivage vérifié et retrait des cinq exercices rédactionnels; compteurs WordPress actualisés",
+  "prochain_lot": "EXP-SITE.03 — valider et intégrer EXP-04.S1.B autocorrectif, remplacer progressivement les cinq exercices retirés; préparer barèmes enseignant séparément",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -23,7 +23,8 @@
     "Aucune validation, homologation ou mise en ligne implicite",
     "14 décembre 2026 : priorité au site WordPress, sans séries. Les exercices du site validés constituent la référence pédagogique pour décliner ensuite les trois séries jumelles moteur/enseignant, avec corpus distincts sur les trois supports. Intégration rapide après validation explicite et contrôles applicables, sans déploiement implicite.",
     "EXP-04.S1 : enseignante valide le principe du prototype à 3 questions « Compléter une construction verbale » comme premier niveau du site. Phrases courtes, une difficulté, trois choix, explication de chaque proposition, schéma et règle. Écarter les leurres grammaticalement acceptables (notamment omission de de dans la question 2). Ne pas assimiler toutes les maladresses aux ruptures de construction. Progression : compléter, comparer, repérer, corriger, paragraphe. Validation du corpus complet de 10 questions encore attendue.",
-    "Réorganisation WordPress autorisée explicitement : conserver huit rubriques, syntaxe en premier, sous-compétences et sommaire sur page 2669. Dix exercices historiques conservés, scripts inchangés. Nouveau S1 préparatoire à exercice 10, non publié."
+    "Réorganisation WordPress autorisée explicitement : conserver huit rubriques, syntaxe en premier, sous-compétences et sommaire sur page 2669. Dix exercices historiques conservés, scripts inchangés. Nouveau S1 préparatoire à exercice 10, non publié.",
+    "Site et moteur : exercices autocorrectifs fiables; rédaction libre réservée à l'espace enseignant avec correction humaine et barème. Cinq exercices historiques 3,4,7,8,10 (40 questions) archivés intégralement dans pilotage/archives/EXP-site-redaction-2026-12-14.json, archive relue identique avant retrait WordPress. Adaptation enseignant à valider; ne pas perdre les corpus."
   ],
   "blocages": [
     "Fiche EXP antérieure non localisée sur main ; les branches et versions locales non auditées",
@@ -81,6 +82,12 @@
       "verification": "relecture WordPress exacte des deux contenus; 10 scripts identiques, 10 titres d'exercices conservés",
       "navigateur": "non exécuté",
       "publication": "réorganisation uniquement, autorisée"
+    },
+    "EXP-SITE.02B": {
+      "archive": "5 exercices / 40 questions, page complète, relecture exacte",
+      "wordpress": "pages 2668/2669 relues identiques aux modifications; 5 scripts restants",
+      "navigateur": "non exécuté",
+      "enseignant": "non intégré"
     }
   },
   "publication": "Réorganisation des deux pages WordPress publiée le 14 décembre 2026; aucun nouvel exercice publié, aucun changement moteur/enseignant."
