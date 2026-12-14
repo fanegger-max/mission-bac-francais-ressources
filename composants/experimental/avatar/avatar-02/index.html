@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AVATAR-02 — Créateur d'avatar intégrable (aperçu)</title>
+<meta name="claude:search" content="Aperçu interactif d'un créateur d'avatar intégrable pour un espace de révision de lycéens, en style pastel : l'avatar apparaît dans un bandeau de compte, un tableau de bord et une carte de profil, et s'ouvre dans un éditeur par catégories avec aperçu permanent et garde-robe. Proche d'un éditeur de personnage ou d'un générateur d'avatar illustré.">
+<link rel="stylesheet" href="avatar-createur.css">
+<style>
+:root{color-scheme:light;--bleu:#dce8f2;--bleu-f:#405c76;--encre:#263f55;--vert:#dfebdd;--vert-f:#35563e;--mauve:#e8e0f2;--mauve-f:#65517e;--ligne:#dfe5eb;--doux:#556373}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f6f8fb;color:#1f2a36;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px clamp(12px,3vw,32px);background:#fff;border-bottom:1px solid var(--ligne);flex-wrap:wrap}
+.bar .brand{font-weight:700;color:var(--encre)}
+.account{display:flex;align-items:center;gap:10px}
+.account a{color:var(--bleu-f);font-weight:600;text-decoration:none;display:flex;align-items:center;gap:8px}
+.account .ok{font-size:13px;color:var(--vert-f)}
+.pic{display:inline-block;border-radius:50%;overflow:hidden;flex:none;background:var(--bleu);box-shadow:0 0 0 2px #fff,0 0 0 3px #b6c8d8}
+.pic svg{display:block;width:100%;height:100%}
+.pic.sq{border-radius:16px}
+header.hero{background:var(--bleu);padding:22px clamp(12px,3vw,32px);color:var(--encre)}
+header.hero h1{margin:0;font-size:clamp(26px,4vw,36px);line-height:1.1}
+header.hero p{margin:6px 0 0;color:var(--bleu-f);max-width:70ch}
+.note{display:inline-block;margin-top:10px;background:#fff;border:1px solid #a9bfd3;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600;color:var(--bleu-f)}
+main{max-width:1240px;margin:0 auto;padding:20px clamp(12px,3vw,32px) 40px;display:grid;gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--ligne);border-radius:18px;padding:16px 18px}
+.card h2{margin:0 0 10px;font-size:18px;color:var(--encre)}
+.hello{display:flex;align-items:center;gap:14px}
+.hello strong{font-size:20px;color:var(--encre)}
+.hello p{margin:2px 0 0;color:var(--doux);font-size:14px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.metrics div{background:var(--vert);border-radius:12px;padding:8px;text-align:center;font-size:13px;color:var(--vert-f)}
+.metrics b{display:block;font-size:20px}
+.profile{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.profile .who strong{font-size:20px;color:var(--encre)}
+.profile .who p{margin:4px 0;color:var(--doux);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips span{background:var(--mauve);color:var(--mauve-f);border-radius:999px;padding:2px 10px;font-size:13px}
+.btn{font:inherit;font-weight:600;min-height:44px;border:1px solid #b6c8d8;background:#fff;color:var(--bleu-f);border-radius:10px;padding:8px 14px;cursor:pointer}
+.btn.primary{background:var(--bleu-f);border-color:var(--bleu-f);color:#fff}
+.btn:focus-visible,.sim input:focus-visible{outline:3px solid #f2b84b;outline-offset:2px}
+.sim summary{cursor:pointer;font-weight:700;color:var(--mauve-f)}
+.sim p{color:var(--doux);font-size:14px}
+.sim fieldset{border:0;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:6px}
+.sim label{display:flex;gap:8px;align-items:center;font-size:14px}
+.sim input{width:18px;height:18px;accent-color:var(--mauve-f)}
+.rules{margin:0;padding-left:20px;font-size:14px}
+pre{background:#1f2a36;color:#e7eef5;border-radius:12px;padding:12px;font-size:13px;overflow:auto;max-height:260px}
+.overlay{position:fixed;inset:0;background:#1f2a3666;display:grid;place-items:center;padding:12px;z-index:10}
+.overlay[hidden]{display:none}
+.dialog{background:#f6f8fb;border-radius:20px;width:min(1100px,100%);max-height:calc(100dvh - 24px);overflow:auto;padding:14px 16px 16px;box-shadow:0 20px 60px #0004}
+.dialog h2{margin:0 0 10px;font-size:20px;color:var(--encre)}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--vert-f);color:#fff;border-radius:12px;padding:10px 16px;font-size:14px;z-index:20}
+.toast:empty{display:none}
+footer{max-width:1240px;margin:0 auto;padding:0 clamp(12px,3vw,32px) 30px;font-size:13px;color:var(--doux)}
+@media (max-width:600px){.dialog{padding:10px;border-radius:14px}.overlay{padding:0}.dialog{max-height:100dvh;height:100dvh;border-radius:0}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <span class="brand">Mes révisions — Mission Bac Français</span>
+  <div class="account" aria-label="Mon compte élève (maquette)"><span class="ok">✓ Progression enregistrée</span><a href="#profil" id="bar-link"><span class="pic" id="pic-bar" style="width:32px;height:32px"></span><span id="bar-alias"></span></a></div>
+</div>
+<header class="hero">
+  <h1>Mon avatar</h1>
+  <p>Aperçu d'intégration du créateur d'avatar (AVATAR-02, style A pastel doux). L'avatar est facultatif et se modifie à tout moment ; il apparaît ici dans trois emplacements : le bandeau du compte, le tableau de bord et la future carte de profil.</p>
+  <span class="note">Aperçu de conception : rien n'est enregistré, le moteur, les trophées et PERSIST ne sont pas modifiés</span>
+</header>
+<main>
+  <div class="grid">
+    <section class="card" aria-labelledby="dash-t">
+      <h2 id="dash-t">Mon tableau de bord (maquette)</h2>
+      <div class="hello"><span class="pic" id="pic-dash" style="width:56px;height:56px"></span><div><strong>Bonjour <span class="alias"></span> !</strong><p>Reprends là où tu t'étais arrêté.</p></div></div>
+      <div class="metrics"><div><b>12</b>notions</div><div><b>5</b>mini-tests</div><div><b>3</b>trophées</div></div>
+    </section>
+    <section class="card" id="profil" aria-labelledby="prof-t">
+      <h2 id="prof-t">Ma carte de profil (future)</h2>
+      <div class="profile"><span class="pic sq" id="pic-card" style="width:120px;height:120px"></span><div class="who"><strong class="alias"></strong><p>Première · membre depuis décembre</p><div class="chips" id="chips"></div><p><button class="btn primary" type="button" id="edit">Modifier mon avatar</button></p></div></div>
+    </section>
+  </div>
+  <details class="card sim">
+    <summary>Simulation pour l'enseignante : récompenses obtenues</summary>
+    <p>Coche des récompenses pour voir comment la garde-robe les présente une fois obtenues. Intitulés, familles et niveaux sont provisoires (AVATAR-03 et AVATAR-04). Rien n'est enregistré.</p>
+    <fieldset id="sim"></fieldset>
+    <p><button class="btn" type="button" id="no-avatar">Repartir d'un élève sans avatar</button></p>
+  </details>
+  <details class="card">
+    <summary style="cursor:pointer;font-weight:700;color:var(--bleu-f)">Principes et intégration prévue</summary>
+    <ul class="rules">
+      <li>Toutes les caractéristiques physiques sont disponibles dès le départ, sans catégorie de genre.</li>
+      <li>Personnalisation libre, facultative et modifiable à tout moment ; « Ne plus afficher d'avatar » conserve la garde-robe.</li>
+      <li>Récompenses purement décoratives : aucun avantage pédagogique, aucun achat, aucune perte en cas d'inactivité.</li>
+      <li>Le composant n'enregistre rien : l'hôte reçoit l'avatar par <code>onSave</code> et l'enregistrera plus tard par le mécanisme existant du compte (AVATAR-07).</li>
+      <li>Les récompenses obtenues sont fournies par l'hôte (<code>unlocked</code>) ; elles seront calculées à partir des trophées en AVATAR-04.</li>
+    </ul>
+    <p style="font-size:14px;color:var(--doux)">Données de l'avatar affiché :</p>
+    <pre id="json"></pre>
+  </details>
+</main>
+<div class="overlay" id="overlay" hidden>
+  <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dlg-t">
+    <h2 id="dlg-t">Personnaliser mon avatar</h2>
+    <div id="editor"></div>
+  </div>
+</div>
+<p class="toast" id="toast" role="status" aria-live="polite"></p>
+<footer>Mission Bac Français — chantier AVATAR, lot AVATAR-02. Pseudonyme fictif. Aucun cookie, aucun stockage, aucune ressource externe.</footer>
+<script src="avatar-catalogue.js"></script>
+<script src="avatar-rendu.js"></script>
+<script src="avatar-createur.js"></script>
+<script>
+{
+  const A = window.MBFAvatar, K = A.catalogue;
+  const alias = 'Pseudo-Démo';
+  const demo = { avatar: { ...K.DEFAULT, face: 'coeur', skin: 's6', hair: 'boucles', hairColor: 'h3', eyeColor: 'e3', glasses: 'rondes', outfit: 'veste', outfitColor: 'o2', decor: 'vert' }, unlocked: new Set(['accBuste:badge', 'accOreilles:plume']) };
+  let editor = null, opener = null;
+  const $ = (id) => document.getElementById(id);
+  const toast = (m) => { $('toast').textContent = m; clearTimeout(toast.t); toast.t = setTimeout(() => { $('toast').textContent = ''; }, 3500); };
+  function paint() {
+    const v = A.catalogue.validate(demo.avatar, demo.unlocked);
+    const pic = (view, small, label) => v ? A.render(v, { view, small, label }) : A.placeholder(alias, label);
+    $('pic-bar').innerHTML = pic('tete', true, v ? 'Mon avatar' : 'Pas encore d\'avatar');
+    $('pic-dash').innerHTML = pic('tete', true, '');
+    $('pic-card').innerHTML = pic('buste', false, v ? A.describe(v) : 'Pas encore d\'avatar');
+    $('bar-alias').textContent = alias; for (const e of document.querySelectorAll('.alias')) e.textContent = alias;
+    $('edit').textContent = v ? 'Modifier mon avatar' : 'Créer mon avatar (facultatif)';
+    $('chips').innerHTML = [...demo.unlocked].map((k) => { const [c, o] = k.split(':'); const x = K.option(c, o); return x ? `<span>${x.label.replace(/[&<>"]/g, '')}</span>` : ''; }).join('') || '<span>Aucune récompense pour l\'instant</span>';
+    $('json').textContent = JSON.stringify(v, null, 2);
+  }
+  function close() { if (editor) editor.destroy(); editor = null; $('overlay').hidden = true; document.body.style.overflow = ''; if (opener) opener.focus(); }
+  function open(e) {
+    opener = e && e.currentTarget || $('edit'); $('overlay').hidden = false; document.body.style.overflow = 'hidden';
+    editor = A.createEditor($('editor'), { value: demo.avatar, unlocked: [...demo.unlocked], alias,
+      onSave: (v) => { demo.avatar = v; close(); paint(); toast('Avatar enregistré (simulation).'); },
+      onCancel: () => close(),
+      onRemove: () => { demo.avatar = null; close(); paint(); toast('Avatar retiré. Ta garde-robe est conservée.'); } });
+    const first = $('editor').querySelector('[role=tab][aria-selected=true]'); if (first) first.focus();
+  }
+  $('edit').addEventListener('click', open);
+  $('bar-link').addEventListener('click', (e) => { e.preventDefault(); open(e); });
+  $('overlay').addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { e.preventDefault(); const c = $('editor').querySelector('[data-act=cancel]'); if (c) c.click(); }
+    if (e.key === 'Tab') { const f = [...$('overlay').querySelectorAll('button:not([disabled]),input,[tabindex="0"]')].filter((x) => x.offsetParent); if (!f.length) return; const a = f[0], z = f[f.length - 1]; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
+  });
+  $('sim').innerHTML = K.rewards().map((r) => `<label><input type="checkbox" value="${r.key}"${demo.unlocked.has(r.key) ? ' checked' : ''}> ${r.opt.label} <small>(${K.FAMILLES[r.opt.unlock.famille]})</small></label>`).join('');
+  $('sim').addEventListener('change', (e) => { const k = e.target.value; if (e.target.checked) demo.unlocked.add(k); else demo.unlocked.delete(k); demo.avatar = K.validate(demo.avatar, demo.unlocked); paint(); });
+  $('no-avatar').addEventListener('click', () => { demo.avatar = null; paint(); toast('Élève sans avatar : la pastille affiche son initiale.'); });
+  paint();
+}
+</script>
+</body>
+</html>
