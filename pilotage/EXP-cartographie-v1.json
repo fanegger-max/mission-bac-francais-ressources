@@ -1,0 +1,975 @@
+{
+  "version": 1,
+  "date": "2026-12-14",
+  "statut": "inventaire_initial_partiel",
+  "avertissement": "Les mentions à produire sont des tâches conditionnelles : vérifier les exercices déjà présents avant création. Les composants sont des fonctions souhaitées, pas des implémentations homologuées.",
+  "source_site": "https://missionbacfrancais.fr/expression-ecrite/",
+  "source_git_site": "mission-bac-exercices/paragraphe-hernani/index.html",
+  "series_moteur_et_enseignant": [
+    "bleue",
+    "verte",
+    "violette"
+  ],
+  "competences": [
+    {
+      "id": "EXP-01",
+      "domaine": "A",
+      "competence": "Corriger les erreurs de syntaxe",
+      "site": {
+        "etat": "10 exercices / 80 questions affichés sur WordPress ; périmètre exact des sous-compétences à auditer",
+        "reste": "vérifier profondeur et compléments"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "segment",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-02",
+      "domaine": "A",
+      "competence": "Repérer les phrases incomplètes",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "selection",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-03",
+      "domaine": "A",
+      "competence": "Construire des phrases complexes",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "reconstruction",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-04",
+      "domaine": "A",
+      "competence": "Corriger les ruptures de construction",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "segment",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-05",
+      "domaine": "A",
+      "competence": "Maîtriser la ponctuation",
+      "site": {
+        "etat": "rubrique annoncée en préparation",
+        "reste": "exercices à créer ou vérifier hors page"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "ponctuation",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-06",
+      "domaine": "A",
+      "competence": "Employer correctement les pronoms",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "substitution",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-07",
+      "domaine": "A",
+      "competence": "Éviter les ambiguïtés des reprises pronominales",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "comparaison",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-08",
+      "domaine": "A",
+      "competence": "Maîtriser les accords en contexte",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "accord",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-09",
+      "domaine": "A",
+      "competence": "Respecter la concordance des temps",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "chronologie",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-10",
+      "domaine": "A",
+      "competence": "Insérer correctement une citation",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "citation",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-11",
+      "domaine": "B",
+      "competence": "Remplacer les verbes passe-partout",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "substitution",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-12",
+      "domaine": "B",
+      "competence": "Remplacer les noms et adjectifs imprécis",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "substitution",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-13",
+      "domaine": "B",
+      "competence": "Éviter les répétitions lexicales",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "repetition",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-14",
+      "domaine": "B",
+      "competence": "Choisir le synonyme adapté au contexte",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "comparaison",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-15",
+      "domaine": "B",
+      "competence": "Varier les verbes d’analyse littéraire",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "substitution",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-16",
+      "domaine": "B",
+      "competence": "Employer le vocabulaire des sentiments",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "lexique",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-17",
+      "domaine": "B",
+      "competence": "Employer le vocabulaire du jugement",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "lexique",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-18",
+      "domaine": "B",
+      "competence": "Nuancer une interprétation",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "nuance",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-19",
+      "domaine": "B",
+      "competence": "Employer précisément les termes littéraires",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "association",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-20",
+      "domaine": "B",
+      "competence": "Éviter les impropriétés lexicales et les paronymes",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "association",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-21",
+      "domaine": "C",
+      "competence": "Choisir les connecteurs logiques",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "connecteur",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-22",
+      "domaine": "C",
+      "competence": "Exprimer la cause et la conséquence",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "connecteur",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-23",
+      "domaine": "C",
+      "competence": "Exprimer l’opposition et la concession",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "connecteur",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-24",
+      "domaine": "C",
+      "competence": "Introduire un exemple",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "exemple",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-25",
+      "domaine": "C",
+      "competence": "Organiser les phrases d’un paragraphe",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "ordonner",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-26",
+      "domaine": "C",
+      "competence": "Assurer la progression des idées",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "ordonner",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-27",
+      "domaine": "C",
+      "competence": "Construire un paragraphe argumenté",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "construire",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-28",
+      "domaine": "C",
+      "competence": "Articuler argument, citation et analyse",
+      "site": {
+        "etat": "atelier Hernani repéré dans dépôt du site (non assimilé à une couverture exhaustive)",
+        "reste": "vérifier déploiement, ajouter entraînement"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "annotation",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-29",
+      "domaine": "C",
+      "competence": "Construire une transition",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "transition",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-30",
+      "domaine": "C",
+      "competence": "Éviter les contradictions et les ruptures logiques",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "diagnostic",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-31",
+      "domaine": "D",
+      "competence": "Éviter les lourdeurs syntaxiques",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "reformuler",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-32",
+      "domaine": "D",
+      "competence": "Supprimer les pléonasmes",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "selection",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-33",
+      "domaine": "D",
+      "competence": "Éviter les formulations familières",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "registre",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-34",
+      "domaine": "D",
+      "competence": "Varier les débuts de phrase",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "variation",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-35",
+      "domaine": "D",
+      "competence": "Varier les constructions syntaxiques",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "variation",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-36",
+      "domaine": "D",
+      "competence": "Reformuler une phrase maladroite",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "reformuler",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-37",
+      "domaine": "D",
+      "competence": "Rendre une formulation plus concise",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "concision",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-38",
+      "domaine": "D",
+      "competence": "Éviter la paraphrase",
+      "site": {
+        "etat": "non confirmé sur page expression écrite",
+        "reste": "audit WordPress + exercices à compléter"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "comparaison",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-39",
+      "domaine": "D",
+      "competence": "Passer de l’observation à l’interprétation",
+      "site": {
+        "etat": "atelier Hernani repéré dans dépôt du site (non assimilé à une couverture exhaustive)",
+        "reste": "vérifier déploiement, ajouter entraînement"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "interpretation",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    },
+    {
+      "id": "EXP-40",
+      "domaine": "D",
+      "competence": "Améliorer un paragraphe de commentaire ou de dissertation",
+      "site": {
+        "etat": "atelier Hernani repéré dans dépôt du site (non assimilé à une couverture exhaustive)",
+        "reste": "vérifier déploiement, ajouter entraînement"
+      },
+      "moteur": {
+        "bleue": "à inventorier / produire",
+        "verte": "à inventorier / produire",
+        "violette": "à inventorier / produire"
+      },
+      "enseignant": {
+        "bleue": "à inventorier / produire, corpus distinct",
+        "verte": "à inventorier / produire, corpus distinct",
+        "violette": "à inventorier / produire, corpus distinct"
+      },
+      "composant_candidat": "paragraphe",
+      "validation": "non validé pour ce chantier",
+      "integration": "non vérifiée",
+      "homologation": "non attestée",
+      "enregistrement": "non attesté"
+    }
+  ]
+}
