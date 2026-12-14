@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.27 — septième paire candidate assemblée",
-  "prochain_lot": "TH-03.B.28 — consolider une deuxième paire sur les contrastes parole et geste",
+  "dernier_lot": "TH-03.B.28 — huitième paire candidate assemblée",
+  "prochain_lot": "TH-03.B.29 — deuxième paire sur l’espace scénique, reprendre Eugénie et Hernani si équivalents",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1449,6 +1449,33 @@
       },
       "parite": "sélection unique, interprétation, justification, aide et correction /3",
       "limites": "Variantes proches, exclusions, catalogues et recette applicative non contrôlés; validation globale en attente."
+    },
+    "TH_03_B_28": {
+      "statut": "paire_candidate_apercu",
+      "corpus_candidats": [
+        {
+          "id": "TH-03-B-08-M",
+          "texte": "Araminte, à part, émue. Cette folle ! (haut.) Je suis charmée de ce qu’elle vient de m’apprendre. Vous avez fait là un très-bon choix : c’est une fille aimable et d’un excellent caractère.",
+          "source": "https://fr.wikisource.org/wiki/Page:Œuvres_de_Marivaux_-_théâtre_complet,_1878.djvu/612"
+        },
+        {
+          "id": "TH-03-B-08-E",
+          "texte": "Chavigny. Ton amant, ma belle ; est-ce que je me trompe ? Mathilde. Amant et ami, tu ne te trompes pas. À part. J’ai envie de lui donner la bourse comme elle est.",
+          "source": "https://fr.wikisource.org/wiki/Un_caprice_(Charpentier,_1888)"
+        }
+      ],
+      "source_verification": "Transcriptions Wikisource effectivement consultées : Marivaux 1878 p.548 et Musset 1888 scène II; pas de fac-similé.",
+      "controle": {
+        "index_sha": "b05d621a2d85b28b3615a100e2cb7222f616f738",
+        "textes_comparables": 338,
+        "matches": [
+          [],
+          []
+        ],
+        "methode": "inclusion normalisée simple"
+      },
+      "parite": "sélection unique, interprétation, justification /3; distinguer dissimulation et intention secrète",
+      "limites": "Variantes, exclusions, catalogues, parité de difficulté et recette non contrôlés; aperçu conversationnel uniquement."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
