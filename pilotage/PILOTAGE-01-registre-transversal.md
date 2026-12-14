@@ -14,6 +14,30 @@ Avant toute demande Codex, consulter ce registre et la fiche du chantier concern
   - mettre à jour la section « État du laboratoire » juste après.
 - Aucune installation sans l'accord de l'enseignante.
 
+## Référence unique du moteur (commune à Claude et Codex)
+
+**Dernière version complète :**
+- moteur : branche `consolidation/moteur-20261214`, commit `a9308f8` ;
+- manifeste INFRA : branche `consolidation/moteur-20261214`, commit `8e8a031`.
+
+Elle contient :
+- ERGO-03.2 jusqu'à R50 ;
+- le guide de bienvenue de Codex, avec ses cinq cadres cliquables (`ergo/r51-guide`, `c362eb8`) ;
+- l'harmonisation du catalogue Lexique (`3f9965f`) ;
+- AVATAR-07 (`2377c76`).
+
+**Règle :**
+- Tout nouveau travail sur le moteur, Claude ou Codex, part de cette référence.
+- Tout travail déjà fait ailleurs y est fusionné avant d'être installé.
+- Cette section est mise à jour à chaque nouvelle référence. Aucune installation n'est faite à partir d'une autre base.
+
+**Attention, numéro en double :** « ERGO-R51 » désigne deux travaux différents :
+- le guide de bienvenue de Codex ;
+- l'harmonisation du catalogue Lexique de Claude.
+
+Ils doivent être désignés explicitement (« R51-guide » et « R51-Lexique ») tant que l'enseignante n'a pas fixé leur numérotation.
+
+**État au 14 décembre 2026 :** cette référence n'est pas encore installée au laboratoire. Elle attend l'accord de l'enseignante.
 ## File technique
 | Priorité proposée | Chantier | Action | État / condition |
 |---|---|---|---|
@@ -688,3 +712,25 @@ Ces validations se font séparément.
 **Toujours en aperçu, hors validation :** VERS-07, VERS-08B et VERS-09.
 
 **Réserve ouverte :** recette technique de récupération des comptes au laboratoire.
+
+## ALERTE du 14 décembre 2026 — guide de bienvenue écrasé au laboratoire
+
+- **Ce qui s'est passé :** Codex avait installé au laboratoire, vers 10 h 41, le guide de bienvenue (`ergo/r51-guide`, `c362eb8`). L'installation d'AVATAR-07, à 11 h, a utilisé un moteur construit sans ce guide, et l'a donc écrasé.
+- **Le reste est intact :**
+  - seuls trois fichiers du moteur diffèrent de la sauvegarde `mbf-laboratoire-sauvegarde-avatar07`, et six fichiers d'AVATAR-07 sont ajoutés ;
+  - les autres fichiers des extensions et les données des comptes sont identiques.
+- **Mesures prises :**
+  - installations suspendues ;
+  - aucune sauvegarde restaurée et aucune donnée modifiée ;
+  - version consolidée préparée (voir « Référence unique du moteur ») et testée dans l'émulateur :
+
+| Test | Résultat |
+|---|---|
+| Guide de bienvenue | 10/10 |
+| AVATAR-07 | 16/16 |
+| Catalogue Lexique | 14/14 |
+| Exercices 02B | réussi |
+| Tableau de bord 03.2 | arrêté à 26/38 |
+
+- **Tableau de bord 03.2 :** l'arrêt s'explique par le retrait volontaire, par le guide de Codex, du bouton « Créer mon premier parcours » de l'accueil. Ce choix est à confirmer par l'enseignante avant d'adapter le test.
+- **En attente :** l'accord de l'enseignante pour installer la référence unique au laboratoire, avec une sauvegarde préalable.
