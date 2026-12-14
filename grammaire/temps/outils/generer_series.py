@@ -186,6 +186,8 @@ def construire_cascade(question, support):
     mixte = len({c["temps"] for c in cibles}) > 1
     for c in cibles:
         c["demanderTemps"] = mixte
+        if not mixte and "acceptees" not in c:
+            raise ValueError(f"{support}/{question['id']} : verbe sans valeur ni question de temps (aucun mélange de temps)")
     d["cibles"] = cibles
     for cle in ("cible", "temps", "acceptees", "erreursValeur", "erreursPartielles", "indices", "memo"):
         d.pop(cle, None)

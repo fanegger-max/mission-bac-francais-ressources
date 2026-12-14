@@ -1,0 +1,1021 @@
+{
+ "version": 1,
+ "lot": "TEMPS-05",
+ "date": "2026-12-14",
+ "statut": "banque_employee",
+ "exercice": "TEMPS-05 passé simple et imparfait",
+ "regles": [
+  "Aucune citation fabriquée : chaque texte est lu sur la page Wikisource indiquée.",
+  "« […] » marque une coupe ; « / » un retour au vers.",
+  "Graphie modernisée à l’affichage, graphie d’origine dans texte_source.",
+  "Aucun texte commun aux deux supports."
+ ],
+ "candidats": [
+  {
+   "id": "temps-cand-ps-01",
+   "texte": "Je descendis chez le concierge. Son coucou marquait une heure du matin.",
+   "texte_source": "(identique)",
+   "reference": "Gérard de Nerval, « Sylvie », Les Filles du feu (1854), chapitre III",
+   "page": "Les Filles du feu/Sylvie",
+   "url": "https://fr.wikisource.org/wiki/Les_Filles_du_feu/Sylvie",
+   "verbe_cible": "descendis",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-02",
+   "texte": "M. Seguin n’avait jamais eu de bonheur avec ses chèvres. / Il les perdait toutes de la même façon : un beau matin, elles cassaient leur corde, s’en allaient dans la montagne, et là-haut le loup les mangeait.",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, Lettres de mon moulin (1869), « La Chèvre de M. Seguin »",
+   "page": "Lettres de mon moulin/La chèvre de monsieur Seguin",
+   "url": "https://fr.wikisource.org/wiki/Lettres_de_mon_moulin/La_chèvre_de_monsieur_Seguin",
+   "verbe_cible": "perdait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "habitude"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-03",
+   "texte": "Le corbeau, honteux et confus, / Jura, mais un peu tard, qu’on ne l’y prendrait plus.",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre I, 2, « Le Corbeau et le Renard »",
+   "page": "Fables de La Fontaine (éd. 1874)/Le Corbeau et le Renard",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Corbeau_et_le_Renard",
+   "verbe_cible": "Jura",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-04",
+   "texte": "Le prince la suivit. Elle laissa tomber une de ses pantoufles de verre, que le prince ramassa bien soigneusement.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Cendrillon ou la petite Pantoufle de verre », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Cendrillon ou la petite Pantoufle de verre",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Cendrillon_ou_la_petite_Pantoufle_de_verre",
+   "verbe_cible": "laissa",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-05",
+   "texte": "Comme elle était occupée à raconter à sa marraine tout ce qui s’était passé au bal, les deux sœurs heurtèrent à la porte ; Cendrillon leur alla ouvrir.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Cendrillon ou la petite Pantoufle de verre », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Cendrillon ou la petite Pantoufle de verre",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Cendrillon_ou_la_petite_Pantoufle_de_verre",
+   "verbe_cible": "était#1",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "second_plan"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-06",
+   "texte": "Il était une fois un homme qui avait de belles maisons à la ville et à la campagne, de la vaisselle d’or et d’argent, des meubles en broderies, et des carrosses tout dorés.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « La Barbe bleue », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/La Barbe-Bleue",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/La_Barbe-Bleue",
+   "verbe_cible": "avait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "description"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-07",
+   "texte": "Maître Hauchecorne, de Bréauté, venait d’arriver à Goderville, et il se dirigeait vers la place, quand il aperçut par terre un petit bout de ficelle.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « La Ficelle », Miss Harriet (1884)",
+   "page": "Miss Harriet (recueil)/Édition Conard, 1910/La Ficelle",
+   "url": "https://fr.wikisource.org/wiki/Miss_Harriet_(recueil)/Édition_Conard,_1910/La_Ficelle",
+   "verbe_cible": "dirigeait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "second_plan"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-08",
+   "texte": "[…] ce méchant Loup se jeta sur le petit Chaperon rouge, et la mangea.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Le Petit Chaperon rouge », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Le petit Chaperon rouge",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Le_petit_Chaperon_rouge",
+   "verbe_cible": "mangea",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-09",
+   "texte": "Il arriva chez nous un dimanche de novembre 189…",
+   "texte_source": "(identique)",
+   "reference": "Alain-Fournier, Le Grand Meaulnes (1913), première partie, chapitre 1",
+   "page": "Le Grand Meaulnes/I/01",
+   "url": "https://fr.wikisource.org/wiki/Le_Grand_Meaulnes/I/01",
+   "verbe_cible": "arriva",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-10",
+   "texte": "Cependant il advint qu’au sortir des forêts / Ce lion fut pris dans des rets, / Dont ses rugissements ne le purent défaire. / Sire rat accourut, et fit tant par ses dents / Qu’une maille rongée emporta tout l’ouvrage.",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre II, 11, « Le Lion et le Rat »",
+   "page": "Fables de La Fontaine (éd. 1874)/Le Lion et le Rat",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Lion_et_le_Rat",
+   "verbe_cible": "accourut",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-11",
+   "texte": "Cette bonne femme lui fit faire un petit chaperon rouge qui lui seyait si bien, que partout on l’appelait le petit Chaperon rouge.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Le Petit Chaperon rouge », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Le petit Chaperon rouge",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Le_petit_Chaperon_rouge",
+   "verbe_cible": "appelait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "habitude"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-12",
+   "texte": "Ils ne mouraient pas tous, mais tous étaient frappés : / On n’en voyait point d’occupés / À chercher le soutien d’une mourante vie ;",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre VII, 1, « Les Animaux malades de la peste »",
+   "page": "Fables de La Fontaine (éd. 1874)/Les Animaux malades de la peste",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Les_Animaux_malades_de_la_peste",
+   "verbe_cible": "mouraient",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "description"
+    ]
+   ],
+   "serie": "verte",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-13",
+   "texte": "En l’année 1872, la maison portant le numéro 7 de Saville-row, Burlington Gardens, — maison dans laquelle Shéridan mourut en 1814, — était habitée par Phileas Fogg, esq.",
+   "texte_source": "(identique)",
+   "reference": "Jules Verne, Le Tour du monde en quatre-vingts jours (1873), chapitre 1",
+   "page": "Le Tour du monde en quatre-vingts jours/Chapitre 1",
+   "url": "https://fr.wikisource.org/wiki/Le_Tour_du_monde_en_quatre-vingts_jours/Chapitre_1",
+   "verbe_cible": "était",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "description"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-14",
+   "texte": "La colombe aussitôt usa de charité : / Un brin d’herbe dans l’eau par elle étant jeté, / Ce fut un promontoire où la fourmis arrive. / Elle se sauve.",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre II, 12, « La Colombe et la Fourmi »",
+   "page": "Fables de La Fontaine (éd. 1874)/La Colombe et la Fourmi",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/La_Colombe_et_la_Fourmi",
+   "verbe_cible": "usa",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-15",
+   "texte": "Les paysans tâtaient les vaches, s’en allaient, revenaient, perplexes, toujours dans la crainte d’être mis dedans, n’osant jamais se décider, épiant l’œil du vendeur, cherchant sans fin à découvrir la ruse de l’homme et le défaut de la bête.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « La Ficelle », Miss Harriet (1884)",
+   "page": "Miss Harriet (recueil)/Édition Conard, 1910/La Ficelle",
+   "url": "https://fr.wikisource.org/wiki/Miss_Harriet_(recueil)/Édition_Conard,_1910/La_Ficelle",
+   "verbe_cible": "tâtaient",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "description"
+    ],
+    [
+     "habitude"
+    ],
+    [
+     "description",
+     "habitude"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-16",
+   "texte": "Une de ses voisines, dame de qualité, avait deux filles. Il lui en demanda une en mariage.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « La Barbe bleue », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/La Barbe-Bleue",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/La_Barbe-Bleue",
+   "verbe_cible": "demanda",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-17",
+   "texte": "Tout à coup l’horloge de l’église sonna midi, puis l’Angelus.",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, « La Dernière Classe », Contes du lundi (1873)",
+   "page": "Les Contes du lundi/La Dernière classe",
+   "url": "https://fr.wikisource.org/wiki/Les_Contes_du_lundi/La_Dernière_classe",
+   "verbe_cible": "sonna",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-18",
+   "texte": "Depuis huit jours, au sortir du Veau à deux têtes, où ils mangeaient, il l’envoyait se coucher avec les enfants et ne reparaissait que tard dans la nuit, en racontant qu’il cherchait du travail.",
+   "texte_source": "(identique)",
+   "reference": "Émile Zola, L’Assommoir (1877), chapitre I",
+   "page": "L’Assommoir/Chapitre I",
+   "url": "https://fr.wikisource.org/wiki/L’Assommoir/Chapitre_I",
+   "verbe_cible": "envoyait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "habitude"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-19",
+   "texte": "Le jeune homme délivra donc la belle demoiselle, et s’en alla trouver son père.",
+   "texte_source": "(identique)",
+   "reference": "Jean-François Bladé, Contes populaires de la Gascogne (1886), « La Besace »",
+   "page": "Contes populaires de la Gascogne/La Besace",
+   "url": "https://fr.wikisource.org/wiki/Contes_populaires_de_la_Gascogne/La_Besace",
+   "verbe_cible": "alla",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-20",
+   "texte": "Mme Forestier alla vers son armoire à glace, prit un large coffret, l’apporta, l’ouvrit, et dit à Mme Loisel : / — Choisis, ma chère.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « La Parure », Contes du jour et de la nuit (1885)",
+   "page": "Contes du jour et de la nuit (éd. Flammarion, 1885)/La Parure",
+   "url": "https://fr.wikisource.org/wiki/Contes_du_jour_et_de_la_nuit_(éd._Flammarion,_1885)/La_Parure",
+   "verbe_cible": "apporta",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [
+    "« Mme » : abréviation avec exposant sur la page (M<sup>me</sup>)."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-21",
+   "texte": "Adrienne se leva. Développant sa taille élancée, elle nous fit un salut gracieux, et rentra en courant dans le château.",
+   "texte_source": "(identique)",
+   "reference": "Gérard de Nerval, « Sylvie », Les Filles du feu (1854), chapitre II",
+   "page": "Les Filles du feu/Sylvie",
+   "url": "https://fr.wikisource.org/wiki/Les_Filles_du_feu/Sylvie",
+   "verbe_cible": "rentra",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-22",
+   "texte": "À mesure qu’elle chantait, l’ombre descendait des grands arbres, et le clair de lune naissant tombait sur elle seule, isolée de notre cercle attentif.",
+   "texte_source": "(identique)",
+   "reference": "Gérard de Nerval, « Sylvie », Les Filles du feu (1854), chapitre II",
+   "page": "Les Filles du feu/Sylvie",
+   "url": "https://fr.wikisource.org/wiki/Les_Filles_du_feu/Sylvie",
+   "verbe_cible": "descendait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "description"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-23",
+   "texte": "Enfin, tandis que les deux rois faisaient chanter des Te Deum, chacun dans son camp, il prit le parti d’aller raisonner ailleurs des effets et des causes.",
+   "texte_source": "(identique)",
+   "reference": "Voltaire, Candide (1759), chapitre 3",
+   "page": "Candide, ou l’Optimisme/Beuchot 1829/Chapitre 3",
+   "url": "https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Beuchot_1829/Chapitre_3",
+   "verbe_cible": "faisaient",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "second_plan"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-24",
+   "texte": "Son instinct aristocratique se révoltait, mais elle regarda Léonor et songea que des demi-dieux étaient nés de paysannes de l’Attique.",
+   "texte_source": "(identique)",
+   "reference": "Remy de Gourmont, Un cœur virginal (1907), chapitre XI",
+   "page": "Un cœur virginal/11",
+   "url": "https://fr.wikisource.org/wiki/Un_cœur_virginal/11",
+   "verbe_cible": "révoltait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "second_plan"
+    ],
+    [
+     "description"
+    ],
+    [
+     "second_plan",
+     "description"
+    ]
+   ],
+   "serie": "verte",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-25",
+   "texte": "Le lendemain, après le dîner, comme on sortait de table, Cunégonde et Candide se trouvèrent derrière un paravent ; Cunégonde laissa tomber son mouchoir, Candide le ramassa ; elle lui prit innocemment la main ; le jeune homme baisa innocemment la main de la jeune demoiselle avec une vivacité, une sensibilité, une grâce toute particulière ; leurs bouches se rencontrèrent, leurs yeux s’enflammèrent, leurs genoux tremblèrent, leurs mains s’égarèrent. Monsieur le baron de Thunder-ten-tronckh passa auprès du paravent, et voyant cette cause et cet effet, chassa Candide du château à grands coups de pied dans le derrière.",
+   "texte_source": "(identique)",
+   "reference": "Voltaire, Candide (1759), chapitre 1",
+   "page": "Candide, ou l’Optimisme/Beuchot 1829/Chapitre 1",
+   "url": "https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Beuchot_1829/Chapitre_1",
+   "verbe_cible": "rencontrèrent",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-26",
+   "texte": "Il prit par terre le morceau de corde mince, et il se disposait à le rouler avec soin, quand il remarqua, sur le seuil de sa porte, maître Malandain, le bourrelier, qui le regardait.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « La Ficelle », Miss Harriet (1884)",
+   "page": "Miss Harriet (recueil)/Édition Conard, 1910/La Ficelle",
+   "url": "https://fr.wikisource.org/wiki/Miss_Harriet_(recueil)/Édition_Conard,_1910/La_Ficelle",
+   "verbe_cible": "disposait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "second_plan"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-27",
+   "texte": "Le lendemain, les deux sœurs furent au bal, et Cendrillon aussi, mais encore plus parée que la première fois. La jeune demoiselle ne s’ennuyait point et oublia ce que sa marraine lui avait recommandé ; de sorte qu’elle entendit sonner le premier coup de minuit, lorsqu’elle ne croyait point qu’il fût encore onze heures ; elle se leva, et s’enfuit aussi légèrement qu’aurait fait une biche.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Cendrillon ou la petite Pantoufle de verre », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Cendrillon ou la petite Pantoufle de verre",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Cendrillon_ou_la_petite_Pantoufle_de_verre",
+   "verbe_cible": "enfuit",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-28",
+   "texte": "Il parlait encore ; Mateo avait armé son fusil et le couchait en joue en lui disant : Que Dieu te pardonne ! L’enfant fit un effort désespéré pour se relever et embrasser les genoux de son père ; mais il n’en eut pas le temps. Mateo fit feu, et Fortunato tomba roide mort.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "parlait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "second_plan"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-29",
+   "texte": "Les voisines et les bonnes amies n’attendirent pas qu’on les envoyât quérir pour aller chez la jeune mariée, tant elles avaient d’impatience de voir toutes les richesses de sa maison, n’ayant osé y venir pendant que le mari y était, à cause de sa barbe bleue, qui leur faisait peur.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « La Barbe bleue », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/La Barbe-Bleue",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/La_Barbe-Bleue",
+   "verbe_cible": "attendirent",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-30",
+   "texte": "Entre les pattes d’un lion / Un rat sortit de terre assez à l’étourdie. / Le roi des animaux, en cette occasion, / Montra ce qu’il était, et lui donna la vie. / Ce bienfait ne fut pas perdu.",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre II, 11, « Le Lion et le Rat »",
+   "page": "Fables de La Fontaine (éd. 1874)/Le Lion et le Rat",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Lion_et_le_Rat",
+   "verbe_cible": "Montra",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-31",
+   "texte": "Compère le renard se mit un jour en frais, / Et retint à dîner commère la cigogne. / Le régal fut petit et sans beaucoup d’apprêts : / Le galant, pour toute besogne, / Avait un brouet clair ; il vivait chichement. / Ce brouet fut par lui servi sur une assiette : / La cigogne au long bec n’en put attraper miette ; / Et le drôle eut lapé le tout en un moment.",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre I, 18, « Le Renard et la Cigogne »",
+   "page": "Fables de La Fontaine (éd. 1874)/Le Renard et la Cigogne",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Renard_et_la_Cigogne",
+   "verbe_cible": "vivait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "habitude"
+    ],
+    [
+     "description"
+    ],
+    [
+     "habitude",
+     "description"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [
+    "Graphie modernisée à l’affichage (« très-fort » → « très fort »)."
+   ],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-32",
+   "texte": "Ce matin-là, j’étais très en retard pour aller à l’école, et j’avais grand-peur d’être grondé […]. Un moment l’idée me vint de manquer la classe et de prendre ma course à travers champs. […] mais j’eus la force de résister, et je courus bien vite vers l’école.",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, « La Dernière Classe », Contes du lundi (1873)",
+   "page": "Les Contes du lundi/La Dernière classe",
+   "url": "https://fr.wikisource.org/wiki/Les_Contes_du_lundi/La_Dernière_classe",
+   "verbe_cible": "vint",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-33",
+   "texte": "Le petit Chaperon rouge partit aussitôt pour aller chez sa mère-grand, qui demeurait dans un autre village. En passant dans un bois, elle rencontra compère le Loup, qui eut bien envie de la manger ; mais il n’osa, à cause de quelques bûcherons qui étaient dans la forêt.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « Le Petit Chaperon rouge », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/Le petit Chaperon rouge",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/Le_petit_Chaperon_rouge",
+   "verbe_cible": "rencontra",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-34",
+   "texte": "Sans trop d’émotion, je tournai les yeux vers le personnage indiqué. C’était un jeune homme correctement vêtu, d’une figure pâle et nerveuse, ayant des manières convenables et des yeux empreints de mélancolie et de douceur. Il jetait de l’or sur une table de whist et le perdait avec indifférence.",
+   "texte_source": "(identique)",
+   "reference": "Gérard de Nerval, « Sylvie », Les Filles du feu (1854), chapitre I",
+   "page": "Les Filles du feu/Sylvie",
+   "url": "https://fr.wikisource.org/wiki/Les_Filles_du_feu/Sylvie",
+   "verbe_cible": "jetait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "second_plan"
+    ],
+    [
+     "description"
+    ],
+    [
+     "second_plan",
+     "description"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-35",
+   "texte": "Maître Hauchecorne fut pris d’une sorte de honte d’être vu ainsi par son ennemi, cherchant dans la crotte un bout de ficelle. Il cacha brusquement sa trouvaille sous sa blouse, puis dans la poche de sa culotte ; puis il fit semblant de chercher encore par terre quelque chose qu’il ne trouvait point, et il s’en alla vers le marché, la tête en avant, courbé en deux par ses douleurs.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « La Ficelle », Miss Harriet (1884)",
+   "page": "Miss Harriet (recueil)/Édition Conard, 1910/La Ficelle",
+   "url": "https://fr.wikisource.org/wiki/Miss_Harriet_(recueil)/Édition_Conard,_1910/La_Ficelle",
+   "verbe_cible": "cacha",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-36",
+   "texte": "Après l’écriture, nous eûmes la leçon d’histoire ; ensuite les petits chantèrent tous ensemble le ba be bi bo bu. Là-bas, au fond de la salle, le vieux Hauser avait mis ses lunettes, et, tenant son abécédaire à deux mains, il épelait les lettres avec eux.",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, « La Dernière Classe », Contes du lundi (1873)",
+   "page": "Les Contes du lundi/La Dernière classe",
+   "url": "https://fr.wikisource.org/wiki/Les_Contes_du_lundi/La_Dernière_classe",
+   "verbe_cible": "épelait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "second_plan"
+    ],
+    [
+     "description"
+    ],
+    [
+     "second_plan",
+     "description"
+    ]
+   ],
+   "serie": "violette",
+   "support": "moteur",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-37",
+   "texte": "L’une après l’autre, les étoiles s’éteignirent. Blanquette redoubla de coups de cornes, le loup de coups de dents… Une lueur pâle parut dans l’horizon… Le chant d’un coq enroué monta d’une métairie. / — Enfin ! dit la pauvre bête, qui n’attendait plus que le jour pour mourir ; et elle s’allongea par terre dans sa belle fourrure blanche toute tachée de sang… / Alors le loup se jeta sur la petite chèvre et la mangea.",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, Lettres de mon moulin (1869), « La Chèvre de M. Seguin »",
+   "page": "Lettres de mon moulin/La chèvre de monsieur Seguin",
+   "url": "https://fr.wikisource.org/wiki/Lettres_de_mon_moulin/La_chèvre_de_monsieur_Seguin",
+   "verbe_cible": "redoubla",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-38",
+   "texte": "Mais quelque chose l’étouffait. / Il ne pouvait pas achever sa phrase. / Alors il se tourna vers le tableau, prit un morceau de craie et, en appuyant de toutes ses forces, il écrivit aussi gros qu’il put : / « VIVE LA FRANCE ! »",
+   "texte_source": "(identique)",
+   "reference": "Alphonse Daudet, « La Dernière Classe », Contes du lundi (1873)",
+   "page": "Les Contes du lundi/La Dernière classe",
+   "url": "https://fr.wikisource.org/wiki/Les_Contes_du_lundi/La_Dernière_classe",
+   "verbe_cible": "tourna",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-39",
+   "texte": "Les canons renversèrent d’abord à peu près six mille hommes de chaque côté ; ensuite la mousqueterie ôta du meilleur des mondes environ neuf à dix mille coquins qui en infectaient la surface. La baïonnette fut aussi la raison suffisante de la mort de quelques milliers d’hommes. Le tout pouvait bien se monter à une trentaine de mille âmes. Candide, qui tremblait comme un philosophe, se cacha du mieux qu’il put pendant cette boucherie héroïque.",
+   "texte_source": "(identique)",
+   "reference": "Voltaire, Candide (1759), chapitre 3",
+   "page": "Candide, ou l’Optimisme/Beuchot 1829/Chapitre 3",
+   "url": "https://fr.wikisource.org/wiki/Candide,_ou_l’Optimisme/Beuchot_1829/Chapitre_3",
+   "verbe_cible": "cacha",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-40",
+   "texte": "[…] la tentation était si forte, qu’elle ne put la surmonter : elle prit donc la petite clef, et ouvrit en tremblant la porte du cabinet. / D’abord elle ne vit rien, parce que les fenêtres étaient fermées.",
+   "texte_source": "(identique)",
+   "reference": "Charles Perrault, « La Barbe bleue », Histoires ou contes du temps passé (1697)",
+   "page": "Contes de Perrault (éd. 1902)/La Barbe-Bleue",
+   "url": "https://fr.wikisource.org/wiki/Contes_de_Perrault_(éd._1902)/La_Barbe-Bleue",
+   "verbe_cible": "ouvrit",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-41",
+   "texte": "Pendant plusieurs jours de suite des lambeaux d’armée en déroute avaient traversé la ville. Ce n’était point de la troupe, mais des hordes débandées. Les hommes avaient la barbe longue et sale, des uniformes en guenilles, et ils avançaient d’une allure molle, sans drapeau, sans régiment. Tous semblaient accablés, éreintés, incapables d’une pensée ou d’une résolution, marchant seulement par habitude, et tombant de fatigue sitôt qu’ils s’arrêtaient.",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « Boule de suif » (1880)",
+   "page": "Boule de suif (recueil)/Boule de Suif",
+   "url": "https://fr.wikisource.org/wiki/Boule_de_suif_(recueil)/Boule_de_Suif",
+   "verbe_cible": "avançaient",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "description"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-42",
+   "texte": "Elle ôta les vêtements dont elle s’était enveloppé les épaules, devant la glace, afin de se voir encore une fois dans sa gloire. Mais soudain elle poussa un cri. Elle n’avait plus sa rivière autour du cou !",
+   "texte_source": "(identique)",
+   "reference": "Guy de Maupassant, « La Parure », Contes du jour et de la nuit (1885)",
+   "page": "Contes du jour et de la nuit (éd. Flammarion, 1885)/La Parure",
+   "url": "https://fr.wikisource.org/wiki/Contes_du_jour_et_de_la_nuit_(éd._Flammarion,_1885)/La_Parure",
+   "verbe_cible": "poussa",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-43",
+   "texte": "Le 24 février 1815, la vigie de Notre-Dame de la Garde signala le trois-mâts le Pharaon, venant de Smyrne, Trieste et Naples. / Comme d’habitude, un pilote côtier partit aussitôt du port, rasa le château d’If, et alla aborder le navire entre le cap de Morgion et l’île de Rion. / Aussitôt, comme d’habitude encore, la plate-forme du fort Saint-Jean s’était couverte de curieux […].",
+   "texte_source": "(identique)",
+   "reference": "Alexandre Dumas, Le Comte de Monte-Cristo (1844), chapitre 1",
+   "page": "Le Comte de Monte-Cristo/Chapitre 1",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_1",
+   "verbe_cible": "rasa",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-44",
+   "texte": "Maître corbeau, sur un arbre perché, / Tenait en son bec un fromage. / Maître renard, par l’odeur alléché, / Lui tint à peu près ce langage :",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre I, 2, « Le Corbeau et le Renard »",
+   "page": "Fables de La Fontaine (éd. 1874)/Le Corbeau et le Renard",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/Le_Corbeau_et_le_Renard",
+   "verbe_cible": "Tenait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "description"
+    ],
+    [
+     "second_plan"
+    ],
+    [
+     "description",
+     "second_plan"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-45",
+   "texte": "Le long d’un clair ruisseau buvait une colombe, / Quand sur l’eau se penchant une fourmis y tombe ;",
+   "texte_source": "(identique)",
+   "reference": "La Fontaine, Fables, livre II, 12, « La Colombe et la Fourmi »",
+   "page": "Fables de La Fontaine (éd. 1874)/La Colombe et la Fourmi",
+   "url": "https://fr.wikisource.org/wiki/Fables_de_La_Fontaine_(éd._1874)/La_Colombe_et_la_Fourmi",
+   "verbe_cible": "buvait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "second_plan"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-46",
+   "texte": "Napoléon fit alors avancer les terribles cuirassiers du général d’Hautpoul, qui, traversant le pont et le ravin sous une grêle de mitraille, fondirent avec une telle rapidité sur la ligne russe, qu’ils la couchèrent littéralement par terre ! Il y eut en ce moment une affreuse boucherie ; les cuirassiers, furieux des pertes que leurs camarades, housards et dragons, venaient d’éprouver, exterminèrent presque entièrement les huit bataillons russes ! Tout fut tué ou pris ; le champ de bataille faisait horreur…",
+   "texte_source": "(identique)",
+   "reference": "Général de Marbot, Mémoires, tome I, chapitre XXXIII",
+   "page": "Mémoires du Général Baron de Marbot/Tome 1/Chapitre XXXIII",
+   "url": "https://fr.wikisource.org/wiki/Mémoires_du_Général_Baron_de_Marbot/Tome_1/Chapitre_XXXIII",
+   "verbe_cible": "fondirent",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "succession"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-47",
+   "texte": "Quand je revins près de Sylvie, je m’aperçus qu’elle pleurait. La couronne donnée par mes mains à la belle chanteuse était le sujet de ses larmes. Je lui offris d’en aller cueillir une autre, mais elle dit qu’elle n’y tenait nullement, ne la méritant pas.",
+   "texte_source": "(identique)",
+   "reference": "Gérard de Nerval, « Sylvie », Les Filles du feu (1854), chapitre II",
+   "page": "Les Filles du feu/Sylvie",
+   "url": "https://fr.wikisource.org/wiki/Les_Filles_du_feu/Sylvie",
+   "verbe_cible": "aperçus",
+   "temps_cible": "Passé simple",
+   "valeurs_acceptees": [
+    [
+     "premier_plan"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  },
+  {
+   "id": "temps-cand-ps-48",
+   "texte": "L’enfant, tout en balbutiant et en sanglotant, récita le Pater et le Credo. Le père, d’une voix forte, répondait Amen ! à la fin de chaque prière.",
+   "texte_source": "(identique)",
+   "reference": "Prosper Mérimée, « Mateo Falcone » (1829)",
+   "page": "Colomba et autres contes et nouvelles/Mateo Falcone",
+   "url": "https://fr.wikisource.org/wiki/Colomba_et_autres_contes_et_nouvelles/Mateo_Falcone",
+   "verbe_cible": "répondait",
+   "temps_cible": "Imparfait",
+   "valeurs_acceptees": [
+    [
+     "habitude"
+    ]
+   ],
+   "serie": "violette",
+   "support": "enseignant",
+   "remarques": [],
+   "statut": "source_verifiee_texte_exact",
+   "verification": "2026-12-14, page Wikisource lue (rendu action=render), chaque segment comparé au texte de la page"
+  }
+ ]
+}

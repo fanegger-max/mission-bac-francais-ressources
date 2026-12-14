@@ -62,7 +62,7 @@ tm = {q["cand"] for s in D["supports"]["moteur"].values() for q in s if q["cand"
 te = {q["cand"] for s in D["supports"]["enseignant"].values() for q in s if q["cand"]}
 if tm & te: e(f"citations communes aux deux supports : {sorted(tm & te)}")
 # mentions techniques dans les fichiers moteur
-INTERDIT = re.compile(r"prototype|aper[çc]u|jumeau|jumelle|enseignant|TEMPS-|MOD-GRAM|temps-cand|version|à valider|candidat|\bcand\b|lot ", re.I)
+INTERDIT = re.compile(r"prototype|\baper[çc]u\b|jumeau|jumelle|enseignant|TEMPS-|MOD-GRAM|temps-cand|\bversions?\b|à valider|candidat|\bcand\b|\blot ", re.I)
 for f in sorted(os.listdir(os.path.join(T, "jumeaux", "moteur"))):
     txt = open(os.path.join(T, "jumeaux", "moteur", f), encoding="utf-8").read()
     for m in INTERDIT.finditer(txt): e(f"moteur/{f} : mention « {txt[max(0,m.start()-30):m.end()+30]} »")

@@ -1,6 +1,6 @@
 {
  "id": "MOD-GRAM-007",
- "version": 4,
+ "version": 5,
  "titre": "Valeurs des temps en contexte",
  "statut": "valide_pedagogiquement_apercu_conception",
  "chantier": "TEMPS",
@@ -47,9 +47,9 @@
    "id": "violette",
    "questions": 12,
    "corpus": "extraits littéraires plus longs, valeurs concurrentes",
-   "verbes_cibles": "2 ou 3 analysés en cascade (le verbe principal au temps étudié + 1 ou 2 autres), tous repérés",
-   "points_par_question": "variable : 1 (verbes) + 2 par verbe au temps étudié (valeur, indices) + 1 par verbe à un autre temps (temps) + 1 (interprétation)",
-   "maximum": "fixé par série, identique entre jumeaux (TEMPS-03 : 72 ; TEMPS-04 : 79)"
+   "verbes_cibles": "2 à 4 analysés en cascade (le verbe principal au temps étudié + 1 à 3 autres), tous repérés ; quand le lot porte sur deux temps (TEMPS-05 : passé simple et imparfait), un verbe de chacun peut recevoir une analyse de valeur",
+   "points_par_question": "variable : 1 (verbes) + 2 par verbe analysé avec sa valeur (valeur, indices) + 1 par verbe analysé sans valeur (temps) + 1 (interprétation) ; la question du temps n’est posée que si les verbes analysés mêlent plusieurs temps, et n’est notée que pour les verbes sans analyse de valeur",
+   "maximum": "fixé par série, identique entre jumeaux (TEMPS-03 : 72 ; TEMPS-04 : 79 ; TEMPS-05 : 85)"
   }
  ],
  "consignes": [
@@ -140,6 +140,12 @@
    "date": "2026-12-14",
    "changement": "Réemploi pour l’imparfait (TEMPS-04) : « présent » remplacé par « temps étudié » dans les règles de la cascade ; aucune autre règle modifiée. Barème TEMPS-04 : 36/36/79.",
    "preuve": "demande de l’enseignante du 14/12/2026 : « on continue sur les exos sur l'imparfait en conservant les remarques formulées sur les exos sur le présent »"
+  },
+  {
+   "version": 5,
+   "date": "2026-12-14",
+   "changement": "Réemploi pour le passé simple et l’imparfait (TEMPS-05) : un même extrait violet peut faire analyser la valeur de verbes à deux temps différents ; un verbe sans valeur n’est retenu dans la cascade que si les temps sont mêlés (contrôle ajouté au générateur). Barème TEMPS-05 : 36/36/85.",
+   "preuve": "consigne de l’enseignante relayée le 14/12/2026 : « je veux que tu avances en suivant les mêmes règles sur tous les temps, sans mon accord, je validerai les exercices produits à la fin »"
   }
  ]
 }

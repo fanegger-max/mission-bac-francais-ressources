@@ -2,10 +2,10 @@
  "version": 1,
  "id": "TEMPS",
  "date": "2026-12-14",
- "statut": "TEMPS-04_concu_teste_non_valide",
+ "statut": "TEMPS-05_concu_teste_non_valide",
  "objectif": "Exercices de grammaire raisonnés sur les valeurs des temps (présent, imparfait, passé simple, temps composés, futur, conditionnel, articulation dans le récit, effets littéraires), en jumeaux moteur autonome / espace enseignant, trois séries bleue, verte, violette, à partir des modèles et composants existants.",
- "dernier_lot": "TEMPS-04 — valeurs de l’imparfait (second plan, habitude, description, fait ultérieur) : 72 questions, barèmes 36/36/79, 48 citations vérifiées sur Wikisource, remarques de TEMPS-03 reprises. Conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
- "prochain_lot": "Validation P4 de TEMPS-04 (et de TEMPS-03 verte et violette) par l’enseignante, puis TEMPS-05 passé simple et imparfait.",
+ "dernier_lot": "TEMPS-05 — passé simple et imparfait (premier plan, succession, second plan, description, habitude) : 72 questions, barèmes 36/36/85, 48 citations vérifiées sur Wikisource, remarques de TEMPS-03 reprises. Conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
+ "prochain_lot": "TEMPS-06 temps composés (antériorité, état résultant), enchaîné sans attendre la validation (consigne du 14/12) ; validation P4 de TEMPS-03 (verte, violette), TEMPS-04 et TEMPS-05 à la fin par l’enseignante.",
  "references": [
   {
    "path": "grammaire/temps/TEMPS-00-bilan-initial.md",
@@ -39,6 +39,14 @@
    "path": "preparation/verbe-differencie.json",
    "commit": "bb2f581",
    "role": "existant, module le-verbe"
+  },
+  {
+   "path": "grammaire/temps/TEMPS-05-bilan.md",
+   "statut": "bilan_presente"
+  },
+  {
+   "path": "grammaire/temps/TEMPS-05-banque-citations-passe-simple.json",
+   "statut": "banque_employee"
   }
  ],
  "decisions": [
@@ -53,7 +61,9 @@
   "14/12/2026 : question du temps seulement s’il y a plusieurs verbes analysés dont au moins un n’est pas au présent (message de l’enseignante).",
   "14/12/2026 : séries bleues (moteur et enseignant) validées par l’enseignante, sous réserve du mélange des questions ; ordre mélangé appliqué aux trois séries (même ordre pour les deux jumeaux, jamais deux valeurs principales identiques de suite).",
   "14/12/2026 : verte moteur, question « oblige » (Le Chêne et le Roseau) jugée ambiguë par l’enseignante ; extrait allongé (citation 46, déjà vérifiée), chapeau précisé, indices et explication d’erreur revus.",
-  "14/12/2026 : TEMPS-04 lancé à la demande de l’enseignante (« on continue sur les exos sur l'imparfait en conservant les remarques formulées sur les exos sur le présent ») ; valeurs du cours retenues en attendant sa réponse sur l’imparfait d’hypothèse et d’atténuation."
+  "14/12/2026 : TEMPS-04 lancé à la demande de l’enseignante (« on continue sur les exos sur l'imparfait en conservant les remarques formulées sur les exos sur le présent ») ; valeurs du cours retenues en attendant sa réponse sur l’imparfait d’hypothèse et d’atténuation.",
+  "14/12/2026 : consigne de l’enseignante relayée : « je veux que tu avances en suivant les mêmes règles sur tous les temps, sans mon accord, je validerai les exercices produits à la fin » ; les lots TEMPS-05 à TEMPS-10 s’enchaînent, chacun poussé sur chantier/temps à sa fin.",
+  "14/12/2026 : fr.wikisource.org ajouté à la liste d’accès réseau de l’environnement (accord de l’enseignante) ; vérification des citations par outils/wikisource.py (pages rendues, comparaison segment par segment)."
  ],
  "competences_proposees": [
   "grammaire.temps.reperer_verbe",
@@ -134,6 +144,12 @@
    "authenticite": "48 textes recomparés segment par segment aux pages Wikisource (API parse) : 48/48 conformes, écarts documentés dans la banque (graphie modernisée, lettrine, exposant perdu, coquille).",
    "corpus": "LOT=04 outils/corpus_temps03.mjs : 72 textes contre 508 entrées, 0 correspondance ; aucune suite de 6 mots commune avec TEMPS-03.",
    "navigateur": "LOT=04 outils/tester_temps03.cjs : 12 parcours OK (maxima 36/36/79, erreurs 28/28/79-78), points transmis = score affiché, 0 erreur JS ; aperçu 6 cadres. TEMPS-03 repassé : 12 parcours OK."
+  },
+  "TEMPS-05": {
+   "statique": "LOT=05 outils/controler_temps03.py : 72 questions, 0 erreur ; barème 36/36/85 identique entre jumeaux ; 24 citations par support, aucune commune ; aucune mention technique côté moteur (motif du contrôleur borné aux mots entiers : « aperçut », « traversions » ne sont plus pris pour « aperçu », « version »).",
+   "authenticite": "outils/banque_temps05.py : 48 textes comparés segment par segment aux pages Wikisource (rendu action=render) : 48/48 conformes ; écart documenté : « très-fort » (La Fontaine) modernisé.",
+   "corpus": "LOT=05 outils/corpus_temps03.mjs : 72 textes contre 508 entrées ; 3 correspondances au premier passage (La Cigale et la Fourmi, Le Loup et l’Agneau, Le Renard et la Cigogne déjà employés ou exclus) remplacées (Nerval, Perrault, Maupassant) ; 0 correspondance ensuite. Aucune suite de 6 mots commune avec TEMPS-03 ; avec TEMPS-04, seule « monsieur le baron de Thunder-ten-tronckh » (nom propre, passages différents de Candide).",
+   "navigateur": "LOT=05 outils/tester_temps03.cjs : 12 parcours OK (maxima 36/36/85, erreurs 28/28/85), points transmis = score affiché, 0 erreur JS ; aperçu 6 cadres. TEMPS-03 et TEMPS-04 régénérés à l’identique."
   }
  },
  "publication": "Branche chantier/temps (e513208 et suivants) ; aucune fusion, aucune PR, aucun déploiement.",
