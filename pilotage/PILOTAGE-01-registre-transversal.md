@@ -536,6 +536,15 @@ La recette personnelle est à faire.
 - Les huit contrôles ergonomiques et les tests Cloud validés n'ont pas été rejoués. Recette personnelle R51 toujours attendue. Fermeture durable différée.
 - Test : https://mbf-laboratoire.local/?mbf_revision=engine . Retour arrière du code : rétablir uniquement le fichier JavaScript depuis l'archive privée ; la base n'a pas à être restaurée pour annuler le guide. Aucune fusion ni publication publique.
 
+#### ERGO-R51 — Ajustement final des cadres, 14 décembre 2026
+
+- Décision de l'enseignante : fusionner Fiches et Mémorisation en « Fiches de mémorisation », accès à Mes fiches. Aucun espace global de mémorisation créé. Cinq cadres conservés : Séances, Missions, Tableau de bord, Fiches de mémorisation, Trophées.
+- Moteur c362eb8, infrastructure fe3e636. Toute la surface des cadres est activable, petite flèche à droite, curseur, survol discret, tabulation/Entrée/Espace et focus visible. Couleurs, dimensions, icônes et textes conservés, sauf le regroupement demandé. Aucun composant ni page supplémentaire ; fonctions de navigation existantes réutilisées.
+- Destinations : préparateur de séance existant ; missions du jour/recommandations de l'accueil ; tableau de bord ; Mes fiches ; galerie complète des trophées. Aucun parcours obligatoire. Limite existante : sans notion travaillée, Séances ouvre le catalogue pour en choisir une ; le préparateur apparaît ensuite, y compris en révision libre. Sans notion sélectionnée, Mes fiches conserve son invitation existante à choisir une notion.
+- Cinq contrôles de navigation réussis dans Edge isolé, état fictif sans aucun parcours : Séances (Entrée), Missions (Espace), Tableau de bord et Fiches (surface du cadre à 360 px), Trophées (collection complète). Dimensions/couleurs/icônes/rayons/espacements comparés avant/après à 360, 768 et 1280 px ; pas de débordement ; focus visible et survol contrôlés. Aucune erreur JavaScript. Les tests précédemment validés n'ont pas été rejoués. Preuve : pilotage/preuves/ERGO-R51-cadres.json.
+- Sauvegarde privée locale app + conf (4 973 entrées) et export SQL complet cohérent avant installation ; extraction du JavaScript antérieur vérifiée. Installation d'un seul fichier revision-engine/js/application-memorisation-20261201.js, copie identique au candidat testé (SHA-256 18382B1F87740125ED30FB190A0FD9F21FBA933AEAF6992DCC961ACE759ECA5F). Aucun accès en écriture à la base pour cette correction ; contrôles dans un émulateur en mémoire.
+- Retour arrière : rétablir uniquement ce JavaScript depuis la sauvegarde privée cadres-sauvegarde/laboratoire-avant-cadres.tar. Base inchangée. Recette personnelle attendue sur https://mbf-laboratoire.local/?mbf_revision=engine . Fermeture durable différée. Aucune fusion ni mise en ligne publique.
+
 ### Expression écrite (ERGO-R49) — inventaire
 
 - **Produite :** seule « Construire mes phrases » (10 exercices, 80 questions), dont la seule source est la page publique.

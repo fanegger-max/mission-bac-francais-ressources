@@ -1,0 +1,51 @@
+{
+  "navigation": [
+    {
+      "cadre": "Séances",
+      "pass": true,
+      "activation": "Entrée, sans parcours"
+    },
+    {
+      "cadre": "Missions",
+      "pass": true,
+      "activation": "Espace, sans parcours"
+    },
+    {
+      "cadre": "Tableau de bord",
+      "pass": true,
+      "activation": "surface du cadre à 360 px, sans parcours"
+    },
+    {
+      "cadre": "Fiches de mémorisation",
+      "pass": true,
+      "activation": "surface du cadre à 360 px, sans parcours"
+    },
+    {
+      "cadre": "Trophées",
+      "pass": true,
+      "activation": "surface du cadre, collection complète sans parcours"
+    }
+  ],
+  "ergonomie": [
+    {
+      "width": 1280,
+      "pass": true,
+      "checks": "5 cadres, dimensions/couleurs/icônes inchangées, flèche, tabulation, curseur, aucun débordement"
+    },
+    {
+      "width": 768,
+      "pass": true,
+      "checks": "5 cadres, dimensions/couleurs/icônes inchangées, flèche, tabulation, curseur, aucun débordement"
+    },
+    {
+      "width": 360,
+      "pass": true,
+      "checks": "5 cadres, dimensions/couleurs/icônes inchangées, flèche, tabulation, curseur, aucun débordement"
+    },
+    {
+      "pass": true,
+      "checks": "focus clavier visible et survol léger"
+    }
+  ],
+  "errors": []
+}
