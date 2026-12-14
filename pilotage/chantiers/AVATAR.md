@@ -1,6 +1,6 @@
 # AVATAR — Personnalisation et motivation pédagogique
 Date : 14 décembre 2026.
-Statut : AVATAR-01 terminé (style A) ; AVATAR-02 validé le 14 décembre 2026 (branche `avatar/02-createur-integrable`) ; AVATAR-03 et AVATAR-04 validés le 14 décembre 2026 (branche `avatar/03-04-recompenses`) ; aucune intégration. AVATAR-07 (intégration et persistance) attend une demande explicite.
+Statut : AVATAR-01 terminé (style A) ; AVATAR-02, AVATAR-03 et AVATAR-04 validés le 14 décembre 2026 ; AVATAR-07 lancé le même jour : intégration au moteur dans la branche dédiée `avatar/07-integration` du dépôt moteur, testée dans l'émulateur. Elle n'est pas installée au laboratoire (en attente d'accord) ; aucune fusion, aucune mise en ligne.
 Priorité actuelle : finalisation ergonomique et pédagogique du moteur.
 
 ## Objectifs
@@ -101,3 +101,22 @@ Cette validation ne lève pas les réserves suivantes, qui seront vérifiées da
 - le calcul exact des trophées existants, dont les conditions restent celles du moteur.
 
 Aucune intégration n'est faite et aucune fusion n'a lieu.
+
+### AVATAR-07 — intégration au moteur (14 décembre 2026)
+
+- **Demande :** l'enseignante lance AVATAR-07.
+- **Résultat :** branche `avatar/07-integration` du dépôt moteur (00c5983), partie de 0b450ca. La branche ERGO est intacte.
+  - Modules `js/avatar/` repris d'AVATAR-02 à 04, plus `avatar-moteur.js` (raccordement), et `css/avatar.css`.
+  - Une carte « Mon avatar (facultatif) » se trouve sous le tableau de bord, au-dessus des trophées. Elle affiche l'avatar ou une pastille, le nombre de badges obtenus sur 36 et le nombre de récompenses de la garde-robe sur 14. Elle donne aussi « Mes badges par famille » et ouvre l'éditeur en fenêtre.
+  - Les indicateurs du tableau de bord restent juste sous le bandeau (règle d'ERGO-03.2).
+- **Données :** l'avatar et les badges obtenus sont ajoutés à l'état du moteur (`mission-bac-francais-revisions-v1`), que PERSIST enregistre déjà comme une chaîne opaque. Il n'y a ni nouveau stockage, ni changement du contrat commun, du schéma V7 ou de PERSIST. Un état ancien sans avatar se charge sans changement. À la lecture, une valeur inconnue ou une récompense non obtenue revient à la valeur par défaut. Un badge obtenu n'est jamais retiré. Les trophées existants sont inchangés. L'export et l'import conservent l'avatar.
+- **Indicateurs non raccordés :**
+  - « questions réussies de nouveau 7 jours après » : `history` ne garde que le jour de la dernière réponse ;
+  - « mots retrouvés après une erreur » : le lexique efface l'erreur une fois le mot retrouvé.
+  Leurs badges (Ça me revient, Étoile de mémoire, Mots retrouvés) restent verrouillés, tout comme ceux de l'oral et de « Construire mes phrases ». Le jour actif et les reprises après une pause sont calculés à partir des jours connus : ce sont des minima.
+- **Tests techniques :** émulateur (`persist-annex-server`), moteur assemblé avec une copie de l'outillage INFRA, sans modifier le manifeste réel. Edge isolé (INFRA-TEST-NAV-01), comptes fictifs, requêtes extérieures bloquées.
+  - Test ciblé AVATAR-07 : 16/16.
+  - Non-régression ERGO-03.2 (tableau de bord), rejouée parce que le moteur est modifié : 38/38.
+  - Les autres contrôles ERGO ne sont pas rejoués.
+- **Laboratoire :** non installé, parce que le laboratoire porte la recette personnelle d'ERGO-03.2 en attente. L'installation demande l'accord de l'enseignante, ainsi que l'épinglage de la nouvelle source moteur dans le manifeste INFRA.
+- **Intégration publique :** aucune fusion, aucune mise en ligne.
