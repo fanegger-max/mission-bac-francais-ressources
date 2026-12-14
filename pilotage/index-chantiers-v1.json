@@ -59,6 +59,13 @@
       "titre": "Tonalité lyrique",
       "statut": "inventaire_initial_partiel_conception_non_validee",
       "fiche": "pilotage/chantiers/TON-LYR.json"
+    },
+    {
+      "id": "EXP",
+      "titre": "Améliorer mon expression écrite",
+      "statut": "inventaire_initial_partiel_non_valide",
+      "fiche": "pilotage/chantiers/EXP.json",
+      "cartographie": "pilotage/EXP-cartographie-v1.json"
     }
   ]
 }
