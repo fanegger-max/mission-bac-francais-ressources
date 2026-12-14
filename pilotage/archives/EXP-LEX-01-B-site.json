@@ -1,0 +1,158 @@
+{
+  "id": "EXP-LEX.01.B",
+  "validation": "explicite",
+  "questions": [
+    [
+      "En présentant successivement le nez, les yeux et la silhouette du personnage, le romancier ___ son apparence physique.",
+      [
+        "réfute",
+        "décrit",
+        "démontre"
+      ],
+      1,
+      [
+        "Réfuter consiste à contester une affirmation.",
+        "Décrire consiste à présenter les caractéristiques d’un être ou d’un objet.",
+        "Démontrer consiste à établir la vérité d’une affirmation."
+      ],
+      "S’agit-il de raconter, de présenter une apparence ou de contester une idée ?"
+    ],
+    [
+      "Dans cette scène, les nombreuses exclamations du personnage ___ sa colère.",
+      [
+        "expriment",
+        "racontent",
+        "réfutent"
+      ],
+      0,
+      [
+        "Exprimer permet de manifester un sentiment.",
+        "Raconter consiste à présenter des événements.",
+        "Réfuter consiste à contester une idée."
+      ],
+      "Quelle action permet de rendre perceptible un sentiment ?"
+    ],
+    [
+      "En montrant les conséquences désastreuses de la guerre, l’écrivain ___ la violence des combats.",
+      [
+        "récite",
+        "approuve",
+        "dénonce"
+      ],
+      2,
+      [
+        "Réciter signifie restituer oralement un texte.",
+        "Approuver signifie donner son accord.",
+        "Dénoncer signifie condamner publiquement ce que l’on juge répréhensible."
+      ],
+      "L’écrivain porte-t-il un jugement favorable ou défavorable ?"
+    ],
+    [
+      "Pour rendre son argument plus convaincant, l’essayiste ___ son raisonnement par des exemples historiques.",
+      [
+        "dissimule",
+        "étaye",
+        "contredit"
+      ],
+      1,
+      [
+        "Dissimuler signifie cacher.",
+        "Étayer signifie soutenir une idée à l’aide d’arguments ou de preuves.",
+        "Contredire signifie s’opposer à une affirmation."
+      ],
+      "Les exemples renforcent-ils ou affaiblissent-ils le raisonnement ?"
+    ],
+    [
+      "Sans annoncer directement la mort du héros, les images funèbres ___ sa disparition prochaine.",
+      [
+        "suggèrent",
+        "réfutent",
+        "célèbrent"
+      ],
+      0,
+      [
+        "Suggérer signifie faire comprendre indirectement.",
+        "Réfuter consiste à contester une affirmation.",
+        "Célébrer signifie honorer ou glorifier."
+      ],
+      "L’information est-elle donnée directement ou indirectement ?"
+    ],
+    [
+      "Le récit détaillé des différentes étapes du voyage ___ les aventures du navigateur.",
+      [
+        "condamne",
+        "démontre",
+        "relate"
+      ],
+      2,
+      [
+        "Condamner signifie porter un jugement défavorable.",
+        "Démontrer consiste à établir la vérité d’une affirmation.",
+        "Relater signifie raconter des événements."
+      ],
+      "Quelle action consiste à présenter une succession d’événements ?"
+    ],
+    [
+      "En répétant le même mot au début de plusieurs vers, le poète ___ une anaphore.",
+      [
+        "emploie",
+        "résume",
+        "réfute"
+      ],
+      0,
+      [
+        "Employer signifie utiliser : une anaphore est un procédé d’écriture.",
+        "Résumer consiste à restituer l’essentiel d’un contenu.",
+        "Réfuter consiste à contester une affirmation."
+      ],
+      "Quel verbe peut avoir pour complément un procédé d’écriture ?"
+    ],
+    [
+      "En prouvant que les arguments de son adversaire sont faux, le philosophe ___ sa thèse.",
+      [
+        "illustre",
+        "réfute",
+        "confirme"
+      ],
+      1,
+      [
+        "Illustrer signifie éclairer une idée par un exemple.",
+        "Réfuter signifie montrer qu’une affirmation est fausse ou mal fondée.",
+        "Confirmer signifie renforcer ou établir la validité d’une affirmation."
+      ],
+      "Le philosophe cherche-t-il à confirmer ou à invalider la thèse ?"
+    ],
+    [
+      "La description de cet enfant abandonné cherche à ___ la compassion du lecteur.",
+      [
+        "énumérer",
+        "relater",
+        "susciter"
+      ],
+      2,
+      [
+        "Énumérer consiste à présenter successivement plusieurs éléments.",
+        "Relater signifie raconter des événements.",
+        "Susciter signifie faire naître une réaction ou un sentiment."
+      ],
+      "La compassion est-elle un sentiment que le texte cherche à faire naître ?"
+    ],
+    [
+      "En présentant le héros comme un être admirable et exceptionnel, le poète ___ son courage.",
+      [
+        "exalte",
+        "dissimule",
+        "réfute"
+      ],
+      0,
+      [
+        "Exalter signifie célébrer avec enthousiasme, mettre fortement en valeur.",
+        "Dissimuler signifie cacher.",
+        "Réfuter consiste à contester une affirmation."
+      ],
+      "Le poète porte-t-il un jugement admiratif ou défavorable ?"
+    ]
+  ],
+  "maximum": 10,
+  "html": "<section id=\"mbf-exp-lex01b\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 2 – Choisir le verbe le plus précis</h3><p>Choisis le verbe qui convient le mieux au sens de la phrase.</p><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-lex01b');if(!r)return;const q=[[\"En présentant successivement le nez, les yeux et la silhouette du personnage, le romancier ___ son apparence physique.\",[\"réfute\",\"décrit\",\"démontre\"],1,[\"Réfuter consiste à contester une affirmation.\",\"Décrire consiste à présenter les caractéristiques d’un être ou d’un objet.\",\"Démontrer consiste à établir la vérité d’une affirmation.\"],\"S’agit-il de raconter, de présenter une apparence ou de contester une idée ?\"],[\"Dans cette scène, les nombreuses exclamations du personnage ___ sa colère.\",[\"expriment\",\"racontent\",\"réfutent\"],0,[\"Exprimer permet de manifester un sentiment.\",\"Raconter consiste à présenter des événements.\",\"Réfuter consiste à contester une idée.\"],\"Quelle action permet de rendre perceptible un sentiment ?\"],[\"En montrant les conséquences désastreuses de la guerre, l’écrivain ___ la violence des combats.\",[\"récite\",\"approuve\",\"dénonce\"],2,[\"Réciter signifie restituer oralement un texte.\",\"Approuver signifie donner son accord.\",\"Dénoncer signifie condamner publiquement ce que l’on juge répréhensible.\"],\"L’écrivain porte-t-il un jugement favorable ou défavorable ?\"],[\"Pour rendre son argument plus convaincant, l’essayiste ___ son raisonnement par des exemples historiques.\",[\"dissimule\",\"étaye\",\"contredit\"],1,[\"Dissimuler signifie cacher.\",\"Étayer signifie soutenir une idée à l’aide d’arguments ou de preuves.\",\"Contredire signifie s’opposer à une affirmation.\"],\"Les exemples renforcent-ils ou affaiblissent-ils le raisonnement ?\"],[\"Sans annoncer directement la mort du héros, les images funèbres ___ sa disparition prochaine.\",[\"suggèrent\",\"réfutent\",\"célèbrent\"],0,[\"Suggérer signifie faire comprendre indirectement.\",\"Réfuter consiste à contester une affirmation.\",\"Célébrer signifie honorer ou glorifier.\"],\"L’information est-elle donnée directement ou indirectement ?\"],[\"Le récit détaillé des différentes étapes du voyage ___ les aventures du navigateur.\",[\"condamne\",\"démontre\",\"relate\"],2,[\"Condamner signifie porter un jugement défavorable.\",\"Démontrer consiste à établir la vérité d’une affirmation.\",\"Relater signifie raconter des événements.\"],\"Quelle action consiste à présenter une succession d’événements ?\"],[\"En répétant le même mot au début de plusieurs vers, le poète ___ une anaphore.\",[\"emploie\",\"résume\",\"réfute\"],0,[\"Employer signifie utiliser : une anaphore est un procédé d’écriture.\",\"Résumer consiste à restituer l’essentiel d’un contenu.\",\"Réfuter consiste à contester une affirmation.\"],\"Quel verbe peut avoir pour complément un procédé d’écriture ?\"],[\"En prouvant que les arguments de son adversaire sont faux, le philosophe ___ sa thèse.\",[\"illustre\",\"réfute\",\"confirme\"],1,[\"Illustrer signifie éclairer une idée par un exemple.\",\"Réfuter signifie montrer qu’une affirmation est fausse ou mal fondée.\",\"Confirmer signifie renforcer ou établir la validité d’une affirmation.\"],\"Le philosophe cherche-t-il à confirmer ou à invalider la thèse ?\"],[\"La description de cet enfant abandonné cherche à ___ la compassion du lecteur.\",[\"énumérer\",\"relater\",\"susciter\"],2,[\"Énumérer consiste à présenter successivement plusieurs éléments.\",\"Relater signifie raconter des événements.\",\"Susciter signifie faire naître une réaction ou un sentiment.\"],\"La compassion est-elle un sentiment que le texte cherche à faire naître ?\"],[\"En présentant le héros comme un être admirable et exceptionnel, le poète ___ son courage.\",[\"exalte\",\"dissimule\",\"réfute\"],0,[\"Exalter signifie célébrer avec enthousiasme, mettre fortement en valeur.\",\"Dissimuler signifie cacher.\",\"Réfuter consiste à contester une affirmation.\"],\"Le poète porte-t-il un jugement admiratif ou défavorable ?\"]];let i=0,n=0;const stage=r.querySelector('[data-stage]');function el(t,s,p){const e=document.createElement(t);e.textContent=s;p.appendChild(e);return e;}function btn(t,p,fn){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:10px;padding:10px 16px;margin:8px 4px';b.onclick=fn;return b;}function show(){stage.replaceChildren();if(i===q.length){el('h4','Bilan : '+n+' / 10',stage);q.forEach(x=>el('p',x[3][x[2]],stage));return;}const x=q[i];el('p','Question '+(i+1)+' / 10 — Score : '+n+' / '+i,stage);const p=el('p','',stage);const parts=x[0].split('___');p.append(document.createTextNode(parts[0]));const word=el('strong','________',p);p.append(document.createTextNode(parts[1]));const fs=el('fieldset','',stage);el('legend','Choisis le verbe le plus précis',fs);const labels=x[1].map((o,j)=>{const l=el('label','',fs);l.style.display='block';const a=el('input','',l);a.type='radio';a.name='mbf-lex01b-choice';a.value=j;l.append(document.createTextNode(' '+o));return l;});const hint=el('p',x[4],stage);hint.hidden=true;const h=btn('Besoin d’aide ?',stage,()=>{hint.hidden=!hint.hidden;h.textContent=hint.hidden?'Besoin d’aide ?':'Masquer l’aide';});const b=btn('Vérifier',stage,()=>{const a=fs.querySelector('input:checked');if(!a||b.disabled)return;const j=Number(a.value);n+=Number(j===x[2]);b.disabled=true;fs.disabled=true;h.hidden=true;hint.hidden=true;word.textContent=x[1][x[2]];word.style.color='#166534';labels.forEach((l,k)=>{const f=el('p',(k===x[2]?'✓ ':'✗ ')+x[3][k],l);f.style.color=k===x[2]?'#166534':'#991b1b';});el('p',j===x[2]?'Bonne réponse !':'Observe la différence de sens entre les trois verbes.',stage);btn(i===9?'Voir mon bilan':'Question suivante',stage,()=>{i++;show();});});b.disabled=true;fs.onchange=()=>{if(!fs.disabled){b.disabled=false;word.textContent=x[1][Number(fs.querySelector('input:checked').value)];}};}r.querySelector('[data-reset]').onclick=()=>{i=0;n=0;show();};show();})();</script></section>"
+}
