@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mission Bac Français — Valeurs des temps (aperçu de conception)</title>
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.55 system-ui,sans-serif;background:#f6f7fa;color:#263344;margin:0}
+main{max-width:800px;margin:24px auto;padding:18px}
+header,section{background:#fff;border-radius:14px;padding:20px;margin-bottom:14px;border:1px solid #e0e4ea}
+h1{font-size:25px;margin:0}h2{font-size:19px;margin:0 0 8px}h3{font-size:16px;margin:18px 0 6px}
+button{font:inherit;border:0;border-radius:9px;padding:10px 16px;cursor:pointer;background:var(--accent,#476b9d);color:#fff}
+button.secondary{background:#fff;color:var(--accent,#476b9d);border:1px solid var(--accent,#476b9d)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,.tok:focus-visible,label:focus-within{outline:3px solid var(--accent,#476b9d);outline-offset:2px}
+label{display:flex;gap:10px;align-items:flex-start;border:1px solid #dce1e8;border-radius:8px;padding:9px;margin:6px 0;cursor:pointer}
+input{accent-color:var(--accent);margin-top:5px}
+small{display:block;color:#526174}
+.banner{background:#fff6dc;border:1px solid #e8d48a;border-radius:10px;padding:10px 14px;font-size:14px}
+.chapeau{font-style:italic;color:#3d4b5e;margin:0 0 8px}
+.texte{background:var(--pale,#e7eff9);padding:16px;border-radius:10px;font-size:18px;line-height:2}
+.tok{display:inline;border-radius:5px;padding:2px 3px;cursor:pointer;border:1px solid transparent}
+.tok:hover{border-color:var(--accent)}
+.tok.sel{background:var(--accent);color:#fff}
+.tok.cible{background:#fff;border:2px solid var(--accent);font-weight:600}
+.tok.ok{background:#cfe6cf}.tok.ko{background:#f2c9c9}.tok.manque{outline:2px dashed #b04a4a}
+.etape{border-left:4px solid var(--accent);padding-left:12px;margin:16px 0}
+.etape.verrou{opacity:.55}
+.aide{background:#f3f0e6;border-radius:8px;padding:8px 12px;margin:6px 0;font-size:15px}
+.good{background:#dfeadf;border-radius:8px;padding:10px 12px;margin:6px 0}
+.bad{background:#f5dada;border-radius:8px;padding:10px 12px;margin:6px 0}
+.neutre{background:#eef1f5;border-radius:8px;padding:10px 12px;margin:6px 0}
+.memo{background:var(--pale);border-radius:10px;padding:12px 14px;margin-top:12px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+table{border-collapse:collapse;width:100%;margin-top:8px}td,th{border:1px solid #dce1e8;padding:6px 8px;text-align:left;font-size:15px}
+progress{width:100%;accent-color:var(--accent)}
+</style>
+<main>
+<header>
+  <small>🚀 Mission Bac Français · Grammaire</small>
+  <h1>Les valeurs des temps</h1>
+  <p class="banner">Aperçu de conception du modèle candidat MOD-GRAM-007 (lot TEMPS-01). Trois questions fictives construites pour tester l'enchaînement des étapes, les aides et la correction. Ce n'est pas une série : aucune citation, aucun enregistrement.</p>
+</header>
+<section id="app" aria-live="polite"></section>
+</main>
+<script>
+/* Fonction reprise à l'identique de composants/experimental/justification-core.mjs
+   (blob 5fc24d8a3af7d6a539c88c15bcb70e877daf514b), sans le mot-clé export. */
+function evaluateJustification({policy,options,selected,groups=[]}) {
+ const policies=['exacte','souple','couverture'];
+ if(!policies.includes(policy)||!Array.isArray(options)||!Array.isArray(selected)||!Array.isArray(groups)) throw Error('Configuration invalide');
+ const roles=['obligatoire','facultatif','non_pertinent','incorrect'];
+ const ids=options.map(o=>o.id);
+ if(ids.some(id=>typeof id!=='string'||!id)||new Set(ids).size!==ids.length||options.some(o=>!roles.includes(o.role))) throw Error('Indices invalides');
+ if(new Set(selected).size!==selected.length||selected.some(id=>!ids.includes(id))) throw Error('Sélection invalide');
+ if(policy==='couverture'&&(!groups.length||new Set(groups).size!==groups.length||groups.some(g=>!options.some(o=>o.role==='obligatoire'&&Array.isArray(o.groups)&&o.groups.includes(g))))) throw Error('Couverture invalide');
+ if(policy!=='couverture'&&!options.some(o=>o.role==='obligatoire')) throw Error('Aucun indice obligatoire');
+ const chosen=new Set(selected);
+ const forbidden=options.filter(o=>chosen.has(o.id)&&(o.role==='incorrect'||o.role==='non_pertinent'||(policy==='exacte'&&o.role==='facultatif'))).map(o=>o.id);
+ const missing=policy==='couverture'?groups.filter(g=>!options.some(o=>chosen.has(o.id)&&o.role==='obligatoire'&&o.groups?.includes(g))):options.filter(o=>o.role==='obligatoire'&&!chosen.has(o.id)).map(o=>o.id);
+ const ok=missing.length===0&&forbidden.length===0;
+ return {ok,score:Number(ok),max:1,missing,forbidden,details:options.map(o=>({id:o.id,role:o.role,selected:chosen.has(o.id),explanation:o.explanation??null}))};
+}
+
+const COULEURS={bleue:['#476b9d','#e7eff9','★'],verte:['#50785b','#e5efe5','★★'],violette:['#74558f','#ede5f5','★★★']};
+const TEMPS=['Présent','Imparfait','Passé simple','Futur simple','Passé composé','Plus-que-parfait','Passé antérieur','Futur antérieur','Conditionnel présent','Conditionnel passé'];
+const ROLES={obligatoire:'Indice discriminant',facultatif:'Indice complémentaire (facultatif)',non_pertinent:'Exact, mais ne justifie pas la valeur',incorrect:'Incorrect'};
+
+/* Trois questions fictives, phrases construites. Les tokens forment le texte affiché. */
+const QUESTIONS=[
+{
+ id:'demo-1',serie:'bleue',
+ chapeau:'Une habitude de Léna.',
+ tokens:['Chaque','matin',',','Léna','ouvre','les','volets','avant','de','préparer','le','café','.'],
+ verbes:[[4]], cible:[4],
+ temps:'Présent',
+ valeurs:[{id:'enonciation',l:'Énonciation (au moment où l’on parle)'},{id:'habitude',l:'Habitude'},{id:'verite',l:'Vérité générale'},{id:'proche',l:'Passé ou futur proche'},{id:'narration',l:'Narration'}],
+ acceptees:[['habitude']],
+ erreursValeur:{enonciation:'Le présent d’énonciation coïncide avec le moment où l’on parle. Ici, « Chaque matin » montre que l’action se répète : elle n’a pas lieu seulement maintenant.',verite:'Une vérité générale est valable pour tous et en tout temps. Ici, l’action ne concerne que Léna et dépend d’un moment de la journée.'},
+ indices:[
+  {id:'i1',l:'« Chaque matin » indique une répétition régulière.',role:'obligatoire',groups:['habitude'],explanation:'C’est l’indice décisif : le complément de temps marque la répétition.'},
+  {id:'i2',l:'« avant de préparer » situe une action par rapport à une autre.',role:'non_pertinent',explanation:'C’est exact, mais cela indique l’ordre des actions, pas leur répétition.'},
+  {id:'i3',l:'Le verbe est conjugué à la 3ᵉ personne du singulier.',role:'non_pertinent',explanation:'Exact, mais la personne ne dit rien de la valeur du temps.'},
+  {id:'i4',l:'L’action a lieu au moment précis où l’on parle.',role:'incorrect',explanation:'Rien dans la phrase ne situe l’action au moment de la parole.'}
+ ],
+ aides:{verbes:['Change le temps de la phrase (« Hier matin… ») : seul le verbe conjugué change de forme.','Un infinitif comme « préparer » ne varie pas en personne : ce n’est pas un verbe conjugué.'],
+        analyse:['Cherche dans la phrase un mot qui dit quand ou combien de fois l’action a lieu.','Demande-toi si l’action a lieu une seule fois ou si elle se répète.']},
+ memo:'Le présent d’habitude exprime une action répétée. Il est souvent signalé par un complément de temps : chaque matin, tous les jours, le lundi…'
+},
+{
+ id:'demo-2',serie:'verte',
+ chapeau:'Malo sort du cinéma.',
+ tokens:['Quand','Malo','sortit','du','cinéma',',','la','pluie','tombait','sur','la','place','déserte','.'],
+ verbes:[[2],[8]], cible:[8],
+ temps:'Imparfait',
+ valeurs:[{id:'second_plan',l:'Second plan (arrière-plan d’une action)'},{id:'habitude',l:'Habitude'},{id:'description',l:'Description'},{id:'ulterieur',l:'Fait ultérieur dans un récit au passé'}],
+ acceptees:[['second_plan'],['description'],['second_plan','description']],
+ plusieurs:true,
+ erreursValeur:{habitude:'Rien n’indique une répétition : la pluie tombe à un moment précis, celui où Malo sort.',ulterieur:'Ce fait n’est pas postérieur à la sortie de Malo : il est en cours au même moment.'},
+ indices:[
+  {id:'i1',l:'« Quand Malo sortit » : une action brève au passé simple se détache sur l’action à l’imparfait.',role:'obligatoire',groups:['second_plan'],explanation:'Le passé simple fait avancer le récit ; l’imparfait installe ce qui est en cours à ce moment-là.'},
+  {id:'i2',l:'« sur la place déserte » : le groupe décrit le cadre de la scène.',role:'obligatoire',groups:['description'],explanation:'Le décor et l’atmosphère orientent vers la valeur descriptive.'},
+  {id:'i3',l:'« la pluie » est le sujet du verbe.',role:'non_pertinent',explanation:'Exact, mais le sujet ne permet pas de choisir une valeur.'},
+  {id:'i4',l:'Une action qui se répète chaque soir.',role:'incorrect',explanation:'Aucun indice de répétition dans la phrase.'}
+ ],
+ aides:{verbes:['Deux actions sont racontées : cherche un verbe conjugué pour chacune.','« déserte » décrit la place : est-ce un verbe ?'],
+        analyse:['Compare les deux verbes conjugués : lequel fait avancer le récit, lequel montre ce qui est en cours ?','Ici, deux valeurs sont défendables. Tu peux en cocher une ou deux, à condition de les justifier.']},
+ memo:'L’imparfait présente une action en cours, sans en marquer les limites. À côté d’un passé simple, il forme l’arrière-plan (second plan). Quand il peint un cadre ou une atmosphère, on parle aussi d’imparfait de description. Les deux lectures peuvent se combiner.'
+},
+{
+ id:'demo-3',serie:'violette',
+ chapeau:'Un récit construit pour l’aperçu : une soirée de bal est interrompue.',
+ tokens:['Le','bal','battait','son','plein','.','Les','violons','jouaient',',','les','couples','tournaient','sous','les','lustres','.','Soudain',',','la','porte','s’ouvre',':','un','homme','entre',',','trempé',',','et','s’effondre','au','milieu','de','la','salle','.'],
+ verbes:[[2],[8],[12],[21],[25],[30]], cible:[21],
+ temps:'Présent',
+ valeurs:[{id:'enonciation',l:'Énonciation (au moment où l’on parle)'},{id:'habitude',l:'Habitude'},{id:'verite',l:'Vérité générale'},{id:'narration',l:'Narration'}],
+ acceptees:[['narration']],
+ erreursValeur:{enonciation:'Le narrateur ne parle pas de ce qui se passe au moment où il écrit : le récit commence au passé (imparfait), puis bascule au présent.',habitude:'« Soudain » marque un événement unique, pas une répétition.'},
+ indices:[
+  {id:'i1',l:'« Soudain » annonce un événement brusque qui rompt la situation.',role:'facultatif',explanation:'Indice utile mais insuffisant : « soudain » marque la rupture, mais il pourrait aussi accompagner un passé simple ou un présent d’énonciation. Seul le changement de temps prouve le présent de narration.'},
+  {id:'i2',l:'Le récit passe de l’imparfait (« battait », « jouaient ») au présent (« s’ouvre »).',role:'obligatoire',groups:['narration'],explanation:'Le présent apparaît dans un récit installé au passé : c’est la marque du présent de narration.'},
+  {id:'i3',l:'« trempé » décrit l’état de l’homme.',role:'non_pertinent',explanation:'Exact, mais cela ne dit rien de la valeur du temps.'},
+  {id:'i4',l:'Le récit est écrit à la troisième personne.',role:'non_pertinent',explanation:'Exact, mais un récit au présent de narration peut être à n’importe quelle personne.'}
+ ],
+ interpretation:{
+  question:'Quel effet produit le passage au présent ?',
+  options:[
+   {id:'a',l:'L’irruption de l’homme semble se dérouler sous les yeux du lecteur : la scène est dramatisée.'},
+   {id:'b',l:'Le contraste avec l’imparfait sépare le décor du bal et l’événement qui le brise.'},
+   {id:'c',l:'Le présent montre que ce bal a lieu chaque soir.'},
+   {id:'d',l:'Le présent indique que le narrateur écrit pendant la scène.'}
+  ],
+  acceptees:[['a'],['b'],['a','b']],
+  erreurs:{c:'« Soudain » marque un événement unique : il n’y a pas d’habitude.',d:'Rien n’indique que le narrateur écrit pendant la scène ; il s’agit d’un procédé de récit.'},
+  correction:'Les deux lectures sont légitimes et se complètent : le présent rapproche l’événement du lecteur (effet de dramatisation, comme en direct) et l’opposition avec l’imparfait détache l’action du décor.'
+ },
+ aides:{verbes:['Six verbes sont conjugués. Vérifie chaque proposition, y compris dans les phrases courtes.','« trempé » complète « homme » : peut-on le conjuguer dans cette phrase sans changer la construction ?'],
+        analyse:['Compare le temps des trois premières phrases et celui de la dernière.','Quel mot marque le moment où tout change ?']},
+ memo:'Le présent de narration s’emploie dans un récit au passé. Il rend l’action plus vivante et met en relief un moment décisif, souvent après un imparfait de description.'
+}];
+
+const etat={i:0,res:[],q:null};
+const $=s=>document.querySelector(s);
+const app=$('#app');
+const egalEns=(a,b)=>a.length===b.length&&[...a].sort().join('|')===[...b].sort().join('|');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function couleurs(serie){const c=COULEURS[serie];document.body.style.setProperty('--accent',c[0]);document.body.style.setProperty('--pale',c[1]);}
+
+function nouvelleQuestion(){
+ const q=QUESTIONS[etat.i];couleurs(q.serie);
+ etat.q={q,etape:'verbes',sel:new Set(),premierVerbes:null,essais:0,aides:{verbes:0,analyse:0},temps:null,valeurs:new Set(),indices:new Set(),interp:new Set(),verbesRevele:false};
+ rendre();
+}
+
+function texte(mode){
+ const s=etat.q,q=s.q,attendus=new Set(q.verbes.flat());
+ return q.tokens.map((t,k)=>{
+  if(/^[.,;:!?…]$/.test(t))return esc(t);
+  let cls='tok';
+  if(mode==='verbes'){if(s.sel.has(k))cls+=' sel';}
+  else if(mode==='bilan'){if(attendus.has(k))cls+=s.premierVerbes&&s.premierVerbes.has(k)?' ok':' manque';else if(s.premierVerbes&&s.premierVerbes.has(k))cls+=' ko';}
+  else if(q.cible.includes(k))cls+=' cible';
+  const attr=mode==='verbes'?` role="button" tabindex="0" aria-pressed="${s.sel.has(k)}" data-k="${k}"`:'';
+  return ` <span class="${cls}"${attr}>${esc(t)}</span>`;
+ }).join('').replace(/^ /,'');
+}
+
+function blocAides(etape){
+ const s=etat.q,a=s.q.aides[etape];
+ let h=a.slice(0,s.aides[etape]).map((t,n)=>`<p class="aide">💡 Aide ${n+1} : ${esc(t)}</p>`).join('');
+ if(s.aides[etape]<a.length)h+=`<button class="secondary" data-aide="${etape}">Afficher une aide (${s.aides[etape]+1}/${a.length})</button>`;
+ return h;
+}
+
+function rendre(){
+ const s=etat.q,q=s.q,c=COULEURS[q.serie];
+ let h=`<small>Question ${etat.i+1} / ${QUESTIONS.length} · Série ${q.serie} ${c[2]}</small><progress value="${etat.i}" max="${QUESTIONS.length}"></progress>`;
+ h+=`<p class="chapeau">${esc(q.chapeau)}</p><div class="texte">${texte(s.etape==='verbes'?'verbes':(s.etape==='correction'?'bilan':'analyse'))}</div>`;
+ /* Étape 1 */
+ h+=`<div class="etape ${s.etape!=='verbes'?'verrou':''}"><h3>1. Clique sur tous les verbes conjugués.</h3><small>Sélectionne aussi le participe passé des formes composées, même séparé de son auxiliaire.</small>`;
+ if(s.etape==='verbes'){
+  if(s.essais>0)h+=`<p class="bad">${esc(s.msgVerbes)}</p>`;
+  h+=blocAides('verbes');
+  h+=`<div class="actions"><button id="valVerbes" ${s.sel.size?'':'disabled'}>Valider les verbes</button>${s.essais>0?'<button class="secondary" id="revVerbes">Afficher les verbes attendus</button>':''}</div>`;
+ } else h+= s.premierVerbes&&egalEns([...s.premierVerbes],q.verbes.flat())?`<p class="good">✓ Verbes repérés du premier coup.</p>`:`<p class="neutre">Verbes rectifiés ${s.verbesRevele?'(affichés)':'après erreur'} : le premier résultat est conservé dans le bilan.</p>`;
+ h+='</div>';
+ if(s.etape==='analyse'||s.etape==='correction'){
+  const cible=q.cible.map(k=>q.tokens[k]).join(' ');
+  const lock=s.etape==='correction'?'disabled':'';
+  h+=`<div class="etape"><h3>2. À quel temps est conjugué « ${esc(cible)} » ?</h3>`+TEMPS.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${s.temps===t?'checked':''} ${lock}> ${esc(t)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>3. Quelle est sa valeur dans ce contexte ?</h3><small>${q.plusieurs?'Une ou plusieurs réponses possibles.':'Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.'}</small>`+q.valeurs.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${s.valeurs.has(v.id)?'checked':''} ${lock}> ${esc(v.l)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>4. Sélectionne uniquement les indices qui justifient ta réponse.</h3>`+q.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${s.indices.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';
+  if(q.interpretation){h+=`<div class="etape"><h3>5. ${esc(q.interpretation.question)}</h3><small>Une ou plusieurs réponses possibles.</small>`+q.interpretation.options.map(o=>`<label><input type="checkbox" name="interp" value="${o.id}" ${s.interp.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';}
+  if(s.etape==='analyse'){
+   h+=blocAides('analyse');
+   const pret=s.temps&&s.valeurs.size&&s.indices.size&&(!q.interpretation||s.interp.size);
+   h+=`<div class="actions"><button id="valAnalyse" ${pret?'':'disabled'}>Valider mes réponses</button></div>`;
+  } else h+=correction();
+ }
+ app.innerHTML=h;brancher();
+}
+
+function brancher(){
+ const s=etat.q;
+ app.querySelectorAll('.tok[data-k]').forEach(el=>{const f=()=>{const k=+el.dataset.k;s.sel.has(k)?s.sel.delete(k):s.sel.add(k);rendre();const n=app.querySelector(`.tok[data-k="${k}"]`);n&&n.focus();};el.onclick=f;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f();}};});
+ app.querySelectorAll('[data-aide]').forEach(b=>b.onclick=()=>{s.aides[b.dataset.aide]++;rendre();});
+ const vv=$('#valVerbes');if(vv)vv.onclick=validerVerbes;
+ const rv=$('#revVerbes');if(rv)rv.onclick=()=>{s.verbesRevele=true;s.etape='analyse';rendre();};
+ app.querySelectorAll('input[name=temps]').forEach(r=>r.onchange=()=>{s.temps=r.value;rendre();});
+ [['valeur','valeurs'],['indice','indices'],['interp','interp']].forEach(([n,k])=>app.querySelectorAll(`input[name=${n}]`).forEach(c=>c.onchange=()=>{c.checked?s[k].add(c.value):s[k].delete(c.value);rendre();}));
+ const va=$('#valAnalyse');if(va)va.onclick=()=>{s.etape='correction';noter();rendre();};
+ const sv=$('#suivante');if(sv)sv.onclick=()=>{etat.i++;etat.i<QUESTIONS.length?nouvelleQuestion():bilan();};
+}
+
+function validerVerbes(){
+ const s=etat.q,q=s.q,att=q.verbes.flat(),sel=[...s.sel];
+ if(!s.premierVerbes)s.premierVerbes=new Set(sel);
+ if(egalEns(sel,att)){s.etape='analyse';rendre();return;}
+ s.essais++;
+ const trop=sel.some(k=>!att.includes(k)),manque=att.some(k=>!s.sel.has(k));
+ s.msgVerbes=trop&&manque?'Ta sélection contient au moins un mot qui n’est pas un verbe conjugué, et il manque au moins un verbe.':trop?'Au moins un mot sélectionné n’est pas un verbe conjugué.':'Il manque au moins un verbe conjugué.';
+ s.msgVerbes+=' Rectifie ta sélection : ton premier résultat est conservé.';
+ rendre();
+}
+
+function noter(){
+ const s=etat.q,q=s.q,r={id:q.id,serie:q.serie,criteres:[]};
+ r.criteres.push({id:'verbes',label:'Repérage des verbes conjugués',ok:egalEns([...s.premierVerbes||[]],q.verbes.flat()),poids:1});
+ const okTemps=s.temps===q.temps;
+ r.criteres.push({id:'temps',label:'Temps',ok:okTemps,poids:0});
+ const vals=[...s.valeurs],okVal=q.acceptees.some(a=>egalEns(a,vals));
+ r.criteres.push({id:'valeur',label:'Valeur en contexte',ok:okVal,poids:1});
+ const groupes=okVal?vals:q.acceptees[0];
+ const j=evaluateJustification({policy:'couverture',options:q.indices,selected:[...s.indices],groups:groupes});
+ r.justif=j;
+ r.criteres.push({id:'justification',label:'Justification par les indices',ok:j.ok,poids:1});
+ if(q.interpretation){const it=[...s.interp];r.criteres.push({id:'interpretation',label:'Interprétation de l’effet',ok:q.interpretation.acceptees.some(a=>egalEns(a,it)),poids:1});}
+ /* Barème candidat : verbes + temps = 1 point (les deux justes), valeur 1, justification 1, interprétation 1 en violette. */
+ const vt=r.criteres[0].ok&&okTemps;
+ r.points=(vt?1:0)+(okVal?1:0)+(j.ok?1:0)+(q.interpretation&&r.criteres[4].ok?1:0);
+ r.max=q.interpretation?4:3;
+ r.aides={...s.aides};r.verbesRevele=s.verbesRevele;
+ etat.res[etat.i]=r;
+}
+
+function correction(){
+ const s=etat.q,q=s.q,r=etat.res[etat.i];
+ let h='<h3>Correction</h3>';
+ const vt=r.criteres[0].ok&&r.criteres[1].ok;
+ h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>Verbes et temps</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>q.tokens[k]).join(' ')+' »').join(', ')}. « ${esc(q.cible.map(k=>q.tokens[k]).join(' '))} » est au <b>${esc(q.temps.toLowerCase())}</b>.${!r.criteres[1].ok?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
+ const vals=[...s.valeurs],lib=id=>q.valeurs.find(v=>v.id===id).l;
+ const legit=q.acceptees.map(a=>a.map(lib).join(' + ')).join(' ; ou ');
+ h+=`<p class="${r.criteres[2].ok?'good':'bad'}">${r.criteres[2].ok?'✓':'✗'} <b>Valeur</b> — réponses acceptées : ${esc(legit)}.`;
+ vals.filter(v=>q.erreursValeur?.[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(q.erreursValeur[v])}`);
+ h+='</p>';
+ h+=`<p class="${r.justif.ok?'good':'bad'}">${r.justif.ok?'✓':'✗'} <b>Justification</b>${r.justif.missing.length?' — il manque un indice discriminant pour la valeur retenue.':''}${r.justif.forbidden.length?' — tu as retenu au moins un indice qui ne justifie pas la valeur.':''}</p>`;
+ h+='<table><tr><th>Indice</th><th>Statut</th><th>Ton choix</th></tr>'+r.justif.details.map(d=>{const o=q.indices.find(x=>x.id===d.id);return `<tr><td>${esc(o.l)}<br><small>${esc(o.explanation)}</small></td><td>${ROLES[d.role]}</td><td>${d.selected?'coché':'—'}</td></tr>`;}).join('')+'</table>';
+ if(q.interpretation){const ok=r.criteres[4].ok;h+=`<p class="${ok?'good':'bad'}">${ok?'✓':'✗'} <b>Interprétation</b> — ${esc(q.interpretation.correction)}`;[...s.interp].filter(x=>q.interpretation.erreurs[x]).forEach(x=>h+=`<br>${esc(q.interpretation.erreurs[x])}`);h+='</p>';}
+ h+=`<p class="neutre">Points : <b>${r.points} / ${r.max}</b>${r.aides.verbes+r.aides.analyse?` · aides consultées : ${r.aides.verbes+r.aides.analyse} (consignées, sans pénalité dans ce modèle candidat)`:''}</p>`;
+ h+=`<div class="memo"><b>À retenir</b><br>${esc(q.memo)}</div>`;
+ h+=`<div class="actions"><button id="suivante">${etat.i+1<QUESTIONS.length?'Question suivante':'Voir mon bilan'}</button></div>`;
+ return h;
+}
+
+function bilan(){
+ const score=etat.res.reduce((n,r)=>n+r.points,0),max=etat.res.reduce((n,r)=>n+r.max,0);
+ const crit={};etat.res.forEach(r=>r.criteres.forEach(c=>{const a=crit[c.label]??={ok:0,n:0};a.ok+=c.ok;a.n++;}));
+ let h=`<h2>Bilan</h2><p class="neutre">Score : <b>${score} / ${max}</b></p><table><tr><th>Critère</th><th>Réussite</th></tr>`+Object.entries(crit).map(([l,a])=>`<tr><td>${esc(l)}</td><td>${a.ok} / ${a.n}</td></tr>`).join('')+'</table>';
+ h+='<div class="actions"><button id="recommencer">Recommencer</button></div>';
+ app.innerHTML=h;
+ $('#recommencer').onclick=()=>{etat.i=0;etat.res=[];nouvelleQuestion();};
+ window.MBFExercice?.terminer({points:score});
+}
+
+nouvelleQuestion();
+</script>
+</html>

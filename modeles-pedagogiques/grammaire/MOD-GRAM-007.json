@@ -1,0 +1,64 @@
+{
+  "id": "MOD-GRAM-007",
+  "version": 1,
+  "titre": "Valeurs des temps en contexte",
+  "statut": "candidat_a_valider",
+  "chantier": "TEMPS",
+  "date": "2026-12-14",
+  "apercu": "grammaire/temps/TEMPS-01-apercu-modele.html",
+  "principe": "Assemblage de composants existants, sans nouveau composant : sélection des verbes conjugués (MOD-GRAM-004), choix du temps (choix unique), valeur(s) en contexte avec plusieurs réponses acceptées (listes accepted, question-validator), justification par indices à quatre rôles (MOD-GRAM-003, justification-core.mjs politique couverture), interprétation en violette.",
+  "composants_reutilises": [
+    {"chemin": "composants/experimental/justification-core.mjs", "blob": "5fc24d8a3af7d6a539c88c15bcb70e877daf514b", "usage": "evaluateJustification, copiée à l'identique dans l'aperçu"},
+    {"reference": "MOD-GRAM-004", "usage": "consigne et règle de sélection des verbes conjugués, participe séparé inclus"},
+    {"reference": "MOD-GRAM-003", "usage": "rôles des indices : discriminant, complémentaire facultatif, exact mais non pertinent, incorrect"},
+    {"reference": "MOD-GRAM-001 regle_progression_delimitation", "usage": "étape dépendante : rectification sans révéler la réponse, premier résultat conservé (application à valider)"}
+  ],
+  "series": [
+    {"id": "bleue", "questions": 12, "corpus": "phrases construites, indices explicites", "verbes_cibles": 1, "points_par_question": 3, "maximum": 36},
+    {"id": "verte", "questions": 12, "corpus": "citations authentiques référencées", "verbes_cibles": 1, "points_par_question": 3, "maximum": 36},
+    {"id": "violette", "questions": 12, "corpus": "extraits littéraires plus longs, valeurs concurrentes", "verbes_cibles": "1 analysé, tous repérés", "points_par_question": 4, "maximum": 48}
+  ],
+  "consignes": [
+    "1. Clique sur tous les verbes conjugués. Sélectionne aussi le participe passé des formes composées, même séparé de son auxiliaire.",
+    "2. À quel temps est conjugué « … » ?",
+    "3. Quelle est sa valeur dans ce contexte ? (une ou plusieurs réponses lorsque le contexte le permet)",
+    "4. Sélectionne uniquement les indices qui justifient ta réponse.",
+    "5. (violette) Quel effet produit ce choix temporel ? (une ou plusieurs réponses défendables)"
+  ],
+  "interaction": {
+    "verbes": "tokens cliquables, clavier Entrée/Espace ; validation séparée ; en cas d'erreur, message sans révéler les verbes (mot en trop / verbe manquant), rectification, aides, puis bouton d'affichage des verbes attendus",
+    "temps": "choix unique parmi dix temps de l'indicatif et du conditionnel",
+    "valeur": "cases à cocher ; terminologie du cours du site (le-verbe-seconde)",
+    "indices": "cases à cocher, quatre rôles",
+    "interpretation": "cases à cocher, violette",
+    "validation": "Valider mes réponses, puis verrouillage",
+    "aides": "deux niveaux par étape (méthode, puis ciblage), à la demande, consignées sans pénalité"
+  },
+  "correction": {
+    "verbes_temps": "1 point si le premier repérage des verbes est exact ET le temps exact",
+    "valeur": "1 point si l'ensemble coché est l'un des ensembles acceptés",
+    "justification": "1 point : politique couverture de justification-core, au moins un indice discriminant pour chaque valeur retenue, aucun indice non pertinent ou incorrect, complémentaires facultatifs",
+    "interpretation": "1 point en violette si l'ensemble coché est l'un des ensembles acceptés",
+    "feedback": ["résultat par critère", "réponses acceptées et explication des erreurs choisies", "tableau des indices avec rôle et explication", "À retenir"],
+    "bilan": "score/maximum et réussite par critère ; window.MBFExercice?.terminer({points}) à l'affichage du bilan"
+  },
+  "donnees_question": ["id", "serie", "chapeau", "tokens", "verbes", "cible", "temps", "valeurs", "acceptees", "erreursValeur", "indices", "aides", "memo", "interpretation (violette)", "reference (verte et violette)"],
+  "regles": [
+    "Ne pas évaluer une valeur absente du cours sans complément de cours validé.",
+    "Si plusieurs valeurs sont légitimes, les déclarer toutes dans acceptees et le dire dans la correction.",
+    "Chaque valeur acceptée doit avoir au moins un indice discriminant sélectionnable.",
+    "Un indice utile mais non probant est complémentaire, pas discriminant.",
+    "Jumeaux livrés en fichiers séparés par série et par support (PROTO-09)."
+  ],
+  "a_valider": [
+    "barème 3/3/4 par question et maxima 36/36/48",
+    "application de la règle d'étape dépendante de MOD-GRAM-001 au repérage des verbes",
+    "aides sans pénalité",
+    "regroupement verbes + temps en un seul point",
+    "politique couverture pour la justification"
+  ],
+  "tests": {
+    "navigateur": "Chrome sans interface, Playwright, 390x844, 3 questions fictives : erreur puis rectification des verbes, deux valeurs acceptées, indice complémentaire seul refusé, interprétation multiple ; terminer({points}) reçoit le score affiché ; 0 erreur JS",
+    "limites": ["aperçu de conception, aucune série réelle", "accessibilité non auditée", "aucune intégration"]
+  }
+}
