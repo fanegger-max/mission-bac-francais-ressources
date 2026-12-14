@@ -1,6 +1,6 @@
 # AVATAR — Personnalisation et motivation pédagogique
 Date : 14 décembre 2026.
-Statut : AVATAR-01 terminé (style A retenu) ; AVATAR-02 autorisé le 14 décembre 2026, en aperçu interactif dans la branche dédiée `avatar/02-createur-integrable` ; aucune intégration. Les lots suivants restent soumis à demande explicite.
+Statut : AVATAR-01 terminé (style A) ; AVATAR-02 validé le 14 décembre 2026 (branche `avatar/02-createur-integrable`) ; AVATAR-03 et AVATAR-04 lancés le même jour, proposition en simulateur (branche `avatar/03-04-recompenses`), en attente de validation ; aucune intégration.
 Priorité actuelle : finalisation ergonomique et pédagogique du moteur.
 
 ## Objectifs
@@ -61,3 +61,29 @@ Reprise uniquement sur demande explicite, après les priorités actuelles. Aucun
 - **Tests techniques :** Edge isolé (INFRA-TEST-NAV-01), fichiers locaux, requêtes extérieures bloquées : 19/19 sur les nouveautés. Le contrôle d'AVATAR-01 (11/11) n'est pas rejoué : son prototype est inchangé.
 - **Intégration :** aucune. Le moteur actif, les trophées existants et PERSIST ne sont pas modifiés ; aucune fusion, aucune mise en ligne.
 - **Prochains lots (sur demande explicite) :** AVATAR-03, familles et sous-catégories de trophées ; AVATAR-04, règles de déblocage ; intégration et persistance en AVATAR-07.
+
+**Validation d'AVATAR-02 (14 décembre 2026).** L'enseignante valide le lot et demande de lancer les suivants.
+
+### AVATAR-03 et AVATAR-04 — familles et règles de déblocage (14 décembre 2026, proposition)
+
+- **Résultat :** `composants/experimental/avatar/avatar-03-04/` (branche `avatar/03-04-recompenses`) contient deux fichiers :
+  - `recompenses.js`, avec les données et une fonction `evaluate` pure, sans stockage ;
+  - un simulateur fondé sur des profils fictifs.
+- **AVATAR-03 :**
+  - neuf familles : Poésie, Grammaire, Lexique, Expression, Culture littéraire, Oral, Mémorisation, Persévérance, Maîtrise ;
+  - des sous-catégories et quatre niveaux indicatifs (bronze, argent, or, platine), sans classement ;
+  - une valeur reconnue par badge ;
+  - les dix trophées actuels conservés tels quels et seulement rangés ;
+  - 26 badges proposés, soit 36 au total ;
+  - chaque élément d'avatar rattaché à un seul badge.
+- **AVATAR-04 :**
+  - indicateurs cumulés d'éléments distincts, calculés à partir des données existantes, sans nouveau stockage ;
+  - aucune série de jours consécutifs ;
+  - reprise après une pause valorisée ;
+  - acquis jamais retirés ;
+  - exercices homologués seuls comptés ;
+  - oral et « Construire mes phrases » verrouillés tant que leurs données n'existent pas.
+- **Points à confirmer :** précision du rappel « 7 jours après » selon les dates de `history`.
+- **Tests techniques :** Edge isolé, requêtes extérieures bloquées : 13/13. AVATAR-02 (19/19) n'est pas rejoué : ses fichiers sont inchangés.
+- **Intégration :** aucune. Le moteur, les trophées existants et PERSIST ne sont pas modifiés ; aucune fusion, aucune mise en ligne.
+- **Prochaine étape :** validation de la proposition par l'enseignante, puis intégration et persistance en AVATAR-07 sur demande explicite.
