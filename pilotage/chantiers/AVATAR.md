@@ -1,6 +1,6 @@
 # AVATAR — Personnalisation et motivation pédagogique
 Date : 14 décembre 2026.
-Statut : AVATAR-01 terminé (style A) ; AVATAR-02 validé le 14 décembre 2026 (branche `avatar/02-createur-integrable`) ; AVATAR-03 et AVATAR-04 lancés le même jour, proposition en simulateur (branche `avatar/03-04-recompenses`), en attente de validation ; aucune intégration.
+Statut : AVATAR-01 terminé (style A) ; AVATAR-02 validé le 14 décembre 2026 (branche `avatar/02-createur-integrable`) ; AVATAR-03 et AVATAR-04 validés le 14 décembre 2026 (branche `avatar/03-04-recompenses`) ; aucune intégration. AVATAR-07 (intégration et persistance) attend une demande explicite.
 Priorité actuelle : finalisation ergonomique et pédagogique du moteur.
 
 ## Objectifs
@@ -87,3 +87,17 @@ Reprise uniquement sur demande explicite, après les priorités actuelles. Aucun
 - **Tests techniques :** Edge isolé, requêtes extérieures bloquées : 13/13. AVATAR-02 (19/19) n'est pas rejoué : ses fichiers sont inchangés.
 - **Intégration :** aucune. Le moteur, les trophées existants et PERSIST ne sont pas modifiés ; aucune fusion, aucune mise en ligne.
 - **Prochaine étape :** validation de la proposition par l'enseignante, puis intégration et persistance en AVATAR-07 sur demande explicite.
+
+**Validation d'AVATAR-03 et AVATAR-04 (14 décembre 2026).** L'enseignante valide la proposition telle quelle :
+
+- les neuf familles, les sous-catégories et les quatre niveaux indicatifs ;
+- les 36 badges, soit les dix trophées actuels inchangés et 26 nouveaux ;
+- le rattachement des 14 éléments d'avatar ;
+- les règles de déblocage et leurs garde-fous.
+
+Cette validation ne lève pas les réserves suivantes, qui seront vérifiées dans le moteur au moment de l'intégration (AVATAR-07) :
+
+- la précision du rappel « 7 jours après », selon les dates conservées dans `history` ;
+- le calcul exact des trophées existants, dont les conditions restent celles du moteur.
+
+Aucune intégration n'est faite et aucune fusion n'a lieu.
