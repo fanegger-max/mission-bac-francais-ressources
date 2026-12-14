@@ -1,6 +1,6 @@
 {
  "id": "MOD-GRAM-007",
- "version": 2,
+ "version": 3,
  "titre": "Valeurs des temps en contexte",
  "statut": "valide_pedagogiquement_apercu_conception",
  "chantier": "TEMPS",
@@ -32,7 +32,7 @@
    "questions": 12,
    "corpus": "phrases construites, indices explicites",
    "verbes_cibles": 1,
-   "points_par_question": 3,
+   "points_par_question": "3 : verbes 1, valeur 1, indices 1 (pas de question du temps : un seul verbe analysé)",
    "maximum": 36
   },
   {
@@ -40,7 +40,7 @@
    "questions": 12,
    "corpus": "citations authentiques référencées",
    "verbes_cibles": 1,
-   "points_par_question": 3,
+   "points_par_question": "3 : verbes 1, valeur 1, indices 1 (pas de question du temps : un seul verbe analysé)",
    "maximum": 36
   },
   {
@@ -48,8 +48,8 @@
    "questions": 12,
    "corpus": "extraits littéraires plus longs, valeurs concurrentes",
    "verbes_cibles": "2 ou 3 analysés en cascade (le verbe principal au présent + 1 ou 2 autres), tous repérés",
-   "points_par_question": "variable : 1 (verbes) + 3 par présent analysé (temps, valeur, indices) + 1 par verbe à un autre temps (temps) + 1 (interprétation)",
-   "maximum": "fixé par série, identique entre jumeaux (TEMPS-03 : 92)"
+   "points_par_question": "variable : 1 (verbes) + 2 par présent analysé (valeur, indices) + 1 par verbe à un autre temps (temps) + 1 (interprétation)",
+   "maximum": "fixé par série, identique entre jumeaux (TEMPS-03 : 72)"
   }
  ],
  "consignes": [
@@ -61,7 +61,7 @@
  ],
  "interaction": {
   "verbes": "tokens cliquables, clavier Entrée/Espace ; validation séparée ; en cas d'erreur, message sans révéler les verbes (mot en trop / verbe manquant), rectification, aides, puis bouton d'affichage des verbes attendus",
-  "temps": "choix unique parmi dix temps de l'indicatif et du conditionnel, plus l’impératif présent",
+  "temps": "posée seulement quand plusieurs verbes sont analysés et qu’au moins l’un n’est pas au présent ; choix unique parmi les temps de l’indicatif, du conditionnel et l’impératif présent ; pour un verbe au présent, corrigée mais non notée",
   "valeur": "cases à cocher ; terminologie du cours du site (le-verbe-seconde)",
   "indices": "cases à cocher, quatre rôles",
   "interpretation": "cases à cocher, violette",
@@ -128,6 +128,12 @@
    "date": "2026-12-14",
    "changement": "Série violette en cascade (proposition de l’enseignante, option « Présents et autres temps »). Barème violet recalculé ; bleue et verte inchangées.",
    "preuve": "carte de décision du 14/12/2026, option « Présents et autres temps »"
+  },
+  {
+   "version": 3,
+   "date": "2026-12-14",
+   "changement": "Question du temps retirée quand elle n’apporte rien (un seul verbe, ou uniquement des présents) ; barème bleu et vert 3 points (verbes, valeur, indices) ; violette 72.",
+   "preuve": "message de l’enseignante du 14/12/2026 : « elle n’est utile que s’il y a plusieurs verbes dont au moins l’un n’est pas au présent »"
   }
  ]
 }

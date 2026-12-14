@@ -1,6 +1,6 @@
 const {chromium}=require(require('child_process').execSync('npm root -g').toString().trim()+'/playwright');
 const R=require('path').resolve(__dirname,'..')+'/';
-const MAX={bleue:36,verte:36,violette:92};
+const MAX={bleue:36,verte:36,violette:72};
 (async()=>{
  const b=await chromium.launch({...(process.env.CHROME?{executablePath:process.env.CHROME}:{})});
  let echec=0;
@@ -19,7 +19,8 @@ const MAX={bleue:36,verte:36,violette:92};
     let pts=1;
     for(const [n,c] of q.cibles.entries()){
      const faux=err&&n===0;
-     await p.click(`input[name=temps][value="${faux?(c.temps==='Imparfait'?'Présent':'Imparfait'):c.temps}"]`);await p.click('#valTemps');pts+=faux?0:1;
+     if(c.demanderTemps){await p.click(`input[name=temps][value="${faux?(c.temps==='Imparfait'?'Présent':'Imparfait'):c.temps}"]`);await p.click('#valTemps');}
+     if(c.temps!=='Présent')pts+=faux?0:1;
      if(c.temps==='Présent'){const vals=c.acceptees[c.acceptees.length-1];for(const v of vals)await p.click(`input[name=valeur][value="${v}"]`);
       const pris=[];for(const g of vals){const o=c.indices.find(o=>o.role==='obligatoire'&&o.groups.includes(g));if(!pris.includes(o.id))pris.push(o.id);}
       for(const id of pris)await p.click(`input[name=indice][value="${id}"]`);await p.click('#valValeur');pts+=2;}
@@ -36,7 +37,7 @@ const MAX={bleue:36,verte:36,violette:92};
      if(verbes.length===1){const autre=q.tokens.findIndex((t,k)=>!verbes.includes(k)&&/\p{L}/u.test(t)&&t!=='\n');await p.click(`.tok[data-k="${autre}"]`);}
      await p.click('#valVerbes');await p.click('#revVerbes');
    } else {for(const k of verbes)await p.click(`.tok[data-k="${k}"]`);await p.click('#valVerbes');}
-   await p.click('input[name=temps][value="Présent"]');
+   if(q.temps)await p.click('input[name=temps][value="Présent"]');
    const vals=err?['enonciation','habitude','verite','proche','narration'].filter(v=>!q.acceptees.flat().includes(v)).slice(0,1):q.acceptees[q.acceptees.length-1];
    for(const v of vals)await p.click(`input[name=valeur][value="${v}"]`);
    const groupes=err?q.acceptees[0]:vals;

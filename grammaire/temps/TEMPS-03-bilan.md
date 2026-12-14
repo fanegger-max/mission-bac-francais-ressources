@@ -8,9 +8,9 @@
 |---|---|---|---|---|
 | bleue ★ | 12 phrases construites | 36 | `jumeaux/moteur/TEMPS-03-bleue.html` | `jumeaux/enseignant/TEMPS-03-bleue.html` |
 | verte ★★ | 12 citations référencées | 36 | `…/moteur/TEMPS-03-verte.html` | `…/enseignant/TEMPS-03-verte.html` |
-| violette ★★★ | 12 extraits en cascade + interprétation | 92 | `…/moteur/TEMPS-03-violette.html` | `…/enseignant/TEMPS-03-violette.html` |
+| violette ★★★ | 12 extraits en cascade + interprétation | 72 | `…/moteur/TEMPS-03-violette.html` | `…/enseignant/TEMPS-03-violette.html` |
 
-- Modèle MOD-GRAM-007 (v2) : verbes → temps → valeur → indices ; en violette, cascade de 2 ou 3 verbes puis interprétation. Bleue et verte : 3 points par question ; aides sans pénalité.
+- Modèle MOD-GRAM-007 (v3) : verbes → valeur → indices ; en violette, cascade de 2 ou 3 verbes puis interprétation. La question du temps n'est posée que dans les extraits violets qui mêlent le présent et un autre temps (décision du 14/12). Bleue et verte : 3 points par question ; aides sans pénalité.
 - Les cinq valeurs du cours sont toujours proposées. Plusieurs lectures sont acceptées quand le texte les justifie.
 - Les fichiers moteur ne contiennent ni donnée enseignant, ni bascule, ni mention technique (PROTO-09).
 - `TEMPS-03-donnees.json` : relevé complet (identifiants, renvois à la banque TEMPS-02). `TEMPS-03-apercu.html` : les 6 séries réunies pour la relecture (jamais servi).
@@ -19,7 +19,7 @@
 
 ## Violette en cascade (TEMPS-03c, décision du 14/12)
 
-Après le repérage des verbes, l'élève analyse 2 ou 3 verbes l'un après l'autre : le temps de chacun (1 point), puis, pour un présent, sa valeur et ses indices (2 points). L'interprétation finale porte sur le contraste. Les verbes ajoutés sont décrits dans `outils/temps03c_cascade.py` (8 présents et 8 verbes à d'autres temps dans le moteur, 9 présents et 5 verbes à d'autres temps dans l'espace enseignant). Barème : 92 points dans chaque support. La liste des temps comprend désormais l'impératif présent.
+Après le repérage des verbes, l'élève analyse 2 ou 3 verbes l'un après l'autre. Un verbe à un autre temps que le présent : son temps (1 point). Un présent : sa valeur et ses indices (2 points) ; si l'extrait mêle plusieurs temps, son temps est aussi demandé et corrigé, sans être noté. L'interprétation finale porte sur le contraste. Les verbes ajoutés sont décrits dans `outils/temps03c_cascade.py` (8 présents et 8 verbes à d'autres temps dans le moteur, 9 présents et 6 verbes à d'autres temps dans l'espace enseignant). Barème : 72 points dans chaque support. La liste des temps comprend désormais l'impératif présent.
 
 ## Répartition des valeurs (une question à double lecture compte pour chaque valeur)
 

@@ -14,9 +14,11 @@ for sup, series in D["supports"].items():
         for q in qs:
             tag = f"{sup}/{serie}/{q['id']}"
             cs = q.get("cibles") or [dict(q, temps="Présent")]
-            maxi = 2 + sum(3 if c["temps"] == "Présent" else 1 for c in cs) if "cibles" in q else (4 if "interpretation" in q else 3)
+            maxi = 2 + sum(2 if c["temps"] == "Présent" else 1 for c in cs) if "cibles" in q else (4 if "interpretation" in q else 3)
             totaux[(sup, serie)] = totaux.get((sup, serie), 0) + maxi
             if "cibles" in q and len(cs) < 2: e(tag + " cascade : moins de 2 verbes")
+            if "cibles" in q and any(c["demanderTemps"] != any(x["temps"] != "Présent" for x in cs) for c in cs): e(tag + " règle du temps")
+            if "cibles" not in q and q["temps"] is not None: e(tag + " question du temps avec un seul verbe")
             for c in cs:
               if c["temps"] != "Présent": continue
               for a in c["acceptees"]:

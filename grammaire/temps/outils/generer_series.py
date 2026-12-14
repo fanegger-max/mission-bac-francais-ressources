@@ -134,7 +134,7 @@ def construire(question, support, serie):
         "verbes": verbes,
         "facultatifs": opt,
         "cible": cible,
-        "temps": "Présent",
+        "temps": None,  # étape « temps » retirée quand un seul verbe est analysé (décision du 14/12)
         "acceptees": question["acc"],
         "erreursValeur": {v: question["ev"].get(v, ERREUR_GENERIQUE[v]) for v, _ in VALEURS if v not in union},
         "indices": indices,
@@ -195,6 +195,9 @@ def construire_cascade(question, support):
     if len({c["ks"][0] for c in cibles}) != len(cibles):
         raise ValueError(f"{support}/{question['id']} : verbe analysé deux fois")
     cibles.sort(key=lambda c: c["ks"][0])
+    mixte = any(c["temps"] != "Présent" for c in cibles)
+    for c in cibles:
+        c["demanderTemps"] = mixte
     d["cibles"] = cibles
     for cle in ("cible", "temps", "acceptees", "erreursValeur", "erreursPartielles", "indices", "memo"):
         d.pop(cle, None)
@@ -339,13 +342,14 @@ function rendre(){
  h+='</div>';
  if(s.etape==='analyse'||s.etape==='correction'){
   const lock=s.etape==='correction'?'disabled':'';
-  h+=`<div class="etape"><h3>2. À quel temps est conjugué « ${esc(q.tokens[q.cible])} » ?</h3>`+TEMPS.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${s.temps===t?'checked':''} ${lock}> ${esc(t)}</label>`).join('')+'</div>';
-  h+=`<div class="etape"><h3>3. Quelle est sa valeur dans ce contexte ?</h3><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${s.valeurs.has(v.id)?'checked':''} ${lock}> ${esc(v.l)}</label>`).join('')+'</div>';
-  h+=`<div class="etape"><h3>4. Sélectionne uniquement les indices qui justifient ta réponse.</h3>`+q.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${s.indices.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';
-  if(q.interpretation){h+=`<div class="etape"><h3>5. ${esc(q.interpretation.question)}</h3><small>Une ou plusieurs réponses possibles.</small>`+q.interpretation.options.map(o=>`<label><input type="checkbox" name="interp" value="${o.id}" ${s.interp.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';}
+  let n=2;
+  if(q.temps)h+=`<div class="etape"><h3>${n++}. À quel temps est conjugué « ${esc(q.tokens[q.cible])} » ?</h3>`+TEMPS.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${s.temps===t?'checked':''} ${lock}> ${esc(t)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>${n++}. Quelle est la valeur du présent « ${esc(q.tokens[q.cible])} » dans ce contexte ?</h3><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${s.valeurs.has(v.id)?'checked':''} ${lock}> ${esc(v.l)}</label>`).join('')+'</div>';
+  h+=`<div class="etape"><h3>${n++}. Sélectionne uniquement les indices qui justifient ta réponse.</h3>`+q.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${s.indices.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';
+  if(q.interpretation){h+=`<div class="etape"><h3>${n++}. ${esc(q.interpretation.question)}</h3><small>Une ou plusieurs réponses possibles.</small>`+q.interpretation.options.map(o=>`<label><input type="checkbox" name="interp" value="${o.id}" ${s.interp.has(o.id)?'checked':''} ${lock}> ${esc(o.l)}</label>`).join('')+'</div>';}
   if(s.etape==='analyse'){
    h+=blocAides('analyse');
-   const pret=s.temps&&s.valeurs.size&&s.indices.size&&(!q.interpretation||s.interp.size);
+   const pret=(s.temps||!q.temps)&&s.valeurs.size&&s.indices.size&&(!q.interpretation||s.interp.size);
    h+=`<div class="actions"><button id="valAnalyse" ${pret?'':'disabled'}>Valider mes réponses</button></div>`;
   } else h+=correction();
  }
@@ -378,17 +382,17 @@ function validerVerbes(){
 function noter(){
  const s=etat.q,q=s.q,r={criteres:[]};
  r.criteres.push({label:'Repérage des verbes conjugués',ok:verbesOk(q,s.premierVerbes||new Set())});
- const okTemps=s.temps===q.temps;
- r.criteres.push({label:'Temps',ok:okTemps});
+ const okTemps=!q.temps||s.temps===q.temps;
+ if(q.temps)r.criteres.push({label:'Temps',ok:okTemps});
  const vals=[...s.valeurs],okVal=q.acceptees.some(a=>egalEns(a,vals));
- r.criteres.push({label:'Valeur en contexte',ok:okVal});
+ r.criteres.push({label:'Valeur en contexte',ok:okVal});r.okVal=okVal;
  const groupes=okVal?vals:q.acceptees[0];
  const j=evaluateJustification({policy:'couverture',options:q.indices,selected:[...s.indices],groups:groupes});
  r.justif=j;
  r.criteres.push({label:'Justification par les indices',ok:j.ok});
- if(q.interpretation){const it=[...s.interp];r.criteres.push({label:'Interprétation de l’effet',ok:q.interpretation.acceptees.some(a=>egalEns(a,it))});}
- const vt=r.criteres[0].ok&&okTemps;
- r.points=(vt?1:0)+(okVal?1:0)+(j.ok?1:0)+(q.interpretation&&r.criteres[4].ok?1:0);
+ if(q.interpretation){const it=[...s.interp];r.okInterp=q.interpretation.acceptees.some(a=>egalEns(a,it));r.criteres.push({label:'Interprétation de l’effet',ok:r.okInterp});}
+ const vt=r.criteres[0].ok&&okTemps;r.okVT=vt;r.okTemps=okTemps;
+ r.points=(vt?1:0)+(okVal?1:0)+(j.ok?1:0)+(q.interpretation&&r.okInterp?1:0);
  r.max=q.interpretation?4:3;
  r.aides=s.aides.verbes+s.aides.analyse;
  etat.res[etat.i]=r;
@@ -397,18 +401,18 @@ function noter(){
 function correction(){
  const s=etat.q,q=s.q,r=etat.res[etat.i];
  let h='<h3>Correction</h3>';
- const vt=r.criteres[0].ok&&r.criteres[1].ok;
+ const vt=r.okVT;
  const fac=q.facultatifs.length?` Le mot ${q.facultatifs.map(k=>'« '+esc(q.tokens[k])+' »').join(', ')} pouvait être sélectionné ou non.`:'';
- h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>Verbes et temps</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(q.tokens[q.cible])} » est au <b>présent</b>.${!r.criteres[1].ok?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
+ h+=`<p class="${vt?'good':'bad'}">${vt?'✓':'✗'} <b>${q.temps?'Verbes et temps':'Verbes conjugués'}</b> — verbes attendus : ${q.verbes.map(v=>'« '+v.map(k=>esc(q.tokens[k])).join(' … ')+' »').join(', ')}.${fac} « ${esc(q.tokens[q.cible])} » est au <b>présent</b>.${!r.okTemps?` Tu as choisi : ${esc(s.temps)}. Observe la terminaison du verbe.`:''}${!r.criteres[0].ok?' Ton premier repérage des verbes n’était pas exact.':''}</p>`;
  const vals=[...s.valeurs];
  const legit=q.acceptees.map(a=>a.map(lib).join(' + ')).join(' ; ou ');
- h+=`<p class="${r.criteres[2].ok?'good':'bad'}">${r.criteres[2].ok?'✓':'✗'} <b>Valeur</b> — réponse${q.acceptees.length>1?'s':''} acceptée${q.acceptees.length>1?'s':''} : ${esc(legit)}.`;
+ h+=`<p class="${r.okVal?'good':'bad'}">${r.okVal?'✓':'✗'} <b>Valeur</b> — réponse${q.acceptees.length>1?'s':''} acceptée${q.acceptees.length>1?'s':''} : ${esc(legit)}.`;
  vals.filter(v=>q.erreursValeur[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(q.erreursValeur[v])}`);
- if(!r.criteres[2].ok&&q.erreursPartielles)vals.filter(v=>q.erreursPartielles[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(q.erreursPartielles[v])}`);
+ if(!r.okVal&&q.erreursPartielles)vals.filter(v=>q.erreursPartielles[v]).forEach(v=>h+=`<br>« ${esc(lib(v))} » : ${esc(q.erreursPartielles[v])}`);
  h+='</p>';
  h+=`<p class="${r.justif.ok?'good':'bad'}">${r.justif.ok?'✓':'✗'} <b>Justification</b>${r.justif.missing.length?' — il manque un indice discriminant pour la valeur retenue.':''}${r.justif.forbidden.length?' — tu as retenu au moins un indice qui ne justifie pas la valeur.':''}</p>`;
  h+='<table><tr><th>Indice</th><th>Statut</th><th>Ton choix</th></tr>'+r.justif.details.map(d=>{const o=q.indices.find(x=>x.id===d.id);return `<tr><td>${esc(o.l)}<br><small>${esc(o.explanation)}</small></td><td>${ROLES[d.role]}</td><td>${d.selected?'coché':'—'}</td></tr>`;}).join('')+'</table>';
- if(q.interpretation){const ok=r.criteres[4].ok;h+=`<p class="${ok?'good':'bad'}">${ok?'✓':'✗'} <b>Interprétation</b> — ${esc(q.interpretation.correction)}`;[...s.interp].filter(x=>q.interpretation.erreurs[x]).forEach(x=>h+=`<br>${esc(q.interpretation.erreurs[x])}`);h+='</p>';}
+ if(q.interpretation){const ok=r.okInterp;h+=`<p class="${ok?'good':'bad'}">${ok?'✓':'✗'} <b>Interprétation</b> — ${esc(q.interpretation.correction)}`;[...s.interp].filter(x=>q.interpretation.erreurs[x]).forEach(x=>h+=`<br>${esc(q.interpretation.erreurs[x])}`);h+='</p>';}
  h+=`<p class="neutre">Points : <b>${r.points} / ${r.max}</b>${r.aides?` · aides consultées : ${r.aides}`:''}</p>`;
  h+=`<div class="memo"><b>À retenir</b>${q.memo.map(m=>`<p>${esc(m)}</p>`).join('')}</div>`;
  h+=`<div class="actions"><button id="suivante">${etat.i+1<QUESTIONS.length?'Question suivante':'Voir mon bilan'}</button></div>`;
@@ -436,7 +440,7 @@ function nomC(c){const T=etat.q.q.tokens;return c.ks.map((k,i)=>(i&&k!==c.ks[i-1
 
 function nouvelleQuestion(){
  const q=QUESTIONS[etat.i];
- etat.q={q,etape:'verbes',c:0,sous:'temps',sel:new Set(),premierVerbes:null,essais:0,aides:{verbes:0},aidesC:q.cibles.map(()=>({temps:0,analyse:0})),rep:q.cibles.map(()=>({temps:null,valeurs:new Set(),indices:new Set()})),res:[],interp:new Set(),verbesRevele:false,interpRes:null};
+ etat.q={q,etape:'verbes',c:0,sous:q.cibles[0].demanderTemps?'temps':'valeur',sel:new Set(),premierVerbes:null,essais:0,aides:{verbes:0},aidesC:q.cibles.map(()=>({temps:0,analyse:0})),rep:q.cibles.map(()=>({temps:null,valeurs:new Set(),indices:new Set()})),res:[],interp:new Set(),verbesRevele:false,interpRes:null};
  rendre();
 }
 function texteC(){
@@ -477,15 +481,15 @@ function rendre(){
  if(s.etape==='cible'){
   const c=q.cibles[s.c],rp=s.rep[s.c];
   h+=`<div class="etape"><h3>${s.c+2}. Verbe ${s.c+1} sur ${q.cibles.length} : « ${esc(nomC(c))} »</h3>`;
-  const lockT=s.sous!=='temps'?'disabled':'';
-  h+=`<p><b>a. À quel temps est conjugué ce verbe ?</b></p>`+TEMPS.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${rp.temps===t?'checked':''} ${lockT}> ${esc(t)}</label>`).join('');
+  const lockT=s.sous!=='temps'?'disabled':'';let L=0;const lettre=()=>'abc'[L++];
+  if(c.demanderTemps){h+=`<p><b>${lettre()}. À quel temps est conjugué ce verbe ?</b></p>`+TEMPS.map(t=>`<label><input type="radio" name="temps" value="${esc(t)}" ${rp.temps===t?'checked':''} ${lockT}> ${esc(t)}</label>`).join('');}
   if(s.sous==='temps'){h+=aidesC('temps',c.aideTemps?[c.aideTemps]:[]);h+=`<div class="actions"><button id="valTemps" ${rp.temps?'':'disabled'}>Valider le temps</button></div>`;}
   else{
    const okT=rp.temps===c.temps;
-   h+=`<p class="${okT?'good':'bad'}">${okT?'✓':'✗'} « ${esc(nomC(c))} » est au <b>${esc(c.temps.toLowerCase())}</b>.${okT?'':` Tu as choisi : ${esc(rp.temps)}.`}</p>`;
+   if(c.demanderTemps)h+=`<p class="${okT?'good':'bad'}">${okT?'✓':'✗'} « ${esc(nomC(c))} » est au <b>${esc(c.temps.toLowerCase())}</b>.${okT?'':` Tu as choisi : ${esc(rp.temps)}.`}</p>`;
    if(s.sous==='valeur'){
-    h+=`<p><b>b. Quelle est la valeur de ce présent dans le contexte ?</b></p><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${rp.valeurs.has(v.id)?'checked':''}> ${esc(v.l)}</label>`).join('');
-    h+=`<p><b>c. Sélectionne uniquement les indices qui justifient ta réponse.</b></p>`+c.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${rp.indices.has(o.id)?'checked':''}> ${esc(o.l)}</label>`).join('');
+    h+=`<p><b>${lettre()}. Quelle est la valeur de ce présent dans le contexte ?</b></p><small>Coche la valeur qui convient. Si une autre te paraît défendable, coche-la aussi.</small>`+VALEURS.map(v=>`<label><input type="checkbox" name="valeur" value="${v.id}" ${rp.valeurs.has(v.id)?'checked':''}> ${esc(v.l)}</label>`).join('');
+    h+=`<p><b>${lettre()}. Sélectionne uniquement les indices qui justifient ta réponse.</b></p>`+c.indices.map(o=>`<label><input type="checkbox" name="indice" value="${o.id}" ${rp.indices.has(o.id)?'checked':''}> ${esc(o.l)}</label>`).join('');
     h+=aidesC('analyse',c.aides);
     h+=`<div class="actions"><button id="valValeur" ${rp.valeurs.size&&rp.indices.size?'':'disabled'}>Valider la valeur</button></div>`;
    } else h+=`<div class="actions"><button id="cibleSuivante">${s.c+1<q.cibles.length?'Verbe suivant':'Passer à l’interprétation'}</button></div>`;
@@ -512,14 +516,15 @@ function brancher(){
  app.querySelectorAll('input[name=interp]').forEach(c=>c.onchange=()=>{c.checked?s.interp.add(c.value):s.interp.delete(c.value);rendre();});
  const vt=$('#valTemps');if(vt)vt.onclick=()=>{const c=s.q.cibles[s.c];s.sous=c.temps==='Présent'?'valeur':'fini';if(s.sous==='fini')noterCible();rendre();};
  const vl=$('#valValeur');if(vl)vl.onclick=()=>{s.sous='fini';noterCible();rendre();};
- const cs=$('#cibleSuivante');if(cs)cs.onclick=()=>{s.c++;s.sous='temps';if(s.c>=s.q.cibles.length)s.etape='interp';rendre();};
+ const cs=$('#cibleSuivante');if(cs)cs.onclick=()=>{s.c++;s.sous=s.c<s.q.cibles.length&&!s.q.cibles[s.c].demanderTemps?'valeur':'temps';if(s.c>=s.q.cibles.length)s.etape='interp';rendre();};
  const vi=$('#valInterp');if(vi)vi.onclick=()=>{s.etape='fin';noter();rendre();};
  const sv=$('#suivante');if(sv)sv.onclick=()=>{etat.i++;etat.i<QUESTIONS.length?nouvelleQuestion():bilan();};
 }
 function noterCible(){
- const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],r={temps:rp.temps===c.temps,points:0,max:1};
- r.points+=r.temps?1:0;
- let h=`<p class="${r.temps?'good':'bad'}">${r.temps?'✓':'✗'} Temps : <b>${esc(c.temps.toLowerCase())}</b>${r.temps?'':` (tu as choisi : ${esc(rp.temps)})`}.</p>`;
+ const s=etat.q,q=s.q,c=q.cibles[s.c],rp=s.rep[s.c],present=c.temps==='Présent',r={temps:rp.temps===c.temps,demande:c.demanderTemps,points:0,max:present?0:1};
+ /* Le temps d’un présent est demandé (extrait mixte) mais n’est pas noté : seuls les autres temps rapportent 1 point. */
+ if(!present)r.points+=r.temps?1:0;
+ let h=!c.demanderTemps?'':`<p class="${r.temps?'good':'bad'}">${r.temps?'✓':'✗'} Temps : <b>${esc(c.temps.toLowerCase())}</b>${r.temps?'':` (tu as choisi : ${esc(rp.temps)})`}.</p>`;
  if(c.temps==='Présent'){
   const vals=[...rp.valeurs],okVal=c.acceptees.some(a=>egalEns(a,vals));
   const j=evaluateJustification({policy:'couverture',options:c.indices,selected:[...rp.indices],groups:okVal?vals:c.acceptees[0]});
@@ -536,7 +541,7 @@ function noter(){
  const s=etat.q,q=s.q,it=[...s.interp];
  const okV=verbesOk(q,s.premierVerbes||new Set()),okI=q.interpretation.acceptees.some(a=>egalEns(a,it));
  const criteres=[{label:'Repérage des verbes conjugués',ok:okV}];
- s.res.forEach((r,n)=>{criteres.push({label:'Temps des verbes analysés',ok:r.temps});if('valeur' in r){criteres.push({label:'Valeur des présents',ok:r.valeur});criteres.push({label:'Justification par les indices',ok:r.justif});}});
+ s.res.forEach((r,n)=>{if(r.demande)criteres.push({label:'Temps des verbes analysés',ok:r.temps});if('valeur' in r){criteres.push({label:'Valeur des présents',ok:r.valeur});criteres.push({label:'Justification par les indices',ok:r.justif});}});
  criteres.push({label:'Interprétation de l’effet',ok:okI});
  const pts=(okV?1:0)+s.res.reduce((a,r)=>a+r.points,0)+(okI?1:0),max=2+s.res.reduce((a,r)=>a+r.max,0);
  etat.res[etat.i]={criteres,points:pts,max,okI};

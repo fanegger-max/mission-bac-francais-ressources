@@ -1,9 +1,11 @@
 # TEMPS-03c — série violette « en cascade » (décision de fanny du 14/12/2026 : présents et autres temps).
 # Pour chaque question violette, verbes analysés en plus du verbe principal de temps03_source / temps03b.
 # Verbe à un autre temps : ("forme", "Temps", "aide").  -> 1 point (temps).
-# Verbe au présent : dict(f=forme, acc, ind, aides, ev)  -> 3 points (temps, valeur, indices).
-# Barème par question : 1 (verbes) + 3 (verbe principal) + verbes ajoutés + 1 (interprétation).
-# Les deux supports totalisent 92 points chacun.
+# Verbe au présent : dict(f=forme, acc, ind, aides, ev)  -> 2 points (valeur, indices).
+# La question du temps n’est posée que si l’extrait analysé mêle le présent et un autre temps
+# (décision du 14/12) ; pour un présent, elle est alors corrigée mais non notée.
+# Barème par question : 1 (verbes) + 2 (verbe principal) + verbes ajoutés + 1 (interprétation).
+# Les deux supports totalisent 72 points chacun.
 from temps03_source import O, F, N, I, E, H, V, P, R
 
 
@@ -121,7 +123,8 @@ CASCADE = {
      ("Phédon dort au moment où l’auteur écrit.", I, [])],
     ["Phédon dort-il une seule nuit ?", "Que montre la suite des verbes du portrait ?"],
     {V: "Le portrait concerne un personnage, Phédon : ce n’est pas une vérité valable pour tous."})],
- ("enseignant", "w08"): [("venaient", "Imparfait", "Remplace « venaient » par « viennent » : quel temps a-t-on quitté ?")],
+ ("enseignant", "w08"): [("venaient", "Imparfait", "Remplace « venaient » par « viennent » : quel temps a-t-on quitté ?"),
+    ("disait", "Imparfait", "Remplace « disait » par « dit » : quel temps a-t-on quitté ?")],
  ("enseignant", "w09"): [pr("ai", [[E]],
     [("« J’ai chaud extrême en endurant froidure » : la voix décrit ce qu’elle ressent au moment où elle parle.", O, [E]),
      ("Le vers associe deux sensations contraires.", F, []),

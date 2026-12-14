@@ -4,8 +4,8 @@
  "date": "2026-12-14",
  "statut": "TEMPS-03_concu_teste_non_valide",
  "objectif": "Exercices de grammaire raisonnés sur les valeurs des temps (présent, imparfait, passé simple, temps composés, futur, conditionnel, articulation dans le récit, effets littéraires), en jumeaux moteur autonome / espace enseignant, trois séries bleue, verte, violette, à partir des modèles et composants existants.",
- "dernier_lot": "TEMPS-03c — série violette en cascade (24 questions, 2 ou 3 verbes analysés, barème 92 par support), MOD-GRAM-007 v2. TEMPS-03 : conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
- "prochain_lot": "Décision en attente : retrait de la question du temps en bleue et verte (proposition, correctif prêt). Puis validation P4 de TEMPS-03 et TEMPS-04 imparfait.",
+ "dernier_lot": "TEMPS-03d — question du temps posée seulement dans les extraits violets qui mêlent présent et autres temps ; barèmes 36/36/72 ; MOD-GRAM-007 v3. TEMPS-03 : conçu, testé automatiquement ; validation pédagogique (P4) non faite.",
+ "prochain_lot": "Validation P4 de TEMPS-03 par l’enseignante (aperçu des 6 séries), puis TEMPS-04 imparfait.",
  "references": [
   {
    "path": "grammaire/temps/TEMPS-00-bilan-initial.md",
@@ -49,7 +49,8 @@
   "2026-12-14 : aperçu TEMPS-01 et barème MOD-GRAM-007 validés par l'enseignante (« je valide les deux »).",
   "2026-12-14 : graphie modernisée affichée aux élèves pour les éditions anciennes, graphie d'origine conservée dans la banque (texte_source).",
   "2026-12-14 : autorisation permanente de pousser sur la branche chantier/temps à la fin de chaque lot ; toujours ni fusion ni PR.",
-  "14/12/2026 : violette en cascade, présents et autres temps (carte de décision)."
+  "14/12/2026 : violette en cascade, présents et autres temps (carte de décision).",
+  "14/12/2026 : question du temps seulement s’il y a plusieurs verbes analysés dont au moins un n’est pas au présent (message de l’enseignante)."
  ],
  "competences_proposees": [
   "grammaire.temps.reperer_verbe",
@@ -116,7 +117,7 @@
   "TEMPS-03": {
    "statique": "outils/controler_temps03.py : 72 questions, verbes et cible résolus, chaque valeur acceptée couverte par un indice obligatoire, au moins un distracteur par question, 2+2 aides, interprétation en violette seulement, parité des jumeaux, aucune mention technique dans les 3 fichiers moteur : 0 erreur",
    "corpus": "outils/corpus_temps03.mjs (verifier-corpus-v1.mjs inchangé) : 72 textes contre 508 entrées, 0 doublon exact, 0 recoupement entre moteur et enseignant ; GRAM-04 : « Vois-tu, je sais que tu m’attends » (enseignant verte 10, réserve connue) ; 1 faux positif (« Cours ! »). Pascal « Le cœur a ses raisons » écarté (présent dans GRAM-04).",
-   "navigateur": "outils/tester_temps03.cjs, Chrome sans interface 390x844 : 12 parcours (6 séries × réponses justes / erreurs). Maximum atteint 36/36/92 ; avec erreurs 28/28/88 ; terminer({points}) = score affiché dans les 12 cas ; 0 erreur JS ; aperçu : 6 cadres, 0 erreur JS",
+   "navigateur": "outils/tester_temps03.cjs, Chrome sans interface 390x844 : 12 parcours (6 séries × réponses justes / erreurs). Maximum atteint 36/36/72 ; avec erreurs 28/28/71 ; terminer({points}) = score affiché dans les 12 cas ; 0 erreur JS ; aperçu : 6 cadres, 0 erreur JS",
    "portes": {
     "P1": "reussi (réserve GRAM-04 documentée)",
     "P2": "reussi (tests automatiques)",
