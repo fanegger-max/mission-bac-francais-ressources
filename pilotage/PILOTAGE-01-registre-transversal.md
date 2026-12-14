@@ -16,16 +16,19 @@ Avant toute demande Codex, consulter ce registre et la fiche du chantier concern
 
 ## Référence unique du moteur (commune à Claude et Codex)
 
-**Dernière version complète, installée au laboratoire le 14 décembre 2026 (ERGO-R53) :**
-- moteur : branche `consolidation/moteur-20261214`, commit `3daea04` ;
-- manifeste INFRA : branche `consolidation/moteur-20261214`, commit `8e87e26` ;
-- extension INFRA installée : cette base, avec en plus la correction de l'identifiant de connexion, branche `rev-comptes/identifiant-connexion`, commit `e8ed2fd`. Elle a été installée le 14 décembre 2026 et ne touche que deux fichiers. La prochaine installation INFRA part de cette branche.
+**Dernière version complète, installée au laboratoire le 14 décembre 2026 :**
+- moteur : branche `avatar/07-acces`, commit `0269261`. Elle part de `3daea04`, la consolidation ERGO-R53 sur `consolidation/moteur-20261214` ;
+- INFRA : branche `avatar/07-acces`, commit `547dc2d`, qui contient le manifeste du moteur et l'extension installée. Elle part de `e8ed2fd`, la correction de l'identifiant sur `rev-comptes/identifiant-connexion`, elle-même partie de `8e87e26`.
+
+Tout travail suivant part de ces deux commits.
 
 Elle contient :
 - ERGO-03.2 jusqu'à R50 ;
 - ERGO-R51, le guide de bienvenue (Codex) ;
 - ERGO-R52, l'harmonisation du Lexique ;
-- AVATAR-07.
+- ERGO-R53, la consolidation ;
+- AVATAR-07, avec l'accès sur l'accueil et le tableau de bord ;
+- la correction de l'identifiant de connexion.
 
 **Règles permanentes :** DEMARRER-ICI, section 4 bis.
 - Tout travail part de cette référence.
@@ -665,26 +668,27 @@ Ordre déjà fixé par l'enseignante :
 - **Contrôle ciblé :** émulateur, 14/14. Installé au laboratoire le 14 décembre 2026 avec AVATAR-07 (voir « État du laboratoire ») ; recette personnelle attendue.
 - **Branches :** révisions `ergo/03-homologation-exercices` `3f9965f` ; INFRA `ergo/03-homologation-exercices` `dad6fd4`. Aucune fusion.
 
-## État du laboratoire — version installée (14 décembre 2026, à partir de 11 h)
+## État du laboratoire — version installée (14 décembre 2026, après 12 h 15)
 
-Décision de l'enseignante : le laboratoire reste tel quel, avec ERGO-R51 et AVATAR-07. Aucune fonctionnalité n'est désinstallée et les contrôles réussis ne sont pas rejoués.
+Ce qui est installé au laboratoire correspond exactement à la « Référence unique du moteur » ci-dessous. Installations successives du 14 décembre 2026, chacune faite avec l'accord de l'enseignante, une seule à la fois, après vérification des modifications concurrentes et sauvegarde complète :
 
-- **Moteur installé :**
-  - branche des révisions `avatar/07-integration-r51`, commit `2377c76` ;
-  - ce commit contient ERGO-03.2 jusqu'à R50 (`0b450ca`), puis ERGO-R51 (`3f9965f`), puis AVATAR-07.
-- **Manifeste INFRA de cette installation :** branche `avatar/07-integration`, commit `88ebbcd`. La branche INFRA `ergo/03-homologation-exercices` (`dad6fd4`) épingle R51 seul. Elle doit être réconciliée avec `88ebbcd` avant toute nouvelle installation.
-- **Vérification du 14 décembre 2026 :** comparé au moteur assemblé R51, le laboratoire ne diffère que par les fichiers d'AVATAR-07 :
-  - `index.html` ;
-  - le moteur ;
-  - `exercices-interactifs.js` ;
-  - `css/avatar.css` ;
-  - les cinq modules `js/avatar/`.
-- **Sauvegarde précédant l'installation :** `mbf-laboratoire-sauvegarde-avatar07`. Elle contient l'état d'avant, sans R51 ni AVATAR-07.
-- **Contrôles réalisés :**
-  - empreinte V7 conforme après l'installation et après la recette ;
-  - recette technique de l'avatar : 8/8 ;
-  - compte fictif supprimé.
-- **Code d'inscription :** renouvelé après la recette et conservé hors dépôt.
+| Ordre | Installation | Contenu | Sauvegarde préalable |
+|---|---|---|---|
+| 1 | AVATAR-07 | moteur `2377c76`, qui contient R52 (Lexique) | `mbf-laboratoire-sauvegarde-avatar07` |
+| 2 | ERGO-R53, consolidation | moteur `3daea04`, qui réunit le guide de bienvenue R51 de Codex | `mbf-laboratoire-sauvegarde-r53-consolidation` |
+| 3 | REV-COMPTES, identifiant de connexion | INFRA `e8ed2fd`, deux fichiers de l'extension | `mbf-laboratoire-sauvegarde-rev-comptes-identifiant` |
+| 4 | AVATAR-07, accès | moteur `0269261` et INFRA `547dc2d` : pastille et bouton « Créer mon avatar » sur l'accueil, carte « Mon avatar » juste sous les indicateurs du tableau de bord ; 4 fichiers | `mbf-laboratoire-sauvegarde-avatar07-acces` |
+
+- **Vérification croisée par la session de pilotage :**
+  - `0269261` contient bien `3daea04` et ne modifie que 4 fichiers ;
+  - `547dc2d` contient bien `e8ed2fd` ;
+  - au laboratoire, `index.html`, `css/avatar.css` et `js/avatar/avatar-moteur.js` sont identiques à la branche ;
+  - le moteur assemblé contient les changements de `0269261`, ainsi que le guide R51, le Lexique R52 et R50.
+- **Contrôles de chaque installation :**
+  - empreinte V7 conforme avant et après ;
+  - recettes réussies : consolidation 18/18 et 8/8, identifiant 9/9, accès à l'avatar 9/9 ;
+  - nettoyage complet après chaque recette.
+- **Code d'inscription :** seul le dernier code généré est valable. Il est conservé hors dépôt.
 - **Aucune fusion, aucune mise en ligne.**
 
 ### Installé, mais en attente de la validation personnelle de l'enseignante
@@ -696,11 +700,13 @@ Ces validations se font séparément.
 - Corrections ERGO-03.2 R36 à R48.
 - Révision libre, avec le parcours facultatif.
 - Exercices de versification homologués : VERS-01 à VERS-06 et VERS-08A.
-- ERGO-R51 : harmonisation du catalogue Lexique.
-- R50 est déjà validée et clôturée.
+- ERGO-R52 : harmonisation du catalogue Lexique.
 
-**2. Système d'avatars (AVATAR-07)**
-- Carte « Mon avatar (facultatif) » sous le tableau de bord.
+R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
+
+**2. Système d'avatars (AVATAR-07, accès compris)**
+- Pastille et bouton « Créer mon avatar » sur l'accueil.
+- Carte « Mon avatar » sous les indicateurs du tableau de bord.
 - Éditeur en fenêtre, avec la garde-robe.
 - Badges AVATAR-03/04 par famille.
 - Enregistrement dans le compte, conservé après reconnexion ; retrait de l'avatar ; affichage sur téléphone.
@@ -709,6 +715,8 @@ Ces validations se font séparément.
   - « Mots retrouvés » ;
   - oral ;
   - « Construire mes phrases ».
+
+**3. Connexion :** la connexion réelle avec le nouveau compte de l'enseignante reste à confirmer.
 
 **Toujours en aperçu, hors validation :** VERS-07, VERS-08B et VERS-09.
 
