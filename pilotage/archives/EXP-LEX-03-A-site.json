@@ -1,0 +1,148 @@
+{
+  "id": "EXP-LEX.03.A",
+  "validation": "explicite",
+  "questions": [
+    {
+      "word": "Pathétique",
+      "prompt": "Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?",
+      "options": [
+        "Son excuse était pathétique : personne ne l’a prise au sérieux.",
+        "La représentation de la souffrance de cet enfant donne au passage une tonalité pathétique."
+      ],
+      "correct": 1,
+      "defs": [
+        "Pitoyable, lamentable, dans un emploi péjoratif.",
+        "Qui cherche à susciter la compassion ou la pitié."
+      ],
+      "type": "littéraire"
+    },
+    {
+      "word": "Romantique",
+      "prompt": "Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?",
+      "options": [
+        "Ce poème romantique exalte le moi, la nature et la liberté.",
+        "Il lui a préparé un dîner romantique aux chandelles."
+      ],
+      "correct": 0,
+      "defs": [
+        "Qui évoque l’amour.",
+        "Qui se rattache au romantisme."
+      ],
+      "type": "littéraire"
+    },
+    {
+      "word": "Tragique",
+      "prompt": "Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?",
+      "options": [
+        "Le conflit entre le devoir et l’amour place le héros dans une situation tragique dont il ne peut sortir indemne.",
+        "La disparition accidentelle de cet homme est un événement tragique."
+      ],
+      "correct": 0,
+      "defs": [
+        "Très grave ou douloureux.",
+        "Qui met en scène l’impuissance face à un destin ou à un conflit sans issue heureuse."
+      ],
+      "type": "littéraire"
+    },
+    {
+      "word": "Fantastique",
+      "prompt": "Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?",
+      "options": [
+        "Nous avons passé des vacances fantastiques !",
+        "L’apparition inexpliquée provoque une hésitation entre une explication rationnelle et surnaturelle : le récit devient fantastique."
+      ],
+      "correct": 1,
+      "defs": [
+        "Extraordinaire, formidable.",
+        "Qui fait surgir l’étrange et peut susciter une hésitation entre naturel et surnaturel."
+      ],
+      "type": "littéraire"
+    },
+    {
+      "word": "Merveilleux",
+      "prompt": "Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?",
+      "options": [
+        "Nous avons passé un merveilleux moment ensemble.",
+        "Dans cet univers merveilleux, les fées et les objets magiques ne surprennent pas les personnages."
+      ],
+      "correct": 1,
+      "defs": [
+        "Admirable, exceptionnellement agréable.",
+        "Qui présente un univers où le surnaturel est admis."
+      ],
+      "type": "littéraire"
+    },
+    {
+      "word": "Réaliste",
+      "prompt": "Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?",
+      "options": [
+        "Ce roman réaliste représente avec précision les conditions de vie des ouvriers.",
+        "Ton projet est réaliste : tu disposes du temps et des moyens nécessaires."
+      ],
+      "correct": 0,
+      "defs": [
+        "Réalisable, adapté aux contraintes.",
+        "Qui cherche à représenter le réel de manière vraisemblable."
+      ],
+      "type": "littéraire"
+    },
+    {
+      "word": "Classique",
+      "prompt": "Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?",
+      "options": [
+        "Il a choisi une tenue classique pour la cérémonie.",
+        "Cette tragédie classique du XVIIe siècle respecte les exigences de bienséance et de vraisemblance."
+      ],
+      "correct": 1,
+      "defs": [
+        "Traditionnel, habituel.",
+        "Qui se rattache au classicisme."
+      ],
+      "type": "littéraire"
+    },
+    {
+      "word": "Épique",
+      "prompt": "Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?",
+      "options": [
+        "Le récit épique amplifie les exploits des guerriers et célèbre leur bravoure.",
+        "Notre partie de football entre amis était épique !"
+      ],
+      "correct": 0,
+      "defs": [
+        "Mémorable, spectaculaire.",
+        "Qui célèbre ou amplifie des exploits héroïques."
+      ],
+      "type": "littéraire"
+    },
+    {
+      "word": "Lyrique",
+      "prompt": "Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?",
+      "options": [
+        "Ce poème lyrique exprime les sentiments intimes du locuteur à travers les images et le rythme des vers.",
+        "Il devient lyrique lorsqu’il vante les qualités de sa nouvelle voiture."
+      ],
+      "correct": 0,
+      "defs": [
+        "Enthousiaste, exalté.",
+        "Qui exprime de manière sensible des émotions ou sentiments personnels."
+      ],
+      "type": "littéraire"
+    },
+    {
+      "word": "Absurde",
+      "prompt": "Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?",
+      "options": [
+        "Cette décision est absurde : elle ne repose sur aucune logique.",
+        "Cette pièce relève du théâtre de l’absurde : les dialogues révèlent les difficultés de communication et l’absence de sens de l’existence."
+      ],
+      "correct": 1,
+      "defs": [
+        "Contraire au bon sens.",
+        "Qui interroge notamment l’absence de sens de l’existence et les limites de la communication."
+      ],
+      "type": "littéraire"
+    }
+  ],
+  "maximum": 10,
+  "html": "<section id=\"mbf-exp-lex03a\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 4 – Un mot, deux sens</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-lex03a');if(!r)return;const q=[{\"word\":\"Pathétique\",\"prompt\":\"Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?\",\"options\":[\"Son excuse était pathétique : personne ne l’a prise au sérieux.\",\"La représentation de la souffrance de cet enfant donne au passage une tonalité pathétique.\"],\"correct\":1,\"defs\":[\"Pitoyable, lamentable, dans un emploi péjoratif.\",\"Qui cherche à susciter la compassion ou la pitié.\"],\"type\":\"littéraire\"},{\"word\":\"Romantique\",\"prompt\":\"Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?\",\"options\":[\"Ce poème romantique exalte le moi, la nature et la liberté.\",\"Il lui a préparé un dîner romantique aux chandelles.\"],\"correct\":0,\"defs\":[\"Qui évoque l’amour.\",\"Qui se rattache au romantisme.\"],\"type\":\"littéraire\"},{\"word\":\"Tragique\",\"prompt\":\"Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?\",\"options\":[\"Le conflit entre le devoir et l’amour place le héros dans une situation tragique dont il ne peut sortir indemne.\",\"La disparition accidentelle de cet homme est un événement tragique.\"],\"correct\":0,\"defs\":[\"Très grave ou douloureux.\",\"Qui met en scène l’impuissance face à un destin ou à un conflit sans issue heureuse.\"],\"type\":\"littéraire\"},{\"word\":\"Fantastique\",\"prompt\":\"Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?\",\"options\":[\"Nous avons passé des vacances fantastiques !\",\"L’apparition inexpliquée provoque une hésitation entre une explication rationnelle et surnaturelle : le récit devient fantastique.\"],\"correct\":1,\"defs\":[\"Extraordinaire, formidable.\",\"Qui fait surgir l’étrange et peut susciter une hésitation entre naturel et surnaturel.\"],\"type\":\"littéraire\"},{\"word\":\"Merveilleux\",\"prompt\":\"Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?\",\"options\":[\"Nous avons passé un merveilleux moment ensemble.\",\"Dans cet univers merveilleux, les fées et les objets magiques ne surprennent pas les personnages.\"],\"correct\":1,\"defs\":[\"Admirable, exceptionnellement agréable.\",\"Qui présente un univers où le surnaturel est admis.\"],\"type\":\"littéraire\"},{\"word\":\"Réaliste\",\"prompt\":\"Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?\",\"options\":[\"Ce roman réaliste représente avec précision les conditions de vie des ouvriers.\",\"Ton projet est réaliste : tu disposes du temps et des moyens nécessaires.\"],\"correct\":0,\"defs\":[\"Réalisable, adapté aux contraintes.\",\"Qui cherche à représenter le réel de manière vraisemblable.\"],\"type\":\"littéraire\"},{\"word\":\"Classique\",\"prompt\":\"Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?\",\"options\":[\"Il a choisi une tenue classique pour la cérémonie.\",\"Cette tragédie classique du XVIIe siècle respecte les exigences de bienséance et de vraisemblance.\"],\"correct\":1,\"defs\":[\"Traditionnel, habituel.\",\"Qui se rattache au classicisme.\"],\"type\":\"littéraire\"},{\"word\":\"Épique\",\"prompt\":\"Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?\",\"options\":[\"Le récit épique amplifie les exploits des guerriers et célèbre leur bravoure.\",\"Notre partie de football entre amis était épique !\"],\"correct\":0,\"defs\":[\"Mémorable, spectaculaire.\",\"Qui célèbre ou amplifie des exploits héroïques.\"],\"type\":\"littéraire\"},{\"word\":\"Lyrique\",\"prompt\":\"Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?\",\"options\":[\"Ce poème lyrique exprime les sentiments intimes du locuteur à travers les images et le rythme des vers.\",\"Il devient lyrique lorsqu’il vante les qualités de sa nouvelle voiture.\"],\"correct\":0,\"defs\":[\"Enthousiaste, exalté.\",\"Qui exprime de manière sensible des émotions ou sentiments personnels.\"],\"type\":\"littéraire\"},{\"word\":\"Absurde\",\"prompt\":\"Dans quelle phrase le mot est-il employé dans son sens littéraire spécialisé ?\",\"options\":[\"Cette décision est absurde : elle ne repose sur aucune logique.\",\"Cette pièce relève du théâtre de l’absurde : les dialogues révèlent les difficultés de communication et l’absence de sens de l’existence.\"],\"correct\":1,\"defs\":[\"Contraire au bon sens.\",\"Qui interroge notamment l’absence de sens de l’existence et les limites de la communication.\"],\"type\":\"littéraire\"}],defs=[[\"Pathétique\",\"Pitoyable, lamentable, dans un emploi péjoratif.\",\"Qui cherche à susciter la compassion ou la pitié.\"],[\"Romantique\",\"Qui évoque l’amour.\",\"Qui se rattache au romantisme.\"],[\"Tragique\",\"Très grave ou douloureux.\",\"Qui met en scène l’impuissance face à un destin ou à un conflit sans issue heureuse.\"],[\"Fantastique\",\"Extraordinaire, formidable.\",\"Qui fait surgir l’étrange et peut susciter une hésitation entre naturel et surnaturel.\"],[\"Merveilleux\",\"Admirable, exceptionnellement agréable.\",\"Qui présente un univers où le surnaturel est admis.\"],[\"Réaliste\",\"Réalisable, adapté aux contraintes.\",\"Qui cherche à représenter le réel de manière vraisemblable.\"],[\"Classique\",\"Traditionnel, habituel.\",\"Qui se rattache au classicisme.\"],[\"Épique\",\"Mémorable, spectaculaire.\",\"Qui célèbre ou amplifie des exploits héroïques.\"],[\"Lyrique\",\"Enthousiaste, exalté.\",\"Qui exprime de manière sensible des émotions ou sentiments personnels.\"],[\"Absurde\",\"Contraire au bon sens.\",\"Qui interroge notamment l’absence de sens de l’existence et les limites de la communication.\"]],mode='A';let i=0,s=0,c=0,l=0;const stage=r.querySelector('[data-stage]');function el(t,s,p){const e=document.createElement(t);e.textContent=s;p.appendChild(e);return e;}function btn(t,p,fn){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px 14px;margin:6px 3px';b.onclick=fn;return b;}function marked(p,t,w){const k=t.toLowerCase().indexOf(w.toLowerCase());if(k<0){p.textContent=t;return;}p.append(document.createTextNode(t.slice(0,k)));const m=el('strong',t.slice(k,k+w.length),p);m.style.cssText='color:#285c98;background:#dce8f8';p.append(document.createTextNode(t.slice(k+w.length)));}function show(){stage.replaceChildren();if(i===q.length){el('h4','Bilan : '+s+' / '+q.length,stage);if(mode==='B')el('p','Sens courant : '+c+' / 10 — Sens littéraire : '+l+' / 10',stage);defs.forEach(d=>{el('h4',d[0],stage);el('p','Sens courant : '+d[1],stage);el('p','Sens littéraire : '+d[2],stage);});return;}const x=q[i];el('p','Question '+(i+1)+' / '+q.length+' — Score : '+s+' / '+i,stage);const progress=el('progress','',stage);progress.max=q.length;progress.value=i;if(mode==='A')el('h4',x.word,stage);const p=el('p','',stage);marked(p,x.prompt,x.word);const fs=el('fieldset','',stage);el('legend',mode==='A'?'Choisis la phrase':'Choisis le synonyme ou l’expression équivalente',fs);const labels=x.options.map((o,j)=>{const lab=el('label','',fs);lab.style.cssText='display:block;padding:8px';const a=el('input','',lab);a.type='radio';a.name='mbf-exp-lex03a-choice';a.value=j;const span=el('span','',lab);marked(span,' '+o,x.word);return lab;});const b=btn('Vérifier',stage,()=>{const a=fs.querySelector('input:checked');if(!a||b.disabled)return;b.disabled=true;fs.disabled=true;const j=Number(a.value),ok=j===x.correct;s+=Number(ok);if(ok&&x.type==='courant')c++;if(ok&&x.type==='littéraire')l++;progress.value=i+1;labels.forEach((lab,k)=>{if(k===x.correct||k===j)lab.style.background=k===x.correct?'#dcfce7':'#fee2e2';if(mode==='A')el('span',k===x.correct?' — Sens littéraire':' — Sens courant',lab);});el('p',ok?'Bonne réponse !':'Observe la différence de sens.',stage);if(mode==='B')el('p',x.word+' → '+x.options[x.correct]+' (sens '+x.type+')',stage);el('p','Sens courant : '+x.defs[0],stage);el('p','Sens littéraire : '+x.defs[1],stage);btn(i===q.length-1?'Voir mon bilan':'Question suivante',stage,()=>{i++;show();});});b.disabled=true;fs.onchange=()=>{if(!fs.disabled)b.disabled=false;};}r.querySelector('[data-reset]').onclick=()=>{i=0;s=0;c=0;l=0;show();};show();})();</script></section>"
+}
