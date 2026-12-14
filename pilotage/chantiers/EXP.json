@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-LEX.07.A — verbes du commentaire validé et publié",
-  "prochain_lot": "EXP-LEX.07.B — choisir le verbe adapté en contexte inédit, aperçu site",
+  "dernier_lot": "EXP-LEX.07.B — nuances lexicales validé et publié",
+  "prochain_lot": "EXP-LEX.07.C — repérer et corriger une impropriété lexicale en contexte",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -183,7 +183,18 @@
       "statique": "JS compilé, 15 questions, aucun doublon exact index",
       "relecture": "exacte",
       "limites": "navigateur et variantes proches non testés"
+    },
+    "EXP-LEX.07.B": {
+      "validation_pedagogique": "explicite 17/18 dont 16 précis",
+      "archive": "pilotage/archives/EXP-LEX-07-B-site.json",
+      "wordpress": [
+        2759,
+        2668
+      ],
+      "statique": "JS compilé, 18 questions, aucun doublon exact des supports index",
+      "relecture": "exacte",
+      "limites": "navigateur et variantes proches non testés"
     }
   },
-  "publication": "14 exercices / 145 questions sur site, dont 8 / 95 vocabulaire; moteur et enseignant inchangés"
+  "publication": "15 exercices / 163 questions sur site, dont 9 / 113 vocabulaire; moteur et enseignant inchangés"
 }
