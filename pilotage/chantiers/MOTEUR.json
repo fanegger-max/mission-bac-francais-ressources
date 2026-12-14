@@ -5,7 +5,7 @@
   "statut": "homologation_versification_installee_laboratoire_recettes_personnelles_attendues",
   "objectif": "Finaliser l'ergonomie du moteur de révision (ERGO/NAV) et y raccorder les exercices interactifs complets, sans prototype concurrent ni refonte.",
   "dernier_lot": "ERGO-03.1 (lots H, A, B) : entrée directe dans le moteur après connexion, « Mon compte » depuis le pseudonyme, vue technique protégée ; accueil adaptatif (reprise, missions du jour, Ma séance, parcours, révision libre) ; parcours personnels multiples dans l'état existant du moteur",
-  "prochain_lot": "Recette personnelle des corrections d'ERGO-03.2, de la révision libre et des exercices homologués ; décision sur VERS-07 (deux séries validées, statut par exercice) ; puis ERGO-03.3. Réserve : recette technique de récupération à rejouer au laboratoire.",
+  "prochain_lot": "Recette personnelle de l'enseignante (corrections d'ERGO-03.2, révision libre, exercices homologués) ; puis ERGO-03.3 selon le programme ; ensuite intégration et homologation des exercices de grammaire déjà produits, par le mécanisme permanent, sans les recréer ; raccordement de l'expression écrite à garder en vue. Réserve : recette technique de récupération à rejouer au laboratoire.",
   "references": [
     {
       "path": "exercices-interactifs/LISEZMOI.md"
@@ -40,7 +40,8 @@
     "ERGO-03.2 : principe validé ; corrections R36 à R48 installées au laboratoire pour recette personnelle.",
     "Priorité ajoutée : homologation et enregistrement effectif des exercices interactifs, par le mécanisme d'ERGO-02B, procédure permanente ; aucune homologation sans accord explicite série par série.",
     "Règle permanente de l'enseignante (14 décembre 2026) : la création d'un parcours reste entièrement facultative. Toute notion se révise seule depuis le catalogue, la recherche, l'accueil ou le tableau de bord, avec toutes les fonctionnalités. La progression est attachée au compte et à la notion, jamais au parcours ; pas de résultats dupliqués ; ajouter ou retirer une notion n'efface aucun acquis ; le tableau de bord compte aussi les révisions libres. Principes : documentation/MOTEUR-principes-permanents.md (dépôt infrastructure).",
-    "Homologation des séries sans réserve (accord de l'enseignante du 14 décembre 2026) : VERS-01 à VERS-06 et VERS-08A publiés ; VERS-07, VERS-08B et VERS-09 en aperçu. Procédure permanente d'intégration et d'homologation : documentation/MOTEUR-principes-permanents.md, section 3."
+    "Homologation des séries sans réserve (accord de l'enseignante du 14 décembre 2026) : VERS-01 à VERS-06 et VERS-08A publiés ; VERS-07, VERS-08B et VERS-09 en aperçu. Procédure permanente d'intégration et d'homologation : documentation/MOTEUR-principes-permanents.md, section 3.",
+    "Décision de l'enseignante (14 décembre 2026) : pas de modification du contrat commun pour VERS-07. L'exercice reste en aperçu jusqu'à la validation de sa série verte. Les validations de VERS-07, VERS-08B et VERS-09 se terminent dans le chantier versification de l'enseignante. Le mécanisme permanent d'homologation et la règle du parcours facultatif sont conservés. Aucune fusion ni mise en production publique pour l'instant."
   ],
   "blocages": [],
   "dependances": [

@@ -543,8 +543,16 @@ La recette personnelle est à faire.
 
 [Rapport ERGO-03](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/af0ab49/documentation/ERGO-03-resultats.md) · [Principes permanents du moteur](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/af0ab49/documentation/MOTEUR-principes-permanents.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
 
-**En attente :**
-- recette personnelle des corrections d'ERGO-03.2, de la révision libre et des exercices homologués ;
-- décision sur VERS-07 : deux séries sont validées, mais le statut couvre l'exercice entier.
+**Décisions de l'enseignante (14 décembre 2026) :**
+- VERS-07 reste en aperçu jusqu'à la validation de sa série verte, sans modification du contrat commun ;
+- les validations de VERS-07, VERS-08B et VERS-09 se terminent dans le chantier versification de l'enseignante ;
+- le mécanisme permanent d'homologation et la règle du parcours facultatif sont conservés.
 
-ERGO-03.3 suit la validation des corrections.
+**En attente :** recette personnelle des corrections d'ERGO-03.2, de la révision libre et des exercices homologués.
+
+**Ensuite, dans l'ordre :**
+1. ERGO-03.3, selon le programme établi ;
+2. intégration et homologation des exercices de grammaire déjà produits, par le même mécanisme et sans les recréer ;
+3. raccordement de l'expression écrite.
+
+Aucune modification du contrat commun, aucune fusion ni mise en production publique pour l'instant.
