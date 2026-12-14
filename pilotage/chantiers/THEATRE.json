@@ -4,8 +4,8 @@
   "date": "2026-12-13",
   "statut": "consolidation_pedagogique_en_cours_non_validee",
   "objectif": "Développer progressivement les compétences d’analyse théâtrale en seconde et première, en réutilisant les ressources existantes et en produisant des jumeaux distincts après autorisation.",
-  "dernier_lot": "TH-03.B.19 — inventaire des corrections et maquette de navigation, consolidation non terminée",
-  "prochain_lot": "TH-03.B.20 — appliquer les corrections aux paires existantes, vérifier les sources et établir le modèle candidat",
+  "dernier_lot": "TH-03.B.20 — modèle candidat documenté, consolidation des corpus encore ouverte",
+  "prochain_lot": "TH-03.B.21 — vérifier les extraits existants et corriger les paires avant aperçu global",
   "references": [
     {
       "path": "pilotage/DEMARRER-ICI.md"
@@ -1279,6 +1279,39 @@
         ]
       ],
       "limites": "Inventaire des prototypes conversationnels et plan de correction seulement; aucun corpus supplémentaire vérifié, aucun test applicatif, aucun aperçu global fonctionnel, aucun archivage définitif. Références récupérées mais lecture exhaustive et modèle homologué non établis."
+    },
+    "TH_03_B_20": {
+      "statut": "modele_candidat_documente_non_homologue",
+      "references": {
+        "demarrer": "1789cb3f8e3b18439ce2cf7cfbf0362635e70f0d",
+        "protocole": "98d2f26e8733c30945dfb37e3f246276fae3df9e",
+        "recette": "afd1e2ed76bc867b34314317b927cf188e40652b",
+        "catalogue": "3e302e9c0c6f9e146f5548ed2d4353f135d2a916",
+        "index": "b05d621a2d85b28b3615a100e2cb7222f616f738"
+      },
+      "modele": {
+        "niveau": "vert",
+        "situations_par_support": 12,
+        "criteres": [
+          {
+            "nom": "repérage",
+            "points": 1
+          },
+          {
+            "nom": "interprétation",
+            "points": 1
+          },
+          {
+            "nom": "justification",
+            "points": 1
+          }
+        ],
+        "maximum": 36,
+        "parite": "même cardinalité de sélection, aides et principes de correction",
+        "presentation": "chapeau neutre, texte visible, écran partagé si compatible, correction contextualisée et schéma adapté"
+      },
+      "raccordement": "À instruire via PROTO-10 et exercices-interactifs/LISEZMOI.md; homologation, reprise, enregistrement V7, PERSIST, séparation des supports; aucun contrat nouveau.",
+      "limites": "Maquette documentaire seulement. Corrections des corpus B.11–B.18 non appliquées ni sources revérifiées; modèle absent du catalogue consulté; aucune exécution applicative."
     }
   },
   "publication": "Documentation uniquement; aucune intégration, fusion de branches applicatives ou mise en production.",
