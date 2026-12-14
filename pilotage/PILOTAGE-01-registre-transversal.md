@@ -449,7 +449,12 @@ La recette personnelle est à faire.
   - une recette qui a besoin de l'ancienne page de laboratoire l'ouvre par `/?mbf_fixture_login=1&mbf_technique=1` ;
   - un élève connecté qui ouvre `/?mbf_fixture_login=1` est redirigé vers le moteur ;
   - l'empreinte V7 se calcule avec `php tests/v7-regression-local.php baseline|verify <fichier>`, et non par `wp eval-file`, qui ne lui transmet pas ses arguments.
-- **Écart à décider.** La recette de récupération connecte l'administrateur. Son passage modifie une seule ligne : `session_tokens` de l'administrateur. Aucune donnée élève ni MBF n'est touchée, et rien n'a été corrigé.
-- **Branches :** revisions `ergo/03-1-entree-parcours` `112fa14` ; INFRA `ergo/03-1-entree-parcours` `9a45fb4`. Aucune fusion.
+- **Écart accepté par l'enseignante.** La recette de récupération connecte l'administrateur ; WordPress réécrit alors sa ligne `session_tokens`. La valeur n'est pas restaurée.
+  - Seule la comparaison finale de cette recette exclut cette ligne. Les sessions de l'administrateur y sont contrôlées une à une : session de la recette retirée, sessions valides intactes, aucune nouvelle.
+  - Le contrôle général V7 est inchangé ; la prochaine installation reprend une empreinte de référence.
+  - Règle vérifiée hors laboratoire 6/6 ; la recette sera rejouée à la prochaine installation.
+- **Branches :** revisions `ergo/03-1-entree-parcours` `112fa14` ; INFRA `ergo/03-1-entree-parcours` `4a003e9`. Aucune fusion.
 
-[Rapport ERGO-03](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/9a45fb4/documentation/ERGO-03-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
+[Rapport ERGO-03](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/4a003e9/documentation/ERGO-03-resultats.md). **Aucune mise en ligne, aucun accès d'élève réel, aucune fusion.**
+
+**ERGO-03.1 — en attente :** recette personnelle de l'enseignante. ERGO-03.2 ne commence qu'après son retour ; ses remarques ergonomiques seront regroupées dans un seul lot de corrections.
