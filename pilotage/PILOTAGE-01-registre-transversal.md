@@ -556,3 +556,46 @@ La recette personnelle est à faire.
 3. raccordement de l'expression écrite.
 
 Aucune modification du contrat commun, aucune fusion ni mise en production publique pour l'instant.
+
+### PROTO-10 — Homologation obligatoire des exercices interactifs (règle permanente, 14 décembre 2026)
+
+La règle est inscrite dans :
+- [DEMARRER-ICI](DEMARRER-ICI.md), section 3 (version 6) ;
+- le [protocole général](../modeles-pedagogiques/protocole-production-general.md), PROTO-10 ;
+- les [principes permanents du moteur](https://github.com/fanegger-max/mission-bac-francais-infrastructure/blob/67a8ad0/documentation/MOTEUR-principes-permanents.md).
+
+Un chantier pédagogique n'est terminé que lorsque ses exercices sont intégrés, homologués et leurs résultats enregistrés.
+
+**Versification : validations encore manquantes (P4 de l'enseignante)**
+
+- **VERS-07** (en aperçu ; bleue et violette validées) :
+  - série verte, question 6 : le passage de Hugo, *Éviradnus*, est réemployé dans VERS-09 verte, question 12. Il faut choisir l'exercice qui le garde et faire valider un remplacement pour l'autre ;
+  - puis la validation de la série verte.
+- **VERS-08B** (en aperçu) :
+  - bleue : aucune réserve documentée, mais elle ne figurait pas parmi les séries validées le 14 décembre. Une validation explicite suffit ;
+  - verte : marquée « corpus littéraire complet — à valider » par son auteur ;
+  - violette : marquée « structures et pièges — à valider » par son auteur ;
+  - verte et violette : certaines questions affichent un support schématique, désigné comme « provisoire » dans les prototypes, au lieu des strophes.
+- **VERS-09** (en aperçu ; aucune série validée) :
+  - bleue : marquée « Aperçu à valider ». Remarques d'audit antérieures : questions 3 et 8 à corriger, question 7 à recontrôler ;
+  - verte : marquée « corrections groupées (provisoire) ». Remarques d'audit : questions 3, 8, 9-10 et banque 2. Elle contient aussi le réemploi *Éviradnus* (question 12) ;
+  - violette : marquée « corrections groupées (provisoire) ». Son étiquette erronée « Série verte » est corrigée dans les jumeaux ;
+  - rien n'indique si les versions archivées (bleue v3, verte v11) règlent ces remarques. Une relecture et une validation explicites sont nécessaires.
+- Sources : `versification/jumeaux/LISEZMOI.md` et relevés VERS-INT-01 et VERS-INT-02.
+
+**Exercices déjà produits, hors moteur (inventaire du 14 décembre 2026, d'après les fiches) :**
+
+| Domaine | Ce qui existe | État |
+|---|---|---|
+| Grammaire (ARCH) | GRAM-002 à 005 et GRAM-04 en trois séries, sur `main` (`variantes/moteur/`) | Prototypes non homologués. Blocages de la fiche ARCH : référence GRAM-04 définitive, barèmes vert et violet, parité. Aucune déclaration au moteur |
+| Roman (ROM) | Prototypes ROM-02 | Validation pédagogique en cours (ROM-02.F.9) |
+| Théâtre (THEATRE) | Paires TH-03 | Consolidation pédagogique en cours, non validée |
+| Figures de style | Lot 01 de figures de construction, en aperçu sur une branche de production | Non validé, non intégré |
+| Vocabulaire | Lots Rimbaud 10a à 10e | Servis par le mécanisme du lexique du moteur, hors contrat des exercices interactifs. Le raccordement reste à vérifier au regard de PROTO-10 |
+| Expression écrite | « Construire mes phrases » (10 exercices), sur la page publique seulement | Sans source dans les dépôts. Raccordement prévu en ERGO-03.5 |
+
+Ordre déjà fixé par l'enseignante :
+1. sa recette personnelle ;
+2. ERGO-03.3 ;
+3. intégration et homologation de la grammaire déjà produite, sans la recréer ;
+4. les autres domaines, à mesure de leurs validations pédagogiques.

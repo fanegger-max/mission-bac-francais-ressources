@@ -19,6 +19,26 @@ Masquer un bouton ne suffit pas. Le fichier du moteur ne contient :
 
 Un prototype de conception qui réunit les deux supports reste archivé tel quel, sans jamais être servi. L'intégration suit `exercices-interactifs/LISEZMOI.md` (champ `support: moteur_autonome`) et l'assemblage du moteur refuse toute série non conforme. Exemple de séparation : `versification/jumeaux/`.
 
+## PROTO-10 — Homologation obligatoire des exercices interactifs (règle permanente, 14 décembre 2026)
+
+Décision de l'enseignante, valable pour tous les domaines, pour les exercices déjà produits et pour toutes les productions futures. Elle complète P4, P5 et PROTO-09 et ne remplace aucune porte.
+
+**Étapes obligatoires pour chaque exercice, dans le mécanisme commun existant** (`exercices-interactifs/LISEZMOI.md`, `exercices-interactifs/contrat-exercice-interactif-v1.json`) :
+
+1. **Séries.** Toutes les séries de l'exercice sont intégrées (bleue, verte et violette lorsque le modèle les prévoit), avec leurs barèmes et leurs validations pédagogiques.
+2. **Jumeaux.** Seul le jumeau du moteur de révision est déclaré (`support: moteur_autonome`). Le jumeau de l'espace enseignant reste séparé (PROTO-09).
+3. **Aperçu.** La déclaration au statut `apercu` est permise pendant la conception et la validation. Ce n'est pas une intégration définitive : rien n'est enregistré.
+4. **Validation pédagogique explicite de l'enseignante (P4)** de toutes les séries. Sans elle, aucune homologation.
+5. **Homologation technique.** Le statut passe à `publie`, avec `homologation: validee` et `homologation_preuve` (date, auteur, document). Questions, interactions, aides, corrections et barèmes sont inchangés.
+6. **Vérification de l'effet réel**, par les contrôles existants, sans en multiplier les répétitions :
+   - résultats et états de reprise enregistrés dans le compte, puis retrouvés après reconnexion ;
+   - prise en compte dans le tableau de bord, les recommandations et les trophées ;
+   - fonctionnement identique en révision libre et dans un parcours.
+
+**Fin de chantier.** Un chantier pédagogique n'est entièrement terminé que lorsque ses exercices sont intégrés, homologués et leurs résultats effectivement enregistrés. Le bilan de chaque lot indique, pour chaque exercice, son état : produit, validé, en aperçu, homologué, enregistré. Tout écart durable est noté dans la fiche du chantier, avec l'étape manquante.
+
+**Limites.** Le statut couvre l'exercice entier : une série non validée maintient tout l'exercice en aperçu. Le contrat commun n'est pas modifié sans l'accord de l'enseignante. Aucune mise en production publique sans son accord.
+
 ## Règles spécialisées minimales
 - Grammaire : protocole-production-jumelle-grammaire-v1.json et MOD-GRAM validé; trois séries bleue, verte, violette de 12 par défaut par support; phrases construites, citations, complexité selon modèle. Délimitation exacte, liens syntaxiques, indices discriminants si difficultés simultanées; conserver schémas.
 - Versification : diversifier mètres et époques; vérifier chaque vers dans sa source, décompte syllabique, e caduc, élision, coupe, diérèse/synérèse et contexte historique; ne pas déduire mécaniquement une règle de la ponctuation. Écarter cas ambigus non justifiés; privilégier exemples nets et justifier chaque découpage.
@@ -37,7 +57,7 @@ Ces règles spécialisées complètent les modèles propriétaires; inventaire d
 | Vocabulaire et œuvres | Vérifier sens contextualisé, forme fléchie et lemme lorsque pertinent; réutiliser glossaire central. Vérifier les faits de l'œuvre et les références; distinguer compréhension, mémorisation et interprétation. Ne pas inventer de règle de notation ou de modèle non validé. |
 Pour chaque domaine, joindre au bilan les contrôles réellement effectués, les anomalies et les corrections. Une nouvelle règle spécifique doit être inscrite dans le modèle propriétaire si celui-ci existe; cette section ne remplace ni ses consignes ni ses barèmes. Les contrôles spécialisés ne dispensent jamais de P0–P5. Les règles ajoutées pour vocabulaire et œuvres sont des exigences proposées à confirmer lors de la validation des modèles concernés.
 ## Bilan obligatoire de chaque lot
-Identifiant, références/versions lues, corpus contrôlé et limites, jumeaux, modèle, contrôles P0–P5 (réussi/échoué/bloqué/non exécuté/non applicable motivé), remarques appliquées, liens et commits, prochain lot. États séparés : conçu, testable, validé pédagogiquement, archivé, intégré, connecté (écriture/lecture réelle), opérationnel (effet progression vérifié). Un état ne prouve pas le suivant. Aucune affirmation de test sans exécution et trace. Un contrôle bloquant non réussi interdit de déclarer l'étape correspondante terminée. « Lot suivant » reprend le dernier état confirmé et réapplique les portes; pas de contournement implicite.
+Identifiant, références/versions lues, corpus contrôlé et limites, jumeaux, modèle, contrôles P0–P5 (réussi/échoué/bloqué/non exécuté/non applicable motivé), remarques appliquées, liens et commits, prochain lot. États séparés : conçu, testable, validé pédagogiquement, archivé, intégré, connecté (écriture/lecture réelle), opérationnel (effet progression vérifié). Un état ne prouve pas le suivant. Pour les exercices interactifs, indiquer aussi : en aperçu, homologué, enregistré (PROTO-10). Aucune affirmation de test sans exécution et trace. Un contrôle bloquant non réussi interdit de déclarer l'étape correspondante terminée. « Lot suivant » reprend le dernier état confirmé et réapplique les portes; pas de contournement implicite.
 
 ## PROTO-04 — Compatibilité et progression : contrôle de raccordement obligatoire
 Audit du 13 décembre 2026 : moteur branche ergo/01c-couleurs-accueil, js/application-memorisation-20261201.js (blob 5179644921a112a47bbf187a9c972f7f9b0a8e93) : sauvegarde locale snapshot, selected/completed/assessments/history, mini-tests et trophées; progression des œuvres et lexique spécifiques. ARCH composants/experimental/exercise-report.mjs (909f4b7a60c016efff145ef7ac3d3c6f41a73ddd) : bilan par critères, score/max, complete, byCompetence (comptage des critères corrects, non pondération des compétences). Composant expérimental, intégration non présumée. INFRA class-practice-request.php sur infra-04a-socle (6139e9c8e5f2a0331bd7af9077dd4b71ab8ccf95) : six champs attempt_key, resource_id, series_id, resource_version, points, maximum; points et maximum entiers, pourcentage calculé, score_verified=false. Ce validateur interne ne constitue pas un endpoint autorisé et ne reçoit pas les résultats détaillés par compétence. REV-COMPTES.07 : compte rendu Codex de réussite du mini-test 4/5, reconnexion, isolation et versions sur harnais réel V7; clôture/installation en attente, preuves finales non consultées.
