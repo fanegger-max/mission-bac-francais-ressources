@@ -2398,8 +2398,37 @@
     },
     {
      "id": "v11",
-     "chapeau": "Le Chêne s’adresse au Roseau.",
+     "chapeau": "Le Chêne plaint le Roseau d’être si fragile : il lui décrit ce qu’il subit chaque fois que le vent se lève.",
      "tokens": [
+      "Le",
+      "Chêne",
+      "un",
+      "jour",
+      "dit",
+      "au",
+      "Roseau",
+      ":",
+      "\n",
+      "Vous",
+      "avez",
+      "bien",
+      "sujet",
+      "d’",
+      "accuser",
+      "la",
+      "Nature",
+      ".",
+      "\n",
+      "Un",
+      "roitelet",
+      "pour",
+      "vous",
+      "est",
+      "un",
+      "pesant",
+      "fardeau",
+      ".",
+      "\n",
       "Le",
       "moindre",
       "vent",
@@ -2429,6 +2458,35 @@
       1,
       1,
       1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
       0,
       0,
       1,
@@ -2449,14 +2507,23 @@
      ],
      "verbes": [
       [
-       7
+       4
       ],
       [
-       16
+       10
+      ],
+      [
+       23
+      ],
+      [
+       36
+      ],
+      [
+       45
       ]
      ],
      "facultatifs": [],
-     "cible": 16,
+     "cible": 45,
      "temps": null,
      "acceptees": [
       [
@@ -2471,21 +2538,21 @@
       ]
      ],
      "erreursValeur": {
-      "enonciation": "Le présent d’énonciation désigne ce qui se passe au moment où l’on parle. Vérifie que le contexte situe vraiment l’action à ce moment-là.",
+      "enonciation": "Le Chêne ne décrit pas un vent qui souffle pendant qu’il parle : « Le moindre vent qui d’aventure » désigne n’importe quel vent, chaque fois qu’il se lève par hasard. Le présent exprime ce qui arrive toujours au Roseau.",
       "proche": "Le présent de passé ou de futur proche s’appuie sur un moment tout proche (à l’instant, dans un instant, tout de suite, je sors de…). Vérifie qu’un tel indice existe.",
       "narration": "Le présent de narration raconte des faits passés, dans un récit daté ou installé au passé. Vérifie que le texte raconte bien des faits passés."
      },
      "indices": [
       {
        "id": "i4",
-       "l": "Le vent souffle au moment où le Chêne parle.",
+       "l": "« d’aventure » montre que le vent souffle par hasard au moment où le Chêne parle.",
        "role": "incorrect",
        "groups": [],
        "explanation": "Cette affirmation ne correspond pas au texte."
       },
       {
-       "id": "i1",
-       "l": "« Le moindre vent » : n’importe quel vent, chaque fois qu’il souffle.",
+       "id": "i2",
+       "l": "Le Chêne énumère les faiblesses permanentes du Roseau (« Un roitelet pour vous est un pesant fardeau »).",
        "role": "obligatoire",
        "groups": [
         "verite",
@@ -2494,27 +2561,30 @@
        "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale / habitude »."
       },
       {
-       "id": "i2",
-       "l": "« d’aventure » signifie « par hasard ».",
-       "role": "non_pertinent",
-       "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+       "id": "i1",
+       "l": "« Le moindre vent » : n’importe quel vent, à chaque fois qu’il souffle, et pas un vent précis.",
+       "role": "obligatoire",
+       "groups": [
+        "verite",
+        "habitude"
+       ],
+       "explanation": "Indice décisif : il permet d’établir la valeur « vérité générale / habitude »."
       },
       {
        "id": "i3",
-       "l": "« baisser » est à l’infinitif.",
-       "role": "non_pertinent",
+       "l": "« d’aventure » signifie « par hasard » : le vent peut se lever n’importe quand.",
+       "role": "facultatif",
        "groups": [],
-       "explanation": "C’est exact, mais cela ne permet pas de choisir la valeur du présent."
+       "explanation": "Indice utile, mais il ne suffit pas à lui seul à prouver la valeur."
       }
      ],
      "aides": {
       "verbes": [
-       "Il y a deux verbes conjugués ; « rider » et « baisser » sont des infinitifs.",
-       "Le premier verbe conjugué est dans la relative."
+       "Il y a cinq verbes conjugués ; « dit » est au passé simple.",
+       "« accuser », « rider » et « baisser » sont des infinitifs."
       ],
       "analyse": [
-       "De quel vent parle le Chêne ?",
+       "« Le moindre vent » désigne-t-il un vent précis ou n’importe quel vent ?",
        "Ici, deux valeurs sont défendables : tu peux en cocher une ou deux, si tu les justifies."
       ]
      },
@@ -2523,7 +2593,7 @@
       "Présent de vérité générale : le fait est valable pour tous et en tout temps. On le trouve dans les maximes, les morales, les lois scientifiques, avec des sujets généraux (on, l’homme, tout flatteur)."
      ],
      "reference": "La Fontaine, Fables, livre I, 22, « Le Chêne et le Roseau »",
-     "cand": "07"
+     "cand": "46"
     }
    ],
    "violette": [
