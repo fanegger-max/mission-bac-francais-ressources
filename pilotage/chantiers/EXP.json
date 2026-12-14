@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "EXP",
+  "date": "2026-12-14",
+  "statut": "inventaire_initial_partiel_non_valide",
+  "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
+  "dernier_lot": "EXP-00.A — inventaire documentaire initial et cartographie 40 compétences",
+  "prochain_lot": "EXP-00.B — audit détaillé des 10 exercices site / 80 questions et de la composition des catalogues, sélectionner premier manque réel; puis EXP-01 aperçu testable",
+  "references": [
+    "pilotage/DEMARRER-ICI.md v7",
+    "modeles-pedagogiques/protocole-production-general.md",
+    "validation/protocole-recette-modeles-v1.json",
+    "pilotage/PILOTAGE-07-programme-pedagogique.md",
+    "pilotage/EXP-cartographie-v1.json",
+    "mission-bac-exercices/paragraphe-hernani/index.html",
+    "https://missionbacfrancais.fr/expression-ecrite/"
+  ],
+  "decisions": [
+    "Conserver tous les exercices existants; site sans séries, trois séries différenciées sur les deux autres supports",
+    "Produire les deux jumeaux dans des fichiers distincts et des corpus distincts; jamais exposer corpus enseignant sur le site",
+    "Priorité aux copies de commentaire et dissertation; correction automatique uniquement sur réponses fermées ou contraintes",
+    "Réutiliser les composants réellement attestés et ne pas créer moteur ou stockage parallèle",
+    "Aucune validation, homologation ou mise en ligne implicite"
+  ],
+  "blocages": [
+    "Fiche EXP antérieure non localisée sur main ; les branches et versions locales non auditées",
+    "Détail des 10 exercices WordPress non encore inspecté; visibilité du site non équivalente à code serveur",
+    "Composants de destination et mapping des compétences / progression non vérifiés (P3a)",
+    "Index corpus central partiel ; contrôle ciblé à faire avant chaque exercice",
+    "Aucun aperçu, test applicatif, homologation ou enregistrement vérifié"
+  ],
+  "dependances": [
+    "INDEX",
+    "ARCH",
+    "MOTEUR",
+    "ENSEIGNANT",
+    "PROTO-10",
+    "REV-COMPTES.07"
+  ],
+  "tests": {
+    "EXP-00.A": {
+      "P0": "partiel : références transversales consultées, fiche antérieure et composants à vérifier",
+      "P1": "partiel : index connu comme incomplet; corpus nouveaux non choisis",
+      "P2": "non_teste",
+      "P3a": "bloque",
+      "P4": "non_teste",
+      "P5a": "non_teste",
+      "P3b": "non_teste",
+      "P5b": "non_teste"
+    }
+  },
+  "publication": "aucun changement de site, moteur ou espace enseignant ; aucune homologation/enregistrement"
+}
