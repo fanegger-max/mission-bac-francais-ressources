@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-LEX.01.C — reformulations validées et publiées",
-  "prochain_lot": "EXP-LEX.03 — distinguer sens courant et littéraire, premier aperçu site",
+  "dernier_lot": "EXP-LEX.03.A/B — sens courant/littéraire et synonymes validés et publiés",
+  "prochain_lot": "EXP-LEX.03.C — employer les termes littéraires en contexte inédit, aperçu site",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -132,7 +132,22 @@
       "statique": "JS compilé, 10 questions, 20 points, aucun doublon exact index",
       "relecture": "exacte",
       "limites": "segmentation variée, navigateur et variantes proches non testés"
+    },
+    "EXP-LEX.03.A/B": {
+      "validation_pedagogique": "explicite",
+      "archives": [
+        "pilotage/archives/EXP-LEX-03-A-site.json",
+        "pilotage/archives/EXP-LEX-03-B-site.json"
+      ],
+      "wordpress": [
+        2759,
+        2668
+      ],
+      "statique": "JS compilé, 30 questions, 40 phrases distinctes, aucun doublon exact index",
+      "relecture": "exacte",
+      "limites": "navigateur et variantes proches non testés",
+      "regles": "contextes renouvelés; synonymes accessibles; tragique courant gravité, littéraire impuissance"
     }
   },
-  "publication": "9 exercices / 80 questions sur site, dont 3 / 30 vocabulaire; moteur et enseignant inchangés"
+  "publication": "11 exercices / 110 questions sur site, dont 5 / 60 vocabulaire; moteur et enseignant inchangés"
 }
