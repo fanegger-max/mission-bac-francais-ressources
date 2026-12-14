@@ -1,5 +1,5 @@
 # Mission Bac Français — Démarrer ici
-Version 6 — 14 décembre 2026. Point d'entrée documentaire commun. Ne remplace pas les contrats métier, ne confère aucune autorisation technique supplémentaire et ne déclenche aucune action automatiquement.
+Version 7 — 14 décembre 2026. Point d'entrée documentaire commun. Ne remplace pas les contrats métier, ne confère aucune autorisation technique supplémentaire et ne déclenche aucune action automatiquement.
 
 ## 1. Au début de chaque conversation
 Identifier le chantier demandé. Lire les références actuelles ci-dessous et sa fiche métier ; vérifier les versions, branches et derniers lots. Si un document est inaccessible, signaler la limite et ne pas inventer son contenu. Reprendre le dernier lot réellement confirmé, pas simplement le dernier lot annoncé. En cas de divergence, conserver les décisions antérieures et demander arbitrage si nécessaire. Pour « lot suivant », poursuivre le chantier courant, sans changer de périmètre.
@@ -44,6 +44,21 @@ L'aperçu reste permis pendant la conception et la validation, mais il n'est pas
 
 ## 4. Intervention technique
 Consulter le registre avant toute demande Codex. Privilégier ChatGPT pour la conception, la documentation et les tâches réalisables avec les outils disponibles ; réserver Codex aux exécutions nécessaires. Ne pas présumer du quota. Vérifier la version exacte avant modification. Ne pas écraser une branche ni créer de système concurrent. Tests isolés, données fictives, sauvegarde adaptée, points d'arrêt et accord explicite avant installation, migration, fusion ou déploiement. Aucun secret, compte réel ou sauvegarde complète dans GitHub. Les comptes réels nécessitent validations sécurité et conformité. Les tests autonomes ARCH ne dépendent pas tous d'INFRA.
+
+### 4 bis. Moteur et laboratoire : règles permanentes (décision de l'enseignante, 14 décembre 2026)
+
+Ces règles s'appliquent à Claude et à Codex.
+
+1. **Référence unique du moteur.** La dernière version complète du moteur et son manifeste INFRA sont indiqués dans la section « Référence unique du moteur » du registre PILOTAGE-01. Tout travail sur le moteur part de cette référence.
+2. **Une seule intervention à la fois dans le laboratoire.** Une seule conversation, Claude ou Codex, agit sur les fichiers du laboratoire à un moment donné. Les chantiers peuvent avancer en parallèle sur leurs branches. Les installations sont coordonnées et ne se font qu'avec l'accord de l'enseignante.
+3. **Vérification des modifications concurrentes avant chaque installation.** Avant d'installer, il faut :
+   - comparer le laboratoire à la version indiquée dans le registre ;
+   - rechercher les nouveaux commits sur toutes les branches du moteur et d'INFRA, Codex compris ;
+   - en cas d'écart, s'arrêter et le présenter à l'enseignante.
+4. **Conservation systématique des développements précédents.** Une installation part de la référence unique et y réunit tout travail fait ailleurs. Elle ne retire aucune fonctionnalité installée ou validée. On ne restaure jamais aveuglément une ancienne sauvegarde. La sauvegarde complète précède toujours l'installation.
+5. **Actualisation de la référence unique après chaque installation validée.** Le registre est mis à jour aussitôt : branche, commit du moteur, manifeste INFRA, contenu, contrôles, et fonctionnalités en attente de validation.
+
+En cas de doute sur la version installée, on n'installe pas, et on demande à l'enseignante.
 
 ## 5. Fin de chaque lot
 Actualiser la fiche propriétaire selon son modèle, sans écraser historique ni décisions ; mettre à jour le registre si la file technique change. Indiquer : identifiant du lot, résultat concret, fichiers et liens, version/SHA si pertinent, validation pédagogique, tests techniques (réussi/échoué/bloqué/non exécuté), intégration effective, état d'homologation et d'enregistrement des exercices (aperçu, homologué, enregistré), limites et prochain lot. Ne pas déclarer un chantier terminé tant que ses exercices ne sont pas homologués et enregistrés (section 3). Ne jamais présenter une conception, un aperçu ou un commit comme une mise en production. Si aucune écriture n'a été possible, le préciser. Ne pas déclarer une mise à jour automatique entre conversations.

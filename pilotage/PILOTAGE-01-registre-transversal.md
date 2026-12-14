@@ -16,28 +16,28 @@ Avant toute demande Codex, consulter ce registre et la fiche du chantier concern
 
 ## Référence unique du moteur (commune à Claude et Codex)
 
-**Dernière version complète :**
-- moteur : branche `consolidation/moteur-20261214`, commit `a9308f8` ;
-- manifeste INFRA : branche `consolidation/moteur-20261214`, commit `8e8a031`.
+**Dernière version complète, installée au laboratoire le 14 décembre 2026 (ERGO-R53) :**
+- moteur : branche `consolidation/moteur-20261214`, commit `3daea04` ;
+- manifeste INFRA : branche `consolidation/moteur-20261214`, commit `8e87e26`.
 
 Elle contient :
 - ERGO-03.2 jusqu'à R50 ;
-- le guide de bienvenue de Codex, avec ses cinq cadres cliquables (`ergo/r51-guide`, `c362eb8`) ;
-- l'harmonisation du catalogue Lexique (`3f9965f`) ;
-- AVATAR-07 (`2377c76`).
+- ERGO-R51, le guide de bienvenue (Codex) ;
+- ERGO-R52, l'harmonisation du Lexique ;
+- AVATAR-07.
 
-**Règle :**
-- Tout nouveau travail sur le moteur, Claude ou Codex, part de cette référence.
-- Tout travail déjà fait ailleurs y est fusionné avant d'être installé.
-- Cette section est mise à jour à chaque nouvelle référence. Aucune installation n'est faite à partir d'une autre base.
+**Règles permanentes :** DEMARRER-ICI, section 4 bis.
+- Tout travail part de cette référence.
+- Tout travail fait ailleurs y est réuni avant d'être installé.
+- Cette section est mise à jour après chaque installation validée.
 
-**Attention, numéro en double :** « ERGO-R51 » désigne deux travaux différents :
-- le guide de bienvenue de Codex ;
-- l'harmonisation du catalogue Lexique de Claude.
+**Numérotation fixée par l'enseignante :**
+- ERGO-R51 : guide de bienvenue ;
+- ERGO-R52 : harmonisation du Lexique ;
+- ERGO-R53 : consolidation Claude et Codex.
 
-Ils doivent être désignés explicitement (« R51-guide » et « R51-Lexique ») tant que l'enseignante n'a pas fixé leur numérotation.
+Les anciens commits et quelques documents antérieurs nomment encore « R51 » l'harmonisation du Lexique.
 
-**État au 14 décembre 2026 :** cette référence n'est pas encore installée au laboratoire. Elle attend l'accord de l'enseignante.
 ## File technique
 | Priorité proposée | Chantier | Action | État / condition |
 |---|---|---|---|
@@ -734,3 +734,54 @@ Ces validations se font séparément.
 
 - **Tableau de bord 03.2 :** l'arrêt s'explique par le retrait volontaire, par le guide de Codex, du bouton « Créer mon premier parcours » de l'accueil. Ce choix est à confirmer par l'enseignante avant d'adapter le test.
 - **En attente :** l'accord de l'enseignante pour installer la référence unique au laboratoire, avec une sauvegarde préalable.
+
+## ERGO-R53 — Consolidation Claude et Codex installée au laboratoire (14 décembre 2026)
+
+- **Validation de l'enseignante :**
+  - version consolidée validée ;
+  - cinq cadres du guide conformes : Séances, Missions, Tableau de bord, Fiches de mémorisation, Trophées. Il n'y a pas de sixième cadre, car fiches et mémorisation sont fusionnées volontairement ;
+  - ancien bouton « Créer mon premier parcours » remplacé par les deux choix du guide.
+- **Contrôles adaptés et terminés dans l'émulateur :**
+
+| Contrôle | Résultat |
+|---|---|
+| Tableau de bord 03.2 | 38/38 |
+| Entrée 03.1, relancé car il attendait l'ancien bouton | 26/26 |
+| Guide de bienvenue | 10/10 |
+| AVATAR-07 | 16/16 |
+| Lexique R52 | 14/14 |
+| Exercices 02B | réussi |
+
+- **Installation au laboratoire :**
+  - vérification préalable : aucune modification concurrente ;
+  - code d'inscription désactivé ;
+  - sauvegarde complète `mbf-laboratoire-sauvegarde-r53-consolidation` ;
+  - deux fichiers installés : `index.html` et le moteur.
+- **Contrôles au laboratoire :**
+
+| Contrôle | Résultat |
+|---|---|
+| Empreinte V7, après l'installation et après les recettes | conforme ; comptes et données inchangés |
+| Recette d'entrée, par le guide, avec la suppression d'un parcours après reconnexion | 18/18 |
+| Recette AVATAR-07 | 8/8 |
+
+- **Nettoyage :** complet. Le nouveau code d'inscription est conservé hors dépôt.
+- **Laboratoire actuel :** il correspond exactement à la référence unique ci-dessus. La section « État du laboratoire » plus haut décrit l'installation précédente.
+
+**Installé, en attente de la validation personnelle de l'enseignante :**
+1. **Ergonomie du moteur :**
+   - ERGO-03.2, tableau de bord et recommandations ;
+   - corrections R36 à R48 ;
+   - révision libre ;
+   - exercices de versification homologués ;
+   - ERGO-R52, Lexique.
+
+   Le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
+2. **Système d'avatars :** AVATAR-07.
+
+**Toujours ouvert :**
+- connexion avec le nouveau compte de l'enseignante, à diagnostiquer ;
+- réserve sur la récupération des comptes ;
+- VERS-07, VERS-08B et VERS-09 en aperçu.
+
+**Aucune fusion vers les branches de production et aucune mise en ligne.**
