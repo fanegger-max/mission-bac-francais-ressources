@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-LEX.04.A — réel, réaliste, fictif, vraisemblable validé et publié",
-  "prochain_lot": "EXP-LEX.04.B — irréaliste, irréel, surréaliste, surnaturel, onirique : aperçu site",
+  "dernier_lot": "EXP-LEX.04.B validé et publié",
+  "prochain_lot": "EXP-LEX.07.A — verbes du commentaire et de l’argumentation, aperçu site (priorité utilisateur)",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -161,7 +161,18 @@
     },
     "EXP-LEX.03.C": {
       "statut": "abandonné sur décision pédagogique : éviter duplication tonalités"
+    },
+    "EXP-LEX.04.B": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-LEX-04-B-site.json",
+      "wordpress": [
+        2759,
+        2668
+      ],
+      "statique": "JS compilé, 10 questions, aucun doublon exact index",
+      "relecture": "exacte",
+      "limites": "navigateur et variantes proches non testés"
     }
   },
-  "publication": "12 exercices / 120 questions sur site, dont 6 / 70 vocabulaire; moteur et enseignant inchangés"
+  "publication": "13 exercices / 130 questions sur site, dont 7 / 80 vocabulaire; moteur et enseignant inchangés"
 }
