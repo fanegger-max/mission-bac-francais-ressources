@@ -4,6 +4,16 @@ Date : 2026-12-11. Registre initial, couverture partielle à compléter avec les
 ## Règles communes
 Avant toute demande Codex, consulter ce registre et la fiche du chantier concerné. Vérifier les sources, branches et SHA actuels. Distinguer conception, validation pédagogique, recette technique et intégration active. Réserver Codex aux tâches nécessitant son environnement ou ses capacités d'exécution. Regrouper les tâches compatibles sans supprimer les points d'arrêt de sécurité. Aucun déploiement ni fusion sans validation. Données fictives uniquement en laboratoire. Ne pas publier de sauvegardes ni de secrets. Actualiser le registre après chaque intervention, sans déclarer de tests non exécutés réussis.
 
+**Coordination du laboratoire (décision de l'enseignante, 14 décembre 2026).**
+
+- Une seule conversation, Claude ou Codex, intervient à la fois sur les fichiers du laboratoire.
+- Les chantiers avancent en parallèle sur leurs branches respectives, mais toute installation au laboratoire est coordonnée. Avant d'installer, il faut :
+  - vérifier dans ce registre la version installée ;
+  - partir de cette version, pour ne retirer aucune fonctionnalité déjà installée ;
+  - faire une sauvegarde complète ;
+  - mettre à jour la section « État du laboratoire » juste après.
+- Aucune installation sans l'accord de l'enseignante.
+
 ## File technique
 | Priorité proposée | Chantier | Action | État / condition |
 |---|---|---|---|
@@ -627,5 +637,54 @@ Ordre déjà fixé par l'enseignante :
 - **Conservé :** aucune notion, aucun cours, aucun exercice, aucun mini-test et aucune donnée n'est supprimé.
 - **Différence visible :** la case pour sélectionner toute une famille d'un coup disparaît, comme dans les autres domaines.
 - **Règle permanente :** principes du moteur, section 5.
-- **Contrôle ciblé :** émulateur, 14/14. Pas encore installé au laboratoire.
+- **Contrôle ciblé :** émulateur, 14/14. Installé au laboratoire le 14 décembre 2026 avec AVATAR-07 (voir « État du laboratoire ») ; recette personnelle attendue.
 - **Branches :** révisions `ergo/03-homologation-exercices` `3f9965f` ; INFRA `ergo/03-homologation-exercices` `dad6fd4`. Aucune fusion.
+
+## État du laboratoire — version installée (14 décembre 2026, à partir de 11 h)
+
+Décision de l'enseignante : le laboratoire reste tel quel, avec ERGO-R51 et AVATAR-07. Aucune fonctionnalité n'est désinstallée et les contrôles réussis ne sont pas rejoués.
+
+- **Moteur installé :**
+  - branche des révisions `avatar/07-integration-r51`, commit `2377c76` ;
+  - ce commit contient ERGO-03.2 jusqu'à R50 (`0b450ca`), puis ERGO-R51 (`3f9965f`), puis AVATAR-07.
+- **Manifeste INFRA de cette installation :** branche `avatar/07-integration`, commit `88ebbcd`. La branche INFRA `ergo/03-homologation-exercices` (`dad6fd4`) épingle R51 seul. Elle doit être réconciliée avec `88ebbcd` avant toute nouvelle installation.
+- **Vérification du 14 décembre 2026 :** comparé au moteur assemblé R51, le laboratoire ne diffère que par les fichiers d'AVATAR-07 :
+  - `index.html` ;
+  - le moteur ;
+  - `exercices-interactifs.js` ;
+  - `css/avatar.css` ;
+  - les cinq modules `js/avatar/`.
+- **Sauvegarde précédant l'installation :** `mbf-laboratoire-sauvegarde-avatar07`. Elle contient l'état d'avant, sans R51 ni AVATAR-07.
+- **Contrôles réalisés :**
+  - empreinte V7 conforme après l'installation et après la recette ;
+  - recette technique de l'avatar : 8/8 ;
+  - compte fictif supprimé.
+- **Code d'inscription :** renouvelé après la recette et conservé hors dépôt.
+- **Aucune fusion, aucune mise en ligne.**
+
+### Installé, mais en attente de la validation personnelle de l'enseignante
+
+Ces validations se font séparément.
+
+**1. Ergonomie du moteur**
+- ERGO-03.2 : tableau de bord et recommandations.
+- Corrections ERGO-03.2 R36 à R48.
+- Révision libre, avec le parcours facultatif.
+- Exercices de versification homologués : VERS-01 à VERS-06 et VERS-08A.
+- ERGO-R51 : harmonisation du catalogue Lexique.
+- R50 est déjà validée et clôturée.
+
+**2. Système d'avatars (AVATAR-07)**
+- Carte « Mon avatar (facultatif) » sous le tableau de bord.
+- Éditeur en fenêtre, avec la garde-robe.
+- Badges AVATAR-03/04 par famille.
+- Enregistrement dans le compte, conservé après reconnexion ; retrait de l'avatar ; affichage sur téléphone.
+- Badges encore verrouillés, faute de données :
+  - « Ça me revient » et « Étoile de mémoire » (rappels à 7 jours) ;
+  - « Mots retrouvés » ;
+  - oral ;
+  - « Construire mes phrases ».
+
+**Toujours en aperçu, hors validation :** VERS-07, VERS-08B et VERS-09.
+
+**Réserve ouverte :** recette technique de récupération des comptes au laboratoire.
