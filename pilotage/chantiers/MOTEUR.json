@@ -49,6 +49,7 @@
   "blocages": [],
   "dependances": [
     "VERSIFICATION (Codex) : séries et corrections, par exemple VERS-04 5076062",
+    "Correction ERGO-R51 (14 décembre 2026), rattachée au lot ERGO-03.2 : le catalogue Lexique utilise les groupes communs du catalogue (mêmes cadres, compteurs, sélection, Réviser, dépliage, recherche, téléphone) ; ses cinq familles sont conservées et passent par une table de correspondance unique, valable pour tous les domaines actuels et futurs. Aucune notion, aucun cours, aucun exercice ni mini-test supprimé. Règle permanente : principes du moteur, section 5. Contrôle ciblé émulateur 14/14 ; pas encore installé au laboratoire.",
     "PERSIST-01 et REV-COMPTES : comptes et persistance"
   ],
   "tests": {

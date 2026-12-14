@@ -616,3 +616,16 @@ Ordre déjà fixé par l'enseignante :
 2. ERGO-03.3 ;
 3. intégration et homologation de la grammaire déjà produite, sans la recréer ;
 4. les autres domaines, à mesure de leurs validations pédagogiques.
+
+### ERGO-03.2 — Correction R51 : harmonisation du catalogue Lexique (14 décembre 2026)
+
+- **Demande :** l'enseignante a demandé le 14 décembre 2026 que le Lexique ait dans le catalogue la même présentation que les autres domaines.
+- **Origine de la différence :** le moteur dessinait une interface propre au groupe « Grammaire — Lexique », en dehors du composant commun.
+- **Correction :**
+  - les cinq familles (formation des mots, relations de sens, sens des mots, relations de forme, analyse lexicale d'un texte) utilisent désormais les groupes communs : mêmes cadres et compteurs, même sélection, même « Réviser », même dépliage, même recherche, même affichage sur téléphone ;
+  - une table unique fait correspondre chaque notion à sa famille, pour tous les domaines, actuels et futurs.
+- **Conservé :** aucune notion, aucun cours, aucun exercice, aucun mini-test et aucune donnée n'est supprimé.
+- **Différence visible :** la case pour sélectionner toute une famille d'un coup disparaît, comme dans les autres domaines.
+- **Règle permanente :** principes du moteur, section 5.
+- **Contrôle ciblé :** émulateur, 14/14. Pas encore installé au laboratoire.
+- **Branches :** révisions `ergo/03-homologation-exercices` `3f9965f` ; INFRA `ergo/03-homologation-exercices` `dad6fd4`. Aucune fusion.
