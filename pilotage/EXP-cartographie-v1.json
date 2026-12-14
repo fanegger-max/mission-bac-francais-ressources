@@ -16,8 +16,8 @@
       "domaine": "A",
       "competence": "Corriger les erreurs de syntaxe",
       "site": {
-        "etat": "10 exercices / 80 questions affichés sur WordPress ; périmètre exact des sous-compétences à auditer",
-        "reste": "vérifier profondeur et compléments"
+        "etat": "Exercices 1–4 sur la page Construire mes phrases (8 questions chacun), dont constructions verbales",
+        "reste": "compléter les autres erreurs de syntaxe; contrôler l'évaluation automatique pour les réponses ouvertes"
       },
       "moteur": {
         "bleue": "à inventorier / produire",
@@ -136,8 +136,8 @@
       "domaine": "A",
       "competence": "Employer correctement les pronoms",
       "site": {
-        "etat": "non confirmé sur page expression écrite",
-        "reste": "audit WordPress + exercices à compléter"
+        "etat": "Exercices 5 et 6, pronoms personnels et relatifs (8 questions chacun)",
+        "reste": "élargir aux emplois en contexte et à d'autres pronoms"
       },
       "moteur": {
         "bleue": "à inventorier / produire",
@@ -160,8 +160,8 @@
       "domaine": "A",
       "competence": "Éviter les ambiguïtés des reprises pronominales",
       "site": {
-        "etat": "non confirmé sur page expression écrite",
-        "reste": "audit WordPress + exercices à compléter"
+        "etat": "Exercice 7, reprises pronominales fautives (8 questions)",
+        "reste": "ajouter désambiguïsation de référents et cas plus complexes"
       },
       "moteur": {
         "bleue": "à inventorier / produire",
@@ -971,5 +971,9 @@
       "homologation": "non attestée",
       "enregistrement": "non attesté"
     }
-  ]
+  ],
+  "verification_2026_12_14": {
+    "page_detail": "https://missionbacfrancais.fr/expression-ecrite/construire-mes-phrases/",
+    "detail": "Sept premiers exercices inspectés dans le texte de la page, huit questions chacun. Les exercices 8 à 10 existent selon page mais contenu non transcrit dans l'inventaire. Aucun test de soumission navigateur. Correction explicative affichée dans le contenu indexé."
+  }
 }
