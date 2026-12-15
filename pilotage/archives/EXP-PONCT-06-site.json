@@ -1,0 +1,48 @@
+{
+  "id": "EXP-PONCT-06",
+  "validation": "explicite 10/10",
+  "questions": [
+    [
+      "Le personnage refuse de se soumettre aux ordres du roi. Il préfère renoncer à ses privilèges.",
+      "La première phrase présente le refus du personnage. La seconde précise le choix qui en découle."
+    ],
+    [
+      "Le poète évoque les paysages de son enfance. Ces souvenirs suscitent chez lui une profonde nostalgie.",
+      "La première phrase présente le thème du poème. La seconde en précise la dimension affective."
+    ],
+    [
+      "Le narrateur décrit une maison abandonnée dont les fenêtres sont brisées.",
+      "La proposition relative introduite par « dont » complète le nom « maison ». Elle ne doit pas être séparée de son antécédent."
+    ],
+    [
+      "Le dramaturge multiplie les malentendus. Les personnages interprètent mal les paroles de leurs interlocuteurs. Le spectateur comprend pourtant la situation.",
+      "Trois phrases permettent de distinguer le procédé dramatique, ses conséquences sur les personnages et la position du spectateur."
+    ],
+    [
+      "Le héros souhaite quitter sa famille parce qu’il ne supporte plus les contraintes qui lui sont imposées.",
+      "La subordonnée introduite par « parce que » exprime la cause du départ. Elle dépend de la proposition principale."
+    ],
+    [
+      "La description insiste sur la pauvreté des habitants. Elle permet au romancier de dénoncer les inégalités sociales.",
+      "La première phrase présente une observation. La seconde propose une interprétation de cette observation."
+    ],
+    [
+      "Le personnage prend conscience de ses erreurs. Il tente de réparer le mal qu’il a causé. Ses proches refusent cependant de lui pardonner.",
+      "Les trois phrases correspondent à trois étapes distinctes : la prise de conscience, la tentative de réparation et le refus du pardon."
+    ],
+    [
+      "Lorsque le jeune homme découvre la vérité sur ses origines, il décide de partir à la recherche de sa mère.",
+      "La subordonnée circonstancielle introduite par « lorsque » indique le moment de la décision. Elle ne constitue pas une phrase autonome. La virgule permet de la détacher de la principale."
+    ],
+    [
+      "Les répétitions donnent du rythme au discours. Elles renforcent également la conviction de l’orateur. Le public semble progressivement gagné par son enthousiasme.",
+      "Les trois phrases distinguent deux effets du procédé et la réaction du public."
+    ],
+    [
+      "Le récit commence par une scène banale. Un événement inattendu vient bouleverser le quotidien du héros. Cette rupture marque le début de l’intrigue.",
+      "Les trois phrases mettent en évidence la situation initiale, l’élément perturbateur et sa fonction narrative."
+    ]
+  ],
+  "maximum": 10,
+  "html": "<section id=\"mbf-exp-ponct06\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 1 – Une phrase, plusieurs phrases ?</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-ponct06'),s=r.querySelector('[data-stage]'),q=[[\"Le personnage refuse de se soumettre aux ordres du roi. Il préfère renoncer à ses privilèges.\",\"La première phrase présente le refus du personnage. La seconde précise le choix qui en découle.\"],[\"Le poète évoque les paysages de son enfance. Ces souvenirs suscitent chez lui une profonde nostalgie.\",\"La première phrase présente le thème du poème. La seconde en précise la dimension affective.\"],[\"Le narrateur décrit une maison abandonnée dont les fenêtres sont brisées.\",\"La proposition relative introduite par « dont » complète le nom « maison ». Elle ne doit pas être séparée de son antécédent.\"],[\"Le dramaturge multiplie les malentendus. Les personnages interprètent mal les paroles de leurs interlocuteurs. Le spectateur comprend pourtant la situation.\",\"Trois phrases permettent de distinguer le procédé dramatique, ses conséquences sur les personnages et la position du spectateur.\"],[\"Le héros souhaite quitter sa famille parce qu’il ne supporte plus les contraintes qui lui sont imposées.\",\"La subordonnée introduite par « parce que » exprime la cause du départ. Elle dépend de la proposition principale.\"],[\"La description insiste sur la pauvreté des habitants. Elle permet au romancier de dénoncer les inégalités sociales.\",\"La première phrase présente une observation. La seconde propose une interprétation de cette observation.\"],[\"Le personnage prend conscience de ses erreurs. Il tente de réparer le mal qu’il a causé. Ses proches refusent cependant de lui pardonner.\",\"Les trois phrases correspondent à trois étapes distinctes : la prise de conscience, la tentative de réparation et le refus du pardon.\"],[\"Lorsque le jeune homme découvre la vérité sur ses origines, il décide de partir à la recherche de sa mère.\",\"La subordonnée circonstancielle introduite par « lorsque » indique le moment de la décision. Elle ne constitue pas une phrase autonome. La virgule permet de la détacher de la principale.\"],[\"Les répétitions donnent du rythme au discours. Elles renforcent également la conviction de l’orateur. Le public semble progressivement gagné par son enthousiasme.\",\"Les trois phrases distinguent deux effets du procédé et la réaction du public.\"],[\"Le récit commence par une scène banale. Un événement inattendu vient bouleverser le quotidien du héros. Cette rupture marque le début de l’intrigue.\",\"Les trois phrases mettent en évidence la situation initiale, l’élément perturbateur et sa fonction narrative.\"]],parse=t=>{const tokens=t.split(\" \");const ends=tokens.map((w,j)=>w.endsWith(\".\")&&j<tokens.length-1?j:-1).filter(j=>j>=0);return {ends,words:tokens.map((w,j)=>{const s=w.replace(/\\.$/,\"\");return ends.includes(j-1)?s.charAt(0).toLowerCase()+s.slice(1):s})}},cap=t=>t.charAt(0).toUpperCase()+t.slice(1);let i=0,scores=[];function el(t,v,p){const e=document.createElement(t);e.textContent=v;p.appendChild(e);return e;}function btn(t,p,f){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 4px';b.onclick=f;return b;}function show(){s.replaceChildren();if(i===q.length){el('h4','Résultat final : '+scores.filter(Boolean).length+'/10',s);scores.forEach((ok,j)=>{if(!ok){el('p',q[j][0],s);el('p',q[j][1],s);}});el('h4','Les règles à retenir',s);['Une phrase peut contenir plusieurs propositions.','Deux propositions indépendantes doivent être correctement reliées ou séparées.','Une subordonnée ne doit pas être isolée artificiellement de la proposition dont elle dépend.','Des phrases bien délimitées rendent le raisonnement plus lisible.'].forEach(t=>el('p',t,s));return;}const x=q[i],p=parse(x[0]),a=new Set(),bs=[],ws=[];let done=false;el('p','Question '+(i+1)+'/10 — Score : '+scores.filter(Boolean).length+'/'+i,s);const pr=el('progress','',s);pr.max=10;pr.value=i;el('p','Insère des points lorsque cela est nécessaire pour obtenir des phrases grammaticalement correctes. Clique entre les mots pour ajouter ou retirer un point. Certaines phrases ne nécessitent aucune modification.',s);const d=el('div','',s);d.style.cssText='border:1px solid #ccc;padding:12px;border-radius:8px;line-height:2.4';const count=el('p','',s);function refresh(){ws.forEach((b,j)=>b.textContent=a.has(j-1)?cap(p.words[j]):p.words[j]);bs.forEach(([j,b])=>{b.textContent=a.has(j)?'.':'·';b.style.background=a.has(j)?'#e3eefb':'transparent';b.setAttribute('aria-pressed',String(a.has(j)));});count.textContent='Nombre de phrases obtenues : '+(a.size+1);}p.words.forEach((w,j)=>{const span=el('span','',d);span.style.whiteSpace='nowrap';ws.push(el('span',w,span));if(j<p.words.length-1&&!w.endsWith(',')){const b=btn('·',span,()=>{if(done)return;a.has(j)?a.delete(j):a.add(j);refresh();});b.style.cssText='width:20px;height:32px;padding:0;border:0;border-radius:4px;color:#285c98;background:transparent;font-weight:bold';b.setAttribute('aria-label','Point après '+w);bs.push([j,b]);}else span.appendChild(document.createTextNode(j===p.words.length-1?'.':' '));});const undo=btn('Annuler',s,()=>{a.clear();refresh();});const verify=btn('Vérifier ma réponse',s,()=>{if(done)return;done=true;undo.disabled=true;verify.disabled=true;const ok=a.size===p.ends.length&&p.ends.every(j=>a.has(j));scores.push(ok);pr.value=i+1;bs.forEach(([j,b])=>{b.disabled=true;b.style.background=p.ends.includes(j)!==a.has(j)?'#fee2e2':p.ends.includes(j)?'#dcfce7':'transparent';});el('h4',ok?'Bonne réponse !':'Observe la construction attendue.',s);el('strong','Texte correctement ponctué',s);el('p',x[0],s);el('strong','Comprendre la construction',s);x[0].split('. ').forEach((t,k)=>{const b=el('p','Phrase '+(k+1)+' — '+t.replace(/\\\\.$/,'')+(t.endsWith('.')?'':'.'),s);b.style.cssText='background:#e3eefb;color:#234;padding:10px;border-radius:6px';});el('strong','Explication',s);el('p',x[1],s);btn(i===9?'Voir mon bilan':'Question suivante',s,()=>{i++;show();});});refresh();}r.querySelector('[data-reset]').onclick=()=>{i=0;scores=[];show();};show();})();</script></section>"
+}
