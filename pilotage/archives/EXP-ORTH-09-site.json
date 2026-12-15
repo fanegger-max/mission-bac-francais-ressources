@@ -1,0 +1,153 @@
+{
+  "id": "EXP-ORTH-09",
+  "validation": "explicite",
+  "questions": [
+    [
+      "Dans cette première strophe […] les principaux thèmes du recueil.",
+      [
+        "apparaît",
+        "apparaissent"
+      ],
+      1,
+      [
+        "cette première strophe",
+        "les principaux thèmes du recueil"
+      ],
+      1,
+      "Le sujet est placé après le verbe. Les principaux thèmes apparaissent."
+    ],
+    [
+      "Le lecteur découvre les épreuves que […] le personnage principal.",
+      [
+        "traverse",
+        "traversent"
+      ],
+      0,
+      [
+        "les épreuves",
+        "le personnage principal",
+        "le lecteur"
+      ],
+      1,
+      "Le pronom relatif que est COD de traverse. Le sujet est le personnage principal."
+    ],
+    [
+      "À cette évocation de l’enfance […] plusieurs souvenirs douloureux.",
+      [
+        "succède",
+        "succèdent"
+      ],
+      1,
+      [
+        "cette évocation de l’enfance",
+        "plusieurs souvenirs douloureux"
+      ],
+      1,
+      "Ce sont les souvenirs qui succèdent à cette évocation."
+    ],
+    [
+      "Les injustices que […] les philosophes des Lumières restent d’actualité.",
+      [
+        "dénonce",
+        "dénoncent"
+      ],
+      1,
+      [
+        "les injustices",
+        "les philosophes des Lumières"
+      ],
+      1,
+      "Le sujet de dénoncent est les philosophes des Lumières. Le pronom que est COD."
+    ],
+    [
+      "Au centre de ce tableau […] une silhouette mystérieuse.",
+      [
+        "se détache",
+        "se détachent"
+      ],
+      0,
+      [
+        "ce tableau",
+        "une silhouette mystérieuse"
+      ],
+      1,
+      "C’est une silhouette mystérieuse qui se détache."
+    ],
+    [
+      "Le narrateur insiste sur les sentiments qu’[…] cette rencontre.",
+      [
+        "éveille",
+        "éveillent"
+      ],
+      0,
+      [
+        "le narrateur",
+        "les sentiments",
+        "cette rencontre"
+      ],
+      2,
+      "Cette rencontre éveille des sentiments. Le pronom relatif qu’ est COD."
+    ],
+    [
+      "De ces nombreuses descriptions […] une impression de désolation.",
+      [
+        "se dégage",
+        "se dégagent"
+      ],
+      0,
+      [
+        "ces nombreuses descriptions",
+        "une impression de désolation"
+      ],
+      1,
+      "Une impression de désolation se dégage de ces descriptions."
+    ],
+    [
+      "Le spectateur comprend les motivations qui […] les deux adversaires à s’affronter.",
+      [
+        "pousse",
+        "poussent"
+      ],
+      1,
+      [
+        "le spectateur",
+        "qui (les motivations)",
+        "les deux adversaires"
+      ],
+      1,
+      "Attention : ici, le pronom relatif qui est sujet du verbe. Il reprend les motivations. Les deux adversaires est COD."
+    ],
+    [
+      "Les valeurs que […] ce discours s’opposent aux préjugés de l’époque.",
+      [
+        "défend",
+        "défendent"
+      ],
+      0,
+      [
+        "les valeurs",
+        "ce discours",
+        "les préjugés de l’époque"
+      ],
+      1,
+      "Ce discours défend des valeurs. Le sujet de défend est placé après le verbe."
+    ],
+    [
+      "Derrière les apparences de cette société […] de profondes inégalités.",
+      [
+        "se dissimule",
+        "se dissimulent"
+      ],
+      1,
+      [
+        "les apparences",
+        "cette société",
+        "de profondes inégalités"
+      ],
+      2,
+      "Ce sont les inégalités qui se dissimulent derrière les apparences."
+    ]
+  ],
+  "maximum": 20,
+  "html": "<section id=\"mbf-exp-orth09\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 9 – L’accord sujet-verbe : le sujet inversé</h3><details><summary>Réviser puis commencer (10 questions)</summary><div data-review style=\"background:white;padding:12px;border-radius:10px\"><h4>Avant de commencer : les règles à retenir</h4><p>Le sujet peut être placé après le verbe. Sa position ne change pas les règles de l’accord.</p><p>Au loin <strong style=\"color:#286648\">retentissent</strong> <strong style=\"color:#285c98\">les cris de la foule</strong>.</p><p>Les cris de la foule → retentissent : sujet pluriel.</p><p>Les obstacles <strong>que</strong> <strong style=\"color:#286648\">rencontre</strong> <strong style=\"color:#285c98\">le héros</strong> sont nombreux.</p><p>Le héros → rencontre : sujet singulier. Que est COD, tandis que qui est sujet du verbe de la relative.</p><button type=\"button\" data-start>J’ai révisé — Commencer l’exercice</button></div><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px\" hidden></div><button type=\"button\" data-reset hidden>Réviser et recommencer</button></details><script>(()=>{const r=document.getElementById('mbf-exp-orth09'),s=r.querySelector('[data-stage]'),review=r.querySelector('[data-review]'),reset=r.querySelector('[data-reset]'),q=[[\"Dans cette première strophe […] les principaux thèmes du recueil.\",[\"apparaît\",\"apparaissent\"],1,[\"cette première strophe\",\"les principaux thèmes du recueil\"],1,\"Le sujet est placé après le verbe. Les principaux thèmes apparaissent.\"],[\"Le lecteur découvre les épreuves que […] le personnage principal.\",[\"traverse\",\"traversent\"],0,[\"les épreuves\",\"le personnage principal\",\"le lecteur\"],1,\"Le pronom relatif que est COD de traverse. Le sujet est le personnage principal.\"],[\"À cette évocation de l’enfance […] plusieurs souvenirs douloureux.\",[\"succède\",\"succèdent\"],1,[\"cette évocation de l’enfance\",\"plusieurs souvenirs douloureux\"],1,\"Ce sont les souvenirs qui succèdent à cette évocation.\"],[\"Les injustices que […] les philosophes des Lumières restent d’actualité.\",[\"dénonce\",\"dénoncent\"],1,[\"les injustices\",\"les philosophes des Lumières\"],1,\"Le sujet de dénoncent est les philosophes des Lumières. Le pronom que est COD.\"],[\"Au centre de ce tableau […] une silhouette mystérieuse.\",[\"se détache\",\"se détachent\"],0,[\"ce tableau\",\"une silhouette mystérieuse\"],1,\"C’est une silhouette mystérieuse qui se détache.\"],[\"Le narrateur insiste sur les sentiments qu’[…] cette rencontre.\",[\"éveille\",\"éveillent\"],0,[\"le narrateur\",\"les sentiments\",\"cette rencontre\"],2,\"Cette rencontre éveille des sentiments. Le pronom relatif qu’ est COD.\"],[\"De ces nombreuses descriptions […] une impression de désolation.\",[\"se dégage\",\"se dégagent\"],0,[\"ces nombreuses descriptions\",\"une impression de désolation\"],1,\"Une impression de désolation se dégage de ces descriptions.\"],[\"Le spectateur comprend les motivations qui […] les deux adversaires à s’affronter.\",[\"pousse\",\"poussent\"],1,[\"le spectateur\",\"qui (les motivations)\",\"les deux adversaires\"],1,\"Attention : ici, le pronom relatif qui est sujet du verbe. Il reprend les motivations. Les deux adversaires est COD.\"],[\"Les valeurs que […] ce discours s’opposent aux préjugés de l’époque.\",[\"défend\",\"défendent\"],0,[\"les valeurs\",\"ce discours\",\"les préjugés de l’époque\"],1,\"Ce discours défend des valeurs. Le sujet de défend est placé après le verbe.\"],[\"Derrière les apparences de cette société […] de profondes inégalités.\",[\"se dissimule\",\"se dissimulent\"],1,[\"les apparences\",\"cette société\",\"de profondes inégalités\"],2,\"Ce sont les inégalités qui se dissimulent derrière les apparences.\"]];let order,i,score,miss;function sh(a){a=a.slice();for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a}function el(t,v,p=s){let e=document.createElement(t);e.textContent=v;p.appendChild(e);return e}function btn(t,f){let b=el('button',t);b.type='button';b.onclick=f;b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 0';return b}function show(){s.replaceChildren();if(i===q.length){el('h4','Résultat : '+score+'/'+(q.length*2));el('p',miss.length?'Les accords à revoir':'Bravo !');miss.forEach(x=>{el('strong',x[3][x[4]]+' → '+x[1][x[2]]);el('p',x[5])});return}const x=q[order[i]],a=[-1,-1],ins=[];el('p','Question '+(i+1)+'/'+q.length+' — Score : '+score+'/'+(i*2));let p=el('progress','');p.max=q.length;p.value=i;const phrase=el('p',x[0]);[x[1],x[3]].forEach((opts,k)=>{let fs=el('fieldset','');el('legend',k?'2. Quel est le sujet du verbe à compléter ?':'1. Choisis la forme verbale correctement accordée.',fs);sh(opts.map((_,j)=>j)).forEach(j=>{let l=el('label','',fs);l.style.cssText='display:inline-block;padding:8px;margin:3px';let b=document.createElement('input');b.type='radio';b.name='mbf-exp-orth09-'+k;l.appendChild(b);l.appendChild(document.createTextNode(' '+opts[j]));ins.push([k,j,b,l]);b.onchange=()=>{a[k]=j;if(!k)phrase.textContent=x[0].replace('[…]',opts[j]);go.disabled=a.some(v=>v<0)}})});const go=btn('Vérifier mes réponses',()=>{go.disabled=true;const correct=[x[2],x[4]],pts=Number(a[0]===correct[0])+Number(a[1]===correct[1]);score+=pts;if(pts<2)miss.push(x);ins.forEach(([k,j,b,l])=>{b.disabled=true;l.style.background=j===correct[k]?'#e0f1e7':j===a[k]?'#fee2e2':''});p.value=i+1;el('strong','Accord : '+Number(a[0]===correct[0])+'/1 — Sujet : '+Number(a[1]===correct[1])+'/1');el('p','Sujet : '+x[3][x[4]]);let d=el('div','');d.style.cssText='display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap';(order[i]===7?[x[3][x[4]],'→',x[1][x[2]]]:[x[1][x[2]],'←',x[3][x[4]]]).forEach((v,k)=>{let b=el('span',v,d);if(k!==1){b.style.cssText='padding:12px;border-radius:8px;background:'+(k?'#e0f1e7':'#e3eefb');el('div',k===(order[i]===7?0:2)?'Sujet':'Verbe',b)}});el('p',x[5]);el('p',x[0].replace('[…]',x[1][x[2]]));btn(i===q.length-1?'Voir mon bilan':'Question suivante',()=>{i++;show()})});go.disabled=true}function prep(){review.hidden=false;s.hidden=true;reset.hidden=true;s.replaceChildren()}review.querySelector('[data-start]').onclick=()=>{order=sh(q.map((_,j)=>j));i=score=0;miss=[];review.hidden=true;s.hidden=false;reset.hidden=false;show()};reset.onclick=prep;prep()})();</script></section>"
+}
