@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-PONCT-07 publié",
-  "prochain_lot": "Ponctuation : savoir placer les deux-points",
+  "dernier_lot": "EXP-PONCT-08 publié",
+  "prochain_lot": "Ponctuation : comprendre et employer le point-virgule",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -338,9 +338,20 @@
       "statique": "JS compilé; mélange indépendant questions et options",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés; bilan textuel sans barres"
+    },
+    "EXP-PONCT-08": {
+      "validation_pedagogique": "explicite après acceptation de deux justifications",
+      "archive": "pilotage/archives/EXP-PONCT-08-site.json",
+      "wordpress": [
+        2789,
+        2668
+      ],
+      "statique": "JS compilé; 10 reconstructions exactes; deux réponses acceptées pour les objectifs",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés"
     }
   },
-  "publication": "28 exercices / 310 questions sur site; moteur et enseignant inchangés",
+  "publication": "29 exercices / 320 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
