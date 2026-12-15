@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-ORTH-05 publié",
-  "prochain_lot": "EXP-ORTH-06 restitution écrite des huit familles d’homophones",
+  "dernier_lot": "EXP-ORTH-06 publié",
+  "prochain_lot": "EXP-ORTH-07 accords : proposer un premier exercice interactif",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -426,9 +426,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés"
+    },
+    "EXP-ORTH-06": {
+      "validation_pedagogique": "explicite avec tolérance majuscule",
+      "archive": "pilotage/archives/EXP-ORTH-06-site.json",
+      "wordpress": [
+        2809,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés"
     }
   },
-  "publication": "36 exercices / 434 questions sur site; moteur et enseignant inchangés",
+  "publication": "37 exercices / 454 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
