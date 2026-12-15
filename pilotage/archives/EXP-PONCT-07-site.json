@@ -1,0 +1,64 @@
+{
+  "id": "EXP-PONCT-07",
+  "validation": "explicite 10/10",
+  "questions": [
+    [
+      "Le personnage présente trois défauts : son orgueil, sa lâcheté et son égoïsme.",
+      0,
+      "Les deux-points annoncent la liste des trois défauts du personnage."
+    ],
+    [
+      "Le héros refuse de rentrer chez lui : il redoute la colère de son père.",
+      1,
+      "La seconde proposition explique la raison du refus. On pourrait employer « car »."
+    ],
+    [
+      "Le poète emploie une hyperbole : il exagère volontairement la réalité.",
+      2,
+      "La seconde proposition explique en quoi consiste le procédé littéraire."
+    ],
+    [
+      "Le narrateur exprime son désespoir : « Je n’attends plus rien de la vie. »",
+      3,
+      "Les deux-points introduisent les paroles rapportées directement."
+    ],
+    [
+      "La pièce repose sur plusieurs procédés comiques : les quiproquos, les répétitions et les jeux de mots.",
+      0,
+      "Les deux-points introduisent une énumération des procédés comiques."
+    ],
+    [
+      "Le vieillard ne quitte plus sa chambre : ses forces l’abandonnent progressivement.",
+      1,
+      "La seconde proposition donne la cause de son comportement."
+    ],
+    [
+      "Le récit adopte une construction circulaire : il s’achève dans le lieu où il avait commencé.",
+      2,
+      "La seconde proposition explicite la notion de construction circulaire."
+    ],
+    [
+      "Le roi formule un ordre : « Que personne ne quitte le château ! »",
+      3,
+      "Les deux-points introduisent les paroles prononcées par le roi."
+    ],
+    [
+      "Trois éléments dominent cette description : le froid, l’obscurité et le silence.",
+      0,
+      "Les deux-points introduisent la liste des éléments évoqués."
+    ],
+    [
+      "Le jeune homme hésite à prendre la parole : il craint de paraître ridicule.",
+      1,
+      "La seconde proposition justifie l’hésitation du personnage."
+    ]
+  ],
+  "options": [
+    "Introduire une énumération",
+    "Donner une cause ou une justification",
+    "Expliquer une notion ou une idée",
+    "Introduire des paroles rapportées"
+  ],
+  "maximum": 10,
+  "html": "<section id=\"mbf-exp-ponct07\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 7 – À quoi servent les deux-points ?</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-ponct07'),s=r.querySelector('[data-stage]'),q=[[\"Le personnage présente trois défauts : son orgueil, sa lâcheté et son égoïsme.\",0,\"Les deux-points annoncent la liste des trois défauts du personnage.\"],[\"Le héros refuse de rentrer chez lui : il redoute la colère de son père.\",1,\"La seconde proposition explique la raison du refus. On pourrait employer « car ».\"],[\"Le poète emploie une hyperbole : il exagère volontairement la réalité.\",2,\"La seconde proposition explique en quoi consiste le procédé littéraire.\"],[\"Le narrateur exprime son désespoir : « Je n’attends plus rien de la vie. »\",3,\"Les deux-points introduisent les paroles rapportées directement.\"],[\"La pièce repose sur plusieurs procédés comiques : les quiproquos, les répétitions et les jeux de mots.\",0,\"Les deux-points introduisent une énumération des procédés comiques.\"],[\"Le vieillard ne quitte plus sa chambre : ses forces l’abandonnent progressivement.\",1,\"La seconde proposition donne la cause de son comportement.\"],[\"Le récit adopte une construction circulaire : il s’achève dans le lieu où il avait commencé.\",2,\"La seconde proposition explicite la notion de construction circulaire.\"],[\"Le roi formule un ordre : « Que personne ne quitte le château ! »\",3,\"Les deux-points introduisent les paroles prononcées par le roi.\"],[\"Trois éléments dominent cette description : le froid, l’obscurité et le silence.\",0,\"Les deux-points introduisent la liste des éléments évoqués.\"],[\"Le jeune homme hésite à prendre la parole : il craint de paraître ridicule.\",1,\"La seconde proposition justifie l’hésitation du personnage.\"]],opts=[\"Introduire une énumération\",\"Donner une cause ou une justification\",\"Expliquer une notion ou une idée\",\"Introduire des paroles rapportées\"];let order,menus,i,scores;function shuffle(a){a=a.slice();for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]];}return a;}function el(t,v,p){const e=document.createElement(t);e.textContent=v;p.appendChild(e);return e;}function btn(t,p,f){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 4px';b.onclick=f;return b;}function show(){s.replaceChildren();if(i===q.length){el('h4','Résultat final : '+scores.filter(Boolean).length+'/10',s);el('h4','Mes compétences',s);opts.forEach((o,j)=>el('p',o+' : '+order.filter((k,n)=>q[k][1]===j&&scores[n]).length+'/'+q.filter(x=>x[1]===j).length,s));scores.forEach((ok,j)=>{if(!ok){el('p',q[order[j]][0],s);el('p',q[order[j]][2],s);}});return;}const x=q[order[i]];let a=-1;el('p','Question '+(i+1)+'/10 — Score : '+scores.filter(Boolean).length+'/'+i,s);const pr=el('progress','',s);pr.max=10;pr.value=i;el('p','Identifie le rôle des deux-points dans la phrase suivante.',s);el('p',x[0],s).style.cssText='border:1px solid #ccc;padding:14px;border-radius:8px';const fs=el('fieldset','',s);const inputs=[];menus[i].forEach(j=>{const l=el('label','',fs);l.style.display='block';const b=document.createElement('input');b.type='radio';b.name='mbf-exp-ponct07-choice';b.value=j;l.appendChild(b);l.appendChild(document.createTextNode(' '+opts[j]));inputs.push(b);b.onchange=()=>{a=j;verify.disabled=false;};});const verify=btn('Vérifier ma réponse',s,()=>{verify.disabled=true;inputs.forEach(b=>b.disabled=true);const ok=a===x[1];scores.push(ok);pr.value=i+1;el('h4',ok?'Bonne réponse !':'Réponse attendue : '+opts[x[1]],s);const parts=x[0].split(' : ');const d=el('div','',s);d.style.cssText='text-align:center;background:#f5f7fa;padding:12px;border-radius:8px';el('p',parts[0],d).style.cssText='background:#e3eefb;padding:12px;color:#234';el('strong',': ↓ '+['Annonce une liste','Introduit la cause','Apporte une explication','Annonce les paroles'][x[1]]+' ↓',d);el('p',parts[1],d).style.cssText='background:#e0f1e7;padding:12px;color:#234';el('p',x[2],s);if(x[1]===1)el('p','Astuce : on peut souvent remplacer les deux-points par « car ».',s);if(x[1]===2)el('p','Astuce : on pourrait introduire l’explication par « c’est-à-dire ».',s);btn(i===9?'Voir mon bilan':'Question suivante',s,()=>{i++;show();});});verify.disabled=true;}function reset(){order=shuffle(q.map((_,j)=>j));menus=q.map(()=>shuffle([0,1,2,3]));i=0;scores=[];show();}r.querySelector('[data-reset]').onclick=reset;reset();})();</script></section>"
+}
