@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-ORTH-10 publié",
-  "prochain_lot": "EXP-ORTH-11 participe passé avec être",
+  "dernier_lot": "EXP-ORTH-11 publié (fusion être et avoir)",
+  "prochain_lot": "EXP-ORTH-12 réinvestissement global des accords",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -481,9 +481,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés; schémas et bilan simplifiés"
+    },
+    "EXP-ORTH-11": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-ORTH-11-site.json",
+      "wordpress": [
+        2809,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés; schémas de correction et bilan simplifiés"
     }
   },
-  "publication": "41 exercices / 494 questions sur site; moteur et enseignant inchangés",
+  "publication": "42 exercices / 514 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
@@ -516,5 +527,6 @@
   "decision_point_virgule": "Pas d’exercice dédié sur le site, sur décision enseignante. Éventuel approfondissement ultérieur dans les séries violettes moteur et enseignant, non prioritaire et à valider.",
   "regle_ponctuation_citations": "Distinguer ponctuation des paroles autonomes et ponctuation de la phrase d’analyse intégrant une citation; harmonisation EXP-PONCT-09 et 10.",
   "regle_orthographe": "Rappel orthographe et sens avant exercice, masqué au démarrage; restitution notée strictement, normalisation typographique minimale.",
-  "regle_majuscule_orthographe": "Ne pas sanctionner la casse de la première lettre dans les exercices de restitution orthographique. Appliqué à ORTH-02 et 04; obligatoire pour ORTH-06 et suivants."
+  "regle_majuscule_orthographe": "Ne pas sanctionner la casse de la première lettre dans les exercices de restitution orthographique. Appliqué à ORTH-02 et 04; obligatoire pour ORTH-06 et suivants.",
+  "regle_participe_passe": "Être et avoir ensemble; rappel explicite jamais d’accord avec sujet avec avoir; arbre de décision; pronominaux réservés aux séries avancées."
 }
