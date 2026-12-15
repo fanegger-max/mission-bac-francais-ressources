@@ -18,9 +18,19 @@ Avant toute demande Codex, consulter ce registre et la fiche du chantier concern
 
 **Dernière version complète, installée au laboratoire le 14 décembre 2026 à 16 h 31 (recette ergonomique, lot 1) :**
 - moteur : branche `ergo/recette-lot1`, commit `e8df356`. Elle part de `0269261` (accès à l'avatar), avec en plus le travail AVATAR-08 `c97ae00` ;
-- INFRA : branche `ergo/recette-lot1`, commit `eb135be`. Elle contient le manifeste du moteur, le pont commun et l'outil d'assemblage. Elle part de `547dc2d`.
+- INFRA : branche `ergo/recette-lot1`, commit `9bc7d06`. Elle contient le manifeste du moteur, le pont commun et l'outil d'assemblage. Elle prolonge `eb135be`, le commit de l'installation, avec seulement le manifeste rectifié, un contrôle et les réserves : rien à installer.
 
 Tout travail suivant part de ces deux commits. La branche `avatar/08-bandeau` est entièrement reprise dans ce lot : elle ne doit plus être installée seule.
+
+**Vérification du 15 décembre 2026 :** le moteur assemblé depuis ces deux commits est identique au laboratoire (112 fichiers sur 112), et les classes PHP de l'extension aussi. Les deux commits sont sur GitHub.
+
+**Priorité actuelle, décidée par l'enseignante :** FICHE-02, problèmes d'impression rencontrés par les élèves, dans une session dédiée. Les autres développements du moteur sont suspendus.
+
+**Réserves ergonomiques du lot 1**, détaillées dans `documentation/RECETTE-LOT1-resultats.md` (INFRA) :
+- avatar replié du bandeau encore atteignable au clavier : correction proposée, non intégrée ;
+- bandeau non contrôlé pendant une séance d'exercices, un mini-test et dans toutes les pages annexes ;
+- validation à l'usage par l'enseignante.
+
 Elle contient :
 - ERGO-03.2 jusqu'à R50 ;
 - ERGO-R51, le guide de bienvenue (Codex) ;
