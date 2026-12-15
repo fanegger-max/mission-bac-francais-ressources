@@ -1,0 +1,210 @@
+{
+  "id": "EXP-ORTH-06",
+  "validation": "explicite avec tolérance majuscule initiale",
+  "questions": [
+    [
+      "Le héros affirme ne rien savoir. […], sa réaction révèle qu’il connaît la vérité.",
+      "Or",
+      "Introduire une objection.",
+      "Or est une conjonction de coordination. On peut ici la remplacer par pourtant."
+    ],
+    [
+      "Le romancier présente un personnage vivant […] des conventions sociales.",
+      "hors",
+      "En dehors de.",
+      "Hors est une préposition. Hors des conventions = en dehors des conventions."
+    ],
+    [
+      "Cette décision paraît imprudente, […] dangereuse.",
+      "voire",
+      "Et même.",
+      "Voire est un adverbe qui introduit un renforcement."
+    ],
+    [
+      "Le lecteur finit par […] dans ce personnage une figure de la révolte.",
+      "voir",
+      "Percevoir, reconnaître.",
+      "Voir est un verbe à l’infinitif, ici introduit par la préposition par."
+    ],
+    [
+      "Le recours au discours direct implique […] le lecteur dans la scène.",
+      "davantage",
+      "Plus.",
+      "Davantage est un adverbe exprimant une quantité supérieure."
+    ],
+    [
+      "Cette stratégie ne présente pas […] décisif pour le personnage.",
+      "d’avantage",
+      "Absence de bénéfice.",
+      "Avantage est un nom commun précédé de la préposition de : pas de bénéfice décisif."
+    ],
+    [
+      "Le poète choisit d’évoquer ses souvenirs […] que de décrire le présent.",
+      "plutôt",
+      "Exprimer une préférence.",
+      "Plutôt que signifie ici au lieu de."
+    ],
+    [
+      "La rencontre avait eu lieu plusieurs années […].",
+      "plus tôt",
+      "À un moment antérieur.",
+      "Plus tôt s’écrit en deux mots. Son contraire est plus tard."
+    ],
+    [
+      "Le personnage ignore […] les conséquences de son geste.",
+      "peut-être",
+      "Probablement.",
+      "Peut-être est un adverbe exprimant une hypothèse. Il comporte un trait d’union."
+    ],
+    [
+      "Ce passage […] rapproché d’un autre extrait du roman.",
+      "peut être",
+      "Exprimer une possibilité avec le verbe pouvoir.",
+      "On peut mettre le verbe à l’imparfait : ce passage pouvait être rapproché."
+    ],
+    [
+      "[…] cette scène soit brève, elle joue un rôle essentiel dans l’intrigue.",
+      "Quoique",
+      "Bien que.",
+      "Quoique s’écrit en un seul mot lorsqu’il signifie bien que."
+    ],
+    [
+      "[…] le héros décide, il devra en assumer les conséquences.",
+      "Quoi que",
+      "Quelle que soit la chose que.",
+      "Quoi que s’écrit en deux mots : quelle que soit la chose qu’il décide."
+    ],
+    [
+      "Le lecteur est […] comprendre progressivement les motivations du narrateur.",
+      "censé",
+      "Supposé.",
+      "Censé signifie supposé. Il est ici suivi d’un infinitif."
+    ],
+    [
+      "La jeune femme formule une proposition […].",
+      "sensée",
+      "Raisonnable.",
+      "Sensé signifie raisonnable. Il s’accorde avec proposition, nom féminin singulier."
+    ],
+    [
+      "Le narrateur consacre […] lignes à l’évocation de son enfance.",
+      "quelques",
+      "Plusieurs.",
+      "Quelques est un déterminant indéfini qui s’accorde avec lignes, au pluriel."
+    ],
+    [
+      "[…] soit la réaction du public, le dramaturge assume ses choix.",
+      "Quelle que",
+      "Exprimer une concession.",
+      "Quelle que s’écrit en deux mots. Quelle s’accorde avec la réaction, féminin singulier."
+    ],
+    [
+      "[…] soient les arguments avancés, cette décision reste contestable.",
+      "Quels que",
+      "Exprimer une concession.",
+      "Quels que s’écrit en deux mots. Quels s’accorde avec les arguments, masculin pluriel."
+    ],
+    [
+      "Le personnage est […] avoir quitté la ville avant l’aube.",
+      "censé",
+      "Supposé.",
+      "Censé signifie supposé, contrairement à sensé qui signifie raisonnable."
+    ],
+    [
+      "Le manuscrit compte […] deux cents pages.",
+      "quelque",
+      "Environ.",
+      "Quelque est ici un adverbe invariable signifiant environ."
+    ],
+    [
+      "L’auteur dénonce une attitude égoïste, […] cruelle.",
+      "voire",
+      "Et même.",
+      "Voire est un adverbe qui permet de renforcer une affirmation."
+    ]
+  ],
+  "rules": [
+    [
+      "or",
+      "Conjonction de coordination introduisant notamment une objection.",
+      "Souvent remplaçable par pourtant."
+    ],
+    [
+      "hors",
+      "Préposition signifiant en dehors de.",
+      "Hors de danger = en dehors du danger."
+    ],
+    [
+      "voire",
+      "Adverbe introduisant un renforcement.",
+      "Et même."
+    ],
+    [
+      "voir",
+      "Verbe à l’infinitif.",
+      "Observer ou apercevoir selon le contexte."
+    ],
+    [
+      "davantage",
+      "Adverbe exprimant une quantité supérieure.",
+      "Plus."
+    ],
+    [
+      "d’avantage",
+      "Préposition de suivie du nom avantage.",
+      "Remplacer avantage par bénéfice."
+    ],
+    [
+      "plutôt",
+      "Adverbe exprimant notamment une préférence.",
+      "De préférence."
+    ],
+    [
+      "plus tôt",
+      "Expression indiquant un moment antérieur.",
+      "Contraire de plus tard."
+    ],
+    [
+      "peut-être",
+      "Adverbe exprimant une incertitude.",
+      "Probablement."
+    ],
+    [
+      "peut être",
+      "Verbe pouvoir suivi du verbe être.",
+      "Pouvait être."
+    ],
+    [
+      "quoique",
+      "Conjonction de subordination concessive.",
+      "Bien que."
+    ],
+    [
+      "quoi que",
+      "Locution signifiant quelle que soit la chose que.",
+      "Quoi qu’il dise = quelle que soit la chose qu’il dise."
+    ],
+    [
+      "censé",
+      "Adjectif signifiant supposé.",
+      "Supposé."
+    ],
+    [
+      "sensé",
+      "Adjectif signifiant raisonnable.",
+      "Raisonnable."
+    ],
+    [
+      "quelque",
+      "Déterminant indéfini ou adverbe.",
+      "Un certain, plusieurs au pluriel, ou environ."
+    ],
+    [
+      "quel que",
+      "Locution concessive suivie du verbe être au subjonctif.",
+      "Quel s’accorde avec le sujet de être."
+    ]
+  ],
+  "maximum": 20,
+  "html": "<section id=\"mbf-exp-orth06\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 6 – Écrire le bon homophone</h3><details><summary>Réviser puis commencer (20 questions)</summary><div data-review style=\"background:white;padding:12px;border-radius:10px\"><h4>Avant de commencer : les règles à retenir</h4><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0\"><div style=\"background:#edf3fc;padding:10px;border-radius:8px\"><strong>or</strong><p>Conjonction de coordination introduisant notamment une objection.</p><p><strong>Astuce :</strong> Souvent remplaçable par pourtant.</p></div><div style=\"background:#eaf5ee;padding:10px;border-radius:8px\"><strong>hors</strong><p>Préposition signifiant en dehors de.</p><p><strong>Astuce :</strong> Hors de danger = en dehors du danger.</p></div></div><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0\"><div style=\"background:#edf3fc;padding:10px;border-radius:8px\"><strong>voire</strong><p>Adverbe introduisant un renforcement.</p><p><strong>Astuce :</strong> Et même.</p></div><div style=\"background:#eaf5ee;padding:10px;border-radius:8px\"><strong>voir</strong><p>Verbe à l’infinitif.</p><p><strong>Astuce :</strong> Observer ou apercevoir selon le contexte.</p></div></div><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0\"><div style=\"background:#edf3fc;padding:10px;border-radius:8px\"><strong>davantage</strong><p>Adverbe exprimant une quantité supérieure.</p><p><strong>Astuce :</strong> Plus.</p></div><div style=\"background:#eaf5ee;padding:10px;border-radius:8px\"><strong>d’avantage</strong><p>Préposition de suivie du nom avantage.</p><p><strong>Astuce :</strong> Remplacer avantage par bénéfice.</p></div></div><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0\"><div style=\"background:#edf3fc;padding:10px;border-radius:8px\"><strong>plutôt</strong><p>Adverbe exprimant notamment une préférence.</p><p><strong>Astuce :</strong> De préférence.</p></div><div style=\"background:#eaf5ee;padding:10px;border-radius:8px\"><strong>plus tôt</strong><p>Expression indiquant un moment antérieur.</p><p><strong>Astuce :</strong> Contraire de plus tard.</p></div></div><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0\"><div style=\"background:#edf3fc;padding:10px;border-radius:8px\"><strong>peut-être</strong><p>Adverbe exprimant une incertitude.</p><p><strong>Astuce :</strong> Probablement.</p></div><div style=\"background:#eaf5ee;padding:10px;border-radius:8px\"><strong>peut être</strong><p>Verbe pouvoir suivi du verbe être.</p><p><strong>Astuce :</strong> Pouvait être.</p></div></div><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0\"><div style=\"background:#edf3fc;padding:10px;border-radius:8px\"><strong>quoique</strong><p>Conjonction de subordination concessive.</p><p><strong>Astuce :</strong> Bien que.</p></div><div style=\"background:#eaf5ee;padding:10px;border-radius:8px\"><strong>quoi que</strong><p>Locution signifiant quelle que soit la chose que.</p><p><strong>Astuce :</strong> Quoi qu’il dise = quelle que soit la chose qu’il dise.</p></div></div><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0\"><div style=\"background:#edf3fc;padding:10px;border-radius:8px\"><strong>censé</strong><p>Adjectif signifiant supposé.</p><p><strong>Astuce :</strong> Supposé.</p></div><div style=\"background:#eaf5ee;padding:10px;border-radius:8px\"><strong>sensé</strong><p>Adjectif signifiant raisonnable.</p><p><strong>Astuce :</strong> Raisonnable.</p></div></div><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0\"><div style=\"background:#edf3fc;padding:10px;border-radius:8px\"><strong>quelque</strong><p>Déterminant indéfini ou adverbe.</p><p><strong>Astuce :</strong> Un certain, plusieurs au pluriel, ou environ.</p></div><div style=\"background:#eaf5ee;padding:10px;border-radius:8px\"><strong>quel que</strong><p>Locution concessive suivie du verbe être au subjonctif.</p><p><strong>Astuce :</strong> Quel s’accorde avec le sujet de être.</p></div></div><button type=\"button\" data-start>J’ai révisé — Commencer l’exercice</button></div><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px\" hidden></div><button type=\"button\" data-reset hidden>Recommencer</button></details><script>(()=>{const r=document.getElementById('mbf-exp-orth06'),s=r.querySelector('[data-stage]'),review=r.querySelector('[data-review]'),reset=r.querySelector('[data-reset]'),q=[[\"Le héros affirme ne rien savoir. […], sa réaction révèle qu’il connaît la vérité.\",\"Or\",\"Introduire une objection.\",\"Or est une conjonction de coordination. On peut ici la remplacer par pourtant.\"],[\"Le romancier présente un personnage vivant […] des conventions sociales.\",\"hors\",\"En dehors de.\",\"Hors est une préposition. Hors des conventions = en dehors des conventions.\"],[\"Cette décision paraît imprudente, […] dangereuse.\",\"voire\",\"Et même.\",\"Voire est un adverbe qui introduit un renforcement.\"],[\"Le lecteur finit par […] dans ce personnage une figure de la révolte.\",\"voir\",\"Percevoir, reconnaître.\",\"Voir est un verbe à l’infinitif, ici introduit par la préposition par.\"],[\"Le recours au discours direct implique […] le lecteur dans la scène.\",\"davantage\",\"Plus.\",\"Davantage est un adverbe exprimant une quantité supérieure.\"],[\"Cette stratégie ne présente pas […] décisif pour le personnage.\",\"d’avantage\",\"Absence de bénéfice.\",\"Avantage est un nom commun précédé de la préposition de : pas de bénéfice décisif.\"],[\"Le poète choisit d’évoquer ses souvenirs […] que de décrire le présent.\",\"plutôt\",\"Exprimer une préférence.\",\"Plutôt que signifie ici au lieu de.\"],[\"La rencontre avait eu lieu plusieurs années […].\",\"plus tôt\",\"À un moment antérieur.\",\"Plus tôt s’écrit en deux mots. Son contraire est plus tard.\"],[\"Le personnage ignore […] les conséquences de son geste.\",\"peut-être\",\"Probablement.\",\"Peut-être est un adverbe exprimant une hypothèse. Il comporte un trait d’union.\"],[\"Ce passage […] rapproché d’un autre extrait du roman.\",\"peut être\",\"Exprimer une possibilité avec le verbe pouvoir.\",\"On peut mettre le verbe à l’imparfait : ce passage pouvait être rapproché.\"],[\"[…] cette scène soit brève, elle joue un rôle essentiel dans l’intrigue.\",\"Quoique\",\"Bien que.\",\"Quoique s’écrit en un seul mot lorsqu’il signifie bien que.\"],[\"[…] le héros décide, il devra en assumer les conséquences.\",\"Quoi que\",\"Quelle que soit la chose que.\",\"Quoi que s’écrit en deux mots : quelle que soit la chose qu’il décide.\"],[\"Le lecteur est […] comprendre progressivement les motivations du narrateur.\",\"censé\",\"Supposé.\",\"Censé signifie supposé. Il est ici suivi d’un infinitif.\"],[\"La jeune femme formule une proposition […].\",\"sensée\",\"Raisonnable.\",\"Sensé signifie raisonnable. Il s’accorde avec proposition, nom féminin singulier.\"],[\"Le narrateur consacre […] lignes à l’évocation de son enfance.\",\"quelques\",\"Plusieurs.\",\"Quelques est un déterminant indéfini qui s’accorde avec lignes, au pluriel.\"],[\"[…] soit la réaction du public, le dramaturge assume ses choix.\",\"Quelle que\",\"Exprimer une concession.\",\"Quelle que s’écrit en deux mots. Quelle s’accorde avec la réaction, féminin singulier.\"],[\"[…] soient les arguments avancés, cette décision reste contestable.\",\"Quels que\",\"Exprimer une concession.\",\"Quels que s’écrit en deux mots. Quels s’accorde avec les arguments, masculin pluriel.\"],[\"Le personnage est […] avoir quitté la ville avant l’aube.\",\"censé\",\"Supposé.\",\"Censé signifie supposé, contrairement à sensé qui signifie raisonnable.\"],[\"Le manuscrit compte […] deux cents pages.\",\"quelque\",\"Environ.\",\"Quelque est ici un adverbe invariable signifiant environ.\"],[\"L’auteur dénonce une attitude égoïste, […] cruelle.\",\"voire\",\"Et même.\",\"Voire est un adverbe qui permet de renforcer une affirmation.\"]];let order,i,score,miss;const norm=x=>x.normalize('NFC').trim().replace(/[’‘]/g,\"'\").replace(/\\s+/g,' ');function sh(a){a=a.slice();for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a}function el(t,v,p=s){let e=document.createElement(t);e.textContent=v;p.appendChild(e);return e}function btn(t,f){let b=el('button',t);b.type='button';b.onclick=f;b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 0';return b}function show(){s.replaceChildren();if(i===q.length){el('h4','Résultat : '+score+'/'+q.length);if(miss.length)el('h4','Mes mots à revoir');miss.forEach(([x,a])=>{el('p',a+' → '+x[1]);el('p',x[3])});return}const x=q[order[i]];el('p','Question '+(i+1)+'/'+q.length+' — Score : '+score+'/'+i);let p=el('progress','');p.max=q.length;p.value=i;el('p','Complète la phrase en écrivant le mot ou l’expression correspondant à l’indice. Toute erreur d’orthographe sera sanctionnée : 0 point. Vérifie aussi les accents et traits d’union.');const phrase=el('p',x[0]);el('p','Indice : '+x[2]);const label=el('label','Ta réponse');label.htmlFor='mbf-exp-orth06-input';const a=el('input','');a.id='mbf-exp-orth06-input';a.type='text';a.autocomplete='off';a.autocapitalize='off';a.spellcheck=false;a.setAttribute('autocorrect','off');a.style.cssText='display:block;width:100%;box-sizing:border-box;padding:10px;margin:8px 0';a.oninput=()=>{phrase.textContent=x[0].replace('[…]',()=>a.value||'…………');go.disabled=!a.value.trim()};const go=btn('Vérifier mon orthographe',()=>{go.disabled=true;a.disabled=true;const ok=norm(a.value).replace(/^./u,c=>c.toLowerCase())===norm(x[1]).replace(/^./u,c=>c.toLowerCase());if(ok)score++;else miss.push([x,a.value]);p.value=i+1;el('strong',ok?'Orthographe correcte : +1 point':'Orthographe incorrecte : 0 point');if(!ok)el('p','Ta réponse : '+a.value);el('p','Orthographe attendue : '+x[1]).style.color='#28744b';el('p',x[3]);el('p',x[0].replace('[…]',x[1]));btn(i===q.length-1?'Voir mon bilan':'Question suivante',()=>{i++;show()})});go.disabled=true}function prep(){review.hidden=false;s.hidden=true;reset.hidden=true;s.replaceChildren()}review.querySelector('[data-start]').onclick=()=>{order=sh(q.map((_,j)=>j));i=score=0;miss=[];review.hidden=true;s.hidden=false;reset.hidden=false;show()};reset.onclick=prep;prep()})();</script></section>"
+}
