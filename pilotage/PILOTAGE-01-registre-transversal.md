@@ -812,3 +812,14 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - VERS-07, VERS-08B et VERS-09 en aperçu.
 
 **Aucune fusion vers les branches de production et aucune mise en ligne.**
+
+## FICHE-02F — Anomalie d'impression en production, correction prête (15 décembre 2026)
+
+- **Constat :** une fiche à peine commencée s'imprimait sur 10 pages dans l'outil public (`bb2f581`). Les corrections de Codex y étaient bien présentes, mais leur calcul de débordement était faux pour tout texte avec retours à la ligne automatiques.
+- **Correction :** branche `fiche-02/impression-critique` `b77f073` du dépôt des révisions, issue de `main`. Le cas réel tient sur une page A4 paysage en 11 pt.
+- **Contrôles :** cas réels 36/36, banc Codex 30/30, fiches enregistrées 4/4, import 20/20 ; PDF Edge, Chrome et Firefox contrôlés.
+- **Non vérifiés :** Microsoft Print to PDF et impression physique.
+- **Laboratoire :** non modifié. Il a le même défaut, car ses pages annexes sont épinglées sur `bb2f581`.
+- **En attente :** essai puis accord explicite de l'enseignante avant publication. Détail : [FICHE-02](chantiers/FICHE-02.md).
+
+**Aucune fusion, aucune mise en ligne.**
