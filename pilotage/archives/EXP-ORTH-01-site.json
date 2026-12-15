@@ -1,0 +1,198 @@
+{
+  "id": "EXP-ORTH-01",
+  "validation": "explicite",
+  "questions": [
+    [
+      "Le poète dénonce […] les inégalités sociales.",
+      [
+        "notament",
+        "notamment",
+        "nottamment"
+      ],
+      1,
+      "Un seul t et deux m."
+    ],
+    [
+      "[…] des personnages refusent cette décision.",
+      [
+        "La pluspart",
+        "La plupart",
+        "Laplupart"
+      ],
+      1,
+      "La plupart s’écrit en deux mots, sans s après plu."
+    ],
+    [
+      "[…] les arguments avancés, certains sont peu convaincants.",
+      [
+        "Parmis",
+        "Parmit",
+        "Parmi"
+      ],
+      2,
+      "Parmi ne prend pas de s final."
+    ],
+    [
+      "[…] ses efforts, le héros ne parvient pas à convaincre son entourage.",
+      [
+        "Malgré",
+        "Malgrés",
+        "Malgrè"
+      ],
+      0,
+      "Malgré se termine par é, sans s."
+    ],
+    [
+      "Le narrateur conserve […] une certaine distance.",
+      [
+        "toujour",
+        "toujours",
+        "toujoure"
+      ],
+      1,
+      "Toujours prend un s final."
+    ],
+    [
+      "[…], cette décision peut sembler injuste.",
+      [
+        "Certe",
+        "Cèrtes",
+        "Certes"
+      ],
+      2,
+      "Certes prend un s final."
+    ],
+    [
+      "Tous les personnages acceptent cette proposition, […] le narrateur.",
+      [
+        "hormis",
+        "hormi",
+        "hormit"
+      ],
+      0,
+      "Hormis prend un s final, contrairement à parmi."
+    ],
+    [
+      "Cette interprétation reste […] discutable.",
+      [
+        "néanmoin",
+        "néanmoins",
+        "néanmois"
+      ],
+      1,
+      "Néanmoins se termine comme moins."
+    ],
+    [
+      "Le personnage paraît sincère. […], son comportement suscite des interrogations.",
+      [
+        "Cepandant",
+        "Cépendant",
+        "Cependant"
+      ],
+      2,
+      "Cependant s’écrit avec un e après le p, comme pendant."
+    ],
+    [
+      "Le texte aborde […] la question de la liberté.",
+      [
+        "égallement",
+        "égalemant",
+        "également"
+      ],
+      2,
+      "Égale + ment."
+    ],
+    [
+      "Le narrateur décrit […] les circonstances de cette rencontre.",
+      [
+        "précisément",
+        "précisemment",
+        "précisèment"
+      ],
+      0,
+      "Un accent aigu avant -ment."
+    ],
+    [
+      "Cette opposition joue […] un rôle essentiel dans le récit.",
+      [
+        "évidement",
+        "évidemment",
+        "évidammment"
+      ],
+      1,
+      "Évident donne évidemment : -ent devient généralement -emment."
+    ],
+    [
+      "Le personnage renonce […] à son projet.",
+      [
+        "finallement",
+        "finalemant",
+        "finalement"
+      ],
+      2,
+      "Finale + ment : un seul l."
+    ],
+    [
+      "Le narrateur intervient […] pour commenter les événements (au sens de « parfois »).",
+      [
+        "quelquefois",
+        "quelques fois",
+        "quelque-fois"
+      ],
+      0,
+      "Quelquefois signifie parfois ; quelques fois signifie un petit nombre de fois."
+    ],
+    [
+      "Le héros découvre […] la véritable intention de son adversaire.",
+      [
+        "malheuresement",
+        "malheureusement",
+        "malheureusment"
+      ],
+      1,
+      "Malheureuse + ment."
+    ],
+    [
+      "[…], cette expérience transforme profondément le personnage.",
+      [
+        "Quoiqu’il en soit",
+        "Quoi qu’il en soie",
+        "Quoi qu’il en soit"
+      ],
+      2,
+      "Quoi que en deux mots ; soit est le subjonctif de être."
+    ],
+    [
+      "Le premier personnage se montre généreux. […], le second agit par intérêt.",
+      [
+        "En revanche",
+        "En revenche",
+        "En-revanche"
+      ],
+      0,
+      "Deux mots ; revanche comporte un a."
+    ],
+    [
+      "Cette hypothèse paraît […] convaincante.",
+      [
+        "tout à fais",
+        "tout à fait",
+        "tout-à-fait"
+      ],
+      1,
+      "Trois mots sans traits d’union ; t final."
+    ],
+    [
+      "Le récit adopte un ordre chronologique, […] qu’il présente les événements dans leur succession temporelle.",
+      [
+        "c’est à dire",
+        "c’est-à-dire",
+        "c’est-à dire"
+      ],
+      1,
+      "Deux traits d’union."
+    ]
+  ],
+  "maximum": 19,
+  "html": "<section id=\"mbf-exp-orth01\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 1 – Les mots et expressions à maîtriser</h3><details><summary>Commencer l’exercice (19 questions)</summary><p>Choisis la forme correctement orthographiée.</p><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(()=>{const r=document.getElementById('mbf-exp-orth01'),s=r.querySelector('[data-stage]'),q=[[\"Le poète dénonce […] les inégalités sociales.\",[\"notament\",\"notamment\",\"nottamment\"],1,\"Un seul t et deux m.\"],[\"[…] des personnages refusent cette décision.\",[\"La pluspart\",\"La plupart\",\"Laplupart\"],1,\"La plupart s’écrit en deux mots, sans s après plu.\"],[\"[…] les arguments avancés, certains sont peu convaincants.\",[\"Parmis\",\"Parmit\",\"Parmi\"],2,\"Parmi ne prend pas de s final.\"],[\"[…] ses efforts, le héros ne parvient pas à convaincre son entourage.\",[\"Malgré\",\"Malgrés\",\"Malgrè\"],0,\"Malgré se termine par é, sans s.\"],[\"Le narrateur conserve […] une certaine distance.\",[\"toujour\",\"toujours\",\"toujoure\"],1,\"Toujours prend un s final.\"],[\"[…], cette décision peut sembler injuste.\",[\"Certe\",\"Cèrtes\",\"Certes\"],2,\"Certes prend un s final.\"],[\"Tous les personnages acceptent cette proposition, […] le narrateur.\",[\"hormis\",\"hormi\",\"hormit\"],0,\"Hormis prend un s final, contrairement à parmi.\"],[\"Cette interprétation reste […] discutable.\",[\"néanmoin\",\"néanmoins\",\"néanmois\"],1,\"Néanmoins se termine comme moins.\"],[\"Le personnage paraît sincère. […], son comportement suscite des interrogations.\",[\"Cepandant\",\"Cépendant\",\"Cependant\"],2,\"Cependant s’écrit avec un e après le p, comme pendant.\"],[\"Le texte aborde […] la question de la liberté.\",[\"égallement\",\"égalemant\",\"également\"],2,\"Égale + ment.\"],[\"Le narrateur décrit […] les circonstances de cette rencontre.\",[\"précisément\",\"précisemment\",\"précisèment\"],0,\"Un accent aigu avant -ment.\"],[\"Cette opposition joue […] un rôle essentiel dans le récit.\",[\"évidement\",\"évidemment\",\"évidammment\"],1,\"Évident donne évidemment : -ent devient généralement -emment.\"],[\"Le personnage renonce […] à son projet.\",[\"finallement\",\"finalemant\",\"finalement\"],2,\"Finale + ment : un seul l.\"],[\"Le narrateur intervient […] pour commenter les événements (au sens de « parfois »).\",[\"quelquefois\",\"quelques fois\",\"quelque-fois\"],0,\"Quelquefois signifie parfois ; quelques fois signifie un petit nombre de fois.\"],[\"Le héros découvre […] la véritable intention de son adversaire.\",[\"malheuresement\",\"malheureusement\",\"malheureusment\"],1,\"Malheureuse + ment.\"],[\"[…], cette expérience transforme profondément le personnage.\",[\"Quoiqu’il en soit\",\"Quoi qu’il en soie\",\"Quoi qu’il en soit\"],2,\"Quoi que en deux mots ; soit est le subjonctif de être.\"],[\"Le premier personnage se montre généreux. […], le second agit par intérêt.\",[\"En revanche\",\"En revenche\",\"En-revanche\"],0,\"Deux mots ; revanche comporte un a.\"],[\"Cette hypothèse paraît […] convaincante.\",[\"tout à fais\",\"tout à fait\",\"tout-à-fait\"],1,\"Trois mots sans traits d’union ; t final.\"],[\"Le récit adopte un ordre chronologique, […] qu’il présente les événements dans leur succession temporelle.\",[\"c’est à dire\",\"c’est-à-dire\",\"c’est-à dire\"],1,\"Deux traits d’union.\"]];let order,i,score,miss;function sh(a){a=a.slice();for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a}function el(t,v,p=s){let e=document.createElement(t);e.textContent=v;p.appendChild(e);return e}function btn(t,f){let b=el('button',t);b.type='button';b.onclick=f;b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 0';return b}function show(){s.replaceChildren();if(i===q.length){el('h4','Résultat : '+score+'/'+q.length);miss.forEach(x=>{el('strong',x[1][x[2]]);el('p',x[3])});return}const x=q[order[i]];let a=-1;el('p','Question '+(i+1)+'/'+q.length+' — Score : '+score+'/'+i);let p=el('progress','');p.max=q.length;p.value=i;const phrase=el('p',x[0]);const fs=el('fieldset','');const ins=[];sh([0,1,2]).forEach(j=>{let l=el('label','',fs);l.style.display='block';let b=document.createElement('input');b.type='radio';b.name='mbf-exp-orth01-choice';l.appendChild(b);l.appendChild(document.createTextNode(' '+x[1][j]));ins.push([j,b,l]);b.onchange=()=>{a=j;phrase.textContent=x[0].replace('[…]',x[1][j]);go.disabled=false}});const go=btn('Vérifier ma réponse',()=>{go.disabled=true;ins.forEach(([j,b,l])=>{b.disabled=true;l.style.background=j===x[2]?'#e0f1e7':j===a?'#fee2e2':''});if(a===x[2])score++;else miss.push(x);p.value=i+1;el('strong',a===x[2]?'Bonne réponse !':'À revoir : '+x[1][x[2]]);el('p',x[3]);el('p',x[0].replace('[…]',x[1][x[2]]));btn(i===q.length-1?'Voir mon bilan':'Question suivante',()=>{i++;show()})});go.disabled=true}function reset(){order=sh(q.map((_,j)=>j));i=score=0;miss=[];show()}r.querySelector('[data-reset]').onclick=reset;reset()})();</script></section>"
+}
