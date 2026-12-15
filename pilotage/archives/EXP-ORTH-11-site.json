@@ -1,0 +1,274 @@
+{
+  "id": "EXP-ORTH-11",
+  "validation": "explicite",
+  "questions": [
+    [
+      "Les deux protagonistes sont […] dans des circonstances mystérieuses.",
+      [
+        "disparu",
+        "disparus",
+        "disparues"
+      ],
+      1,
+      0,
+      "Les deux protagonistes",
+      "masculin pluriel",
+      "Avec être, le participe passé s’accorde avec le sujet."
+    ],
+    [
+      "Les lettres que le héros a […] témoignent de sa solitude.",
+      [
+        "écrit",
+        "écrits",
+        "écrites"
+      ],
+      2,
+      1,
+      "que (les lettres)",
+      "féminin pluriel",
+      "Le COD que reprend les lettres et précède le participe passé."
+    ],
+    [
+      "Les spectateurs ont longuement […].",
+      [
+        "applaudi",
+        "applaudis",
+        "applaudies"
+      ],
+      0,
+      3,
+      "Aucun COD",
+      "invariable",
+      "Le verbe applaudir est ici employé sans COD."
+    ],
+    [
+      "Les héroïnes ont […] les conventions sociales.",
+      [
+        "transgressé",
+        "transgressées",
+        "transgressés"
+      ],
+      0,
+      2,
+      "les conventions sociales",
+      "invariable",
+      "Le COD est placé après le participe passé : il n’y a pas d’accord."
+    ],
+    [
+      "Les dernières répliques sont […] à voix basse.",
+      [
+        "prononcé",
+        "prononcées",
+        "prononcés"
+      ],
+      1,
+      0,
+      "Les dernières répliques",
+      "féminin pluriel",
+      "Dans cette construction passive, le participe passé s’accorde avec le sujet."
+    ],
+    [
+      "La promesse qu’il a […] engage son avenir.",
+      [
+        "fait",
+        "faite",
+        "faits"
+      ],
+      1,
+      1,
+      "qu’ (la promesse)",
+      "féminin singulier",
+      "Le pronom relatif qu’ est COD et reprend la promesse."
+    ],
+    [
+      "Les personnages ont […] pendant plusieurs heures.",
+      [
+        "marché",
+        "marchés",
+        "marchées"
+      ],
+      0,
+      3,
+      "Aucun COD",
+      "invariable",
+      "Pendant plusieurs heures est un complément circonstanciel de durée, et non un COD."
+    ],
+    [
+      "La jeune femme est […] avant la fin de la représentation.",
+      [
+        "parti",
+        "partie",
+        "parties"
+      ],
+      1,
+      0,
+      "La jeune femme",
+      "féminin singulier",
+      "Le participe passé employé avec être s’accorde avec le sujet."
+    ],
+    [
+      "Le romancier a […] plusieurs intrigues secondaires.",
+      [
+        "introduit",
+        "introduite",
+        "introduites"
+      ],
+      0,
+      2,
+      "plusieurs intrigues secondaires",
+      "invariable",
+      "Le COD suit le participe passé : introduit reste invariable."
+    ],
+    [
+      "Ces accusations, le magistrat les a finalement […].",
+      [
+        "rejeté",
+        "rejetés",
+        "rejetées"
+      ],
+      2,
+      1,
+      "les (ces accusations)",
+      "féminin pluriel",
+      "Le pronom personnel les est COD et précède le participe passé."
+    ],
+    [
+      "Les deux frères sont […] au village après plusieurs années d’absence.",
+      [
+        "revenu",
+        "revenus",
+        "revenues"
+      ],
+      1,
+      0,
+      "Les deux frères",
+      "masculin pluriel",
+      "Le participe passé s’accorde avec le sujet les deux frères."
+    ],
+    [
+      "Les arguments qu’a […] cet avocat ont convaincu le jury.",
+      [
+        "développé",
+        "développés",
+        "développées"
+      ],
+      1,
+      1,
+      "qu’ (les arguments)",
+      "masculin pluriel",
+      "Le COD précède le participe passé, même si le sujet cet avocat est inversé."
+    ],
+    [
+      "La foule a […] des slogans révolutionnaires.",
+      [
+        "scandé",
+        "scandée",
+        "scandés"
+      ],
+      0,
+      2,
+      "des slogans révolutionnaires",
+      "invariable",
+      "Le COD est placé après le participe passé."
+    ],
+    [
+      "Les voyageuses sont […] dans une auberge isolée.",
+      [
+        "descendu",
+        "descendus",
+        "descendues"
+      ],
+      2,
+      0,
+      "Les voyageuses",
+      "féminin pluriel",
+      "Descendre est ici employé avec être : accord avec le sujet."
+    ],
+    [
+      "Les deux adversaires ont longuement […].",
+      [
+        "hésité",
+        "hésités",
+        "hésitées"
+      ],
+      0,
+      3,
+      "Aucun COD",
+      "invariable",
+      "Longuement est un adverbe. Le verbe n’a pas de COD."
+    ],
+    [
+      "Cette injustice, le poète l’a […] avec véhémence.",
+      [
+        "dénoncé",
+        "dénoncée",
+        "dénoncés"
+      ],
+      1,
+      1,
+      "l’ (cette injustice)",
+      "féminin singulier",
+      "Le pronom l’ reprend cette injustice et précède le participe passé."
+    ],
+    [
+      "Les auteurs ont […] de nouvelles formes poétiques.",
+      [
+        "inventé",
+        "inventées",
+        "inventés"
+      ],
+      0,
+      2,
+      "de nouvelles formes poétiques",
+      "invariable",
+      "Le COD suit le participe passé : celui-ci ne s’accorde pas."
+    ],
+    [
+      "La réputation du personnage est […] par cette révélation.",
+      [
+        "détruit",
+        "détruite",
+        "détruites"
+      ],
+      1,
+      0,
+      "La réputation du personnage",
+      "féminin singulier",
+      "Dans cette construction passive, le participe passé s’accorde avec réputation, noyau du sujet."
+    ],
+    [
+      "Quelles décisions le souverain a-t-il […] ?",
+      [
+        "pris",
+        "prise",
+        "prises"
+      ],
+      2,
+      1,
+      "Quelles décisions",
+      "féminin pluriel",
+      "Le groupe nominal interrogatif quelles décisions est COD et précède le participe passé."
+    ],
+    [
+      "Les vérités que le narrateur nous a […] bouleversent notre lecture du roman.",
+      [
+        "révélé",
+        "révélés",
+        "révélées"
+      ],
+      2,
+      1,
+      "que (les vérités)",
+      "féminin pluriel",
+      "Que est COD et reprend les vérités. Nous est COI : le narrateur révèle des vérités à quelqu’un."
+    ]
+  ],
+  "rules": [
+    "Accord avec le sujet",
+    "Accord avec le COD placé avant",
+    "Pas d’accord : COD placé après",
+    "Pas d’accord : absence de COD"
+  ],
+  "maximum": 40,
+  "html": "<section id=\"mbf-exp-orth11\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 11 – L’accord du participe passé avec être et avoir</h3><details><summary>Réviser puis commencer (20 questions)</summary><div data-review style=\"background:white;padding:12px;border-radius:10px\"><h4>Les règles essentielles</h4><p><strong>ÊTRE :</strong> accord avec le sujet (hors cas particuliers des verbes pronominaux).</p><p>Les comédiennes → sont arrivées (féminin pluriel).</p><p style=\"color:#a33b3b\"><strong>AVOIR : le participe passé ne s’accorde JAMAIS avec le sujet.</strong></p><p>Il s’accorde uniquement avec le COD placé avant le participe passé, dans les cas étudiés ici.</p><p><strong>COD après :</strong> Les comédiennes ont joué cette scène. Pas d’accord.</p><p><strong>COD avant :</strong> Cette scène, les comédiennes l’ont jouée. Accord avec l’ (cette scène).</p><p><strong>Sans COD :</strong> Les comédiennes ont joué pendant deux heures. Pas d’accord.</p><svg viewBox=\"0 0 340 240\" width=\"100%\" role=\"img\" aria-label=\"Être : accord sujet. Avoir : accord COD avant uniquement.\"><g font-size=\"12\" text-anchor=\"middle\"><rect x=\"85\" y=\"5\" width=\"170\" height=\"32\" rx=\"6\" fill=\"#e3eefb\"/><text x=\"170\" y=\"25\" fill=\"#285c98\">Quel est l’auxiliaire ?</text><path d=\"M170 37 V50 H65 V62 M170 50 H247 V62\" fill=\"none\" stroke=\"#777\"/><rect x=\"5\" y=\"62\" width=\"120\" height=\"30\" rx=\"6\" fill=\"#e3eefb\"/><text x=\"65\" y=\"81\" fill=\"#285c98\">ÊTRE</text><rect x=\"160\" y=\"62\" width=\"175\" height=\"30\" rx=\"6\" fill=\"#fff0d9\"/><text x=\"247\" y=\"81\" fill=\"#995b16\">AVOIR</text><path d=\"M65 92 V108 M247 92 V108\" stroke=\"#777\"/><rect x=\"5\" y=\"108\" width=\"120\" height=\"42\" rx=\"6\" fill=\"#e0f1e7\"/><text x=\"65\" y=\"125\" fill=\"#286648\">Accord avec</text><text x=\"65\" y=\"140\" fill=\"#286648\">le sujet</text><rect x=\"160\" y=\"108\" width=\"175\" height=\"42\" rx=\"6\" fill=\"#fff0d9\"/><text x=\"247\" y=\"125\" fill=\"#995b16\">COD placé avant</text><text x=\"247\" y=\"140\" fill=\"#995b16\">le participe passé ?</text><path d=\"M247 150 V163 H177 V192 M247 163 H291 V192\" fill=\"none\" stroke=\"#777\"/><text x=\"177\" y=\"184\" fill=\"#286648\">OUI</text><text x=\"291\" y=\"184\" fill=\"#a33b3b\">NON</text><rect x=\"120\" y=\"192\" width=\"114\" height=\"42\" rx=\"6\" fill=\"#e0f1e7\"/><text x=\"177\" y=\"210\" fill=\"#286648\">Accord avec</text><text x=\"177\" y=\"225\" fill=\"#286648\">le COD</text><rect x=\"247\" y=\"192\" width=\"88\" height=\"42\" rx=\"6\" fill=\"#fbe4e4\"/><text x=\"291\" y=\"210\" fill=\"#a33b3b\">Pas</text><text x=\"291\" y=\"225\" fill=\"#a33b3b\">d’accord</text></g></svg><button type=\"button\" data-start>J’ai révisé — Commencer l’exercice</button></div><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px\" hidden></div><button type=\"button\" data-reset hidden>Réviser et recommencer</button></details><script>(()=>{const r=document.getElementById('mbf-exp-orth11'),s=r.querySelector('[data-stage]'),review=r.querySelector('[data-review]'),reset=r.querySelector('[data-reset]'),q=[[\"Les deux protagonistes sont […] dans des circonstances mystérieuses.\",[\"disparu\",\"disparus\",\"disparues\"],1,0,\"Les deux protagonistes\",\"masculin pluriel\",\"Avec être, le participe passé s’accorde avec le sujet.\"],[\"Les lettres que le héros a […] témoignent de sa solitude.\",[\"écrit\",\"écrits\",\"écrites\"],2,1,\"que (les lettres)\",\"féminin pluriel\",\"Le COD que reprend les lettres et précède le participe passé.\"],[\"Les spectateurs ont longuement […].\",[\"applaudi\",\"applaudis\",\"applaudies\"],0,3,\"Aucun COD\",\"invariable\",\"Le verbe applaudir est ici employé sans COD.\"],[\"Les héroïnes ont […] les conventions sociales.\",[\"transgressé\",\"transgressées\",\"transgressés\"],0,2,\"les conventions sociales\",\"invariable\",\"Le COD est placé après le participe passé : il n’y a pas d’accord.\"],[\"Les dernières répliques sont […] à voix basse.\",[\"prononcé\",\"prononcées\",\"prononcés\"],1,0,\"Les dernières répliques\",\"féminin pluriel\",\"Dans cette construction passive, le participe passé s’accorde avec le sujet.\"],[\"La promesse qu’il a […] engage son avenir.\",[\"fait\",\"faite\",\"faits\"],1,1,\"qu’ (la promesse)\",\"féminin singulier\",\"Le pronom relatif qu’ est COD et reprend la promesse.\"],[\"Les personnages ont […] pendant plusieurs heures.\",[\"marché\",\"marchés\",\"marchées\"],0,3,\"Aucun COD\",\"invariable\",\"Pendant plusieurs heures est un complément circonstanciel de durée, et non un COD.\"],[\"La jeune femme est […] avant la fin de la représentation.\",[\"parti\",\"partie\",\"parties\"],1,0,\"La jeune femme\",\"féminin singulier\",\"Le participe passé employé avec être s’accorde avec le sujet.\"],[\"Le romancier a […] plusieurs intrigues secondaires.\",[\"introduit\",\"introduite\",\"introduites\"],0,2,\"plusieurs intrigues secondaires\",\"invariable\",\"Le COD suit le participe passé : introduit reste invariable.\"],[\"Ces accusations, le magistrat les a finalement […].\",[\"rejeté\",\"rejetés\",\"rejetées\"],2,1,\"les (ces accusations)\",\"féminin pluriel\",\"Le pronom personnel les est COD et précède le participe passé.\"],[\"Les deux frères sont […] au village après plusieurs années d’absence.\",[\"revenu\",\"revenus\",\"revenues\"],1,0,\"Les deux frères\",\"masculin pluriel\",\"Le participe passé s’accorde avec le sujet les deux frères.\"],[\"Les arguments qu’a […] cet avocat ont convaincu le jury.\",[\"développé\",\"développés\",\"développées\"],1,1,\"qu’ (les arguments)\",\"masculin pluriel\",\"Le COD précède le participe passé, même si le sujet cet avocat est inversé.\"],[\"La foule a […] des slogans révolutionnaires.\",[\"scandé\",\"scandée\",\"scandés\"],0,2,\"des slogans révolutionnaires\",\"invariable\",\"Le COD est placé après le participe passé.\"],[\"Les voyageuses sont […] dans une auberge isolée.\",[\"descendu\",\"descendus\",\"descendues\"],2,0,\"Les voyageuses\",\"féminin pluriel\",\"Descendre est ici employé avec être : accord avec le sujet.\"],[\"Les deux adversaires ont longuement […].\",[\"hésité\",\"hésités\",\"hésitées\"],0,3,\"Aucun COD\",\"invariable\",\"Longuement est un adverbe. Le verbe n’a pas de COD.\"],[\"Cette injustice, le poète l’a […] avec véhémence.\",[\"dénoncé\",\"dénoncée\",\"dénoncés\"],1,1,\"l’ (cette injustice)\",\"féminin singulier\",\"Le pronom l’ reprend cette injustice et précède le participe passé.\"],[\"Les auteurs ont […] de nouvelles formes poétiques.\",[\"inventé\",\"inventées\",\"inventés\"],0,2,\"de nouvelles formes poétiques\",\"invariable\",\"Le COD suit le participe passé : celui-ci ne s’accorde pas.\"],[\"La réputation du personnage est […] par cette révélation.\",[\"détruit\",\"détruite\",\"détruites\"],1,0,\"La réputation du personnage\",\"féminin singulier\",\"Dans cette construction passive, le participe passé s’accorde avec réputation, noyau du sujet.\"],[\"Quelles décisions le souverain a-t-il […] ?\",[\"pris\",\"prise\",\"prises\"],2,1,\"Quelles décisions\",\"féminin pluriel\",\"Le groupe nominal interrogatif quelles décisions est COD et précède le participe passé.\"],[\"Les vérités que le narrateur nous a […] bouleversent notre lecture du roman.\",[\"révélé\",\"révélés\",\"révélées\"],2,1,\"que (les vérités)\",\"féminin pluriel\",\"Que est COD et reprend les vérités. Nous est COI : le narrateur révèle des vérités à quelqu’un.\"]],rules=[\"Accord avec le sujet\",\"Accord avec le COD placé avant\",\"Pas d’accord : COD placé après\",\"Pas d’accord : absence de COD\"];let order,i,score,miss,byType;function sh(a){a=a.slice();for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a}function el(t,v,p=s){let e=document.createElement(t);e.textContent=v;p.appendChild(e);return e}function btn(t,f){let b=el('button',t);b.type='button';b.onclick=f;b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 0';return b}function show(){s.replaceChildren();if(i===q.length){el('h4','Résultat : '+score+'/'+(q.length*2));el('h4','Bilan par compétence');rules.forEach((t,k)=>el('p',t+' : '+(byType[k]||0)+'/'+(2*q.filter(x=>x[3]===k).length)));el('p',miss.length?'Les accords à revoir':'Bravo !');miss.forEach(x=>{el('strong',x[0].replace('[…]',x[1][x[2]]));el('p',x[6])});return}const x=q[order[i]],a=[-1,-1],ins=[];el('p','Question '+(i+1)+'/'+q.length+' — Score : '+score+'/'+(i*2));let p=el('progress','');p.max=q.length;p.value=i;const phrase=el('p',x[0]);[x[1],rules].forEach((opts,k)=>{let fs=el('fieldset','');el('legend',k?'2. Quelle règle justifie ton choix ?':'1. Choisis la forme correcte du participe passé.',fs);sh(opts.map((_,j)=>j)).forEach(j=>{let l=el('label','',fs);l.style.cssText='display:inline-block;padding:8px;margin:3px';let b=document.createElement('input');b.type='radio';b.name='mbf-exp-orth11-'+k;l.appendChild(b);l.appendChild(document.createTextNode(' '+opts[j]));ins.push([k,j,b,l]);b.onchange=()=>{a[k]=j;if(!k)phrase.textContent=x[0].replace('[…]',opts[j]);go.disabled=a.some(v=>v<0)}})});const go=btn('Vérifier mes réponses',()=>{go.disabled=true;const correct=[x[2],x[3]],pts=Number(a[0]===correct[0])+Number(a[1]===correct[1]);score+=pts;byType[x[3]]=(byType[x[3]]||0)+pts;if(pts<2)miss.push(x);ins.forEach(([k,j,b,l])=>{b.disabled=true;l.style.background=j===correct[k]?'#e0f1e7':j===a[k]?'#fee2e2':''});p.value=i+1;el('strong','Accord : '+Number(a[0]===correct[0])+'/1 — Règle : '+Number(a[1]===correct[1])+'/1');el('p',rules[x[3]]);let d=el('div','');d.style.cssText='display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap';let parts=x[3]===2?[x[1][x[2]],'×',x[4]]:[x[4],x[3]===3?'×':'→',x[1][x[2]]];parts.forEach((v,k)=>{let b=el('span',v,d);if(k!==1){b.style.cssText='padding:12px;border-radius:8px;background:'+(k===(x[3]===2?0:2)?'#e0f1e7':'#e3eefb');el('div',k===(x[3]===2?0:2)?'Participe passé':(['Sujet','COD avant','COD après','Absence de COD'][x[3]]),b)}});el('p',x[5]);el('p',x[6]);el('p',x[0].replace('[…]',x[1][x[2]]));btn(i===q.length-1?'Voir mon bilan':'Question suivante',()=>{i++;show()})});go.disabled=true}function prep(){review.hidden=false;s.hidden=true;reset.hidden=true;s.replaceChildren()}review.querySelector('[data-start]').onclick=()=>{order=sh(q.map((_,j)=>j));i=score=0;miss=[];byType={};review.hidden=true;s.hidden=false;reset.hidden=false;show()};reset.onclick=prep;prep()})();</script></section>"
+}
