@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-PONCT-10 publié; ponctuation clôturée provisoirement",
-  "prochain_lot": "Maîtriser l’orthographe : inventaire et premiers exercices interactifs",
+  "dernier_lot": "EXP-ORTH-01 publié",
+  "prochain_lot": "EXP-ORTH-02 restitution écrite des mêmes 19 mots",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -371,9 +371,20 @@
       "statique": "JS compilé; barème 17",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés; schémas simplifiés"
+    },
+    "EXP-ORTH-01": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-ORTH-01-site.json",
+      "wordpress": [
+        2809,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés"
     }
   },
-  "publication": "31 exercices / 340 questions sur site; moteur et enseignant inchangés",
+  "publication": "32 exercices / 359 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
