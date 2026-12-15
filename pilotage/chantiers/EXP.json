@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-ORG-01 publié",
-  "prochain_lot": "EXP-ORG-02 surlignage",
+  "dernier_lot": "EXP-ORG-02 publié",
+  "prochain_lot": "EXP-ORG-03 remettre les phrases dans l’ordre",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -503,9 +503,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés"
+    },
+    "EXP-ORG-02": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-ORG-02-site.json",
+      "wordpress": [
+        2836,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "index partiel recherche littérale sans correspondance; navigateur non testé; ordre procédé/citation varié dans deux paragraphes"
     }
   },
-  "publication": "43 exercices / 526 questions sur site; moteur et enseignant inchangés",
+  "publication": "44 exercices / 550 items notés sur site (dont 24 repérages ORG-02); moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
