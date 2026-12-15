@@ -1,0 +1,238 @@
+{
+  "id": "EXP-LEX.06.A",
+  "validation": "explicite",
+  "questions": [
+    [
+      "Le personnage dispose de toutes les preuves nécessaires pour établir son innocence. ___, il refuse de les présenter au tribunal.",
+      [
+        "Pourtant",
+        "Par conséquent",
+        "En effet"
+      ],
+      0,
+      [
+        "Pourtant introduit un fait contraire à ce que l’on pourrait attendre.",
+        "Par conséquent introduit une conséquence logique. Le refus n’est pas une conséquence attendue de la possession des preuves.",
+        "En effet introduit une explication ou une justification. Le refus n’explique pas la possession des preuves."
+      ],
+      "Concession"
+    ],
+    [
+      "Le narrateur ne rapporte que les pensées du personnage principal. ___, le lecteur ignore les intentions des autres personnages.",
+      [
+        "En revanche",
+        "Par conséquent",
+        "En outre"
+      ],
+      1,
+      [
+        "En revanche marque une opposition ou un contraste.",
+        "Par conséquent introduit ici le résultat de la restriction du point de vue.",
+        "En outre ajoute une information sans exprimer explicitement un rapport de conséquence."
+      ],
+      "Conséquence"
+    ],
+    [
+      "L’auteur dénonce plusieurs formes d’injustice sociale, ___ les inégalités devant l’accès à l’éducation.",
+      [
+        "autrement dit",
+        "en revanche",
+        "notamment"
+      ],
+      2,
+      [
+        "Autrement dit introduit une reformulation de la même idée.",
+        "En revanche introduit un contraste.",
+        "Notamment introduit un exemple particulier parmi plusieurs éléments possibles."
+      ],
+      "Illustration"
+    ],
+    [
+      "Le personnage refuse de retourner dans sa ville natale, ___ celle-ci lui rappelle une période douloureuse de son existence.",
+      [
+        "car",
+        "mais",
+        "donc"
+      ],
+      0,
+      [
+        "Car introduit la raison du refus.",
+        "Mais introduirait une opposition, alors que le souvenir douloureux explique le refus.",
+        "Donc introduirait une conséquence et inverserait ici le rapport logique."
+      ],
+      "Cause"
+    ],
+    [
+      "Le premier poème présente la nature comme un refuge. Le second, ___, en fait un espace hostile et menaçant.",
+      [
+        "par conséquent",
+        "en revanche",
+        "en effet"
+      ],
+      1,
+      [
+        "Par conséquent suppose que la seconde représentation découle de la première.",
+        "En revanche établit un contraste entre les deux représentations.",
+        "En effet introduit une justification, et non le contraste recherché."
+      ],
+      "Opposition"
+    ],
+    [
+      "Le personnage ne parvient plus à distinguer ses rêves de ses souvenirs. ___, la frontière entre son imagination et son passé devient incertaine.",
+      [
+        "Cependant",
+        "Par exemple",
+        "Autrement dit"
+      ],
+      2,
+      [
+        "Cependant introduit une restriction ou une opposition.",
+        "Par exemple introduit un cas particulier, alors que la seconde phrase reformule l’idée générale.",
+        "Autrement dit exprime la même idée sous une autre forme."
+      ],
+      "Reformulation"
+    ],
+    [
+      "Le discours de l’orateur repose sur des données chiffrées. Il comporte ___ plusieurs témoignages de victimes.",
+      [
+        "également",
+        "néanmoins",
+        "donc"
+      ],
+      0,
+      [
+        "Également ajoute un second élément au premier.",
+        "Néanmoins supposerait une opposition entre les chiffres et les témoignages, qui ne sont pas incompatibles.",
+        "Donc établirait un lien de conséquence qui n’est pas donné dans le texte."
+      ],
+      "Addition"
+    ],
+    [
+      "___ le héros soit conscient des risques qu’il encourt, il décide de poursuivre son voyage.",
+      [
+        "Parce que",
+        "Bien que",
+        "Afin que"
+      ],
+      1,
+      [
+        "Parce que introduit une cause et ne convient pas ici avec le subjonctif « soit ».",
+        "Bien que introduit une concession et se construit avec le subjonctif.",
+        "Afin que introduit un but. La conscience du danger n’est pas le but du voyage."
+      ],
+      "Concession"
+    ],
+    [
+      "Le poète multiplie les interrogations ___ le lecteur s’interroge sur ses propres préjugés.",
+      [
+        "bien que",
+        "si bien que",
+        "afin que"
+      ],
+      2,
+      [
+        "Bien que introduit une concession, absente ici.",
+        "Si bien que introduit généralement une conséquence constatée, et non une intention. Cette lecture reste grammaticalement possible si l’on décrit un effet effectivement obtenu.",
+        "Afin que exprime le but recherché par le poète."
+      ],
+      "But"
+    ],
+    [
+      "La dernière réplique est particulièrement brève. ___, elle ne comporte que deux mots.",
+      [
+        "En effet",
+        "Pourtant",
+        "De plus"
+      ],
+      0,
+      [
+        "En effet justifie l’affirmation précédente en apportant un élément précis.",
+        "Pourtant supposerait une contradiction, alors que les deux mots confirment la brièveté.",
+        "De plus introduirait une information supplémentaire, alors qu’il s’agit ici de justifier la première affirmation."
+      ],
+      "Justification"
+    ],
+    [
+      "Le personnage tente d’abord de convaincre son interlocuteur par des arguments rationnels. Il fait ___ appel à ses émotions.",
+      [
+        "malgré tout",
+        "ensuite",
+        "autrement dit"
+      ],
+      1,
+      [
+        "Malgré tout introduirait une concession qui n’est pas établie.",
+        "Ensuite marque la succession des deux démarches argumentatives.",
+        "Autrement dit introduirait une reformulation, alors qu’il s’agit d’une nouvelle démarche."
+      ],
+      "Succession"
+    ],
+    [
+      "Le lecteur pourrait croire que le héros agit par générosité. ___, le dénouement révèle qu’il espérait obtenir un héritage.",
+      [
+        "En somme",
+        "De même",
+        "En réalité"
+      ],
+      2,
+      [
+        "En somme introduit une synthèse.",
+        "De même introduit une ressemblance.",
+        "En réalité rectifie une impression initiale en dévoilant les véritables motivations du héros."
+      ],
+      "Rectification"
+    ],
+    [
+      "Le récit multiplie les événements inexpliqués : les objets disparaissent, les portes s’ouvrent seules et des voix retentissent dans la maison. ___, tout contribue à installer une atmosphère inquiétante.",
+      [
+        "En somme",
+        "En revanche",
+        "Par exemple"
+      ],
+      0,
+      [
+        "En somme rassemble les observations précédentes dans une conclusion synthétique.",
+        "En revanche introduirait une opposition inexistante.",
+        "Par exemple introduirait un cas particulier, alors que la dernière phrase résume l’ensemble."
+      ],
+      "Synthèse"
+    ],
+    [
+      "___ le lecteur ne dispose d’aucune information sur le passé du personnage, il lui est difficile de comprendre ses réactions.",
+      [
+        "Même si",
+        "Puisque",
+        "Tandis que"
+      ],
+      1,
+      [
+        "Même si introduirait une concession, alors que le manque d’informations explique directement la difficulté.",
+        "Puisque introduit une cause présentée comme connue ou admise.",
+        "Tandis que introduit généralement une simultanéité ou une opposition."
+      ],
+      "Cause"
+    ],
+    [
+      "Le personnage se présente comme un défenseur de la liberté. ___, il interdit à ses proches de prendre leurs propres décisions.",
+      [
+        "D’ailleurs",
+        "De même",
+        "Or"
+      ],
+      2,
+      [
+        "D’ailleurs apporte généralement un élément supplémentaire à l’appui d’un propos.",
+        "De même établirait une ressemblance entre les deux attitudes.",
+        "Or introduit ici un fait qui remet en question la sincérité du discours du personnage."
+      ],
+      "Opposition argumentative"
+    ]
+  ],
+  "alternatives": {
+    "9": [
+      1
+    ]
+  },
+  "maximum": 15,
+  "html": "<section id=\"mbf-exp-lex06a\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 11 – Choisir le bon connecteur logique</h3><p>Identifie le rapport logique entre les idées et choisis le connecteur adapté.</p><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (15 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-lex06a');if(!r)return;const q=[[\"Le personnage dispose de toutes les preuves nécessaires pour établir son innocence. ___, il refuse de les présenter au tribunal.\",[\"Pourtant\",\"Par conséquent\",\"En effet\"],0,[\"Pourtant introduit un fait contraire à ce que l’on pourrait attendre.\",\"Par conséquent introduit une conséquence logique. Le refus n’est pas une conséquence attendue de la possession des preuves.\",\"En effet introduit une explication ou une justification. Le refus n’explique pas la possession des preuves.\"],\"Concession\"],[\"Le narrateur ne rapporte que les pensées du personnage principal. ___, le lecteur ignore les intentions des autres personnages.\",[\"En revanche\",\"Par conséquent\",\"En outre\"],1,[\"En revanche marque une opposition ou un contraste.\",\"Par conséquent introduit ici le résultat de la restriction du point de vue.\",\"En outre ajoute une information sans exprimer explicitement un rapport de conséquence.\"],\"Conséquence\"],[\"L’auteur dénonce plusieurs formes d’injustice sociale, ___ les inégalités devant l’accès à l’éducation.\",[\"autrement dit\",\"en revanche\",\"notamment\"],2,[\"Autrement dit introduit une reformulation de la même idée.\",\"En revanche introduit un contraste.\",\"Notamment introduit un exemple particulier parmi plusieurs éléments possibles.\"],\"Illustration\"],[\"Le personnage refuse de retourner dans sa ville natale, ___ celle-ci lui rappelle une période douloureuse de son existence.\",[\"car\",\"mais\",\"donc\"],0,[\"Car introduit la raison du refus.\",\"Mais introduirait une opposition, alors que le souvenir douloureux explique le refus.\",\"Donc introduirait une conséquence et inverserait ici le rapport logique.\"],\"Cause\"],[\"Le premier poème présente la nature comme un refuge. Le second, ___, en fait un espace hostile et menaçant.\",[\"par conséquent\",\"en revanche\",\"en effet\"],1,[\"Par conséquent suppose que la seconde représentation découle de la première.\",\"En revanche établit un contraste entre les deux représentations.\",\"En effet introduit une justification, et non le contraste recherché.\"],\"Opposition\"],[\"Le personnage ne parvient plus à distinguer ses rêves de ses souvenirs. ___, la frontière entre son imagination et son passé devient incertaine.\",[\"Cependant\",\"Par exemple\",\"Autrement dit\"],2,[\"Cependant introduit une restriction ou une opposition.\",\"Par exemple introduit un cas particulier, alors que la seconde phrase reformule l’idée générale.\",\"Autrement dit exprime la même idée sous une autre forme.\"],\"Reformulation\"],[\"Le discours de l’orateur repose sur des données chiffrées. Il comporte ___ plusieurs témoignages de victimes.\",[\"également\",\"néanmoins\",\"donc\"],0,[\"Également ajoute un second élément au premier.\",\"Néanmoins supposerait une opposition entre les chiffres et les témoignages, qui ne sont pas incompatibles.\",\"Donc établirait un lien de conséquence qui n’est pas donné dans le texte.\"],\"Addition\"],[\"___ le héros soit conscient des risques qu’il encourt, il décide de poursuivre son voyage.\",[\"Parce que\",\"Bien que\",\"Afin que\"],1,[\"Parce que introduit une cause et ne convient pas ici avec le subjonctif « soit ».\",\"Bien que introduit une concession et se construit avec le subjonctif.\",\"Afin que introduit un but. La conscience du danger n’est pas le but du voyage.\"],\"Concession\"],[\"Le poète multiplie les interrogations ___ le lecteur s’interroge sur ses propres préjugés.\",[\"bien que\",\"si bien que\",\"afin que\"],2,[\"Bien que introduit une concession, absente ici.\",\"Si bien que introduit généralement une conséquence constatée, et non une intention. Cette lecture reste grammaticalement possible si l’on décrit un effet effectivement obtenu.\",\"Afin que exprime le but recherché par le poète.\"],\"But\"],[\"La dernière réplique est particulièrement brève. ___, elle ne comporte que deux mots.\",[\"En effet\",\"Pourtant\",\"De plus\"],0,[\"En effet justifie l’affirmation précédente en apportant un élément précis.\",\"Pourtant supposerait une contradiction, alors que les deux mots confirment la brièveté.\",\"De plus introduirait une information supplémentaire, alors qu’il s’agit ici de justifier la première affirmation.\"],\"Justification\"],[\"Le personnage tente d’abord de convaincre son interlocuteur par des arguments rationnels. Il fait ___ appel à ses émotions.\",[\"malgré tout\",\"ensuite\",\"autrement dit\"],1,[\"Malgré tout introduirait une concession qui n’est pas établie.\",\"Ensuite marque la succession des deux démarches argumentatives.\",\"Autrement dit introduirait une reformulation, alors qu’il s’agit d’une nouvelle démarche.\"],\"Succession\"],[\"Le lecteur pourrait croire que le héros agit par générosité. ___, le dénouement révèle qu’il espérait obtenir un héritage.\",[\"En somme\",\"De même\",\"En réalité\"],2,[\"En somme introduit une synthèse.\",\"De même introduit une ressemblance.\",\"En réalité rectifie une impression initiale en dévoilant les véritables motivations du héros.\"],\"Rectification\"],[\"Le récit multiplie les événements inexpliqués : les objets disparaissent, les portes s’ouvrent seules et des voix retentissent dans la maison. ___, tout contribue à installer une atmosphère inquiétante.\",[\"En somme\",\"En revanche\",\"Par exemple\"],0,[\"En somme rassemble les observations précédentes dans une conclusion synthétique.\",\"En revanche introduirait une opposition inexistante.\",\"Par exemple introduirait un cas particulier, alors que la dernière phrase résume l’ensemble.\"],\"Synthèse\"],[\"___ le lecteur ne dispose d’aucune information sur le passé du personnage, il lui est difficile de comprendre ses réactions.\",[\"Même si\",\"Puisque\",\"Tandis que\"],1,[\"Même si introduirait une concession, alors que le manque d’informations explique directement la difficulté.\",\"Puisque introduit une cause présentée comme connue ou admise.\",\"Tandis que introduit généralement une simultanéité ou une opposition.\"],\"Cause\"],[\"Le personnage se présente comme un défenseur de la liberté. ___, il interdit à ses proches de prendre leurs propres décisions.\",[\"D’ailleurs\",\"De même\",\"Or\"],2,[\"D’ailleurs apporte généralement un élément supplémentaire à l’appui d’un propos.\",\"De même établirait une ressemblance entre les deux attitudes.\",\"Or introduit ici un fait qui remet en question la sincérité du discours du personnage.\"],\"Opposition argumentative\"]];let i=0,s=0,errors=[];const stage=r.querySelector('[data-stage]');function el(t,s,p){const e=document.createElement(t);e.textContent=s;p.appendChild(e);return e;}function btn(t,p,fn){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px 14px;margin:6px 3px';b.onclick=fn;return b;}function show(){stage.replaceChildren();if(i===15){el('h4','Résultat : '+s+'/15',stage);if(!errors.length)el('p','Bravo ! Tous les rapports logiques sont identifiés.',stage);errors.forEach(j=>{el('h4','Question '+(j+1)+' — '+q[j][4],stage);el('p',q[j][0].replace('___',q[j][1][q[j][2]]),stage);el('p',q[j][3][q[j][2]],stage);});return;}const x=q[i];let a=-1;const score=el('p','Question '+(i+1)+'/15 — Score : '+s+'/'+i,stage);const progress=el('progress','',stage);progress.max=15;progress.value=i;el('p','Complète le passage en choisissant le connecteur qui exprime le plus précisément le rapport entre les idées.',stage);const p=el('p','',stage);p.style.cssText='background:#f5f7fa;padding:14px;border-radius:8px';const parts=x[0].split('___');p.append(document.createTextNode(parts[0]));const mark=el('mark','…………',p);mark.style.cssText='background:#e3eefb;color:#285c98;font-weight:bold';p.append(document.createTextNode(parts[1]));const fs=el('fieldset','',stage);el('legend','Choisis un connecteur',fs);let verify;const labs=x[1].map((w,j)=>{const lab=el('label','',fs);lab.style.cssText='display:block;padding:8px';const input=el('input','',lab);input.type='radio';input.name='mbf-exp-lex06a-'+i;input.onchange=()=>{a=j;mark.textContent=w;verify.disabled=false;};el('span',' '+w,lab);return lab;});verify=btn('Vérifier',stage,()=>{if(verify.disabled)return;verify.disabled=true;fs.disabled=true;const ok=a===x[2]||(i===8&&a===1);s+=Number(ok);if(!ok)errors.push(i);progress.value=i+1;score.textContent='Question '+(i+1)+'/15 — Score : '+s+'/'+(i+1);labs.forEach((lab,j)=>{if(j===x[2]||(i===8&&j===1))lab.style.background='#dcfce7';else if(j===a)lab.style.background='#fee2e2';});el('p',ok?'Réponse recevable — 1 point':'Attention au rapport logique.',stage);el('h4','Rapport attendu : '+x[4],stage);x[1].forEach((w,j)=>{el('strong',w,stage);el('p',x[3][j],stage);});el('h4','Passage complété',stage);el('p',x[0].replace('___',x[1][ok?a:x[2]]),stage);btn(i===14?'Voir mon bilan':'Question suivante',stage,()=>{i++;show();});});verify.disabled=true;}r.querySelector('[data-reset]').onclick=()=>{i=0;s=0;errors=[];show();};show();})();</script></section>"
+}
