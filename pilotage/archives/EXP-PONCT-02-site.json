@@ -1,0 +1,132 @@
+{
+  "id": "EXP-PONCT-02",
+  "validation": "explicite 9/10",
+  "questions": [
+    [
+      [
+        "Le romancier décrit, les conditions de vie des ouvriers.",
+        "Le romancier, décrit les conditions de vie des ouvriers.",
+        "Le romancier décrit les conditions de vie des ouvriers."
+      ],
+      2,
+      "« Les conditions de vie des ouvriers » est le COD du verbe « décrit ». Aucune virgule ne doit séparer le verbe de son COD, ni le sujet de son verbe.",
+      "décrit",
+      "les conditions de vie des ouvriers",
+      "COD"
+    ],
+    [
+      [
+        "Le personnage aspire à une existence plus libre.",
+        "Le personnage aspire, à une existence plus libre.",
+        "Le personnage, aspire à une existence plus libre."
+      ],
+      0,
+      "« À une existence plus libre » est le COI du verbe « aspire ». La préposition à introduit le complément : aucune virgule ne doit les séparer.",
+      "aspire",
+      "à une existence plus libre",
+      "COI"
+    ],
+    [
+      [
+        "Le narrateur découvre avec stupéfaction, la véritable identité de son interlocuteur.",
+        "Le narrateur découvre, avec stupéfaction, la véritable identité de son interlocuteur.",
+        "Le narrateur découvre, avec stupéfaction la véritable identité de son interlocuteur."
+      ],
+      1,
+      "Les deux virgules encadrent le complément circonstanciel « avec stupéfaction ». Ce détachement met en valeur la réaction émotionnelle du narrateur.",
+      "découvre",
+      "la véritable identité de son interlocuteur",
+      "COD",
+      "avec stupéfaction"
+    ],
+    [
+      [
+        "Le poète semble, profondément désabusé.",
+        "Le poète semble profondément désabusé.",
+        "Le poète, semble profondément désabusé."
+      ],
+      1,
+      "« Profondément désabusé » est l’attribut du sujet. Il ne doit pas être séparé du verbe attributif « semble ».",
+      "semble",
+      "profondément désabusé",
+      "Attribut du sujet"
+    ],
+    [
+      [
+        "L’essayiste s’interroge, sur les conséquences du progrès scientifique.",
+        "L’essayiste, s’interroge sur les conséquences du progrès scientifique.",
+        "L’essayiste s’interroge sur les conséquences du progrès scientifique."
+      ],
+      2,
+      "Le groupe prépositionnel « sur les conséquences du progrès scientifique » est le COI du verbe « s’interroge ».",
+      "s’interroge",
+      "sur les conséquences du progrès scientifique",
+      "COI"
+    ],
+    [
+      [
+        "Le héros confie ses inquiétudes à son frère.",
+        "Le héros confie, ses inquiétudes à son frère.",
+        "Le héros confie ses inquiétudes, à son frère."
+      ],
+      0,
+      "Le verbe « confie » possède deux compléments : « ses inquiétudes » (COD) et « à son frère » (COI). Aucune virgule n’est nécessaire entre ces éléments.",
+      "confie",
+      "ses inquiétudes à son frère",
+      "COD + COI"
+    ],
+    [
+      [
+        "Le dramaturge introduit, dès le premier acte un élément perturbateur.",
+        "Le dramaturge introduit dès le premier acte, un élément perturbateur.",
+        "Le dramaturge introduit, dès le premier acte, un élément perturbateur."
+      ],
+      2,
+      "Les virgules encadrent le complément circonstanciel de temps. Elles mettent en relief la précocité de l’apparition de cet élément perturbateur.",
+      "introduit",
+      "un élément perturbateur",
+      "COD",
+      "dès le premier acte"
+    ],
+    [
+      [
+        "Le personnage devient, progressivement, prisonnier de ses propres mensonges.",
+        "Le personnage devient progressivement, prisonnier de ses propres mensonges.",
+        "Le personnage devient, progressivement prisonnier de ses propres mensonges."
+      ],
+      0,
+      "Les deux virgules détachent l’adverbe « progressivement » et soulignent le caractère graduel de cette transformation. L’attribut du sujet reste lié au verbe « devient ».",
+      "devient",
+      "prisonnier de ses propres mensonges",
+      "Attribut du sujet",
+      "progressivement"
+    ],
+    [
+      [
+        "Le récit repose, sur une succession de malentendus.",
+        "Le récit repose sur une succession de malentendus.",
+        "Le récit, repose sur une succession de malentendus."
+      ],
+      1,
+      "« Sur une succession de malentendus » est le complément essentiel du verbe « repose ». Il ne doit pas être séparé du verbe.",
+      "repose",
+      "sur une succession de malentendus",
+      "Complément essentiel"
+    ],
+    [
+      [
+        "Le vieil homme conserve malgré les années, une mémoire remarquable.",
+        "Le vieil homme conserve, malgré les années une mémoire remarquable.",
+        "Le vieil homme conserve, malgré les années, une mémoire remarquable."
+      ],
+      2,
+      "Les deux virgules encadrent le complément circonstanciel de concession. Elles mettent en valeur le contraste entre l’âge du personnage et la qualité de sa mémoire.",
+      "conserve",
+      "une mémoire remarquable",
+      "COD",
+      "malgré les années"
+    ]
+  ],
+  "maximum": 10,
+  "html": "<section id=\"mbf-exp-ponct02\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 2 – Respecter les liens syntaxiques</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-ponct02'),s=r.querySelector('[data-stage]'),q=[[[\"Le romancier décrit, les conditions de vie des ouvriers.\",\"Le romancier, décrit les conditions de vie des ouvriers.\",\"Le romancier décrit les conditions de vie des ouvriers.\"],2,\"« Les conditions de vie des ouvriers » est le COD du verbe « décrit ». Aucune virgule ne doit séparer le verbe de son COD, ni le sujet de son verbe.\",\"décrit\",\"les conditions de vie des ouvriers\",\"COD\"],[[\"Le personnage aspire à une existence plus libre.\",\"Le personnage aspire, à une existence plus libre.\",\"Le personnage, aspire à une existence plus libre.\"],0,\"« À une existence plus libre » est le COI du verbe « aspire ». La préposition à introduit le complément : aucune virgule ne doit les séparer.\",\"aspire\",\"à une existence plus libre\",\"COI\"],[[\"Le narrateur découvre avec stupéfaction, la véritable identité de son interlocuteur.\",\"Le narrateur découvre, avec stupéfaction, la véritable identité de son interlocuteur.\",\"Le narrateur découvre, avec stupéfaction la véritable identité de son interlocuteur.\"],1,\"Les deux virgules encadrent le complément circonstanciel « avec stupéfaction ». Ce détachement met en valeur la réaction émotionnelle du narrateur.\",\"découvre\",\"la véritable identité de son interlocuteur\",\"COD\",\"avec stupéfaction\"],[[\"Le poète semble, profondément désabusé.\",\"Le poète semble profondément désabusé.\",\"Le poète, semble profondément désabusé.\"],1,\"« Profondément désabusé » est l’attribut du sujet. Il ne doit pas être séparé du verbe attributif « semble ».\",\"semble\",\"profondément désabusé\",\"Attribut du sujet\"],[[\"L’essayiste s’interroge, sur les conséquences du progrès scientifique.\",\"L’essayiste, s’interroge sur les conséquences du progrès scientifique.\",\"L’essayiste s’interroge sur les conséquences du progrès scientifique.\"],2,\"Le groupe prépositionnel « sur les conséquences du progrès scientifique » est le COI du verbe « s’interroge ».\",\"s’interroge\",\"sur les conséquences du progrès scientifique\",\"COI\"],[[\"Le héros confie ses inquiétudes à son frère.\",\"Le héros confie, ses inquiétudes à son frère.\",\"Le héros confie ses inquiétudes, à son frère.\"],0,\"Le verbe « confie » possède deux compléments : « ses inquiétudes » (COD) et « à son frère » (COI). Aucune virgule n’est nécessaire entre ces éléments.\",\"confie\",\"ses inquiétudes à son frère\",\"COD + COI\"],[[\"Le dramaturge introduit, dès le premier acte un élément perturbateur.\",\"Le dramaturge introduit dès le premier acte, un élément perturbateur.\",\"Le dramaturge introduit, dès le premier acte, un élément perturbateur.\"],2,\"Les virgules encadrent le complément circonstanciel de temps. Elles mettent en relief la précocité de l’apparition de cet élément perturbateur.\",\"introduit\",\"un élément perturbateur\",\"COD\",\"dès le premier acte\"],[[\"Le personnage devient, progressivement, prisonnier de ses propres mensonges.\",\"Le personnage devient progressivement, prisonnier de ses propres mensonges.\",\"Le personnage devient, progressivement prisonnier de ses propres mensonges.\"],0,\"Les deux virgules détachent l’adverbe « progressivement » et soulignent le caractère graduel de cette transformation. L’attribut du sujet reste lié au verbe « devient ».\",\"devient\",\"prisonnier de ses propres mensonges\",\"Attribut du sujet\",\"progressivement\"],[[\"Le récit repose, sur une succession de malentendus.\",\"Le récit repose sur une succession de malentendus.\",\"Le récit, repose sur une succession de malentendus.\"],1,\"« Sur une succession de malentendus » est le complément essentiel du verbe « repose ». Il ne doit pas être séparé du verbe.\",\"repose\",\"sur une succession de malentendus\",\"Complément essentiel\"],[[\"Le vieil homme conserve malgré les années, une mémoire remarquable.\",\"Le vieil homme conserve, malgré les années une mémoire remarquable.\",\"Le vieil homme conserve, malgré les années, une mémoire remarquable.\"],2,\"Les deux virgules encadrent le complément circonstanciel de concession. Elles mettent en valeur le contraste entre l’âge du personnage et la qualité de sa mémoire.\",\"conserve\",\"une mémoire remarquable\",\"COD\",\"malgré les années\"]];let i=0,score=0;function el(t,v,p){const e=document.createElement(t);e.textContent=v;p.appendChild(e);return e;}function btn(t,p,f){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 0';b.onclick=f;return b;}function shuffle(a){for(let j=a.length-1;j>0;j--){const k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]];}return a;}function diagram(x){const d=el('div','',s);d.style.cssText='display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:12px 0';function tile(t,l,c){const b=el('div','',d);b.style.cssText='padding:8px;border-radius:6px;text-align:center;background:'+c+';color:#234';el('strong',t,b);el('div',l,b);}tile(x[3],'Verbe','#e3eefb');if(x[6]){el('strong',',',d);tile(x[6],'Élément détaché','#fff1d9');el('strong',',',d);}tile(x[4],x[5],'#e0f1e7');const line=el('p','↳ Lien syntaxique à préserver ↲',s);line.style.cssText='text-align:center;border-top:2px solid #285c98';}function show(){s.replaceChildren();if(i===q.length){el('h4','Résultat final : '+score+'/10',s);el('h4','Les règles à retenir',s);['Verbe + COD : Le narrateur décrit le paysage.','Verbe + COI : Le héros aspire à la liberté.','Verbe + attribut du sujet : Le personnage semble inquiet.','Verbe + élément détaché + complément : Le narrateur découvre, avec surprise, la vérité.'].forEach(t=>el('p',t,s));return;}const x=q[i];let a=-1,done=false;el('p','Question '+(i+1)+'/10 — Score : '+score+'/'+i,s);const pr=el('progress','',s);pr.max=10;pr.value=i;const fs=el('fieldset','',s);el('legend','Sélectionne la phrase correctement ponctuée.',fs);let verify;const labels=shuffle([0,1,2]).map(j=>{const l=el('label','',fs);l.style.cssText='display:block;padding:10px;margin:6px 0;border:1px solid #ccc;border-radius:8px';const b=el('input','',l);b.type='radio';b.name='mbf-exp-ponct02-'+i;b.onchange=()=>{a=j;verify.disabled=false;};el('span',' '+x[0][j],l);return [j,l];});verify=btn('Vérifier ma réponse',s,()=>{if(done||a<0)return;done=true;verify.disabled=true;fs.disabled=true;const ok=a===x[1];if(ok)score++;pr.value=i+1;labels.forEach(([j,l])=>{if(j===x[1]){l.style.background='#dcfce7';el('strong',' ✓',l);}else if(j===a){l.style.background='#fee2e2';el('strong',' ✗',l);}});el('h4',ok?'Bonne réponse !':'Observe la construction correcte.',s);el('strong','Explication',s);el('p',x[2],s);diagram(x);btn(i===9?'Voir mon bilan':'Question suivante',s,()=>{i++;show();});});verify.disabled=true;}r.querySelector('[data-reset]').onclick=()=>{i=0;score=0;show();};show();})();</script></section>"
+}
