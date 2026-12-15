@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-LEX.07.C — impropriétés lexicales validé et publié",
-  "prochain_lot": "EXP-LEX.07.D — enrichir un paragraphe de commentaire",
+  "dernier_lot": "EXP-LEX.06.A — connecteurs validé et publié",
+  "prochain_lot": "EXP-LEX.06.B — distinguer les connecteurs proches",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -205,9 +205,21 @@
       "statique": "JS compilé, 10 situations, 16 points, aucun doublon exact supports index",
       "relecture": "exacte",
       "limites": "navigateur et variantes proches non testés"
+    },
+    "EXP-LEX.06.A": {
+      "validation_pedagogique": "explicite 14/15",
+      "archive": "pilotage/archives/EXP-LEX-06-A-site.json",
+      "wordpress": [
+        2759,
+        2668
+      ],
+      "statique": "JS compilé, 15 questions, aucun doublon exact index",
+      "relecture": "exacte",
+      "ajustement": "Q9 si bien que accepté comme lecture de conséquence",
+      "limites": "navigateur et variantes proches non testés"
     }
   },
-  "publication": "16 exercices / 173 questions sur site, dont 10 / 123 vocabulaire; moteur et enseignant inchangés",
+  "publication": "17 exercices / 188 questions sur site, dont 11 / 138 vocabulaire; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
