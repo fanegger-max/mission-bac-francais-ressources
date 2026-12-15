@@ -162,3 +162,19 @@ Aucune intégration n'est faite et aucune fusion n'a lieu.
   - nouveau code d'inscription, conservé hors dépôt.
 - **État actuel du laboratoire :** moteur `avatar/07-acces` (0269261) = R53 + accès à l'avatar ; manifeste INFRA `avatar/07-acces` (2e commit de cette branche). Aucune fusion, aucune mise en ligne.
 - **Reste à décider :** l'avatar dans le bandeau du compte (pont INFRA commun), qui demande une autorisation à part.
+
+### AVATAR-08 — avatar permanent dans le bandeau : clôture de l'intervention secondaire (15 décembre 2026)
+
+- **Autorisation :** l'enseignante a autorisé les modifications du pont INFRA commun strictement nécessaires à l'intégration permanente de l'avatar. Le point « Reste à décider » ci-dessus est donc réglé.
+- **Référence archivée :** moteur `c97ae00a543e2101d35148b62866eb34ff339b69`, parti de `0269261`. Ce commit était sur la branche locale `avatar/08-bandeau`, jamais poussée sous ce nom. Il est conservé sur GitHub dans l'historique de `ergo/recette-lot1` (ancêtre de `e8df356`).
+- **Reprise :** lot 1 ergonomique de la session principale, moteur `e8df356` et INFRA `eb135be`. Le pont commun y est repris à partir du commit `e301f9c`. Toute suite part de la référence unique du registre.
+- **Vérification avant suppression, par comparaison des fichiers :**
+  - module avatar du moteur identique ;
+  - dimensions du grand avatar ajustées par le lot 1 ;
+  - pont commun repris, avec en plus le bandeau conservé en plein écran ;
+  - une seule ligne du pont remplacée : l'effacement de l'avatar du bandeau quand le grand avatar est à l'écran (`visibility:hidden` devient une largeur nulle et une opacité nulle).
+- **Réserves transmises à la session principale :**
+  - avatar effacé du bandeau : d'après le code, il reste atteignable au clavier sans être visible ; à vérifier ;
+  - manifeste du moteur : le champ `branch` indique encore `avatar/08-bandeau`, alors que le commit épinglé est sur `ergo/recette-lot1` ;
+  - INFRA `eb135be` n'était pas encore sur GitHub au moment de cette vérification (la branche distante s'arrêtait à `6543a57`).
+- **Clôture :** aucun nouveau développement, aucune recette, aucune installation. Les sauvegardes du laboratoire sont conservées.
