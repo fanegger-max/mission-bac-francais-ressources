@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-ORG-02 publié",
-  "prochain_lot": "EXP-ORG-03 remettre les phrases dans l’ordre",
+  "dernier_lot": "EXP-ORG-03 publié",
+  "prochain_lot": "EXP-ORG-04 compléter un paragraphe",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -514,9 +514,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "index partiel recherche littérale sans correspondance; navigateur non testé; ordre procédé/citation varié dans deux paragraphes"
+    },
+    "EXP-ORG-03": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-ORG-03-site.json",
+      "wordpress": [
+        2836,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "index partiel, contrôle premières lignes; transcription non collationnée avec édition; navigateur non testé"
     }
   },
-  "publication": "44 exercices / 550 items notés sur site (dont 24 repérages ORG-02); moteur et enseignant inchangés",
+  "publication": "45 exercices / 558 items notés sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
@@ -551,5 +562,6 @@
   "regle_orthographe": "Rappel orthographe et sens avant exercice, masqué au démarrage; restitution notée strictement, normalisation typographique minimale.",
   "regle_majuscule_orthographe": "Ne pas sanctionner la casse de la première lettre dans les exercices de restitution orthographique. Appliqué à ORTH-02 et 04; obligatoire pour ORTH-06 et suivants.",
   "regle_participe_passe": "Être et avoir ensemble; rappel explicite jamais d’accord avec sujet avec avoir; arbre de décision; pronominaux réservés aux séries avancées.",
-  "regle_melange_classement": "Mélange contrôlé sans catégories identiques consécutives ni alternance ABAB, options indépendantes."
+  "regle_melange_classement": "Mélange contrôlé sans catégories identiques consécutives ni alternance ABAB, options indépendantes.",
+  "regle_extraits_commentaire": "Extrait référencé avant les questions, vers conservés, écran partagé si long, pas de surlignage révélateur."
 }
