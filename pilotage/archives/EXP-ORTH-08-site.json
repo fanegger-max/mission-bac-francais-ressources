@@ -1,0 +1,190 @@
+{
+  "id": "EXP-ORTH-08",
+  "validation": "explicite 19/20",
+  "questions": [
+    [
+      "La multiplication des interrogations rhétoriques […] à convaincre le lecteur.",
+      [
+        "vise",
+        "visent"
+      ],
+      0,
+      [
+        "multiplication",
+        "interrogations",
+        "lecteur"
+      ],
+      0,
+      "La multiplication des interrogations rhétoriques",
+      "multiplication",
+      "singulier",
+      "Le noyau du groupe nominal sujet est multiplication. Le complément du nom interrogations ne commande pas l’accord."
+    ],
+    [
+      "Les descriptions successives du paysage […] une atmosphère inquiétante.",
+      [
+        "installe",
+        "installent"
+      ],
+      1,
+      [
+        "descriptions",
+        "paysage",
+        "atmosphère"
+      ],
+      0,
+      "Les descriptions successives du paysage",
+      "descriptions",
+      "pluriel",
+      "Le sujet est au pluriel, même si le nom paysage est au singulier."
+    ],
+    [
+      "L’emploi de plusieurs métaphores […] la dimension poétique du récit.",
+      [
+        "renforcent",
+        "renforce"
+      ],
+      1,
+      [
+        "emploi",
+        "métaphores",
+        "dimension"
+      ],
+      0,
+      "L’emploi de plusieurs métaphores",
+      "emploi",
+      "singulier",
+      "Le nom emploi commande l’accord."
+    ],
+    [
+      "Les paroles du personnage principal […] son désarroi.",
+      [
+        "traduisent",
+        "traduit"
+      ],
+      0,
+      [
+        "paroles",
+        "personnage",
+        "désarroi"
+      ],
+      0,
+      "Les paroles du personnage principal",
+      "paroles",
+      "pluriel",
+      "Le verbe s’accorde avec paroles et non avec personnage."
+    ],
+    [
+      "Le contraste entre les deux personnages […] leurs différences de valeurs.",
+      [
+        "soulignent",
+        "souligne"
+      ],
+      1,
+      [
+        "contraste",
+        "personnages",
+        "différences"
+      ],
+      0,
+      "Le contraste entre les deux personnages",
+      "contraste",
+      "singulier",
+      "Le noyau du groupe nominal sujet est contraste."
+    ],
+    [
+      "Les changements de rythme dans la dernière strophe […] la tension dramatique.",
+      [
+        "accentue",
+        "accentuent"
+      ],
+      1,
+      [
+        "changements",
+        "rythme",
+        "strophe"
+      ],
+      0,
+      "Les changements de rythme dans la dernière strophe",
+      "changements",
+      "pluriel",
+      "Les compléments qui séparent le sujet du verbe ne modifient pas son nombre."
+    ],
+    [
+      "La précision des indications scéniques […] au spectateur de mieux comprendre la situation.",
+      [
+        "permet",
+        "permettent"
+      ],
+      0,
+      [
+        "précision",
+        "indications",
+        "spectateur"
+      ],
+      0,
+      "La précision des indications scéniques",
+      "précision",
+      "singulier",
+      "C’est la précision qui permet de mieux comprendre la situation."
+    ],
+    [
+      "Les nombreuses références à l’enfance du narrateur […] la dimension autobiographique du texte.",
+      [
+        "révèle",
+        "révèlent"
+      ],
+      1,
+      [
+        "références",
+        "enfance",
+        "narrateur"
+      ],
+      0,
+      "Les nombreuses références à l’enfance du narrateur",
+      "références",
+      "pluriel",
+      "Le verbe s’accorde avec références, noyau du groupe nominal sujet."
+    ],
+    [
+      "L’opposition entre les aspirations du héros et les exigences de la société […] le conflit central du roman.",
+      [
+        "constitue",
+        "constituent"
+      ],
+      0,
+      [
+        "opposition",
+        "aspirations",
+        "exigences",
+        "société"
+      ],
+      0,
+      "L’opposition entre les aspirations du héros et les exigences de la société",
+      "opposition",
+      "singulier",
+      "Malgré la présence de plusieurs noms au pluriel, le noyau du sujet reste opposition."
+    ],
+    [
+      "Les dernières répliques de cette scène, malgré leur apparente simplicité, […] un changement dans les relations entre les personnages.",
+      [
+        "annonce",
+        "annoncent"
+      ],
+      1,
+      [
+        "répliques",
+        "scène",
+        "simplicité",
+        "changement"
+      ],
+      0,
+      "Les dernières répliques de cette scène",
+      "répliques",
+      "pluriel",
+      "Le complément circonstanciel détaché ne commande pas l’accord."
+    ]
+  ],
+  "maximum": 20,
+  "html": "<section id=\"mbf-exp-orth08\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 8 – L’accord sujet-verbe : le sujet éloigné</h3><details><summary>Réviser puis commencer (10 questions)</summary><div data-review style=\"background:white;padding:12px;border-radius:10px\"><h4>Avant de commencer : les règles à retenir</h4><p>Le verbe s’accorde en personne et en nombre avec son sujet. Identifie le nom noyau du groupe nominal sujet.</p><p><strong>La répétition</strong> des adjectifs péjoratifs → <strong>traduit</strong> le mépris du narrateur. Elle traduit : singulier.</p><p><strong>Les hésitations</strong> du jeune homme → <strong>révèlent</strong> son inquiétude. Elles révèlent : pluriel.</p><button type=\"button\" data-start>J’ai révisé — Commencer l’exercice</button></div><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px\" hidden></div><button type=\"button\" data-reset hidden>Réviser et recommencer</button></details><script>(()=>{const r=document.getElementById('mbf-exp-orth08'),s=r.querySelector('[data-stage]'),review=r.querySelector('[data-review]'),reset=r.querySelector('[data-reset]'),q=[[\"La multiplication des interrogations rhétoriques […] à convaincre le lecteur.\",[\"vise\",\"visent\"],0,[\"multiplication\",\"interrogations\",\"lecteur\"],0,\"La multiplication des interrogations rhétoriques\",\"multiplication\",\"singulier\",\"Le noyau du groupe nominal sujet est multiplication. Le complément du nom interrogations ne commande pas l’accord.\"],[\"Les descriptions successives du paysage […] une atmosphère inquiétante.\",[\"installe\",\"installent\"],1,[\"descriptions\",\"paysage\",\"atmosphère\"],0,\"Les descriptions successives du paysage\",\"descriptions\",\"pluriel\",\"Le sujet est au pluriel, même si le nom paysage est au singulier.\"],[\"L’emploi de plusieurs métaphores […] la dimension poétique du récit.\",[\"renforcent\",\"renforce\"],1,[\"emploi\",\"métaphores\",\"dimension\"],0,\"L’emploi de plusieurs métaphores\",\"emploi\",\"singulier\",\"Le nom emploi commande l’accord.\"],[\"Les paroles du personnage principal […] son désarroi.\",[\"traduisent\",\"traduit\"],0,[\"paroles\",\"personnage\",\"désarroi\"],0,\"Les paroles du personnage principal\",\"paroles\",\"pluriel\",\"Le verbe s’accorde avec paroles et non avec personnage.\"],[\"Le contraste entre les deux personnages […] leurs différences de valeurs.\",[\"soulignent\",\"souligne\"],1,[\"contraste\",\"personnages\",\"différences\"],0,\"Le contraste entre les deux personnages\",\"contraste\",\"singulier\",\"Le noyau du groupe nominal sujet est contraste.\"],[\"Les changements de rythme dans la dernière strophe […] la tension dramatique.\",[\"accentue\",\"accentuent\"],1,[\"changements\",\"rythme\",\"strophe\"],0,\"Les changements de rythme dans la dernière strophe\",\"changements\",\"pluriel\",\"Les compléments qui séparent le sujet du verbe ne modifient pas son nombre.\"],[\"La précision des indications scéniques […] au spectateur de mieux comprendre la situation.\",[\"permet\",\"permettent\"],0,[\"précision\",\"indications\",\"spectateur\"],0,\"La précision des indications scéniques\",\"précision\",\"singulier\",\"C’est la précision qui permet de mieux comprendre la situation.\"],[\"Les nombreuses références à l’enfance du narrateur […] la dimension autobiographique du texte.\",[\"révèle\",\"révèlent\"],1,[\"références\",\"enfance\",\"narrateur\"],0,\"Les nombreuses références à l’enfance du narrateur\",\"références\",\"pluriel\",\"Le verbe s’accorde avec références, noyau du groupe nominal sujet.\"],[\"L’opposition entre les aspirations du héros et les exigences de la société […] le conflit central du roman.\",[\"constitue\",\"constituent\"],0,[\"opposition\",\"aspirations\",\"exigences\",\"société\"],0,\"L’opposition entre les aspirations du héros et les exigences de la société\",\"opposition\",\"singulier\",\"Malgré la présence de plusieurs noms au pluriel, le noyau du sujet reste opposition.\"],[\"Les dernières répliques de cette scène, malgré leur apparente simplicité, […] un changement dans les relations entre les personnages.\",[\"annonce\",\"annoncent\"],1,[\"répliques\",\"scène\",\"simplicité\",\"changement\"],0,\"Les dernières répliques de cette scène\",\"répliques\",\"pluriel\",\"Le complément circonstanciel détaché ne commande pas l’accord.\"]];let order,i,score,miss;function sh(a){a=a.slice();for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a}function el(t,v,p=s){let e=document.createElement(t);e.textContent=v;p.appendChild(e);return e}function btn(t,f){let b=el('button',t);b.type='button';b.onclick=f;b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 0';return b}function show(){s.replaceChildren();if(i===q.length){el('h4','Résultat : '+score+'/'+(q.length*2));el('p',miss.length?'Les accords à revoir':'Bravo !');miss.forEach(x=>{el('strong',x[6]+' → '+x[1][x[2]]);el('p',x[8])});return}const x=q[order[i]],a=[-1,-1],ins=[];el('p','Question '+(i+1)+'/'+q.length+' — Score : '+score+'/'+(i*2));let p=el('progress','');p.max=q.length;p.value=i;const phrase=el('p',x[0]);[x[1],x[3]].forEach((opts,k)=>{let fs=el('fieldset','');el('legend',k?'2. Quel est le nom noyau du groupe nominal sujet ?':'1. Choisis la forme verbale correctement accordée.',fs);sh(opts.map((_,j)=>j)).forEach(j=>{let l=el('label','',fs);l.style.cssText='display:inline-block;padding:8px;margin:3px';let b=document.createElement('input');b.type='radio';b.name='mbf-exp-orth08-'+k;l.appendChild(b);l.appendChild(document.createTextNode(' '+opts[j]));ins.push([k,j,b,l]);b.onchange=()=>{a[k]=j;if(!k)phrase.textContent=x[0].replace('[…]',opts[j]);go.disabled=a.some(v=>v<0)}})});const go=btn('Vérifier mes réponses',()=>{go.disabled=true;const correct=[x[2],x[4]],pts=Number(a[0]===correct[0])+Number(a[1]===correct[1]);score+=pts;if(pts<2)miss.push(x);ins.forEach(([k,j,b,l])=>{b.disabled=true;l.style.background=j===correct[k]?'#e0f1e7':j===a[k]?'#fee2e2':''});p.value=i+1;el('strong','Accord : '+Number(a[0]===correct[0])+'/1 — Nom : '+Number(a[1]===correct[1])+'/1');el('p','Groupe nominal sujet : '+x[5]);let d=el('div','');d.style.cssText='display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap';[x[6],'→',x[1][x[2]]].forEach((v,k)=>{let b=el('span',v,d);if(k!==1){b.style.cssText='padding:12px;border-radius:8px;background:'+(k?'#e0f1e7':'#e3eefb');el('div',x[7],b)}});el('p',x[8]);el('p',x[0].replace('[…]',x[1][x[2]]));btn(i===q.length-1?'Voir mon bilan':'Question suivante',()=>{i++;show()})});go.disabled=true}function prep(){review.hidden=false;s.hidden=true;reset.hidden=true;s.replaceChildren()}review.querySelector('[data-start]').onclick=()=>{order=sh(q.map((_,j)=>j));i=score=0;miss=[];review.hidden=true;s.hidden=false;reset.hidden=false;show()};reset.onclick=prep;prep()})();</script></section>"
+}
