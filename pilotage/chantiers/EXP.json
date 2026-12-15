@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-ORTH-01 publié",
-  "prochain_lot": "EXP-ORTH-02 restitution écrite des mêmes 19 mots",
+  "dernier_lot": "EXP-ORTH-02 publié; rappel préalable ajouté à ORTH-01 et 02",
+  "prochain_lot": "EXP-ORTH-03 vocabulaire de l’analyse littéraire : ambigu, développement, opinion et liste initiale",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -382,9 +382,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés"
+    },
+    "EXP-ORTH-02": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-ORTH-02-site.json",
+      "wordpress": [
+        2809,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés; autocorrection désactivée dans les attributs HTML sans garantie clavier"
     }
   },
-  "publication": "32 exercices / 359 questions sur site; moteur et enseignant inchangés",
+  "publication": "33 exercices / 378 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
@@ -415,5 +426,6 @@
   "regle_placement_virgules": "Placement libre entre les mots, aucun indice de limite syntaxique avant correction; préciser le sens recherché si nécessaire.",
   "regle_calcul_ponctuation": "Dériver les emplacements du texte de référence ponctué; tester la reconstruction exacte et les variantes recevables.",
   "decision_point_virgule": "Pas d’exercice dédié sur le site, sur décision enseignante. Éventuel approfondissement ultérieur dans les séries violettes moteur et enseignant, non prioritaire et à valider.",
-  "regle_ponctuation_citations": "Distinguer ponctuation des paroles autonomes et ponctuation de la phrase d’analyse intégrant une citation; harmonisation EXP-PONCT-09 et 10."
+  "regle_ponctuation_citations": "Distinguer ponctuation des paroles autonomes et ponctuation de la phrase d’analyse intégrant une citation; harmonisation EXP-PONCT-09 et 10.",
+  "regle_orthographe": "Rappel orthographe et sens avant exercice, masqué au démarrage; restitution notée strictement, normalisation typographique minimale."
 }
