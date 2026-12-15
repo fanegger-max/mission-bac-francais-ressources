@@ -1,0 +1,124 @@
+{
+  "id": "EXP-ORG-02",
+  "validation": "explicite",
+  "questions": [
+    [
+      "Victor Hugo — Demain, dès l’aube",
+      [
+        "Le poète présente son voyage comme une expérience de solitude.",
+        " Dans le vers ",
+        "« Seul, inconnu, le dos courbé, les mains croisées »,",
+        " l’accumulation de caractérisations",
+        " souligne le repli du poète sur lui-même et son indifférence au monde extérieur."
+      ],
+      [
+        0,
+        -1,
+        1,
+        2,
+        3
+      ],
+      "L’idée directrice annonce la solitude ; l’accumulation permet de montrer comment elle s’exprime."
+    ],
+    [
+      "Jean de La Fontaine — Le Loup et l’Agneau",
+      [
+        "La fable dénonce une justice soumise à la force.",
+        " Dès le premier vers, le fabuliste affirme : ",
+        "« La raison du plus fort est toujours la meilleure ».",
+        " L’emploi du présent de vérité générale",
+        " confère à cette dénonciation une portée universelle."
+      ],
+      [
+        0,
+        -1,
+        1,
+        2,
+        3
+      ],
+      "Le présent de vérité générale transforme une observation en constat applicable à de nombreuses situations."
+    ],
+    [
+      "Charles Baudelaire — L’Albatros",
+      [
+        "Le poète apparaît inadapté à la société.",
+        " Cette difficulté est perceptible dans le vers ",
+        "« Ses ailes de géant l’empêchent de marcher ».",
+        " La métaphore des ailes",
+        " suggère que les qualités exceptionnelles du poète deviennent un handicap dans le monde ordinaire."
+      ],
+      [
+        0,
+        -1,
+        1,
+        2,
+        3
+      ],
+      "L’interprétation explique le paradoxe : la grandeur du poète est aussi la cause de son exclusion."
+    ],
+    [
+      "Arthur Rimbaud — Le Dormeur du val",
+      [
+        "Le dénouement du sonnet dénonce indirectement la violence de la guerre.",
+        " Le dernier vers révèle : ",
+        "« Il a deux trous rouges au côté droit. »",
+        " L’euphémisme",
+        " oblige le lecteur à comprendre lui-même la mort du soldat, ce qui renforce le choc de la révélation."
+      ],
+      [
+        0,
+        -1,
+        1,
+        2,
+        3
+      ],
+      "L’expression atténue la réalité de la blessure mortelle sans la nommer explicitement."
+    ],
+    [
+      "Molière — L’Avare",
+      [
+        "Harpagon manifeste un attachement excessif à son argent.",
+        " Après le vol de sa cassette, ",
+        "la gradation",
+        " dans son cri : ",
+        "« Au voleur ! au voleur ! à l’assassin ! au meurtrier ! »",
+        " assimile progressivement la perte de son argent à une atteinte à sa propre vie."
+      ],
+      [
+        0,
+        -1,
+        2,
+        -1,
+        1,
+        3
+      ],
+      "La gradation révèle le caractère démesuré de la réaction d’Harpagon."
+    ],
+    [
+      "Louise Labé — Sonnet VIII",
+      [
+        "La poétesse présente l’amour comme une expérience contradictoire.",
+        " Les antithèses successives",
+        " du vers ",
+        "« Je vis, je meurs ; je me brûle et me noie »",
+        " traduisent l’instabilité émotionnelle provoquée par la passion amoureuse."
+      ],
+      [
+        0,
+        2,
+        -1,
+        1,
+        3
+      ],
+      "Les oppositions expriment la coexistence de sentiments et de sensations contraires."
+    ]
+  ],
+  "labels": [
+    "Idée directrice",
+    "Citation",
+    "Procédé",
+    "Interprétation"
+  ],
+  "maximum": 24,
+  "html": "<section id=\"mbf-exp-org02\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98\">Exercice 2 – Dans les coulisses du commentaire</h3><details><summary>Surligner les éléments d’un paragraphe (6 paragraphes)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(()=>{const q=[[\"Victor Hugo — Demain, dès l’aube\",[\"Le poète présente son voyage comme une expérience de solitude.\",\" Dans le vers \",\"« Seul, inconnu, le dos courbé, les mains croisées »,\",\" l’accumulation de caractérisations\",\" souligne le repli du poète sur lui-même et son indifférence au monde extérieur.\"],[0,-1,1,2,3],\"L’idée directrice annonce la solitude ; l’accumulation permet de montrer comment elle s’exprime.\"],[\"Jean de La Fontaine — Le Loup et l’Agneau\",[\"La fable dénonce une justice soumise à la force.\",\" Dès le premier vers, le fabuliste affirme : \",\"« La raison du plus fort est toujours la meilleure ».\",\" L’emploi du présent de vérité générale\",\" confère à cette dénonciation une portée universelle.\"],[0,-1,1,2,3],\"Le présent de vérité générale transforme une observation en constat applicable à de nombreuses situations.\"],[\"Charles Baudelaire — L’Albatros\",[\"Le poète apparaît inadapté à la société.\",\" Cette difficulté est perceptible dans le vers \",\"« Ses ailes de géant l’empêchent de marcher ».\",\" La métaphore des ailes\",\" suggère que les qualités exceptionnelles du poète deviennent un handicap dans le monde ordinaire.\"],[0,-1,1,2,3],\"L’interprétation explique le paradoxe : la grandeur du poète est aussi la cause de son exclusion.\"],[\"Arthur Rimbaud — Le Dormeur du val\",[\"Le dénouement du sonnet dénonce indirectement la violence de la guerre.\",\" Le dernier vers révèle : \",\"« Il a deux trous rouges au côté droit. »\",\" L’euphémisme\",\" oblige le lecteur à comprendre lui-même la mort du soldat, ce qui renforce le choc de la révélation.\"],[0,-1,1,2,3],\"L’expression atténue la réalité de la blessure mortelle sans la nommer explicitement.\"],[\"Molière — L’Avare\",[\"Harpagon manifeste un attachement excessif à son argent.\",\" Après le vol de sa cassette, \",\"la gradation\",\" dans son cri : \",\"« Au voleur ! au voleur ! à l’assassin ! au meurtrier ! »\",\" assimile progressivement la perte de son argent à une atteinte à sa propre vie.\"],[0,-1,2,-1,1,3],\"La gradation révèle le caractère démesuré de la réaction d’Harpagon.\"],[\"Louise Labé — Sonnet VIII\",[\"La poétesse présente l’amour comme une expérience contradictoire.\",\" Les antithèses successives\",\" du vers \",\"« Je vis, je meurs ; je me brûle et me noie »\",\" traduisent l’instabilité émotionnelle provoquée par la passion amoureuse.\"],[0,2,-1,1,3],\"Les oppositions expriment la coexistence de sentiments et de sensations contraires.\"]],labels=[\"Idée directrice\",\"Citation\",\"Procédé\",\"Interprétation\"],colors=[\"#e3eefb\",\"#e0f1e7\",\"#fff0d9\",\"#eee5f8\"],inks=[\"#285c98\",\"#286648\",\"#995b16\",\"#7951a5\"];(function run(){const r=document.getElementById(\"mbf-exp-org02\"),s=r.querySelector(\"[data-stage]\");let i=0,scores=[],order=[];function el(t,v,p=s){let e=document.createElement(t);e.textContent=v;p.appendChild(e);return e}function btn(t,f,p=s){let b=el(\"button\",t,p);b.type=\"button\";b.onclick=f;return b}function show(){s.replaceChildren();if(i===q.length){el(\"h4\",\"Résultat : \"+scores.reduce((a,b)=>a+b,0)+\"/24\");scores.forEach((v,j)=>el(\"p\",q[order[j]][0]+\" : \"+v+\"/4\"));return}const x=q[order[i]],sel={},spans=[],palette=[];let active=0,checked=false;el(\"p\",\"Paragraphe \"+(i+1)+\"/6 — Score : \"+scores.reduce((a,b)=>a+b,0)+\"/\"+(i*4));el(\"p\",\"Choisis une couleur puis clique directement sur le passage. Clique de nouveau avec la même couleur pour effacer. Certains mots de liaison restent sans couleur.\");const bar=el(\"div\",\"\");labels.forEach((l,k)=>{let b=btn(l,()=>{active=k;refresh()},bar);b.style.cssText=\"margin:3px;padding:8px;background:\"+colors[k]+\";color:\"+inks[k];palette.push(b)});el(\"p\",x[0]);const para=el(\"p\",\"\");para.style.lineHeight=\"2\";x[1].forEach((v,j)=>{let b=el(\"button\",v,para);b.type=\"button\";b.style.cssText=\"display:inline;white-space:pre-wrap;font:inherit;color:inherit;background:transparent;border:0;padding:0;cursor:pointer;text-align:left\";b.onclick=()=>{if(checked)return;if(sel[j]===active)delete sel[j];else sel[j]=active;refresh()};spans.push(b)});const go=btn(\"Vérifier mes surlignages\",()=>{checked=true;go.disabled=true;const pts=Math.max(0,x[2].reduce((a,k,j)=>a+(k>=0&&sel[j]===k?1:k===-1&&sel[j]!==undefined?-1:0),0));scores.push(pts);palette.forEach(b=>b.disabled=true);spans.forEach((b,j)=>{b.disabled=true;b.style.background=x[2][j]>=0?colors[x[2][j]]:\"transparent\";b.style.outline=(sel[j]??-1)!==x[2][j]?\"1px solid #c44c4c\":\"none\"});el(\"h4\",\"Résultat : \"+pts+\"/4\");el(\"p\",x[3]);labels.forEach((l,k)=>{let p=el(\"p\",l+\" : \"+x[1].filter((_,j)=>x[2][j]===k).join(\" \"));p.style.background=colors[k]});btn(i===5?\"Voir mon bilan\":\"Paragraphe suivant\",()=>{i++;show()})});function refresh(){palette.forEach((b,k)=>{b.setAttribute(\"aria-pressed\",String(k===active));b.style.outline=k===active?\"2px solid \"+inks[k]:\"none\"});spans.forEach((b,j)=>{b.style.background=sel[j]===undefined?\"transparent\":colors[sel[j]];b.setAttribute(\"aria-label\",x[1][j]+(sel[j]===undefined?\"\":\" — \"+labels[sel[j]]))});go.disabled=!Object.keys(sel).length}refresh()}function start(){i=0;scores=[];order=q.map((_,j)=>j);for(let j=order.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[order[j],order[k]]=[order[k],order[j]]}show()}r.querySelector(\"[data-reset]\").onclick=start;start()})()})();</script></section>"
+}
