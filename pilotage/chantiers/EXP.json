@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-LEX.06.B — classement des connecteurs validé et publié",
-  "prochain_lot": "EXP-LEX — éviter les verbes passe-partout, aperçu site",
+  "dernier_lot": "EXP-LEX-PASSE-01 — synonymes et nuances validé et publié",
+  "prochain_lot": "Mots passe-partout — noms et adjectifs imprécis",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -228,9 +228,20 @@
       "statique": "JS compilé, 12 associations",
       "relecture": "exacte",
       "limites": "navigateur non testé; classement hors contexte, polysémie signalée"
+    },
+    "EXP-LEX-PASSE-01": {
+      "validation_pedagogique": "explicite 7/10",
+      "archive": "pilotage/archives/EXP-LEX-PASSE-01-site.json",
+      "wordpress": [
+        2759,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés; nuances proches non exclusives"
     }
   },
-  "publication": "18 exercices / 200 questions sur site, dont 12 / 150 vocabulaire; moteur et enseignant inchangés",
+  "publication": "19 exercices / 210 questions sur site, dont 13 / 160 vocabulaire; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
