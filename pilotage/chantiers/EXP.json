@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-PONCT-08 publié",
-  "prochain_lot": "Ponctuation : insertion et ponctuation des citations, puis clôture provisoire de la rubrique et orthographe",
+  "dernier_lot": "EXP-PONCT-09 publié",
+  "prochain_lot": "Ponctuation : corriger les citations mal intégrées",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -349,9 +349,20 @@
       "statique": "JS compilé; 10 reconstructions exactes; deux réponses acceptées pour les objectifs",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés"
+    },
+    "EXP-PONCT-09": {
+      "validation_pedagogique": "explicite après remplacement de deux questions",
+      "archive": "pilotage/archives/EXP-PONCT-09-site.json",
+      "wordpress": [
+        2789,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés; schémas HTML simplifiés"
     }
   },
-  "publication": "29 exercices / 320 questions sur site; moteur et enseignant inchangés",
+  "publication": "30 exercices / 330 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
