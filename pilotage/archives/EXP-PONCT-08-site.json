@@ -1,0 +1,86 @@
+{
+  "id": "EXP-PONCT-08",
+  "validation": "explicite après correction ciblée",
+  "questions": [
+    [
+      "Le décor contribue à créer une atmosphère inquiétante : les ombres, les bruits étranges et la faible lumière.",
+      [
+        0
+      ],
+      "Les deux-points introduisent une énumération des éléments du décor."
+    ],
+    [
+      "La servante garde le silence : elle redoute les représailles de son maître.",
+      [
+        1
+      ],
+      "La seconde proposition donne la raison du silence de la servante."
+    ],
+    [
+      "Le romancier décrit les rues désertes et les façades délabrées.",
+      [
+        4
+      ],
+      "Les groupes nominaux sont directement compléments du verbe « décrit ». Il ne faut pas les en séparer par deux-points."
+    ],
+    [
+      "Le personnage est confronté à un dilemme : il doit choisir entre son devoir et son bonheur.",
+      [
+        2
+      ],
+      "Les deux-points précisent en quoi consiste le dilemme."
+    ],
+    [
+      "Le capitaine s’écrie : « Abandonnez le navire ! »",
+      [
+        3
+      ],
+      "Les deux-points introduisent les paroles rapportées au discours direct."
+    ],
+    [
+      "La jeune femme éprouve de la colère, de la honte et du dégoût.",
+      [
+        4
+      ],
+      "L’énumération constitue le complément du verbe « éprouve ». Les deux-points rompraient inutilement ce lien syntaxique."
+    ],
+    [
+      "Le discours du personnage poursuit deux objectifs : convaincre son auditoire et susciter son indignation.",
+      [
+        0,
+        2
+      ],
+      "Les deux-points précisent les deux objectifs annoncés en les énumérant. Les deux justifications sont recevables."
+    ],
+    [
+      "Le marchand dissimule sa fortune : il craint d’attirer les convoitises.",
+      [
+        1
+      ],
+      "La seconde proposition justifie le comportement du marchand."
+    ],
+    [
+      "Le poème repose sur une antithèse : il oppose constamment la lumière et les ténèbres.",
+      [
+        2
+      ],
+      "Les deux-points introduisent une explication du procédé littéraire."
+    ],
+    [
+      "Le prisonnier murmure ces quelques mots : « Je retrouverai ma liberté. »",
+      [
+        3
+      ],
+      "Les deux-points introduisent les paroles du prisonnier."
+    ]
+  ],
+  "options": [
+    "Introduire une énumération",
+    "Donner une cause ou une justification",
+    "Expliquer ou préciser une idée",
+    "Introduire des paroles rapportées",
+    "Aucun ajout nécessaire"
+  ],
+  "maximum": 20,
+  "html": "<section id=\"mbf-exp-ponct08\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 8 – À toi de placer les deux-points !</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-ponct08'),s=r.querySelector('[data-stage]'),q=[[\"Le décor contribue à créer une atmosphère inquiétante : les ombres, les bruits étranges et la faible lumière.\",[0],\"Les deux-points introduisent une énumération des éléments du décor.\"],[\"La servante garde le silence : elle redoute les représailles de son maître.\",[1],\"La seconde proposition donne la raison du silence de la servante.\"],[\"Le romancier décrit les rues désertes et les façades délabrées.\",[4],\"Les groupes nominaux sont directement compléments du verbe « décrit ». Il ne faut pas les en séparer par deux-points.\"],[\"Le personnage est confronté à un dilemme : il doit choisir entre son devoir et son bonheur.\",[2],\"Les deux-points précisent en quoi consiste le dilemme.\"],[\"Le capitaine s’écrie : « Abandonnez le navire ! »\",[3],\"Les deux-points introduisent les paroles rapportées au discours direct.\"],[\"La jeune femme éprouve de la colère, de la honte et du dégoût.\",[4],\"L’énumération constitue le complément du verbe « éprouve ». Les deux-points rompraient inutilement ce lien syntaxique.\"],[\"Le discours du personnage poursuit deux objectifs : convaincre son auditoire et susciter son indignation.\",[0,2],\"Les deux-points précisent les deux objectifs annoncés en les énumérant. Les deux justifications sont recevables.\"],[\"Le marchand dissimule sa fortune : il craint d’attirer les convoitises.\",[1],\"La seconde proposition justifie le comportement du marchand.\"],[\"Le poème repose sur une antithèse : il oppose constamment la lumière et les ténèbres.\",[2],\"Les deux-points introduisent une explication du procédé littéraire.\"],[\"Le prisonnier murmure ces quelques mots : « Je retrouverai ma liberté. »\",[3],\"Les deux-points introduisent les paroles du prisonnier.\"]],opts=[\"Introduire une énumération\",\"Donner une cause ou une justification\",\"Expliquer ou préciser une idée\",\"Introduire des paroles rapportées\",\"Aucun ajout nécessaire\"],parse=t=>{const parts=t.split(\" : \");return {words:parts.join(\" \").split(\" \"),expected:parts.length===2?parts[0].split(\" \").length-1:-1}};let order,menus,i,scores;function shuffle(a){a=a.slice();for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]];}return a;}function el(t,v,p){const e=document.createElement(t);e.textContent=v;p.appendChild(e);return e;}function btn(t,p,f){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 4px';b.onclick=f;return b;}function show(){s.replaceChildren();if(i===10){el('h4','Résultat final : '+scores.reduce((a,b)=>a+b,0)+'/20',s);scores.forEach((n,j)=>{el('p','Question '+(j+1)+' : '+n+'/2',s);if(n<2){el('p',q[order[j]][0],s);el('p',q[order[j]][2],s);}});el('p','Les deux-points annoncent une énumération, une explication, une justification ou des paroles rapportées. Ne sépare pas inutilement un verbe de son complément.',s);return;}const x=q[order[i]],p=parse(x[0]);let a=-1,b=-1,stage=0;el('p','Question '+(i+1)+'/10 — Score : '+scores.reduce((a,b)=>a+b,0)+'/'+(2*i),s);const pr=el('progress','',s);pr.max=10;pr.value=i;el('p','1. Place les deux-points si nécessaire. Clique entre deux mots pour les insérer ou les retirer.',s);const d=el('div','',s);d.style.cssText='border:1px solid #ccc;padding:12px;border-radius:8px;line-height:2.4';const bs=[];function refresh(){bs.forEach((b,j)=>{b.textContent=a===j?':':'·';b.style.background=a===j?'#e3eefb':'transparent';b.setAttribute('aria-pressed',String(a===j));});go.textContent=a===-1?'Aucun ajout nécessaire — Continuer':'Continuer';}p.words.forEach((w,j)=>{const sp=el('span','',d);sp.style.whiteSpace='nowrap';el('span',w,sp);if(j<p.words.length-1){const b=btn('·',sp,()=>{if(stage)return;a=a===j?-1:j;refresh();});b.style.cssText='width:20px;height:32px;padding:0;border:0;border-radius:4px;color:#285c98;background:transparent';b.setAttribute('aria-label','Deux-points après '+w);bs.push(b);}});const undo=btn('Effacer',s,()=>{a=-1;refresh();});const go=btn('Continuer',s,()=>{stage=1;go.disabled=true;undo.disabled=true;bs.forEach(b=>b.disabled=true);el('p','2. Justifie ton choix.',s);const fs=el('fieldset','',s),inputs=[];menus[i].forEach(j=>{const l=el('label','',fs);l.style.display='block';const inp=document.createElement('input');inp.type='radio';inp.name='mbf-exp-ponct08-choice';l.appendChild(inp);l.appendChild(document.createTextNode(' '+opts[j]));inputs.push(inp);inp.onchange=()=>{b=j;verify.disabled=false;};});const verify=btn('Vérifier mes réponses',s,()=>{verify.disabled=true;inputs.forEach(b=>b.disabled=true);const pa=a===p.expected,pb=x[1].includes(b);scores.push(Number(pa)+Number(pb));pr.value=i+1;bs.forEach((b,j)=>b.style.background=j===p.expected?'#dcfce7':j===a?'#fee2e2':'transparent');el('p','Placement : '+Number(pa)+'/1 — Justification : '+Number(pb)+'/1',s);el('strong','Phrase correctement ponctuée',s);el('p',x[0],s);const diagram=el('div','',s);diagram.style.cssText='text-align:center;background:#f5f7fa;padding:12px;border-radius:8px';const parts=x[0].split(' : ');if(parts.length===2){el('p',parts[0],diagram).style.cssText='background:#e3eefb;padding:12px;color:#234';el('strong',': ↓ '+x[1].map(j=>opts[j]).join(' / ')+' ↓',diagram);el('p',parts[1],diagram).style.cssText='background:#e0f1e7;padding:12px;color:#234';}else{const verb=x[0].includes('décrit')?'décrit':'éprouve';el('p',verb,diagram).style.cssText='background:#e3eefb;padding:12px;color:#234';el('strong','↓ Complément d’objet direct ↓',diagram);el('p',x[0].split(verb+' ')[1].replace(/\\.$/,''),diagram).style.cssText='background:#e0f1e7;padding:12px;color:#234';}el('p',x[2],s);btn(i===9?'Voir mon bilan':'Question suivante',s,()=>{i++;show();});});verify.disabled=true;});refresh();}function reset(){order=shuffle(q.map((_,j)=>j));menus=q.map(()=>shuffle([0,1,2,3,4]));i=0;scores=[];show();}r.querySelector('[data-reset]').onclick=reset;reset();})();</script></section>"
+}
