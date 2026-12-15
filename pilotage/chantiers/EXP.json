@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-PONCT-09 publié",
-  "prochain_lot": "Ponctuation : corriger les citations mal intégrées",
+  "dernier_lot": "EXP-PONCT-10 publié; ponctuation clôturée provisoirement",
+  "prochain_lot": "Maîtriser l’orthographe : inventaire et premiers exercices interactifs",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -360,9 +360,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés; schémas HTML simplifiés"
+    },
+    "EXP-PONCT-10": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-PONCT-10-site.json",
+      "wordpress": [
+        2789,
+        2668
+      ],
+      "statique": "JS compilé; barème 17",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés; schémas simplifiés"
     }
   },
-  "publication": "30 exercices / 330 questions sur site; moteur et enseignant inchangés",
+  "publication": "31 exercices / 340 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
@@ -392,5 +403,6 @@
   "regle_ponctuation": "Expliquer règle grammaticale et effet stylistique lorsque pertinent.",
   "regle_placement_virgules": "Placement libre entre les mots, aucun indice de limite syntaxique avant correction; préciser le sens recherché si nécessaire.",
   "regle_calcul_ponctuation": "Dériver les emplacements du texte de référence ponctué; tester la reconstruction exacte et les variantes recevables.",
-  "decision_point_virgule": "Pas d’exercice dédié sur le site, sur décision enseignante. Éventuel approfondissement ultérieur dans les séries violettes moteur et enseignant, non prioritaire et à valider."
+  "decision_point_virgule": "Pas d’exercice dédié sur le site, sur décision enseignante. Éventuel approfondissement ultérieur dans les séries violettes moteur et enseignant, non prioritaire et à valider.",
+  "regle_ponctuation_citations": "Distinguer ponctuation des paroles autonomes et ponctuation de la phrase d’analyse intégrant une citation; harmonisation EXP-PONCT-09 et 10."
 }
