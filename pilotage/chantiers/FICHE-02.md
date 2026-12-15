@@ -9,7 +9,7 @@ Priorité : absolue, avant les autres développements du moteur (décision de l'
 | **Publique, utilisée par les élèves** | `main` `b77f073`, GitHub Pages, ouverte depuis missionbacfrancais.fr | FICHE-02F, corrigée |
 | Codex | `72568d4` (local), repris et complété dans `7c00ec5` | même défaut |
 | Import DOCX | `90a3889` (PR nº 1) | **déjà présent** dans la version publique |
-| Laboratoire | pages annexes épinglées sur `bb2f581` | même défaut |
+| Laboratoire | pages annexes épinglées sur `b77f073`, INFRA `e572fe3` | FICHE-02F, corrigée |
 | Copies de `construire-ma-fiche.html` dans les branches ERGO | antérieures à FICHE-02 | ne pas utiliser comme source |
 | **Correction** | `fiche-02/impression-critique` `b77f073`, depuis `bb2f581` | corrigée |
 
@@ -24,7 +24,7 @@ L'espace invisible en fin de ligne était compté comme un débordement. Toutes 
 ## Contrôles
 - **Automatisés :** cas réels 36/36, banc Codex 30/30, conservation des fiches enregistrées 4/4, import 20/20.
 - **PDF générés et contrôlés :** Edge, Chrome et Firefox.
-- **Non vérifiés :** Microsoft Print to PDF, imprimante réelle, retournement recto verso, compte élève du laboratoire avec la correction.
+- **Non vérifiés :** Microsoft Print to PDF, imprimante réelle, retournement recto verso.
 
 ## Banc permanent
 `tests/fixtures/fiche-02/cas-reel-candide.json` et `tests/fiche-print-reel.browser.cjs`. À rejouer avant toute modification de l'impression.
@@ -36,4 +36,4 @@ L'espace invisible en fin de ligne était compté comme un débordement. Toutes 
 
 ## Suite
 1. Confirmation de l'enseignante sur sa vraie fiche : Microsoft Print to PDF et imprimante recto verso.
-2. Laboratoire : réépingler les pages annexes sur le nouveau commit de `main`, selon la procédure commune. Un seul système d'impression.
+2. Laboratoire : fait le 15 décembre 2026 (recette 11/11, détail dans `documentation/FICHE-02F-laboratoire.md` du dépôt INFRA). Un seul système d'impression.

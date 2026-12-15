@@ -18,7 +18,7 @@ Avant toute demande Codex, consulter ce registre et la fiche du chantier concern
 
 **Dernière version complète, installée au laboratoire le 14 décembre 2026 à 16 h 31 (recette ergonomique, lot 1) :**
 - moteur : branche `ergo/recette-lot1`, commit `e8df356`. Elle part de `0269261` (accès à l'avatar), avec en plus le travail AVATAR-08 `c97ae00` ;
-- INFRA : branche `ergo/recette-lot1`, commit `9bc7d06`. Elle contient le manifeste du moteur, le pont commun et l'outil d'assemblage. Elle prolonge `eb135be`, le commit de l'installation, avec seulement le manifeste rectifié, un contrôle et les réserves : rien à installer.
+- INFRA : branche `fiche-02/impression-labo`, commit `e572fe3` (15 décembre 2026) : pages annexes épinglées sur `b77f073`, correction d'impression FICHE-02F installée. Elle part de `ergo/recette-lot1`, commit `9bc7d06`, décrit ci-après. Elle contient le manifeste du moteur, le pont commun et l'outil d'assemblage. Elle prolonge `eb135be`, le commit de l'installation, avec seulement le manifeste rectifié, un contrôle et les réserves : rien à installer.
 
 Tout travail suivant part de ces deux commits. La branche `avatar/08-bandeau` est entièrement reprise dans ce lot : elle ne doit plus être installée seule.
 
@@ -830,3 +830,10 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **Contrôle en ligne :** fichiers servis identiques à la correction ; PDF Edge et Chrome générés depuis l'adresse publique (1, 2, 2 et 9 pages attendues et obtenues).
 - **Retour arrière :** rétablir les trois fichiers de l'outil depuis `bb2f581`.
 - **Reste à faire :** impression physique par l'enseignante ; laboratoire à réépingler de `bb2f581` sur `b77f073`, selon la procédure commune. Le nouveau moteur n'est ni fusionné ni mis en ligne.
+
+### FICHE-02F — Installée au laboratoire (15 décembre 2026)
+
+- **Accord explicite de l'enseignante.** INFRA `e572fe3`, moteur inchangé `e8df356` ; 3 fichiers installés. Le laboratoire et le site public ont maintenant la même impression.
+- **Sauvegarde :** `mbf-laboratoire-sauvegarde-fiche02f`. **Empreinte V7 :** conforme.
+- **Recettes :** impression depuis un compte élève 11/11 ; pages annexes P5d 24/25. L'écart concerne un lien vers le lexique attendu sur l'accueil et déplacé par ERGO-03.2 : test à adapter.
+- **Reste à faire :** impression physique et Microsoft Print to PDF, par l'enseignante.
