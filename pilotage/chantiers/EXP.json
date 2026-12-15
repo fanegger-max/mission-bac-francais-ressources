@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-PONCT-02 publié",
-  "prochain_lot": "Virgules encadrant un élément détaché",
+  "dernier_lot": "EXP-PONCT-03 publié",
+  "prochain_lot": "Virgules dans les énumérations",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -283,9 +283,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés; schéma HTML simplifié"
+    },
+    "EXP-PONCT-03": {
+      "validation_pedagogique": "explicite 8/10",
+      "archive": "pilotage/archives/EXP-PONCT-03-site.json",
+      "wordpress": [
+        2789,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés; schémas HTML simplifiés"
     }
   },
-  "publication": "23 exercices / 260 questions sur site; moteur et enseignant inchangés",
+  "publication": "24 exercices / 270 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
@@ -312,5 +323,6 @@
     "regle": "Séries jumelles bleu vert violet, corpus distincts, accepter alternatives réellement recevables; pas de raccordement mémorisation avant autorisation technique."
   },
   "regle_melange": "Mélanger indépendamment les options des menus, banques et QCM; ordre stable pendant la réponse, renouvelé à chaque tentative; éviter positions prévisibles.",
-  "regle_ponctuation": "Expliquer règle grammaticale et effet stylistique lorsque pertinent."
+  "regle_ponctuation": "Expliquer règle grammaticale et effet stylistique lorsque pertinent.",
+  "regle_placement_virgules": "Placement libre entre les mots, aucun indice de limite syntaxique avant correction; préciser le sens recherché si nécessaire."
 }
