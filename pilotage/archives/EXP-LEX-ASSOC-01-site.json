@@ -1,0 +1,198 @@
+{
+  "id": "EXP-LEX-ASSOC-01",
+  "validation": "explicite 19/20",
+  "groups": [
+    [
+      "Construire un raisonnement",
+      [
+        "émettre",
+        "tirer",
+        "soulever",
+        "établir"
+      ],
+      [
+        "une conclusion",
+        "un rapprochement",
+        "une hypothèse",
+        "une objection"
+      ],
+      [
+        [
+          2,
+          3
+        ],
+        [
+          0
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      [
+        "Émettre une hypothèse : proposer une explication provisoire.",
+        "Tirer une conclusion : déduire une idée à partir d’observations ou d’arguments.",
+        "Soulever une objection : faire apparaître une difficulté dans un raisonnement.",
+        "Établir un rapprochement : mettre en relation deux éléments."
+      ]
+    ],
+    [
+      "Exprimer un jugement",
+      [
+        "porter",
+        "émettre",
+        "adresser",
+        "formuler"
+      ],
+      [
+        "des reproches à quelqu’un",
+        "un jugement sur une œuvre",
+        "une réserve sur un argument",
+        "un avis favorable"
+      ],
+      [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      [
+        "Porter un jugement : exprimer une appréciation.",
+        "Émettre un avis : donner son opinion.",
+        "Adresser des reproches : exprimer à quelqu’un ce qu’on lui reproche.",
+        "Formuler une réserve : exprimer une restriction ou une hésitation."
+      ]
+    ],
+    [
+      "Exprimer des sentiments",
+      [
+        "nourrir",
+        "éprouver",
+        "susciter",
+        "assouvir"
+      ],
+      [
+        "une soif de vengeance",
+        "de la compassion",
+        "un espoir",
+        "l’indignation du lecteur"
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        "Nourrir un espoir : entretenir une espérance.",
+        "Éprouver de la compassion : être sensible à la souffrance d’autrui.",
+        "Susciter l’indignation : provoquer un sentiment de révolte.",
+        "Assouvir une soif de vengeance : satisfaire un désir intense de vengeance."
+      ]
+    ],
+    [
+      "Analyser un texte",
+      [
+        "dresser",
+        "brosser",
+        "ménager",
+        "instaurer"
+      ],
+      [
+        "un climat de confiance",
+        "un portrait satirique",
+        "un inventaire des procédés",
+        "un effet de surprise"
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      [
+        "Dresser un inventaire : établir une liste organisée.",
+        "Brosser un portrait : représenter les caractéristiques d’une personne.",
+        "Ménager un effet de surprise : préparer habilement un moment inattendu.",
+        "Instaurer un climat de confiance : mettre en place une atmosphère favorable à la confiance."
+      ]
+    ],
+    [
+      "Préciser une idée",
+      [
+        "une critique",
+        "un argument",
+        "une description",
+        "une opposition"
+      ],
+      [
+        "minutieuse",
+        "cinglante",
+        "radicale",
+        "probant"
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          0
+        ],
+        [
+          2
+        ]
+      ],
+      [
+        "Une critique cinglante : une critique particulièrement mordante.",
+        "Un argument probant : un argument convaincant qui apporte des éléments de preuve.",
+        "Une description minutieuse : une description attentive aux moindres détails.",
+        "Une opposition radicale : une opposition profonde et sans compromis."
+      ]
+    ]
+  ],
+  "maximum": 20,
+  "html": "<section id=\"mbf-exp-lex-assoc01\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 15 – Les bonnes associations lexicales</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (20 associations)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-lex-assoc01'),q=[[\"Construire un raisonnement\",[\"émettre\",\"tirer\",\"soulever\",\"établir\"],[\"une conclusion\",\"un rapprochement\",\"une hypothèse\",\"une objection\"],[[2,3],[0],[3],[1]],[\"Émettre une hypothèse : proposer une explication provisoire.\",\"Tirer une conclusion : déduire une idée à partir d’observations ou d’arguments.\",\"Soulever une objection : faire apparaître une difficulté dans un raisonnement.\",\"Établir un rapprochement : mettre en relation deux éléments.\"]],[\"Exprimer un jugement\",[\"porter\",\"émettre\",\"adresser\",\"formuler\"],[\"des reproches à quelqu’un\",\"un jugement sur une œuvre\",\"une réserve sur un argument\",\"un avis favorable\"],[[1,3],[1,2,3],[0],[1,2,3]],[\"Porter un jugement : exprimer une appréciation.\",\"Émettre un avis : donner son opinion.\",\"Adresser des reproches : exprimer à quelqu’un ce qu’on lui reproche.\",\"Formuler une réserve : exprimer une restriction ou une hésitation.\"]],[\"Exprimer des sentiments\",[\"nourrir\",\"éprouver\",\"susciter\",\"assouvir\"],[\"une soif de vengeance\",\"de la compassion\",\"un espoir\",\"l’indignation du lecteur\"],[[0,1,2],[1,3],[0,1,2,3],[0]],[\"Nourrir un espoir : entretenir une espérance.\",\"Éprouver de la compassion : être sensible à la souffrance d’autrui.\",\"Susciter l’indignation : provoquer un sentiment de révolte.\",\"Assouvir une soif de vengeance : satisfaire un désir intense de vengeance.\"]],[\"Analyser un texte\",[\"dresser\",\"brosser\",\"ménager\",\"instaurer\"],[\"un climat de confiance\",\"un portrait satirique\",\"un inventaire des procédés\",\"un effet de surprise\"],[[1,2],[1],[3],[0]],[\"Dresser un inventaire : établir une liste organisée.\",\"Brosser un portrait : représenter les caractéristiques d’une personne.\",\"Ménager un effet de surprise : préparer habilement un moment inattendu.\",\"Instaurer un climat de confiance : mettre en place une atmosphère favorable à la confiance.\"]],[\"Préciser une idée\",[\"une critique\",\"un argument\",\"une description\",\"une opposition\"],[\"minutieuse\",\"cinglante\",\"radicale\",\"probant\"],[[0,1,2],[3],[0],[2]],[\"Une critique cinglante : une critique particulièrement mordante.\",\"Un argument probant : un argument convaincant qui apporte des éléments de preuve.\",\"Une description minutieuse : une description attentive aux moindres détails.\",\"Une opposition radicale : une opposition profonde et sans compromis.\"]]],s=r.querySelector('[data-stage]');let g=0,scores=[];function el(t,v,p){const e=document.createElement(t);e.textContent=v;p.appendChild(e);return e;}function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}function btn(t,p,f){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 0';b.onclick=f;return b;}function show(){s.replaceChildren();if(g===q.length){el('h4','Résultat : '+scores.reduce((a,b)=>a+b,0)+'/20',s);q.forEach((x,i)=>{el('h4',x[0]+' — '+scores[i]+'/4',s);x[4].forEach(f=>el('p',f,s));});return;}const x=q[g],a=['','','',''],orders=x[1].map(()=>shuffle([0,1,2,3]));el('p','Groupe '+(g+1)+'/5 — Score : '+scores.reduce((a,b)=>a+b,0)+'/'+scores.length*4,s);el('h4',x[0],s);el('p','Associe les éléments pour former quatre expressions naturelles. Utilise chaque proposition une seule fois.',s);const bank=el('div','',s),words=shuffle([0,1,2,3]).map(k=>{const e=el('span',x[2][k],bank);e.style.cssText='display:inline-block;padding:6px;margin:4px;border:1px solid #ccc;border-radius:6px';return [k,e];});const selects=[],rows=[];let verify;function refresh(){selects.forEach((sel,i)=>{sel.replaceChildren();const blank=el('option','Choisir…',sel);blank.value='';orders[i].filter(k=>!a.some((v,j)=>j!==i&&v===String(k))).forEach(k=>{const o=el('option',x[2][k],sel);o.value=String(k);});sel.value=a[i];});words.forEach(([k,e])=>e.style.textDecoration=a.includes(String(k))?'line-through':'none');verify.disabled=a.includes('');}x[1].forEach((w,i)=>{const row=el('div','',s);row.style.cssText='margin:10px 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center';const l=el('label',w,row),sel=el('select','',row);sel.id='mbf-exp-lex-assoc01-'+g+'-'+i;l.htmlFor=sel.id;sel.style.cssText='flex:1;min-width:180px;padding:8px';sel.onchange=()=>{a[i]=sel.value;refresh();};selects.push(sel);rows.push(row);});verify=btn('Vérifier mes associations',s,()=>{if(a.includes(''))return;verify.disabled=true;selects.forEach(z=>z.disabled=true);let score=0;a.forEach((v,i)=>{const ok=x[3][i].includes(Number(v));if(ok)score++;el('span',ok?'✓ Correct':'✗ Association possible : '+x[1][i]+' '+x[2][x[3][i][0]],rows[i]).style.color=ok?'#166534':'#991b1b';});scores.push(score);el('h4',score+'/4',s);el('h4','Les expressions à retenir',s);x[4].forEach(f=>el('p',f,s));el('p','Ces expressions sont des exemples de référence. D’autres associations naturelles peuvent être acceptées.',s);btn(g===4?'Voir mon bilan':'Groupe suivant',s,()=>{g++;show();});});refresh();}r.querySelector('[data-reset]').onclick=()=>{g=0;scores=[];show();};show();})();</script></section>"
+}
