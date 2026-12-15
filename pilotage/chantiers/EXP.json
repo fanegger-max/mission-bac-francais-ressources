@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-ORTH-04 publié",
-  "prochain_lot": "EXP-ORTH-05 homophones grammaticaux, notamment or/hors, voire/voir, davantage/d’avantage",
+  "dernier_lot": "EXP-ORTH-05 publié",
+  "prochain_lot": "EXP-ORTH-06 restitution écrite des huit familles d’homophones",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -415,9 +415,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés"
+    },
+    "EXP-ORTH-05": {
+      "validation_pedagogique": "explicite, aperçu 20/20",
+      "archive": "pilotage/archives/EXP-ORTH-05-site.json",
+      "wordpress": [
+        2809,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés"
     }
   },
-  "publication": "35 exercices / 414 questions sur site; moteur et enseignant inchangés",
+  "publication": "36 exercices / 434 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
