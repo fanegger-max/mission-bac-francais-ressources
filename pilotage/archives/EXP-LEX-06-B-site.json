@@ -1,0 +1,42 @@
+{
+  "id": "EXP-LEX.06.B",
+  "validation": "explicite 12/12",
+  "words": [
+    "En effet",
+    "Par conséquent",
+    "Pourtant",
+    "En outre",
+    "Notamment",
+    "Autrement dit",
+    "Puisque",
+    "Ainsi",
+    "Néanmoins",
+    "De plus",
+    "Par exemple",
+    "C’est-à-dire"
+  ],
+  "cats": [
+    "Cause ou justification",
+    "Conséquence",
+    "Opposition ou concession",
+    "Addition",
+    "Illustration",
+    "Reformulation"
+  ],
+  "correct": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "maximum": 12,
+  "html": "<section id=\"mbf-exp-lex06b\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 12 – Classer les connecteurs par rapport logique</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (12 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-lex06b');if(!r)return;const words=[\"En effet\",\"Par conséquent\",\"Pourtant\",\"En outre\",\"Notamment\",\"Autrement dit\",\"Puisque\",\"Ainsi\",\"Néanmoins\",\"De plus\",\"Par exemple\",\"C’est-à-dire\"],cats=[\"Cause ou justification\",\"Conséquence\",\"Opposition ou concession\",\"Addition\",\"Illustration\",\"Reformulation\"],correct=[0,1,2,3,4,5,0,1,2,3,4,5],stage=r.querySelector('[data-stage]');function el(t,s,p){const e=document.createElement(t);e.textContent=s;p.appendChild(e);return e;}function show(){stage.replaceChildren();el('p','Associe chaque connecteur au rapport logique qu’il exprime habituellement.',stage);const rows=words.map((w,i)=>{const row=el('div','',stage);row.style.cssText='display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:8px;border-bottom:1px solid #ddd';const label=el('label',w,row);label.htmlFor='mbf-exp-lex06b-'+i;label.style.flex='1';const sel=el('select','',row);sel.id=label.htmlFor;sel.style.maxWidth='100%';const empty=el('option','Choisir',sel);empty.value='';cats.forEach((c,j)=>{const o=el('option',c,sel);o.value=j;});sel.onchange=()=>{verify.disabled=rows.some(x=>x.sel.value==='');};return {row,sel};});const verify=el('button','Vérifier mes réponses',stage);verify.type='button';verify.disabled=true;verify.onclick=()=>{if(verify.disabled)return;verify.disabled=true;let score=0;rows.forEach(({row,sel},i)=>{sel.disabled=true;const ok=Number(sel.value)===correct[i];score+=Number(ok);const feedback=el('span',ok?'Correct':'Réponse attendue : '+cats[correct[i]],row);feedback.style.color=ok?'#24633e':'#a63838';});el('h4','Résultat : '+score+'/12',stage);el('h4','Tableau récapitulatif',stage);cats.forEach((c,j)=>{el('strong',c,stage);el('p',words.filter((w,i)=>correct[i]===j).join(' · '),stage);});el('p','Certains connecteurs, notamment « ainsi », peuvent exprimer différents rapports logiques selon le contexte.',stage);};}r.querySelector('[data-reset]').onclick=show;show();})();</script></section>"
+}
