@@ -1,12 +1,12 @@
 # FICHE-02 — Impression adaptative des fiches de révision
 Date : 15 décembre 2026.
-Statut : **bloquant, correction prête, en attente de l'essai et de l'accord de l'enseignante.** Rien n'est publié.
+Statut : **correction publiée le 15 décembre 2026, avec l'accord explicite de l'enseignante.** Impression physique à confirmer.
 Priorité : absolue, avant les autres développements du moteur (décision de l'enseignante).
 
 ## Versions
 | Version | Référence | Impression |
 |---|---|---|
-| Publique, utilisée par les élèves | `main` `bb2f581`, GitHub Pages, ouverte depuis missionbacfrancais.fr | FICHE-02E, **défectueuse** |
+| **Publique, utilisée par les élèves** | `main` `b77f073`, GitHub Pages, ouverte depuis missionbacfrancais.fr | FICHE-02F, corrigée |
 | Codex | `72568d4` (local), repris et complété dans `7c00ec5` | même défaut |
 | Import DOCX | `90a3889` (PR nº 1) | **déjà présent** dans la version publique |
 | Laboratoire | pages annexes épinglées sur `bb2f581` | même défaut |
@@ -29,7 +29,11 @@ L'espace invisible en fin de ligne était compté comme un débordement. Toutes 
 ## Banc permanent
 `tests/fixtures/fiche-02/cas-reel-candide.json` et `tests/fiche-print-reel.browser.cjs`. À rejouer avant toute modification de l'impression.
 
+## Publication
+- `main` avancé de `bb2f581` à `b77f073`, sans forcer. Trois fichiers de l'outil modifiés, plus les tests et la documentation.
+- Fichiers servis identiques à la correction.
+- PDF générés depuis l'adresse publique avec Edge et Chrome : cas réel 1 page, fiches longues 2 pages, fiche exceptionnelle 9 pages, aucune erreur JavaScript.
+
 ## Suite
-1. Essai de l'enseignante sur la version locale.
-2. Après accord explicite : mise à jour ciblée de `main` (`construire-ma-fiche.html`, `css/fiche-print.css`, `js/fiche-print.js`), indépendante du nouveau moteur.
-3. Laboratoire : réépingler les pages annexes sur le nouveau commit de `main`, selon la procédure commune. Un seul système d'impression.
+1. Confirmation de l'enseignante sur sa vraie fiche : Microsoft Print to PDF et imprimante recto verso.
+2. Laboratoire : réépingler les pages annexes sur le nouveau commit de `main`, selon la procédure commune. Un seul système d'impression.

@@ -823,3 +823,10 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **En attente :** essai puis accord explicite de l'enseignante avant publication. Détail : [FICHE-02](chantiers/FICHE-02.md).
 
 **Aucune fusion, aucune mise en ligne.**
+
+### FICHE-02F — Publiée (15 décembre 2026)
+
+- **Accord explicite de l'enseignante**, puis `main` du dépôt des révisions avancé de `bb2f581` à `b77f073`. Cette section remplace la mention « en attente » ci-dessus.
+- **Contrôle en ligne :** fichiers servis identiques à la correction ; PDF Edge et Chrome générés depuis l'adresse publique (1, 2, 2 et 9 pages attendues et obtenues).
+- **Retour arrière :** rétablir les trois fichiers de l'outil depuis `bb2f581`.
+- **Reste à faire :** impression physique par l'enseignante ; laboratoire à réépingler de `bb2f581` sur `b77f073`, selon la procédure commune. Le nouveau moteur n'est ni fusionné ni mis en ligne.
