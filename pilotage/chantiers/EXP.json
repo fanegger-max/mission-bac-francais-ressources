@@ -5,7 +5,7 @@
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
   "dernier_lot": "EXP-LEX.06.B — classement des connecteurs validé et publié",
-  "prochain_lot": "EXP-LEX.06.C — distinguer cause et conséquence",
+  "prochain_lot": "EXP-LEX — éviter les verbes passe-partout, aperçu site",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -240,5 +240,6 @@
     "regle": "Renuméroter les titres visibles des exercices de chaque page selon l’ordre d’affichage et la progression pédagogique définitive, sans modifier les identifiants techniques, ancres, scripts, références d’archives ni liens.",
     "perimetre": "Toutes les rubriques du site Expression écrite, y compris Construire mes phrases et Enrichir mon vocabulaire",
     "controle": "Vérifier continuité des numéros, cohérence des sommaires et compteurs, conservation des identifiants et fonctionnement des exercices."
-  }
+  },
+  "priorite_actuelle": "Couverture équilibrée des huit rubriques du site plutôt que multiplication des exercices de vocabulaire. Terminer provisoirement les mots passe-partout (verbes puis noms/adjectifs), différer les compléments connecteurs et autres approfondissements, puis couvrir les rubriques insuffisamment développées. Prioriser ensuite les séries du moteur et leurs jumeaux enseignants, conformément aux restrictions techniques et validations."
 }
