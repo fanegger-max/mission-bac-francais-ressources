@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-ORTH-09 publié",
-  "prochain_lot": "EXP-ORTH-10 adjectifs détachés et attributs",
+  "dernier_lot": "EXP-ORTH-10 publié",
+  "prochain_lot": "EXP-ORTH-11 participe passé avec être",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -470,9 +470,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés; schémas simplifiés"
+    },
+    "EXP-ORTH-10": {
+      "validation_pedagogique": "explicite 20/20",
+      "archive": "pilotage/archives/EXP-ORTH-10-site.json",
+      "wordpress": [
+        2809,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés; schémas et bilan simplifiés"
     }
   },
-  "publication": "40 exercices / 484 questions sur site; moteur et enseignant inchangés",
+  "publication": "41 exercices / 494 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
