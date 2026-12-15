@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-ORTH-02 publié; rappel préalable ajouté à ORTH-01 et 02",
-  "prochain_lot": "EXP-ORTH-03 vocabulaire de l’analyse littéraire : ambigu, développement, opinion et liste initiale",
+  "dernier_lot": "EXP-ORTH-03 publié",
+  "prochain_lot": "EXP-ORTH-04 restitution écrite des mêmes 18 mots, puis homophones",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -393,9 +393,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés; autocorrection désactivée dans les attributs HTML sans garantie clavier"
+    },
+    "EXP-ORTH-03": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-ORTH-03-site.json",
+      "wordpress": [
+        2809,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés"
     }
   },
-  "publication": "33 exercices / 378 questions sur site; moteur et enseignant inchangés",
+  "publication": "34 exercices / 396 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
