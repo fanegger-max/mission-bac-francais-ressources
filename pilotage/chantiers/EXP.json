@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-ORTH-11 publié (fusion être et avoir)",
-  "prochain_lot": "EXP-ORTH-12 réinvestissement global des accords",
+  "dernier_lot": "EXP-ORG-01 publié",
+  "prochain_lot": "EXP-ORG-02 surlignage",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -492,9 +492,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés; schémas de correction et bilan simplifiés"
+    },
+    "EXP-ORG-01": {
+      "validation_pedagogique": "explicite",
+      "archive": "pilotage/archives/EXP-ORG-01-site.json",
+      "wordpress": [
+        2836,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés"
     }
   },
-  "publication": "42 exercices / 514 questions sur site; moteur et enseignant inchangés",
+  "publication": "43 exercices / 526 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
@@ -528,5 +539,6 @@
   "regle_ponctuation_citations": "Distinguer ponctuation des paroles autonomes et ponctuation de la phrase d’analyse intégrant une citation; harmonisation EXP-PONCT-09 et 10.",
   "regle_orthographe": "Rappel orthographe et sens avant exercice, masqué au démarrage; restitution notée strictement, normalisation typographique minimale.",
   "regle_majuscule_orthographe": "Ne pas sanctionner la casse de la première lettre dans les exercices de restitution orthographique. Appliqué à ORTH-02 et 04; obligatoire pour ORTH-06 et suivants.",
-  "regle_participe_passe": "Être et avoir ensemble; rappel explicite jamais d’accord avec sujet avec avoir; arbre de décision; pronominaux réservés aux séries avancées."
+  "regle_participe_passe": "Être et avoir ensemble; rappel explicite jamais d’accord avec sujet avec avoir; arbre de décision; pronominaux réservés aux séries avancées.",
+  "regle_melange_classement": "Mélange contrôlé sans catégories identiques consécutives ni alternance ABAB, options indépendantes."
 }
