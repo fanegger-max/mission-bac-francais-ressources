@@ -5,7 +5,7 @@
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
   "dernier_lot": "EXP-PONCT-08 publié",
-  "prochain_lot": "Ponctuation : comprendre et employer le point-virgule",
+  "prochain_lot": "Ponctuation : insertion et ponctuation des citations, puis clôture provisoire de la rubrique et orthographe",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -380,5 +380,6 @@
   "regle_melange": "Mélanger indépendamment les options des menus, banques et QCM; ordre stable pendant la réponse, renouvelé à chaque tentative; éviter positions prévisibles.",
   "regle_ponctuation": "Expliquer règle grammaticale et effet stylistique lorsque pertinent.",
   "regle_placement_virgules": "Placement libre entre les mots, aucun indice de limite syntaxique avant correction; préciser le sens recherché si nécessaire.",
-  "regle_calcul_ponctuation": "Dériver les emplacements du texte de référence ponctué; tester la reconstruction exacte et les variantes recevables."
+  "regle_calcul_ponctuation": "Dériver les emplacements du texte de référence ponctué; tester la reconstruction exacte et les variantes recevables.",
+  "decision_point_virgule": "Pas d’exercice dédié sur le site, sur décision enseignante. Éventuel approfondissement ultérieur dans les séries violettes moteur et enseignant, non prioritaire et à valider."
 }
