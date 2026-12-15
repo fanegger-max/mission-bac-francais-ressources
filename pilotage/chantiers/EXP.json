@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-LEX-PASSE-02 — noms et adjectifs validé et publié",
-  "prochain_lot": "Associations lexicales — dernier exercice provisoire vocabulaire site",
+  "dernier_lot": "EXP-LEX-ASSOC-01 — associations lexicales validé et publié",
+  "prochain_lot": "Ponctuation — inventaire et premier aperçu site",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -250,9 +250,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés"
+    },
+    "EXP-LEX-ASSOC-01": {
+      "validation_pedagogique": "explicite 19/20",
+      "archive": "pilotage/archives/EXP-LEX-ASSOC-01-site.json",
+      "wordpress": [
+        2759,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur, exhaustivité alternatives et index corpus non contrôlés"
     }
   },
-  "publication": "20 exercices / 220 questions sur site, dont 14 / 170 vocabulaire; moteur et enseignant inchangés",
+  "publication": "21 exercices / 240 questions sur site, dont 15 / 190 vocabulaire, six sous-rubriques alimentées; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
@@ -276,5 +287,6 @@
       "réemploi contextualisé"
     ],
     "regle": "Séries jumelles bleu vert violet, corpus distincts, accepter alternatives réellement recevables; pas de raccordement mémorisation avant autorisation technique."
-  }
+  },
+  "regle_melange": "Mélanger indépendamment les options des menus, banques et QCM; ordre stable pendant la réponse, renouvelé à chaque tentative; éviter positions prévisibles."
 }
