@@ -1,0 +1,74 @@
+{
+  "id": "EXP-ORG-01",
+  "validation": "explicite",
+  "questions": [
+    [
+      "Le poète présente la nature comme un refuge face à la souffrance.",
+      0,
+      "Cette phrase annonce l’idée à démontrer."
+    ],
+    [
+      "« La rue assourdissante autour de moi hurlait. »",
+      1,
+      "Ce vers de Baudelaire fournit une preuve textuelle."
+    ],
+    [
+      "Le verbe « hurlait » personnifie la rue.",
+      2,
+      "La personnification est identifiée."
+    ],
+    [
+      "Cette personnification suggère un univers agressif dans lequel l’individu se sent menacé.",
+      3,
+      "Cette phrase explique le sens du procédé."
+    ],
+    [
+      "Le dramaturge souligne l’hypocrisie de son personnage.",
+      0,
+      "Cette phrase annonce l’idée à développer."
+    ],
+    [
+      "« Couvrez ce sein que je ne saurais voir. »",
+      1,
+      "Cette réplique de Tartuffe fournit une preuve textuelle."
+    ],
+    [
+      "La réplique commence par un verbe à l’impératif.",
+      2,
+      "Cette observation identifie une caractéristique grammaticale."
+    ],
+    [
+      "Cet ordre révèle la volonté du personnage d’imposer sa conception de la morale.",
+      3,
+      "Cette phrase interprète la valeur de l’impératif."
+    ],
+    [
+      "Le récit met en évidence la fragilité des ambitions humaines.",
+      0,
+      "Cette affirmation annonce l’idée à démontrer."
+    ],
+    [
+      "« Le temps s’en va, le temps s’en va, ma Dame. »",
+      1,
+      "Ce vers de Ronsard est une citation."
+    ],
+    [
+      "La proposition « le temps s’en va » est répétée.",
+      2,
+      "Cette phrase identifie une répétition."
+    ],
+    [
+      "Cette répétition traduit l’angoisse du vieillissement.",
+      3,
+      "Cette phrase donne un sens au procédé."
+    ]
+  ],
+  "labels": [
+    "Idée directrice",
+    "Citation",
+    "Identification d’un procédé",
+    "Interprétation"
+  ],
+  "maximum": 12,
+  "html": "<section id=\"mbf-exp-org01\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98\">Exercice 1 – Les quatre éléments d’un paragraphe d’analyse</h3><details><summary>Réviser puis commencer (12 questions)</summary><div data-review style=\"background:white;padding:12px;border-radius:10px\"><h4>Avant de commencer</h4><p style=\"background:#e3eefb;padding:10px;border-radius:8px\"><strong>Idée directrice</strong><br>Le poète exprime sa mélancolie.</p><p style=\"background:#e0f1e7;padding:10px;border-radius:8px\"><strong>Citation</strong><br>« Les sanglots longs / Des violons / De l’automne »</p><p style=\"background:#fff0d9;padding:10px;border-radius:8px\"><strong>Identification d’un procédé</strong><br>Le poète emploie une métaphore musicale.</p><p style=\"background:#eee5f8;padding:10px;border-radius:8px\"><strong>Interprétation</strong><br>Cette métaphore associe l’automne à une plainte douloureuse.</p><p>Ces éléments peuvent être associés dans une même phrase ou répétés pour approfondir l’analyse.</p><button type=\"button\">J’ai révisé — Commencer</button></div><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px\" hidden></div><button type=\"button\" data-reset hidden>Réviser et recommencer</button></details><script>(()=>{const q=[[\"Le poète présente la nature comme un refuge face à la souffrance.\",0,\"Cette phrase annonce l’idée à démontrer.\"],[\"« La rue assourdissante autour de moi hurlait. »\",1,\"Ce vers de Baudelaire fournit une preuve textuelle.\"],[\"Le verbe « hurlait » personnifie la rue.\",2,\"La personnification est identifiée.\"],[\"Cette personnification suggère un univers agressif dans lequel l’individu se sent menacé.\",3,\"Cette phrase explique le sens du procédé.\"],[\"Le dramaturge souligne l’hypocrisie de son personnage.\",0,\"Cette phrase annonce l’idée à développer.\"],[\"« Couvrez ce sein que je ne saurais voir. »\",1,\"Cette réplique de Tartuffe fournit une preuve textuelle.\"],[\"La réplique commence par un verbe à l’impératif.\",2,\"Cette observation identifie une caractéristique grammaticale.\"],[\"Cet ordre révèle la volonté du personnage d’imposer sa conception de la morale.\",3,\"Cette phrase interprète la valeur de l’impératif.\"],[\"Le récit met en évidence la fragilité des ambitions humaines.\",0,\"Cette affirmation annonce l’idée à démontrer.\"],[\"« Le temps s’en va, le temps s’en va, ma Dame. »\",1,\"Ce vers de Ronsard est une citation.\"],[\"La proposition « le temps s’en va » est répétée.\",2,\"Cette phrase identifie une répétition.\"],[\"Cette répétition traduit l’angoisse du vieillissement.\",3,\"Cette phrase donne un sens au procédé.\"]],labels=[\"Idée directrice\",\"Citation\",\"Identification d’un procédé\",\"Interprétation\"],colors=[\"#e3eefb\",\"#e0f1e7\",\"#fff0d9\",\"#eee5f8\"];(function run(){const r=document.getElementById(\"mbf-exp-org01\"),s=r.querySelector(\"[data-stage]\"),review=r.querySelector(\"[data-review]\"),reset=r.querySelector(\"[data-reset]\");let order,i,score,by,miss;function sh(a){a=a.slice();for(let j=a.length-1;j>0;j--){let k=Math.floor(Math.random()*(j+1));[a[j],a[k]]=[a[k],a[j]]}return a}function mix(){function walk(left,out){if(!left.length)return out;for(const j of sh(left)){if(out.length&&q[j][1]===q[out[out.length-1]][1])continue;if(out.length>=3&&q[j][1]===q[out[out.length-2]][1]&&q[out[out.length-1]][1]===q[out[out.length-3]][1])continue;const a=walk(left.filter(k=>k!==j),[...out,j]);if(a)return a}return null}return walk(q.map((_,j)=>j),[])}function el(t,v,p=s){const e=document.createElement(t);e.textContent=v;p.appendChild(e);return e}function btn(t,f){const b=el(\"button\",t);b.type=\"button\";b.onclick=f;return b}function show(){s.replaceChildren();if(i===q.length){el(\"h4\",\"Résultat : \"+score+\"/12\");labels.forEach((l,k)=>el(\"p\",l+\" : \"+by[k]+\"/3\"));miss.forEach(x=>{el(\"strong\",x[0]);el(\"p\",labels[x[1]]+\" — \"+x[2])});return}const x=q[order[i]];el(\"p\",\"Question \"+(i+1)+\"/12 — Score : \"+score+\"/\"+i);el(\"p\",\"Identifie la fonction de cet élément dans un paragraphe de commentaire.\");el(\"strong\",x[0]);let a=-1,ins=[];const fs=el(\"fieldset\",\"\");sh([0,1,2,3]).forEach(j=>{const l=el(\"label\",\"\",fs);l.style.display=\"block\";const b=document.createElement(\"input\");b.type=\"radio\";b.name=\"mbf-exp-org01\";l.appendChild(b);l.appendChild(document.createTextNode(\" \"+labels[j]));ins.push([j,b,l]);b.onchange=()=>{a=j;go.disabled=false}});const go=btn(\"Vérifier ma réponse\",()=>{go.disabled=true;const ok=a===x[1];score+=Number(ok);by[x[1]]+=Number(ok);if(!ok)miss.push(x);ins.forEach(([j,b,l])=>{b.disabled=true;l.style.background=j===x[1]?colors[j]:j===a?\"#fee2e2\":\"\"});el(\"strong\",ok?\"Bonne réponse !\":\"Réponse incorrecte\");el(\"p\",labels[x[1]]+\" — \"+x[2]);btn(i===11?\"Voir mon bilan\":\"Question suivante\",()=>{i++;show()})});go.disabled=true}function prep(){review.hidden=false;s.hidden=true;reset.hidden=true;s.replaceChildren()}review.querySelector(\"button\").onclick=()=>{order=mix();i=score=0;by=[0,0,0,0];miss=[];review.hidden=true;s.hidden=false;reset.hidden=false;show()};reset.onclick=prep;prep()})()})();</script></section>"
+}
