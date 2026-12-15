@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-LEX-PASSE-01 — synonymes et nuances validé et publié",
-  "prochain_lot": "Mots passe-partout — noms et adjectifs imprécis",
+  "dernier_lot": "EXP-LEX-PASSE-02 — noms et adjectifs validé et publié",
+  "prochain_lot": "Associations lexicales — dernier exercice provisoire vocabulaire site",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -239,9 +239,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés; nuances proches non exclusives"
+    },
+    "EXP-LEX-PASSE-02": {
+      "validation_pedagogique": "explicite 9/10",
+      "archive": "pilotage/archives/EXP-LEX-PASSE-02-site.json",
+      "wordpress": [
+        2759,
+        2668
+      ],
+      "statique": "JS compilé",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés"
     }
   },
-  "publication": "19 exercices / 210 questions sur site, dont 13 / 160 vocabulaire; moteur et enseignant inchangés",
+  "publication": "20 exercices / 220 questions sur site, dont 14 / 170 vocabulaire; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
@@ -252,5 +263,18 @@
     "perimetre": "Toutes les rubriques du site Expression écrite, y compris Construire mes phrases et Enrichir mon vocabulaire",
     "controle": "Vérifier continuité des numéros, cohérence des sommaires et compteurs, conservation des identifiants et fonctionnement des exercices."
   },
-  "priorite_actuelle": "Couverture équilibrée des huit rubriques du site plutôt que multiplication des exercices de vocabulaire. Terminer provisoirement les mots passe-partout (verbes puis noms/adjectifs), différer les compléments connecteurs et autres approfondissements, puis couvrir les rubriques insuffisamment développées. Prioriser ensuite les séries du moteur et leurs jumeaux enseignants, conformément aux restrictions techniques et validations."
+  "priorite_actuelle": "Couverture équilibrée des huit rubriques du site plutôt que multiplication des exercices de vocabulaire. Terminer provisoirement les mots passe-partout (verbes puis noms/adjectifs), différer les compléments connecteurs et autres approfondissements, puis couvrir les rubriques insuffisamment développées. Prioriser ensuite les séries du moteur et leurs jumeaux enseignants, conformément aux restrictions techniques et validations.",
+  "declinaison_nuances_moteur_enseignant": {
+    "statut": "à produire",
+    "references": [
+      "EXP-LEX-PASSE-01",
+      "EXP-LEX-PASSE-02"
+    ],
+    "formats": [
+      "choisir un synonyme puis associer sa nuance",
+      "inverse : donner la définition ou nuance et faire retrouver le synonyme adapté",
+      "réemploi contextualisé"
+    ],
+    "regle": "Séries jumelles bleu vert violet, corpus distincts, accepter alternatives réellement recevables; pas de raccordement mémorisation avant autorisation technique."
+  }
 }
