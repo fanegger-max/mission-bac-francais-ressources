@@ -1,0 +1,198 @@
+{
+  "id": "EXP-LEX-PASSE-01",
+  "validation": "explicite 7/10",
+  "questions": [
+    [
+      "Le romancier donne une image négative de la bourgeoisie.",
+      "Le romancier ___ un portrait peu flatteur de la bourgeoisie.",
+      [
+        "dresse",
+        "esquisse",
+        "brosse"
+      ],
+      [
+        "Présente les caractéristiques de ce groupe social.",
+        "Présente les grandes lignes du portrait, sans nécessairement le développer.",
+        "Dépeint ce groupe social, avec une expression empruntée au vocabulaire de la peinture."
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      "L’auteur dit qu’il n’est pas d’accord avec cette théorie.",
+      "L’auteur ___ cette théorie.",
+      [
+        "conteste",
+        "critique",
+        "rejette"
+      ],
+      [
+        "Remet en question sa validité.",
+        "En examine les défauts ou les limites.",
+        "Refuse de l’accepter."
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    [
+      "Le poète parle de ses souvenirs d’enfance.",
+      "Le poète ___ ses souvenirs d’enfance.",
+      [
+        "évoque",
+        "retrace",
+        "ravive"
+      ],
+      [
+        "Fait surgir ces souvenirs dans son discours.",
+        "Retrace leur déroulement ou leur succession.",
+        "Redonne de la force et de la présence à ces souvenirs."
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      "Le personnage a une grande tristesse après cette séparation.",
+      "Le personnage ___ une profonde tristesse après cette séparation.",
+      [
+        "éprouve",
+        "ressent",
+        "manifeste"
+      ],
+      [
+        "Fait personnellement l’expérience de ce sentiment.",
+        "Perçoit intérieurement cette émotion.",
+        "Rend cette émotion perceptible par son comportement."
+      ],
+      [
+        1,
+        0,
+        2
+      ]
+    ],
+    [
+      "Le poète met en avant la beauté de la nature.",
+      "Le poète ___ la beauté de la nature.",
+      [
+        "souligne",
+        "célèbre",
+        "exalte"
+      ],
+      [
+        "Attire particulièrement l’attention sur cette beauté.",
+        "Exprime son admiration pour cette beauté.",
+        "Glorifie cette beauté avec une admiration particulièrement intense."
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    [
+      "L’écrivain donne une grande place aux souvenirs dans son récit.",
+      "L’écrivain ___ les souvenirs dans son récit.",
+      [
+        "privilégie",
+        "valorise",
+        "développe"
+      ],
+      [
+        "Leur accorde une place préférentielle.",
+        "Met en avant leur valeur ou leur importance.",
+        "Les expose de manière plus détaillée."
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    [
+      "Le dramaturge fait durer la tension dramatique.",
+      "Le dramaturge ___ la tension dramatique.",
+      [
+        "maintient",
+        "prolonge",
+        "entretient"
+      ],
+      [
+        "Empêche la tension de retomber.",
+        "Étend sa durée.",
+        "Alimente régulièrement la tension pour la faire persister."
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      "Le narrateur fait connaître le secret du personnage.",
+      "Le narrateur ___ le secret du personnage.",
+      [
+        "révèle",
+        "dévoile",
+        "divulgue"
+      ],
+      [
+        "Fait connaître une information jusque-là inconnue.",
+        "Lève ce qui dissimulait cette information, selon une image de dévoilement.",
+        "Communique une information qui devait rester confidentielle."
+      ],
+      [
+        1,
+        2,
+        0
+      ]
+    ],
+    [
+      "Le philosophe dit son désaccord avec les décisions du gouvernement.",
+      "Le philosophe ___ son désaccord avec les décisions du gouvernement.",
+      [
+        "exprime",
+        "affirme",
+        "proclame"
+      ],
+      [
+        "Fait connaître son opinion.",
+        "Énonce son opinion avec assurance.",
+        "Annonce son opinion ouvertement et avec force."
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      "L’auteur fait une critique des comportements égoïstes.",
+      "L’auteur ___ les comportements égoïstes.",
+      [
+        "critique",
+        "dénonce",
+        "condamne"
+      ],
+      [
+        "Porte un jugement défavorable sur ces comportements.",
+        "Les signale ouvertement comme répréhensibles.",
+        "Exprime une réprobation particulièrement ferme."
+      ],
+      [
+        1,
+        0,
+        2
+      ]
+    ]
+  ],
+  "maximum": 10,
+  "html": "<section id=\"mbf-exp-lex-passe01\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 13 – Des synonymes, des nuances</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 situations)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-lex-passe01');if(!r)return;const q=[[\"Le romancier donne une image négative de la bourgeoisie.\",\"Le romancier ___ un portrait peu flatteur de la bourgeoisie.\",[\"dresse\",\"esquisse\",\"brosse\"],[\"Présente les caractéristiques de ce groupe social.\",\"Présente les grandes lignes du portrait, sans nécessairement le développer.\",\"Dépeint ce groupe social, avec une expression empruntée au vocabulaire de la peinture.\"],[2,0,1]],[\"L’auteur dit qu’il n’est pas d’accord avec cette théorie.\",\"L’auteur ___ cette théorie.\",[\"conteste\",\"critique\",\"rejette\"],[\"Remet en question sa validité.\",\"En examine les défauts ou les limites.\",\"Refuse de l’accepter.\"],[1,2,0]],[\"Le poète parle de ses souvenirs d’enfance.\",\"Le poète ___ ses souvenirs d’enfance.\",[\"évoque\",\"retrace\",\"ravive\"],[\"Fait surgir ces souvenirs dans son discours.\",\"Retrace leur déroulement ou leur succession.\",\"Redonne de la force et de la présence à ces souvenirs.\"],[2,0,1]],[\"Le personnage a une grande tristesse après cette séparation.\",\"Le personnage ___ une profonde tristesse après cette séparation.\",[\"éprouve\",\"ressent\",\"manifeste\"],[\"Fait personnellement l’expérience de ce sentiment.\",\"Perçoit intérieurement cette émotion.\",\"Rend cette émotion perceptible par son comportement.\"],[1,0,2]],[\"Le poète met en avant la beauté de la nature.\",\"Le poète ___ la beauté de la nature.\",[\"souligne\",\"célèbre\",\"exalte\"],[\"Attire particulièrement l’attention sur cette beauté.\",\"Exprime son admiration pour cette beauté.\",\"Glorifie cette beauté avec une admiration particulièrement intense.\"],[2,1,0]],[\"L’écrivain donne une grande place aux souvenirs dans son récit.\",\"L’écrivain ___ les souvenirs dans son récit.\",[\"privilégie\",\"valorise\",\"développe\"],[\"Leur accorde une place préférentielle.\",\"Met en avant leur valeur ou leur importance.\",\"Les expose de manière plus détaillée.\"],[1,2,0]],[\"Le dramaturge fait durer la tension dramatique.\",\"Le dramaturge ___ la tension dramatique.\",[\"maintient\",\"prolonge\",\"entretient\"],[\"Empêche la tension de retomber.\",\"Étend sa durée.\",\"Alimente régulièrement la tension pour la faire persister.\"],[2,0,1]],[\"Le narrateur fait connaître le secret du personnage.\",\"Le narrateur ___ le secret du personnage.\",[\"révèle\",\"dévoile\",\"divulgue\"],[\"Fait connaître une information jusque-là inconnue.\",\"Lève ce qui dissimulait cette information, selon une image de dévoilement.\",\"Communique une information qui devait rester confidentielle.\"],[1,2,0]],[\"Le philosophe dit son désaccord avec les décisions du gouvernement.\",\"Le philosophe ___ son désaccord avec les décisions du gouvernement.\",[\"exprime\",\"affirme\",\"proclame\"],[\"Fait connaître son opinion.\",\"Énonce son opinion avec assurance.\",\"Annonce son opinion ouvertement et avec force.\"],[2,0,1]],[\"L’auteur fait une critique des comportements égoïstes.\",\"L’auteur ___ les comportements égoïstes.\",[\"critique\",\"dénonce\",\"condamne\"],[\"Porte un jugement défavorable sur ces comportements.\",\"Les signale ouvertement comme répréhensibles.\",\"Exprime une réprobation particulièrement ferme.\"],[1,0,2]]],stage=r.querySelector('[data-stage]');let i=0,results=[];function el(t,s,p){const e=document.createElement(t);e.textContent=s;p.appendChild(e);return e;}function btn(t,p,fn){const b=el('button',t,p);b.type='button';b.style.cssText='padding:9px 14px;margin:6px;border-radius:8px;background:#285c98;color:white;border:0';b.onclick=fn;return b;}function show(){stage.replaceChildren();if(i===q.length){el('h4','Résultat : '+results.filter(x=>x).length+'/'+q.length,stage);el('h4','Mon répertoire de nuances',stage);q.forEach((x,j)=>{el('h5',x[2].join(' / ')+(results[j]?' — Correct':' — À revoir'),stage);x[2].forEach((w,k)=>el('p',w+' : '+x[3][k],stage));});return;}const x=q[i];let a=-1,b=-1,done=false;el('p','Situation '+(i+1)+'/'+q.length+' — Score : '+results.filter(x=>x).length+'/'+results.length,stage);const progress=el('progress','',stage);progress.max=q.length;progress.value=i;el('h4','Phrase initiale',stage);el('p',x[0],stage);el('h4','1. Choisis le verbe que tu souhaites employer.',stage);el('p','Les trois propositions sont possibles, mais elles introduisent des nuances différentes.',stage);const p=el('p',x[1].replace('___','…………'),stage);const choices=el('div','',stage),detail=el('div','',stage);const buttons=x[2].map((w,j)=>btn(w,choices,()=>{if(done)return;a=j;b=-1;buttons.forEach((z,k)=>{z.setAttribute('aria-pressed',String(k===j));z.style.background=k===j?'#174273':'#64748b';});p.textContent=x[1].replace('___',w);detail.replaceChildren();el('h4','2. Justifie ton choix.',detail);el('p','Quelle nuance introduis-tu en employant le verbe « '+w+' » ?',detail);const fs=el('fieldset','',detail);el('legend','Choisis une nuance',fs);let verify;const labs=x[4].map((n,k)=>{const l=el('label','',fs);l.style.cssText='display:block;padding:9px';const input=el('input','',l);input.type='radio';input.name='mbf-exp-lex-passe01-'+i;input.onchange=()=>{b=k;verify.disabled=false;};el('span',' '+x[3][n],l);return l;});verify=btn('Vérifier mon association',detail,()=>{if(done||b<0)return;done=true;verify.disabled=true;fs.disabled=true;buttons.forEach(z=>z.disabled=true);const ok=x[4][b]===a;results.push(ok);progress.value=i+1;labs.forEach((l,k)=>{if(x[4][k]===a)l.style.background='#dcfce7';else if(k===b)l.style.background='#fee2e2';});el('p',ok?'Bonne association ! 1 point.':'Ton verbe est recevable, mais la nuance choisie ne lui correspond pas.',detail);el('h4','Les trois formulations et leurs nuances',detail);x[2].forEach((word,k)=>{el('strong',x[1].replace('___',word),detail);el('p',x[3][k],detail);});btn(i===q.length-1?'Voir mon bilan':'Situation suivante',detail,()=>{i++;show();});});verify.disabled=true;}));}r.querySelector('[data-reset]').onclick=()=>{i=0;results=[];show();};show();})();</script></section>"
+}
