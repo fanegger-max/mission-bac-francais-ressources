@@ -211,5 +211,11 @@
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
-  ]
+  ],
+  "recette_finale_numerotation": {
+    "statut": "à réaliser en fin de chantier avant clôture",
+    "regle": "Renuméroter les titres visibles des exercices de chaque page selon l’ordre d’affichage et la progression pédagogique définitive, sans modifier les identifiants techniques, ancres, scripts, références d’archives ni liens.",
+    "perimetre": "Toutes les rubriques du site Expression écrite, y compris Construire mes phrases et Enrichir mon vocabulaire",
+    "controle": "Vérifier continuité des numéros, cohérence des sommaires et compteurs, conservation des identifiants et fonctionnement des exercices."
+  }
 }
