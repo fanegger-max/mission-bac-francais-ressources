@@ -1,0 +1,118 @@
+{
+  "id": "EXP-PONCT-01",
+  "validation": "explicite",
+  "questions": [
+    [
+      [
+        "Le personnage principal du roman",
+        ",",
+        " refuse de se soumettre aux conventions sociales."
+      ],
+      [
+        0
+      ],
+      "La virgule sépare le groupe sujet de son verbe « refuse »."
+    ],
+    [
+      [
+        "Les nombreuses descriptions de la ville",
+        ",",
+        " permettent au lecteur de découvrir le milieu social des personnages."
+      ],
+      [
+        0
+      ],
+      "Même lorsqu’il est long, le groupe sujet ne doit pas être séparé du verbe."
+    ],
+    [
+      [
+        "Le narrateur",
+        ",",
+        " témoin de la scène",
+        ",",
+        " rapporte les paroles des deux personnages."
+      ],
+      [],
+      "Les deux virgules encadrent l’apposition « témoin de la scène ». Elles sont nécessaires. L’apposition met en valeur une caractéristique du narrateur : il a directement assisté à la scène. Son détachement attire l’attention sur cette information."
+    ],
+    [
+      [
+        "L’emploi répété de phrases interrogatives",
+        ",",
+        " traduit l’inquiétude du personnage."
+      ],
+      [
+        0
+      ],
+      "Le sujet du verbe « traduit » est « L’emploi répété de phrases interrogatives »."
+    ],
+    [
+      [
+        "Dans ce passage",
+        ",",
+        " le dramaturge met en scène un conflit familial."
+      ],
+      [],
+      "La virgule détache le complément placé en tête de phrase."
+    ],
+    [
+      [
+        "La solitude du héros et son incapacité à communiquer",
+        ",",
+        " expliquent son désespoir."
+      ],
+      [
+        0
+      ],
+      "Les deux groupes nominaux coordonnés forment le sujet du verbe « expliquent »."
+    ],
+    [
+      [
+        "Cette jeune femme",
+        ",",
+        " profondément bouleversée par la nouvelle",
+        ",",
+        " quitte précipitamment la pièce."
+      ],
+      [],
+      "Les virgules encadrent un groupe adjectival détaché qui met en valeur l’état émotionnel du personnage."
+    ],
+    [
+      [
+        "Le désir de liberté qui anime le personnage",
+        ",",
+        " se heurte aux exigences de sa famille."
+      ],
+      [
+        0
+      ],
+      "La proposition relative fait partie du groupe sujet. Il ne faut pas séparer ce groupe du verbe « se heurte »."
+    ],
+    [
+      [
+        "Le poète",
+        ",",
+        " dans la dernière strophe",
+        ",",
+        " exprime son espoir de retrouver le bonheur."
+      ],
+      [],
+      "Les deux virgules encadrent un complément circonstanciel inséré entre le sujet et le verbe."
+    ],
+    [
+      [
+        "À la fin du récit",
+        ",",
+        " les révélations du narrateur",
+        ",",
+        " modifient notre perception du héros."
+      ],
+      [
+        1
+      ],
+      "La première virgule détache le complément initial. La seconde sépare incorrectement le sujet du verbe."
+    ]
+  ],
+  "maximum": 10,
+  "html": "<section id=\"mbf-exp-ponct01\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 1 – Les virgules mal placées</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-ponct01'),s=r.querySelector('[data-stage]'),q=[[[\"Le personnage principal du roman\",\",\",\" refuse de se soumettre aux conventions sociales.\"],[0],\"La virgule sépare le groupe sujet de son verbe « refuse ».\"],[[\"Les nombreuses descriptions de la ville\",\",\",\" permettent au lecteur de découvrir le milieu social des personnages.\"],[0],\"Même lorsqu’il est long, le groupe sujet ne doit pas être séparé du verbe.\"],[[\"Le narrateur\",\",\",\" témoin de la scène\",\",\",\" rapporte les paroles des deux personnages.\"],[],\"Les deux virgules encadrent l’apposition « témoin de la scène ». Elles sont nécessaires. L’apposition met en valeur une caractéristique du narrateur : il a directement assisté à la scène. Son détachement attire l’attention sur cette information.\"],[[\"L’emploi répété de phrases interrogatives\",\",\",\" traduit l’inquiétude du personnage.\"],[0],\"Le sujet du verbe « traduit » est « L’emploi répété de phrases interrogatives ».\"],[[\"Dans ce passage\",\",\",\" le dramaturge met en scène un conflit familial.\"],[],\"La virgule détache le complément placé en tête de phrase.\"],[[\"La solitude du héros et son incapacité à communiquer\",\",\",\" expliquent son désespoir.\"],[0],\"Les deux groupes nominaux coordonnés forment le sujet du verbe « expliquent ».\"],[[\"Cette jeune femme\",\",\",\" profondément bouleversée par la nouvelle\",\",\",\" quitte précipitamment la pièce.\"],[],\"Les virgules encadrent un groupe adjectival détaché qui met en valeur l’état émotionnel du personnage.\"],[[\"Le désir de liberté qui anime le personnage\",\",\",\" se heurte aux exigences de sa famille.\"],[0],\"La proposition relative fait partie du groupe sujet. Il ne faut pas séparer ce groupe du verbe « se heurte ».\"],[[\"Le poète\",\",\",\" dans la dernière strophe\",\",\",\" exprime son espoir de retrouver le bonheur.\"],[],\"Les deux virgules encadrent un complément circonstanciel inséré entre le sujet et le verbe.\"],[[\"À la fin du récit\",\",\",\" les révélations du narrateur\",\",\",\" modifient notre perception du héros.\"],[1],\"La première virgule détache le complément initial. La seconde sépare incorrectement le sujet du verbe.\"]];let i=0,score=0;function el(t,v,p){const e=document.createElement(t);e.textContent=v;p.appendChild(e);return e;}function btn(t,p,f){const b=el('button',t,p);b.type='button';b.style.cssText='padding:8px 12px;border-radius:8px;border:0;background:#285c98;color:white;margin:6px';b.onclick=f;return b;}function diagram(p){const d=el('div','',p);d.style.cssText='padding:10px;background:#f5f7fa;border-radius:8px;color:#234';['Sujet , Verbe : incorrect','Sujet + Verbe : correct','Sujet , élément inséré , Verbe : correct'].forEach(t=>el('p',t,d));}function show(){s.replaceChildren();if(i===q.length){el('h4','Résultat final : '+score+'/10',s);diagram(s);return;}const x=q[i],a=new Set(),bs=[];let done=false;el('p','Question '+(i+1)+'/10 — Score : '+score+'/'+i,s);const pr=el('progress','',s);pr.max=10;pr.value=i;el('p','Clique sur les virgules qui doivent être supprimées. Si toutes sont correctement placées, sélectionne « Aucune erreur ».',s);const p=el('p','',s);p.style.lineHeight='2.5';let k=0;let verify;const label=el('label','',s),none=el('input','',label);none.type='checkbox';el('span',' Aucune erreur',label);function refresh(){bs.forEach((b,j)=>{b.style.background=a.has(j)?'#fee2e2':'#edf2f7';b.style.color=a.has(j)?'#991b1b':'#234';b.style.textDecoration=a.has(j)?'line-through':'none';b.setAttribute('aria-pressed',String(a.has(j)));});verify.disabled=!none.checked&&!a.size;}x[0].forEach(t=>{if(t!==','){p.appendChild(document.createTextNode(t));return;}const j=k++,b=btn(',',p,()=>{if(done)return;a.has(j)?a.delete(j):a.add(j);none.checked=false;refresh();});b.style.cssText='padding:2px 8px;border:1px solid #9ca3af;border-radius:4px;font-weight:bold';b.setAttribute('aria-label','Virgule '+(j+1));bs.push(b);});none.onchange=()=>{a.clear();refresh();};verify=btn('Vérifier ma réponse',s,()=>{if(done)return;done=true;verify.disabled=true;none.disabled=true;const ok=a.size===x[1].length&&x[1].every(j=>a.has(j));if(ok)score++;pr.value=i+1;bs.forEach((b,j)=>{b.disabled=true;b.style.background=x[1].includes(j)?'#fee2e2':'#dcfce7';b.style.textDecoration=x[1].includes(j)?'line-through':'none';});el('h4',ok?'Bonne réponse !':'Il fallait revoir le placement des virgules.',s);el('strong','Phrase correctement ponctuée',s);el('p',x[0].filter((t,j)=>t!==','||!x[1].includes((j-1)/2)).join(''),s);el('strong','Explication',s);el('p',x[2],s);if(i===2)el('p','Sujet : Le narrateur | Apposition : témoin de la scène | Verbe : rapporte',s);btn(i===9?'Voir mon bilan':'Question suivante',s,()=>{i++;show();});});refresh();}r.querySelector('[data-reset]').onclick=()=>{i=0;score=0;show();};show();})();</script></section>"
+}
