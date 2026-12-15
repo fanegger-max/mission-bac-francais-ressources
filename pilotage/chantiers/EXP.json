@@ -4,8 +4,8 @@
   "date": "2026-12-14",
   "statut": "inventaire_initial_partiel_non_valide",
   "objectif": "Compléter 40 compétences d’expression écrite sur WordPress sans séries, moteur et espace enseignant avec trois séries jumelles à corpus distincts, correction explicative et homologation avant stockage.",
-  "dernier_lot": "EXP-PONCT-03 publié",
-  "prochain_lot": "Virgules dans les énumérations",
+  "dernier_lot": "EXP-PONCT-04 publié",
+  "prochain_lot": "Ponctuation : réinvestissement des virgules",
   "references": [
     "pilotage/DEMARRER-ICI.md v7",
     "modeles-pedagogiques/protocole-production-general.md",
@@ -294,9 +294,20 @@
       "statique": "JS compilé",
       "relecture": "exacte",
       "limites": "navigateur et index corpus non contrôlés; schémas HTML simplifiés"
+    },
+    "EXP-PONCT-04": {
+      "validation_pedagogique": "explicite 10/10",
+      "archive": "pilotage/archives/EXP-PONCT-04-site.json",
+      "wordpress": [
+        2789,
+        2668
+      ],
+      "statique": "JS compilé; positions de virgules vérifiées",
+      "relecture": "exacte",
+      "limites": "navigateur et index corpus non contrôlés; schémas HTML simplifiés"
     }
   },
-  "publication": "24 exercices / 270 questions sur site; moteur et enseignant inchangés",
+  "publication": "25 exercices / 280 questions sur site; moteur et enseignant inchangés",
   "regles_lexicales_complementaires": [
     "Expliquer chaque proposition et distinguer imprécision sémantique et syntaxe; accepter les alternatives recevables.",
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
