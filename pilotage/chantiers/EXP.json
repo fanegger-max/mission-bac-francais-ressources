@@ -269,10 +269,11 @@
     "Ne pas afficher la mention Support créé pour l’exercice; conserver la provenance en archive."
   ],
   "recette_finale_numerotation": {
-    "statut": "à réaliser en fin de chantier avant clôture",
+    "statut": "Renumérotation intermédiaire effectuée sur pages 2759 et 2669; à revérifier après ajouts",
     "regle": "Renuméroter les titres visibles des exercices de chaque page selon l’ordre d’affichage et la progression pédagogique définitive, sans modifier les identifiants techniques, ancres, scripts, références d’archives ni liens.",
     "perimetre": "Toutes les rubriques du site Expression écrite, y compris Construire mes phrases et Enrichir mon vocabulaire",
-    "controle": "Vérifier continuité des numéros, cohérence des sommaires et compteurs, conservation des identifiants et fonctionnement des exercices."
+    "controle": "Vérifier continuité des numéros, cohérence des sommaires et compteurs, conservation des identifiants et fonctionnement des exercices.",
+    "controle_intermediaire": "15 titres vocabulaire et 6 titres phrases en ordre continu; contenu hors préfixes de titres strictement identique après relecture WordPress; aucun changement scripts ou identifiants."
   },
   "priorite_actuelle": "Couverture équilibrée des huit rubriques du site plutôt que multiplication des exercices de vocabulaire. Terminer provisoirement les mots passe-partout (verbes puis noms/adjectifs), différer les compléments connecteurs et autres approfondissements, puis couvrir les rubriques insuffisamment développées. Prioriser ensuite les séries du moteur et leurs jumeaux enseignants, conformément aux restrictions techniques et validations.",
   "declinaison_nuances_moteur_enseignant": {
