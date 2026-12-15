@@ -1,0 +1,127 @@
+{
+  "id": "EXP-PONCT-04",
+  "validation": "explicite 10/10",
+  "questions": [
+    [
+      "Sur son bureau s’entassaient des lettres des carnets des journaux et de vieux manuscrits.",
+      [
+        5,
+        7
+      ],
+      "Énumération",
+      "Les virgules séparent les éléments de l’énumération. La conjonction « et » introduit le dernier élément.",
+      "L’accumulation des objets suggère l’encombrement du bureau et l’importance de l’activité intellectuelle du personnage."
+    ],
+    [
+      "Il murmure gémit crie puis hurle de désespoir.",
+      [
+        1,
+        2
+      ],
+      "Gradation",
+      "Les virgules séparent les trois premiers verbes. « Puis » introduit la dernière étape.",
+      "La gradation ascendante traduit une intensification progressive du désespoir."
+    ],
+    [
+      "Elle rêvait d’une maison lumineuse d’un jardin fleuri et d’une existence paisible.",
+      [
+        4
+      ],
+      "Énumération",
+      "La virgule sépare les deux premiers groupes nominaux introduits par une préposition.",
+      "L’énumération dessine un idéal de bonheur simple et paisible."
+    ],
+    [
+      "Le marchand était rusé avare impitoyable et profondément malhonnête.",
+      [
+        3,
+        4
+      ],
+      "Accumulation",
+      "Les virgules séparent les adjectifs attributs du sujet.",
+      "L’accumulation des défauts construit un portrait péjoratif du marchand."
+    ],
+    [
+      "Le vent soufflait dans les arbres dans les ruelles et jusque dans les maisons.",
+      [
+        5
+      ],
+      "Énumération",
+      "La virgule sépare les deux premiers compléments circonstanciels de lieu.",
+      "L’énumération suggère l’omniprésence du vent, qui semble envahir progressivement tout l’espace."
+    ],
+    [
+      "Il avait perdu sa fortune son honneur ses amis et jusqu’à sa raison de vivre.",
+      [
+        4,
+        6
+      ],
+      "Gradation",
+      "Les virgules séparent les premiers compléments d’objet direct.",
+      "La gradation conduit des pertes matérielles aux pertes morales et affectives, jusqu’au désespoir."
+    ],
+    [
+      "Elle portait une longue robe de soie bleue.",
+      [],
+      "Groupe nominal",
+      "Les adjectifs et le complément du nom ne constituent pas une énumération. Ils appartiennent au même groupe nominal.",
+      "Les différentes expansions du nom précisent l’apparence du vêtement."
+    ],
+    [
+      "La foule réclamait du pain du travail de la justice et de la liberté.",
+      [
+        4,
+        6
+      ],
+      "Accumulation",
+      "Les virgules séparent les groupes nominaux qui occupent la même fonction de COD.",
+      "L’accumulation des revendications donne une dimension collective et politique à la scène."
+    ],
+    [
+      "Le soldat avançait lentement péniblement mais courageusement.",
+      [
+        3
+      ],
+      "Opposition",
+      "La virgule sépare les deux premiers adverbes. Une virgule avant « mais » serait également recevable ici.",
+      "L’opposition entre la difficulté de la marche et le courage du soldat met en valeur sa détermination."
+    ],
+    [
+      "Ni les menaces du roi ni les supplications de sa mère ne le firent changer d’avis.",
+      [],
+      "Coordination",
+      "La conjonction « ni » relie les deux groupes sujets. La virgule n’est pas indispensable.",
+      "La répétition de « ni » souligne la fermeté du personnage face aux différentes pressions."
+    ]
+  ],
+  "maximum": 10,
+  "alternatives": {
+    "2": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "9": [
+      [
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "10": [
+      [],
+      [
+        4
+      ]
+    ]
+  },
+  "html": "<section id=\"mbf-exp-ponct04\" style=\"background:#e3eefb;border-radius:14px;padding:16px;margin:12px 0\"><h3 style=\"color:#285c98;font-size:1.15rem\">Exercice 4 – Les virgules dans les énumérations</h3><details><summary style=\"cursor:pointer;color:#285c98;font-weight:700\">Commencer l’exercice (10 questions)</summary><div data-stage aria-live=\"polite\" style=\"background:white;padding:12px;border-radius:10px;margin:8px 0\"></div><button type=\"button\" data-reset>Recommencer</button></details><script>(function(){const r=document.getElementById('mbf-exp-ponct04'),s=r.querySelector('[data-stage]'),q=[[\"Sur son bureau s’entassaient des lettres des carnets des journaux et de vieux manuscrits.\",[5,7],\"Énumération\",\"Les virgules séparent les éléments de l’énumération. La conjonction « et » introduit le dernier élément.\",\"L’accumulation des objets suggère l’encombrement du bureau et l’importance de l’activité intellectuelle du personnage.\"],[\"Il murmure gémit crie puis hurle de désespoir.\",[1,2],\"Gradation\",\"Les virgules séparent les trois premiers verbes. « Puis » introduit la dernière étape.\",\"La gradation ascendante traduit une intensification progressive du désespoir.\"],[\"Elle rêvait d’une maison lumineuse d’un jardin fleuri et d’une existence paisible.\",[4],\"Énumération\",\"La virgule sépare les deux premiers groupes nominaux introduits par une préposition.\",\"L’énumération dessine un idéal de bonheur simple et paisible.\"],[\"Le marchand était rusé avare impitoyable et profondément malhonnête.\",[3,4],\"Accumulation\",\"Les virgules séparent les adjectifs attributs du sujet.\",\"L’accumulation des défauts construit un portrait péjoratif du marchand.\"],[\"Le vent soufflait dans les arbres dans les ruelles et jusque dans les maisons.\",[5],\"Énumération\",\"La virgule sépare les deux premiers compléments circonstanciels de lieu.\",\"L’énumération suggère l’omniprésence du vent, qui semble envahir progressivement tout l’espace.\"],[\"Il avait perdu sa fortune son honneur ses amis et jusqu’à sa raison de vivre.\",[4,6],\"Gradation\",\"Les virgules séparent les premiers compléments d’objet direct.\",\"La gradation conduit des pertes matérielles aux pertes morales et affectives, jusqu’au désespoir.\"],[\"Elle portait une longue robe de soie bleue.\",[],\"Groupe nominal\",\"Les adjectifs et le complément du nom ne constituent pas une énumération. Ils appartiennent au même groupe nominal.\",\"Les différentes expansions du nom précisent l’apparence du vêtement.\"],[\"La foule réclamait du pain du travail de la justice et de la liberté.\",[4,6],\"Accumulation\",\"Les virgules séparent les groupes nominaux qui occupent la même fonction de COD.\",\"L’accumulation des revendications donne une dimension collective et politique à la scène.\"],[\"Le soldat avançait lentement péniblement mais courageusement.\",[3],\"Opposition\",\"La virgule sépare les deux premiers adverbes. Une virgule avant « mais » serait également recevable ici.\",\"L’opposition entre la difficulté de la marche et le courage du soldat met en valeur sa détermination.\"],[\"Ni les menaces du roi ni les supplications de sa mère ne le firent changer d’avis.\",[],\"Coordination\",\"La conjonction « ni » relie les deux groupes sujets. La virgule n’est pas indispensable.\",\"La répétition de « ni » souligne la fermeté du personnage face aux différentes pressions.\"]];let i=0,score=0;function el(t,v,p){const e=document.createElement(t);e.textContent=v;p.appendChild(e);return e;}function btn(t,p,f){const b=el('button',t,p);b.type='button';b.style.cssText='background:#285c98;color:white;border:0;border-radius:8px;padding:10px;margin:8px 0';b.onclick=f;return b;}function show(){s.replaceChildren();if(i===q.length){el('h4','Résultat final : '+score+'/10',s);el('h4','Les notions à retenir',s);['Énumération : succession de plusieurs éléments.','Accumulation : effet d’abondance ou d’insistance.','Gradation : intensité croissante ou décroissante.'].forEach(t=>el('p',t,s));return;}const x=q[i],w=x[0].split(' '),a=new Set(),bs=[];let done=false;el('p','Question '+(i+1)+'/10 — Score : '+score+'/'+i,s);const pr=el('progress','',s);pr.max=10;pr.value=i;el('p','Clique entre les mots pour ajouter une virgule. Clique de nouveau pour la supprimer.',s);const p=el('div','',s);p.style.cssText='border:1px solid #ccc;padding:12px;border-radius:8px;line-height:2.4';const label=el('label','',s),none=el('input','',label);none.type='checkbox';el('span',' Aucune virgule nécessaire',label);let verify;function refresh(){bs.forEach(([j,b])=>{b.textContent=a.has(j)?',':'·';b.style.background=a.has(j)?'#e3eefb':'transparent';b.setAttribute('aria-pressed',String(a.has(j)));});verify.disabled=!none.checked&&!a.size;}w.forEach((t,j)=>{const span=el('span',t,p);span.style.whiteSpace='nowrap';if(j<w.length-1&&t!=='«'&&w[j+1]!=='»'){const b=btn('·',span,()=>{if(done)return;a.has(j)?a.delete(j):a.add(j);none.checked=false;refresh();});b.style.cssText='width:20px;height:32px;padding:0;border:0;border-radius:4px;color:#285c98;background:transparent;font-weight:bold';b.setAttribute('aria-label','Virgule après '+t);bs.push([j,b]);}else if(j<w.length-1)p.appendChild(document.createTextNode(' '));});none.onchange=()=>{a.clear();refresh();};verify=btn('Vérifier ma réponse',s,()=>{if(done)return;done=true;verify.disabled=true;none.disabled=true;const alternatives=i===8?[[3],[3,4]]:i===9?[[],[4]]:i===1?[[1,2],[1,2,3]]:[x[1]];const ok=alternatives.some(z=>z.length===a.size&&z.every(j=>a.has(j)));const expected=ok?[...a]:x[1];if(ok)score++;pr.value=i+1;bs.forEach(([j,b])=>{b.disabled=true;b.textContent=expected.includes(j)||a.has(j)?',':'·';b.style.background=expected.includes(j)?'#dcfce7':a.has(j)?'#fee2e2':'transparent';});el('h4',ok?'Bonne réponse !':'Observe la ponctuation attendue.',s);el('strong','Phrase correctement ponctuée',s);el('p',w.map((t,j)=>t+(expected.includes(j)?',':'')).join(' '),s);el('strong','Règle de ponctuation',s);el('p',x[3],s);el('strong','Effet stylistique',s);el('p',x[4],s);if([1,3,5].includes(i)){const items=i===1?['murmure','gémit','crie','hurle']:i===3?['rusé','avare','impitoyable','malhonnête']:['sa fortune','son honneur','ses amis','sa raison de vivre'];const d=el('div','',s);d.style.cssText='display:flex;flex-direction:column;gap:4px';items.forEach((t,j)=>{const b=el('div',t,d);b.style.cssText='background:#e3eefb;color:#234;padding:6px;border-radius:4px;width:'+(i===3?80:40+j*15)+'%';});el('p',i===3?'Accumulation de caractéristiques négatives':'Gradation : intensité croissante',s);}btn(i===9?'Voir mon bilan':'Question suivante',s,()=>{i++;show();});});refresh();}r.querySelector('[data-reset]').onclick=()=>{i=0;score=0;show();};show();})();</script></section>"
+}
