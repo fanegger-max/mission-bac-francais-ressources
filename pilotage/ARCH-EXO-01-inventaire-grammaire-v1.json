@@ -837,24 +837,192 @@
         ],
         "textarea": true,
         "input": false
+      },
+      {
+        "path": "formes-phrases/index.html",
+        "signals": [
+          ",id,label){const l=el('label',label,p);l.htmlFor=id;const t=el('textarea','',p);t.id=id;return t}function feedback(p){const f=el('div','',p);f.className='feedback",
+          ");check.onclick=()=>{f.hidden=false;if(!choices.size||!input.value.trim()){f.className='feedback';f.textContent='Sélectionnez les formes et rédigez une justificati",
+          "className='feedback good';f.textContent='Formes correctes ! Comparez votre justification : '+why}});function written(s,rows,kind){rows.forEach((r,i)=>{const card=el",
+          "dback(card);btn.onclick=()=>{const missing=fields.find(x=>!x.value.trim());if(missing){missing.focus();return}f.hidden=false;f.textContent='';if(kind===4){el('p','",
+          "'Comparez les indices grammaticaux et les formes demandées. Plusieurs formulations peuvent être correctes.',f)}})}s=section(2,'Transformer les formes de phrases','Transform"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "dormeur-du-val/index.html",
+        "signals": [
+          " appelle-t-on cette construction ?</p><label class=\"choice\"><input type=\"radio\" name=\"forme\" value=\"simple\"> Une négation simple</label><label class=\"choice",
+          "\"><input type=\"radio\" name=\"forme\" value=\"complexe\"> Une négation complexe</label><label class=\"ch",
+          "oice\"><input type=\"radio\" name=\"forme\" value=\"lexicale\"> Une négation lexicale</label><div class=\"feed",
+          "ale des deux marques de négation ?</p><label class=\"choice\"><input type=\"radio\" name=\"classe\" value=\"pronoms\"> Deux pronoms</label><label class=\"choice\"><in",
+          "alue=\"adverbes\"> Deux adverbes</label><label class=\"choice\"><input type=\"radio\" name=\"classe\" value=\"determinants\"> Deux déterminants</label><div class=\"fee",
+          "propositions pertinentes.</strong></p><label class=\"choice\"><input type=\"checkbox\" name=\"portee\" value=\"totale\"> <span><strong>Négation totale :</strong> el",
+          "frissonner sa narine ».</span></label><label class=\"choice\"><input type=\"checkbox\" name=\"portee\" value=\"partielle\"> <span><strong>Négation partielle :</stro",
+          " qui découvre le corps.</span></label><label class=\"choice\"><input type=\"checkbox\" name=\"portee\" value=\"lexicale\"> <span><strong>Négation lexicale :</strong"
+        ],
+        "textarea": false,
+        "input": true
+      },
+      {
+        "path": "crapaud-corbiere/index.html",
+        "signals": [
+          "riser l’expression « sans aile » ?</p><label class=\"choice\"><input type=\"radio\" name=\"forme\" value=\"complexe\"> Une négation grammaticale complexe en deux él",
+          "éments</label><label class=\"choice\"><input type=\"radio\" name=\"forme\" value=\"lexicale\"> Une expression de négation lexicale, marquant",
+          " la privation</label><label class=\"choice\"><input type=\"radio\" name=\"forme\" value=\"restrictive\"> Une restriction construite avec « ne… que ",
+          " classe grammaticale de « sans » ?</p><label class=\"choice\"><input type=\"radio\" name=\"classe\" value=\"adverbe\"> Un adverbe de négation</label><label class=\"c",
+          "hoice\"><input type=\"radio\" name=\"classe\" value=\"preposition\"> Une préposition</label><label class=\"choi",
+          "ce\"><input type=\"radio\" name=\"classe\" value=\"conjonction\"> Une conjonction de coordination</label><d",
+          " les propositions justes.</strong></p><label class=\"choice\"><input type=\"checkbox\" name=\"sens\" value=\"absence\"> <span>« Sans » porte sur le nom « aile » : l",
+          "rime l’absence d’ailes.</span></label><label class=\"choice\"><input type=\"checkbox\" name=\"sens\" value=\"image\"> <span>L’image du « rossignol de la boue » asso"
+        ],
+        "textarea": false,
+        "input": true
+      },
+      {
+        "path": "crapaud-vois-tu-pas/index.html",
+        "signals": [
+          "alyse convient à « Vois-tu pas » ?</p><label class=\"choice\"><input type=\"radio\" name=\"forme\" value=\"complete\"> La négation est construite avec « ne… pas », ",
+          "tous deux exprimés.</label><label class=\"choice\"><input type=\"radio\" name=\"forme\" value=\"omission\"> La négation est exprimée par « pas », avec om",
+          "ission de « ne ».</label><label class=\"choice\"><input type=\"radio\" name=\"forme\" value=\"restrictive\"> Il s’agit d’une restriction équivalente à ",
+          "a classe grammaticale de « pas » ?</p><label class=\"choice\"><input type=\"radio\" name=\"classe\" value=\"adverbe\"> Un adverbe de négation</label><label class=\"c",
+          "hoice\"><input type=\"radio\" name=\"classe\" value=\"pronom\"> Un pronom personnel</label><label class=\"choic",
+          "e\"><input type=\"radio\" name=\"classe\" value=\"preposition\"> Une préposition</label><div class=\"feedba",
+          "utes les bonnes réponses.</strong></p><label class=\"choice\"><input type=\"checkbox\" name=\"interpretation\" value=\"familier\"><span>L’omission de « ne » évoque ",
+          " poétique particulière.</span></label><label class=\"choice\"><input type=\"checkbox\" name=\"interpretation\" value=\"norme\"><span>Dans une formulation plus confo"
+        ],
+        "textarea": false,
+        "input": true
+      },
+      {
+        "path": "interrogation-exercice1.html",
+        "signals": [
+          "=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "interrogation-exercice2.html",
+        "signals": [
+          "=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "ngth&&[...document.querySelectorAll('textarea')].every(t=>!t.value.trim())){result.textContent='Rédige au moins une réponse avant de consulter la correction.';retu"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "interrogation-exercice3.html",
+        "signals": [],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "interrogation-exercice4.html",
+        "signals": [
+          "al ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "al ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "al ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "al ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "al ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "al ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "al ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "al ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "interrogation-exercice5.html",
+        "signals": [
+          "ter / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "ter / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "ter / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "ter / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "ter / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "ter / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden st",
+          "ngth&&[...document.querySelectorAll('textarea')].every(t=>!t.value.trim())){result.textContent='Rédige au moins une réponse avant de consulter la correction.';retu",
+          "tent=total?'Score : '+score+'/'+total+' (réponses fermées). Compare tes justifications aux corrections.':'Compare tes réponses aux modèles proposés : plusieurs f"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "interrogation-exercice6.html",
+        "signals": [
+          "à Camille…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textar",
+          "e demande…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textar",
+          "à Dorante…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textar",
+          " Perdican…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textar",
+          "e demande…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textar",
+          "Campardon…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textar",
+          "ngth&&[...document.querySelectorAll('textarea')].every(t=>!t.value.trim())){result.textContent='Rédige au moins une réponse avant de consulter la correction.';retu",
+          "tent=total?'Score : '+score+'/'+total+' (réponses fermées). Compare tes justifications aux corrections.':'Compare tes réponses aux modèles proposés : plusieurs f"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "interrogation-exercice7.html",
+        "signals": [
+          "r — III, 3</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textar",
+          "es, II, 13</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textar",
+          "es, II, 13</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textar",
+          "ngth&&[...document.querySelectorAll('textarea')].every(t=>!t.value.trim())){result.textContent='Rédige au moins une réponse avant de consulter la correction.';retu",
+          "tent=total?'Score : '+score+'/'+total+' (réponses fermées). Compare tes justifications aux corrections.':'Compare tes réponses aux modèles proposés : plusieurs f"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "interrogation-exercice8.html",
+        "signals": [
+          " Analyse l’interrogation.</p><label>Prépare ta réponse orale<textarea rows=\"5\"></textarea></label><details hidden style=\"background:#fcf1d0;border-radius:16px;",
+          " Analyse l’interrogation.</p><label>Prépare ta réponse orale<textarea rows=\"5\"></textarea></label><details hidden style=\"background:#fcf1d0;border-radius:16px;",
+          "nte demande à Dorante… ».</p><label>Prépare ta réponse orale<textarea rows=\"5\"></textarea></label><details hidden style=\"background:#fcf1d0;border-radius:16px;",
+          " interrogation indirecte.</p><label>Prépare ta réponse orale<textarea rows=\"5\"></textarea></label><details hidden style=\"background:#fcf1d0;border-radius:16px;",
+          "ngth&&[...document.querySelectorAll('textarea')].every(t=>!t.value.trim())){result.textContent='Rédige au moins une réponse avant de consulter la correction.';retu",
+          "tent=total?'Score : '+score+'/'+total+' (réponses fermées). Compare tes justifications aux corrections.':'Compare tes réponses aux modèles proposés : plusieurs f"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "circonstancielle-exercice1.html",
+        "signals": [],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "circonstancielle-exercice2.html",
+        "signals": [],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "circonstancielle-exercice3.html",
+        "signals": [
+          "/legend><p>Cette manipulation est-elle possible ?</p><label><input type=\"radio\" name=\"'+name+'\" value=\"oui\"> Oui</label><label><input type=\"radio\" name=\"'+n"
+        ],
+        "textarea": false,
+        "input": true
       }
     ],
     "restants": [
-      "formes-phrases/index.html",
-      "dormeur-du-val/index.html",
-      "crapaud-corbiere/index.html",
-      "crapaud-vois-tu-pas/index.html",
-      "interrogation-exercice1.html",
-      "interrogation-exercice2.html",
-      "interrogation-exercice3.html",
-      "interrogation-exercice4.html",
-      "interrogation-exercice5.html",
-      "interrogation-exercice6.html",
-      "interrogation-exercice7.html",
-      "interrogation-exercice8.html",
-      "circonstancielle-exercice1.html",
-      "circonstancielle-exercice2.html",
-      "circonstancielle-exercice3.html",
       "circonstancielle-exercice4.html",
       "circonstancielle-exercice5.html",
       "circonstancielle-exercice6.html",
