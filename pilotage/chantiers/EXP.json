@@ -577,7 +577,7 @@
   "regle_extraits_commentaire": "Extrait référencé avant les questions, vers conservés, écran partagé si long, pas de surlignage révélateur.",
   "migration_site_public": {
     "date": "2026-12-17",
-    "dernier_lot": "ARCH-EXO.01.09.B extraction orthographe et laboratoire",
+    "dernier_lot": "ARCH-EXO.01.09.C migration publique orthographe",
     "protocole": "pilotage/ARCH-EXO-01-protocole-migration-v1.md",
     "vocabulaire": {
       "page": 2759,
@@ -623,10 +623,14 @@
       "total": 11,
       "scripts": 12,
       "sauvegarde": "pilotage/sauvegardes/ARCH-EXO-01/page-2809-original-2026-12-17.html",
-      "etat": "11/11 hébergés, laboratoire prêt, validation attendue",
-      "prochain_lot": "validation puis migration publique",
+      "etat": "11/11 migrés, recette globale en attente",
+      "prochain_lot": "recette globale puis organiser mes idées",
       "commit": "04fd4d6f52446076fe359360af371fb08a9de85a",
-      "deploiement": "https://github.com/fanegger-max/mission-bac-exercices/actions/runs/50099572171"
+      "deploiement": "https://github.com/fanegger-max/mission-bac-exercices/actions/runs/50099572171",
+      "migres": 11,
+      "validation_laboratoire": "7/7 utilisateur",
+      "html_avant": 101152,
+      "html_apres": 6205
     }
   }
 }
