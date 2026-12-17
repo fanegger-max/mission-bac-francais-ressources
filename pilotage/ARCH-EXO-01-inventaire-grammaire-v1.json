@@ -1475,6 +1475,18 @@
         ]
       }
     ],
-    "suite": "ARCH-EXO.01.11.E.02.A : fonctions liées à la phrase, conception et aperçu avant modification"
+    "suite": "ARCH-EXO.01.11.E.03 : manipulations grammaticales, après confirmation déploiement",
+    "integration": {
+      "fonctions-phrase/index.html": {
+        "lot": "ARCH-EXO.01.11.E.02.G",
+        "date": "2026-12-17",
+        "validation_pedagogique": true,
+        "recette_navigateur": "8/8 déclarés validés par Fanny",
+        "commit": "c0fd25db51bdf9c25b3e7f9b59c1dc9d5a8a7926",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/fonctions-phrase-original-2026-12-17.html",
+        "etat": "intégré sur main, déploiement public à confirmer",
+        "bareme": 39
+      }
+    }
   }
 }
