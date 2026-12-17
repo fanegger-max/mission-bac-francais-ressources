@@ -1,0 +1,2097 @@
+{
+  "status": "recette grammaticale des séquences effectuée, interface à assembler",
+  "source_sha": "40948a32f070d41e01cb5b279715e4862d039b01",
+  "counts": [
+    15,
+    15,
+    10,
+    8,
+    8
+  ],
+  "baremes": [
+    30,
+    15,
+    10,
+    16,
+    8
+  ],
+  "ex1": [
+    {
+      "phrase": "Ce roman a été publié au XIXᵉ siècle.",
+      "formes": [
+        2
+      ],
+      "explication": "Auxiliaire être au passé composé et participe passé publié.",
+      "indices": [
+        "Auxiliaire être suivi d’un participe passé",
+        "Complément circonstanciel de temps",
+        "Pronom impersonnel",
+        "Le sujet désigne ce qui est publié"
+      ],
+      "cles": [
+        0,
+        3
+      ]
+    },
+    {
+      "phrase": "Comme cette histoire est émouvante !",
+      "formes": [
+        1
+      ],
+      "explication": "Comme exclamatif et point d’exclamation.",
+      "indices": [
+        "Verbe être suivi d’un adjectif",
+        "Adverbe exclamatif « comme »",
+        "Point d’exclamation",
+        "Inversion du sujet"
+      ],
+      "cles": [
+        1,
+        2
+      ]
+    },
+    {
+      "phrase": "Il reste encore quelques places dans la salle.",
+      "formes": [
+        3
+      ],
+      "explication": "Il impersonnel ; quelques places est le sujet logique.",
+      "indices": [
+        "Pronom « il » sans référent",
+        "Adverbe « encore »",
+        "Auxiliaire être",
+        "Groupe « quelques places » correspondant au sujet logique"
+      ],
+      "cles": [
+        0,
+        3
+      ]
+    },
+    {
+      "phrase": "C'est cette décision qui a provoqué sa colère.",
+      "formes": [
+        4
+      ],
+      "explication": "Présentatif c’est… qui.",
+      "indices": [
+        "Pronom possessif",
+        "Présentatif « c’est… qui »",
+        "Mise en relief du sujet",
+        "Auxiliaire être suivi d’un participe passé"
+      ],
+      "cles": [
+        1,
+        2
+      ]
+    },
+    {
+      "phrase": "Je n'ai jamais entendu parler de cet écrivain.",
+      "formes": [
+        0
+      ],
+      "explication": "Négation ne… jamais.",
+      "indices": [
+        "Négation « n’… jamais »",
+        "Présence d’un infinitif",
+        "Auxiliaire avoir",
+        "Restriction « ne… que »"
+      ],
+      "cles": [
+        0
+      ]
+    },
+    {
+      "phrase": "Cette proposition n'a pas été acceptée par le jury.",
+      "formes": [
+        0,
+        2
+      ],
+      "explication": "Ne… pas ; être au passé composé + participe passé, complément d’agent.",
+      "indices": [
+        "Présentatif",
+        "Négation « n’… pas »",
+        "Auxiliaire être suivi d’un participe passé",
+        "Complément d’agent « par le jury »"
+      ],
+      "cles": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "phrase": "Ce personnage, je le trouve particulièrement inquiétant.",
+      "formes": [
+        4
+      ],
+      "explication": "Détachement du COD et reprise par le.",
+      "indices": [
+        "Détachement de « ce personnage »",
+        "Adverbe d’intensité",
+        "Reprise par le pronom « le »",
+        "Pronom impersonnel"
+      ],
+      "cles": [
+        0,
+        2
+      ]
+    },
+    {
+      "phrase": "Il est arrivé un étrange événement dans ce village.",
+      "formes": [
+        3
+      ],
+      "explication": "Il impersonnel ; un étrange événement est le sujet logique.",
+      "indices": [
+        "Auxiliaire être au passé composé",
+        "Pronom « il » sans référent",
+        "Complément circonstanciel de lieu",
+        "Groupe « un étrange événement » correspondant au sujet logique"
+      ],
+      "cles": [
+        1,
+        3
+      ]
+    },
+    {
+      "phrase": "Que de temps nous avons perdu !",
+      "formes": [
+        1
+      ],
+      "explication": "Que de exclamatif et point d’exclamation.",
+      "indices": [
+        "Construction exclamative « que de »",
+        "Pronom interrogatif",
+        "Point d’exclamation",
+        "Négation partielle"
+      ],
+      "cles": [
+        0,
+        2
+      ]
+    },
+    {
+      "phrase": "Ce n'est pas lui qui a commis cette faute.",
+      "formes": [
+        0,
+        4
+      ],
+      "explication": "Ne… pas et présentatif c’est… qui.",
+      "indices": [
+        "Auxiliaire être suivi d’un participe passé",
+        "Présentatif « c’est… qui »",
+        "Négation « n’… pas »",
+        "Mise en relief du sujet"
+      ],
+      "cles": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "phrase": "Il ne manque plus aucun document.",
+      "formes": [
+        0,
+        3
+      ],
+      "explication": "Il impersonnel et négation ne… plus aucun.",
+      "indices": [
+        "Pronom « il » sans référent",
+        "Négation « ne… plus aucun »",
+        "Complément d’agent",
+        "Présentatif"
+      ],
+      "cles": [
+        0,
+        1
+      ]
+    },
+    {
+      "phrase": "Cette lettre, elle ne l'a jamais ouverte.",
+      "formes": [
+        0,
+        4
+      ],
+      "explication": "Ne… jamais ; COD détaché repris par l’.",
+      "indices": [
+        "COD détaché en tête de phrase",
+        "Reprise par le pronom « l’ »",
+        "Auxiliaire être",
+        "Négation « ne… jamais »"
+      ],
+      "cles": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "phrase": "Les coupables seront sévèrement punis.",
+      "formes": [
+        2
+      ],
+      "explication": "Être au futur + participe passé.",
+      "indices": [
+        "Auxiliaire être au futur suivi d’un participe passé",
+        "Adverbe « sévèrement »",
+        "Sujet désignant ceux qui subissent l’action",
+        "Complément d’agent exprimé"
+      ],
+      "cles": [
+        0,
+        2
+      ]
+    },
+    {
+      "phrase": "Comme il est difficile de convaincre cet homme !",
+      "formes": [
+        1,
+        3
+      ],
+      "explication": "Comme exclamatif, point d’exclamation et il impersonnel.",
+      "indices": [
+        "Adverbe exclamatif « comme »",
+        "Pronom « il » sans référent",
+        "Auxiliaire être suivi d’un participe passé",
+        "Point d’exclamation"
+      ],
+      "cles": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "phrase": "C'est à vous que cette récompense a été décernée.",
+      "formes": [
+        2,
+        4
+      ],
+      "explication": "Présentatif c’est… que et être au passé composé + participe passé.",
+      "indices": [
+        "Présentatif « c’est… que »",
+        "Auxiliaire être suivi d’un participe passé",
+        "Mise en relief de « à vous »",
+        "Pronom impersonnel"
+      ],
+      "cles": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "corpus_reconstruction": [
+    [
+      [
+        "Le narrateur connaît les pensées des personnages.",
+        "négative",
+        "Le narrateur ne connaît pas les pensées des personnages."
+      ],
+      [
+        "Les journalistes interrogent le ministre.",
+        "passive",
+        "Le ministre est interrogé par les journalistes."
+      ],
+      [
+        "Cette scène est particulièrement touchante.",
+        "exclamative",
+        "Comme cette scène est touchante !"
+      ],
+      [
+        "Plusieurs incidents se sont produits pendant la représentation.",
+        "impersonnelle",
+        "Il s’est produit plusieurs incidents pendant la représentation."
+      ],
+      [
+        "Paul a découvert la vérité.",
+        "emphatique (mise en relief du sujet)",
+        "C’est Paul qui a découvert la vérité."
+      ],
+      [
+        "Le professeur a distribué les copies.",
+        "passive",
+        "Les copies ont été distribuées par le professeur."
+      ],
+      [
+        "J'apprécie beaucoup ce poème.",
+        "emphatique (mise en relief du COD)",
+        "C’est ce poème que j’apprécie beaucoup."
+      ],
+      [
+        "Elle se souvient encore de cette rencontre.",
+        "négative",
+        "Elle ne se souvient plus de cette rencontre."
+      ],
+      [
+        "Une étrange rumeur circule dans le village.",
+        "impersonnelle",
+        "Il circule une étrange rumeur dans le village."
+      ],
+      [
+        "Ce personnage est ridicule.",
+        "exclamative",
+        "Comme ce personnage est ridicule !"
+      ],
+      [
+        "Le jury a récompensé cette jeune romancière.",
+        "passive et négative",
+        "Cette jeune romancière n’a pas été récompensée par le jury."
+      ],
+      [
+        "Tu as choisi ce livre.",
+        "emphatique (mise en relief du COD)",
+        "C’est ce livre que tu as choisi."
+      ],
+      [
+        "Plusieurs difficultés subsistent.",
+        "impersonnelle et négative",
+        "Il ne subsiste aucune difficulté."
+      ],
+      [
+        "Cette découverte est surprenante.",
+        "exclamative",
+        "Comme cette découverte est surprenante !"
+      ],
+      [
+        "Le directeur a pris cette décision.",
+        "emphatique et négative (mise en relief du sujet)",
+        "Ce n’est pas le directeur qui a pris cette décision."
+      ]
+    ],
+    [
+      [
+        "C'est son orgueil qui a provoqué sa chute.",
+        "Son orgueil a provoqué sa chute."
+      ],
+      [
+        "Cette œuvre a été admirée par plusieurs générations de lecteurs.",
+        "Plusieurs générations de lecteurs ont admiré cette œuvre."
+      ],
+      [
+        "Il s'est produit un accident sur cette route.",
+        "Un accident s’est produit sur cette route."
+      ],
+      [
+        "Comme ce spectacle est impressionnant !",
+        "Ce spectacle est impressionnant."
+      ],
+      [
+        "Cette histoire, je la connais depuis longtemps.",
+        "Je connais cette histoire depuis longtemps."
+      ],
+      [
+        "Personne n'a compris les intentions du personnage.",
+        "Quelqu’un a compris les intentions du personnage."
+      ],
+      [
+        "Il demeure quelques incertitudes.",
+        "Quelques incertitudes demeurent."
+      ],
+      [
+        "Ce n'est pas le hasard qui explique cette rencontre.",
+        "Le hasard explique cette rencontre."
+      ],
+      [
+        "Cette décision n'a pas été approuvée par les membres du conseil.",
+        "Les membres du conseil ont approuvé cette décision."
+      ],
+      [
+        "Quelle magnifique interprétation les comédiens nous ont proposée !",
+        "Les comédiens nous ont proposé une magnifique interprétation."
+      ]
+    ],
+    [
+      [
+        "<b>Le jeune homme</b> a découvert le secret.",
+        "C’est le jeune homme qui a découvert le secret.",
+        "Le jeune homme, il a découvert le secret."
+      ],
+      [
+        "Nous avons admiré <b>cette représentation</b>.",
+        "C’est cette représentation que nous avons admirée.",
+        "Cette représentation, nous l’avons admirée."
+      ],
+      [
+        "Elle se souvient <b>de son enfance</b>.",
+        "C’est de son enfance qu’elle se souvient.",
+        "De son enfance, elle s’en souvient."
+      ],
+      [
+        "Le narrateur observe <b>les passants</b>.",
+        "Ce sont les passants que le narrateur observe.",
+        "Les passants, le narrateur les observe."
+      ],
+      [
+        "<b>Cette femme</b> connaît toute la vérité.",
+        "C’est cette femme qui connaît toute la vérité.",
+        "Cette femme, elle connaît toute la vérité."
+      ],
+      [
+        "Il tient beaucoup <b>à cette lettre</b>.",
+        "C’est à cette lettre qu’il tient beaucoup.",
+        "À cette lettre, il y tient beaucoup."
+      ],
+      [
+        "Nous avons confié notre secret <b>à notre ami</b>.",
+        "C’est à notre ami que nous avons confié notre secret.",
+        "Notre ami, nous lui avons confié notre secret."
+      ],
+      [
+        "<b>Les apparences</b> sont parfois trompeuses.",
+        "Ce sont les apparences qui sont parfois trompeuses.",
+        "Les apparences, elles sont parfois trompeuses."
+      ]
+    ],
+    [
+      [
+        "Le public apprécie cette pièce.",
+        "Passive et négative",
+        "Cette pièce n’est pas appréciée par le public."
+      ],
+      [
+        "Plusieurs difficultés subsistent.",
+        "Impersonnelle et négative",
+        "Il ne subsiste aucune difficulté."
+      ],
+      [
+        "Julie a rédigé cette lettre.",
+        "Emphatique et négative",
+        "Ce n’est pas Julie qui a rédigé cette lettre."
+      ],
+      [
+        "Le jury a injustement rejeté cette candidature.",
+        "Passive et exclamative",
+        "Comme cette candidature a été injustement rejetée par le jury !"
+      ],
+      [
+        "J'aime beaucoup ce personnage.",
+        "Emphatique et exclamative",
+        "Ce personnage, comme je l’aime !"
+      ],
+      [
+        "Des événements étranges se produisent.",
+        "Impersonnelle et exclamative",
+        "Que d’événements étranges il se produit !"
+      ],
+      [
+        "Le directeur a signé ce document.",
+        "Passive, emphatique et négative",
+        "Ce n’est pas par le directeur que ce document a été signé."
+      ],
+      [
+        "Nous avons oublié cette promesse.",
+        "Emphatique et négative",
+        "Cette promesse, nous ne l’avons pas oubliée."
+      ]
+    ]
+  ],
+  "reconstruction": [
+    [
+      {
+        "source": [
+          "Le narrateur connaît les pensées des personnages.",
+          "négative",
+          "Le narrateur ne connaît pas les pensées des personnages."
+        ],
+        "tokens": [
+          "connaît",
+          "pas",
+          "les pensées des personnages",
+          "le narrateur",
+          "ne",
+          "connaissent",
+          "n’",
+          "aucun"
+        ],
+        "accepted": [
+          [
+            3,
+            4,
+            0,
+            1,
+            2
+          ]
+        ],
+        "explanation": "La négation encadre le verbe conjugué.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Le narrateur ne connaît pas les pensées des personnages."
+        ]
+      },
+      {
+        "source": [
+          "Les journalistes interrogent le ministre.",
+          "passive",
+          "Le ministre est interrogé par les journalistes."
+        ],
+        "tokens": [
+          "interrogé",
+          "les journalistes",
+          "le ministre",
+          "a",
+          "est",
+          "interrogent",
+          "par",
+          "interrogés",
+          "sont"
+        ],
+        "accepted": [
+          [
+            2,
+            4,
+            0,
+            6,
+            1
+          ]
+        ],
+        "explanation": "Le COD devient sujet, l’ancien sujet complément d’agent.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Le ministre est interrogé par les journalistes."
+        ]
+      },
+      {
+        "source": [
+          "Cette scène est particulièrement touchante.",
+          "exclamative",
+          "Comme cette scène est particulièrement touchante !"
+        ],
+        "tokens": [
+          "est",
+          "quelle",
+          "touchante",
+          "cette scène",
+          "comme",
+          "particulièrement",
+          "que",
+          "sont"
+        ],
+        "accepted": [
+          [
+            4,
+            3,
+            0,
+            5,
+            2
+          ],
+          [
+            6,
+            3,
+            0,
+            5,
+            2
+          ],
+          [
+            3,
+            0,
+            5,
+            2
+          ]
+        ],
+        "explanation": "Comme ou que marque l’exclamation ; particulièrement conserve l’intensité initiale. Le point d’exclamation est nécessaire.",
+        "punctuation": "!",
+        "double": false,
+        "models": [
+          "Comme cette scène est particulièrement touchante !",
+          "Que cette scène est particulièrement touchante !",
+          "Cette scène est particulièrement touchante !"
+        ]
+      },
+      {
+        "source": [
+          "Plusieurs incidents se sont produits pendant la représentation.",
+          "impersonnelle",
+          "Il s’est produit plusieurs incidents pendant la représentation."
+        ],
+        "tokens": [
+          "plusieurs incidents",
+          "sont",
+          "produit",
+          "il",
+          "pendant la représentation",
+          "s’est",
+          "produits",
+          "ils",
+          "se sont"
+        ],
+        "accepted": [
+          [
+            3,
+            5,
+            2,
+            0,
+            4
+          ],
+          [
+            4,
+            3,
+            5,
+            2,
+            0
+          ]
+        ],
+        "explanation": "Il impersonnel commande le singulier.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Il s’est produit plusieurs incidents pendant la représentation.",
+          "Pendant la représentation, il s’est produit plusieurs incidents."
+        ]
+      },
+      {
+        "source": [
+          "Paul a découvert la vérité.",
+          "emphatique (mise en relief du sujet)",
+          "C’est Paul qui a découvert la vérité."
+        ],
+        "tokens": [
+          "qui",
+          "la vérité",
+          "Paul",
+          "c’est",
+          "que",
+          "a découvert",
+          "il",
+          "ce sont"
+        ],
+        "accepted": [
+          [
+            3,
+            2,
+            0,
+            5,
+            1
+          ],
+          [
+            2,
+            6,
+            5,
+            1
+          ]
+        ],
+        "explanation": "Présentatif ou détachement avec reprise du sujet.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "C’est Paul qui a découvert la vérité.",
+          "Paul, il a découvert la vérité."
+        ]
+      },
+      {
+        "source": [
+          "Le professeur a distribué les copies.",
+          "passive",
+          "Les copies ont été distribuées par le professeur."
+        ],
+        "tokens": [
+          "distribué",
+          "les copies",
+          "ont été",
+          "par",
+          "le professeur",
+          "distribuées",
+          "a été",
+          "sont",
+          "distribués"
+        ],
+        "accepted": [
+          [
+            1,
+            2,
+            5,
+            3,
+            4
+          ]
+        ],
+        "explanation": "Le participe passé s’accorde avec le sujet féminin pluriel.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Les copies ont été distribuées par le professeur."
+        ]
+      },
+      {
+        "source": [
+          "J'apprécie beaucoup ce poème.",
+          "emphatique (mise en relief du COD)",
+          "C’est ce poème que j’apprécie beaucoup."
+        ],
+        "tokens": [
+          "ce poème",
+          "qui",
+          "j’apprécie",
+          "c’est",
+          "beaucoup",
+          "que",
+          "je",
+          "l’apprécie",
+          "lui"
+        ],
+        "accepted": [
+          [
+            3,
+            0,
+            5,
+            2,
+            4
+          ],
+          [
+            0,
+            6,
+            7,
+            4
+          ]
+        ],
+        "explanation": "Le COD est mis en relief par un présentatif ou un détachement.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "C’est ce poème que j’apprécie beaucoup.",
+          "Ce poème, je l’apprécie beaucoup."
+        ]
+      },
+      {
+        "source": [
+          "Elle se souvient encore de cette rencontre.",
+          "négative",
+          "Elle ne se souvient plus de cette rencontre."
+        ],
+        "tokens": [
+          "se souvient",
+          "plus",
+          "elle",
+          "de cette rencontre",
+          "ne",
+          "pas",
+          "encore",
+          "se souviennent",
+          "jamais"
+        ],
+        "accepted": [
+          [
+            2,
+            4,
+            0,
+            1,
+            3
+          ],
+          [
+            2,
+            4,
+            0,
+            5,
+            3
+          ],
+          [
+            2,
+            4,
+            0,
+            5,
+            6,
+            3
+          ]
+        ],
+        "explanation": "Ne… plus s’oppose à encore ; ne… pas encore exprime une autre nuance.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Elle ne se souvient plus de cette rencontre.",
+          "Elle ne se souvient pas de cette rencontre.",
+          "Elle ne se souvient pas encore de cette rencontre."
+        ]
+      },
+      {
+        "source": [
+          "Une étrange rumeur circule dans le village.",
+          "impersonnelle",
+          "Il circule une étrange rumeur dans le village."
+        ],
+        "tokens": [
+          "une étrange rumeur",
+          "circulent",
+          "il",
+          "dans le village",
+          "circule",
+          "elle",
+          "circuler"
+        ],
+        "accepted": [
+          [
+            2,
+            4,
+            0,
+            3
+          ],
+          [
+            3,
+            2,
+            4,
+            0
+          ]
+        ],
+        "explanation": "Il est impersonnel.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Il circule une étrange rumeur dans le village.",
+          "Dans le village, il circule une étrange rumeur."
+        ]
+      },
+      {
+        "source": [
+          "Ce personnage est ridicule.",
+          "exclamative",
+          "Comme ce personnage est ridicule !"
+        ],
+        "tokens": [
+          "ridicule",
+          "ce personnage",
+          "comme",
+          "est",
+          "quel",
+          "que",
+          "sont"
+        ],
+        "accepted": [
+          [
+            2,
+            1,
+            3,
+            0
+          ],
+          [
+            5,
+            1,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            0
+          ]
+        ],
+        "explanation": "L’exclamation peut être marquée par la ponctuation seule.",
+        "punctuation": "!",
+        "double": false,
+        "models": [
+          "Comme ce personnage est ridicule !",
+          "Que ce personnage est ridicule !",
+          "Ce personnage est ridicule !"
+        ]
+      },
+      {
+        "source": [
+          "Le jury a récompensé cette jeune romancière.",
+          "passive et négative",
+          "Cette jeune romancière n’a pas été récompensée par le jury."
+        ],
+        "tokens": [
+          "récompensée",
+          "le jury",
+          "pas",
+          "cette jeune romancière",
+          "n’a",
+          "été",
+          "par",
+          "récompensé",
+          "est",
+          "ne"
+        ],
+        "accepted": [
+          [
+            3,
+            4,
+            2,
+            5,
+            0,
+            6,
+            1
+          ]
+        ],
+        "explanation": "Passif au passé composé, accord féminin singulier et négation.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Cette jeune romancière n’a pas été récompensée par le jury."
+        ]
+      },
+      {
+        "source": [
+          "Tu as choisi ce livre.",
+          "emphatique (mise en relief du COD)",
+          "C’est ce livre que tu as choisi."
+        ],
+        "tokens": [
+          "tu as choisi",
+          "ce livre",
+          "qui",
+          "c’est",
+          "tu",
+          "que",
+          "l’as choisi",
+          "choisie",
+          "ce sont"
+        ],
+        "accepted": [
+          [
+            3,
+            1,
+            5,
+            0
+          ],
+          [
+            1,
+            4,
+            6
+          ]
+        ],
+        "explanation": "Présentatif ou détachement du COD.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "C’est ce livre que tu as choisi.",
+          "Ce livre, tu l’as choisi."
+        ]
+      },
+      {
+        "source": [
+          "Plusieurs difficultés subsistent.",
+          "impersonnelle et négative",
+          "Il ne subsiste aucune difficulté."
+        ],
+        "tokens": [
+          "aucune difficulté",
+          "subsistent",
+          "il",
+          "ne",
+          "subsiste",
+          "pas",
+          "de difficulté",
+          "aucun difficulté"
+        ],
+        "accepted": [
+          [
+            2,
+            3,
+            4,
+            0
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "explanation": "Il impersonnel commande le singulier ; ne… aucune ou ne… pas de.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Il ne subsiste aucune difficulté.",
+          "Il ne subsiste pas de difficulté."
+        ]
+      },
+      {
+        "source": [
+          "Cette découverte est surprenante.",
+          "exclamative",
+          "Comme cette découverte est surprenante !"
+        ],
+        "tokens": [
+          "surprenante",
+          "est",
+          "comme",
+          "cette découverte",
+          "quelle",
+          "que",
+          "sont"
+        ],
+        "accepted": [
+          [
+            2,
+            3,
+            1,
+            0
+          ],
+          [
+            5,
+            3,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            0
+          ]
+        ],
+        "explanation": "L’exclamation exprime l’intensité.",
+        "punctuation": "!",
+        "double": false,
+        "models": [
+          "Comme cette découverte est surprenante !",
+          "Que cette découverte est surprenante !",
+          "Cette découverte est surprenante !"
+        ]
+      },
+      {
+        "source": [
+          "Le directeur a pris cette décision.",
+          "emphatique et négative (mise en relief du sujet)",
+          "Ce n’est pas le directeur qui a pris cette décision."
+        ],
+        "tokens": [
+          "qui",
+          "ce n’est",
+          "le directeur",
+          "a pris",
+          "pas",
+          "cette décision",
+          "que",
+          "il",
+          "n’a",
+          "pris"
+        ],
+        "accepted": [
+          [
+            1,
+            4,
+            2,
+            0,
+            3,
+            5
+          ],
+          [
+            2,
+            7,
+            8,
+            4,
+            9,
+            5
+          ]
+        ],
+        "explanation": "Présentatif négatif ou détachement du sujet avec négation.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Ce n’est pas le directeur qui a pris cette décision.",
+          "Le directeur, il n’a pas pris cette décision."
+        ]
+      }
+    ],
+    [
+      {
+        "source": [
+          "C'est son orgueil qui a provoqué sa chute.",
+          "Son orgueil a provoqué sa chute."
+        ],
+        "tokens": [
+          "sa chute",
+          "qui",
+          "son orgueil",
+          "a provoqué",
+          "c’est",
+          "provoquent",
+          "a été provoqué"
+        ],
+        "accepted": [
+          [
+            2,
+            3,
+            0
+          ]
+        ],
+        "explanation": "Le présentatif disparaît.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Son orgueil a provoqué sa chute."
+        ]
+      },
+      {
+        "source": [
+          "Cette œuvre a été admirée par plusieurs générations de lecteurs.",
+          "Plusieurs générations de lecteurs ont admiré cette œuvre."
+        ],
+        "tokens": [
+          "ont admiré",
+          "cette œuvre",
+          "a admiré",
+          "plusieurs générations de lecteurs",
+          "par",
+          "ont été admirées",
+          "admirent"
+        ],
+        "accepted": [
+          [
+            3,
+            0,
+            1
+          ]
+        ],
+        "explanation": "Le complément d’agent devient sujet.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Plusieurs générations de lecteurs ont admiré cette œuvre."
+        ]
+      },
+      {
+        "source": [
+          "Il s'est produit un accident sur cette route.",
+          "Un accident s’est produit sur cette route."
+        ],
+        "tokens": [
+          "sont produits",
+          "sur cette route",
+          "un accident",
+          "il",
+          "s’est produit",
+          "se produit",
+          "des accidents"
+        ],
+        "accepted": [
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "explanation": "Le sujet logique devient sujet grammatical.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Un accident s’est produit sur cette route.",
+          "Sur cette route, un accident s’est produit."
+        ]
+      },
+      {
+        "source": [
+          "Comme ce spectacle est impressionnant !",
+          "Ce spectacle est impressionnant."
+        ],
+        "tokens": [
+          "comme",
+          "impressionnant",
+          "ce spectacle",
+          "sont",
+          "est",
+          "que",
+          "quel"
+        ],
+        "accepted": [
+          [
+            2,
+            4,
+            1
+          ]
+        ],
+        "explanation": "Le mot exclamatif disparaît.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Ce spectacle est impressionnant."
+        ]
+      },
+      {
+        "source": [
+          "Cette histoire, je la connais depuis longtemps.",
+          "Je connais cette histoire depuis longtemps."
+        ],
+        "tokens": [
+          "la",
+          "depuis longtemps",
+          "connais",
+          "cette histoire",
+          "je",
+          "elle",
+          "connaît"
+        ],
+        "accepted": [
+          [
+            4,
+            2,
+            3,
+            1
+          ],
+          [
+            1,
+            4,
+            2,
+            3
+          ]
+        ],
+        "explanation": "Le COD retrouve sa place après le verbe.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Je connais cette histoire depuis longtemps.",
+          "Depuis longtemps, je connais cette histoire."
+        ]
+      },
+      {
+        "source": [
+          "Personne n'a compris les intentions du personnage.",
+          "Quelqu’un a compris les intentions du personnage."
+        ],
+        "tokens": [
+          "personne",
+          "les intentions du personnage",
+          "a compris",
+          "quelqu’un",
+          "n’a",
+          "rien",
+          "ont compris"
+        ],
+        "accepted": [
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "explanation": "Personne devient quelqu’un ; la négation disparaît.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Quelqu’un a compris les intentions du personnage."
+        ]
+      },
+      {
+        "source": [
+          "Il demeure quelques incertitudes.",
+          "Quelques incertitudes demeurent."
+        ],
+        "tokens": [
+          "demeurent",
+          "il",
+          "quelques incertitudes",
+          "demeure",
+          "une incertitude",
+          "demeurer"
+        ],
+        "accepted": [
+          [
+            2,
+            0
+          ]
+        ],
+        "explanation": "Le verbe s’accorde avec le nouveau sujet pluriel.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Quelques incertitudes demeurent."
+        ]
+      },
+      {
+        "source": [
+          "Ce n'est pas le hasard qui explique cette rencontre.",
+          "Le hasard explique cette rencontre."
+        ],
+        "tokens": [
+          "explique",
+          "ce n’est",
+          "le hasard",
+          "qui",
+          "cette rencontre",
+          "pas",
+          "expliquent",
+          "est expliqué"
+        ],
+        "accepted": [
+          [
+            2,
+            0,
+            4
+          ]
+        ],
+        "explanation": "Présentatif et négation disparaissent.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Le hasard explique cette rencontre."
+        ]
+      },
+      {
+        "source": [
+          "Cette décision n'a pas été approuvée par les membres du conseil.",
+          "Les membres du conseil ont approuvé cette décision."
+        ],
+        "tokens": [
+          "cette décision",
+          "ont approuvé",
+          "par",
+          "les membres du conseil",
+          "n’ont",
+          "pas",
+          "a approuvé",
+          "ont été approuvés"
+        ],
+        "accepted": [
+          [
+            3,
+            1,
+            0
+          ]
+        ],
+        "explanation": "Le complément d’agent devient sujet ; la négation disparaît.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Les membres du conseil ont approuvé cette décision."
+        ]
+      },
+      {
+        "source": [
+          "Quelle magnifique interprétation les comédiens nous ont proposée !",
+          "Les comédiens nous ont proposé une magnifique interprétation."
+        ],
+        "tokens": [
+          "nous",
+          "une magnifique interprétation",
+          "quelle",
+          "les comédiens",
+          "ont proposé",
+          "ont proposée",
+          "leur",
+          "proposent"
+        ],
+        "accepted": [
+          [
+            3,
+            0,
+            4,
+            1
+          ]
+        ],
+        "explanation": "Le COD suit le verbe : le participe passé ne s’accorde plus.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Les comédiens nous ont proposé une magnifique interprétation."
+        ]
+      }
+    ],
+    [
+      {
+        "source": [
+          "<b>Le jeune homme</b> a découvert le secret.",
+          "C’est le jeune homme qui a découvert le secret.",
+          "Le jeune homme, il a découvert le secret."
+        ],
+        "tokens": [
+          "le jeune homme",
+          "que",
+          "a découvert",
+          "il",
+          "c’est",
+          "le secret",
+          "qui",
+          "lui",
+          "ce sont"
+        ],
+        "accepted": [
+          [
+            4,
+            0,
+            6,
+            2,
+            5
+          ],
+          [
+            0,
+            3,
+            2,
+            5
+          ]
+        ],
+        "explanation": "Le sujet est repris par il.",
+        "punctuation": ".",
+        "double": true,
+        "models": [
+          "C’est le jeune homme qui a découvert le secret.",
+          "Le jeune homme, il a découvert le secret."
+        ]
+      },
+      {
+        "source": [
+          "Nous avons admiré <b>cette représentation</b>.",
+          "C’est cette représentation que nous avons admirée.",
+          "Cette représentation, nous l’avons admirée."
+        ],
+        "tokens": [
+          "nous",
+          "cette représentation",
+          "admiré",
+          "c’est",
+          "avons admirée",
+          "que",
+          "l’",
+          "qui",
+          "avons admiré"
+        ],
+        "accepted": [
+          [
+            3,
+            1,
+            5,
+            0,
+            4
+          ],
+          [
+            1,
+            0,
+            6,
+            4
+          ]
+        ],
+        "explanation": "Le COD antéposé entraîne l’accord du participe passé.",
+        "punctuation": ".",
+        "double": true,
+        "models": [
+          "C’est cette représentation que nous avons admirée.",
+          "Cette représentation, nous l’avons admirée."
+        ]
+      },
+      {
+        "source": [
+          "Elle se souvient <b>de son enfance</b>.",
+          "C’est de son enfance qu’elle se souvient.",
+          "De son enfance, elle s’en souvient."
+        ],
+        "tokens": [
+          "elle",
+          "en",
+          "de son enfance",
+          "c’est",
+          "se souvient",
+          "qu’",
+          "y",
+          "s’en souvient",
+          "qui"
+        ],
+        "accepted": [
+          [
+            3,
+            2,
+            5,
+            0,
+            4
+          ],
+          [
+            2,
+            0,
+            7
+          ]
+        ],
+        "explanation": "Le complément introduit par de est repris par en.",
+        "punctuation": ".",
+        "double": true,
+        "models": [
+          "C’est de son enfance qu’elle se souvient.",
+          "De son enfance, elle s’en souvient."
+        ]
+      },
+      {
+        "source": [
+          "Le narrateur observe <b>les passants</b>.",
+          "Ce sont les passants que le narrateur observe.",
+          "Les passants, le narrateur les observe."
+        ],
+        "tokens": [
+          "les passants",
+          "le narrateur",
+          "qui",
+          "ce sont",
+          "observe",
+          "les",
+          "que",
+          "leur",
+          "observent"
+        ],
+        "accepted": [
+          [
+            3,
+            0,
+            6,
+            1,
+            4
+          ],
+          [
+            0,
+            1,
+            5,
+            4
+          ]
+        ],
+        "explanation": "Le COD pluriel est repris par les.",
+        "punctuation": ".",
+        "double": true,
+        "models": [
+          "Ce sont les passants que le narrateur observe.",
+          "Les passants, le narrateur les observe."
+        ]
+      },
+      {
+        "source": [
+          "<b>Cette femme</b> connaît toute la vérité.",
+          "C’est cette femme qui connaît toute la vérité.",
+          "Cette femme, elle connaît toute la vérité."
+        ],
+        "tokens": [
+          "elle",
+          "toute la vérité",
+          "que",
+          "cette femme",
+          "connaît",
+          "c’est",
+          "qui",
+          "la",
+          "connaissent"
+        ],
+        "accepted": [
+          [
+            5,
+            3,
+            6,
+            4,
+            1
+          ],
+          [
+            3,
+            0,
+            4,
+            1
+          ]
+        ],
+        "explanation": "Le sujet est repris par elle.",
+        "punctuation": ".",
+        "double": true,
+        "models": [
+          "C’est cette femme qui connaît toute la vérité.",
+          "Cette femme, elle connaît toute la vérité."
+        ]
+      },
+      {
+        "source": [
+          "Il tient beaucoup <b>à cette lettre</b>.",
+          "C’est à cette lettre qu’il tient beaucoup.",
+          "À cette lettre, il y tient beaucoup."
+        ],
+        "tokens": [
+          "beaucoup",
+          "à cette lettre",
+          "en",
+          "il",
+          "c’est",
+          "tient",
+          "qu’",
+          "y",
+          "lui",
+          "qui"
+        ],
+        "accepted": [
+          [
+            4,
+            1,
+            6,
+            3,
+            5,
+            0
+          ],
+          [
+            1,
+            3,
+            7,
+            5,
+            0
+          ]
+        ],
+        "explanation": "Le complément introduit par à désignant une chose est repris par y.",
+        "punctuation": ".",
+        "double": true,
+        "models": [
+          "C’est à cette lettre qu’il tient beaucoup.",
+          "À cette lettre, il y tient beaucoup."
+        ]
+      },
+      {
+        "source": [
+          "Nous avons confié notre secret <b>à notre ami</b>.",
+          "C’est à notre ami que nous avons confié notre secret.",
+          "Notre ami, nous lui avons confié notre secret."
+        ],
+        "tokens": [
+          "notre secret",
+          "lui",
+          "que",
+          "nous",
+          "à notre ami",
+          "avons confié",
+          "c’est",
+          "notre ami",
+          "leur",
+          "y",
+          "qui"
+        ],
+        "accepted": [
+          [
+            6,
+            4,
+            2,
+            3,
+            5,
+            0
+          ],
+          [
+            7,
+            3,
+            1,
+            5,
+            0
+          ]
+        ],
+        "explanation": "Le complément d’objet second désignant une personne est repris par lui.",
+        "punctuation": ".",
+        "double": true,
+        "models": [
+          "C’est à notre ami que nous avons confié notre secret.",
+          "Notre ami, nous lui avons confié notre secret."
+        ]
+      },
+      {
+        "source": [
+          "<b>Les apparences</b> sont parfois trompeuses.",
+          "Ce sont les apparences qui sont parfois trompeuses.",
+          "Les apparences, elles sont parfois trompeuses."
+        ],
+        "tokens": [
+          "sont",
+          "elles",
+          "ce sont",
+          "les apparences",
+          "parfois",
+          "trompeuses",
+          "qui",
+          "que",
+          "ils",
+          "est"
+        ],
+        "accepted": [
+          [
+            2,
+            3,
+            6,
+            0,
+            4,
+            5
+          ],
+          [
+            3,
+            1,
+            0,
+            4,
+            5
+          ]
+        ],
+        "explanation": "Le sujet pluriel est repris par elles.",
+        "punctuation": ".",
+        "double": true,
+        "models": [
+          "Ce sont les apparences qui sont parfois trompeuses.",
+          "Les apparences, elles sont parfois trompeuses."
+        ]
+      }
+    ],
+    [
+      {
+        "source": [
+          "Le public apprécie cette pièce.",
+          "Passive et négative",
+          "Cette pièce n’est pas appréciée par le public."
+        ],
+        "tokens": [
+          "appréciée",
+          "le public",
+          "pas",
+          "cette pièce",
+          "n’est",
+          "par",
+          "apprécié",
+          "ne",
+          "a été",
+          "apprécie"
+        ],
+        "accepted": [
+          [
+            3,
+            4,
+            2,
+            0,
+            5,
+            1
+          ]
+        ],
+        "explanation": "Passif au présent et négation.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Cette pièce n’est pas appréciée par le public."
+        ]
+      },
+      {
+        "source": [
+          "Plusieurs difficultés subsistent.",
+          "Impersonnelle et négative",
+          "Il ne subsiste aucune difficulté."
+        ],
+        "tokens": [
+          "subsistent",
+          "aucune difficulté",
+          "il",
+          "pas",
+          "ne",
+          "subsiste",
+          "aucun difficulté",
+          "de difficulté"
+        ],
+        "accepted": [
+          [
+            2,
+            4,
+            5,
+            1
+          ],
+          [
+            2,
+            4,
+            5,
+            3,
+            7
+          ]
+        ],
+        "explanation": "Il impersonnel commande le singulier ; deux négations possibles.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Il ne subsiste aucune difficulté.",
+          "Il ne subsiste pas de difficulté."
+        ]
+      },
+      {
+        "source": [
+          "Julie a rédigé cette lettre.",
+          "Emphatique et négative",
+          "Ce n’est pas Julie qui a rédigé cette lettre."
+        ],
+        "tokens": [
+          "cette lettre",
+          "qui",
+          "Julie",
+          "pas",
+          "ce n’est",
+          "a rédigé",
+          "elle",
+          "que",
+          "n’a",
+          "rédigé"
+        ],
+        "accepted": [
+          [
+            4,
+            3,
+            2,
+            1,
+            5,
+            0
+          ],
+          [
+            2,
+            6,
+            8,
+            3,
+            9,
+            0
+          ]
+        ],
+        "explanation": "Mise en relief du sujet et négation.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Ce n’est pas Julie qui a rédigé cette lettre.",
+          "Julie, elle n’a pas rédigé cette lettre."
+        ]
+      },
+      {
+        "source": [
+          "Le jury a injustement rejeté cette candidature.",
+          "Passive et exclamative",
+          "Comme cette candidature a été injustement rejetée par le jury !"
+        ],
+        "tokens": [
+          "injustement",
+          "comme",
+          "le jury",
+          "a été",
+          "cette candidature",
+          "rejeté",
+          "par",
+          "rejetée",
+          "que",
+          "est"
+        ],
+        "accepted": [
+          [
+            1,
+            4,
+            3,
+            0,
+            7,
+            6,
+            2
+          ],
+          [
+            8,
+            4,
+            3,
+            0,
+            7,
+            6,
+            2
+          ],
+          [
+            1,
+            4,
+            3,
+            7,
+            0,
+            6,
+            2
+          ],
+          [
+            8,
+            4,
+            3,
+            7,
+            0,
+            6,
+            2
+          ],
+          [
+            4,
+            3,
+            0,
+            7,
+            6,
+            2
+          ],
+          [
+            4,
+            3,
+            7,
+            0,
+            6,
+            2
+          ]
+        ],
+        "explanation": "Passif au passé composé et exclamation.",
+        "punctuation": "!",
+        "double": false,
+        "models": [
+          "Comme cette candidature a été injustement rejetée par le jury !",
+          "Que cette candidature a été injustement rejetée par le jury !",
+          "Comme cette candidature a été rejetée injustement par le jury !",
+          "Que cette candidature a été rejetée injustement par le jury !",
+          "Cette candidature a été injustement rejetée par le jury !",
+          "Cette candidature a été rejetée injustement par le jury !"
+        ]
+      },
+      {
+        "source": [
+          "J'aime beaucoup ce personnage.",
+          "Emphatique et exclamative",
+          "Ce personnage, comme je l’aime !"
+        ],
+        "tokens": [
+          "je",
+          "ce personnage",
+          "comme",
+          "l’aime",
+          "beaucoup",
+          "qui",
+          "j’aime",
+          "c’est",
+          "que",
+          "lui"
+        ],
+        "accepted": [
+          [
+            1,
+            2,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            0,
+            3,
+            4
+          ],
+          [
+            1,
+            0,
+            3,
+            4
+          ],
+          [
+            7,
+            1,
+            8,
+            6,
+            4
+          ]
+        ],
+        "explanation": "Mise en relief du COD et exclamation.",
+        "punctuation": "!",
+        "double": false,
+        "models": [
+          "Ce personnage, comme je l’aime !",
+          "Ce personnage, comme je l’aime beaucoup !",
+          "Ce personnage, je l’aime beaucoup !",
+          "C’est ce personnage que j’aime beaucoup !"
+        ]
+      },
+      {
+        "source": [
+          "Des événements étranges se produisent.",
+          "Impersonnelle et exclamative",
+          "Que d’événements étranges il se produit !"
+        ],
+        "tokens": [
+          "il",
+          "se produisent",
+          "que d’",
+          "événements étranges",
+          "se produit",
+          "des événements étranges",
+          "ils",
+          "comme"
+        ],
+        "accepted": [
+          [
+            2,
+            3,
+            0,
+            4
+          ],
+          [
+            0,
+            4,
+            5
+          ]
+        ],
+        "explanation": "Il impersonnel et exclamation.",
+        "punctuation": "!",
+        "double": false,
+        "models": [
+          "Que d’événements étranges il se produit !",
+          "Il se produit des événements étranges !"
+        ]
+      },
+      {
+        "source": [
+          "Le directeur a signé ce document.",
+          "Passive, emphatique et négative",
+          "Ce n’est pas par le directeur que ce document a été signé."
+        ],
+        "tokens": [
+          "signé",
+          "ce document",
+          "par le directeur",
+          "pas",
+          "ce n’est",
+          "a été",
+          "que",
+          "qui",
+          "signée",
+          "est"
+        ],
+        "accepted": [
+          [
+            4,
+            3,
+            2,
+            6,
+            1,
+            5,
+            0
+          ]
+        ],
+        "explanation": "Passif, mise en relief du complément d’agent et négation.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Ce n’est pas par le directeur que ce document a été signé."
+        ]
+      },
+      {
+        "source": [
+          "Nous avons oublié cette promesse.",
+          "Emphatique et négative",
+          "Cette promesse, nous ne l’avons pas oubliée."
+        ],
+        "tokens": [
+          "nous",
+          "oublié",
+          "cette promesse",
+          "pas",
+          "ne",
+          "l’avons",
+          "oubliée",
+          "ce n’est",
+          "que",
+          "avons",
+          "qui"
+        ],
+        "accepted": [
+          [
+            2,
+            0,
+            4,
+            5,
+            3,
+            6
+          ],
+          [
+            7,
+            3,
+            2,
+            8,
+            0,
+            9,
+            6
+          ]
+        ],
+        "explanation": "Le COD antéposé entraîne l’accord du participe passé.",
+        "punctuation": ".",
+        "double": false,
+        "models": [
+          "Cette promesse, nous ne l’avons pas oubliée.",
+          "Ce n’est pas cette promesse que nous avons oubliée."
+        ]
+      }
+    ]
+  ]
+}
