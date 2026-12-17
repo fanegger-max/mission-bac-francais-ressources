@@ -1,0 +1,490 @@
+{
+  "status": "assemblage partiel, non publiable",
+  "source_sha": "40948a32f070d41e01cb5b279715e4862d039b01",
+  "counts": [
+    15,
+    15,
+    10,
+    8,
+    8
+  ],
+  "baremes": [
+    30,
+    15,
+    10,
+    16,
+    8
+  ],
+  "ex1": [
+    {
+      "phrase": "Ce roman a été publié au XIXᵉ siècle.",
+      "formes": [
+        2
+      ],
+      "explication": "Auxiliaire être au passé composé et participe passé publié.",
+      "indices": [
+        "Auxiliaire être suivi d’un participe passé",
+        "Complément circonstanciel de temps",
+        "Pronom impersonnel",
+        "Le sujet désigne ce qui est publié"
+      ],
+      "cles": [
+        0,
+        3
+      ]
+    },
+    {
+      "phrase": "Comme cette histoire est émouvante !",
+      "formes": [
+        1
+      ],
+      "explication": "Comme exclamatif et point d’exclamation.",
+      "indices": [
+        "Verbe être suivi d’un adjectif",
+        "Adverbe exclamatif « comme »",
+        "Point d’exclamation",
+        "Inversion du sujet"
+      ],
+      "cles": [
+        1,
+        2
+      ]
+    },
+    {
+      "phrase": "Il reste encore quelques places dans la salle.",
+      "formes": [
+        3
+      ],
+      "explication": "Il impersonnel ; quelques places est le sujet logique.",
+      "indices": [
+        "Pronom « il » sans référent",
+        "Adverbe « encore »",
+        "Auxiliaire être",
+        "Groupe « quelques places » correspondant au sujet logique"
+      ],
+      "cles": [
+        0,
+        3
+      ]
+    },
+    {
+      "phrase": "C'est cette décision qui a provoqué sa colère.",
+      "formes": [
+        4
+      ],
+      "explication": "Présentatif c’est… qui.",
+      "indices": [
+        "Pronom possessif",
+        "Présentatif « c’est… qui »",
+        "Mise en relief du sujet",
+        "Auxiliaire être suivi d’un participe passé"
+      ],
+      "cles": [
+        1,
+        2
+      ]
+    },
+    {
+      "phrase": "Je n'ai jamais entendu parler de cet écrivain.",
+      "formes": [
+        0
+      ],
+      "explication": "Négation ne… jamais.",
+      "indices": [
+        "Négation « n’… jamais »",
+        "Présence d’un infinitif",
+        "Auxiliaire avoir",
+        "Restriction « ne… que »"
+      ],
+      "cles": [
+        0
+      ]
+    },
+    {
+      "phrase": "Cette proposition n'a pas été acceptée par le jury.",
+      "formes": [
+        0,
+        2
+      ],
+      "explication": "Ne… pas ; être au passé composé + participe passé, complément d’agent.",
+      "indices": [
+        "Présentatif",
+        "Négation « n’… pas »",
+        "Auxiliaire être suivi d’un participe passé",
+        "Complément d’agent « par le jury »"
+      ],
+      "cles": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "phrase": "Ce personnage, je le trouve particulièrement inquiétant.",
+      "formes": [
+        4
+      ],
+      "explication": "Détachement du COD et reprise par le.",
+      "indices": [
+        "Détachement de « ce personnage »",
+        "Adverbe d’intensité",
+        "Reprise par le pronom « le »",
+        "Pronom impersonnel"
+      ],
+      "cles": [
+        0,
+        2
+      ]
+    },
+    {
+      "phrase": "Il est arrivé un étrange événement dans ce village.",
+      "formes": [
+        3
+      ],
+      "explication": "Il impersonnel ; un étrange événement est le sujet logique.",
+      "indices": [
+        "Auxiliaire être au passé composé",
+        "Pronom « il » sans référent",
+        "Complément circonstanciel de lieu",
+        "Groupe « un étrange événement » correspondant au sujet logique"
+      ],
+      "cles": [
+        1,
+        3
+      ]
+    },
+    {
+      "phrase": "Que de temps nous avons perdu !",
+      "formes": [
+        1
+      ],
+      "explication": "Que de exclamatif et point d’exclamation.",
+      "indices": [
+        "Construction exclamative « que de »",
+        "Pronom interrogatif",
+        "Point d’exclamation",
+        "Négation partielle"
+      ],
+      "cles": [
+        0,
+        2
+      ]
+    },
+    {
+      "phrase": "Ce n'est pas lui qui a commis cette faute.",
+      "formes": [
+        0,
+        4
+      ],
+      "explication": "Ne… pas et présentatif c’est… qui.",
+      "indices": [
+        "Auxiliaire être suivi d’un participe passé",
+        "Présentatif « c’est… qui »",
+        "Négation « n’… pas »",
+        "Mise en relief du sujet"
+      ],
+      "cles": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "phrase": "Il ne manque plus aucun document.",
+      "formes": [
+        0,
+        3
+      ],
+      "explication": "Il impersonnel et négation ne… plus aucun.",
+      "indices": [
+        "Pronom « il » sans référent",
+        "Négation « ne… plus aucun »",
+        "Complément d’agent",
+        "Présentatif"
+      ],
+      "cles": [
+        0,
+        1
+      ]
+    },
+    {
+      "phrase": "Cette lettre, elle ne l'a jamais ouverte.",
+      "formes": [
+        0,
+        4
+      ],
+      "explication": "Ne… jamais ; COD détaché repris par l’.",
+      "indices": [
+        "COD détaché en tête de phrase",
+        "Reprise par le pronom « l’ »",
+        "Auxiliaire être",
+        "Négation « ne… jamais »"
+      ],
+      "cles": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "phrase": "Les coupables seront sévèrement punis.",
+      "formes": [
+        2
+      ],
+      "explication": "Être au futur + participe passé.",
+      "indices": [
+        "Auxiliaire être au futur suivi d’un participe passé",
+        "Adverbe « sévèrement »",
+        "Sujet désignant ceux qui subissent l’action",
+        "Complément d’agent exprimé"
+      ],
+      "cles": [
+        0,
+        2
+      ]
+    },
+    {
+      "phrase": "Comme il est difficile de convaincre cet homme !",
+      "formes": [
+        1,
+        3
+      ],
+      "explication": "Comme exclamatif, point d’exclamation et il impersonnel.",
+      "indices": [
+        "Adverbe exclamatif « comme »",
+        "Pronom « il » sans référent",
+        "Auxiliaire être suivi d’un participe passé",
+        "Point d’exclamation"
+      ],
+      "cles": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "phrase": "C'est à vous que cette récompense a été décernée.",
+      "formes": [
+        2,
+        4
+      ],
+      "explication": "Présentatif c’est… que et être au passé composé + participe passé.",
+      "indices": [
+        "Présentatif « c’est… que »",
+        "Auxiliaire être suivi d’un participe passé",
+        "Mise en relief de « à vous »",
+        "Pronom impersonnel"
+      ],
+      "cles": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "corpus_reconstruction": [
+    [
+      [
+        "Le narrateur connaît les pensées des personnages.",
+        "négative",
+        "Le narrateur ne connaît pas les pensées des personnages."
+      ],
+      [
+        "Les journalistes interrogent le ministre.",
+        "passive",
+        "Le ministre est interrogé par les journalistes."
+      ],
+      [
+        "Cette scène est particulièrement touchante.",
+        "exclamative",
+        "Comme cette scène est touchante !"
+      ],
+      [
+        "Plusieurs incidents se sont produits pendant la représentation.",
+        "impersonnelle",
+        "Il s’est produit plusieurs incidents pendant la représentation."
+      ],
+      [
+        "Paul a découvert la vérité.",
+        "emphatique (mise en relief du sujet)",
+        "C’est Paul qui a découvert la vérité."
+      ],
+      [
+        "Le professeur a distribué les copies.",
+        "passive",
+        "Les copies ont été distribuées par le professeur."
+      ],
+      [
+        "J'apprécie beaucoup ce poème.",
+        "emphatique (mise en relief du COD)",
+        "C’est ce poème que j’apprécie beaucoup."
+      ],
+      [
+        "Elle se souvient encore de cette rencontre.",
+        "négative",
+        "Elle ne se souvient plus de cette rencontre."
+      ],
+      [
+        "Une étrange rumeur circule dans le village.",
+        "impersonnelle",
+        "Il circule une étrange rumeur dans le village."
+      ],
+      [
+        "Ce personnage est ridicule.",
+        "exclamative",
+        "Comme ce personnage est ridicule !"
+      ],
+      [
+        "Le jury a récompensé cette jeune romancière.",
+        "passive et négative",
+        "Cette jeune romancière n’a pas été récompensée par le jury."
+      ],
+      [
+        "Tu as choisi ce livre.",
+        "emphatique (mise en relief du COD)",
+        "C’est ce livre que tu as choisi."
+      ],
+      [
+        "Plusieurs difficultés subsistent.",
+        "impersonnelle et négative",
+        "Il ne subsiste aucune difficulté."
+      ],
+      [
+        "Cette découverte est surprenante.",
+        "exclamative",
+        "Comme cette découverte est surprenante !"
+      ],
+      [
+        "Le directeur a pris cette décision.",
+        "emphatique et négative (mise en relief du sujet)",
+        "Ce n’est pas le directeur qui a pris cette décision."
+      ]
+    ],
+    [
+      [
+        "C'est son orgueil qui a provoqué sa chute.",
+        "Son orgueil a provoqué sa chute."
+      ],
+      [
+        "Cette œuvre a été admirée par plusieurs générations de lecteurs.",
+        "Plusieurs générations de lecteurs ont admiré cette œuvre."
+      ],
+      [
+        "Il s'est produit un accident sur cette route.",
+        "Un accident s’est produit sur cette route."
+      ],
+      [
+        "Comme ce spectacle est impressionnant !",
+        "Ce spectacle est impressionnant."
+      ],
+      [
+        "Cette histoire, je la connais depuis longtemps.",
+        "Je connais cette histoire depuis longtemps."
+      ],
+      [
+        "Personne n'a compris les intentions du personnage.",
+        "Quelqu’un a compris les intentions du personnage."
+      ],
+      [
+        "Il demeure quelques incertitudes.",
+        "Quelques incertitudes demeurent."
+      ],
+      [
+        "Ce n'est pas le hasard qui explique cette rencontre.",
+        "Le hasard explique cette rencontre."
+      ],
+      [
+        "Cette décision n'a pas été approuvée par les membres du conseil.",
+        "Les membres du conseil ont approuvé cette décision."
+      ],
+      [
+        "Quelle magnifique interprétation les comédiens nous ont proposée !",
+        "Les comédiens nous ont proposé une magnifique interprétation."
+      ]
+    ],
+    [
+      [
+        "<b>Le jeune homme</b> a découvert le secret.",
+        "C’est le jeune homme qui a découvert le secret.",
+        "Le jeune homme, il a découvert le secret."
+      ],
+      [
+        "Nous avons admiré <b>cette représentation</b>.",
+        "C’est cette représentation que nous avons admirée.",
+        "Cette représentation, nous l’avons admirée."
+      ],
+      [
+        "Elle se souvient <b>de son enfance</b>.",
+        "C’est de son enfance qu’elle se souvient.",
+        "De son enfance, elle s’en souvient."
+      ],
+      [
+        "Le narrateur observe <b>les passants</b>.",
+        "Ce sont les passants que le narrateur observe.",
+        "Les passants, le narrateur les observe."
+      ],
+      [
+        "<b>Cette femme</b> connaît toute la vérité.",
+        "C’est cette femme qui connaît toute la vérité.",
+        "Cette femme, elle connaît toute la vérité."
+      ],
+      [
+        "Il tient beaucoup <b>à cette lettre</b>.",
+        "C’est à cette lettre qu’il tient beaucoup.",
+        "À cette lettre, il y tient beaucoup."
+      ],
+      [
+        "Nous avons confié notre secret <b>à notre ami</b>.",
+        "C’est à notre ami que nous avons confié notre secret.",
+        "Notre ami, nous lui avons confié notre secret."
+      ],
+      [
+        "<b>Les apparences</b> sont parfois trompeuses.",
+        "Ce sont les apparences qui sont parfois trompeuses.",
+        "Les apparences, elles sont parfois trompeuses."
+      ]
+    ],
+    [
+      [
+        "Le public apprécie cette pièce.",
+        "Passive et négative",
+        "Cette pièce n’est pas appréciée par le public."
+      ],
+      [
+        "Plusieurs difficultés subsistent.",
+        "Impersonnelle et négative",
+        "Il ne subsiste aucune difficulté."
+      ],
+      [
+        "Julie a rédigé cette lettre.",
+        "Emphatique et négative",
+        "Ce n’est pas Julie qui a rédigé cette lettre."
+      ],
+      [
+        "Le jury a injustement rejeté cette candidature.",
+        "Passive et exclamative",
+        "Comme cette candidature a été injustement rejetée par le jury !"
+      ],
+      [
+        "J'aime beaucoup ce personnage.",
+        "Emphatique et exclamative",
+        "Ce personnage, comme je l’aime !"
+      ],
+      [
+        "Des événements étranges se produisent.",
+        "Impersonnelle et exclamative",
+        "Que d’événements étranges il se produit !"
+      ],
+      [
+        "Le directeur a signé ce document.",
+        "Passive, emphatique et négative",
+        "Ce n’est pas par le directeur que ce document a été signé."
+      ],
+      [
+        "Nous avons oublié cette promesse.",
+        "Emphatique et négative",
+        "Cette promesse, nous ne l’avons pas oubliée."
+      ]
+    ]
+  ]
+}
