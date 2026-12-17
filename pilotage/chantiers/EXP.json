@@ -574,5 +574,25 @@
   "regle_majuscule_orthographe": "Ne pas sanctionner la casse de la première lettre dans les exercices de restitution orthographique. Appliqué à ORTH-02 et 04; obligatoire pour ORTH-06 et suivants.",
   "regle_participe_passe": "Être et avoir ensemble; rappel explicite jamais d’accord avec sujet avec avoir; arbre de décision; pronominaux réservés aux séries avancées.",
   "regle_melange_classement": "Mélange contrôlé sans catégories identiques consécutives ni alternance ABAB, options indépendantes.",
-  "regle_extraits_commentaire": "Extrait référencé avant les questions, vers conservés, écran partagé si long, pas de surlignage révélateur."
+  "regle_extraits_commentaire": "Extrait référencé avant les questions, vers conservés, écran partagé si long, pas de surlignage révélateur.",
+  "migration_site_public": {
+    "date": "2026-12-17",
+    "dernier_lot": "ARCH-EXO.01.06.K recette vocabulaire validée ; ARCH-EXO.01.07.A inventaire syntaxe",
+    "protocole": "pilotage/ARCH-EXO-01-protocole-migration-v1.md",
+    "vocabulaire": {
+      "page": 2759,
+      "migres": 15,
+      "total": 15,
+      "recette_utilisatrice": "6/6",
+      "mesures_chronometrees": "non exécutées"
+    },
+    "syntaxe": {
+      "page": 2669,
+      "total": 6,
+      "sauvegarde": "pilotage/sauvegardes/ARCH-EXO-01/page-2669-original-2026-12-17.html",
+      "etat": "inventaire et sauvegarde",
+      "prochain_lot": "extraction et commit unique, puis laboratoire"
+    },
+    "perimetre": "site public uniquement"
+  }
 }
