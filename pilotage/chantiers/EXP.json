@@ -577,7 +577,7 @@
   "regle_extraits_commentaire": "Extrait référencé avant les questions, vers conservés, écran partagé si long, pas de surlignage révélateur.",
   "migration_site_public": {
     "date": "2026-12-17",
-    "dernier_lot": "ARCH-EXO.01.07.D recette syntaxe validée ; ARCH-EXO.01.08.A inventaire ponctuation",
+    "dernier_lot": "ARCH-EXO.01.08.B extraction ponctuation et laboratoire",
     "protocole": "pilotage/ARCH-EXO-01-protocole-migration-v1.md",
     "vocabulaire": {
       "page": 2759,
@@ -607,8 +607,10 @@
       "total": 10,
       "scripts": 10,
       "sauvegarde": "pilotage/sauvegardes/ARCH-EXO-01/page-2789-original-2026-12-17.html",
-      "etat": "inventaire et sauvegarde vérifiée",
-      "prochain_lot": "extraction et commit unique puis laboratoire"
+      "etat": "10/10 hébergés, laboratoire prêt, validation attendue",
+      "prochain_lot": "validation puis migration publique",
+      "commit": "18443c13b5fccafc8b1e21224ffb435fb8e80f22",
+      "deploiement": "https://github.com/fanegger-max/mission-bac-exercices/actions/runs/50097353727"
     }
   }
 }
