@@ -577,7 +577,7 @@
   "regle_extraits_commentaire": "Extrait référencé avant les questions, vers conservés, écran partagé si long, pas de surlignage révélateur.",
   "migration_site_public": {
     "date": "2026-12-17",
-    "dernier_lot": "ARCH-EXO.01.09.C migration publique orthographe",
+    "dernier_lot": "ARCH-EXO.01.09.D recette orthographe validée ; ARCH-EXO.01.10.A inventaire organiser mes idées",
     "protocole": "pilotage/ARCH-EXO-01-protocole-migration-v1.md",
     "vocabulaire": {
       "page": 2759,
@@ -623,14 +623,24 @@
       "total": 11,
       "scripts": 12,
       "sauvegarde": "pilotage/sauvegardes/ARCH-EXO-01/page-2809-original-2026-12-17.html",
-      "etat": "11/11 migrés, recette globale en attente",
-      "prochain_lot": "recette globale puis organiser mes idées",
+      "etat": "recette globale clôturée",
+      "prochain_lot": null,
       "commit": "04fd4d6f52446076fe359360af371fb08a9de85a",
       "deploiement": "https://github.com/fanegger-max/mission-bac-exercices/actions/runs/50099572171",
       "migres": 11,
       "validation_laboratoire": "7/7 utilisateur",
       "html_avant": 101152,
-      "html_apres": 6205
+      "html_apres": 6205,
+      "recette_utilisatrice": "6/6",
+      "mesures_chronometrees": "non exécutées"
+    },
+    "organiser_idees": {
+      "page": 2836,
+      "total": 4,
+      "scripts": 4,
+      "sauvegarde": "pilotage/sauvegardes/ARCH-EXO-01/page-2836-original-2026-12-17.html",
+      "etat": "inventaire et sauvegarde vérifiée",
+      "prochain_lot": "extraction et commit unique puis laboratoire"
     }
   }
 }
