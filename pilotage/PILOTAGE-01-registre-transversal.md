@@ -40,6 +40,8 @@ Elle contient :
 - la recette ergonomique, lot 1 : charte des cinq espaces et avatar permanent (principes permanents, section 6) ;
 - la correction de l'identifiant de connexion.
 
+**Travail en cours, non installé :** ERGO-04, harmonisation graphique, branches `ergo/04-harmonisation-graphique` (révisions, `3969624`) et `ergo/04-comptes-harmonisation` (infrastructure, `88af91d`). Elle part de la référence ci-dessus et corrige la réserve sur l'avatar replié. Fiche : [ERGO-04](chantiers/ERGO-04.md).
+
 **Règles permanentes :** DEMARRER-ICI, section 4 bis.
 - Tout travail part de cette référence.
 - Tout travail fait ailleurs y est réuni avant d'être installé.
