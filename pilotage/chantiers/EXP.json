@@ -577,7 +577,7 @@
   "regle_extraits_commentaire": "Extrait référencé avant les questions, vers conservés, écran partagé si long, pas de surlignage révélateur.",
   "migration_site_public": {
     "date": "2026-12-17",
-    "dernier_lot": "ARCH-EXO.01.10.C migration publique organiser mes idées",
+    "dernier_lot": "ARCH-EXO.01.10.D clôture expression écrite",
     "protocole": "pilotage/ARCH-EXO-01-protocole-migration-v1.md",
     "vocabulaire": {
       "page": 2759,
@@ -639,14 +639,26 @@
       "total": 4,
       "scripts": 4,
       "sauvegarde": "pilotage/sauvegardes/ARCH-EXO-01/page-2836-original-2026-12-17.html",
-      "etat": "4/4 migrés, recette globale en attente",
-      "prochain_lot": "recette globale puis bilan expression écrite",
+      "etat": "recette globale clôturée",
+      "prochain_lot": null,
       "commit": "f8e1ad2c768e00223e903eb6560e842d487705ac",
       "deploiement": "https://github.com/fanegger-max/mission-bac-exercices/actions/runs/50101611587",
       "migres": 4,
       "validation_laboratoire": "6/6 utilisateur",
       "html_avant": 31179,
-      "html_apres": 4072
+      "html_apres": 4072,
+      "recette_utilisatrice": "6/6",
+      "mesures_chronometrees": "non exécutées"
+    },
+    "bilan": {
+      "perimetre": "cinq pages publiques recensées",
+      "pages": 5,
+      "exercices": 46,
+      "html_avant": 367688,
+      "html_apres": 30951,
+      "etat": "recettes globales utilisateur clôturées",
+      "limites": "pas de mesures chronométrées indépendantes ; hors ressources non publiées",
+      "suite": "ARCH-EXO.01.11.A inventaire grammaire"
     }
   }
 }
