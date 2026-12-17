@@ -1020,21 +1020,107 @@
         ],
         "textarea": false,
         "input": true
+      },
+      {
+        "path": "circonstancielle-exercice4.html",
+        "signals": [
+          "ound:#285c98;color:white;margin:8px 0}small{color:#555}.correction{background:#fff2f8;padding:12px;border-radius:10px} @media(max-width:650px){.grid",
+          "ct'),f=a.querySelector('.feedback'),c=a.querySelector('.correction');Object.entries(options).forEach(([k,v])=>s.add(new Option(k+'. '+v,k)));functio"
+        ],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "circonstancielle-exercice5.html",
+        "signals": [
+          "ay:inline-block;margin:8px 16px 8px 0}small{color:#555}.correction{background:#fff2f8;padding:12px;border-radius:10px} [hidden]{display:none!importa",
+          "e du verbe de la circonstancielle ?</strong></p><label><input type=\"radio\" name=\"q'+i+'\" value=\"Indicatif\"> Indicatif</label><label><input type=\"r",
+          "onst f=a.querySelector('.feedback'),c=a.querySelector('.correction');function check(){const v=a.querySelector('input:checked')?.value;if(!v){f.textC"
+        ],
+        "textarea": false,
+        "input": true
+      },
+      {
+        "path": "circonstancielle-exercice6.html",
+        "signals": [
+          "ay:inline-block;margin:8px 16px 8px 0}small{color:#555}.correction{background:#fff2f8;padding:12px;border-radius:10px} [hidden]{display:none!importa",
+          "ct'),f=a.querySelector('.feedback'),c=a.querySelector('.correction');options.forEach((o,j)=>s.add(new Option(o,String(j))));function check(){if(s.va"
+        ],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "circonstancielle-exercice7.html",
+        "signals": [
+          ":8px;padding:8px;margin:6px 0}.tile{background:#e3eefb}.correction{background:#fff2f8;padding:14px;border-radius:10px;margin-top:12px}.active{backgr",
+          "range=[],start=null,mode=0;const corr=a.querySelector('.correction'),feedback=a.querySelector('.feedback');function dirty(){corr.hidden=true;feedbac"
+        ],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "accords-grammaticaux/index.html",
+        "signals": [
+          "x réponses par un point-virgule. Justifie oralement ou sur ton cahier avant de vérifier.</p><nav id=\"nav\"></nav><p id=\"score\" aria-live=\"polite\"></p><div ",
+          "bel.textContent=(i+1)+'. '+phrase;const input=document.createElement('input');input.id='q'+i;input.autocomplete='off';const btn=document.createElement('button')",
+          "ribute('aria-live','polite');btn.onclick=()=>{if(!input.value.trim()){fb.hidden=false;fb.textContent='Écris une réponse avant de vérifier.';return;}const"
+        ],
+        "textarea": false,
+        "input": true
+      },
+      {
+        "path": "phrase-complexe-fiche1.html",
+        "signals": [
+          ">(b.getAttribute('aria-pressed')==='true')===(b.dataset.correct==='1'));const n=c.querySelector('.pc1-n'),k=c.querySelector('.pc1-kind');const a=n.v",
+          ".querySelectorAll('.pc1-card').forEach(c=>{if(check(c))score++;});root.querySelector('#pc1-score').textContent='Résultat : '+score+' / 7';}if(e.tar"
+        ],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "phrase-complexe-fiche2.html",
+        "signals": [],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "phrase-complexe-fiche3-corrigee.html",
+        "signals": [],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "phrase-complexe-fiche4.html",
+        "signals": [],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "relative-exercice1.html",
+        "signals": [
+          " #d4dfec;border-radius:14px;padding:14px;margin:12px 0}.correct{border:2px solid #26754c}.wrong{border:2px solid #b43a36}.feedback{font-weight:bold}"
+        ],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "relative-exercice2.html",
+        "signals": [
+          " #d4dfec;border-radius:14px;padding:14px;margin:12px 0}.correct{border:2px solid #26754c}.wrong{border:2px solid #b43a36}.feedback{font-weight:bold}"
+        ],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "relative-exercice3.html",
+        "signals": [
+          " #d4dfec;border-radius:14px;padding:14px;margin:12px 0}.correct{border:2px solid #26754c}.wrong{border:2px solid #b43a36}.feedback{font-weight:bold}"
+        ],
+        "textarea": false,
+        "input": false
       }
     ],
     "restants": [
-      "circonstancielle-exercice4.html",
-      "circonstancielle-exercice5.html",
-      "circonstancielle-exercice6.html",
-      "circonstancielle-exercice7.html",
-      "accords-grammaticaux/index.html",
-      "phrase-complexe-fiche1.html",
-      "phrase-complexe-fiche2.html",
-      "phrase-complexe-fiche3-corrigee.html",
-      "phrase-complexe-fiche4.html",
-      "relative-exercice1.html",
-      "relative-exercice2.html",
-      "relative-exercice3.html",
       "relative-exercice4.html",
       "relative-exercice5.html",
       "relative-exercice6.html",
@@ -1042,6 +1128,7 @@
       "relative-exercice8.html",
       "verbe/index.html"
     ],
-    "limites": "repérage statique initial, classification fonctionnelle à confirmer"
+    "limites": "repérage statique initial, classification fonctionnelle à confirmer",
+    "regle_reconstruction": "leurres pertinents systématiques, ordre mélangé, nombre de mots attendus non indiqué, difficulté variable, correction explicative"
   }
 }
