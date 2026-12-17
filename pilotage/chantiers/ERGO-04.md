@@ -1,7 +1,7 @@
 # ERGO-04 — Harmonisation graphique du parcours élève
 
 Date : 17 décembre 2026.
-Statut : **lots 1 à 4 validés et intégrés à leur branche ; lot 5 (pages de compte) en aperçu, à valider.** Rien n'est installé, fusionné ni mis en ligne.
+Statut : **lots 1 à 5 validés et intégrés à leurs branches.** Rien n'est installé, fusionné ni mis en ligne.
 Objectif : un parcours élève cohérent et stable pour les tests en classe prévus du 4 au 18 janvier 2027.
 
 Charte de référence permanente : [CHARTE-GRAPHIQUE-MBF](../references/CHARTE-GRAPHIQUE-MBF.md).
@@ -13,13 +13,13 @@ Charte de référence permanente : [CHARTE-GRAPHIQUE-MBF](../references/CHARTE-G
 | 2 | Accueil, tableau de bord, notions, séances, fiches, options | Validé, intégré à la branche |
 | 3 | Recherche, parcours, cours, mini-test, bilan, lexique, trophées | Validé, intégré à la branche |
 | 4 | Avatar, options, œuvres, vocabulaire, lectures guidées | Validé, intégré à la branche |
-| 5 | Connexion, inscription, compte, récupération | **Aperçus à valider** |
+| 5 | Connexion, inscription, compte, récupération | Validé le 17 décembre 2026, intégré à la branche |
 
 ## Versions
 | Dépôt | Branche | Commit | Base |
 |---|---|---|---|
 | Révisions | `ergo/04-harmonisation-graphique` | `3969624` | `e8df356` |
-| Infrastructure | `ergo/04-comptes-harmonisation` | `88af91d` | `e572fe3` |
+| Infrastructure | `ergo/04-comptes-harmonisation` | `db8f3aa` | `e572fe3` |
 
 La référence installée au laboratoire ne change pas : `e8df356` et `e572fe3`.
 
@@ -37,11 +37,10 @@ La référence installée au laboratoire ne change pas : `e8df356` et `e572fe3`.
 - Non testé : téléphone réel, navigateurs autres qu'Edge, laboratoire.
 
 ## À faire
-1. Validation des aperçus du lot 5.
-2. Décisions sur les défauts qui touchent un texte ou un lien des pages de compte.
-3. Restes du mini-test et du lexique ; atelier de fiche dans un lot séparé.
-4. Version candidate, puis recette globale graphique et fonctionnelle.
-5. Accord d'installation.
+1. Décisions sur les défauts qui touchent un texte ou un lien des pages de compte.
+2. Restes du mini-test et du lexique ; atelier de fiche dans un lot séparé.
+3. Version candidate, puis recette globale graphique et fonctionnelle.
+4. Accord d'installation.
 
 **Point bloquant pour la classe :** le laboratoire est local et réservé aux comptes fictifs. L'accès des élèves en janvier reste à décider.
 
