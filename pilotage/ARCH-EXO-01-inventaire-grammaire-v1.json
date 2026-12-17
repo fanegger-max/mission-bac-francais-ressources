@@ -698,5 +698,14 @@
     "fiche3_identique": true,
     "verbe": "parcours interactif existant non référencé dans inventaire initial",
     "suite": "prototype sur copie autonome et parcours, conserver URL existantes"
+  },
+  "prototype": {
+    "lot": "ARCH-EXO.01.11.D",
+    "commit": "83fb0d09e71098f78e5ecf95b0d77c44415bdf04",
+    "deploiement": "https://github.com/fanegger-max/mission-bac-exercices/actions/runs/50103641791",
+    "draft": 2847,
+    "copies_temporaires": "laboratoire/arch-exo-011/",
+    "etat": "validation utilisateur attendue",
+    "limites": "copies publiques temporaires non référencées au catalogue ; vérifier ancres et liens de retour en iframe ; retirer copies après validation et remplacement du brouillon"
   }
 }
