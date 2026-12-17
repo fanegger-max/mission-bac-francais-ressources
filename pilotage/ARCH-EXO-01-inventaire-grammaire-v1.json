@@ -193,5 +193,496 @@
       "status": "publish"
     }
   ],
-  "suite": "rapprocher les URL du dépôt, identifier les exercices inline et dépendances, ne pas dupliquer"
+  "suite": "rapprocher les URL du dépôt, identifier les exercices inline et dépendances, ne pas dupliquer",
+  "rapprochement": {
+    "lot": "ARCH-EXO.01.11.B",
+    "rows": [
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/banque-grammaire-bac.html",
+        "path": "banque-grammaire-bac.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice1.html",
+        "path": "fonctions-nom-exercice1.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice2.html",
+        "path": "fonctions-nom-exercice2.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice3.html",
+        "path": "fonctions-nom-exercice3.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice4.html",
+        "path": "fonctions-nom-exercice4.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice5.html",
+        "path": "fonctions-nom-exercice5.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice6.html",
+        "path": "fonctions-nom-exercice6.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-nom-exercice7.html",
+        "path": "fonctions-nom-exercice7.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/bilan-fonctions/?v=20261123-correction-affichage-2",
+        "path": "bilan-fonctions/index.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-phrase/#partie-0",
+        "path": "fonctions-phrase/index.html",
+        "exists": true,
+        "anchor": "partie-0",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-phrase/#partie-1",
+        "path": "fonctions-phrase/index.html",
+        "exists": true,
+        "anchor": "partie-1",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/fonctions-phrase/#partie-2",
+        "path": "fonctions-phrase/index.html",
+        "exists": true,
+        "anchor": "partie-2",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/manipulations-grammaticales/#partie-0",
+        "path": "manipulations-grammaticales/index.html",
+        "exists": true,
+        "anchor": "partie-0",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/manipulations-grammaticales/#partie-1",
+        "path": "manipulations-grammaticales/index.html",
+        "exists": true,
+        "anchor": "partie-1",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/manipulations-grammaticales/#partie-2",
+        "path": "manipulations-grammaticales/index.html",
+        "exists": true,
+        "anchor": "partie-2",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/manipulations-grammaticales/#partie-3",
+        "path": "manipulations-grammaticales/index.html",
+        "exists": true,
+        "anchor": "partie-3",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/types-phrases/#ex1",
+        "path": "types-phrases/index.html",
+        "exists": true,
+        "anchor": "ex1",
+        "staticAnchor": true,
+        "anchorMention": true
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/types-phrases/#ex2",
+        "path": "types-phrases/index.html",
+        "exists": true,
+        "anchor": "ex2",
+        "staticAnchor": true,
+        "anchorMention": true
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/formes-phrases/#ex1",
+        "path": "formes-phrases/index.html",
+        "exists": true,
+        "anchor": "ex1",
+        "staticAnchor": false,
+        "anchorMention": true
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/formes-phrases/#ex2",
+        "path": "formes-phrases/index.html",
+        "exists": true,
+        "anchor": "ex2",
+        "staticAnchor": false,
+        "anchorMention": true
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/formes-phrases/#ex3",
+        "path": "formes-phrases/index.html",
+        "exists": true,
+        "anchor": "ex3",
+        "staticAnchor": false,
+        "anchorMention": true
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/formes-phrases/#ex4",
+        "path": "formes-phrases/index.html",
+        "exists": true,
+        "anchor": "ex4",
+        "staticAnchor": false,
+        "anchorMention": true
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/formes-phrases/#ex5",
+        "path": "formes-phrases/index.html",
+        "exists": true,
+        "anchor": "ex5",
+        "staticAnchor": false,
+        "anchorMention": true
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/dormeur-du-val/",
+        "path": "dormeur-du-val/index.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/crapaud-corbiere/",
+        "path": "crapaud-corbiere/index.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/crapaud-vois-tu-pas/",
+        "path": "crapaud-vois-tu-pas/index.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice1.html",
+        "path": "interrogation-exercice1.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice2.html",
+        "path": "interrogation-exercice2.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice3.html",
+        "path": "interrogation-exercice3.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice4.html",
+        "path": "interrogation-exercice4.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice5.html",
+        "path": "interrogation-exercice5.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice6.html",
+        "path": "interrogation-exercice6.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice7.html",
+        "path": "interrogation-exercice7.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/interrogation-exercice8.html",
+        "path": "interrogation-exercice8.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice1.html",
+        "path": "circonstancielle-exercice1.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice2.html",
+        "path": "circonstancielle-exercice2.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice3.html",
+        "path": "circonstancielle-exercice3.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice4.html",
+        "path": "circonstancielle-exercice4.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice5.html",
+        "path": "circonstancielle-exercice5.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice6.html",
+        "path": "circonstancielle-exercice6.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/circonstancielle-exercice7.html",
+        "path": "circonstancielle-exercice7.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/accords-grammaticaux/#partie-0",
+        "path": "accords-grammaticaux/index.html",
+        "exists": true,
+        "anchor": "partie-0",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/accords-grammaticaux/#partie-8",
+        "path": "accords-grammaticaux/index.html",
+        "exists": true,
+        "anchor": "partie-8",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/accords-grammaticaux/#partie-22",
+        "path": "accords-grammaticaux/index.html",
+        "exists": true,
+        "anchor": "partie-22",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/accords-grammaticaux/#partie-33",
+        "path": "accords-grammaticaux/index.html",
+        "exists": true,
+        "anchor": "partie-33",
+        "staticAnchor": false,
+        "anchorMention": false
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche1.html",
+        "path": "phrase-complexe-fiche1.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche2.html",
+        "path": "phrase-complexe-fiche2.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche3-corrigee.html",
+        "path": "phrase-complexe-fiche3-corrigee.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/phrase-complexe-fiche4.html",
+        "path": "phrase-complexe-fiche4.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice1.html",
+        "path": "relative-exercice1.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice2.html",
+        "path": "relative-exercice2.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice3.html",
+        "path": "relative-exercice3.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice4.html",
+        "path": "relative-exercice4.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice5.html",
+        "path": "relative-exercice5.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice6.html",
+        "path": "relative-exercice6.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice7.html",
+        "path": "relative-exercice7.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      },
+      {
+        "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+        "path": "relative-exercice8.html",
+        "exists": true,
+        "anchor": null,
+        "staticAnchor": null,
+        "anchorMention": null
+      }
+    ],
+    "files_distincts": 44,
+    "html_legacy_non_references": [
+      "argumentation/index.html",
+      "atelier-hernani/index.html",
+      "atelier-nais-micoulin/index.html",
+      "atelier-nais-tti/index.html",
+      "automatismes-dissertation-fontenelle.html",
+      "automatismes-dissertation-musset.html",
+      "automatismes-dissertation-rimbaud.html",
+      "bilan-fontenelle/index.html",
+      "bilan-gargantua/index.html",
+      "bilan-manon-lescaut/index.html",
+      "bilan-musset/index.html",
+      "bilan-rimbaud/index.html",
+      "bilan-versification/index.html",
+      "figures-attenuation/index.html",
+      "figures-construction/index.html",
+      "figures-images/index.html",
+      "figures-mots/index.html",
+      "index.html",
+      "introduction-hernani/index.html",
+      "paragraphe-hernani/index.html",
+      "phrase-complexe-fiche3.html",
+      "plan-hernani/index.html",
+      "quiz-lumieres/index.html",
+      "quiz-romantisme/index.html",
+      "synthese-hernani/index.html",
+      "verbe/index.html"
+    ],
+    "limites": "présence dans arbre Git, lecture des fichiers avec ancres seulement, pas de test navigateur ni HTTP individuel"
+  }
 }
