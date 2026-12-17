@@ -711,7 +711,7 @@
   "audit_pedagogique": {
     "lot": "ARCH-EXO.01.11.D bis",
     "regle": "site public entièrement autocorrectif, aucune réponse ouverte nécessitant correction humaine",
-    "etat": "repérage initial terminé, vérification fonctionnelle statique complémentaire nécessaire",
+    "etat": "classification statique terminée",
     "total": 45,
     "examines": [
       {
@@ -1363,6 +1363,118 @@
           "end": "ù\"],[\"les portraits, les fleurs sèches Dont le parfum se mêle à des parfums de fruits.\",\"Rimbaud, Cahiers de Douai, Le Buffet\",\"Dont\"],[\"le vert sentier qui nous amenait l’un vers l’autre\",\"Musset, On ne badine pas avec l’amour, III, 8\",\"qui\"]],kind=2;const norm=s=>s.replace(/^[,.;:!?]+|[,.;:!?]+$/g,'').toLowerCase();const cards=[...document.querySelectorAll('article')];cards.forEach(c=>{let mode=0;let start=[null,null],ranges=[null,null];c.ranges=ranges;const paint=()=>c.querySelectorAll('.word').forEach(b=>{let k=+b.dataset.k;[0,1].forEach(m=>b.classList.toggle('c'+(m+1),!!ranges[m]&&k>=ranges[m][0]&&k<=ranges[m][1]));b.setAttribute('aria-pressed',b.classList.contains('c1')||b.classList.contains('c2'))});c.querySelectorAll('.mode').forEach(b=>b.onclick=()=>{mode=+b.dataset.mode;c.querySelectorAll('.mode').forEach(x=>x.setAttribute('aria-pressed',x===b))});c.querySelectorAll('.word').forEach(b=>b.onclick=()=>{let k=+b.dataset.k;if(start[mode]===null){start[mode]=k;ranges[mode]=[k,k]}else{ranges[mode]=[Math.min(start[mode],k),Math.max(start[mode],k)];start[mode]=null}paint()});const clear=c.querySelector('.clear');if(clear)clear.onclick=()=>{ranges[0]=ranges[1]=null;start=[null,null];paint()}});document.querySelector('#check').onclick=()=>{let score=0,total=0;cards.forEach((c,j)=>{const r=items[j];let results=[];if(kind===0||kind===2){const words=r[0].split(' ');const expected=kind===0?[r[2],r[3]]:[r[2]];results=expected.map((x,m)=>{const a=c.ranges[m];return !!a&&norm(words.slice(a[0],a[1]+1).join(' '))===norm(x)})}else results=[c.querySelector('select').value===r[3]];score+=results.filter(Boolean).length;total+=results.length;c.querySelector('.feedback').textContent=results.map((v,k)=>(kind===0?(k===0?'Relative : ':'Antécédent : '):'')+(v?'✓ Correct':'✗ À revoir')).join(' | ');c.querySelector('details').hidden=false;c.querySelectorAll('button,select').forEach(b=>b.disabled=true)});document.querySelector('#result').textContent='Score : '+score+'/'+total;document.querySelector('#check').disabled=true};document.querySelector('#reset').onclick=()=>location.reload();"
         }
       ]
-    }
+    },
+    "bilan": {
+      "total": 45,
+      "autocorrectifs": [
+        "fonctions-nom-exercice1.html",
+        "fonctions-nom-exercice2.html",
+        "fonctions-nom-exercice3.html",
+        "fonctions-nom-exercice4.html",
+        "fonctions-nom-exercice5.html",
+        "fonctions-nom-exercice6.html",
+        "fonctions-nom-exercice7.html",
+        "bilan-fonctions/index.html",
+        "dormeur-du-val/index.html",
+        "crapaud-corbiere/index.html",
+        "crapaud-vois-tu-pas/index.html",
+        "interrogation-exercice3.html",
+        "circonstancielle-exercice1.html",
+        "circonstancielle-exercice2.html",
+        "circonstancielle-exercice3.html",
+        "circonstancielle-exercice4.html",
+        "circonstancielle-exercice5.html",
+        "circonstancielle-exercice6.html",
+        "circonstancielle-exercice7.html",
+        "phrase-complexe-fiche1.html",
+        "phrase-complexe-fiche2.html",
+        "phrase-complexe-fiche3-corrigee.html",
+        "phrase-complexe-fiche4.html",
+        "relative-exercice1.html",
+        "relative-exercice2.html",
+        "relative-exercice3.html",
+        "relative-exercice4.html",
+        "relative-exercice5.html",
+        "relative-exercice6.html",
+        "relative-exercice7.html",
+        "verbe/index.html"
+      ],
+      "a_adapter": [
+        "fonctions-phrase/index.html",
+        "manipulations-grammaticales/index.html",
+        "types-phrases/index.html",
+        "formes-phrases/index.html",
+        "interrogation-exercice1.html",
+        "interrogation-exercice2.html",
+        "interrogation-exercice4.html",
+        "interrogation-exercice5.html",
+        "interrogation-exercice6.html",
+        "interrogation-exercice7.html",
+        "interrogation-exercice8.html",
+        "accords-grammaticaux/index.html",
+        "relative-exercice8.html",
+        "banque-grammaire-bac.html"
+      ],
+      "limites": "mécanismes de correction identifiés dans le code ; exactitude des corrigés et fonctionnement navigateur non certifiés ; périmètre des fichiers recensés uniquement"
+    },
+    "plan_production": [
+      {
+        "lot": 1,
+        "theme": "Fonctions liées à la phrase",
+        "paths": [
+          "fonctions-phrase/index.html"
+        ]
+      },
+      {
+        "lot": 2,
+        "theme": "Manipulations grammaticales",
+        "paths": [
+          "manipulations-grammaticales/index.html"
+        ]
+      },
+      {
+        "lot": 3,
+        "theme": "Types et formes",
+        "paths": [
+          "types-phrases/index.html",
+          "formes-phrases/index.html"
+        ]
+      },
+      {
+        "lot": 4,
+        "theme": "Interrogation",
+        "paths": [
+          "interrogation-exercice1.html",
+          "interrogation-exercice2.html",
+          "interrogation-exercice4.html",
+          "interrogation-exercice5.html",
+          "interrogation-exercice6.html",
+          "interrogation-exercice7.html",
+          "interrogation-exercice8.html"
+        ]
+      },
+      {
+        "lot": 5,
+        "theme": "Accords",
+        "paths": [
+          "accords-grammaticaux/index.html"
+        ]
+      },
+      {
+        "lot": 6,
+        "theme": "Relative oral",
+        "paths": [
+          "relative-exercice8.html"
+        ]
+      },
+      {
+        "lot": 7,
+        "theme": "Banque oral",
+        "paths": [
+          "banque-grammaire-bac.html"
+        ]
+      }
+    ],
+    "suite": "ARCH-EXO.01.11.E.02.A : fonctions liées à la phrase, conception et aperçu avant modification"
   }
 }
