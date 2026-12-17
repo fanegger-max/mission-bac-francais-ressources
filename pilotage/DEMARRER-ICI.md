@@ -13,7 +13,7 @@ Identifier le chantier demandé. Lire les références actuelles ci-dessous et s
 - [Programme pédagogique](PILOTAGE-07-programme-pedagogique.md)
 - [Modèle de fiche de chantier](modele-fiche-chantier-v1.json)
 - [Charte graphique commune](references/CHARTE-GRAPHIQUE-MBF.md) : référence permanente pour tout nouvel écran ou outil MBF (décision de l'enseignante, 17 décembre 2026)
-- [ARCH](chantiers/ARCH.json) ; [INDEX](chantiers/INDEX.json)
+- [ARCH](chantiers/ARCH.json) ; [INDEX](chantiers/INDEX.json) ; [ERGO-04](chantiers/ERGO-04.md) ; [CLASSE-01](chantiers/CLASSE-01.md)
 - [Recette grammaticale](../modeles-pedagogiques/grammaire/ARCH-04R-13-dossier-recette-codex.md)
 - [Protocole de production jumelle](../modeles-pedagogiques/protocole-production-jumelle-grammaire-v1.json)
 - [Index des corpus](../corpus/index.json) ; [index lexical](../glossaire/index.json)

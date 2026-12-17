@@ -66,6 +66,18 @@
       "statut": "inventaire_initial_partiel_non_valide",
       "fiche": "pilotage/chantiers/EXP.json",
       "cartographie": "pilotage/EXP-cartographie-v1.json"
+    },
+    {
+      "id": "ERGO-04",
+      "titre": "Harmonisation graphique du parcours élève",
+      "statut": "lots_1_a_5_valides_sur_branches",
+      "fiche": "pilotage/chantiers/ERGO-04.md"
+    },
+    {
+      "id": "CLASSE-01",
+      "titre": "Essai avec une classe, janvier 2027",
+      "statut": "lot_1_a_valider_non_deploye",
+      "fiche": "pilotage/chantiers/CLASSE-01.md"
     }
   ]
 }

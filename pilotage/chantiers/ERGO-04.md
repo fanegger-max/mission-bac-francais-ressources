@@ -47,11 +47,11 @@ La référence installée au laboratoire ne change pas : `e8df356` et `e572fe3`.
 
 ## À faire
 1. Valider les aperçus du lot 6.
-2. Accord sur les protections du site public et sur le suivi individualisé (rattachement, consultation, attribution), puis relecture et tests. Écran de suivi à coordonner avec Codex.
+2. Protections du site et suivi individualisé : chantier [CLASSE-01](CLASSE-01.md). Écran de suivi à coordonner avec Codex.
 3. Décisions sur les défauts qui touchent un texte ou un lien des pages de compte ; atelier de fiche dans un lot séparé.
 4. Recette globale, puis accord d'installation.
 
-**Point bloquant pour la classe :** le moteur est encore réservé au laboratoire. Conditions d'ouverture dans le dépôt infrastructure : `documentation/CLASSE-01-plan-ouverture.md`.
+**Ouverture à la classe :** voir [CLASSE-01](CLASSE-01.md).
 
 Détail, dans le dépôt infrastructure : `documentation/ERGO-04-COMPTES-resultats.md`, `ERGO-04-inventaire-ecrans.md` et `ERGO-04-recette-globale.md`.
 
