@@ -14,12 +14,16 @@ Charte de référence permanente : [CHARTE-GRAPHIQUE-MBF](../references/CHARTE-G
 | 3 | Recherche, parcours, cours, mini-test, bilan, lexique, trophées | Validé, intégré à la branche |
 | 4 | Avatar, options, œuvres, vocabulaire, lectures guidées | Validé, intégré à la branche |
 | 5 | Connexion, inscription, compte, récupération | Validé le 17 décembre 2026, intégré à la branche |
+| 6 | Finitions : corrections et résultats du mini-test et du lexique | **Aperçus à valider** |
 
 ## Versions
 | Dépôt | Branche | Commit | Base |
 |---|---|---|---|
 | Révisions | `ergo/04-harmonisation-graphique` | `3969624` | `e8df356` |
 | Infrastructure | `ergo/04-comptes-harmonisation` | `db8f3aa` | `e572fe3` |
+| Révisions, candidat | `ergo/04-finitions` | `5523ff4` | `3969624` |
+| Révisions, candidat | `ergo/04-annexes` | `741045b` | `main` `b77f073` |
+| Infrastructure, candidat | `candidat/classe-01` | tête de la branche | `61ad52f` |
 
 La référence installée au laboratoire ne change pas : `e8df356` et `e572fe3`.
 
@@ -28,6 +32,11 @@ La référence installée au laboratoire ne change pas : `e8df356` et `e572fe3`.
 - L'harmonisation n'entraîne aucune perte fonctionnelle. Comptes, sécurité, V7, PERSIST, barèmes et contenus ne sont pas modifiés. FICHE-02 est préservé.
 - Pages de compte : style seulement, dans une copie indépendante.
 - Aucune installation ni fusion dans `main` sans son accord.
+- Test en classe sur l'hébergement actuel, sans dépense nouvelle, pour 33 élèves ; espace enseignant pour l'enseignante seule ; aucune protection réduite. **Le suivi individualisé est une fonction fondamentale et il est maintenu**, avec pseudonymes et accès limité aux élèves rattachés. Hébergement réexaminé après le 18 janvier 2027.
+
+## Contrôles de la version candidate
+- Douze suites navigateur sur douze, Edge seulement ; tests PHP des comptes réussis sous PHP 8.2.
+- Non testé : PHP 8.4, téléphone réel, autres navigateurs, FICHE-02 (fichiers inchangés), laboratoire, site.
 
 ## Contrôles du lot 5
 - Contenu des pages identique avant et après, style retiré : 19 états sur 19.
@@ -37,13 +46,13 @@ La référence installée au laboratoire ne change pas : `e8df356` et `e572fe3`.
 - Non testé : téléphone réel, navigateurs autres qu'Edge, laboratoire.
 
 ## À faire
-1. Décisions sur les défauts qui touchent un texte ou un lien des pages de compte.
-2. Restes du mini-test et du lexique ; atelier de fiche dans un lot séparé.
-3. Version candidate, puis recette globale graphique et fonctionnelle.
-4. Accord d'installation.
+1. Valider les aperçus du lot 6.
+2. Accord sur les protections du site public et sur le suivi individualisé (rattachement, consultation, attribution), puis relecture et tests. Écran de suivi à coordonner avec Codex.
+3. Décisions sur les défauts qui touchent un texte ou un lien des pages de compte ; atelier de fiche dans un lot séparé.
+4. Recette globale, puis accord d'installation.
 
-**Point bloquant pour la classe :** le laboratoire est local et réservé aux comptes fictifs. L'accès des élèves en janvier reste à décider.
+**Point bloquant pour la classe :** le moteur est encore réservé au laboratoire. Conditions d'ouverture dans le dépôt infrastructure : `documentation/CLASSE-01-plan-ouverture.md`.
 
 Détail, dans le dépôt infrastructure : `documentation/ERGO-04-COMPTES-resultats.md`, `ERGO-04-inventaire-ecrans.md` et `ERGO-04-recette-globale.md`.
 
-**Attention pour l'installation :** les 26 pages annexes harmonisées sont à reporter sur une branche partant de `main` `b77f073`. La branche du moteur contient d'anciens fichiers FICHE-02 et ne doit pas servir de source pour elles.
+**Assemblage :** les pages annexes harmonisées viennent de `ergo/04-annexes`, jamais de la branche du moteur, dont les fichiers FICHE-02 sont anciens.
