@@ -707,5 +707,173 @@
     "copies_temporaires": "laboratoire/arch-exo-011/",
     "etat": "validation utilisateur attendue",
     "limites": "copies publiques temporaires non référencées au catalogue ; vérifier ancres et liens de retour en iframe ; retirer copies après validation et remplacement du brouillon"
+  },
+  "audit_pedagogique": {
+    "lot": "ARCH-EXO.01.11.D bis",
+    "regle": "site public entièrement autocorrectif, aucune réponse ouverte nécessitant correction humaine",
+    "etat": "en cours",
+    "total": 45,
+    "examines": [
+      {
+        "path": "banque-grammaire-bac.html",
+        "signals": [
+          "hite;border-radius:14px;padding:16px;margin:12px 0}button,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #9aacc3;border-radius:7px;paddin",
+          "entence{line-height:2.5}label{display:block;margin:10px 0}select,textarea{width:100%;padding:8px;border:1px solid #9aacc3;border-radius:8px}details{background",
+          "a notion</h3><p id=\"definitionQuestion\"></p><label>Ta définition<textarea id=\"definition\" rows=\"3\"></textarea></label><details class=\"help\"><summary>Besoin d’",
+          "<p id=\"question\" style=\"font-weight:bold\"></p><label>Ton analyse<textarea id=\"response\" rows=\"5\"></textarea></label></section><section style=\"border:1px solid",
+          " #d4dfec;border-radius:14px;padding:14px;margin:14px 0\"><h3>3. Justifier ton analyse</h3><p>Appuie-toi sur les mots de l’extrait et effectue une manipulati",
+          "s de méthode</summary><p id=\"methodHint\"></p></details><label>Ta justification<textarea id=\"justification\" rows=\"4\"></textarea></label></section><details id=",
+          "ttendue</strong><p id=\"definitionModel\"></p></div><h3>Analyse et justification</h3><div class=\"scroll\"><table><thead><tr><th>Élément</th><th>Analyse</th></tr",
+          "></thead><tbody id=\"analysis\"></tbody></table></div><h3>Justification par les manipulations grammaticales</h3><div id=\"manipulations\"></div><div cla",
+          "e grammatical précis.</label><label><input type=\"checkbox\"> J’ai justifié mon analyse.</label></details><div class=\"actions\"><button class=\"action\" id=\"next\"",
+          "Fonction\",\"Complément circonstanciel de comparaison.\"],[\"Mode et justification\",\"Subjonctif plus-que-parfait (eût sondé), emploi littéraire à valeur hypothét",
+          "constanciel de concession : absence du fait attendu.\"],[\"Mode et justification\",\"Subjonctif plus-que-parfait : prise de parole non réalisée, introduite par s",
+          "nt\"],[\"Fonction du pronom relatif\",\"Complément du nom vitres\"],[\"Justification de la fonction de la relative\",\"La relative est détachée par la ponctuation et"
+        ],
+        "textarea": true,
+        "input": true
+      },
+      {
+        "path": "fonctions-nom-exercice1.html",
+        "signals": [
+          "hite;border-radius:14px;padding:16px;margin:12px 0}button,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #9aacc3;border-radius:7px;paddin",
+          "entence{line-height:2.5}label{display:block;margin:10px 0}select,textarea{width:100%;padding:8px;border:1px solid #9aacc3;border-radius:8px}details{background"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "fonctions-nom-exercice2.html",
+        "signals": [
+          "hite;border-radius:14px;padding:16px;margin:12px 0}button,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #9aacc3;border-radius:7px;paddin",
+          "entence{line-height:2.5}label{display:block;margin:10px 0}select,textarea{width:100%;padding:8px;border:1px solid #9aacc3;border-radius:8px}details{background"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "fonctions-nom-exercice3.html",
+        "signals": [
+          "hite;border-radius:14px;padding:16px;margin:12px 0}button,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #9aacc3;border-radius:7px;paddin",
+          "entence{line-height:2.5}label{display:block;margin:10px 0}select,textarea{width:100%;padding:8px;border:1px solid #9aacc3;border-radius:8px}details{background"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "fonctions-nom-exercice4.html",
+        "signals": [
+          "hite;border-radius:14px;padding:16px;margin:12px 0}button,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #9aacc3;border-radius:7px;paddin",
+          "entence{line-height:2.5}label{display:block;margin:10px 0}select,textarea{width:100%;padding:8px;border:1px solid #9aacc3;border-radius:8px}details{background"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "fonctions-nom-exercice5.html",
+        "signals": [
+          "hite;border-radius:14px;padding:16px;margin:12px 0}button,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #9aacc3;border-radius:7px;paddin",
+          "entence{line-height:2.5}label{display:block;margin:10px 0}select,textarea{width:100%;padding:8px;border:1px solid #9aacc3;border-radius:8px}details{background"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "fonctions-nom-exercice6.html",
+        "signals": [
+          "hite;border-radius:14px;padding:16px;margin:12px 0}button,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #9aacc3;border-radius:7px;paddin",
+          "entence{line-height:2.5}label{display:block;margin:10px 0}select,textarea{width:100%;padding:8px;border:1px solid #9aacc3;border-radius:8px}details{background"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "fonctions-nom-exercice7.html",
+        "signals": [
+          "hite;border-radius:14px;padding:16px;margin:12px 0}button,select,textarea{font:inherit}button{cursor:pointer;border:1px solid #9aacc3;border-radius:7px;paddin",
+          "entence{line-height:2.5}label{display:block;margin:10px 0}select,textarea{width:100%;padding:8px;border:1px solid #9aacc3;border-radius:8px}details{background"
+        ],
+        "textarea": true,
+        "input": false
+      },
+      {
+        "path": "bilan-fonctions/index.html",
+        "signals": [],
+        "textarea": false,
+        "input": false
+      },
+      {
+        "path": "fonctions-phrase/index.html",
+        "signals": [
+          " fonctions liées à la phrase</h1><p>Effectue le travail demandé, justifie sur ton cahier, puis compare ta réponse à la correction.</p><nav id=\"nav\"></nav><di",
+          "\",\"Concession\",\"La maladie ne l’empêche pas de travailler.\"]]],[\"Justifier les fonctions\",[[\"Les écureuils jouent dans les branches.\",\"dans les branches\",\"CC",
+          "n)+'. '+(!manip?(j===1?'Indique la fonction du groupe en gras et justifie.':'Quelle circonstance le groupe ou mot en gras exprime-t-il ?'):(j===0?'Propose un",
+          " groupe en gras et commente le résultat.'));const input=document.createElement('input');input.id=label.htmlFor;const btn=document.createElement('button');btn.textContent="
+        ],
+        "textarea": false,
+        "input": true
+      },
+      {
+        "path": "manipulations-grammaticales/index.html",
+        "signals": [
+          " manipulations grammaticales</h1><p>Effectue le travail demandé, justifie sur ton cahier, puis compare ta réponse à la correction.</p><nav id=\"nav\"></nav><di",
+          "n)+'. '+(!manip?(j===1?'Indique la fonction du groupe en gras et justifie.':'Quelle circonstance le groupe ou mot en gras exprime-t-il ?'):(j===0?'Propose un",
+          " groupe en gras et commente le résultat.'));const input=document.createElement('input');input.id=label.htmlFor;const btn=document.createElement('button');btn.textContent="
+        ],
+        "textarea": false,
+        "input": true
+      },
+      {
+        "path": "types-phrases/index.html",
+        "signals": [
+          "und:#f3f6fa;padding:16px;border-radius:12px;margin:12px 0}button,textarea{font:inherit}button{background:white;color:#285c98;border:1px solid #285c98;border-r",
+          "pointer}button[aria-pressed=true]{background:#285c98;color:white}textarea{width:100%;min-height:76px;border:1px solid #8997aa;border-radius:8px;padding:10px}l",
+          "des phrases suivantes (déclaratif, interrogatif ou injonctif) et justifiez votre réponse en vous appuyant sur des indices grammaticaux.</p></section><section",
+          "éral de la phrase.</p><p>Plusieurs formulations sont possibles : comparez votre réponse à la proposition de correction.</p></section><button onclick=\"location",
+          "p,id,label){const l=el('label',label,p);l.htmlFor=id;const t=el('textarea','',p);t.id=id;return t}a.forEach(([q,k,why],i)=>{const c=el('article','',document.q",
+          "e('aria-pressed',String(x===btn)))}});const input=field(c,'a'+i,'Justification :');const check=el('button','Vérifier',c);const f=el('div','',c);f.className='",
+          "t.value.trim()){f.textContent='Choisissez un type et rédigez une justification.';return}if(choice!==k){f.textContent='Type incorrect. Réessayez en observant ",
+          "ifiés';f.className='feedback good';f.textContent='Type correct ! Comparez votre justification : '+why}});b.forEach(([q,k,m],i)=>{const c=el('article','',docum"
+        ],
+        "textarea": true,
+        "input": false
+      }
+    ],
+    "restants": [
+      "formes-phrases/index.html",
+      "dormeur-du-val/index.html",
+      "crapaud-corbiere/index.html",
+      "crapaud-vois-tu-pas/index.html",
+      "interrogation-exercice1.html",
+      "interrogation-exercice2.html",
+      "interrogation-exercice3.html",
+      "interrogation-exercice4.html",
+      "interrogation-exercice5.html",
+      "interrogation-exercice6.html",
+      "interrogation-exercice7.html",
+      "interrogation-exercice8.html",
+      "circonstancielle-exercice1.html",
+      "circonstancielle-exercice2.html",
+      "circonstancielle-exercice3.html",
+      "circonstancielle-exercice4.html",
+      "circonstancielle-exercice5.html",
+      "circonstancielle-exercice6.html",
+      "circonstancielle-exercice7.html",
+      "accords-grammaticaux/index.html",
+      "phrase-complexe-fiche1.html",
+      "phrase-complexe-fiche2.html",
+      "phrase-complexe-fiche3-corrigee.html",
+      "phrase-complexe-fiche4.html",
+      "relative-exercice1.html",
+      "relative-exercice2.html",
+      "relative-exercice3.html",
+      "relative-exercice4.html",
+      "relative-exercice5.html",
+      "relative-exercice6.html",
+      "relative-exercice7.html",
+      "relative-exercice8.html",
+      "verbe/index.html"
+    ],
+    "limites": "repérage statique initial, classification fonctionnelle à confirmer"
   }
 }
