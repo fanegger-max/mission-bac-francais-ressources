@@ -1852,7 +1852,7 @@
         "score premier essai mais correction modifiable",
         "accords du groupe nominal : certaines formes inchangées"
       ],
-      "suite": "E.07.G.3 validation navigateur après déploiement",
+      "suite": "E.07.H intégration définitive après autorisation explicite",
       "regle_autocorrection": {
         "validation": "2026-12-18",
         "portee": "quatre parties du module accords",
@@ -1904,6 +1904,20 @@
         "accordeons": 4,
         "deploiement": "50229080313 en attente lors du contrôle",
         "reserve": "recette navigateur requise"
+      },
+      "validation_navigateur": {
+        "lot": "E.07.G.3",
+        "date": "2026-12-18",
+        "resultat": "8/8",
+        "remarques": "Aucune",
+        "source": "validation explicite utilisatrice",
+        "deploiement": {
+          "id": 50229080313,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "2ab855d029ed865ccdf6d62388c9693bbaeeb65b"
+        },
+        "prototypeSha": "6d07879aa13100c53a6f2432815457e33abaea80"
       }
     }
   }
