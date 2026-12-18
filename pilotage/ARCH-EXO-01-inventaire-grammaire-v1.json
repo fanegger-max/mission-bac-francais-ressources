@@ -1475,7 +1475,7 @@
         ]
       }
     ],
-    "suite": "E.05.H : recette fonctionnelle dans le brouillon WordPress 2847, puis intégration sur autorisation explicite ; E.06 interrogation ensuite.",
+    "suite": "E.06 interrogation ; confirmer déploiement E.05.I ; généralisation des accordéons WordPress après adaptation et validation des pages.",
     "integration": {
       "fonctions-phrase/index.html": {
         "lot": "ARCH-EXO.01.11.E.02.G",
@@ -1506,6 +1506,18 @@
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/types-phrases-original-2026-12-17.html",
         "etat": "déploiement confirmé",
         "bareme": 40
+      },
+      "formes-phrases/index.html": {
+        "lot": "ARCH-EXO.01.11.E.05.I",
+        "date": "2026-12-18",
+        "validation_pedagogique": true,
+        "recette_navigateur": "6/6 déclarés validés par Fanny dans le brouillon WordPress ; autorisation explicite",
+        "commit": "87fcbc45e9acd86c7bd598d3a6c53cde6035ddce",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/formes-phrases-original-2026-12-17.html",
+        "etat": "intégré sur main, déploiement à confirmer",
+        "bareme": 79,
+        "questions": 56,
+        "variantes": 78
       }
     },
     "regle_non_divulgation": "La consigne indique le résultat attendu sans dévoiler le procédé grammatical à mobiliser ni la propriété à identifier ensuite.",
@@ -1532,7 +1544,7 @@
       "questions": 56,
       "variantes": 78,
       "bareme": 79,
-      "etat": "prototype déployé, accordéons validés, recette fonctionnelle finale et autorisation d’intégration en attente",
+      "etat": "recette validée, intégré sur main",
       "backup": "pilotage/sauvegardes/ARCH-EXO-01/formes-phrases-original-2026-12-17.html"
     }
   }
