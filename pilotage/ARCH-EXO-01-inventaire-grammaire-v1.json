@@ -2113,6 +2113,18 @@
           "distinguer justification de portée et de fonction"
         ]
       }
+    },
+    "regle_nettoyage_public": {
+      "date": "2026-12-18",
+      "portee": "toutes les intégrations WordPress publiques",
+      "exigences": [
+        "supprimer références techniques des lots",
+        "supprimer mentions banc d’essai, prototype, version de test",
+        "supprimer consignes de recette interne",
+        "conserver titres et consignes pédagogiques",
+        "contrôler le rendu public avant clôture"
+      ],
+      "origine": "remarque utilisateur sur brouillon relative 8"
     }
   }
 }
