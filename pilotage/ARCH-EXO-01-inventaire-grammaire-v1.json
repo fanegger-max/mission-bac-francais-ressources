@@ -1967,6 +1967,22 @@
           "conclusion": null
         }
       }
+    },
+    "relative8": {
+      "lot": "E.08.A",
+      "source": "relative-exercice8.html",
+      "sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd",
+      "sujets": 4,
+      "textareas": 4,
+      "checkboxes": 12,
+      "etat": "audit réalisé, adaptation à valider",
+      "proposition": "délimitation, nature, antécédent, fonction relative, pronom, reconstruction avec leurres, fonction pronom après manipulation",
+      "reserves": [
+        "antécédent de dont à vérifier dans contexte intégral",
+        "terminologie relative à l’infinitif à distinguer de la subordonnée infinitive",
+        "références de lignes propres aux extraits non vérifiées indépendamment"
+      ],
+      "suite": "E.08.B aperçu sujet 1"
     }
   }
 }
