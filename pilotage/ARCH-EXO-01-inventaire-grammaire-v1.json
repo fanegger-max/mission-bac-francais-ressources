@@ -2085,7 +2085,7 @@
       "regle": "Extraits autonomes, analyse indépendante de la connaissance de l’œuvre ; chapeau pour éclairer le contexte, non pour résoudre artificiellement une ambiguïté grammaticale."
     },
     "banque": {
-      "lot": "E.09.C.1",
+      "lot": "E.09.C.2",
       "source": "banque-grammaire-bac.html",
       "sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5",
       "sujets": 60,
@@ -2112,6 +2112,17 @@
           "autonomie du corpus sans connaissance de l’œuvre",
           "distinguer justification de portée et de fonction"
         ]
+      },
+      "regle_niveaux": {
+        "date": "2026-12-18",
+        "classification": {
+          "ordre_declaratif": "familier, fréquent à l’oral",
+          "est_ce_que": "courant",
+          "inversion": "soutenu"
+        },
+        "nuances": "dans la correction; traiter séparément ellipses et pronom interrogatif sujet",
+        "bareme": "identification et justification",
+        "harmonisation": "exercices interrogation existants à revoir"
       }
     },
     "regle_nettoyage_public": {
