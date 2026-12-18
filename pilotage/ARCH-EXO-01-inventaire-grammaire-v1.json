@@ -1969,21 +1969,20 @@
       }
     },
     "relative8": {
-      "lot": "E.08.G",
+      "lot": "E.08.H",
       "source": "relative-exercice8.html",
       "sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd",
       "sujets": 4,
       "textareas": 4,
       "checkboxes": 12,
-      "etat": "prototype assemblé, syntaxe JS vérifiée, recette à effectuer",
+      "etat": "schémas enrichis, tests unitaires notation réussis",
       "proposition": "délimitation, nature, antécédent, fonction relative, pronom, reconstruction avec leurres, fonction pronom après manipulation",
       "reserves": [
-        "contrôle exhaustif index central et référence Balzac à terminer",
-        "numéros de lignes originaux non vérifiés indépendamment",
-        "schémas prototype simplifiés à harmoniser avec aperçus",
-        "recette navigateur et déploiement non vérifiés"
+        "tests DOM et navigateur à effectuer",
+        "références de lignes originales non vérifiées indépendamment",
+        "index corpus partiel, mise à jour lors intégration"
       ],
-      "suite": "E.08.H contrôles corpus, parité visuelle, tests automatiques et navigateur",
+      "suite": "E.08.H bis recette DOM et déploiement puis brouillon WordPress",
       "sujet1": "validé pédagogiquement",
       "sujet2": "corpus original à archiver et remplacer avec accord utilisatrice",
       "presentation": "trois étapes, manipulation ciblée, correction finale",
@@ -1991,10 +1990,30 @@
       "backup": "pilotage/sauvegardes/ARCH-EXO-01/relative-exercice8-original-2026-12-18.html",
       "backup_commit": "a1a5c1c2e34183b705abe747ce0803eb7494efad",
       "prototype": "laboratoire/arch-exo-011/relative-exercice8-v2.html",
-      "prototype_commit": "16fd610cc088c47878510fb91673a000f4026f08",
-      "prototype_sha": "f4faa6491a3618a1ca22df1f4e00c6e984501e5d",
+      "prototype_commit": "649f62fd9c8af1a0a064ed4ad70e5823bb56a197",
+      "prototype_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad",
       "bareme": 28,
-      "variantes": 7
+      "variantes": 7,
+      "controle_corpus": {
+        "source_balzac": "https://fr.wikisource.org/wiki/Le_Rendez-vous_%28Balzac%29/01",
+        "index": "corpus/index.json",
+        "entrees": 338,
+        "correspondances": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "limite": "index partiel"
+      },
+      "tests": {
+        "notation": 39,
+        "reussis": 39,
+        "variantes": 7,
+        "erreurs_isolees": 28,
+        "tout_faux": 4,
+        "syntaxe": "OK"
+      }
     },
     "regle_autonomie_corpus": {
       "validation": "2026-12-18",
