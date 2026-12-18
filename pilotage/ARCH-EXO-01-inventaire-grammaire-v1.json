@@ -1475,7 +1475,7 @@
         ]
       }
     ],
-    "suite": "E.06 interrogation ; confirmer déploiement E.05.I ; généralisation des accordéons WordPress après adaptation et validation des pages.",
+    "suite": "E.07 — accords grammaticaux",
     "integration": {
       "fonctions-phrase/index.html": {
         "lot": "ARCH-EXO.01.11.E.02.G",
@@ -1518,6 +1518,76 @@
         "bareme": 79,
         "questions": 56,
         "variantes": 78
+      },
+      "interrogation-exercice1.html": {
+        "lot": "E.06.H.7",
+        "date": "2026-12-18",
+        "commit": "461f0035f5c8cb479f141d06bb8ebac973c71196",
+        "validation": "autorisation explicite utilisateur",
+        "recette": "6/6",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice1-original-2026-12-18.html",
+        "etat": "intégré main, déploiement à confirmer",
+        "sha": "0d688f541bbb3c57d90fbde8fc55ae7e4c101eb6"
+      },
+      "interrogation-exercice2.html": {
+        "lot": "E.06.H.7",
+        "date": "2026-12-18",
+        "commit": "461f0035f5c8cb479f141d06bb8ebac973c71196",
+        "validation": "autorisation explicite utilisateur",
+        "recette": "6/6",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice2-original-2026-12-18.html",
+        "etat": "intégré main, déploiement à confirmer",
+        "sha": "303680a6204cd02af320ea75f6d7b28e021d072b"
+      },
+      "interrogation-exercice4.html": {
+        "lot": "E.06.H.7",
+        "date": "2026-12-18",
+        "commit": "461f0035f5c8cb479f141d06bb8ebac973c71196",
+        "validation": "autorisation explicite utilisateur",
+        "recette": "6/6",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice4-original-2026-12-18.html",
+        "etat": "intégré main, déploiement à confirmer",
+        "sha": "96b0ff219fee6a8508072cef295211c6f9419abf"
+      },
+      "interrogation-exercice5.html": {
+        "lot": "E.06.H.7",
+        "date": "2026-12-18",
+        "commit": "461f0035f5c8cb479f141d06bb8ebac973c71196",
+        "validation": "autorisation explicite utilisateur",
+        "recette": "6/6",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice5-original-2026-12-18.html",
+        "etat": "intégré main, déploiement à confirmer",
+        "sha": "84865c2054643da2873dfd8a039fe4e5c1d1b245"
+      },
+      "interrogation-exercice6.html": {
+        "lot": "E.06.H.7",
+        "date": "2026-12-18",
+        "commit": "461f0035f5c8cb479f141d06bb8ebac973c71196",
+        "validation": "autorisation explicite utilisateur",
+        "recette": "6/6",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice6-original-2026-12-18.html",
+        "etat": "intégré main, déploiement à confirmer",
+        "sha": "e69b42da02590cc436abe7acc8046a73fa41499d"
+      },
+      "interrogation-exercice7.html": {
+        "lot": "E.06.H.7",
+        "date": "2026-12-18",
+        "commit": "461f0035f5c8cb479f141d06bb8ebac973c71196",
+        "validation": "autorisation explicite utilisateur",
+        "recette": "6/6",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice7-original-2026-12-18.html",
+        "etat": "intégré main, déploiement à confirmer",
+        "sha": "4638a8253792a6f740c5ad071f7eae1c2da29c17"
+      },
+      "interrogation-exercice8.html": {
+        "lot": "E.06.H.7",
+        "date": "2026-12-18",
+        "commit": "461f0035f5c8cb479f141d06bb8ebac973c71196",
+        "validation": "autorisation explicite utilisateur",
+        "recette": "6/6",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice8-original-2026-12-18.html",
+        "etat": "intégré main, déploiement à confirmer",
+        "sha": "d88696308edd9c6053ac1e92ca90f33a50bf18dc"
       }
     },
     "regle_non_divulgation": "La consigne indique le résultat attendu sans dévoiler le procédé grammatical à mobiliser ni la propriété à identifier ensuite.",
@@ -1607,7 +1677,7 @@
         "Trait d’union entre verbe et pronom sujet inversé : demi-point si seule l’orthographe manque, afficher réponse réelle et correction.",
         "Distinguer autonomie/subordination, ponctuation, portée, niveau de langue et visée. Ordre déclaratif : courant à l’oral, pas nécessairement familier. Harmoniser les exercices."
       ],
-      "suite": "E.06.H.6 — autorisation explicite avant intégration",
+      "suite": "Confirmer déploiement puis accords grammaticaux",
       "recette_H4A": {
         "component_sha": "7bc28bb65ab12c117bfa63773fc7cad3be4842f1",
         "parcours": 7,
@@ -1727,6 +1797,26 @@
           "status": "completed",
           "conclusion": "success",
           "head": "f29f561d9da592261dd5b31aa5b3975240929e81"
+        }
+      },
+      "integration": {
+        "commit": "461f0035f5c8cb479f141d06bb8ebac973c71196",
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "component": "343d33e259ca78d26a2308fbed58851d22557dbc",
+        "ex3_unchanged": true,
+        "deployment": {
+          "id": 50227237976,
+          "status": "in_progress",
+          "conclusion": null,
+          "head": "461f0035f5c8cb479f141d06bb8ebac973c71196"
         }
       }
     }
