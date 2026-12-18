@@ -1852,7 +1852,18 @@
         "score premier essai mais correction modifiable",
         "accords du groupe nominal : certaines formes inchangées"
       ],
-      "suite": "E.07.B accord sujet-verbe"
+      "suite": "E.07.B accord sujet-verbe",
+      "regle_autocorrection": {
+        "validation": "2026-12-18",
+        "portee": "quatre parties du module accords",
+        "etapes": [
+          "saisie initiale sans aide",
+          "affichage progressif des justifications",
+          "saisie et justification modifiables avant validation",
+          "aucune correction avant validation définitive",
+          "notation des réponses finales sans pénalité d'autocorrection"
+        ]
+      }
     }
   }
 }
