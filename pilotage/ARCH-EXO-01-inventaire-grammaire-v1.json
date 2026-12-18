@@ -1852,7 +1852,7 @@
         "score premier essai mais correction modifiable",
         "accords du groupe nominal : certaines formes inchangées"
       ],
-      "suite": "E.07.G.1 recette automatisée et comparaison pédagogique",
+      "suite": "E.07.G.2 consolidation pédagogique puis banc WordPress",
       "regle_autocorrection": {
         "validation": "2026-12-18",
         "portee": "quatre parties du module accords",
@@ -1877,6 +1877,21 @@
         "bareme": 78,
         "reserve": "Rendu navigateur et comportement non testés ; options de justification condensées par rapport aux aperçus, contrôle de fidélité restant.",
         "corrections_enrichies": 39
+      },
+      "recette": {
+        "lot": "E.07.G.1",
+        "prototypeSha": "7a82f3c51ea72686d21099353f3ee0f54433def1",
+        "tests": 160,
+        "reussis": 160,
+        "method": "exécution JS avec DOM simulé, quatre scénarios par section",
+        "corpus": 36,
+        "formes": 39,
+        "reserves": [
+          "justifications condensées, restitution intégrale non vérifiée",
+          "phrase finale chemise et pantalon ambiguë sans précision que l’adjectif qualifie les deux",
+          "consigne générale du bilan à clarifier",
+          "rendu navigateur et indépendance simultanée des accordéons non testés"
+        ]
       }
     }
   }
