@@ -1967,20 +1967,20 @@
       }
     },
     "relative8": {
-      "lot": "E.08.H bis",
+      "lot": "E.08.I",
       "source": "relative-exercice8.html",
       "sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd",
       "sujets": 4,
       "textareas": 4,
       "checkboxes": 12,
-      "etat": "schémas enrichis, tests unitaires notation réussis",
+      "etat": "validé, autorisation intégration attendue",
       "proposition": "délimitation, nature, antécédent, fonction relative, pronom, reconstruction avec leurres, fonction pronom après manipulation",
       "reserves": [
         "tests DOM et navigateur à effectuer",
         "références de lignes originales non vérifiées indépendamment",
         "index corpus partiel, mise à jour lors intégration"
       ],
-      "suite": "E.08.I validation navigateur avant autorisation intégration",
+      "suite": "E.08.J intégration après autorisation explicite",
       "sujet1": "validé pédagogiquement",
       "sujet2": "corpus original à archiver et remplacer avec accord utilisatrice",
       "presentation": "trois étapes, manipulation ciblée, correction finale",
@@ -2028,6 +2028,22 @@
         "id": 2847,
         "status": "draft",
         "relecture": "identique"
+      },
+      "validation_navigateur": {
+        "date": "2026-12-18",
+        "score": 8,
+        "total": 8,
+        "remarques": "aucune",
+        "controles": [
+          "accordéon",
+          "hauteur",
+          "navigation quatre sujets",
+          "ergonomie trois étapes",
+          "conservation navigation",
+          "conservation fermeture accordéon",
+          "corrections et schémas",
+          "score et réinitialisation"
+        ]
       }
     },
     "regle_autonomie_corpus": {
