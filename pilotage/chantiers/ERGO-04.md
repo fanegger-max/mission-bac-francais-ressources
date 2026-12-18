@@ -4,7 +4,7 @@ Date : 17 décembre 2026.
 Statut : **lots 1 à 5 validés et intégrés à leurs branches.** Rien n'est installé, fusionné ni mis en ligne.
 Objectif : un parcours élève cohérent et stable pour les tests en classe prévus du 4 au 18 janvier 2027.
 
-Charte de référence permanente : [CHARTE-GRAPHIQUE-MBF](../references/CHARTE-GRAPHIQUE-MBF.md).
+Charte de référence permanente : [CHARTE-GRAPHIQUE-MBF](../references/CHARTE-GRAPHIQUE-MBF.md). Intégrée à `main` du dépôt de pilotage le 18 décembre 2026 et citée dans DEMARRER-ICI.md, avec l'accord de l'enseignante.
 
 ## Lots
 | Lot | Contenu | État |

@@ -839,3 +839,11 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **Sauvegarde :** `mbf-laboratoire-sauvegarde-fiche02f`. **Empreinte V7 :** conforme.
 - **Recettes :** impression depuis un compte élève 11/11 ; pages annexes P5d 24/25. L'écart concerne un lien vers le lexique attendu sur l'accueil et déplacé par ERGO-03.2 : test à adapter.
 - **Reste à faire :** impression physique et Microsoft Print to PDF, par l'enseignante.
+
+### CLASSE-01 — Décisions des 17 et 18 décembre 2026
+
+- **17 décembre :** essai avec une classe de 33 élèves du 4 au 18 janvier 2027, sur l'hébergement actuel, sans dépense. Suivi individualisé maintenu (pseudonymes, accès limité aux élèves rattachés). Cinq lots, chacun suivi d'une validation. Remise et correction des copies reportées après le 18 janvier.
+- **18 décembre :** lot 1 validé avec réserves (hébergement réel, environnements non essayés). Correctif autorisé et réalisé : signe % conservé, mini-tests simultanés enregistrés sans perte ni doublon. PHP 8.4.29 essayé à part, sans changer le laboratoire.
+- **18 décembre :** branches `classe/01-protections` (`bd5fe61`) et `classe/01-correctif-enregistrement` (`9ad45e2`) envoyées sur GitHub, dépôt infrastructure. Aucune fusion dans `main`.
+- **18 décembre :** charte graphique commune intégrée à `main` du dépôt de pilotage (`811254a`, puis `93dd196` pour le lien dans DEMARRER-ICI).
+- **18 décembre :** lot 2 (classes) réalisé hors ligne sur `classe/02-rattachement`, en attente de validation. Laboratoire et site réel inchangés.

@@ -19,7 +19,7 @@ Version 1, 17 décembre 2026. Document de référence permanent, demandé par l'
 
 La partie 1 de `harmonie-commune.css` fait foi pour les valeurs. Si l'une d'elles change, les autres feuilles et ce document changent dans le même lot.
 
-Ces fichiers sont pour l'instant sur des branches de travail, sans fusion ni installation. L'état à jour est dans la [fiche du chantier ERGO-04](../chantiers/ERGO-04.md).
+Ces fichiers sont pour l'instant sur des branches de travail, sans fusion ni installation. L'état à jour est dans la fiche du chantier ERGO-04, `pilotage/chantiers/ERGO-04.md` de la branche `pilotage/ergo-04-harmonisation`.
 
 ## 2. Couleurs
 
