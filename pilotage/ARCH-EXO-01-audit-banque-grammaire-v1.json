@@ -1,0 +1,3192 @@
+{
+  "date": "2026-12-18",
+  "source": "banque-grammaire-bac.html",
+  "sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5",
+  "rows": [
+    {
+      "n": 1,
+      "cat": 0,
+      "citation": "Tiens ! dit-il, l’escalier est chauffé ?",
+      "reference": "Zola, Pot-Bouille, ch. 1, l. 8",
+      "question": "Analysez l’interrogation « l’escalier est chauffé ? ».",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Totale"
+        ],
+        [
+          "Indices grammaticaux",
+          "Ordre sujet-verbe conservé ; point d’interrogation ; intonation montante possible."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Aucun mot interrogatif."
+        ],
+        [
+          "Visée",
+          "Demande de confirmation."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Test de la réponse",
+          "Oui, l’escalier est chauffé. / Non, l’escalier n’est pas chauffé.",
+          "Une réponse par oui ou non suffit : interrogation totale."
+        ],
+        [
+          "Comparaison avec la phrase déclarative",
+          "L’escalier est chauffé.",
+          "L’ordre sujet-verbe reste identique ; à l’écrit, le point d’interrogation distingue les deux modalités."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-01",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "cat": 0,
+      "citation": "Et là ? demanda Octave, en désignant la porte du grand appartement.",
+      "reference": "Zola, Pot-Bouille, ch. 1, l. 28",
+      "question": "Analysez la construction de « Et là ? ».",
+      "criteres": [
+        [
+          "Construction",
+          "Directe elliptique"
+        ],
+        [
+          "Portée",
+          "Partielle dans le contexte"
+        ],
+        [
+          "Indices grammaticaux",
+          "Phrase non verbale ; point d’interrogation."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Là : adverbe de lieu, non interrogatif."
+        ],
+        [
+          "Visée",
+          "Demande d’identité des occupants."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Reconstitution de la phrase",
+          "Et là, qui habite ?",
+          "Le contexte permet de restituer une question portant sur l’identité des occupants. La formulation originale est elliptique."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-02",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "cat": 1,
+      "citation": "Un gaillard qui n’a pas quarante-cinq ans",
+      "reference": "Zola, Pot-Bouille, ch. 1, l. 21",
+      "question": "Analysez la négation dans la relative.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "n’… pas : deux adverbes"
+        ],
+        [
+          "Portée",
+          "Totale sur la proposition relative, dans la lecture retenue ; le contexte peut focaliser l’âge."
+        ],
+        [
+          "Sens dans le contexte",
+          "Le locuteur nie que cet homme ait atteint quarante-cinq ans."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Passage à l’affirmative",
+          "Un gaillard qui a quarante-cinq ans.",
+          "La suppression de n’… pas rétablit l’affirmation de la relative."
+        ],
+        [
+          "Test de focalisation",
+          "Un gaillard qui n’a pas quarante-cinq ans, mais quarante-quatre ans.",
+          "Cette reformulation introduit une opposition explicite sur l’âge ; elle illustre une lecture partielle possible, sans imposer cette lecture à l’extrait original."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-03",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "cat": 1,
+      "citation": "Les dames, pâles et graves, ne quittaient plus Octave des yeux.",
+      "reference": "Zola, Pot-Bouille, ch. 8, l. 15",
+      "question": "Analysez l’expression de la négation.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "ne… plus : adverbes"
+        ],
+        [
+          "Portée",
+          "Partielle, temporelle"
+        ],
+        [
+          "Sens dans le contexte",
+          "Plus indique que les dames ont cessé de détourner leur regard d’Octave."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Passage à l’affirmative",
+          "Les dames, pâles et graves, quittaient Octave des yeux.",
+          "La suppression des adverbes rétablit l’affirmation."
+        ],
+        [
+          "Test temporel",
+          "Auparavant, elles détournaient parfois les yeux d’Octave ; désormais, elles gardent les yeux fixés sur lui.",
+          "Plus marque la cessation du fait de quitter Octave des yeux."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-04",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "cat": 2,
+      "citation": "Il tournait la tête, comme s’il en eût sondé les murs, de son œil d’architecte.",
+      "reference": "Zola, Pot-Bouille, ch. 1, l. 11",
+      "question": "Analysez la subordonnée introduite par « comme si ».",
+      "criteres": [
+        [
+          "Délimitation",
+          "comme s’il en eût sondé les murs"
+        ],
+        [
+          "Subordonnant",
+          "comme si"
+        ],
+        [
+          "Nature",
+          "Subordonnée conjonctive circonstancielle."
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de comparaison."
+        ],
+        [
+          "Mode et justification",
+          "Subjonctif plus-que-parfait (eût sondé), emploi littéraire à valeur hypothétique, équivalant ici à avait sondé."
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Comparaison : mobilité limitée, remplacement non strict"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Il tournait la tête, de son œil d’architecte.",
+          "La phrase reste construite."
+        ],
+        [
+          "Déplacement",
+          "Comme s’il en eût sondé les murs, il tournait la tête, de son œil d’architecte.",
+          "Le déplacement est stylistiquement marqué ; la comparaison est normalement postposée."
+        ],
+        [
+          "Remplacement approximatif",
+          "Il tournait la tête à la manière d’un architecte sondant les murs.",
+          "La paraphrase restitue la comparaison, mais ne conserve pas exactement la valeur hypothétique de comme si."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-05",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "cat": 2,
+      "citation": "Ces filles savaient tout, sans que personne eût parlé.",
+      "reference": "Zola, Pot-Bouille, ch. 13, l. 6",
+      "question": "Analysez la subordonnée circonstancielle.",
+      "criteres": [
+        [
+          "Délimitation",
+          "sans que personne eût parlé"
+        ],
+        [
+          "Subordonnant",
+          "sans que"
+        ],
+        [
+          "Nature",
+          "Subordonnée conjonctive circonstancielle."
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de concession : absence du fait attendu."
+        ],
+        [
+          "Mode et justification",
+          "Subjonctif plus-que-parfait : prise de parole non réalisée, introduite par sans que."
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Ces filles savaient tout.",
+          "La principale reste grammaticalement complète."
+        ],
+        [
+          "Déplacement",
+          "Sans que personne eût parlé, ces filles savaient tout.",
+          "La subordonnée est mobile."
+        ],
+        [
+          "Remplacement",
+          "Ces filles savaient tout sans aucune révélation.",
+          "Le groupe prépositionnel restitue l’absence de circonstance accompagnante."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-06",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "cat": 3,
+      "citation": "Sous la haute fenêtre de chaque palier, dont les vitres, bordées d’une grecque, éclairaient l’escalier d’un jour blanc, se trouvait une étroite banquette de velours.",
+      "reference": "Zola, Pot-Bouille, ch. 1, l. 24–25",
+      "question": "Analysez la relative et la fonction de « dont ».",
+      "criteres": [
+        [
+          "Délimitation",
+          "dont les vitres, bordées d’une grecque, éclairaient l’escalier d’un jour blanc"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "fenêtre"
+        ],
+        [
+          "Fonction de la relative",
+          "apposition"
+        ],
+        [
+          "Pronom relatif",
+          "dont"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "Complément du nom vitres"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est détachée par la ponctuation et apporte une précision supplémentaire."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif",
+          "Les vitres de la fenêtre, bordées d’une grecque, éclairaient l’escalier d’un jour blanc.",
+          "De la fenêtre complète le nom vitres : dont est complément du nom vitres."
+        ],
+        [
+          "Suppression de la relative",
+          "Sous la haute fenêtre de chaque palier se trouvait une étroite banquette de velours.",
+          "La relative détachée par des virgules apporte une précision supplémentaire sur la fenêtre : elle est apposée."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-07",
+          "exact": true
+        },
+        {
+          "id": "corpus-wp-exp-1-03",
+          "exact": false
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "cat": 3,
+      "citation": "Les bonnes, par méchanceté, jetaient ainsi des débris, que le concierge devait balayer.",
+      "reference": "Zola, Pot-Bouille, ch. 13, l. 14",
+      "question": "Analysez la relative et le pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "que le concierge devait balayer"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "débris"
+        ],
+        [
+          "Fonction de la relative",
+          "apposition"
+        ],
+        [
+          "Pronom relatif",
+          "que"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "COD de balayer"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est détachée par la ponctuation et apporte une précision supplémentaire."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif",
+          "Le concierge devait balayer ces débris.",
+          "Ces débris est COD de balayer : que exerce cette même fonction."
+        ],
+        [
+          "Suppression de la relative",
+          "Les bonnes, par méchanceté, jetaient ainsi des débris.",
+          "La relative détachée par une virgule apporte une précision supplémentaire : elle est apposée."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-rel-2-06",
+          "exact": false
+        },
+        {
+          "id": "corpus-wp-bac-08",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "cat": 0,
+      "citation": "Sais-tu que cela n’a rien de beau, Camille, de m’avoir refusé un baiser ?",
+      "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Totale"
+        ],
+        [
+          "Indices grammaticaux",
+          "Inversion du sujet pronominal tu : sais-tu ; point d’interrogation."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Aucun mot interrogatif."
+        ],
+        [
+          "Visée",
+          "Reproche formulé sous forme de question."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Oui, je le sais. / Non, je ne le sais pas.",
+          "La réponse oui/non suffit ; la question sert aussi à exprimer un reproche."
+        ],
+        [
+          "Transformation de la construction",
+          "Est-ce que tu sais que cela n’a rien de beau, Camille, de m’avoir refusé un baiser ?",
+          "La transformation met en évidence la construction interrogative ou le constituant sur lequel porte la question."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-09",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "cat": 0,
+      "citation": "Veux-tu mon bras pour faire un tour dans le village ?",
+      "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Totale"
+        ],
+        [
+          "Indices grammaticaux",
+          "Inversion du sujet pronominal tu : veux-tu ; point d’interrogation."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Aucun mot interrogatif."
+        ],
+        [
+          "Visée",
+          "Invitation à se promener."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Oui, je veux ton bras. / Non, je ne le veux pas.",
+          "La réponse oui/non suffit ; Perdican propose une promenade."
+        ],
+        [
+          "Transformation de la construction",
+          "Est-ce que tu veux mon bras pour faire un tour dans le village ?",
+          "La transformation met en évidence la construction interrogative ou le constituant sur lequel porte la question."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-10",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "cat": 0,
+      "citation": "Comment dis-tu cela ?",
+      "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Partielle"
+        ],
+        [
+          "Indices grammaticaux",
+          "Adverbe interrogatif en tête et inversion dis-tu."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Comment : adverbe interrogatif portant sur la manière de dire, ici demande de clarification."
+        ],
+        [
+          "Visée",
+          "Demande d’explication."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Test de la réponse",
+          "Je le dis avec franchise.",
+          "Une précision sur la manière de dire ou une clarification est attendue, et non un simple oui ou non."
+        ],
+        [
+          "Transformation de la construction",
+          "Comment est-ce que tu dis cela ?",
+          "La transformation met en évidence la construction interrogative ou le constituant sur lequel porte la question."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-11",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "cat": 0,
+      "citation": "Il la fait asseoir près de lui ?",
+      "reference": "Musset, On ne badine pas avec l’amour, III, 3",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Totale"
+        ],
+        [
+          "Indices grammaticaux",
+          "Ordre sujet-verbe conservé ; point d’interrogation."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Aucun mot interrogatif."
+        ],
+        [
+          "Visée",
+          "Surprise et demande de confirmation."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Il la fait asseoir près de lui.",
+          "L’ordre des mots est identique dans la déclarative ; oui/non suffit pour répondre à la question."
+        ],
+        [
+          "Transformation de la construction",
+          "Est-ce qu’il la fait asseoir près de lui ?",
+          "La transformation met en évidence la construction interrogative ou le constituant sur lequel porte la question."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-12",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "cat": 0,
+      "citation": "Me demande-t-il un rendez-vous pour y venir causer avec une autre ?",
+      "reference": "Musset, On ne badine pas avec l’amour, III, 3",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Totale"
+        ],
+        [
+          "Indices grammaticaux",
+          "Inversion du sujet il ; t euphonique entre demande et il."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Aucun mot interrogatif."
+        ],
+        [
+          "Visée",
+          "Étonnement devant le comportement de Perdican."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Oui, il me demande un rendez-vous pour cela. / Non.",
+          "La réponse oui/non suffit ; le t facilite la liaison entre demande et il."
+        ],
+        [
+          "Transformation de la construction",
+          "Est-ce qu’il me demande un rendez-vous pour y venir causer avec une autre ?",
+          "La transformation met en évidence la construction interrogative ou le constituant sur lequel porte la question."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-13",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "cat": 0,
+      "citation": "Qui m’a suivie ?",
+      "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Partielle"
+        ],
+        [
+          "Indices grammaticaux",
+          "Pronom interrogatif sujet en tête ; pas d’inversion supplémentaire."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Qui : pronom interrogatif, sujet de a suivie."
+        ],
+        [
+          "Visée",
+          "Demande d’identité."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom interrogatif",
+          "Quelqu’un m’a suivie.",
+          "Le groupe sujet remplace qui ; la question porte sur son identité."
+        ],
+        [
+          "Transformation de la construction",
+          "Quelqu’un m’a suivie.",
+          "Le constituant indéfini correspond à l’information recherchée."
+        ]
+      ],
+      "rapprochements": []
+    },
+    {
+      "n": 15,
+      "cat": 0,
+      "citation": "Quel songe avons-nous fait, Camille ?",
+      "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Partielle"
+        ],
+        [
+          "Indices grammaticaux",
+          "Groupe interrogatif en tête ; inversion du sujet nous."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Quel : déterminant interrogatif de songe ; quel songe est COD de avons fait."
+        ],
+        [
+          "Visée",
+          "Interrogation expressive traduisant le regret."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Nous avons fait un songe insensé.",
+          "La réponse caractérise le songe ; la question exprime aussi le regret."
+        ],
+        [
+          "Transformation de la construction",
+          "Nous avons fait quel songe, Camille ?",
+          "La transformation met en évidence la construction interrogative ou le constituant sur lequel porte la question."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-15",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "cat": 0,
+      "citation": "À quoi rêvez-vous ?",
+      "reference": "Marivaux, Les Fausses Confidences, II, 13",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Partielle"
+        ],
+        [
+          "Indices grammaticaux",
+          "Groupe prépositionnel interrogatif en tête ; inversion rêvez-vous."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Quoi : pronom interrogatif ; à quoi est COI de rêvez."
+        ],
+        [
+          "Visée",
+          "Demande d’information."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Je rêve à cette lettre.",
+          "À cette lettre remplace à quoi : une information précise est attendue."
+        ],
+        [
+          "Transformation de la construction",
+          "Vous rêvez à quelque chose.",
+          "Le constituant indéfini correspond à l’information recherchée."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-16",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "cat": 0,
+      "citation": "Il ne sait ce qu’il fait",
+      "reference": "Marivaux, Les Fausses Confidences, II, 13",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Indirecte"
+        ],
+        [
+          "Portée",
+          "Partielle"
+        ],
+        [
+          "Indices grammaticaux",
+          "Subordonnée ce qu’il fait, COD de sait ; ordre sujet-verbe."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Ce que : tournure interrogative ; que représente le COD de fait."
+        ],
+        [
+          "Visée",
+          "Ignorance exprimée par ne sait."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Retour à l’interrogation directe",
+          "Que fait-il ? — Il écrit une lettre.",
+          "La réponse apporte une information précise ; ce qu’il fait est COD de sait."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-17",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "cat": 0,
+      "citation": "voyons si cela continuera.",
+      "reference": "Marivaux, Les Fausses Confidences, II, 13",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Indirecte"
+        ],
+        [
+          "Portée",
+          "Totale"
+        ],
+        [
+          "Indices grammaticaux",
+          "Subordonnée si cela continuera, COD de voyons ; ordre sujet-verbe."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Si : conjonction de subordination interrogative, sans fonction interne."
+        ],
+        [
+          "Visée",
+          "Invitation à vérifier la suite des événements."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Cela continuera-t-il ? Oui / non.",
+          "La transformation en question directe permet de vérifier la portée totale."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-18",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "cat": 0,
+      "citation": "est-ce qu’il ne parlera pas ?",
+      "reference": "Marivaux, Les Fausses Confidences, II, 13",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Totale"
+        ],
+        [
+          "Indices grammaticaux",
+          "Locution est-ce que ; ordre sujet-verbe ; forme négative."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Est-ce que : locution interrogative, sans fonction dans la proposition."
+        ],
+        [
+          "Visée",
+          "Attente impatiente."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Transformation par inversion",
+          "Ne parlera-t-il pas ? — Si, il parlera. / Non, il ne parlera pas.",
+          "La forme négative est conservée ; la réponse confirme ou infirme la proposition."
+        ],
+        [
+          "Transformation de la construction",
+          "Ne parlera-t-il pas ?",
+          "La transformation met en évidence la construction interrogative ou le constituant sur lequel porte la question."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-19",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "cat": 0,
+      "citation": "dites-moi bien sérieusement, si vous croyez qu’il y ait des hommes dans la lune",
+      "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Second Soir",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Indirecte"
+        ],
+        [
+          "Portée",
+          "Totale"
+        ],
+        [
+          "Indices grammaticaux",
+          "Subordonnée si vous croyez qu’il y ait des hommes dans la lune, COD de dites ; ordre sujet-verbe."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Si : conjonction de subordination interrogative, sans fonction interne."
+        ],
+        [
+          "Visée",
+          "Demande de réponse sérieuse."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Croyez-vous qu’il y ait des hommes dans la lune ? Oui / non.",
+          "La transformation en interrogation directe confirme la portée totale ; la subordonnée répond à dites-moi quoi ?"
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-20",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "cat": 0,
+      "citation": "Quelles sortes de gens seraient-ce donc ?",
+      "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Second Soir",
+      "question": "Analysez l’interrogation dans cet extrait.",
+      "criteres": [
+        [
+          "Construction",
+          "Directe"
+        ],
+        [
+          "Portée",
+          "Partielle"
+        ],
+        [
+          "Indices grammaticaux",
+          "Groupe interrogatif en tête ; inversion seraient-ce."
+        ],
+        [
+          "Mot interrogatif et fonction",
+          "Quelles : déterminant interrogatif de sortes ; quelles sortes de gens est attribut du sujet ce."
+        ],
+        [
+          "Visée",
+          "Demande de précision sur la nature des habitants."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Ce seraient des êtres différents des humains.",
+          "La réponse apporte une information sur la nature des êtres imaginés."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-21",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "cat": 1,
+      "citation": "Je n’en ai nulle envie.",
+      "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "n’ : adverbe ; nulle : déterminant indéfini négatif de envie"
+        ],
+        [
+          "Portée",
+          "Partielle, portant sur la quantité d’envie"
+        ],
+        [
+          "Sens dans le contexte",
+          "Toute envie est exclue."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "J’en ai envie.",
+          "La suppression de n’ et de nulle, avec rétablissement du déterminant approprié, fait réapparaître l’existence d’une envie ; nulle exclut toute envie."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-22",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "cat": 1,
+      "citation": "Je ne suis pas assez jeune pour m’amuser de mes poupées, ni assez vieille pour aimer le passé.",
+      "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale et coordination négative"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "ne… pas : adverbes ; ni : conjonction de coordination"
+        ],
+        [
+          "Portée",
+          "Deux groupes adjectivaux coordonnés sont niés"
+        ],
+        [
+          "Sens dans le contexte",
+          "Le locuteur exclut les deux caractérisations liées à l’âge."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Je suis assez jeune pour m’amuser de mes poupées et assez vieille pour aimer le passé.",
+          "Le passage à l’affirmative remplace ni par et et supprime ne… pas ; les deux groupes coordonnés sont concernés."
+        ],
+        [
+          "Repérage des groupes coordonnés",
+          "assez jeune pour m’amuser de mes poupées / assez vieille pour aimer le passé",
+          "Ni coordonne les deux groupes adjectivaux sous la négation."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-23",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "cat": 1,
+      "citation": "Non, pas ce soir.",
+      "reference": "Musset, On ne badine pas avec l’amour, I, 3",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale, énoncé elliptique"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "Non : adverbe autonome ; pas : adverbe négatif"
+        ],
+        [
+          "Portée",
+          "Partielle, portant sur le moment ce soir"
+        ],
+        [
+          "Sens dans le contexte",
+          "Le refus est limité au moment proposé."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Pas ce soir, mais demain.",
+          "Le contraste avec demain montre que le refus porte précisément sur le moment proposé."
+        ]
+      ],
+      "rapprochements": []
+    },
+    {
+      "n": 25,
+      "cat": 1,
+      "citation": "Ah ! malheureuse, je ne puis plus prier !",
+      "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "ne… plus : adverbes"
+        ],
+        [
+          "Portée",
+          "Partielle, temporelle"
+        ],
+        [
+          "Sens dans le contexte",
+          "La possibilité de prier a cessé."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Je pouvais prier auparavant ; maintenant je ne le peux plus.",
+          "Plus indique la cessation d’une possibilité antérieure."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-25",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "cat": 1,
+      "citation": "Il ne vit que ses fils aînés",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Restriction"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "ne… que : tournure restrictive"
+        ],
+        [
+          "Portée",
+          "Restriction sur le COD ses fils aînés"
+        ],
+        [
+          "Sens dans le contexte",
+          "La vision des fils aînés est affirmée ; les autres sont exclus."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Il vit seulement ses fils aînés.",
+          "Le remplacement par seulement conserve le sens : la vision des fils est affirmée, les autres possibilités sont exclues."
+        ],
+        [
+          "Vérification du sens",
+          "Il vit ses fils aînés.",
+          "La proposition affirmative est compatible avec la restriction : ne… que ne nie pas cette vision."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-26",
+          "exact": true
+        },
+        {
+          "id": "corpus-wp-exp-7-01",
+          "exact": false
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "cat": 1,
+      "citation": "personne ne répondit.",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "personne : pronom indéfini négatif, sujet de répondit ; ne : adverbe"
+        ],
+        [
+          "Portée",
+          "Partielle, portant sur les personnes"
+        ],
+        [
+          "Sens dans le contexte",
+          "Aucune personne ne répond."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Quelqu’un répondit.",
+          "Personne exclut toute personne susceptible de répondre ; quelqu’un rétablit une réponse affirmative."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-27",
+          "exact": true
+        },
+        {
+          "id": "corpus-wp-exp-7-01",
+          "exact": false
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "cat": 1,
+      "citation": "Ils n’entendirent pas la voix de leur père.",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "n’… pas : adverbes"
+        ],
+        [
+          "Portée",
+          "Totale dans ce contexte"
+        ],
+        [
+          "Sens dans le contexte",
+          "Le fait d’entendre la voix est nié."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Ils entendirent la voix de leur père.",
+          "La transformation affirmative rétablit le fait d’entendre la voix ; aucun constituant particulier n’est opposé à un autre dans le contexte."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-28",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "cat": 1,
+      "citation": "Julien ne trouvait rien à dire.",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "ne : adverbe ; rien : pronom indéfini négatif, COD de trouvait"
+        ],
+        [
+          "Portée",
+          "Partielle, portant sur le COD"
+        ],
+        [
+          "Sens dans le contexte",
+          "Aucune chose à dire n’est trouvée."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Julien trouvait quelque chose à dire.",
+          "Le remplacement de rien par quelque chose et la suppression de ne rétablissent un objet possible."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-29",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "cat": 1,
+      "citation": "il ne pouvait se montrer, imposer silence à ces filles.",
+      "reference": "Zola, Pot-Bouille, ch. 13",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "ne seul : adverbe négatif, emploi littéraire avec pouvoir"
+        ],
+        [
+          "Portée",
+          "Totale sur la possibilité exprimée par pouvait"
+        ],
+        [
+          "Sens dans le contexte",
+          "Octave est dans l’impossibilité de se montrer et d’imposer silence."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Il pouvait se montrer, imposer silence à ces filles.",
+          "La suppression de ne inverse le sens : il s’agit bien d’une négation et non d’un ne explétif."
+        ],
+        [
+          "Comparaison avec le ne explétif",
+          "Il pouvait se montrer.",
+          "La suppression de ne modifie le sens, contrairement au ne explétif."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-30",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "cat": 1,
+      "citation": "des mots que la jeune femme n’avait jamais entendus",
+      "reference": "Zola, Pot-Bouille, ch. 13",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "n’… jamais : adverbes"
+        ],
+        [
+          "Portée",
+          "Partielle, temporelle"
+        ],
+        [
+          "Sens dans le contexte",
+          "Toute occurrence passée de l’audition de ces mots est exclue."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "des mots que la jeune femme avait déjà entendus",
+          "Jamais exclut toute occurrence passée ; déjà rétablit l’existence d’une occurrence."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-rel-7-04",
+          "exact": false
+        },
+        {
+          "id": "corpus-wp-bac-31",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "cat": 1,
+      "citation": "une colère impuissante",
+      "reference": "Zola, Pot-Bouille, ch. 13",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Lexicale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "im- : préfixe négatif de l’adjectif impuissante"
+        ],
+        [
+          "Portée",
+          "Au niveau du mot, non de la proposition"
+        ],
+        [
+          "Sens dans le contexte",
+          "L’adjectif exprime l’absence de pouvoir d’agir."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "une colère puissante / une colère sans pouvoir d’agir",
+          "Le contraste puissante/impuissante révèle la valeur négative du préfixe ; aucune négation grammaticale n’est présente."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-32",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "cat": 1,
+      "citation": "Madame, je ne trouve point de papier.",
+      "reference": "Marivaux, Les Fausses Confidences, II, 13",
+      "question": "Analysez l’expression de la négation dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Grammaticale"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "ne… point : adverbes"
+        ],
+        [
+          "Portée",
+          "Totale dans ce contexte"
+        ],
+        [
+          "Sens dans le contexte",
+          "Le fait de trouver du papier est nié ; point équivaut à pas."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Manipulation grammaticale",
+          "Madame, je trouve du papier.",
+          "La suppression des marques négatives et le rétablissement de du donnent l’affirmative ; point équivaut ici à pas."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-33",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "cat": 1,
+      "citation": "J’avoue que je crains toujours que nous n’ayons quelque désavantage.",
+      "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+      "question": "Analysez l’emploi de « n’ » dans cet extrait.",
+      "criteres": [
+        [
+          "Type de construction",
+          "Ne explétif, sans négation"
+        ],
+        [
+          "Marques et nature grammaticale",
+          "n’ : marque explétive après craindre ; ayons au subjonctif"
+        ],
+        [
+          "Portée",
+          "Aucune portée négative"
+        ],
+        [
+          "Sens dans le contexte",
+          "La marquise redoute effectivement un désavantage."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression du ne",
+          "J’avoue que je crains toujours que nous ayons quelque désavantage.",
+          "Le sens est inchangé : ne est explétif."
+        ],
+        [
+          "Comparaison avec une véritable négation",
+          "J’avoue que je crains toujours que nous n’ayons aucun désavantage.",
+          "Aucun introduit une véritable négation et modifie le contenu de la crainte."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-34",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "cat": 2,
+      "citation": "Vous le savez, lorsque je suis venue, j’avais juré de vous être fidèle",
+      "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+      "question": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+      "criteres": [
+        [
+          "Délimitation",
+          "lorsque je suis venue"
+        ],
+        [
+          "Subordonnant",
+          "lorsque"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de temps"
+        ],
+        [
+          "Mode et justification",
+          "indicatif passé composé : événement présenté comme réalisé"
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "j’avais juré de vous être fidèle",
+          "La principale reste grammaticalement complète."
+        ],
+        [
+          "Déplacement",
+          "J’avais juré de vous être fidèle lorsque je suis venue.",
+          "Le déplacement est possible, sous réserve de la ponctuation et du contexte."
+        ],
+        [
+          "Remplacement",
+          "J’avais juré de vous être fidèle à mon arrivée.",
+          "La venue situe le serment dans le temps."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-35",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "cat": 2,
+      "citation": "Phaéton monte, parce qu’il est tiré par des cordes, et qu’un poids plus pesant que lui descend.",
+      "reference": "Fontenelle, Entretiens sur la pluralité des mondes, premier soir",
+      "question": "Analysez la proposition subordonnée circonstancielle « parce qu’il est tiré par des cordes ».",
+      "criteres": [
+        [
+          "Délimitation",
+          "parce qu’il est tiré par des cordes"
+        ],
+        [
+          "Subordonnant",
+          "parce que"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de cause"
+        ],
+        [
+          "Mode et justification",
+          "Indicatif présent : explication présentée comme effective."
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Phaéton monte.",
+          "Les deux causales peuvent être supprimées ensemble."
+        ],
+        [
+          "Déplacement",
+          "Parce qu’il est tiré par des cordes et qu’un poids plus pesant que lui descend, Phaéton monte.",
+          "Le bloc causal est mobile."
+        ],
+        [
+          "Remplacement",
+          "Phaéton monte sous l’effet de la traction des cordes et de la descente d’un contrepoids.",
+          "Le groupe prépositionnel exprime la cause."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-circ-1-02",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "cat": 2,
+      "citation": "quand j’ai refusé de devenir l’épouse d’un autre que vous, j’ai cru parler sincèrement devant vous et ma conscience",
+      "reference": "Musset, On ne badine pas avec l’amour, III, 8",
+      "question": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+      "criteres": [
+        [
+          "Délimitation",
+          "quand j’ai refusé de devenir l’épouse d’un autre que vous"
+        ],
+        [
+          "Subordonnant",
+          "quand"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de temps"
+        ],
+        [
+          "Mode et justification",
+          "indicatif passé composé : fait passé réalisé"
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "J’ai cru parler sincèrement devant vous et ma conscience.",
+          "La principale reste grammaticalement complète."
+        ],
+        [
+          "Déplacement",
+          "J’ai cru parler sincèrement devant vous et ma conscience quand j’ai refusé de devenir l’épouse d’un autre que vous.",
+          "Le déplacement est possible, sous réserve de la ponctuation et du contexte."
+        ],
+        [
+          "Remplacement",
+          "Lors de mon refus de devenir l’épouse d’un autre que vous, j’ai cru parler sincèrement devant vous et ma conscience.",
+          "Le refus situe la conviction de Camille dans le temps."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-37",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "cat": 2,
+      "citation": "Et, pendant que madame Josserand rassurait madame Duveyrier par de légers haussements d’épaules, seule Valérie semblait s’intéresser au mariage",
+      "reference": "Zola, Pot-Bouille, ch. 8",
+      "question": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+      "criteres": [
+        [
+          "Délimitation",
+          "pendant que madame Josserand rassurait madame Duveyrier par de légers haussements d’épaules"
+        ],
+        [
+          "Subordonnant",
+          "pendant que"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de temps (simultanéité), avec contraste contextuel"
+        ],
+        [
+          "Mode et justification",
+          "indicatif imparfait : situation simultanée"
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Et seule Valérie semblait s’intéresser au mariage.",
+          "La principale reste grammaticalement complète."
+        ],
+        [
+          "Déplacement",
+          "Et seule Valérie semblait s’intéresser au mariage pendant que madame Josserand rassurait madame Duveyrier par de légers haussements d’épaules.",
+          "Le déplacement est possible, sous réserve de la ponctuation et du contexte."
+        ],
+        [
+          "Remplacement",
+          "Et, durant les gestes rassurants de madame Josserand envers madame Duveyrier, seule Valérie semblait s’intéresser au mariage.",
+          "Les deux actions se déroulent simultanément."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-38",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "cat": 2,
+      "citation": "Il faudrait que les gens de la lune eussent bien de l’esprit, s’ils devinaient tout cela.",
+      "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir, l. 20–21",
+      "question": "Analysez la proposition subordonnée circonstancielle « s’ils devinaient tout cela ».",
+      "criteres": [
+        [
+          "Délimitation",
+          "s’ils devinaient tout cela"
+        ],
+        [
+          "Subordonnant",
+          "si"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de condition"
+        ],
+        [
+          "Mode et justification",
+          "Indicatif imparfait : hypothèse associée au conditionnel faudrait."
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Système hypothétique si… (alors) : condition et conséquence liées"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Il faudrait que les gens de la lune eussent bien de l’esprit.",
+          "La phrase reste grammaticale, mais l’hypothèse explicite disparaît."
+        ],
+        [
+          "Déplacement",
+          "S’ils devinaient tout cela, il faudrait que les gens de la lune eussent bien de l’esprit.",
+          "La condition peut être antéposée."
+        ],
+        [
+          "Remplacement",
+          "Dans l’hypothèse d’une telle découverte, il faudrait que les gens de la lune eussent bien de l’esprit.",
+          "Le groupe prépositionnel restitue l’hypothèse."
+        ],
+        [
+          "Explicitation du système corrélatif",
+          "S’ils devinaient tout cela, alors il faudrait que les gens de la lune eussent bien de l’esprit.",
+          "Alors explicite le lien entre la condition et sa conséquence ; il n’est pas obligatoire."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-circ-1-03",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "cat": 2,
+      "citation": "Berthe, les yeux sur Octave, le regardait blêmir, la face bouleversée, si changé, qu’il lui faisait peur.",
+      "reference": "Zola, Pot-Bouille, ch. 13",
+      "question": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+      "criteres": [
+        [
+          "Délimitation",
+          "qu’il lui faisait peur"
+        ],
+        [
+          "Subordonnant",
+          "que ; si est l’adverbe intensif corrélatif dans la principale"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de conséquence corrélative"
+        ],
+        [
+          "Mode et justification",
+          "indicatif imparfait : effet présenté comme réel"
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Système corrélatif ou hypothétique : relation entre deux propositions"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Berthe, les yeux sur Octave, le regardait blêmir, la face bouleversée, si changé.",
+          "La phrase peut rester grammaticale, mais la conséquence n’est plus exprimée et le système si… que est rompu."
+        ],
+        [
+          "Déplacement",
+          "Le déplacement de qu’il lui faisait peur en tête est impossible dans cette construction.",
+          "Les deux éléments du système sont interdépendants."
+        ],
+        [
+          "Remplacement",
+          "Pas de remplacement par un CC sans restructurer la phrase.",
+          "La peur résulte du degré de changement d’Octave."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-40",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "cat": 2,
+      "citation": "Ses regards le lendemain, quand il revit Mme de Rênal, étaient singuliers",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+      "question": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+      "criteres": [
+        [
+          "Délimitation",
+          "quand il revit Mme de Rênal"
+        ],
+        [
+          "Subordonnant",
+          "quand"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de temps"
+        ],
+        [
+          "Mode et justification",
+          "indicatif passé simple : fait réalisé"
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Ses regards le lendemain étaient singuliers.",
+          "La principale reste grammaticalement complète."
+        ],
+        [
+          "Déplacement",
+          "Quand il revit Mme de Rênal, ses regards le lendemain étaient singuliers.",
+          "Le déplacement est possible, sous réserve de la ponctuation et du contexte."
+        ],
+        [
+          "Remplacement",
+          "Ses regards le lendemain, lors de sa nouvelle rencontre avec Mme de Rênal, étaient singuliers.",
+          "La rencontre situe les regards."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-41",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "cat": 2,
+      "citation": "Neuf heures trois quarts venaient de sonner à l’horloge du château, sans qu’il eût encore rien osé.",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+      "question": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+      "criteres": [
+        [
+          "Délimitation",
+          "sans qu’il eût encore rien osé"
+        ],
+        [
+          "Subordonnant",
+          "sans que"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de concession (absence du fait attendu)"
+        ],
+        [
+          "Mode et justification",
+          "subjonctif plus-que-parfait : fait attendu mais non réalisé"
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Neuf heures trois quarts venaient de sonner à l’horloge du château.",
+          "La principale reste grammaticalement complète."
+        ],
+        [
+          "Déplacement",
+          "Sans qu’il eût encore rien osé, neuf heures trois quarts venaient de sonner à l’horloge du château.",
+          "Le déplacement est possible, sous réserve de la ponctuation et du contexte."
+        ],
+        [
+          "Remplacement",
+          "Neuf heures trois quarts venaient de sonner à l’horloge du château, malgré son inaction.",
+          "L’heure avance sans que Julien accomplisse le geste attendu."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-42",
+          "exact": true
+        },
+        {
+          "id": "corpus-wp-exp-2-10",
+          "exact": false
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "cat": 2,
+      "citation": "L’affreux combat que le devoir livrait à la timidité était trop pénible, pour qu’il fût en état de rien observer hors lui-même.",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 9",
+      "question": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+      "criteres": [
+        [
+          "Délimitation",
+          "pour qu’il fût en état de rien observer hors lui-même"
+        ],
+        [
+          "Subordonnant",
+          "pour que ; trop est l’adverbe de degré corrélatif dans la principale"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de conséquence corrélative"
+        ],
+        [
+          "Mode et justification",
+          "subjonctif imparfait : conséquence envisagée mais rendue impossible"
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Système corrélatif ou hypothétique : relation entre deux propositions"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "L’affreux combat que le devoir livrait à la timidité était trop pénible.",
+          "La phrase reste grammaticale, mais le seuil et sa conséquence ne sont plus explicitement liés."
+        ],
+        [
+          "Déplacement",
+          "Déplacement impossible en conservant la corrélation.",
+          "Les deux éléments du système sont interdépendants."
+        ],
+        [
+          "Remplacement",
+          "Pas de remplacement par un CC sans reformulation.",
+          "L’intensité du combat empêche Julien d’observer ce qui l’entoure."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-43",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "cat": 2,
+      "citation": "tu liras donc toujours tes maudits livres, pendant que tu es de garde à la scie ?",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 4",
+      "question": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+      "criteres": [
+        [
+          "Délimitation",
+          "pendant que tu es de garde à la scie"
+        ],
+        [
+          "Subordonnant",
+          "pendant que"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de temps (simultanéité), avec opposition contextuelle"
+        ],
+        [
+          "Mode et justification",
+          "indicatif présent : situation effective"
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Tu liras donc toujours tes maudits livres ?",
+          "La principale reste grammaticalement complète."
+        ],
+        [
+          "Déplacement",
+          "Pendant que tu es de garde à la scie, tu liras donc toujours tes maudits livres ?",
+          "Le déplacement est possible, sous réserve de la ponctuation et du contexte."
+        ],
+        [
+          "Remplacement",
+          "Tu liras donc toujours tes maudits livres durant ton service à la scie ?",
+          "La lecture coïncide avec le service, ce qui motive le reproche."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-44",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "cat": 2,
+      "citation": "Il devrait y avoir un arrêt du genre humain, qui défendît qu’on parlât jamais d’éclipses, de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là.",
+      "reference": "Fontenelle, Entretiens sur la pluralité des mondes, second soir",
+      "question": "Analysez la proposition subordonnée circonstancielle « de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là ».",
+      "criteres": [
+        [
+          "Délimitation",
+          "de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là"
+        ],
+        [
+          "Subordonnant",
+          "de peur que"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de but (éviter un résultat)"
+        ],
+        [
+          "Mode et justification",
+          "Subjonctif présent conserve : résultat redouté, non présenté comme réalisé."
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Il devrait y avoir un arrêt du genre humain, qui défendît qu’on parlât jamais d’éclipses.",
+          "La construction reste complète sans le but."
+        ],
+        [
+          "Déplacement dans la relative",
+          "Il devrait y avoir un arrêt du genre humain, qui, de peur que l’on ne conserve la mémoire des sottises qui ont été faites ou dites sur ce chapitre-là, défendît qu’on parlât jamais d’éclipses.",
+          "La circonstancielle peut être placée avant le verbe dont elle précise le but."
+        ],
+        [
+          "Remplacement",
+          "Il devrait y avoir un arrêt du genre humain, qui défendît qu’on parlât jamais d’éclipses pour éviter la conservation du souvenir de ces sottises.",
+          "Le groupe infinitif restitue le but."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-45",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "cat": 2,
+      "citation": "Quand le ciel n’était que cette voûte bleue, où les étoiles étaient clouées, l’univers me paraissait petit et étroit",
+      "reference": "Fontenelle, Entretiens sur la pluralité des mondes, Cinquième Soir",
+      "question": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+      "criteres": [
+        [
+          "Délimitation",
+          "Quand le ciel n’était que cette voûte bleue, où les étoiles étaient clouées"
+        ],
+        [
+          "Subordonnant",
+          "quand"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de temps"
+        ],
+        [
+          "Mode et justification",
+          "indicatif imparfait : ancienne représentation du ciel"
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "L’univers me paraissait petit et étroit.",
+          "La principale reste grammaticalement complète."
+        ],
+        [
+          "Déplacement",
+          "L’univers me paraissait petit et étroit quand le ciel n’était que cette voûte bleue, où les étoiles étaient clouées.",
+          "La circonstancielle initiale devient finale ; sa valeur temporelle est conservée."
+        ],
+        [
+          "Remplacement",
+          "À l’époque de cette représentation du ciel, l’univers me paraissait petit et étroit.",
+          "La relative où les étoiles étaient clouées est incluse dans la circonstancielle."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-rel-7-06",
+          "exact": true
+        },
+        {
+          "id": "corpus-wp-circ-1-04",
+          "exact": false
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "cat": 2,
+      "citation": "Et tu voudrais conter tes contes, et tu bruis / Quand s’ouvrent lentement tes grandes portes noires",
+      "reference": "Rimbaud, Le Buffet, v. 13–14",
+      "question": "Analysez la proposition subordonnée circonstancielle dans cet extrait.",
+      "criteres": [
+        [
+          "Délimitation",
+          "Quand s’ouvrent lentement tes grandes portes noires"
+        ],
+        [
+          "Subordonnant",
+          "quand"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive circonstancielle"
+        ],
+        [
+          "Fonction",
+          "Complément circonstanciel de temps"
+        ],
+        [
+          "Mode et justification",
+          "indicatif présent : situation répétée"
+        ],
+        [
+          "Groupe et comportement syntaxique",
+          "Circonstancielle : suppression, déplacement et remplacement à examiner"
+        ]
+      ],
+      "manipulations": [
+        [
+          "Suppression",
+          "Et tu voudrais conter tes contes, et tu bruis.",
+          "La principale reste grammaticalement complète."
+        ],
+        [
+          "Déplacement",
+          "Quand s’ouvrent lentement tes grandes portes noires, tu bruis.",
+          "Le déplacement est possible, sous réserve de la ponctuation et du contexte."
+        ],
+        [
+          "Remplacement",
+          "Tu bruis à l’ouverture lente de tes grandes portes noires.",
+          "L’ouverture des portes situe le bruit dans le temps."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-47",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "cat": 3,
+      "citation": "Le vert sentier qui nous amenait l’un vers l’autre avait une pente si douce",
+      "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 19–20",
+      "question": "Analysez la proposition subordonnée relative « qui nous amenait l’un vers l’autre » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "qui nous amenait l’un vers l’autre"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "sentier"
+        ],
+        [
+          "Fonction de la relative",
+          "épithète"
+        ],
+        [
+          "Pronom relatif",
+          "qui"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "sujet de amenait"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est intégrée au groupe de son antécédent, sans détachement par une virgule."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Le vert sentier nous amenait l’un vers l’autre.",
+          "Cette reconstruction permet d’identifier la fonction : sujet de amenait."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "Le vert sentier avait une pente si douce.",
+          "La relative précise quel sentier est évoqué."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-rel-3-07",
+          "exact": false
+        },
+        {
+          "id": "corpus-wp-bac-48",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "cat": 3,
+      "citation": "Il a bien fallu que la vanité, le bavardage et la colère vinssent jeter leurs rochers informes sur cette route céleste, qui nous aurait conduits à toi dans un baiser !",
+      "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 21–23",
+      "question": "Analysez la proposition subordonnée relative « qui nous aurait conduits à toi dans un baiser » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "qui nous aurait conduits à toi dans un baiser"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "route"
+        ],
+        [
+          "Fonction de la relative",
+          "apposition"
+        ],
+        [
+          "Pronom relatif",
+          "qui"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "sujet de aurait conduits"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est détachée par la ponctuation et apporte une précision supplémentaire."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Cette route céleste nous aurait conduits à toi dans un baiser.",
+          "Cette reconstruction permet d’identifier la fonction : sujet de aurait conduits."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "Il a bien fallu que la vanité, le bavardage et la colère vinssent jeter leurs rochers informes sur cette route céleste !",
+          "La relative détachée ajoute une information sur la route déjà identifiée."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-49",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "cat": 3,
+      "citation": "Mais Berthe, ayant vu la lettre, se passionnant à l’idée des gifles qu’elle espérait, n’écoutait plus, guettait par un coin de son voile.",
+      "reference": "Zola, Pot-Bouille, ch. 8, l. 8–9",
+      "question": "Analysez la proposition subordonnée relative « qu’elle espérait » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "qu’elle espérait"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "gifles"
+        ],
+        [
+          "Fonction de la relative",
+          "épithète"
+        ],
+        [
+          "Pronom relatif",
+          "qu’"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "COD de espérait"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est intégrée au groupe de son antécédent, sans détachement par une virgule."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Elle espérait des gifles.",
+          "Cette reconstruction permet d’identifier la fonction : COD de espérait."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "Mais Berthe, ayant vu la lettre, se passionnant à l’idée des gifles, n’écoutait plus, guettait par un coin de son voile.",
+          "La relative précise les gifles envisagées."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-50",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 51,
+      "cat": 3,
+      "citation": "Et, tirant un calepin où il inscrivait ses dépenses, en garçon soigneux, il le montra à Théophile.",
+      "reference": "Zola, Pot-Bouille, ch. 8, l. 23–24",
+      "question": "Analysez la proposition subordonnée relative « où il inscrivait ses dépenses » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "où il inscrivait ses dépenses"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "calepin"
+        ],
+        [
+          "Fonction de la relative",
+          "épithète"
+        ],
+        [
+          "Pronom relatif",
+          "où"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "complément circonstanciel de lieu de inscrivait"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est intégrée au groupe de son antécédent, sans détachement par une virgule."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Il inscrivait ses dépenses dans un calepin.",
+          "Cette reconstruction permet d’identifier la fonction : complément circonstanciel de lieu de inscrivait."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "Et, tirant un calepin, en garçon soigneux, il le montra à Théophile.",
+          "La relative caractérise le calepin."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-rel-1-04",
+          "exact": false
+        },
+        {
+          "id": "corpus-wp-bac-51",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 52,
+      "cat": 3,
+      "citation": "Il l’observait comme un ennemi avec lequel il va falloir se battre.",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 1–2",
+      "question": "Analysez la proposition subordonnée relative « avec lequel il va falloir se battre » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "avec lequel il va falloir se battre"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "ennemi"
+        ],
+        [
+          "Fonction de la relative",
+          "épithète"
+        ],
+        [
+          "Pronom relatif",
+          "lequel, précédé de avec"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "Le groupe avec lequel est complément indirect de se battre ; lequel est régi par avec."
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est intégrée au groupe de son antécédent, sans détachement par une virgule."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Il va falloir se battre avec cet ennemi.",
+          "Cette reconstruction permet d’identifier la fonction : complément indirect de se battre (lequel est complément de la préposition avec)."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "Il l’observait comme un ennemi.",
+          "La relative précise l’ennemi ; la préposition avec est conservée."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-rel-3-02",
+          "exact": false
+        },
+        {
+          "id": "corpus-wp-bac-52",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 53,
+      "cat": 3,
+      "citation": "Au moment précis où dix heures sonneront, j’exécuterai ce que, pendant toute la journée, je me suis promis de faire ce soir",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 28–29",
+      "question": "Analysez la proposition subordonnée relative « où dix heures sonneront » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "où dix heures sonneront"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "moment"
+        ],
+        [
+          "Fonction de la relative",
+          "épithète"
+        ],
+        [
+          "Pronom relatif",
+          "où"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "complément circonstanciel de temps de sonneront"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est intégrée au groupe de son antécédent, sans détachement par une virgule."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Dix heures sonneront à ce moment précis.",
+          "Cette reconstruction permet d’identifier la fonction : complément circonstanciel de temps de sonneront."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "Au moment précis, j’exécuterai ce que, pendant toute la journée, je me suis promis de faire ce soir.",
+          "La relative précise le moment ; où exprime ici le temps et non le lieu."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-53",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 54,
+      "cat": 3,
+      "citation": "L’affreux combat que le devoir livrait à la timidité était trop pénible, pour qu’il fût en état de rien observer hors lui-même.",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 25–26",
+      "question": "Analysez la proposition subordonnée relative « que le devoir livrait à la timidité » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "que le devoir livrait à la timidité"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "combat"
+        ],
+        [
+          "Fonction de la relative",
+          "épithète"
+        ],
+        [
+          "Pronom relatif",
+          "que"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "COD de livrait"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est intégrée au groupe de son antécédent, sans détachement par une virgule."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Le devoir livrait cet affreux combat à la timidité.",
+          "Cette reconstruction permet d’identifier la fonction : COD de livrait."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "L’affreux combat était trop pénible, pour qu’il fût en état de rien observer hors lui-même.",
+          "La relative précise le combat ; pour que introduit une circonstancielle et non une relative."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-43",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 55,
+      "cat": 3,
+      "citation": "Tous les fonds de casserole, toutes les vidures de terrine y passèrent, pendant que Lisa s’acharnait sur Berthe et sur Octave, arrachant les mensonges dont ils couvraient la nudité malpropre de l’adultère.",
+      "reference": "Zola, Pot-Bouille, ch. 13, l. 16–18",
+      "question": "Analysez la proposition subordonnée relative « dont ils couvraient la nudité malpropre de l’adultère » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "dont ils couvraient la nudité malpropre de l’adultère"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "mensonges"
+        ],
+        [
+          "Fonction de la relative",
+          "épithète"
+        ],
+        [
+          "Pronom relatif",
+          "dont"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "complément indirect de couvraient (couvrir quelque chose de quelque chose)"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est intégrée au groupe de son antécédent, sans détachement par une virgule."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Ils couvraient la nudité malpropre de l’adultère de mensonges.",
+          "Cette reconstruction permet d’identifier la fonction : complément indirect de couvraient (couvrir quelque chose de quelque chose)."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "Tous les fonds de casserole, toutes les vidures de terrine y passèrent, pendant que Lisa s’acharnait sur Berthe et sur Octave, arrachant les mensonges.",
+          "Dont reprend un complément introduit par de, dépendant du verbe couvrir."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-rel-2-05",
+          "exact": false
+        },
+        {
+          "id": "corpus-wp-rel-5-05",
+          "exact": false
+        },
+        {
+          "id": "corpus-wp-bac-55",
+          "exact": true
+        },
+        {
+          "id": "corpus-wp-exp-2-06",
+          "exact": false
+        },
+        {
+          "id": "corpus-wp-exp-6-01",
+          "exact": false
+        }
+      ]
+    },
+    {
+      "n": 56,
+      "cat": 3,
+      "citation": "Adèle elle-même tapait sur l’ancienne demoiselle de sa dame, dont elle étalait les indispositions, les dessous douteux, les secrets de toilette.",
+      "reference": "Zola, Pot-Bouille, ch. 13, l. 8–10",
+      "question": "Analysez la proposition subordonnée relative « dont elle étalait les indispositions, les dessous douteux, les secrets de toilette » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "dont elle étalait les indispositions, les dessous douteux, les secrets de toilette"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "ancienne demoiselle de sa dame (Berthe)"
+        ],
+        [
+          "Fonction de la relative",
+          "apposition"
+        ],
+        [
+          "Pronom relatif",
+          "dont"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "complément des noms indispositions, dessous et secrets"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est détachée par la ponctuation et apporte une précision supplémentaire."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Elle étalait les indispositions, les dessous douteux, les secrets de toilette de l’ancienne demoiselle de sa dame.",
+          "Cette reconstruction permet d’identifier la fonction : complément des noms indispositions, dessous et secrets."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "Adèle elle-même tapait sur l’ancienne demoiselle de sa dame.",
+          "La relative détachée apporte des précisions sur Berthe."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-rel-8-02",
+          "exact": false
+        },
+        {
+          "id": "corpus-wp-bac-56",
+          "exact": true
+        },
+        {
+          "id": "corpus-wp-exp-2-05",
+          "exact": false
+        }
+      ]
+    },
+    {
+      "n": 57,
+      "cat": 3,
+      "citation": "Rien n’est si beau à se représenter que ce nombre prodigieux de tourbillons, dont le milieu est occupé par un Soleil qui fait tourner des planètes autour de lui.",
+      "reference": "Fontenelle, Entretiens sur la pluralité des mondes, cinquième soir, l. 20–22",
+      "question": "Analysez la proposition subordonnée relative « dont le milieu est occupé par un Soleil qui fait tourner des planètes autour de lui » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "dont le milieu est occupé par un Soleil qui fait tourner des planètes autour de lui"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "tourbillons"
+        ],
+        [
+          "Fonction de la relative",
+          "apposition"
+        ],
+        [
+          "Pronom relatif",
+          "dont"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "complément du nom milieu"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est détachée par la ponctuation et apporte une précision supplémentaire."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Le milieu de ces tourbillons est occupé par un Soleil qui fait tourner des planètes autour de lui.",
+          "Cette reconstruction permet d’identifier la fonction : complément du nom milieu."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "Rien n’est si beau à se représenter que ce nombre prodigieux de tourbillons.",
+          "La relative apposée contient elle-même la relative qui fait tourner des planètes autour de lui."
+        ],
+        [
+          "Analyse de la relative imbriquée",
+          "Un Soleil fait tourner des planètes autour de lui.",
+          "Qui est sujet de fait tourner ; la relative qui fait tourner des planètes autour de lui est épithète de Soleil."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-57",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 58,
+      "cat": 3,
+      "citation": "La présence de Mme Derville permettait à Julien de moins parler et de s’occuper davantage de ce qu’il avait dans la tête.",
+      "reference": "Stendhal, Le Rouge et le Noir, I, 9, l. 6–7",
+      "question": "Analysez la proposition subordonnée relative « qu’il avait dans la tête » et précisez la fonction du pronom relatif.",
+      "criteres": [
+        [
+          "Délimitation",
+          "qu’il avait dans la tête"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "ce (pronom démonstratif neutre)"
+        ],
+        [
+          "Fonction de la relative",
+          "épithète du pronom démonstratif ce ; l’ensemble ce qu’il avait dans la tête forme une relative périphrastique, complément indirect de s’occuper"
+        ],
+        [
+          "Pronom relatif",
+          "qu’"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "COD de avait"
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est intégrée au groupe de son antécédent, sans détachement par une virgule."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement du pronom relatif par son antécédent",
+          "Il avait cela dans la tête.",
+          "Cette reconstruction permet d’identifier la fonction : COD de avait."
+        ],
+        [
+          "Suppression ou remplacement de la relative",
+          "La présence de Mme Derville permettait à Julien de moins parler et de s’occuper davantage de ses préoccupations.",
+          "L’ensemble ce qu’il avait dans la tête est complément de s’occuper, introduit par de."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-58",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 59,
+      "cat": 3,
+      "citation": "Enfin, elle sentit qu’on l’attendait.",
+      "reference": "Zola, Pot-Bouille, ch. 8, l. 9–10",
+      "question": "Analysez la proposition « qu’on l’attendait ». S’agit-il d’une relative ?",
+      "criteres": [
+        [
+          "Délimitation",
+          "qu’on l’attendait"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée conjonctive complétive"
+        ],
+        [
+          "Antécédent",
+          "Aucun"
+        ],
+        [
+          "Fonction de la subordonnée",
+          "COD de sentit"
+        ],
+        [
+          "Mot introducteur",
+          "qu’ : conjonction de subordination"
+        ],
+        [
+          "Fonction du mot introducteur",
+          "Aucune dans la subordonnée"
+        ],
+        [
+          "Justification",
+          "On l’attendait est une proposition complète ; que ne remplace aucun constituant."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Pronominalisation",
+          "Enfin, elle le sentit.",
+          "Le remplace toute la complétive, COD de sentit."
+        ],
+        [
+          "Vérification de la construction interne",
+          "On l’attendait.",
+          "La proposition est complète sans que : ce mot n’a pas de fonction interne."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-59",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "n": 60,
+      "cat": 3,
+      "citation": "Ce Dieu qui nous regarde ne s’en offensera pas ; il veut bien que je t’aime ; il y a quinze ans qu’il le sait.",
+      "reference": "Musset, On ne badine pas avec l’amour, III, 8, l. 25–27",
+      "question": "Analysez « qui nous regarde » et distinguez cette proposition de « que je t’aime ».",
+      "criteres": [
+        [
+          "Délimitation",
+          "qui nous regarde"
+        ],
+        [
+          "Nature",
+          "Proposition subordonnée relative"
+        ],
+        [
+          "Antécédent",
+          "Dieu"
+        ],
+        [
+          "Fonction de la relative",
+          "épithète"
+        ],
+        [
+          "Pronom relatif",
+          "qui"
+        ],
+        [
+          "Fonction du pronom relatif",
+          "Sujet de regarde"
+        ],
+        [
+          "Autre proposition",
+          "que je t’aime : conjonctive complétive COD de veut ; que est une conjonction."
+        ],
+        [
+          "Justification de la fonction de la relative",
+          "La relative est intégrée au groupe de son antécédent, sans détachement par une virgule."
+        ]
+      ],
+      "manipulations": [
+        [
+          "Remplacement de qui",
+          "Ce Dieu nous regarde.",
+          "Qui est sujet du verbe regarde."
+        ],
+        [
+          "Pronominalisation de la complétive",
+          "Il le veut bien.",
+          "Le reprend toute la complétive, COD de veut."
+        ],
+        [
+          "Suppression de la relative",
+          "Ce Dieu ne s’en offensera pas ; il veut bien que je t’aime ; il y a quinze ans qu’il le sait.",
+          "La relative est une expansion intégrée du nom Dieu."
+        ]
+      ],
+      "rapprochements": [
+        {
+          "id": "corpus-wp-bac-60",
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "manips": 124,
+    "criteria": 331,
+    "authors": {
+      "Zola": 18,
+      "Musset": 16,
+      "Marivaux": 5,
+      "Fontenelle": 8,
+      "Stendhal": 12,
+      "Rimbaud": 1
+    },
+    "matches": [
+      {
+        "n": 7,
+        "m": [
+          {
+            "id": "corpus-wp-exp-1-03",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "m": [
+          {
+            "id": "corpus-wp-rel-2-06",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 26,
+        "m": [
+          {
+            "id": "corpus-wp-exp-7-01",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 27,
+        "m": [
+          {
+            "id": "corpus-wp-exp-7-01",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 31,
+        "m": [
+          {
+            "id": "corpus-wp-rel-7-04",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 36,
+        "m": [
+          {
+            "id": "corpus-wp-circ-1-02",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "n": 39,
+        "m": [
+          {
+            "id": "corpus-wp-circ-1-03",
+            "exact": true
+          }
+        ]
+      },
+      {
+        "n": 42,
+        "m": [
+          {
+            "id": "corpus-wp-exp-2-10",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 46,
+        "m": [
+          {
+            "id": "corpus-wp-rel-7-06",
+            "exact": true
+          },
+          {
+            "id": "corpus-wp-circ-1-04",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 48,
+        "m": [
+          {
+            "id": "corpus-wp-rel-3-07",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 51,
+        "m": [
+          {
+            "id": "corpus-wp-rel-1-04",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 52,
+        "m": [
+          {
+            "id": "corpus-wp-rel-3-02",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 55,
+        "m": [
+          {
+            "id": "corpus-wp-rel-2-05",
+            "exact": false
+          },
+          {
+            "id": "corpus-wp-rel-5-05",
+            "exact": false
+          },
+          {
+            "id": "corpus-wp-exp-2-06",
+            "exact": false
+          },
+          {
+            "id": "corpus-wp-exp-6-01",
+            "exact": false
+          }
+        ]
+      },
+      {
+        "n": 56,
+        "m": [
+          {
+            "id": "corpus-wp-rel-8-02",
+            "exact": false
+          },
+          {
+            "id": "corpus-wp-exp-2-05",
+            "exact": false
+          }
+        ]
+      }
+    ]
+  },
+  "index_entrees": 339,
+  "reserves": [
+    "index partiel",
+    "attributions non vérifiées indépendamment",
+    "ambiguïtés sujets 2,3,7,17,56 à revoir",
+    "ne pas divulguer notion en simulation avant réponse"
+  ]
+}
