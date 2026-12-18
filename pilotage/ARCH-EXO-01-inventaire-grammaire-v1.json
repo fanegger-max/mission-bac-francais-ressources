@@ -1526,7 +1526,7 @@
         "validation": "autorisation explicite utilisateur",
         "recette": "6/6",
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice1-original-2026-12-18.html",
-        "etat": "intégré main, déploiement à confirmer",
+        "etat": "intégré, déploiement confirmé",
         "sha": "0d688f541bbb3c57d90fbde8fc55ae7e4c101eb6"
       },
       "interrogation-exercice2.html": {
@@ -1536,7 +1536,7 @@
         "validation": "autorisation explicite utilisateur",
         "recette": "6/6",
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice2-original-2026-12-18.html",
-        "etat": "intégré main, déploiement à confirmer",
+        "etat": "intégré, déploiement confirmé",
         "sha": "303680a6204cd02af320ea75f6d7b28e021d072b"
       },
       "interrogation-exercice4.html": {
@@ -1546,7 +1546,7 @@
         "validation": "autorisation explicite utilisateur",
         "recette": "6/6",
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice4-original-2026-12-18.html",
-        "etat": "intégré main, déploiement à confirmer",
+        "etat": "intégré, déploiement confirmé",
         "sha": "96b0ff219fee6a8508072cef295211c6f9419abf"
       },
       "interrogation-exercice5.html": {
@@ -1556,7 +1556,7 @@
         "validation": "autorisation explicite utilisateur",
         "recette": "6/6",
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice5-original-2026-12-18.html",
-        "etat": "intégré main, déploiement à confirmer",
+        "etat": "intégré, déploiement confirmé",
         "sha": "84865c2054643da2873dfd8a039fe4e5c1d1b245"
       },
       "interrogation-exercice6.html": {
@@ -1566,7 +1566,7 @@
         "validation": "autorisation explicite utilisateur",
         "recette": "6/6",
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice6-original-2026-12-18.html",
-        "etat": "intégré main, déploiement à confirmer",
+        "etat": "intégré, déploiement confirmé",
         "sha": "e69b42da02590cc436abe7acc8046a73fa41499d"
       },
       "interrogation-exercice7.html": {
@@ -1576,7 +1576,7 @@
         "validation": "autorisation explicite utilisateur",
         "recette": "6/6",
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice7-original-2026-12-18.html",
-        "etat": "intégré main, déploiement à confirmer",
+        "etat": "intégré, déploiement confirmé",
         "sha": "4638a8253792a6f740c5ad071f7eae1c2da29c17"
       },
       "interrogation-exercice8.html": {
@@ -1586,7 +1586,7 @@
         "validation": "autorisation explicite utilisateur",
         "recette": "6/6",
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice8-original-2026-12-18.html",
-        "etat": "intégré main, déploiement à confirmer",
+        "etat": "intégré, déploiement confirmé",
         "sha": "d88696308edd9c6053ac1e92ca90f33a50bf18dc"
       }
     },
@@ -1814,11 +1814,45 @@
         "ex3_unchanged": true,
         "deployment": {
           "id": 50227237976,
-          "status": "in_progress",
-          "conclusion": null,
+          "status": "completed",
+          "conclusion": "success",
           "head": "461f0035f5c8cb479f141d06bb8ebac973c71196"
         }
       }
+    },
+    "accords": {
+      "lot": "E.07.A",
+      "source": "accords-grammaticaux/index.html",
+      "sha": "523a5f0cc773c33a96e380dc6aab02cfe9253295",
+      "sections": [
+        {
+          "anchor": "partie-0",
+          "count": 8
+        },
+        {
+          "anchor": "partie-8",
+          "count": 14
+        },
+        {
+          "anchor": "partie-22",
+          "count": 11
+        },
+        {
+          "anchor": "partie-33",
+          "count": 3
+        }
+      ],
+      "phrases": 36,
+      "formes": 39,
+      "etat": "audit, propositions à valider",
+      "anomalies": [
+        "justification hors interface",
+        "bilan tout ou rien avec séparateur",
+        "laissé dormir : variante traditionnelle laissés à accepter",
+        "score premier essai mais correction modifiable",
+        "accords du groupe nominal : certaines formes inchangées"
+      ],
+      "suite": "E.07.B accord sujet-verbe"
     }
   }
 }
