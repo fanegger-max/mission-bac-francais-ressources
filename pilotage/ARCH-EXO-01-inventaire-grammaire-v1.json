@@ -1597,7 +1597,7 @@
         "commit": "75b551dc038f83f8583b15cc10202a47e643fedc",
         "sha": "6d07879aa13100c53a6f2432815457e33abaea80",
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/accords-grammaticaux-original-2026-12-18.html",
-        "etat": "intégré sur main, relecture identique",
+        "etat": "intégré et déployé",
         "bareme": 78,
         "phrases": 36,
         "formes": 39,
@@ -1608,9 +1608,8 @@
           "partie-33"
         ],
         "deploiement": {
-          "id": 50229670890,
-          "status": "in_progress",
-          "conclusion": null
+          "run": 50229670890,
+          "conclusion": "success"
         }
       }
     },
@@ -1951,7 +1950,7 @@
         "commit": "75b551dc038f83f8583b15cc10202a47e643fedc",
         "sha": "6d07879aa13100c53a6f2432815457e33abaea80",
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/accords-grammaticaux-original-2026-12-18.html",
-        "etat": "intégré sur main, relecture identique",
+        "etat": "intégré et déployé",
         "bareme": 78,
         "phrases": 36,
         "formes": 39,
@@ -1962,14 +1961,13 @@
           "partie-33"
         ],
         "deploiement": {
-          "id": 50229670890,
-          "status": "in_progress",
-          "conclusion": null
+          "run": 50229670890,
+          "conclusion": "success"
         }
       }
     },
     "relative8": {
-      "lot": "E.08.H",
+      "lot": "E.08.H bis",
       "source": "relative-exercice8.html",
       "sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd",
       "sujets": 4,
@@ -1982,7 +1980,7 @@
         "références de lignes originales non vérifiées indépendamment",
         "index corpus partiel, mise à jour lors intégration"
       ],
-      "suite": "E.08.H bis recette DOM et déploiement puis brouillon WordPress",
+      "suite": "E.08.I validation navigateur avant autorisation intégration",
       "sujet1": "validé pédagogiquement",
       "sujet2": "corpus original à archiver et remplacer avec accord utilisatrice",
       "presentation": "trois étapes, manipulation ciblée, correction finale",
@@ -2013,6 +2011,23 @@
         "erreurs_isolees": 28,
         "tout_faux": 4,
         "syntaxe": "OK"
+      },
+      "recette_dom": {
+        "parcours_corrects": 4,
+        "reinitialisations": 4,
+        "score_avant": 28,
+        "score_apres": 0,
+        "retour_etape1": "vérifié",
+        "limite": "DOM simulé, parcours négatifs uniquement tests unitaires"
+      },
+      "deploiement": {
+        "run": 50233371899,
+        "conclusion": "success"
+      },
+      "brouillon": {
+        "id": 2847,
+        "status": "draft",
+        "relecture": "identique"
       }
     },
     "regle_autonomie_corpus": {
