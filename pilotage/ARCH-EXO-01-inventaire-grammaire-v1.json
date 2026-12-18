@@ -2085,7 +2085,7 @@
       "regle": "Extraits autonomes, analyse indépendante de la connaissance de l’œuvre ; chapeau pour éclairer le contexte, non pour résoudre artificiellement une ambiguïté grammaticale."
     },
     "banque": {
-      "lot": "E.09.A",
+      "lot": "E.09.C.1",
       "source": "banque-grammaire-bac.html",
       "sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5",
       "sujets": 60,
@@ -2101,7 +2101,18 @@
       "audit_commit": "aa7792820b58d1b580eebb76ec21f2a00b06cb79",
       "rapprochements": 14,
       "etat": "audit source effectué, adaptation à valider",
-      "suite": "E.09.B modèle commun et distinction modes"
+      "suite": "validation sujets interrogation par petits lots",
+      "regles_modele": {
+        "validation": "2026-12-18",
+        "regles": [
+          "accepter réponses elliptiques pertinentes",
+          "distinguer manipulation syntaxique et orthographe hors compétence",
+          "accepter variantes grammaticalement recevables",
+          "leurres ciblés sur compétence évaluée",
+          "autonomie du corpus sans connaissance de l’œuvre",
+          "distinguer justification de portée et de fonction"
+        ]
+      }
     }
   }
 }
