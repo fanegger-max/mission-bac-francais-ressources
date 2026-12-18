@@ -1,0 +1,815 @@
+{
+  "version": "1",
+  "etat": "assemblage partiel : corpus et clés de base, analyses détaillées à compléter",
+  "baremes": {
+    "1": 20,
+    "2": 14,
+    "4": 16,
+    "5": 12,
+    "6": 18,
+    "7": 9,
+    "8": 29
+  },
+  "exercices": [
+    {
+      "n": 1,
+      "sha": "167318069c7d297daff3a189e15421081082df92",
+      "items": [
+        {
+          "citation": "« Veux-tu mon bras pour faire un tour dans le village ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — I, 3",
+          "correction_originale": "Totale : réponse par oui ou non.",
+          "source_html": "<p><strong>1.</strong> « Veux-tu mon bras pour faire un tour dans le village ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — I, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Totale</option><option value=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Totale : réponse par oui ou non.</p>"
+        },
+        {
+          "citation": "« Que peut-il avoir à me dire ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3",
+          "correction_originale": "Partielle : « que » porte sur le contenu des paroles.",
+          "source_html": "<p><strong>2.</strong> « Que peut-il avoir à me dire ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Totale</option><option value=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Partielle : « que » porte sur le contenu des paroles.</p>"
+        },
+        {
+          "citation": "« Cela t’ennuie ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — I, 3",
+          "correction_originale": "Totale : Camille répond « Oui, cela m’ennuie. »",
+          "source_html": "<p><strong>3.</strong> « Cela t’ennuie ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — I, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Totale</option><option value=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Totale : Camille répond « Oui, cela m’ennuie. »</p>"
+        },
+        {
+          "citation": "« À quoi rêvez-vous ? »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "correction_originale": "Partielle : « à quoi » porte sur le contenu des pensées.",
+          "source_html": "<p><strong>4.</strong> « À quoi rêvez-vous ? »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Totale</option><option value=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Partielle : « à quoi » porte sur le contenu des pensées.</p>"
+        },
+        {
+          "citation": "« Pourquoi suis-je si faible ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 8",
+          "correction_originale": "Partielle : « pourquoi » interroge la cause.",
+          "source_html": "<p><strong>5.</strong> « Pourquoi suis-je si faible ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 8</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Totale</option><option value=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Partielle : « pourquoi » interroge la cause.</p>"
+        },
+        {
+          "citation": "« Vous me donnez votre chaîne d’or ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3",
+          "correction_originale": "Totale : confirmation attendue.",
+          "source_html": "<p><strong>6.</strong> « Vous me donnez votre chaîne d’or ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Totale</option><option value=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Totale : confirmation attendue.</p>"
+        },
+        {
+          "citation": "« Qui m’a suivie ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 8",
+          "correction_originale": "Partielle : « qui » interroge l’identité du sujet.",
+          "source_html": "<p><strong>7.</strong> « Qui m’a suivie ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 8</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Totale</option><option value=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Partielle : « qui » interroge l’identité du sujet.</p>"
+        },
+        {
+          "citation": "« l’escalier est chauffé ? »",
+          "reference": "Zola, Pot-Bouille — I",
+          "correction_originale": "Totale : confirmation attendue.",
+          "source_html": "<p><strong>8.</strong> « l’escalier est chauffé ? »</p><p style=\"font-size:.9em;color:#53677e\">Zola, Pot-Bouille — I</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Totale</option><option value=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Totale : confirmation attendue.</p>"
+        },
+        {
+          "citation": "« Vous trouvez-vous mal ? »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "correction_originale": "Totale : réponse par oui ou non.",
+          "source_html": "<p><strong>9.</strong> « Vous trouvez-vous mal ? »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Totale</option><option value=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Totale : réponse par oui ou non.</p>"
+        },
+        {
+          "citation": "« Que faire ? »",
+          "reference": "Zola, Pot-Bouille — XIII",
+          "correction_originale": "Partielle : « que » interroge l’action à accomplir.",
+          "source_html": "<p><strong>10.</strong> « Que faire ? »</p><p style=\"font-size:.9em;color:#53677e\">Zola, Pot-Bouille — XIII</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Totale</option><option value=\"1\">Partielle</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Partielle : « que » interroge l’action à accomplir.</p>"
+        }
+      ],
+      "spec": {
+        "keys": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "reasons": [
+          [
+            "lieu",
+            "confirmation par oui ou non",
+            "identité"
+          ],
+          [
+            "confirmation",
+            "temps",
+            "contenu des paroles"
+          ],
+          [
+            "confirmation par oui ou non",
+            "cause",
+            "durée"
+          ],
+          [
+            "lieu",
+            "objet des pensées",
+            "confirmation"
+          ],
+          [
+            "manière",
+            "degré",
+            "cause"
+          ],
+          [
+            "confirmation du don",
+            "destinataire",
+            "objet donné"
+          ],
+          [
+            "lieu",
+            "identité du sujet",
+            "cause"
+          ],
+          [
+            "température",
+            "manière",
+            "confirmation"
+          ],
+          [
+            "confirmation",
+            "cause",
+            "lieu"
+          ],
+          [
+            "temps",
+            "action à accomplir",
+            "confirmation"
+          ]
+        ],
+        "reasonKeys": [
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "sha": "77b2e5421cb75293ff68d7b1ed4232b216dc3478",
+      "items": [
+        {
+          "citation": "« <strong>Que veut dire cela ?</strong> »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3",
+          "correction_originale": "Directe : mot interrogatif et point d’interrogation.",
+          "source_html": "<p><strong>1.</strong> « <strong>Que veut dire cela ?</strong> »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Directe</option><option value=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Directe : mot interrogatif et point d’interrogation.</p>"
+        },
+        {
+          "citation": "« Je suis curieuse de savoir <strong>ce qu’il lui dit</strong>. »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3",
+          "correction_originale": "Indirecte : dépend de « savoir », sans inversion.",
+          "source_html": "<p><strong>2.</strong> « Je suis curieuse de savoir <strong>ce qu’il lui dit</strong>. »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Directe</option><option value=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Indirecte : dépend de « savoir », sans inversion.</p>"
+        },
+        {
+          "citation": "« <strong>Êtes-vous prêt à écrire ?</strong> »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "correction_originale": "Directe : inversion et point d’interrogation.",
+          "source_html": "<p><strong>3.</strong> « <strong>Êtes-vous prêt à écrire ?</strong> »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Directe</option><option value=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Directe : inversion et point d’interrogation.</p>"
+        },
+        {
+          "citation": "« Il ne sait <strong>ce qu’il fait</strong> ; voyons si cela continuera. »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "correction_originale": "Indirecte : dépend de « sait ».",
+          "source_html": "<p><strong>4.</strong> « Il ne sait <strong>ce qu’il fait</strong> ; voyons si cela continuera. »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Directe</option><option value=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Indirecte : dépend de « sait ».</p>"
+        },
+        {
+          "citation": "« Il ne sait ce qu’il fait ; voyons <strong>si cela continuera</strong>. »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "correction_originale": "Indirecte : introduite par « si », dépend de « voyons ».",
+          "source_html": "<p><strong>5.</strong> « Il ne sait ce qu’il fait ; voyons <strong>si cela continuera</strong>. »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Directe</option><option value=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Indirecte : introduite par « si », dépend de « voyons ».</p>"
+        },
+        {
+          "citation": "« <strong>Est-ce toi, Perdican ?</strong> »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 8",
+          "correction_originale": "Directe : inversion et point d’interrogation.",
+          "source_html": "<p><strong>6.</strong> « <strong>Est-ce toi, Perdican ?</strong> »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 8</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Directe</option><option value=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Directe : inversion et point d’interrogation.</p>"
+        },
+        {
+          "citation": "« <strong>Me demande-t-il un rendez-vous pour y venir causer avec une autre ?</strong> »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3",
+          "correction_originale": "Directe : inversion « demande-t-il » et point d’interrogation.",
+          "source_html": "<p><strong>7.</strong> « <strong>Me demande-t-il un rendez-vous pour y venir causer avec une autre ?</strong> »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Directe</option><option value=\"1\">Indirecte</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Directe : inversion « demande-t-il » et point d’interrogation.</p>"
+        }
+      ],
+      "spec": {
+        "keys": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "reasons": [
+          [
+            "dépend d’un verbe introducteur",
+            "question autonome avec point d’interrogation",
+            "conjonction de subordination"
+          ],
+          [
+            "question autonome",
+            "complète directement curieuse",
+            "dépend de savoir"
+          ],
+          [
+            "question autonome avec inversion",
+            "dépend de écrire",
+            "mot interrogatif"
+          ],
+          [
+            "dépend de voyons",
+            "dépend de sait",
+            "question autonome"
+          ],
+          [
+            "condition",
+            "question autonome",
+            "dépend de voyons et introduit une interrogation"
+          ],
+          [
+            "question autonome avec inversion",
+            "dépend d’un verbe de parole",
+            "subordonnée introduite par ce"
+          ],
+          [
+            "dépend de causer",
+            "question autonome avec inversion",
+            "dépend de venir"
+          ]
+        ],
+        "reasonKeys": [
+          1,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "n": 4,
+      "sha": "7c67d3deabba34b49b9c132e83c1713c0c6929f1",
+      "items": [
+        {
+          "citation": "« Te souviens-tu de nos parties sur le bateau ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — I, 3",
+          "correction_originale": "Soutenu : inversion du sujet tu.",
+          "source_html": "<p><strong>1.</strong> « Te souviens-tu de nos parties sur le bateau ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — I, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Soutenu</option><option value=\"1\">Courant</option><option value=\"2\">Oral ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Soutenu : inversion du sujet tu.</p>"
+        },
+        {
+          "citation": "« Cela t’ennuie ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — I, 3",
+          "correction_originale": "Oral : ordre déclaratif.",
+          "source_html": "<p><strong>2.</strong> « Cela t’ennuie ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — I, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Soutenu</option><option value=\"1\">Courant</option><option value=\"2\">Oral ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Oral : ordre déclaratif.</p>"
+        },
+        {
+          "citation": "« est-ce qu’il ne parlera pas ? »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "correction_originale": "Courant : locution est-ce que.",
+          "source_html": "<p><strong>3.</strong> « est-ce qu’il ne parlera pas ? »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Soutenu</option><option value=\"1\">Courant</option><option value=\"2\">Oral ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Courant : locution est-ce que.</p>"
+        },
+        {
+          "citation": "« Vous me donnez votre chaîne d’or ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3",
+          "correction_originale": "Oral : ordre sujet-verbe.",
+          "source_html": "<p><strong>4.</strong> « Vous me donnez votre chaîne d’or ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Soutenu</option><option value=\"1\">Courant</option><option value=\"2\">Oral ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Oral : ordre sujet-verbe.</p>"
+        },
+        {
+          "citation": "« M’avez-vous abandonnée, ô mon Dieu ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 8",
+          "correction_originale": "Soutenu : inversion avez-vous.",
+          "source_html": "<p><strong>5.</strong> « M’avez-vous abandonnée, ô mon Dieu ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 8</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Soutenu</option><option value=\"1\">Courant</option><option value=\"2\">Oral ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Soutenu : inversion avez-vous.</p>"
+        },
+        {
+          "citation": "« Il la fait asseoir près de lui ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3",
+          "correction_originale": "Oral : ordre déclaratif.",
+          "source_html": "<p><strong>6.</strong> « Il la fait asseoir près de lui ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Soutenu</option><option value=\"1\">Courant</option><option value=\"2\">Oral ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Oral : ordre déclaratif.</p>"
+        },
+        {
+          "citation": "« Avez-vous écrit ? »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "correction_originale": "Soutenu : inversion avez-vous.",
+          "source_html": "<p><strong>7.</strong> « Avez-vous écrit ? »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Soutenu</option><option value=\"1\">Courant</option><option value=\"2\">Oral ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Soutenu : inversion avez-vous.</p>"
+        },
+        {
+          "citation": "« l’escalier est chauffé ? »",
+          "reference": "Zola, Pot-Bouille — I",
+          "correction_originale": "Oral : ordre sujet-verbe.",
+          "source_html": "<p><strong>8.</strong> « l’escalier est chauffé ? »</p><p style=\"font-size:.9em;color:#53677e\">Zola, Pot-Bouille — I</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Soutenu</option><option value=\"1\">Courant</option><option value=\"2\">Oral ou familier</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Oral : ordre sujet-verbe.</p>"
+        }
+      ],
+      "spec": {
+        "keys": [
+          0,
+          2,
+          1,
+          2,
+          0,
+          2,
+          0,
+          2
+        ],
+        "labels": [
+          "Soutenu",
+          "Courant avec est-ce que",
+          "Courant à l’oral, ordre déclaratif"
+        ],
+        "reasons": [
+          "Maintien de l’ordre déclaratif",
+          "Emploi de est-ce que",
+          "Inversion du sujet"
+        ],
+        "reasonKeys": [
+          2,
+          0,
+          1,
+          0,
+          2,
+          0,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "n": 5,
+      "sha": "bfe99ab4130b6dfb7ec8b476e2cb33baddfd3e77",
+      "items": [
+        {
+          "citation": "« Veux-tu mon bras pour faire un tour dans le village ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — I, 3. Perdican cherche à renouer avec Camille.",
+          "correction_originale": "Inviter : il propose une promenade.",
+          "source_html": "<p><strong>1.</strong> « Veux-tu mon bras pour faire un tour dans le village ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — I, 3. Perdican cherche à renouer avec Camille.</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Demander</option><option value=\"1\">Souhaiter / inviter</option><option value=\"2\">Ordonner / inciter à agir</option><option value=\"3\">Déclarer / insister / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Inviter : il propose une promenade.</p>"
+        },
+        {
+          "citation": "« Vous me donnez votre chaîne d’or ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3. Perdican pose sa chaîne sur le cou de Rosette.",
+          "correction_originale": "Demander : Rosette souhaite une confirmation.",
+          "source_html": "<p><strong>2.</strong> « Vous me donnez votre chaîne d’or ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3. Perdican pose sa chaîne sur le cou de Rosette.</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Demander</option><option value=\"1\">Souhaiter / inviter</option><option value=\"2\">Ordonner / inciter à agir</option><option value=\"3\">Déclarer / insister / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Demander : Rosette souhaite une confirmation.</p>"
+        },
+        {
+          "citation": "« Vous ne m’écoutez donc pas ? »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13. Dorante est distrait pendant la dictée.",
+          "correction_originale": "Inciter à agir : Araminte lui reproche son inattention et veut qu’il écoute.",
+          "source_html": "<p><strong>3.</strong> « Vous ne m’écoutez donc pas ? »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13. Dorante est distrait pendant la dictée.</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Demander</option><option value=\"1\">Souhaiter / inviter</option><option value=\"2\">Ordonner / inciter à agir</option><option value=\"3\">Déclarer / insister / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Inciter à agir : Araminte lui reproche son inattention et veut qu’il écoute.</p>"
+        },
+        {
+          "citation": "« Quel songe avons-nous fait, Camille ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 8. Perdican reconnaît leur amour.",
+          "correction_originale": "Insister : question oratoire exprimant leur aveuglement passé.",
+          "source_html": "<p><strong>4.</strong> « Quel songe avons-nous fait, Camille ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 8. Perdican reconnaît leur amour.</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Demander</option><option value=\"1\">Souhaiter / inviter</option><option value=\"2\">Ordonner / inciter à agir</option><option value=\"3\">Déclarer / insister / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Insister : question oratoire exprimant leur aveuglement passé.</p>"
+        },
+        {
+          "citation": "« Et là ? »",
+          "reference": "Zola, Pot-Bouille — I. Octave désigne un appartement dont Campardon n’a pas nommé les habitants.",
+          "correction_originale": "Demander : question elliptique sur l’identité des occupants.",
+          "source_html": "<p><strong>5.</strong> « Et là ? »</p><p style=\"font-size:.9em;color:#53677e\">Zola, Pot-Bouille — I. Octave désigne un appartement dont Campardon n’a pas nommé les habitants.</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Demander</option><option value=\"1\">Souhaiter / inviter</option><option value=\"2\">Ordonner / inciter à agir</option><option value=\"3\">Déclarer / insister / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Demander : question elliptique sur l’identité des occupants.</p>"
+        },
+        {
+          "citation": "« Tu ne veux pas venir voir le sentier par où nous allions à la ferme ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — I, 3. Perdican évoque leur enfance.",
+          "correction_originale": "Inviter : il renouvelle sa proposition et sollicite l’assentiment de Camille.",
+          "source_html": "<p><strong>6.</strong> « Tu ne veux pas venir voir le sentier par où nous allions à la ferme ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — I, 3. Perdican évoque leur enfance.</p><div class=\"response\"><label>Ta réponse <select><option value=\"\">Choisir…</option><option value=\"0\">Demander</option><option value=\"1\">Souhaiter / inviter</option><option value=\"2\">Ordonner / inciter à agir</option><option value=\"3\">Déclarer / insister / affirmer</option></select></label><label>Justification<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Inviter : il renouvelle sa proposition et sollicite l’assentiment de Camille.</p>"
+        }
+      ],
+      "spec": {
+        "keys": [
+          1,
+          0,
+          2,
+          3,
+          0,
+          1
+        ],
+        "reasons": [
+          [
+            "connaître le village",
+            "proposer une promenade",
+            "imposer une promenade"
+          ],
+          [
+            "demander un autre bijou",
+            "reprocher le geste",
+            "confirmer le don"
+          ],
+          [
+            "obtenir son attention",
+            "connaître ses capacités auditives",
+            "interrompre la dictée"
+          ],
+          [
+            "raconter un rêve",
+            "imaginer leur avenir",
+            "souligner leur aveuglement"
+          ],
+          [
+            "entrer dans l’appartement",
+            "identifier les occupants",
+            "admirer l’appartement"
+          ],
+          [
+            "retrouver leur complicité",
+            "localiser le sentier",
+            "exiger un déplacement"
+          ]
+        ],
+        "reasonKeys": [
+          1,
+          2,
+          0,
+          2,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "sha": "839eed877e458ae23314485401b9f3407a2fcc8d",
+      "items": [
+        {
+          "citation": "« Veux-tu mon bras pour faire un tour dans le village ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — I, 3. Amorce : Perdican demande à Camille…",
+          "correction_originale": "Perdican demande à Camille si elle veut son bras pour faire un tour dans le village. Introduction de si, suppression de l’inversion, adaptation de tu et mon. Le point d’interrogation devient un point.",
+          "source_html": "<p><strong>1.</strong> « Veux-tu mon bras pour faire un tour dans le village ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — I, 3. Amorce : Perdican demande à Camille…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Perdican demande à Camille si elle veut son bras pour faire un tour dans le village. Introduction de si, suppression de l’inversion, adaptation de tu et mon. Le point d’interrogation devient un point.</p>"
+        },
+        {
+          "citation": "« Que peut-il avoir à me dire ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3. Amorce : Camille se demande…",
+          "correction_originale": "Camille se demande ce qu’il peut avoir à lui dire. Que devient ce que ; suppression de l’inversion ; me devient lui. Le point d’interrogation devient un point.",
+          "source_html": "<p><strong>2.</strong> « Que peut-il avoir à me dire ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3. Amorce : Camille se demande…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Camille se demande ce qu’il peut avoir à lui dire. Que devient ce que ; suppression de l’inversion ; me devient lui. Le point d’interrogation devient un point.</p>"
+        },
+        {
+          "citation": "« À quoi rêvez-vous ? »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13. Amorce : Araminte demande à Dorante…",
+          "correction_originale": "Araminte demande à Dorante à quoi il rêve. Conservation de à quoi, suppression de l’inversion, adaptation du sujet et du verbe. Le point d’interrogation devient un point.",
+          "source_html": "<p><strong>3.</strong> « À quoi rêvez-vous ? »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13. Amorce : Araminte demande à Dorante…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Araminte demande à Dorante à quoi il rêve. Conservation de à quoi, suppression de l’inversion, adaptation du sujet et du verbe. Le point d’interrogation devient un point.</p>"
+        },
+        {
+          "citation": "« Vous me donnez votre chaîne d’or ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3. Amorce : Rosette demande à Perdican…",
+          "correction_originale": "Rosette demande à Perdican s’il lui donne sa chaîne d’or. Si élidé devant il, adaptation des pronoms et du possessif. Le point d’interrogation devient un point.",
+          "source_html": "<p><strong>4.</strong> « Vous me donnez votre chaîne d’or ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3. Amorce : Rosette demande à Perdican…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Rosette demande à Perdican s’il lui donne sa chaîne d’or. Si élidé devant il, adaptation des pronoms et du possessif. Le point d’interrogation devient un point.</p>"
+        },
+        {
+          "citation": "« Pourquoi suis-je si faible ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 8. Amorce : Camille se demande…",
+          "correction_originale": "Camille se demande pourquoi elle est si faible. Conservation de pourquoi, suppression de l’inversion, adaptation du sujet et du verbe. Le point d’interrogation devient un point.",
+          "source_html": "<p><strong>5.</strong> « Pourquoi suis-je si faible ? »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 8. Amorce : Camille se demande…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Camille se demande pourquoi elle est si faible. Conservation de pourquoi, suppression de l’inversion, adaptation du sujet et du verbe. Le point d’interrogation devient un point.</p>"
+        },
+        {
+          "citation": "« l’escalier est chauffé ? »",
+          "reference": "Zola, Pot-Bouille — I. Amorce : Octave demande à Campardon…",
+          "correction_originale": "Octave demande à Campardon si l’escalier est chauffé. Introduction de si, ordre sujet-verbe conservé. Le point d’interrogation devient un point.",
+          "source_html": "<p><strong>6.</strong> « l’escalier est chauffé ? »</p><p style=\"font-size:.9em;color:#53677e\">Zola, Pot-Bouille — I. Amorce : Octave demande à Campardon…</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Octave demande à Campardon si l’escalier est chauffé. Introduction de si, ordre sujet-verbe conservé. Le point d’interrogation devient un point.</p>"
+        }
+      ],
+      "spec": {
+        "models": [
+          "si elle veut son bras pour faire un tour dans le village",
+          "ce qu’il peut avoir à lui dire",
+          "à quoi il rêve",
+          "s’il lui donne sa chaîne d’or",
+          "pourquoi elle est si faible",
+          "si l’escalier est chauffé"
+        ],
+        "tokens": [
+          [
+            "veut",
+            "mon",
+            "dans",
+            "si",
+            "faire",
+            "tu",
+            "village",
+            "elle",
+            "un",
+            "bras",
+            "est-ce que",
+            "le",
+            "son",
+            "pour",
+            "tour",
+            "veux"
+          ],
+          [
+            "lui",
+            "peut",
+            "que",
+            "avoir",
+            "si",
+            "ce qu’il",
+            "dire",
+            "me",
+            "à",
+            "peut-il",
+            "ce qui"
+          ],
+          [
+            "rêve",
+            "vous",
+            "si",
+            "quoi",
+            "il",
+            "rêvez",
+            "à",
+            "est-ce que",
+            "rêvait"
+          ],
+          [
+            "donne",
+            "votre",
+            "s’il",
+            "d’or",
+            "me",
+            "chaîne",
+            "sa",
+            "donnez",
+            "lui",
+            "est-ce que",
+            "vous",
+            "son"
+          ],
+          [
+            "est",
+            "je",
+            "faible",
+            "pourquoi",
+            "était",
+            "si",
+            "elle",
+            "suis",
+            "comment"
+          ],
+          [
+            "chauffé",
+            "est-il",
+            "si",
+            "l’escalier",
+            "était",
+            "que",
+            "est",
+            "est-ce que"
+          ]
+        ],
+        "keys": [
+          [
+            3,
+            7,
+            0,
+            12,
+            9,
+            13,
+            4,
+            8,
+            14,
+            2,
+            11,
+            6
+          ],
+          [
+            5,
+            1,
+            3,
+            8,
+            0,
+            6
+          ],
+          [
+            6,
+            3,
+            4,
+            0
+          ],
+          [
+            2,
+            8,
+            0,
+            6,
+            5,
+            3
+          ],
+          [
+            3,
+            6,
+            0,
+            5,
+            2
+          ],
+          [
+            2,
+            3,
+            6,
+            0
+          ]
+        ],
+        "punct": "."
+      }
+    },
+    {
+      "n": 7,
+      "sha": "637421c7f669a10088f7bed80c3af6ee8c0eae22",
+      "items": [
+        {
+          "citation": "« Je suis curieuse de savoir ce qu’il lui dit. »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3",
+          "correction_originale": "Que lui dit-il ? Suppression de la principale et de savoir ; ce que devient que ; inversion et point d’interrogation.",
+          "source_html": "<p><strong>1.</strong> « Je suis curieuse de savoir ce qu’il lui dit. »</p><p style=\"font-size:.9em;color:#53677e\">Musset, On ne badine pas avec l’amour — III, 3</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Que lui dit-il ? Suppression de la principale et de savoir ; ce que devient que ; inversion et point d’interrogation.</p>"
+        },
+        {
+          "citation": "« Il ne sait ce qu’il fait »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "correction_originale": "Que fait-il ? Suppression de la principale ; ce que devient que ; inversion et point d’interrogation.",
+          "source_html": "<p><strong>2.</strong> « Il ne sait ce qu’il fait »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Que fait-il ? Suppression de la principale ; ce que devient que ; inversion et point d’interrogation.</p>"
+        },
+        {
+          "citation": "« voyons si cela continuera. »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "correction_originale": "Cela continuera-t-il ? Suppression de voyons et si ; reprise de cela par il dans l’inversion complexe ; t euphonique.",
+          "source_html": "<p><strong>3.</strong> « voyons si cela continuera. »</p><p style=\"font-size:.9em;color:#53677e\">Marivaux, Les Fausses Confidences, II, 13</p><div class=\"response\"><label>Ta transformation<textarea rows=\"3\"></textarea></label><label>Commentaire des changements<textarea rows=\"2\"></textarea></label><p class=\"feedback\" aria-live=\"polite\"></p><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:12px;margin:10px 0\"><summary style=\"color:#53677e;font-weight:600;cursor:pointer\">Afficher la piste de correction</summary><p>Cela continuera-t-il ? Suppression de voyons et si ; reprise de cela par il dans l’inversion complexe ; t euphonique.</p>"
+        }
+      ],
+      "spec": {
+        "models": [
+          "que lui dit-il",
+          "que fait-il",
+          "cela continuera-t-il"
+        ],
+        "tokens": [
+          [
+            "dit-il",
+            "ce que",
+            "lui",
+            "savoir",
+            "que",
+            "il",
+            "dit",
+            "est-ce que",
+            "me",
+            "quoi"
+          ],
+          [
+            "fait",
+            "si",
+            "il",
+            "que",
+            "ne",
+            "ce que",
+            "fait-il",
+            "sait",
+            "quoi"
+          ],
+          [
+            "continuera",
+            "si",
+            "cela",
+            "voyons",
+            "continuera-t-il",
+            "que",
+            "continuait",
+            "est-ce que",
+            "continuera-il"
+          ]
+        ],
+        "keys": [
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "partialKeys": [
+          [
+            [
+              4,
+              2,
+              6,
+              5
+            ]
+          ],
+          [
+            [
+              3,
+              0,
+              2
+            ]
+          ],
+          []
+        ],
+        "punct": "?",
+        "partialScore": 0.5
+      }
+    },
+    {
+      "n": 8,
+      "sha": "3bec3468c627ad63e8ecb1bbe2e5e378ae735f6c",
+      "items": [
+        {
+          "citation": "« Cela ne te ferait pas plaisir de revoir la prairie ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — I, 3",
+          "correction_originale": "L’interrogation permet de poser une question. Ici elle est directe et totale : elle appelle une réponse par oui ou non et se termine par un point d’interrogation. L’ordre sujet-verbe est conservé, ce qui correspond à une tournure orale. La négation « ne… pas » accompagne une invitation de Perdican à retrouver les lieux de leur enfance.",
+          "source_html": "<h3>Sujet 1</h3><p>« Cela ne te ferait pas plaisir de revoir la prairie ? »</p><p>Musset, On ne badine pas avec l’amour — I, 3</p><p><strong>Question :</strong> Analyse l’interrogation.</p><label>Prépare ta réponse orale<textarea rows=\"5\"></textarea></label><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:14px\"><summary style=\"color:#53677e;font-weight:600\">Afficher la piste de correction</summary><table style=\"width:100%;border-collapse:collapse\"><thead><tr><th style=\"background:#e3eefb;border:1px solid #d4dfec;padding:8px\">Critère</th><th style=\"background:#e3eefb;border:1px solid #d4dfec;padding:8px\">Analyse et justification</th></tr></thead><tbody><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Portée</td><td style=\"border:1px solid #d4dfec;padding:8px\">Totale : oui ou non.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Construction</td><td style=\"border:1px solid #d4dfec;padding:8px\">Directe : point d’interrogation ; ordre sujet-verbe conservé.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Niveau de langue</td><td style=\"border:1px solid #d4dfec;padding:8px\">Tournure orale.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Visée</td><td style=\"border:1px solid #d4dfec;padding:8px\">Invitation et recherche d’assentiment.</td></tr></tbody></table><div style=\"background:#e3eefb;border-radius:12px;padding:14px;margin-top:14px\"><p style=\"color:#285c98;font-weight:700\">Réponse rédigée</p><p>L’interrogation permet de poser une question. Ici elle est directe et totale : elle appelle une réponse par oui ou non et se termine par un point d’interrogation. L’ordre sujet-verbe est conservé, ce qui correspond à une tournure orale. La négation « ne… pas » accompagne une invitation de Perdican à retrouver les lieux de leur enfance.</p></div>"
+        },
+        {
+          "citation": "« Nous vois-tu tous les deux, dans la source, appuyés l’un sur l’autre ? »",
+          "reference": "Musset, On ne badine pas avec l’amour — III, 3",
+          "correction_originale": "L’interrogation permet de poser une question. Celle-ci est directe et totale : l’inversion « vois-tu » et le point d’interrogation marquent sa construction et une réponse par oui ou non est possible. L’inversion correspond au niveau soutenu. Perdican attire l’attention de Rosette sur leur reflet tout en cherchant à rendre Camille jalouse.",
+          "source_html": "<h3>Sujet 2</h3><p>« Nous vois-tu tous les deux, dans la source, appuyés l’un sur l’autre ? »</p><p>Musset, On ne badine pas avec l’amour — III, 3</p><p><strong>Question :</strong> Analyse l’interrogation.</p><label>Prépare ta réponse orale<textarea rows=\"5\"></textarea></label><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:14px\"><summary style=\"color:#53677e;font-weight:600\">Afficher la piste de correction</summary><table style=\"width:100%;border-collapse:collapse\"><thead><tr><th style=\"background:#e3eefb;border:1px solid #d4dfec;padding:8px\">Critère</th><th style=\"background:#e3eefb;border:1px solid #d4dfec;padding:8px\">Analyse et justification</th></tr></thead><tbody><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Portée</td><td style=\"border:1px solid #d4dfec;padding:8px\">Totale : oui ou non.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Construction</td><td style=\"border:1px solid #d4dfec;padding:8px\">Directe : inversion vois-tu et point d’interrogation.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Niveau de langue</td><td style=\"border:1px solid #d4dfec;padding:8px\">Soutenu : inversion.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Visée</td><td style=\"border:1px solid #d4dfec;padding:8px\">Attirer l’attention de Rosette et provoquer la jalousie de Camille.</td></tr></tbody></table><div style=\"background:#e3eefb;border-radius:12px;padding:14px;margin-top:14px\"><p style=\"color:#285c98;font-weight:700\">Réponse rédigée</p><p>L’interrogation permet de poser une question. Celle-ci est directe et totale : l’inversion « vois-tu » et le point d’interrogation marquent sa construction et une réponse par oui ou non est possible. L’inversion correspond au niveau soutenu. Perdican attire l’attention de Rosette sur leur reflet tout en cherchant à rendre Camille jalouse.</p></div>"
+        },
+        {
+          "citation": "« Qu’est-ce que cela signifie ? »",
+          "reference": "Marivaux, Les Fausses Confidences, II, 13",
+          "correction_originale": "L’interrogation permet de poser une question. Ici elle est directe et partielle : « qu’est-ce que » porte sur l’information recherchée et relève du niveau courant. La transformation donne : « Araminte demande à Dorante ce que cela signifie. » La tournure interrogative devient « ce que », le point d’interrogation disparaît et la subordonnée est COD de demande.",
+          "source_html": "<h3>Sujet 3</h3><p>« Qu’est-ce que cela signifie ? »</p><p>Marivaux, Les Fausses Confidences, II, 13</p><p><strong>Question :</strong> Analyse puis transforme en commençant par « Araminte demande à Dorante… ».</p><label>Prépare ta réponse orale<textarea rows=\"5\"></textarea></label><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:14px\"><summary style=\"color:#53677e;font-weight:600\">Afficher la piste de correction</summary><table style=\"width:100%;border-collapse:collapse\"><thead><tr><th style=\"background:#e3eefb;border:1px solid #d4dfec;padding:8px\">Critère</th><th style=\"background:#e3eefb;border:1px solid #d4dfec;padding:8px\">Analyse et justification</th></tr></thead><tbody><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Portée</td><td style=\"border:1px solid #d4dfec;padding:8px\">Partielle : porte sur la signification.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Construction</td><td style=\"border:1px solid #d4dfec;padding:8px\">Directe : qu’est-ce que et point d’interrogation.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Niveau de langue</td><td style=\"border:1px solid #d4dfec;padding:8px\">Courant : locution interrogative.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Transformation</td><td style=\"border:1px solid #d4dfec;padding:8px\">Araminte demande à Dorante ce que cela signifie.</td></tr></tbody></table><div style=\"background:#e3eefb;border-radius:12px;padding:14px;margin-top:14px\"><p style=\"color:#285c98;font-weight:700\">Réponse rédigée</p><p>L’interrogation permet de poser une question. Ici elle est directe et partielle : « qu’est-ce que » porte sur l’information recherchée et relève du niveau courant. La transformation donne : « Araminte demande à Dorante ce que cela signifie. » La tournure interrogative devient « ce que », le point d’interrogation disparaît et la subordonnée est COD de demande.</p></div>"
+        },
+        {
+          "citation": "« Vous promettez et jurez de garder à monsieur Auguste Vabre fidélité en toutes choses, comme une fidèle épouse le doit à son époux, selon le commandement de Dieu ? »",
+          "reference": "Zola, Pot-Bouille — VIII",
+          "correction_originale": "L’interrogation permet de poser une question. Celle-ci est directe et totale : Berthe doit répondre par oui ou non. L’ordre sujet-verbe conservé relève d’une tournure orale. Le prêtre demande à Berthe si elle promet et jure de garder à monsieur Auguste Vabre fidélité en toutes choses, comme une fidèle épouse le doit à son époux, selon le commandement de Dieu. Si introduit la subordonnée COD de demande ; vous devient elle et les verbes s’accordent avec ce sujet. Le point d’interrogation disparaît.",
+          "source_html": "<h3>Sujet 4</h3><p>« Vous promettez et jurez de garder à monsieur Auguste Vabre fidélité en toutes choses, comme une fidèle épouse le doit à son époux, selon le commandement de Dieu ? »</p><p>Zola, Pot-Bouille — VIII</p><p><strong>Question :</strong> Analyse puis transforme en interrogation indirecte.</p><label>Prépare ta réponse orale<textarea rows=\"5\"></textarea></label><details hidden style=\"background:#fcf1d0;border-radius:16px;padding:14px\"><summary style=\"color:#53677e;font-weight:600\">Afficher la piste de correction</summary><table style=\"width:100%;border-collapse:collapse\"><thead><tr><th style=\"background:#e3eefb;border:1px solid #d4dfec;padding:8px\">Critère</th><th style=\"background:#e3eefb;border:1px solid #d4dfec;padding:8px\">Analyse et justification</th></tr></thead><tbody><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Portée</td><td style=\"border:1px solid #d4dfec;padding:8px\">Totale : oui ou non.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Construction</td><td style=\"border:1px solid #d4dfec;padding:8px\">Directe : point d’interrogation, ordre déclaratif.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Niveau de langue</td><td style=\"border:1px solid #d4dfec;padding:8px\">Tournure orale malgré le vocabulaire solennel.</td></tr><tr><td style=\"border:1px solid #d4dfec;padding:8px\">Visée</td><td style=\"border:1px solid #d4dfec;padding:8px\">Obtenir l’engagement de Berthe.</td></tr></tbody></table><div style=\"background:#e3eefb;border-radius:12px;padding:14px;margin-top:14px\"><p style=\"color:#285c98;font-weight:700\">Réponse rédigée</p><p>L’interrogation permet de poser une question. Celle-ci est directe et totale : Berthe doit répondre par oui ou non. L’ordre sujet-verbe conservé relève d’une tournure orale. Le prêtre demande à Berthe si elle promet et jure de garder à monsieur Auguste Vabre fidélité en toutes choses, comme une fidèle épouse le doit à son époux, selon le commandement de Dieu. Si introduit la subordonnée COD de demande ; vous devient elle et les verbes s’accordent avec ce sujet. Le point d’interrogation disparaît.</p></div>"
+        }
+      ],
+      "spec": {
+        "subjectMax": [
+          6,
+          6,
+          8,
+          9
+        ],
+        "models": [
+          null,
+          null,
+          "ce que cela signifie",
+          "si elle promet et jure"
+        ],
+        "tokens": [
+          null,
+          null,
+          [
+            "cela",
+            "si",
+            "signifie",
+            "que",
+            "signifiait",
+            "ce que",
+            "qu’est-ce que",
+            "il"
+          ],
+          [
+            "promettez",
+            "elle",
+            "jure",
+            "si",
+            "promet",
+            "vous",
+            "et",
+            "jurez",
+            "que",
+            "promettait"
+          ]
+        ],
+        "keys": [
+          null,
+          null,
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            3,
+            1,
+            4,
+            6,
+            2
+          ]
+        ],
+        "punct": ".",
+        "construction": "Justification de la construction : question autonome et ponctuation, sans confondre avec niveau de langue."
+      }
+    }
+  ]
+}
