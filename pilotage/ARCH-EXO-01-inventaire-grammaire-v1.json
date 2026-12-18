@@ -1546,6 +1546,68 @@
       "bareme": 79,
       "etat": "recette validée, intégré sur main",
       "backup": "pilotage/sauvegardes/ARCH-EXO-01/formes-phrases-original-2026-12-17.html"
+    },
+    "interrogation": {
+      "lot": "E.06.H.1",
+      "validation": "Sept adaptations validées pédagogiquement, exercice 3 conservé",
+      "sauvegardes": [
+        {
+          "n": 1,
+          "ok": true,
+          "sha": "167318069c7d297daff3a189e15421081082df92",
+          "path": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice1-original-2026-12-18.html"
+        },
+        {
+          "n": 2,
+          "ok": true,
+          "sha": "77b2e5421cb75293ff68d7b1ed4232b216dc3478",
+          "path": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice2-original-2026-12-18.html"
+        },
+        {
+          "n": 4,
+          "ok": true,
+          "sha": "7c67d3deabba34b49b9c132e83c1713c0c6929f1",
+          "path": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice4-original-2026-12-18.html"
+        },
+        {
+          "n": 5,
+          "ok": true,
+          "sha": "bfe99ab4130b6dfb7ec8b476e2cb33baddfd3e77",
+          "path": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice5-original-2026-12-18.html"
+        },
+        {
+          "n": 6,
+          "ok": true,
+          "sha": "839eed877e458ae23314485401b9f3407a2fcc8d",
+          "path": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice6-original-2026-12-18.html"
+        },
+        {
+          "n": 7,
+          "ok": true,
+          "sha": "637421c7f669a10088f7bed80c3af6ee8c0eae22",
+          "path": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice7-original-2026-12-18.html"
+        },
+        {
+          "n": 8,
+          "ok": true,
+          "sha": "3bec3468c627ad63e8ecb1bbe2e5e378ae735f6c",
+          "path": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice8-original-2026-12-18.html"
+        }
+      ],
+      "baremes": {
+        "1": 20,
+        "2": 14,
+        "4": 16,
+        "5": 12,
+        "6": 18,
+        "7": 9,
+        "8": 29
+      },
+      "correctifs": [
+        "Trait d’union entre verbe et pronom sujet inversé : demi-point si seule l’orthographe manque, afficher réponse réelle et correction.",
+        "Distinguer autonomie/subordination, ponctuation, portée, niveau de langue et visée. Ordre déclaratif : courant à l’oral, pas nécessairement familier. Harmoniser les exercices."
+      ],
+      "suite": "E.06.H.2 assemblage des données et contrôles"
     }
   }
 }
