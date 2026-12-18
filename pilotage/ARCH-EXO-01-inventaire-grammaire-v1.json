@@ -1588,6 +1588,30 @@
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/interrogation-exercice8-original-2026-12-18.html",
         "etat": "intégré, déploiement confirmé",
         "sha": "d88696308edd9c6053ac1e92ca90f33a50bf18dc"
+      },
+      "accords-grammaticaux/index.html": {
+        "lot": "E.07.H",
+        "date": "2026-12-18",
+        "validation": "autorisation explicite utilisatrice",
+        "recette": "160/160 DOM simulé, 8/8 navigateur",
+        "commit": "75b551dc038f83f8583b15cc10202a47e643fedc",
+        "sha": "6d07879aa13100c53a6f2432815457e33abaea80",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/accords-grammaticaux-original-2026-12-18.html",
+        "etat": "intégré sur main, relecture identique",
+        "bareme": 78,
+        "phrases": 36,
+        "formes": 39,
+        "ancres": [
+          "partie-0",
+          "partie-8",
+          "partie-22",
+          "partie-33"
+        ],
+        "deploiement": {
+          "id": 50229670890,
+          "status": "in_progress",
+          "conclusion": null
+        }
       }
     },
     "regle_non_divulgation": "La consigne indique le résultat attendu sans dévoiler le procédé grammatical à mobiliser ni la propriété à identifier ensuite.",
@@ -1852,7 +1876,7 @@
         "score premier essai mais correction modifiable",
         "accords du groupe nominal : certaines formes inchangées"
       ],
-      "suite": "E.07.H intégration définitive après autorisation explicite",
+      "suite": "E.08.A audit relative-exercice8.html",
       "regle_autocorrection": {
         "validation": "2026-12-18",
         "portee": "quatre parties du module accords",
@@ -1918,6 +1942,30 @@
           "head": "2ab855d029ed865ccdf6d62388c9693bbaeeb65b"
         },
         "prototypeSha": "6d07879aa13100c53a6f2432815457e33abaea80"
+      },
+      "integration": {
+        "lot": "E.07.H",
+        "date": "2026-12-18",
+        "validation": "autorisation explicite utilisatrice",
+        "recette": "160/160 DOM simulé, 8/8 navigateur",
+        "commit": "75b551dc038f83f8583b15cc10202a47e643fedc",
+        "sha": "6d07879aa13100c53a6f2432815457e33abaea80",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/accords-grammaticaux-original-2026-12-18.html",
+        "etat": "intégré sur main, relecture identique",
+        "bareme": 78,
+        "phrases": 36,
+        "formes": 39,
+        "ancres": [
+          "partie-0",
+          "partie-8",
+          "partie-22",
+          "partie-33"
+        ],
+        "deploiement": {
+          "id": 50229670890,
+          "status": "in_progress",
+          "conclusion": null
+        }
       }
     }
   }
