@@ -1607,7 +1607,7 @@
         "Trait d’union entre verbe et pronom sujet inversé : demi-point si seule l’orthographe manque, afficher réponse réelle et correction.",
         "Distinguer autonomie/subordination, ponctuation, portée, niveau de langue et visée. Ordre déclaratif : courant à l’oral, pas nécessairement familier. Harmoniser les exercices."
       ],
-      "suite": "E.06.H.4.B",
+      "suite": "E.06.H.5",
       "recette_H4A": {
         "component_sha": "7bc28bb65ab12c117bfa63773fc7cad3be4842f1",
         "parcours": 7,
@@ -1620,6 +1620,100 @@
         "half": true,
         "method": "DOM simulé, pas navigateur réel",
         "reserve": "Recette négative exhaustive, fidélité des corrections et rendu navigateur à vérifier"
+      },
+      "recette_H4C": {
+        "sha": "343d33e259ca78d26a2308fbed58851d22557dbc",
+        "parcours": [
+          {
+            "n": 1,
+            "good": true,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 1,
+            "good": false,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 2,
+            "good": true,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 2,
+            "good": false,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 4,
+            "good": true,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 4,
+            "good": false,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 5,
+            "good": true,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 5,
+            "good": false,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 6,
+            "good": true,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 6,
+            "good": false,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 7,
+            "good": true,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 7,
+            "good": false,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 8,
+            "good": true,
+            "pass": true,
+            "reset": true
+          },
+          {
+            "n": 8,
+            "good": false,
+            "pass": true,
+            "reset": true
+          }
+        ],
+        "non_divulgation": 2,
+        "retour": 7,
+        "hyphen": 11,
+        "method": "DOM simulé",
+        "reserve": "Rendu navigateur et intégration iframe non testés"
       }
     }
   }
