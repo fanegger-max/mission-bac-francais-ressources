@@ -1,5 +1,5 @@
 # Mission Bac Français — Démarrer ici
-Version 7 — 14 décembre 2026. Point d'entrée documentaire commun. Ne remplace pas les contrats métier, ne confère aucune autorisation technique supplémentaire et ne déclenche aucune action automatiquement.
+Version 8 — 18 décembre 2026. Point d'entrée documentaire commun. Ne remplace pas les contrats métier, ne confère aucune autorisation technique supplémentaire et ne déclenche aucune action automatiquement.
 
 ## 1. Au début de chaque conversation
 Identifier le chantier demandé. Lire les références actuelles ci-dessous et sa fiche métier ; vérifier les versions, branches et derniers lots. Si un document est inaccessible, signaler la limite et ne pas inventer son contenu. Reprendre le dernier lot réellement confirmé, pas simplement le dernier lot annoncé. En cas de divergence, conserver les décisions antérieures et demander arbitrage si nécessaire. Pour « lot suivant », poursuivre le chantier courant, sans changer de périmètre.
