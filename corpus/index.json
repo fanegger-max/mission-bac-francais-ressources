@@ -1,7 +1,7 @@
 {
   "version": 1,
   "statut": "initialisation_partielle",
-  "date": "2026-12-11",
+  "date": "2026-12-18",
   "regles": {
     "identite": "un texte, plusieurs usages",
     "normalisation": "NFKC, minuscules, ponctuation et espaces normalisés; accents conservés",
@@ -4331,7 +4331,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4343,7 +4343,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4355,7 +4355,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4367,7 +4367,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -4389,10 +4389,12 @@
           "supports": [
             "wordpress"
           ],
-          "statut": "publie",
+          "statut": "archive",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd",
+          "archive": "pilotage/sauvegardes/ARCH-EXO-01/relative-exercice8-original-2026-12-18.html",
+          "remplacement": "corpus-wp-rel-8-02-balzac"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4401,10 +4403,12 @@
           "supports": [
             "wordpress"
           ],
-          "statut": "publie",
+          "statut": "archive",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd",
+          "archive": "pilotage/sauvegardes/ARCH-EXO-01/relative-exercice8-original-2026-12-18.html",
+          "remplacement": "corpus-wp-rel-8-02-balzac"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4413,10 +4417,12 @@
           "supports": [
             "wordpress"
           ],
-          "statut": "publie",
+          "statut": "archive",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd",
+          "archive": "pilotage/sauvegardes/ARCH-EXO-01/relative-exercice8-original-2026-12-18.html",
+          "remplacement": "corpus-wp-rel-8-02-balzac"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4425,10 +4431,12 @@
           "supports": [
             "wordpress"
           ],
-          "statut": "publie",
+          "statut": "archive",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd",
+          "archive": "pilotage/sauvegardes/ARCH-EXO-01/relative-exercice8-original-2026-12-18.html",
+          "remplacement": "corpus-wp-rel-8-02-balzac"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -4453,7 +4461,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4465,7 +4473,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4477,7 +4485,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4489,7 +4497,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -4514,7 +4522,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4526,7 +4534,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4538,7 +4546,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         },
         {
           "activite_id": "wp-relative-8",
@@ -4550,7 +4558,7 @@
           "statut": "publie",
           "role": "exercice",
           "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
-          "source_sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd"
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
         }
       ],
       "audit_doublons": "a_verifier"
@@ -12434,6 +12442,68 @@
         }
       ],
       "audit_doublons": "a_verifier"
+    },
+    {
+      "id": "corpus-wp-rel-8-02-balzac",
+      "texte": "Julie, dont les yeux étaient humides […]",
+      "cle_normalisee": "julie dont les yeux étaient humides",
+      "origine": "citation",
+      "source": {
+        "reference": "Balzac, Le Rendez-vous, première partie",
+        "url": "https://fr.wikisource.org/wiki/Le_Rendez-vous_%28Balzac%29/01",
+        "verification": "reference_a_reconfirmer_independamment"
+      },
+      "usages": [
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.identifier",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.antecedent",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.fonction",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
+        },
+        {
+          "activite_id": "wp-relative-8",
+          "competence_id": "grammaire.relatives.fonction_pronom",
+          "question": 2,
+          "supports": [
+            "wordpress"
+          ],
+          "statut": "publie",
+          "role": "exercice",
+          "url": "https://fanegger-max.github.io/mission-bac-exercices/relative-exercice8.html",
+          "source_sha": "8b66ec66a2a9aaea3a98086c0b87c16d09993bad"
+        }
+      ],
+      "audit_doublons": "aucun rapprochement dans les 338 entrées précédentes"
     }
   ],
   "exclusions": [
