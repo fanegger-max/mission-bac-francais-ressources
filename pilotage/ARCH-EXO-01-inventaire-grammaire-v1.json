@@ -1611,6 +1611,22 @@
           "run": 50229670890,
           "conclusion": "success"
         }
+      },
+      "relative-exercice8.html": {
+        "lot": "E.08.J",
+        "date": "2026-12-18",
+        "validation": "autorisation explicite, recette 8/8",
+        "commit": "5e41233d82757182ed90556b9b8c47e3e812fca9",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/relative-exercice8-original-2026-12-18.html",
+        "bareme": 28,
+        "sujets": 4,
+        "index_commit": "7f5e812eb57c9492c5a7e17709b2a415de0bea7d",
+        "deploiement": {
+          "run": 50234045557,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        "etat": "intégré, déploiement à confirmer"
       }
     },
     "regle_non_divulgation": "La consigne indique le résultat attendu sans dévoiler le procédé grammatical à mobiliser ni la propriété à identifier ensuite.",
@@ -1967,20 +1983,21 @@
       }
     },
     "relative8": {
-      "lot": "E.08.I",
+      "lot": "E.08.J",
       "source": "relative-exercice8.html",
       "sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd",
       "sujets": 4,
       "textareas": 4,
       "checkboxes": 12,
-      "etat": "validé, autorisation intégration attendue",
+      "etat": "intégré, déploiement à confirmer",
       "proposition": "délimitation, nature, antécédent, fonction relative, pronom, reconstruction avec leurres, fonction pronom après manipulation",
       "reserves": [
-        "tests DOM et navigateur à effectuer",
-        "références de lignes originales non vérifiées indépendamment",
-        "index corpus partiel, mise à jour lors intégration"
+        "index corpus partiel",
+        "référence Balzac à reconfirmer indépendamment",
+        "numérotation des lignes non vérifiée indépendamment",
+        "WordPress public inchangé"
       ],
-      "suite": "E.08.J intégration après autorisation explicite",
+      "suite": "E.09.A audit banque de grammaire du bac, confirmer déploiement si nécessaire",
       "sujet1": "validé pédagogiquement",
       "sujet2": "corpus original à archiver et remplacer avec accord utilisatrice",
       "presentation": "trois étapes, manipulation ciblée, correction finale",
@@ -2044,6 +2061,22 @@
           "corrections et schémas",
           "score et réinitialisation"
         ]
+      },
+      "integration": {
+        "lot": "E.08.J",
+        "date": "2026-12-18",
+        "validation": "autorisation explicite, recette 8/8",
+        "commit": "5e41233d82757182ed90556b9b8c47e3e812fca9",
+        "backup": "pilotage/sauvegardes/ARCH-EXO-01/relative-exercice8-original-2026-12-18.html",
+        "bareme": 28,
+        "sujets": 4,
+        "index_commit": "7f5e812eb57c9492c5a7e17709b2a415de0bea7d",
+        "deploiement": {
+          "run": 50234045557,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        "etat": "intégré, déploiement à confirmer"
       }
     },
     "regle_autonomie_corpus": {
