@@ -2123,6 +2123,21 @@
         "nuances": "dans la correction; traiter séparément ellipses et pronom interrogatif sujet",
         "bareme": "identification et justification",
         "harmonisation": "exercices interrogation existants à revoir"
+      },
+      "regle_correction_explicit": {
+        "date": "2026-12-18",
+        "portee": "60 sujets de la banque",
+        "exigences": [
+          "score et nombre d’erreurs immédiatement visibles",
+          "regrouper les erreurs sous le score avant le modèle oral",
+          "indiquer numéro et intitulé de chaque question erronée",
+          "réponse élève en rouge avec mention incorrecte",
+          "réponse attendue en vert avec mention explicite",
+          "explication grammaticale spécifique et schéma si pertinent",
+          "bilan des points par critère",
+          "ne pas obliger à remonter dans les questions"
+        ],
+        "etat": "validée pédagogiquement, à implémenter et tester avant intégration"
       }
     },
     "regle_nettoyage_public": {
