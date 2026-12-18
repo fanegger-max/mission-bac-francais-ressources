@@ -1969,23 +1969,32 @@
       }
     },
     "relative8": {
-      "lot": "E.08.A",
+      "lot": "E.08.G",
       "source": "relative-exercice8.html",
       "sha": "8fbf9e217c5c8d5f900a574e83a6a1fd8db585bd",
       "sujets": 4,
       "textareas": 4,
       "checkboxes": 12,
-      "etat": "audit réalisé, adaptation à valider",
+      "etat": "prototype assemblé, syntaxe JS vérifiée, recette à effectuer",
       "proposition": "délimitation, nature, antécédent, fonction relative, pronom, reconstruction avec leurres, fonction pronom après manipulation",
       "reserves": [
-        "antécédent de dont à vérifier dans contexte intégral",
-        "terminologie relative à l’infinitif à distinguer de la subordonnée infinitive",
-        "références de lignes propres aux extraits non vérifiées indépendamment"
+        "contrôle exhaustif index central et référence Balzac à terminer",
+        "numéros de lignes originaux non vérifiés indépendamment",
+        "schémas prototype simplifiés à harmoniser avec aperçus",
+        "recette navigateur et déploiement non vérifiés"
       ],
-      "suite": "E.08.C bis nouveau corpus littéraire à vérifier et valider",
+      "suite": "E.08.H contrôles corpus, parité visuelle, tests automatiques et navigateur",
       "sujet1": "validé pédagogiquement",
       "sujet2": "corpus original à archiver et remplacer avec accord utilisatrice",
-      "presentation": "trois étapes, manipulation ciblée, correction finale"
+      "presentation": "trois étapes, manipulation ciblée, correction finale",
+      "validation_pedagogique": "4 sujets validés 2026-12-18",
+      "backup": "pilotage/sauvegardes/ARCH-EXO-01/relative-exercice8-original-2026-12-18.html",
+      "backup_commit": "a1a5c1c2e34183b705abe747ce0803eb7494efad",
+      "prototype": "laboratoire/arch-exo-011/relative-exercice8-v2.html",
+      "prototype_commit": "16fd610cc088c47878510fb91673a000f4026f08",
+      "prototype_sha": "f4faa6491a3618a1ca22df1f4e00c6e984501e5d",
+      "bareme": 28,
+      "variantes": 7
     },
     "regle_autonomie_corpus": {
       "validation": "2026-12-18",
