@@ -1623,10 +1623,10 @@
         "index_commit": "7f5e812eb57c9492c5a7e17709b2a415de0bea7d",
         "deploiement": {
           "run": 50234045557,
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
-        "etat": "intégré, déploiement à confirmer"
+        "etat": "intégré et déployé"
       }
     },
     "regle_non_divulgation": "La consigne indique le résultat attendu sans dévoiler le procédé grammatical à mobiliser ni la propriété à identifier ensuite.",
@@ -1989,7 +1989,7 @@
       "sujets": 4,
       "textareas": 4,
       "checkboxes": 12,
-      "etat": "intégré, déploiement à confirmer",
+      "etat": "intégré et déployé",
       "proposition": "délimitation, nature, antécédent, fonction relative, pronom, reconstruction avec leurres, fonction pronom après manipulation",
       "reserves": [
         "index corpus partiel",
@@ -2073,16 +2073,35 @@
         "index_commit": "7f5e812eb57c9492c5a7e17709b2a415de0bea7d",
         "deploiement": {
           "run": 50234045557,
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
-        "etat": "intégré, déploiement à confirmer"
+        "etat": "intégré et déployé"
       }
     },
     "regle_autonomie_corpus": {
       "validation": "2026-12-18",
       "portee": "exercices autocorrectifs de grammaire",
       "regle": "Extraits autonomes, analyse indépendante de la connaissance de l’œuvre ; chapeau pour éclairer le contexte, non pour résoudre artificiellement une ambiguïté grammaticale."
+    },
+    "banque": {
+      "lot": "E.09.A",
+      "source": "banque-grammaire-bac.html",
+      "sha": "6b2574d6d82730faa340bd48193d9cbdf6974eb5",
+      "sujets": 60,
+      "repartition": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "criteres_source": 331,
+      "manipulations_source": 124,
+      "audit": "pilotage/ARCH-EXO-01-audit-banque-grammaire-v1.json",
+      "audit_commit": "aa7792820b58d1b580eebb76ec21f2a00b06cb79",
+      "rapprochements": 14,
+      "etat": "audit source effectué, adaptation à valider",
+      "suite": "E.09.B modèle commun et distinction modes"
     }
   }
 }
