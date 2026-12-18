@@ -1852,7 +1852,7 @@
         "score premier essai mais correction modifiable",
         "accords du groupe nominal : certaines formes inchangées"
       ],
-      "suite": "E.07.G.2 consolidation pédagogique puis banc WordPress",
+      "suite": "E.07.G.3 validation navigateur après déploiement",
       "regle_autocorrection": {
         "validation": "2026-12-18",
         "portee": "quatre parties du module accords",
@@ -1892,6 +1892,18 @@
           "consigne générale du bilan à clarifier",
           "rendu navigateur et indépendance simultanée des accordéons non testés"
         ]
+      },
+      "consolidation": {
+        "lot": "E.07.G.2",
+        "commit": "2ab855d029ed865ccdf6d62388c9693bbaeeb65b",
+        "sha": "6d07879aa13100c53a6f2432815457e33abaea80",
+        "nonRegression": "160/160 DOM simulé",
+        "justifications": 39,
+        "options": 117,
+        "wpDraft": 2847,
+        "accordeons": 4,
+        "deploiement": "50229080313 en attente lors du contrôle",
+        "reserve": "recette navigateur requise"
       }
     }
   }
