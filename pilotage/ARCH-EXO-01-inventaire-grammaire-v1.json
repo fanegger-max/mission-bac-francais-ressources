@@ -1607,7 +1607,7 @@
         "Trait d’union entre verbe et pronom sujet inversé : demi-point si seule l’orthographe manque, afficher réponse réelle et correction.",
         "Distinguer autonomie/subordination, ponctuation, portée, niveau de langue et visée. Ordre déclaratif : courant à l’oral, pas nécessairement familier. Harmoniser les exercices."
       ],
-      "suite": "E.06.H.5",
+      "suite": "E.06.H.6 — autorisation explicite avant intégration",
       "recette_H4A": {
         "component_sha": "7bc28bb65ab12c117bfa63773fc7cad3be4842f1",
         "parcours": 7,
@@ -1714,6 +1714,20 @@
         "hyphen": 11,
         "method": "DOM simulé",
         "reserve": "Rendu navigateur et intégration iframe non testés"
+      },
+      "recette_H5": {
+        "date": "2026-12-18",
+        "page": 2847,
+        "controles": 6,
+        "valides": 6,
+        "remarques": "Aucune remarque renseignée",
+        "source": "validation utilisateur explicite des six contrôles",
+        "deployment": {
+          "id": 50226650942,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "f29f561d9da592261dd5b31aa5b3975240929e81"
+        }
       }
     }
   }
