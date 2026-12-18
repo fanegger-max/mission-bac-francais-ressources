@@ -1852,7 +1852,7 @@
         "score premier essai mais correction modifiable",
         "accords du groupe nominal : certaines formes inchangées"
       ],
-      "suite": "E.07.F.2 fidélité pédagogique et corrections visuelles",
+      "suite": "E.07.G.1 recette automatisée et comparaison pédagogique",
       "regle_autocorrection": {
         "validation": "2026-12-18",
         "portee": "quatre parties du module accords",
@@ -1865,17 +1865,18 @@
         ]
       },
       "assemblage": {
-        "lot": "E.07.F",
+        "lot": "E.07.F.2",
         "validation": "quatre aperçus validés explicitement",
         "backup": "pilotage/sauvegardes/ARCH-EXO-01/accords-grammaticaux-original-2026-12-18.html",
         "backupCommit": "9aaa15155e18c39f260ea1b3b91c6546a2e30afc",
         "prototype": "laboratoire/arch-exo-011/accords-grammaticaux-v2.html",
-        "commit": "6f3caf7374514062d14e51424c8c3d5d802675ad",
-        "sha": "ee7214295576183ab0a229fd7fdb7f83b61267e8",
+        "commit": "16e0fb05681da3fb7f64b781f451dbec99340c98",
+        "sha": "7a82f3c51ea72686d21099353f3ee0f54433def1",
         "phrases": 36,
         "formes": 39,
         "bareme": 78,
-        "reserve": "Justifications condensées et schémas génériques : enrichissement et comparaison aux aperçus nécessaires avant recette."
+        "reserve": "Rendu navigateur et comportement non testés ; options de justification condensées par rapport aux aperçus, contrôle de fidélité restant.",
+        "corrections_enrichies": 39
       }
     }
   }
