@@ -866,6 +866,25 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 |---|---|---|---|---|---|
 | A-01 | 19 décembre 2026 | CLASSE-01 (sauvegarde du lot 1) | Consommation mémoire de la sauvegarde chiffrée | Sauvegarde produite en une seule requête : tout le contenu est chargé, compressé, chiffré puis relu en mémoire. Sur la base d'essai gonflée par les campagnes (2 536 comptes fictifs, 31 000 reçus, environ 14 Mo), la limite de 256 Mo a été dépassée une fois en PHP 8.2 (sauvegarde refusée, aucune donnée perdue), puis le second passage a réussi. Sans effet attendu pour 33 élèves sur deux semaines, mais la marge diminue avec les données. | Lot 5 : mesure sur l'hébergement réel (mémoire et durée) ; étude d'une sauvegarde par lots ou en flux. |
 
+## Réserves à lever avant la mise en production
+
+| N° | Date | Chantier | Réserve | Constat | Suite prévue |
+|---|---|---|---|---|---|
+| R-01 | 19 décembre 2026 | CLASSE-01, lot MBF-000 (réserve à la validation) | Non-réattribution des pseudonymes après restauration d'une sauvegarde | Une restauration faite avec une copie antérieure à une suppression, ou à des inscriptions plus récentes, peut rendre libres les numéros correspondants. | Lot 5 : restauration qui ne rend jamais un numéro déjà utilisé ; retrait des pseudonymes qui garde les numéros. À traiter avant la mise en production. |
+| R-02 | 19 décembre 2026 | CLASSE-01, lot MBF-000 | Sauvegardes et restaurations pendant la migration vers MBF-000 | Une copie faite avant l'installation des pseudonymes n'est plus restaurable (tables différentes). | Lot 5 : restauration d'une copie antérieure sans perdre les pseudonymes, ou procédure qui l'évite. À traiter avant la mise en production. |
+| R-03 | 19 décembre 2026 | CLASSE-01, lot MBF-000 | Extension PHP sodium sur l'hébergement réel | Nécessaire au code temporaire de récupération ; absente du PHP d'essai au départ. | Lot 5 : contrôle automatique avant l'ouverture, puis vérification sur l'hébergement réel lors de l'installation. |
+| R-04 | 19 décembre 2026 | CLASSE-01, lot MBF-000 | Énumération des pseudonymes et connexions abusives | Les pseudonymes sont dans une plage connue ; le message d'erreur est le même, mais un compte inconnu pourrait répondre plus vite. | Lot 5 : temps de réponse égalisé, limites par compte et par source vérifiées, documentation. À traiter avant la mise en production. |
+| R-05 | 19 décembre 2026 | CLASSE-01, lot MBF-000 | Correspondance entre pseudonymes et identités réelles | Tenue par l'enseignante hors du site ; aucune consigne écrite. | Lot 5 : consigne de conservation sécurisée, hors du site, et d'effacement en fin d'expérimentation. |
+
+**Traitement au lot 5 (branche `classe/05-recette`, en attente de validation).**
+- R-01 : la restauration garde tous les numéros déjà donnés ; ceux des comptes supprimés ou créés depuis la copie restent pris, sans compte. Le retrait des pseudonymes garde la table des numéros.
+- R-02 : une copie faite avant l'installation des pseudonymes est acceptée ; les pseudonymes donnés depuis sont gardés et réaffichés.
+- R-03 : l'ouverture de l'espace élèves est refusée tant que sodium ne fonctionne pas ; la commande `controle` l'indique. Reste à constater sur l'hébergement réel, lors de l'installation.
+- R-04 : un pseudonyme inconnu coûte le même calcul qu'un mauvais mot de passe ; limites par compte (10) et par source (50) vérifiées.
+- R-05 : consigne écrite dans `CLASSE-01-acces-janvier.md`, section 8.
+
+Preuves : `infra/documentation/CLASSE-01-lot5-resultats.md`. A-01 (mémoire de la sauvegarde) reste à mesurer sur l'hébergement réel lors de l'installation.
+
 ## Améliorations ergonomiques à étudier
 
 Inscrites à la demande de l'enseignante ; aucun développement sans son accord.
