@@ -863,3 +863,14 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 | N° | Date | Chantier | Anomalie ou risque | Constat | Suite prévue |
 |---|---|---|---|---|---|
 | A-01 | 19 décembre 2026 | CLASSE-01 (sauvegarde du lot 1) | Consommation mémoire de la sauvegarde chiffrée | Sauvegarde produite en une seule requête : tout le contenu est chargé, compressé, chiffré puis relu en mémoire. Sur la base d'essai gonflée par les campagnes (2 536 comptes fictifs, 31 000 reçus, environ 14 Mo), la limite de 256 Mo a été dépassée une fois en PHP 8.2 (sauvegarde refusée, aucune donnée perdue), puis le second passage a réussi. Sans effet attendu pour 33 élèves sur deux semaines, mais la marge diminue avec les données. | Lot 5 : mesure sur l'hébergement réel (mémoire et durée) ; étude d'une sauvegarde par lots ou en flux. |
+
+## Améliorations ergonomiques à étudier
+
+Inscrites à la demande de l'enseignante ; aucun développement sans son accord.
+
+| N° | Date | Chantier | Amélioration | Constat dans la version validée | Suite prévue |
+|---|---|---|---|---|---|
+| E-01 | 19 décembre 2026 | CLASSE-01, lot 4 (attribution) | Prévisualisation des exercices avant attribution | Absente. Le formulaire montre le nom des notions et le nombre d'exercices interactifs de chacune, sans aperçu des questions ni des séries. Le contenu exact n'est visible qu'après attribution, dans le détail du travail (liste des activités). | À décider par l'enseignante. |
+| E-02 | 19 décembre 2026 | CLASSE-01, lot 4 (attribution) | Récapitulatif avant confirmation | Absent. Le bouton « Attribuer » crée le travail aussitôt ; la confirmation n'arrive qu'après (« Travail attribué »). En différenciation, trois travaux sont créés en une fois sans récapitulatif. | À décider par l'enseignante. |
+| E-03 | 19 décembre 2026 | CLASSE-01, lot 4 (attribution) | Prévention des doubles attributions accidentelles | Partielle. Après l'envoi, la page est rechargée par redirection : actualiser ne renvoie pas le formulaire. En revanche, un double clic ou un second envoi du même formulaire crée un second travail identique ; aucun avertissement si un travail identique vient d'être donné. | À décider par l'enseignante (bouton désactivé après envoi, jeton d'envoi à usage unique, avertissement). |
+| E-04 | 19 décembre 2026 | CLASSE-01, lot 4 (attribution) | Annulation avant confirmation | Absente, faute d'étape de confirmation (voir E-02). Correction possible après coup : « Retirer ce travail » tant qu'aucun élève ne l'a commencé. | À décider par l'enseignante, avec E-02. |

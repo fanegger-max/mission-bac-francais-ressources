@@ -29,6 +29,7 @@ La remise et la correction des copies sont reportées après le 18 janvier.
 - Sauvegarde : consommation mémoire (anomalie A-01 du registre transversal). Lot 5 : mesure sur l'hébergement réel, étude d'une sauvegarde par lots ou en flux.
 - Résultats de classe : les points des séries interactives viennent du navigateur et peuvent être falsifiés par un élève averti ; les réponses des mini-tests sont accessibles à l'élève connecté. Détail des protections et limites : `documentation/CLASSE-01-securite-resultats.md` (dépôt infrastructure). Séries = indicateurs de travail, jamais des notes.
 - Différenciation : seule la versification a aujourd'hui des exercices publiés en bleu, vert et violet.
+- Attribution des travaux (vérification du 19 décembre) : pas de prévisualisation des exercices, pas de récapitulatif ni d'annulation avant confirmation, prévention partielle des doubles attributions. Inscrit au registre transversal (améliorations E-01 à E-04), sans développement engagé.
 - Validation ergonomique du lot 4 : obtenue le 19 décembre après examen des six parcours (attribution simple, attribution différenciée, création et modification d'un groupe, résultats côté enseignant, réception et réalisation d'un travail, navigation entre espace personnel et espace classe sur ordinateur et téléphone).
 
 ## Décisions de l'enseignante
