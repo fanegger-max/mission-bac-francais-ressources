@@ -1,7 +1,7 @@
 # CLASSE-01 — Essai avec une classe, du 4 au 18 janvier 2027
 
-Date : 18 décembre 2026.
-Statut : **lots 1 et 2 validés avec réserves ; correctif réalisé ; lot 3 remplacé par le lot 3 bis, validé le 19 décembre ; lot 4 révisé en cours ; lot complémentaire « pseudonymes MBF-000 » obligatoire avant janvier.** Rien n'est installé, fusionné ni ouvert aux élèves.
+Date : 19 décembre 2026.
+Statut : **lots 1 et 2 validés avec réserves ; correctif réalisé ; lot 3 remplacé par le lot 3 bis, validé le 19 décembre ; lot 4 révisé réalisé, en attente de validation ; lot complémentaire « pseudonymes MBF-000 » obligatoire avant janvier.** Rien n'est installé, fusionné ni ouvert aux élèves.
 Objectif : faire travailler une classe de 33 élèves avec le moteur de révision relié à l'espace enseignant, sur l'hébergement actuel, sans dépense nouvelle.
 
 | Lot | Contenu | État |
@@ -11,7 +11,7 @@ Objectif : faire travailler une classe de 33 élèves avec le moteur de révisio
 | 2 | Classes, code de classe, approbations, refus, révocation, retrait | Validé le 18 décembre, avec réserves (voir plus bas) ; branche envoyée sur GitHub, non fusionnée |
 | 3 | Suivi : vue de la classe, fiche de l'élève, résultats et progression, acquis et fragilités, synthèse des difficultés | Validé le 19 décembre, puis **à corriger** : il lit les révisions autonomes, ce que la décision du 19 décembre interdit. Branche envoyée, à ne pas installer en l'état |
 | 3 bis | Séparation : stockage propre à l'espace classe, suivi recâblé, accueil à deux espaces, conservation après retrait et effacement | **Validé le 19 décembre.** Branche `classe/03bis-separation` (`91b2e5f`) envoyée sur GitHub, non fusionnée. Lien « Accueil » du moteur reporté dans le pont versionné sur la branche dédiée `classe/03bis-lien-accueil` (`baf2f73`, locale) |
-| 4 révisé | Lecteur de mini-tests indépendant, exercices interactifs dans l'espace classe, attribution à la classe, à un groupe ou à un élève, différenciation bleu, vert et violet, attribution depuis le diagnostic, suivi des activités attribuées, résultats formatifs | **En cours** sur `classe/04-revise` (local) |
+| 4 révisé | Lecteur de mini-tests indépendant, exercices interactifs dans l'espace classe, attribution à la classe, à un groupe ou à un élève, différenciation bleu, vert et violet, attribution depuis le diagnostic, suivi des activités attribuées, résultats formatifs | **Réalisé le 19 décembre, en attente de validation** pédagogique, ergonomique et technique. Branche `classe/04-revise` (`fc60d2f`, locale, non envoyée). Tests sur la version finale : lot 4 103/103, lots 3 bis, 2 et 1 sans régression, PHP 8.2 et 8.4, MariaDB et MySQL ; mutations 9/9. Résultats : `documentation/CLASSE-01-lot4-resultats.md` |
 | P | Pseudonymes automatiques MBF-000 | **Obligatoire avant l'expérimentation de janvier**, lot séparé du lot 4, à faire après sa validation |
 | 5 | Recette globale enseignant et élève | À faire |
 
@@ -46,4 +46,4 @@ La remise et la correction des copies sont reportées après le 18 janvier.
 - Tout chantier qui touche aux résultats, au suivi ou à l'espace enseignant (dont V55, sous la responsabilité de Codex) applique cette séparation.
 - ARCH et INDEX : le suivi utilise les notions du catalogue du moteur. Le référentiel central (grammaire, brouillon) ne les relie à aucune compétence ; les exercices interactifs ont un champ `competences` vide. Le relevé et les pistes à confirmer sont dans `documentation/CLASSE-01-lot3-correspondances.md` (dépôt infrastructure).
 
-Détail dans le dépôt infrastructure, accès autorisé : documents `documentation/CLASSE-01-…`. Branches : `classe/01-protections`, `classe/01-correctif-enregistrement`, `classe/02-rattachement`, `classe/03-suivi` (à ne pas installer en l'état), `classe/separation-espaces` (analyse), `classe/03bis-separation` (local).
+Détail dans le dépôt infrastructure, accès autorisé : documents `documentation/CLASSE-01-…`. Branches : `classe/01-protections`, `classe/01-correctif-enregistrement`, `classe/02-rattachement`, `classe/03-suivi` (à ne pas installer en l'état), `classe/separation-espaces` (analyse), `classe/03bis-separation`, `classe/03bis-lien-accueil` (local), `classe/04-revise` (local).
