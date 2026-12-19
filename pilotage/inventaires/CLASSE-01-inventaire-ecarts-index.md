@@ -1,0 +1,114 @@
+# CLASSE-01 â€” inventaire des Ã©carts de lâ€™index central
+
+RelevÃ© du lot 3 bis, 19 dÃ©cembre 2026. Lecture seule : ni le catalogue du moteur ni lâ€™index central ne sont modifiÃ©s. Ã€ traiter dans le chantier du rÃ©fÃ©rentiel central.
+
+Index lu : corpus/index.json, main f96d220. Moteur lu : apercu/moteur-candidat (copie dont le paquet est construit).
+
+- 82 entrÃ©es dont tous les usages sont Â« espace_enseignant Â» seulement ;
+- **47** dâ€™entre elles figurent pourtant dans le moteur personnel ;
+- **46** usages de ces entrÃ©es nâ€™ont pas de niveau bleu, vert ou violet.
+
+Â« Jumeaux moteur candidats Â» : entrÃ©es de lâ€™index servies par le moteur (support wordpress) avec la mÃªme compÃ©tence, la mÃªme sÃ©rie et le mÃªme numÃ©ro de question (rÃ¨gle ARCH-10) ; ce sont des pistes, pas des liens dÃ©clarÃ©s. Le dÃ©tail complet est dans le fichier JSON voisin.
+
+## 1. Phrases rÃ©servÃ©es Ã  lâ€™espace enseignant prÃ©sentes dans le moteur personnel
+
+| Identifiant | Phrase | Rattachement (activitÃ© / compÃ©tence / sÃ©rie / question) | Moteur : notion et question | Fichiers du moteur | Jumeaux moteur candidats |
+|---|---|---|---|---|---|
+| `corpus-sub-04-verte-02` | Je sais que tu m’attends | phrase-complexe-04 / grammaire.subordonnees.identifier_nature / verte / 2 | Interpréter les champs lexicaux dans un texte (`lexique-champs-lexicaux-interpretation`, `differentiatedPractice.guided[2].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng8` | Les cyclistes, qui avaient soif, firent halte. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[7].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng9` | Un garçon apprenti observait le menuisier. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[8].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng10` | La porte du grenier grinçait. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[9].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng11` | La candidate, satisfaite de son résultat, partit. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[10].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng12` | Le projet de restaurer le moulin enthousiasme les habitants. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[11].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng13` | Une faible lueur éclairait le quai. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[12].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng14` | Le capitaine, marin, connaissait les courants. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[13].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni15` | Le souhait de partir semblait raisonnable. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[14].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-na1` | Le vieux phare de granit, abandonné depuis longtemps, résistait aux tempêtes. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.autonomous[0].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-na2` | Le garçon qui portait un bonnet attendait. Le garçon, qui portait un bonnet, attendait. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.autonomous[1].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-na3` | Le désir de réussir animait Zoé, une élève persévérante. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.autonomous[2].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-na4` | Il rêve de vacances. Les souvenirs de vacances le réjouissent. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.autonomous[3].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-na5` | Les roses parfumées embellissent le jardin. Les roses semblent parfumées. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.autonomous[4].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-na6` | Le train, bondé, quitta la gare de province. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.autonomous[5].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni8` | Les arbres, qui perdaient leurs feuilles, bordaient la route. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[7].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni9` | Le sac en toile est lourd. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[8].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni10` | Elle parle de son voyage. Le récit de son voyage captive ses amis. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[9].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni11` | Un manteau épais protégeait le pêcheur. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[10].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni12` | Le musicien fatigué rangea son instrument. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[11].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni13` | La statue de marbre, imposante, dominait la place. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[12].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni14` | Une femme ingénieure dirigeait le chantier. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[13].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng15` | Les rideaux à rayures masquaient la fenêtre. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[14].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni1` | Une brise fraîche agitait les branches. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[0].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni2` | La cabane de mon oncle domine le lac. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[1].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni3` | Le chat, immobile, guettait une souris. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[2].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni4` | Un homme soucieux de son avenir consulta une conseillère. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[3].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni5` | La crainte de perdre son emploi le préoccupait. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[4].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni6` | Mina, architecte, dessina les plans. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[5].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ni7` | Le chien qui aboie appartient à notre voisin. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.intermediate[6].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng1` | Un sentier sinueux traversait la lande. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[0].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng2` | La boîte en cuivre brillait. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[1].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng3` | Le gardien, inquiet, ferma la grille. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[2].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng4` | Une enfant fière de sa réussite souriait. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[3].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng5` | Le besoin de comprendre grandissait. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[4].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng6` | Léa, une violoniste talentueuse, entra. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[5].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-ng7` | Le village qui surplombe la rivière attire les visiteurs. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.guided[6].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-na7` | Un homme fier de ses enfants, ancien instituteur, habitait ici. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.autonomous[6].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-na8` | La promesse de revenir rassura les enfants qui attendaient. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.autonomous[7].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-na9` | Une boîte en bois précieux reposait sur la table. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.autonomous[8].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-na10` | Le jardinier, heureux de sa récolte, offrit des tomates mûres à sa voisine. | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `differentiatedPractice.autonomous[9].text`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-nom-test-0` | Un ciel limpide nous accueillit | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `nom-test-0`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-nom-test-1` | La clé du coffre a disparu | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `nom-test-1`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-nom-test-2` | Paul, impatient, attend | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `nom-test-2`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-nom-test-3` | L’envie de lire revient | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `nom-test-3`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-nom-test-4` | Les passants qui courent sont pressés | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `nom-test-4`) | `data/catalogue.json` | aucun |
+| `corpus-ens-v55-nom-test-5` | La guide, une historienne, explique le tableau | ens-v55-fonctions-nom / grammaire.expansions.identifier_fonction / â€” / â€” | Les fonctions liées au nom (`les-fonctions-liees-au-nom`, `nom-test-5`) | `data/catalogue.json` | aucun |
+
+## 2. Usages sans niveau de difficultÃ©
+
+| EntrÃ©e | Phrase | ActivitÃ© | CompÃ©tence | Question | Statut | Aussi dans le moteur |
+|---|---|---|---|---|---|---|
+| `corpus-ens-v55-ng8` | Les cyclistes, qui avaient soif, firent halte. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng9` | Un garçon apprenti observait le menuisier. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng10` | La porte du grenier grinçait. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng11` | La candidate, satisfaite de son résultat, partit. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng12` | Le projet de restaurer le moulin enthousiasme les habitants. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng13` | Une faible lueur éclairait le quai. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng14` | Le capitaine, marin, connaissait les courants. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni15` | Le souhait de partir semblait raisonnable. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-na1` | Le vieux phare de granit, abandonné depuis longtemps, résistait aux tempêtes. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-na2` | Le garçon qui portait un bonnet attendait. Le garçon, qui portait un bonnet, attendait. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-na3` | Le désir de réussir animait Zoé, une élève persévérante. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-na4` | Il rêve de vacances. Les souvenirs de vacances le réjouissent. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-na5` | Les roses parfumées embellissent le jardin. Les roses semblent parfumées. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-na6` | Le train, bondé, quitta la gare de province. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni8` | Les arbres, qui perdaient leurs feuilles, bordaient la route. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni9` | Le sac en toile est lourd. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni10` | Elle parle de son voyage. Le récit de son voyage captive ses amis. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni11` | Un manteau épais protégeait le pêcheur. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni12` | Le musicien fatigué rangea son instrument. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni13` | La statue de marbre, imposante, dominait la place. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni14` | Une femme ingénieure dirigeait le chantier. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng15` | Les rideaux à rayures masquaient la fenêtre. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni1` | Une brise fraîche agitait les branches. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni2` | La cabane de mon oncle domine le lac. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni3` | Le chat, immobile, guettait une souris. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni4` | Un homme soucieux de son avenir consulta une conseillère. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni5` | La crainte de perdre son emploi le préoccupait. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni6` | Mina, architecte, dessina les plans. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ni7` | Le chien qui aboie appartient à notre voisin. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng1` | Un sentier sinueux traversait la lande. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng2` | La boîte en cuivre brillait. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng3` | Le gardien, inquiet, ferma la grille. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng4` | Une enfant fière de sa réussite souriait. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng5` | Le besoin de comprendre grandissait. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng6` | Léa, une violoniste talentueuse, entra. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-ng7` | Le village qui surplombe la rivière attire les visiteurs. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-na7` | Un homme fier de ses enfants, ancien instituteur, habitait ici. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-na8` | La promesse de revenir rassura les enfants qui attendaient. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-na9` | Une boîte en bois précieux reposait sur la table. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-na10` | Le jardinier, heureux de sa récolte, offrit des tomates mûres à sa voisine. | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-nom-test-0` | Un ciel limpide nous accueillit | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-nom-test-1` | La clé du coffre a disparu | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-nom-test-2` | Paul, impatient, attend | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-nom-test-3` | L’envie de lire revient | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-nom-test-4` | Les passants qui courent sont pressés | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
+| `corpus-ens-v55-nom-test-5` | La guide, une historienne, explique le tableau | ens-v55-fonctions-nom | grammaire.expansions.identifier_fonction | â€” | archive_prototype | oui |
