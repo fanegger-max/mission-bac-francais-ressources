@@ -1,7 +1,7 @@
 # HEB-01 — Hébergement réel : audit et installation de test
 
 Date : 20 décembre 2026.
-Statut : **HEB-02 validé ; HEB-03 (copie complète du site et preuve de restauration locale) autorisé et en cours.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
+Statut : **HEB-03 (copie complète du site et preuve de restauration locale) réalisé ; en attente de la validation finale de l'enseignante. HEB-04 non engagé.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
 
 Priorité de l'enseignante (20 décembre) : l'hébergement réel passe en premier. La production pédagogique et le référentiel se poursuivent toute l'année et ne sont pas des préalables à l'expérimentation.
 
@@ -49,6 +49,7 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Réserve R-09 inscrite : suppression administrative complète, prérequis avant les élèves réels.
   - Le scénario du 18 janvier présenté dans HEB-02 est provisoire, car l'enseignante prépare MBF-DISS-01.
   - Réserves A-02, R-06, R-07 et R-08 maintenues.
+- **20 décembre — HEB-03 réalisé.** Arrêt pour validation finale ; aucune installation, aucune écriture sur le site ; réserves A-02, R-06, R-07, R-08 et R-09 maintenues.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
@@ -61,3 +62,35 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
 - Aucune installation de MBF.
 - Preuve de restauration dans un environnement local isolé, avec vérification d'intégrité et procédure documentée.
 - Identifiants, secrets et données personnelles jamais déposés ni publiés.
+
+## HEB-03 — résultats (20 décembre)
+
+**Copie, en lecture seule**
+- Identité du serveur vérifiée par l'enseignante depuis un second réseau, puis imposée à chaque connexion.
+- SSH activé puis désactivé par l'enseignante ; la désactivation a été vérifiée.
+- Base de 13 tables : comptes de lignes identiques avant, pendant et après la copie ; export complet.
+- Fichiers propres au site : 776 sur 776 identiques à leur empreinte sur le serveur.
+- Thème actif : 250 fichiers sur 250 identiques.
+- Copie conservée sur l'ordinateur de l'enseignante, sur un disque chiffré, hors synchronisation et hors dépôt.
+
+**Restauration dans un environnement local isolé**
+- Lignes de la base identiques octet pour octet, accents conservés.
+- 127 pages publiques en statut 200, sans erreur PHP ; textes identiques à 95 % ou plus, dont 86 mot pour mot.
+- Médias complets ; quiz et calendrier fonctionnels ; thème Assembler actif.
+
+**Isolement prouvé**
+- Requêtes sortantes et courriels bloqués.
+- Fonctions réseau de PHP indisponibles.
+- Navigateur de test cloisonné.
+
+**Écarts avec le site réel** : tous dus aux composants de la plateforme absents en local (partage, référencement et statistiques de Jetpack, réseau de diffusion des images).
+
+**Corrections apportées en cours de lot**
+- La base doit être copiée en latin1, sans conversion : un premier export converti a été écarté.
+- Les messages du serveur arrivent dans le même flux que la copie : archives et empreintes sont produites séparément.
+- Commandes passées par `cmd /c`.
+- Cœur WordPress local complété.
+
+**Limites**
+- Restauration prouvée en local seulement : une restauration sur le site réel le modifierait.
+- Copie à refaire juste avant HEB-04.
