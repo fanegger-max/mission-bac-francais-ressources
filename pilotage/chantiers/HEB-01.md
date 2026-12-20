@@ -1,7 +1,7 @@
 # HEB-01 — Hébergement réel : audit et installation de test
 
 Date : 20 décembre 2026.
-Statut : **HEB-03 validé le 20 décembre. Principe et périmètre du plan HEB-04 validés ; réponses aux questions de l'enseignante présentées ; installation non autorisée, « accord 2 » non donné.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
+Statut : **HEB-03 validé le 20 décembre. Scénario B validé : R-09 avant HEB-04, puis une seule installation de la version consolidée. R-09 développé et recetté sur sa branche, en attente de validation ; pré-contrôle en lecture seule préparé pour le 21 décembre ; installation non autorisée, « accord 2 » non donné.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
 
 Priorité de l'enseignante (20 décembre) : l'hébergement réel passe en premier. La production pédagogique et le référentiel se poursuivent toute l'année et ne sont pas des préalables à l'expérimentation.
 
@@ -80,6 +80,13 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - **Moteur personnel :** catalogue, parcours de Seconde et de Première, progression, mémorisation et reprise ajoutés explicitement à la recette.
   - **SEC-01 :** fiche ouverte, sans action.
   - Installation non autorisée.
+- **20 décembre — scénario B validé** par l'enseignante. Autorisés : la préparation du pré-contrôle en lecture seule du 21 décembre (SSH activé puis désactivé par elle ; lecture de l'adresse réellement utilisée et de sodium) et le développement de R-09 sur une nouvelle branche, sans modifier la version validée. Points de vigilance ajoutés : suppression complète dans les deux espaces, aucun contournement par WordPress, restaurations de copies antérieures (y compris au-delà de 90 jours), rejeu résistant à une restauration complète avec un registre indépendant de la copie restaurée, données minimales du registre documentées, interruptions et accès concurrents, aucun autre élève touché, rejeu de tous les tests sur la version finale exacte. SEC-01 reste distinct ; réserves maintenues.
+- **20 décembre — R-09 développé et recetté, en attente de validation.** Branche dédiée du dépôt d'infrastructure ; la référence technique validée du lot 5 n'est pas modifiée ; rien de fusionné ni d'installé.
+  - Suppression administrative depuis la page de l'espace élèves ou en ligne de commande ; suppression, retrait et changement de rôle d'un élève refusés par tous les chemins de WordPress.
+  - Registre minimal (numéro du compte, date de création, numéro du pseudonyme, date de suppression), écrit dans la même transaction que la suppression, conservé sans limite, emporté chiffré par chaque sauvegarde MBF ; plus de refus des copies de plus de 90 jours : elles sont acceptées sans faire revenir aucun compte (prouvé à 200 jours).
+  - Rejeu des suppressions après une restauration complète du site, idempotent, sans toucher un compte qui reprendrait le même numéro.
+  - Recette sur la version finale exacte, quatre configurations (PHP 8.2 et 8.4, MariaDB et MySQL) : suite R-09 80/80 partout ; lots 5, MBF-000, 4, 3 bis et 2 entièrement réussis ; lot 1 88/89 avec pseudonymes installés, écart expliqué (numéros de comptes supprimés gardés retirés, voulu) et lot 1 seul 89/89 ; mutations R-09 12/12, lot 5 9/9, MBF-000 9/9, lot 4 12/12 ; contrôle statique 189/189 ; répétition d'installation sur un WordPress neuf conforme.
+  - Une régression d'affichage trouvée par la première campagne a été corrigée avant la recette finale.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
