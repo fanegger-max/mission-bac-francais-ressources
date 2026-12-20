@@ -78,6 +78,18 @@
       "titre": "Essai avec une classe, janvier 2027",
       "statut": "lot_1_a_valider_non_deploye",
       "fiche": "pilotage/chantiers/CLASSE-01.md"
+    },
+    {
+      "id": "REF-COMP",
+      "titre": "Référentiel général MBF : migration V5.5-B → V5.6-B et raccordement",
+      "statut": "mig04_realise_a_valider",
+      "fiche": "pilotage/chantiers/REF-COMP.md"
+    },
+    {
+      "id": "PUB-01",
+      "titre": "Séparation des publications du moteur personnel et de l'espace classe",
+      "statut": "analyse_realisee_developpement_non_autorise",
+      "fiche": "pilotage/chantiers/PUB-01.md"
     }
   ]
 }
