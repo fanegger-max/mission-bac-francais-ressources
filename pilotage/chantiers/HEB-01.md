@@ -1,7 +1,7 @@
 # HEB-01 — Hébergement réel : audit et installation de test
 
 Date : 20 décembre 2026.
-Statut : **HEB-03 validé le 20 décembre. Plan de HEB-04 préparé et présenté ; installation non autorisée.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
+Statut : **HEB-03 validé le 20 décembre. Principe et périmètre du plan HEB-04 validés ; réponses aux questions de l'enseignante présentées ; installation non autorisée, « accord 2 » non donné.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
 
 Priorité de l'enseignante (20 décembre) : l'hébergement réel passe en premier. La production pédagogique et le référentiel se poursuivent toute l'année et ne sont pas des préalables à l'expérimentation.
 
@@ -66,6 +66,20 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
     - suppression des comptes fictifs ;
     - décisions de l'enseignante sur A-02 et R-07 pour un essai familial.
   - Réserves A-02, R-06, R-07, R-08 et R-09 maintenues.
+- **20 décembre — principe et périmètre du plan HEB-04 validés** par l'enseignante : deux espaces dans une seule extension, séparation stricte. Elle a posé sept questions, auxquelles j'ai répondu.
+  - **R-09 :** l'essentiel existe déjà dans le code. La suppression par l'élève est complète et inscrite dans un registre qui empêche une restauration MBF de faire revenir le compte. Il reste à ajouter :
+    - une porte d'entrée administrative qui réutilise ce mécanisme ;
+    - la fermeture du menu Utilisateurs pour les élèves ;
+    - le refus des sauvegardes MBF de plus de 90 jours ;
+    - le rejeu des suppressions après une restauration complète du site.
+
+    Charge estimée : environ 2 jours, puis validation. Aucune dépendance à l'hébergement.
+  - **Recommandation révisée :** R-09 d'abord, puis une seule installation de la version consolidée (scénario B), précédée d'un pré-contrôle en lecture seule. Ce pré-contrôle lit l'adresse réellement utilisée et la présence de sodium.
+  - **Conditions de levée des réserves :** précisées pour chaque étape (installation avec l'espace fermé, comptes fictifs, vrai compte familial, classe).
+  - **Restauration :** la restauration MBF sera démontrée sur le site, sans toucher au public. La restauration complète du site reste prouvée en local seulement, faute de site de préproduction.
+  - **Moteur personnel :** catalogue, parcours de Seconde et de Première, progression, mémorisation et reprise ajoutés explicitement à la recette.
+  - **SEC-01 :** fiche ouverte, sans action.
+  - Installation non autorisée.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
