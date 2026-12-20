@@ -1,7 +1,7 @@
 # HEB-01 — Hébergement réel : audit et installation de test
 
 Date : 20 décembre 2026.
-Statut : **audit réalisé en lecture seule ; plan d'installation préparé, en attente de décision.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune dépense.
+Statut : **audit validé comme base de travail ; HEB-02 (préparation de l'installation) réalisé, résultats présentés, en attente de décision avant HEB-03.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
 
 Priorité de l'enseignante (20 décembre) : l'hébergement réel passe en premier. La production pédagogique et le référentiel se poursuivent toute l'année et ne sont pas des préalables à l'expérimentation.
 
@@ -31,5 +31,16 @@ Première date réaliste de test de l'espace enseignant sur le site : **22 déce
 
 Le rapport détaillé, qui contient des informations d'accès au serveur, reste hors dépôt public.
 
+## HEB-02 — préparation de l'installation (20 décembre)
+- Version `06d45e1` vérifiée (arbre `34f278ae`, intégrité du dépôt) ; paquet reconstruit, **identique fichier par fichier au paquet recetté au lot 5** (170 fichiers, sans tests ni données d'essai).
+- Installation répétée sur un site jetable à l'adresse exacte, en PHP 8.4, déclaration du site par `mu-plugins` comme sur l'hébergement : **88 contrôles sur 88**. Installation, espace fermé, ouverture restreinte à comptes fictifs, fermeture, restauration MBF, cinq niveaux de retour arrière ; pages publiques identiques à chaque étape.
+- Mode fermé vérifié côté serveur : routes non branchées, réponse 503 sans cache ; aucun contenu réservé pour le visiteur, l'abonné, la rédactrice ni l'administratrice, accès directs aux fichiers compris. Espace enseignant refusé à tout autre compte que celui de suivi.
+- Livrés hors dépôt public : fiche d'installation pas à pas, sauvegarde et restauration complètes, retour arrière, protocole « 33 élèves derrière une même adresse » (sans test de charge sur l'hébergement), évaluation de Studio, guide de recette de l'espace enseignant (HEB-05).
+- Studio ne convient pas à la recette MBF (SQLite, adresse locale, refusée par l'extension) ; preuve de restauration à faire dans l'environnement de la répétition.
+- Constats : **H-02**, la suppression d'un compte élève par le menu Utilisateurs de WordPress laisse des données MBF, et une restauration MBF ultérieure le fait revenir (la suppression par l'élève est complète). Consigne posée ; suppression complète par l'enseignante à prévoir avant les élèves réels (développement à autoriser). **H-03**, procédure de retrait complète précisée. A-02 rejoué, inchangé.
+- R-07 maintenue. Aucun compte d'élève réel avant la levée des réserves nécessaires.
+- Recette de l'espace enseignant : classes, inscriptions, acceptation, groupes, attribution, différenciation (versification seulement), résultats existent ; ateliers méthodologiques, travail de dissertation guidé et recueil de productions rédigées n'existent pas dans la version installable.
+
 ## Journal
 - **20 décembre — lot d'audit autorisé et réalisé** en lecture seule. Arrêt pour décision ; aucune installation.
+- **20 décembre — audit validé comme base de travail ; HEB-02 autorisé et réalisé** sur l'ordinateur seulement. Arrêt pour présentation des résultats avant HEB-03.
