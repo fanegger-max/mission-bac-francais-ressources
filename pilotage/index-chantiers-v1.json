@@ -82,14 +82,20 @@
     {
       "id": "REF-COMP",
       "titre": "Référentiel général MBF : migration V5.5-B → V5.6-B et raccordement",
-      "statut": "mig04_realise_a_valider",
+      "statut": "en_attente_mig04_valide_techniquement",
       "fiche": "pilotage/chantiers/REF-COMP.md"
     },
     {
       "id": "PUB-01",
       "titre": "Séparation des publications du moteur personnel et de l'espace classe",
-      "statut": "analyse_realisee_developpement_non_autorise",
+      "statut": "principe_valide_developpement_non_autorise",
       "fiche": "pilotage/chantiers/PUB-01.md"
+    },
+    {
+      "id": "HEB-01",
+      "titre": "Hébergement réel : audit et installation de test",
+      "statut": "audit_realise_installation_non_autorisee",
+      "fiche": "pilotage/chantiers/HEB-01.md"
     }
   ]
 }

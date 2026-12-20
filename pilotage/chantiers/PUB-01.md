@@ -1,7 +1,7 @@
 # PUB-01 — Séparation des publications du moteur personnel et de l'espace classe
 
 Date : 20 décembre 2026.
-Statut : **inscrit le 20 décembre ; analyse réalisée, en attente de décision. Développement non autorisé.** La version technique validée de l'espace classe (`06d45e1`) n'est pas modifiée.
+Statut : **principe architectural validé le 20 décembre (publication distincte pour l'espace classe, protégée côté serveur). Développement non autorisé.** Pas un préalable aux tests à comptes fictifs sur l'hébergement réel (HEB-01). Les anomalies des trois aperçus et des 47 phrases « espace enseignant seulement » doivent être résolues avant l'ouverture aux élèves réels. La version technique validée de l'espace classe (`06d45e1`) n'est pas modifiée.
 
 Origine : constat de REF-COMP (MIG.03, MIG.04). Le moteur personnel et l'espace classe lisent le même fichier de publication des exercices interactifs, et tout élève connecté le reçoit en entier, corrections comprises. Il n'existe donc aucun moyen de diffuser une ressource réservée à la classe sans la transmettre au moteur personnel.
 
@@ -38,3 +38,4 @@ L'analyse détaillée est conservée hors dépôt public, dans le dossier de tra
 
 ## Journal
 - **20 décembre — lot inscrit à la demande de l'enseignante ; analyse seule autorisée.** Analyse réalisée en lecture seule sur `06d45e1`. Arrêt pour décision ; aucun développement.
+- **20 décembre — principe architectural validé ; développement non autorisé.** Les anomalies des aperçus et des 47 phrases sont à résoudre avant l'ouverture aux élèves réels ; R-08 : mini-tests de classe en usage formatif seulement. Anticipation demandée d'une procédure d'importation normalisée des ressources validées (voir règles communes du registre transversal), non développée.
