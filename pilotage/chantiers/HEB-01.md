@@ -1,7 +1,7 @@
 # HEB-01 — Hébergement réel : audit et installation de test
 
 Date : 20 décembre 2026.
-Statut : **HEB-03 (copie complète du site et preuve de restauration locale) réalisé ; en attente de la validation finale de l'enseignante. HEB-04 non engagé.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
+Statut : **HEB-03 validé le 20 décembre. Plan de HEB-04 préparé et présenté ; installation non autorisée.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
 
 Priorité de l'enseignante (20 décembre) : l'hébergement réel passe en premier. La production pédagogique et le référentiel se poursuivent toute l'année et ne sont pas des préalables à l'expérimentation.
 
@@ -50,6 +50,22 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Le scénario du 18 janvier présenté dans HEB-02 est provisoire, car l'enseignante prépare MBF-DISS-01.
   - Réserves A-02, R-06, R-07 et R-08 maintenues.
 - **20 décembre — HEB-03 réalisé.** Arrêt pour validation finale ; aucune installation, aucune écriture sur le site ; réserves A-02, R-06, R-07, R-08 et R-09 maintenues.
+- **20 décembre — HEB-03 validé** dans son périmètre : sauvegarde intègre et restauration locale démontrée, avec ses limites et réserves.
+  - Sur autorisation, suppression de la première copie défectueuse et de l'environnement temporaire de restauration. La sauvegarde valide est conservée intacte et en lecture seule, contrôlée avant et après les suppressions. Scripts, procédures, rapports et preuves sont conservés.
+  - Aucune donnée sensible dans le dépôt public ni dans les dossiers synchronisés. Le laboratoire et le site réel n'ont pas été touchés.
+- **20 décembre — plan de HEB-04 demandé, puis préparé**, sans engager l'installation.
+  - **Objectif de l'enseignante :** premiers essais privés avec sa fille pendant les vacances, une fois levées les réserves nécessaires aux vrais comptes d'élèves.
+  - **Plan :**
+    - 4-A : nouvelle copie complète vérifiée, puis installation de `06d45e1` avec l'espace fermé (« accord 2 ») ;
+    - 4-B : recette complète sur l'hébergement réel avec des comptes fictifs (moteur personnel, espace enseignant, espace classe côté élève, séparation des deux espaces, contrôles R-06), essais de retour arrière, fermeture ;
+    - 4-C : plusieurs appareils, cache, métriques.
+  - **Ensuite, avant tout vrai compte :**
+    - lot R-09, développement soumis à autorisation ;
+    - mise à jour du site vers la version R-09 ;
+    - désactivation de « Laboratoire technique » ;
+    - suppression des comptes fictifs ;
+    - décisions de l'enseignante sur A-02 et R-07 pour un essai familial.
+  - Réserves A-02, R-06, R-07, R-08 et R-09 maintenues.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
