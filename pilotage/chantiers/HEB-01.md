@@ -1,7 +1,7 @@
 # HEB-01 — Hébergement réel : audit et installation de test
 
 Date : 20 décembre 2026.
-Statut : **audit validé comme base de travail ; HEB-02 (préparation de l'installation) réalisé, résultats présentés, en attente de décision avant HEB-03.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
+Statut : **HEB-02 validé ; HEB-03 (copie complète du site et preuve de restauration locale) autorisé et en cours.** Aucune installation, aucune modification du site, de l'abonnement ou des réglages ; aucune fusion ; aucune ouverture ; aucune dépense.
 
 Priorité de l'enseignante (20 décembre) : l'hébergement réel passe en premier. La production pédagogique et le référentiel se poursuivent toute l'année et ne sont pas des préalables à l'expérimentation.
 
@@ -16,7 +16,7 @@ Priorité de l'enseignante (20 décembre) : l'hébergement réel passe en premie
 
 ## Corrections indispensables
 - **Avant les tests à comptes fictifs : aucune.** PUB-01 n'est pas un préalable.
-- **Avant les élèves réels :** aperçus retirés de la publication installée (A-02) ; 47 phrases « espace enseignant seulement » arbitrées et traitées ; extension « Laboratoire technique » désactivée ; R-07 levée ; R-08 annoncée (mini-tests formatifs) ; comptes fictifs supprimés ; essai à plusieurs appareils réussi ; mémoire de sauvegarde mesurée (A-01).
+- **Avant les élèves réels :** suppression administrative complète des comptes élèves (R-09, lot spécifique à autoriser, avec recette complète) ; aperçus retirés de la publication installée (A-02) ; 47 phrases « espace enseignant seulement » arbitrées et traitées ; extension « Laboratoire technique » désactivée ; R-07 levée ; R-08 annoncée (mini-tests formatifs) ; comptes fictifs supprimés ; essai à plusieurs appareils réussi ; mémoire de sauvegarde mesurée (A-01).
 
 ## Lots courts proposés
 | Lot | Contenu | Condition |
@@ -44,3 +44,20 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
 ## Journal
 - **20 décembre — lot d'audit autorisé et réalisé** en lecture seule. Arrêt pour décision ; aucune installation.
 - **20 décembre — audit validé comme base de travail ; HEB-02 autorisé et réalisé** sur l'ordinateur seulement. Arrêt pour présentation des résultats avant HEB-03.
+- **20 décembre — HEB-02 validé ; HEB-03 autorisé.**
+  - Chronologie vérifiée : MBF-000 (`5434777`, puis `1dbaa88`) précède `06d45e1` en ligne directe, et tous les lots validés y sont inclus. Le paquet contient bien les pseudonymes, les classes, le suivi, les travaux et l'accès unique de l'enseignante.
+  - Réserve R-09 inscrite : suppression administrative complète, prérequis avant les élèves réels.
+  - Le scénario du 18 janvier présenté dans HEB-02 est provisoire, car l'enseignante prépare MBF-DISS-01.
+  - Réserves A-02, R-06, R-07 et R-08 maintenues.
+
+## HEB-03 — conditions fixées par l'enseignante
+- Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
+- Vérification préalable des possibilités de l'abonnement :
+  - SSH disponible, désactivé ;
+  - aucune clé SSH ;
+  - sauvegardes de l'hébergeur non consultables ;
+  - export WordPress depuis l'administration, pour le contenu seulement.
+- Aucune dépense ni changement de formule. SSH activé temporairement par l'enseignante, puis désactivé.
+- Aucune installation de MBF.
+- Preuve de restauration dans un environnement local isolé, avec vérification d'intégrité et procédure documentée.
+- Identifiants, secrets et données personnelles jamais déposés ni publiés.
