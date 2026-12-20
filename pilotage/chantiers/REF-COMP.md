@@ -1,13 +1,13 @@
 # REF-COMP — Référentiel général MBF : migration V5.5-B → V5.6-B et raccordement
 
-Date : 19 décembre 2026.
-Statut : **MIG.01 (audit en lecture seule, sauvegarde immuable, plan) réalisé, en attente de validation.** MIG.02 non engagé.
+Date : 20 décembre 2026.
+Statut : **MIG.01 validé le 20 décembre. MIG.02 (conception de la structure V5.6-B) réalisé, en attente de validation du modèle.** MIG.03 non engagé.
 
 Objectif : faire du référentiel général la source pédagogique du catalogue commun, du moteur personnel et de l'espace enseignant, et un outil de pilotage de la production, pour un véritable atelier de différenciation. Le cadre pédagogique permanent de la remédiation, validé le 19 décembre, s'applique à toutes les productions.
 
 | Phase | Contenu | État |
 |---|---|---|
-| A | Migration du classeur (MIG.01 à MIG.10) | MIG.01 réalisé, à valider |
+| A | Migration du classeur (MIG.01 à MIG.10) | MIG.01 validé ; MIG.02 réalisé, à valider |
 | B | Raccordement des productions (RAC.01 à RAC.09) | Non engagé |
 | C | Exploitation technique dans l'espace enseignant | Non engagé |
 | D | Recette intégrée | Non engagé |
@@ -30,3 +30,4 @@ L'audit détaillé, la liste des arbitrages et le plan sont conservés hors dép
 
 ## Journal
 - **19 décembre — chantier ouvert, MIG.01 seul autorisé.** Audit et sauvegarde réalisés en lecture seule. Arrêt pour validation de l'audit et du plan ; MIG.02 non engagé.
+- **20 décembre — MIG.01 validé ; neuf arbitrages rendus ; MIG.02 seul autorisé.** Conception de la structure V5.6-B réalisée sans modifier le classeur ni migrer de données : modèle de données, onglets ajoutés, relations, validations et destinations, méthode de conservation des 121 onglets, exports, étude du périmètre de janvier. Constats : le moteur lit le glossaire à une version antérieure (891 entrées contre 1 218 ; 327 ajouts lexicaux, aucune suppression) ; aucun terme grammatical des remédiations n'existe dans le glossaire ; une liste provisoire d'identifiants de compétences grammaticales (eferentiels/grammaire-brouillon-v1.json) est à rapprocher des codes permanents pour éviter une nomenclature parallèle. Neuf arbitrages complémentaires. Arrêt pour validation du modèle ; MIG.03 non engagé.
