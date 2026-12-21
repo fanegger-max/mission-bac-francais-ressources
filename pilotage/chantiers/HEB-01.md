@@ -141,6 +141,10 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
    - Non vérifiés : freinage des mots de passe par appareil, récupération et changement de mot de passe, mémorisation et parcours, plusieurs appareils simultanés, désactivation de l'extension sur le site. R-06 n'est levée qu'en partie.
 - **21 décembre — 4-B validé par l'enseignante**, points non vérifiés maintenus en réserve. Espaces fermés. Toute nouvelle ouverture, même avec comptes fictifs, demande un nouvel accord.
 - **21 décembre — accord donné pour une seconde séance avec les seuls comptes fictifs**, y compris une désactivation puis réactivation de l'extension, espace fermé. But : essayer les points restés en réserve. Espaces refermés à l'issue.
+- **21 décembre — seconde séance réalisée, espaces refermés, validation attendue.**
+   - **Défaut D-01, bloquant avant tout élève réel :** dans le moteur personnel, un mini-test terminé ne peut plus être refait une fois la page rechargée ; un mini-test repris après rechargement n'est pas enregistré dans les résultats du compte. Aucun résultat enregistré n'est perdu ; mini-tests de classe non touchés. Correction proposée (R-12), non engagée.
+   - Conformes : blocage des mots de passe par compte, connexions internet distinguées, changement et récupération de mot de passe, travail donné à un groupe, refus de la fiche d'un élève hors classe, désactivation et réactivation de l'extension, restauration sans affichage de la phrase secrète.
+   - Reste non vérifié : révision « à revoir » (dépend de D-01), charge d'une classe entière, tâche horaire sur plusieurs jours.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
