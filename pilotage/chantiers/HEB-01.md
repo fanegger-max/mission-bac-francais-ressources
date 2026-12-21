@@ -134,6 +134,7 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Outils temporaires effacés, SSH désactivé et vérifié.
   - Constat : le cache de l'hébergeur garde un temps les adresses consultées avant l'activation (ancienne page d'accueil, sans fuite).
   - **Ouverture avec comptes fictifs (4-B) : accord séparé requis.**
+- **21 décembre — 4-A validé par l'enseignante ; accord donné pour 4-B** : ouverture strictement réservée aux essais avec comptes fictifs, sans élève réel ni inscription publique. Vérifications demandées : cache, tâches programmées, encodage des textes, conservation des résultats, séparation des deux espaces. Espaces refermés à l'issue, dans l'attente de sa validation. Aucun développement, sauf problème à corriger.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
