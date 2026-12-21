@@ -140,6 +140,7 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
    - À faire avant toute vraie ouverture : vider le cache de l'hébergeur, qui gardait d'anciennes pages.
    - Non vérifiés : freinage des mots de passe par appareil, récupération et changement de mot de passe, mémorisation et parcours, plusieurs appareils simultanés, désactivation de l'extension sur le site. R-06 n'est levée qu'en partie.
 - **21 décembre — 4-B validé par l'enseignante**, points non vérifiés maintenus en réserve. Espaces fermés. Toute nouvelle ouverture, même avec comptes fictifs, demande un nouvel accord.
+- **21 décembre — accord donné pour une seconde séance avec les seuls comptes fictifs**, y compris une désactivation puis réactivation de l'extension, espace fermé. But : essayer les points restés en réserve. Espaces refermés à l'issue.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.

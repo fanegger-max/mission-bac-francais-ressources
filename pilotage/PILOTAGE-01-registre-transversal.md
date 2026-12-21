@@ -887,6 +887,7 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **21 décembre — HEB-01 : 4-A validé ; accord 4-B donné** (comptes fictifs seulement, sans élève réel ni inscription publique ; refermer à l'issue).
 - **21 décembre — HEB-01 : 4-B réalisé avec comptes fictifs, espaces refermés, validation attendue.** Aucun défaut de MBF constaté ; cache de l'hébergeur à vider avant toute vraie ouverture ; plusieurs points non vérifiés, R-06 levée en partie.
 - **21 décembre — HEB-01 : 4-B validé**, points non vérifiés maintenus en réserve ; espaces fermés, nouvelle ouverture soumise à accord.
+- **21 décembre — HEB-01 : accord pour une seconde séance** (comptes fictifs seulement, désactivation et réactivation de l'extension comprises ; refermer à l'issue).
 
 ## Anomalies et risques ouverts
 
