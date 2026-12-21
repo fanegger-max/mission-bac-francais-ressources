@@ -127,6 +127,13 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Répétition de l'installation sur un site jetable en latin1 : 90/90, retour arrière compris.
   - Avant une nouvelle tentative de 4-A : validation de R-11, nouvelle copie complète du site, confirmation explicite de l'enseignante. L'ouverture (4-B) reste soumise à un accord séparé.
 - **21 décembre — R-11 validé par l'enseignante (`7c96cc1`) et choisi pour l'installation réelle.** Reprise de 4-A autorisée dans le périmètre de l'accord 2 : nouvelle copie complète et vérification d'abord ; espace fermé. 4-B soumis à un accord séparé. Aucun développement complémentaire demandé.
+- **21 décembre — HEB-04, 4-A réalisé : R-11 installé sur le site réel, espace élèves FERMÉ.**
+  - Nouvelle copie complète vérifiée et restaurée en local (point de retour à 15 h 11) ; fichiers envoyés identiques au paquet.
+  - Extension active, 21 tables MBF en latin1 (version 7), classes, pseudonymes, une seule enseignante autorisée ; rien ne manque pour ouvrir.
+  - Pages publiques inchangées ; routes MBF fermées ; accès directs refusés ; sauvegarde MBF chiffrée faite juste après.
+  - Outils temporaires effacés, SSH désactivé et vérifié.
+  - Constat : le cache de l'hébergeur garde un temps les adresses consultées avant l'activation (ancienne page d'accueil, sans fuite).
+  - **Ouverture avec comptes fictifs (4-B) : accord séparé requis.**
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
