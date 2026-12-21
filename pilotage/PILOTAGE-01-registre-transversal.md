@@ -881,6 +881,7 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **21 décembre — HEB-01 : pré-contrôle de l'hébergement fait (lecture seule, SSH désactivé ensuite et vérifié).** Rien ne bloque l'installation : adresse conforme, production, sodium, transactions, mémoire PHP 512 Mo, tâches programmées lancées par l'hébergeur. Point nouveau : cache d'objets externe, à éprouver par un essai de fermeture pendant la recette à comptes fictifs. Accord 2 non donné.
 - **21 décembre — HEB-01 : pré-contrôle validé par l'enseignante.** Accord 2 non donné.
 - **21 décembre — HEB-01 : accord 2 donné ; installation interrompue avant l'activation, retrait fait, site inchangé.** La base de l'hébergement fonctionne en latin1, alors que MBF exige utf8mb4. Correctif proposé : tables MBF en latin1, comme WordPress (textes préservés octet pour octet, vérifié en local), et colonnes de texte élargies. Développement soumis à autorisation.
+- **21 décembre — HEB-01 : correctif R-11 (encodage latin1) autorisé et développé, à valider.** Branche infra non fusionnée, sans installation. Non-régression identique à R-10 sur six configurations dont deux en latin1 ; mutations 71/71 ; répétition d'installation en latin1 90/90. Avant une nouvelle tentative de 4-A : validation de R-11, nouvelle copie complète du site, confirmation de l'enseignante.
 
 ## Anomalies et risques ouverts
 

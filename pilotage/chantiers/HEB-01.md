@@ -120,6 +120,12 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Retrait fait (extension et dossier temporaire), SSH désactivé et vérifié.
   - Essai local : avec la connexion latin1 du site, des tables MBF en utf8mb4 n'apportent rien (double encodage). Des tables MBF en latin1, comme WordPress, préservent les textes octet pour octet.
   - Correctif proposé : accepter la collation du site et élargir les colonnes de texte libre. Développement soumis à l'autorisation de l'enseignante.
+- **21 décembre — correctif R-11 autorisé (« Oui, développe-le ») et développé ; à valider par l'enseignante.** Branche infra `classe/r11-encodage-latin1` (`7c96cc1`), non fusionnée, sans installation. Rapport : `documentation/CLASSE-01-r11-resultats.md` (dépôt infra).
+  - Tables MBF dans la collation du site (`latin1_swedish_ci`) ; les cinq colonnes de texte libre des classes réservent 4 octets par caractère. utf8mb4 inchangé, octet pour octet.
+  - Campagne de non-régression sur six configurations, dont deux en latin1 comme le site réel : mêmes résultats que R-10 partout ; R-11 39/39 partout. Lot 1 : écart déjà connu (88/89).
+  - Mutations sur la version exacte : 71/71 détectées (R-11 15/15, lot 4, MBF-000, lot 5, R-09, R-10).
+  - Répétition de l'installation sur un site jetable en latin1 : 90/90, retour arrière compris.
+  - Avant une nouvelle tentative de 4-A : validation de R-11, nouvelle copie complète du site, confirmation explicite de l'enseignante. L'ouverture (4-B) reste soumise à un accord séparé.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
