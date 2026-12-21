@@ -112,6 +112,7 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Un complément en lecture seule a été nécessaire : l'outil de ligne de commande de l'hébergeur refuse deux options du premier script.
   - Point nouveau : cache d'objets externe, cas non testé localement par R-10. Essai de fermeture provoqué proposé pendant la recette à comptes fictifs.
   - Accord 2 non donné ; aucune installation.
+- **21 décembre — pré-contrôle validé par l'enseignante.** Accord 2 non donné ; aucune installation.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
