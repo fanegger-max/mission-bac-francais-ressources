@@ -96,6 +96,13 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Procédure d'exploitation en version 4.
   - Réserve maintenue, **bloquante avant les élèves réels** : pas de garantie automatique de fermeture après une restauration complète par l'hébergeur. Solutions présentées (fermeture automatique sur discontinuité de temps, réouverture conditionnée au rejeu), non développées.
   - Purge après cinq mois d'inactivité : travail ultérieur, non développé. Accord 2 non donné ; aucune installation.
+- **21 décembre — R-10 développé et recetté (solutions B + C, autorisées par l'enseignante), en attente de validation.**
+  - B : le site note l'heure dans sa base (tâche horaire et requêtes). Après un écart de plus de trois heures (restauration d'une copie plus ancienne), l'espace élèves se ferme et se verrouille dès la première requête, avant tout service.
+  - C : pour lever le verrou, il faut fournir la dernière sauvegarde MBF faite avant la fermeture. Le site rejoue les suppressions et refuse si un pseudonyme est en conflit nouveau. L'espace reste fermé jusqu'à la décision de l'enseignante.
+  - Défaut de conception trouvé par la campagne et corrigé : un conflit ancien bloquait la levée pour toujours.
+  - Tests : suite R-10 51/51 sur quatre configurations ; mutations 14/14 ; non-régression R-09, lot 5, MBF-000, lots 4, 3 bis et 2 réussie. Lot 1 : écart connu de R-09 maintenu (88/89). Retour arrière R-09 : 33/33 après adaptation d'un contrôle trop strict sur une base à adresses jolies (rejoué sur une configuration).
+  - Limites : une copie de moins de trois heures n'est pas détectée ; il faut fournir la sauvegarde la plus récente ; l'exécution horaire des tâches programmées et la limite mémoire de PHP restent à vérifier sur l'hébergement.
+  - Branche poussée sans fusion. Accord 2 non donné ; aucune installation.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
