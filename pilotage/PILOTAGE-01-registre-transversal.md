@@ -889,6 +889,7 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **21 décembre — HEB-01 : 4-B validé**, points non vérifiés maintenus en réserve ; espaces fermés, nouvelle ouverture soumise à accord.
 - **21 décembre — HEB-01 : accord pour une seconde séance** (comptes fictifs seulement, désactivation et réactivation de l'extension comprises ; refermer à l'issue).
 - **21 décembre — HEB-01 : seconde séance réalisée, espaces refermés, validation attendue.** Défaut D-01 du moteur personnel (mini-test impossible à refaire après rechargement), bloquant avant tout élève réel ; correction R-12 proposée, non engagée.
+- **21 décembre — HEB-01 : bilan de la seconde séance validé, R-12 autorisé puis développé, validation attendue.** Correction de D-01 testée en local ; aucune installation ni fusion.
 
 ## Anomalies et risques ouverts
 

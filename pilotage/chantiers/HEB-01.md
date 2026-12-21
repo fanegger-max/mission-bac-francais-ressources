@@ -145,6 +145,11 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
    - **Défaut D-01, bloquant avant tout élève réel :** dans le moteur personnel, un mini-test terminé ne peut plus être refait une fois la page rechargée ; un mini-test repris après rechargement n'est pas enregistré dans les résultats du compte. Aucun résultat enregistré n'est perdu ; mini-tests de classe non touchés. Correction proposée (R-12), non engagée.
    - Conformes : blocage des mots de passe par compte, connexions internet distinguées, changement et récupération de mot de passe, travail donné à un groupe, refus de la fiche d'un élève hors classe, désactivation et réactivation de l'extension, restauration sans affichage de la phrase secrète.
    - Reste non vérifié : révision « à revoir » (dépend de D-01), charge d'une classe entière, tâche horaire sur plusieurs jours.
+- **21 décembre — bilan de la seconde séance validé par l'enseignante ; développement de R-12 autorisé**, y compris le champ ajouté à l'état du moteur personnel, sans installation.
+- **21 décembre — R-12 développé et testé, validation attendue.** Rien n'est installé ni fusionné ; l'installation demandera un accord séparé.
+   - Un mini-test personnel terminé peut toujours être refait ; un mini-test repris est enregistré une seule fois. Aucun fichier du serveur ne change.
+   - Tests : défaut reproduit sans la correction, 37/37 avec ; WordPress local 14/14 sur six configurations ; campagne sans régression (lot 1 : écart connu 88/89) ; mutations 70/70.
+   - Limite connue : le même mini-test terminé sur deux appareils à la fois peut donner deux résultats.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
