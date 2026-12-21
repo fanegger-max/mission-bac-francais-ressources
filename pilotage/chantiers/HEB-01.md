@@ -126,6 +126,7 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Mutations sur la version exacte : 71/71 détectées (R-11 15/15, lot 4, MBF-000, lot 5, R-09, R-10).
   - Répétition de l'installation sur un site jetable en latin1 : 90/90, retour arrière compris.
   - Avant une nouvelle tentative de 4-A : validation de R-11, nouvelle copie complète du site, confirmation explicite de l'enseignante. L'ouverture (4-B) reste soumise à un accord séparé.
+- **21 décembre — R-11 validé par l'enseignante (`7c96cc1`) et choisi pour l'installation réelle.** Reprise de 4-A autorisée dans le périmètre de l'accord 2 : nouvelle copie complète et vérification d'abord ; espace fermé. 4-B soumis à un accord séparé. Aucun développement complémentaire demandé.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
