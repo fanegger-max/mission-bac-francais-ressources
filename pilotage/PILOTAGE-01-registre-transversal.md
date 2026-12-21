@@ -885,6 +885,7 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **21 décembre — HEB-01 : R-11 validé par l'enseignante et choisi pour l'installation ; reprise de 4-A autorisée (accord 2), nouvelle copie complète d'abord, espace fermé.** 4-B : accord séparé.
 - **21 décembre — HEB-01 : 4-A réalisé, R-11 installé sur le site réel, espace élèves fermé.** Copie vérifiée avant ; pages publiques inchangées ; routes MBF fermées ; sauvegarde MBF faite ; SSH désactivé. 4-B (comptes fictifs) : accord séparé.
 - **21 décembre — HEB-01 : 4-A validé ; accord 4-B donné** (comptes fictifs seulement, sans élève réel ni inscription publique ; refermer à l'issue).
+- **21 décembre — HEB-01 : 4-B réalisé avec comptes fictifs, espaces refermés, validation attendue.** Aucun défaut de MBF constaté ; cache de l'hébergeur à vider avant toute vraie ouverture ; plusieurs points non vérifiés, R-06 levée en partie.
 
 ## Anomalies et risques ouverts
 

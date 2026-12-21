@@ -135,6 +135,10 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Constat : le cache de l'hébergeur garde un temps les adresses consultées avant l'activation (ancienne page d'accueil, sans fuite).
   - **Ouverture avec comptes fictifs (4-B) : accord séparé requis.**
 - **21 décembre — 4-A validé par l'enseignante ; accord donné pour 4-B** : ouverture strictement réservée aux essais avec comptes fictifs, sans élève réel ni inscription publique. Vérifications demandées : cache, tâches programmées, encodage des textes, conservation des résultats, séparation des deux espaces. Espaces refermés à l'issue, dans l'attente de sa validation. Aucun développement, sauf problème à corriger.
+- **21 décembre — 4-B réalisé avec trois comptes fictifs, espaces refermés, en attente de validation.** Aucun défaut de MBF constaté sur les points essayés.
+   - Conformes : pages privées hors cache, encodage d'une consigne avec émojis, résultats conservés après retrait et retour d'un élève, séparation des deux espaces, une exécution de la tâche horaire, fermeture automatique malgré le cache d'objets, restauration d'une sauvegarde MBF.
+   - À faire avant toute vraie ouverture : vider le cache de l'hébergeur, qui gardait d'anciennes pages.
+   - Non vérifiés : freinage des mots de passe par appareil, récupération et changement de mot de passe, mémorisation et parcours, plusieurs appareils simultanés, désactivation de l'extension sur le site. R-06 n'est levée qu'en partie.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
