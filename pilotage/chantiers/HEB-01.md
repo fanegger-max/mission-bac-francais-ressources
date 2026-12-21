@@ -113,6 +113,13 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Point nouveau : cache d'objets externe, cas non testé localement par R-10. Essai de fermeture provoqué proposé pendant la recette à comptes fictifs.
   - Accord 2 non donné ; aucune installation.
 - **21 décembre — pré-contrôle validé par l'enseignante.** Accord 2 non donné ; aucune installation.
+- **21 décembre — accord 2 donné ; installation interrompue avant l'activation, sans effet sur le site.**
+  - Copie complète vérifiée et restaurée en local.
+  - Extension R-10 envoyée, restée inactive.
+  - Le contrôle a révélé que la base de l'hébergement fonctionne en latin1, alors que MBF exige utf8mb4 pour ses tables.
+  - Retrait fait (extension et dossier temporaire), SSH désactivé et vérifié.
+  - Essai local : avec la connexion latin1 du site, des tables MBF en utf8mb4 n'apportent rien (double encodage). Des tables MBF en latin1, comme WordPress, préservent les textes octet pour octet.
+  - Correctif proposé : accepter la collation du site et élargir les colonnes de texte libre. Développement soumis à l'autorisation de l'enseignante.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
