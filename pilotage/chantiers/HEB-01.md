@@ -104,6 +104,14 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Limites : une copie de moins de trois heures n'est pas détectée ; il faut fournir la sauvegarde la plus récente ; l'exécution horaire des tâches programmées et la limite mémoire de PHP restent à vérifier sur l'hébergement.
   - Branche poussée sans fusion. Accord 2 non donné ; aucune installation.
 - **21 décembre — R-10 validé par l'enseignante.** Branche non fusionnée, aucune installation, accord 2 non donné. Avant les élèves réels : vérifier sur l'hébergement l'exécution horaire des tâches programmées et la limite mémoire de PHP.
+- **21 décembre — pré-contrôle de l'hébergement fait, en lecture seule.** SSH activé puis désactivé par l'enseignante ; désactivation vérifiée. Aucun point ne bloque l'installation :
+  - adresse effective conforme, environnement de production, pas de multisite ;
+  - sodium présent ; tables transactionnelles ;
+  - mémoire PHP de 512 Mo ;
+  - tâches programmées lancées par l'hébergeur, aucune en retard.
+  - Un complément en lecture seule a été nécessaire : l'outil de ligne de commande de l'hébergeur refuse deux options du premier script.
+  - Point nouveau : cache d'objets externe, cas non testé localement par R-10. Essai de fermeture provoqué proposé pendant la recette à comptes fictifs.
+  - Accord 2 non donné ; aucune installation.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
