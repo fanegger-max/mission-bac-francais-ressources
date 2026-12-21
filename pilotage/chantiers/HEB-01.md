@@ -150,6 +150,7 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
    - Un mini-test personnel terminé peut toujours être refait ; un mini-test repris est enregistré une seule fois. Aucun fichier du serveur ne change.
    - Tests : défaut reproduit sans la correction, 37/37 avec ; WordPress local 14/14 sur six configurations ; campagne sans régression (lot 1 : écart connu 88/89) ; mutations 70/70.
    - Limite connue : le même mini-test terminé sur deux appareils à la fois peut donner deux résultats.
+- **21 décembre — R-12 validé par l'enseignante.** Ni installé ni fusionné ; l'installation, espace fermé, demande un accord séparé.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
