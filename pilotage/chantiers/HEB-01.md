@@ -103,6 +103,7 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
   - Tests : suite R-10 51/51 sur quatre configurations ; mutations 14/14 ; non-régression R-09, lot 5, MBF-000, lots 4, 3 bis et 2 réussie. Lot 1 : écart connu de R-09 maintenu (88/89). Retour arrière R-09 : 33/33 après adaptation d'un contrôle trop strict sur une base à adresses jolies (rejoué sur une configuration).
   - Limites : une copie de moins de trois heures n'est pas détectée ; il faut fournir la sauvegarde la plus récente ; l'exécution horaire des tâches programmées et la limite mémoire de PHP restent à vérifier sur l'hébergement.
   - Branche poussée sans fusion. Accord 2 non donné ; aucune installation.
+- **21 décembre — R-10 validé par l'enseignante.** Branche non fusionnée, aucune installation, accord 2 non donné. Avant les élèves réels : vérifier sur l'hébergement l'exécution horaire des tâches programmées et la limite mémoire de PHP.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
