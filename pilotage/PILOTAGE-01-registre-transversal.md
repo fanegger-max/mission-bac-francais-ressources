@@ -892,6 +892,7 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **21 décembre — HEB-01 : bilan de la seconde séance validé, R-12 autorisé puis développé, validation attendue.** Correction de D-01 testée en local ; aucune installation ni fusion.
 - **21 décembre — HEB-01 : R-12 validé.** Installation sur le site réel soumise à un accord séparé.
 - **22 décembre — HEB-01 : guide d'installation de R-12 et recette ciblée prêts, répétés en local.** Rien n'est installé ni ouvert ; accords attendus.
+- **22 décembre — HEB-01 : installation de R-12 et recette ciblée autorisées** (comptes fictifs seulement, deux ouvertures refermées).
 
 ## Anomalies et risques ouverts
 
