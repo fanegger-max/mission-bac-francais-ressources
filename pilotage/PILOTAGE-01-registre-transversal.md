@@ -895,6 +895,8 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **22 décembre — HEB-01 : installation de R-12 et recette ciblée autorisées** (comptes fictifs seulement, deux ouvertures refermées).
 - **22 décembre — HEB-01 : R-12 installé, espace fermé.** Recette ciblée avec comptes fictifs à faire.
 - **22 décembre — HEB-01 : recette ciblée de R-12 faite, espace refermé.** Un point sur la coupure de connexion et la partie du lendemain restent à vérifier.
+- **22 décembre — PROF-UI-01 : lot A (cadre et navigation de la V55) développé hors ligne, présentation acceptée.** Ni installé, ni fusionné.
+- **22 décembre — PROF-UI-01 : lot B (tableau de bord, suivi, prénoms gardés dans le navigateur) développé et testé hors ligne.** En attente de validation ; ni installé, ni fusionné. Lots C à G non autorisés.
 
 ## Anomalies et risques ouverts
 

@@ -55,6 +55,12 @@ La remise et la correction des copies sont reportées après le 18 janvier.
 - La charte graphique commune est intégrée à `main` du dépôt de pilotage.
 - 18 décembre : lot 2 validé ; lot 3 lancé (suivi en lecture seule des résultats enregistrés par le moteur, sans nomenclature parallèle).
 
+## Interface enseignante (PROF-UI-01)
+- 22 décembre : la V55 consolidée du 16 décembre est la référence ergonomique. Ses écrans sont raccordés par lots, sans être reconçus.
+- Lot A, cadre et navigation : présentation acceptée. Lot B, tableau de bord, suivi et prénoms : prêt, en attente de validation. Ni installés, ni fusionnés.
+- Prénoms des élèves : gardés dans le navigateur de l’enseignant·e, jamais envoyés au site. Aucun prénom dans les dépôts.
+- Branches : `prof/lot-a-cadre-navigation`, `prof/lot-b-tableau-de-bord` (locales). Comptes rendus : `documentation/PROF-UI-01-lot-a-resultats.md` et `documentation/PROF-UI-01-lot-b-resultats.md`.
+
 ## Pour les autres chantiers
 - Tout nouvel écran suit la [charte graphique commune](../references/CHARTE-GRAPHIQUE-MBF.md).
 - Le suivi de classe ne lit plus les résultats du moteur personnel : il ne lit que les activités attribuées dans l'espace classe (décision du 19 décembre).
