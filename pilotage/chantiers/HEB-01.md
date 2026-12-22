@@ -154,6 +154,7 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
 - **22 décembre — guide d'installation de R-12 et recette ciblée préparés, à la demande de l'enseignante.** Deux fichiers à remplacer, espace fermé, avec contrôle complet et retour à R-11. Répétition locale : 33/34 (attente du test trop forte sur « à revoir », corrigée), puis 5/5 et 6/6. Aucune installation ni réouverture ; deux accords distincts attendus.
 - **22 décembre — accords A et B donnés par l'enseignante.** A : installation de R-12, espace fermé. B : recette ciblée avec les comptes fictifs, espace refermé ensuite, puis une brève réouverture un autre jour pour les notions « à revoir ». Aucun élève réel, aucune inscription, aucune fusion.
 - **22 décembre — R-12 installé sur le site réel, espace fermé (partie A).** Copie complète préalable vérifiée et restaurée en local ; deux fichiers remplacés, 173 fichiers sur 173 conformes à R-12 ; pages publiques contrôlées inchangées. La recette ciblée reste à faire.
+- **22 décembre — recette ciblée de R-12 réalisée (partie B), espace refermé.** Conformes : mini-test refait, reprise après rechargement et sur un autre appareil, enregistrement unique, séparation. Un point à revérifier : après une coupure en fin de mini-test, un résultat est resté en attente ; en local, il s'enregistre à la réouverture de la notion. Partie C (« à revoir » le lendemain) à faire.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
