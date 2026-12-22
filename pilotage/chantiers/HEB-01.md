@@ -151,6 +151,7 @@ Le rapport détaillé, qui contient des informations d'accès au serveur, reste 
    - Tests : défaut reproduit sans la correction, 37/37 avec ; WordPress local 14/14 sur six configurations ; campagne sans régression (lot 1 : écart connu 88/89) ; mutations 70/70.
    - Limite connue : le même mini-test terminé sur deux appareils à la fois peut donner deux résultats.
 - **21 décembre — R-12 validé par l'enseignante.** Ni installé ni fusionné ; l'installation, espace fermé, demande un accord séparé.
+- **22 décembre — guide d'installation de R-12 et recette ciblée préparés, à la demande de l'enseignante.** Deux fichiers à remplacer, espace fermé, avec contrôle complet et retour à R-11. Répétition locale : 33/34 (attente du test trop forte sur « à revoir », corrigée), puis 5/5 et 6/6. Aucune installation ni réouverture ; deux accords distincts attendus.
 
 ## HEB-03 — conditions fixées par l'enseignante
 - Copie complète du site (base, fichiers, réglages accessibles), en lecture seule sur les données du site.
