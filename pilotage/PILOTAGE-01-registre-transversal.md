@@ -897,6 +897,8 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **22 décembre — HEB-01 : recette ciblée de R-12 faite, espace refermé.** Un point sur la coupure de connexion et la partie du lendemain restent à vérifier.
 - **22 décembre — PROF-UI-01 : lot A (cadre et navigation de la V55) développé hors ligne, présentation acceptée.** Ni installé, ni fusionné.
 - **22 décembre — PROF-UI-01 : lot B (tableau de bord, suivi, prénoms gardés dans le navigateur) développé et testé hors ligne.** En attente de validation ; ni installé, ni fusionné. Lots C à G non autorisés.
+- **23 décembre — ERGO-ENS : lots 1 et 2 (groupes, destinataires, attribution en quatre étapes, aperçu, duplication) développés et testés hors ligne.** Ils répondent hors ligne à E-01, E-02 et E-04 ; pour E-03, un envoi répété ne crée plus de second travail pendant dix minutes. Ni installés, ni fusionnés.
+- **23 décembre — ERGO-ENS-02 et ERGO-ELEVE-01 : bordereau de recette reçu et archivé.** Groupes et sélection des élèves validés ergonomiquement ; quatre étapes validées dans leur principe. Confrontation à l'existant faite, plan proposé, aucun développement engagé. Fiche : [ERGO-ENS](chantiers/ERGO-ENS.md).
 
 ## Anomalies et risques ouverts
 
@@ -904,6 +906,7 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 |---|---|---|---|---|---|
 | A-01 | 19 décembre 2026 | CLASSE-01 (sauvegarde du lot 1) | Consommation mémoire de la sauvegarde chiffrée | Sauvegarde produite en une seule requête : tout le contenu est chargé, compressé, chiffré puis relu en mémoire. Sur la base d'essai gonflée par les campagnes (2 536 comptes fictifs, 31 000 reçus, environ 14 Mo), la limite de 256 Mo a été dépassée une fois en PHP 8.2 (sauvegarde refusée, aucune donnée perdue), puis le second passage a réussi. Sans effet attendu pour 33 élèves sur deux semaines, mais la marge diminue avec les données. | Lot 5 : mesure sur l'hébergement réel (mémoire et durée) ; étude d'une sauvegarde par lots ou en flux. |
 | A-02 | 20 décembre 2026 | PUB-01 (constat REF-COMP MIG.04) | Aperçus non homologués transmis à tous les élèves connectés | Les exercices au statut « aperçu » figurent dans le fichier de publication installé ; l'interface ne les affiche qu'au laboratoire, mais le fichier est transmis à tout élève connecté (masquage graphique). | Lot PUB-01 : retirer les aperçus de la publication installée sur le site. |
+| A-03 | 23 décembre 2026 | ERGO-ELEVE-01 (espace classe) | Réponses perdues dans une activité interrompue | Un mini-test ou un exercice non terminé n'est pas enregistré. Il reste ouvert une heure au maximum ; ensuite, le résultat est refusé et l'élève doit recommencer. | À traiter avant l'ouverture à la classe, avec le lot 3 (en attente d'autorisation). |
 
 ## Réserves à lever avant la mise en production
 
