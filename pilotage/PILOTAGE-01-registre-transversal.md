@@ -901,6 +901,8 @@ R50, le guide ERGO-R51 et la consolidation ERGO-R53 sont validés.
 - **23 décembre — ERGO-ENS-02 et ERGO-ELEVE-01 : bordereau de recette reçu et archivé.** Groupes et sélection des élèves validés ergonomiquement ; quatre étapes validées dans leur principe. Confrontation à l'existant faite, plan proposé, aucun développement engagé. Fiche : [ERGO-ENS](chantiers/ERGO-ENS.md).
 - **23 décembre — ERGO-ENS : lots 2 bis et Élève 1 autorisés, puis développés hors ligne.** Reprise d'une activité interrompue comprise. En attente de validation ; ni installés, ni fusionnés.
 - **23 décembre — ERGO-ENS : lot 3, banque de ressources et parcours autorisés hors ligne.** Première version développée, essais en cours. Sept décisions pédagogiques attendues ; ni installation, ni fusion, ni publication.
+- **23 décembre — ERGO-ENS : sept décisions validées, puis développées hors ligne (lot F).** L'avatar commun reste un chantier séparé. Règle de priorité validée le même jour : la première limite atteinte l'emporte, la marge ne dépasse jamais l'échéance. Ni installation, ni fusion, ni publication. Fiche : [ERGO-ENS](chantiers/ERGO-ENS.md).
+- **23 décembre — HEB-01 : partie C de R-12 conforme, espace refermé.** La recette ciblée de R-12 est complète. Comptes réels toujours non ouverts.
 
 ## Anomalies et risques ouverts
 

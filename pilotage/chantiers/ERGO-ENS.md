@@ -8,7 +8,7 @@ Mise à jour : 23 décembre 2026. Développement hors ligne seulement : rien n'e
 ## Références
 
 - Ergonomie : V55 consolidée, `f1073f2` (dépôt enseignant). Ne pas reconstruire une troisième interface.
-- Technique : lot B `6614f3e` ; lots 1 et 2 `9aa72eb` ; lots 2 bis et Élève 1 `c4a801b` ; lot E `a01c64f` (branches locales du dépôt infrastructure, jamais envoyées).
+- Technique : lot B `6614f3e` ; lots 1 et 2 `9aa72eb` ; lots 2 bis et Élève 1 `c4a801b` ; lot E `a01c64f` ; lot F `588c326`, essais complets au `6855b5a` (branches locales du dépôt infrastructure, jamais envoyées).
 
 ## Validations du 23 décembre 2026
 
@@ -40,7 +40,8 @@ Mise à jour : 23 décembre 2026. Développement hors ligne seulement : rien n'e
 | 3 | 3 | Brouillon, remise, copies, retour ; dates, clôture et archivage | Autorisé le 23 décembre, première version développée hors ligne, essais en cours |
 | 4 | Contenus | Questionnaires méthodologiques, puis dissertation | Dépend du lot 3 et du prototype final de dissertation |
 | 5 | Parcours et banque | Raccordement des écrans de la V55 | Autorisés le 23 décembre, première version développée hors ligne, essais en cours |
-| 6 | Référentiel | Compétences et niveaux de preuve | Dépend de MIG.10 |
+| 6 | F | Les sept décisions : séries, mots du suivi, correction et reprise, note facultative, temps | Développé hors ligne, essais automatiques terminés le 23 décembre, recette à faire |
+| 7 | Référentiel | Compétences et niveaux de preuve | Dépend de MIG.10 |
 
 ## Constats
 
@@ -52,4 +53,18 @@ Mise à jour : 23 décembre 2026. Développement hors ligne seulement : rien n'e
 - Comptes d'élèves le 4 janvier 2027 : accord écrit de l'établissement obtenu. Son périmètre exact est à vérifier avant d'ouvrir les productions écrites et leur correction.
 - Règles de conservation des productions : à valider avant toute vraie copie.
 - Objectif maintenu : outil complet essayé en conditions réelles avant le 18 janvier 2027. Le report systématique des parcours et de la banque n'est pas validé.
-- Sept décisions pédagogiques attendues : séries, mots du suivi, avatar, temps limité, conservation des productions, notes, conservation des réponses provisoires. Aucun développement ne repose sur elles.
+- La partie C de R-12, préalable à l'ouverture des comptes réels, est faite le 23 décembre.
+
+## Les sept décisions, validées le 23 décembre 2026
+
+| N° | Retenu |
+|---|---|
+| 1 | Aucune série choisie d'office ; une série, plusieurs séries obligatoires, ou différenciation. Le récapitulatif compte les exercices et les versions |
+| 2 | Rubrique « Compréhension des notions » : réussite satisfaisante, à consolider, à retravailler, non testé. Aucune compétence validée automatiquement |
+| 3 | Avatar de base commun aux deux espaces, visible par l'élève seul ; récompenses strictement séparées. Chantier distinct, qui ne bloque pas les comptes |
+| 4 | Ouverture à l'heure, temps limité et échéance, combinables ; remise automatique garantie par le serveur ; règle de priorité validée le 23 décembre |
+| 5 | Toutes les versions gardées pendant l'année ; retour simple ou reprise demandée ; annotations et comparaison. Durée maximale à formaliser |
+| 6 | Correction avec ou sans note, barème facultatif. Aucun pourcentage d'exercice changé en note |
+| 7 | Réponses provisoires gardées pendant l'année, dans la durée maximale ; état d'enregistrement toujours dit à l'élève |
+
+Règle de priorité validée : la première limite atteinte l'emporte ; la marge ne dépasse jamais l'échéance. Restent à décider : le sort d'une activité inachevée à la fin du temps, la durée maximale de conservation, les départs en cours d'année et les sauvegardes.
