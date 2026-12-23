@@ -8,7 +8,7 @@ Mise à jour : 23 décembre 2026. Développement hors ligne seulement : rien n'e
 ## Références
 
 - Ergonomie : V55 consolidée, `f1073f2` (dépôt enseignant). Ne pas reconstruire une troisième interface.
-- Technique : lot B `6614f3e` ; lots 1 et 2 `9aa72eb` (branches locales du dépôt infrastructure).
+- Technique : lot B `6614f3e` ; lots 1 et 2 `9aa72eb` ; lots 2 bis et Élève 1 `c4a801b` ; lot E `a01c64f` (branches locales du dépôt infrastructure, jamais envoyées).
 
 ## Validations du 23 décembre 2026
 
@@ -35,20 +35,21 @@ Mise à jour : 23 décembre 2026. Développement hors ligne seulement : rien n'e
 
 | Ordre | Lot | Contenu | État |
 |---|---|---|---|
-| 1 | 2 bis | Ajustements de l'espace enseignant, sans donnée nouvelle | Proposé, en attente d'accord |
-| 2 | Élève 1 | Enveloppe V55 de « Mon espace classe », sans donnée nouvelle | Proposé, en attente d'accord |
-| 3 | 3 | Brouillon, remise, copies, retour ; modalités temporelles, clôture et archivage ; reprise d'une activité interrompue | Audit fait, développement non autorisé |
+| 1 | 2 bis | Ajustements de l'espace enseignant, sans donnée nouvelle | Développé hors ligne, à valider |
+| 2 | Élève 1 | Enveloppe V55 de « Mon espace classe » ; reprise d'une activité interrompue | Développé hors ligne, à valider |
+| 3 | 3 | Brouillon, remise, copies, retour ; dates, clôture et archivage | Autorisé le 23 décembre, première version développée hors ligne, essais en cours |
 | 4 | Contenus | Questionnaires méthodologiques, puis dissertation | Dépend du lot 3 et du prototype final de dissertation |
-| 5 | Parcours et banque | Raccordement des écrans de la V55 | Dépend du lot 3 |
+| 5 | Parcours et banque | Raccordement des écrans de la V55 | Autorisés le 23 décembre, première version développée hors ligne, essais en cours |
 | 6 | Référentiel | Compétences et niveaux de preuve | Dépend de MIG.10 |
 
 ## Constats
 
-- **Titres accentués mal affichés :** la cause est le réglage de connexion des sites d'essai locaux, différent de celui du site réel. Les données sont intactes. Aucune conversion à faire.
-- **Activité interrompue :** un mini-test ou un exercice non terminé n'est pas enregistré, et reste ouvert une heure au maximum. À traiter avant l'ouverture à la classe.
+- **Titres accentués mal affichés :** la cause est le réglage de connexion des sites d'essai locaux, différent de celui du site réel. Les données sont intactes. Aucune conversion à faire. Réglage corrigé sur les sites d'essai.
+- **Activité interrompue :** un mini-test ou un exercice non terminé n'est pas enregistré, et reste ouvert une heure au maximum. Traité hors ligne : l'élève reprend où il s'est arrêté. Non installé.
 
 ## Conditions du calendrier
 
-- Comptes d'élèves le 4 janvier 2027 : seulement avec l'accord de l'établissement. La demande est à compléter pour les productions écrites et leur correction.
+- Comptes d'élèves le 4 janvier 2027 : accord écrit de l'établissement obtenu. Son périmètre exact est à vérifier avant d'ouvrir les productions écrites et leur correction.
 - Règles de conservation des productions : à valider avant toute vraie copie.
-- En cas de retard, reporter d'abord les parcours, la banque, le référentiel et les niveaux de preuve.
+- Objectif maintenu : outil complet essayé en conditions réelles avant le 18 janvier 2027. Le report systématique des parcours et de la banque n'est pas validé.
+- Sept décisions pédagogiques attendues : séries, mots du suivi, avatar, temps limité, conservation des productions, notes, conservation des réponses provisoires. Aucun développement ne repose sur elles.
